@@ -20,38 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCfsFileSystemClients request structure.
  *
- * @method string getFileSystemId() Obtain File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514)
- * @method void setFileSystemId(string $FileSystemId) Set File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514)
- * @method integer getOffset() Obtain Offset paging number, defaults to 0.
- * @method void setOffset(integer $Offset) Set Offset paging number, defaults to 0.
- * @method integer getLimit() Obtain Limit page size. default value 10. maximum value 100.
- * @method void setLimit(integer $Limit) Set Limit page size. default value 10. maximum value 100.
+ * @method string getFileSystemId() Obtain File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
+ * @method void setFileSystemId(string $FileSystemId) Set File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
+ * @method integer getOffset() Obtain Page Offset. Default value: 0.
+ * @method void setOffset(integer $Offset) Set Page Offset. Default value: 0.
+ * @method integer getLimit() Obtain Page size. Default value: 10. Maximum value: 100.
+ * @method void setLimit(integer $Limit) Set Page size. Default value: 10. Maximum value: 100.
  */
 class DescribeCfsFileSystemClientsRequest extends AbstractModel
 {
     /**
-     * @var string File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514)
+     * @var string File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
      */
     public $FileSystemId;
 
     /**
-     * @var integer Offset paging number, defaults to 0.
+     * @var integer Page Offset. Default value: 0.
      */
     public $Offset;
 
     /**
-     * @var integer Limit page size. default value 10. maximum value 100.
+     * @var integer Page size. Default value: 10. Maximum value: 100.
      */
     public $Limit;
 
     /**
-     * @param string $FileSystemId File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514)
-     * @param integer $Offset Offset paging number, defaults to 0.
-     * @param integer $Limit Limit page size. default value 10. maximum value 100.
+     * @param string $FileSystemId File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
+     * @param integer $Offset Page Offset. Default value: 0.
+     * @param integer $Limit Page size. Default value: 10. Maximum value: 100.
      */
     function __construct()
     {

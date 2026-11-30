@@ -20,17 +20,17 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeBucketList request structure.
  *
- * @method string getSrcService() Obtain Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
- * @method void setSrcService(string $SrcService) Set Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
+ * @method string getSrcService() Obtain Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
+ * @method void setSrcService(string $SrcService) Set Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
  * @method string getSrcSecretId() Obtain SecretId of the data source account.
  * @method void setSrcSecretId(string $SrcSecretId) Set SecretId of the data source account.
- * @method string getSrcSecretKey() Obtain SecretKey of the data source account
- * @method void setSrcSecretKey(string $SrcSecretKey) Set SecretKey of the data source account
+ * @method string getSrcSecretKey() Obtain SecretKey of the data source account.
+ * @method void setSrcSecretKey(string $SrcSecretKey) Set SecretKey of the data source account.
  */
 class DescribeBucketListRequest extends AbstractModel
 {
     /**
-     * @var string Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
+     * @var string Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
      */
     public $SrcService;
 
@@ -40,14 +40,14 @@ class DescribeBucketListRequest extends AbstractModel
     public $SrcSecretId;
 
     /**
-     * @var string SecretKey of the data source account
+     * @var string SecretKey of the data source account.
      */
     public $SrcSecretKey;
 
     /**
-     * @param string $SrcService Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
+     * @param string $SrcService Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
      * @param string $SrcSecretId SecretId of the data source account.
-     * @param string $SrcSecretKey SecretKey of the data source account
+     * @param string $SrcSecretKey SecretKey of the data source account.
      */
     function __construct()
     {

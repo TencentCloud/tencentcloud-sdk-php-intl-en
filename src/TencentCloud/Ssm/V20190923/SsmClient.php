@@ -23,40 +23,40 @@ use TencentCloud\Common\Credential;
 use TencentCloud\Ssm\V20190923\Models as Models;
 
 /**
- * @method Models\CreateProductSecretResponse CreateProductSecret(Models\CreateProductSecretRequest $req) This API is used to create a Tencent Cloud service credential.
- * @method Models\CreateSSHKeyPairSecretResponse CreateSSHKeyPairSecret(Models\CreateSSHKeyPairSecretRequest $req) This API is used to create a secret that hosts SSH keys.
- * @method Models\CreateSecretResponse CreateSecret(Models\CreateSecretRequest $req) This API is used to create a KMS-encrypted Secret. You can create and store up to 1,000 Secrets in each region.
- * @method Models\DeleteSecretResponse DeleteSecret(Models\DeleteSecretRequest $req) This API is used to delete a Secret. You can set whether to delete the Secret immediately or on schedule using the `RecoveryWindowInDays` parameter. For a Secret to be deleted on schedule, its status will be `PendingDelete` before the scheduled deletion time. You can use `RestoreSecret` to restore a deleted Secret during this time. A deleted Secret will not be restorable after the scheduled deletion time. A Secret can only be deleted after being disabled using `DisableSecret`.
- * @method Models\DeleteSecretVersionResponse DeleteSecretVersion(Models\DeleteSecretVersionRequest $req) This API is used to directly delete a single credential version under the specified credential. The deletion takes effect immediately, and the credential version in all status can be deleted.
-This API is only applicable to user-defined credentials but not Tencent Cloud service credentials.
+ * @method Models\CreateProductSecretResponse CreateProductSecret(Models\CreateProductSecretRequest $req) This API is used to create a cloud product secret.
+ * @method Models\CreateSSHKeyPairSecretResponse CreateSSHKeyPairSecret(Models\CreateSSHKeyPairSecretRequest $req) This API is used to create a secret for hosting an SSH key pair.
+ * @method Models\CreateSecretResponse CreateSecret(Models\CreateSecretRequest $req) This API is used to create a new secret encrypted and protected by KMS. You can create up to 1,000 secrets in each Region.
+ * @method Models\CreateServiceResponse CreateService(Models\CreateServiceRequest $req) This API is used to activate the ssm service.
+ * @method Models\DeleteSecretResponse DeleteSecret(Models\DeleteSecretRequest $req) This API is used to delete the specified secret. You can use the RecoveryWindowInDays parameter to specify immediate deletion or scheduled deletion. For a secret scheduled for deletion, its status will be PendingDelete before the deletion date arrives, and it can be restored by calling RestoreSecret. After the specified deletion date, it will be permanently deleted. You must first disable the secret by calling DisableSecret before you can delete it (or schedule its deletion).
+ * @method Models\DeleteSecretVersionResponse DeleteSecretVersion(Models\DeleteSecretVersionRequest $req) This API is used to delete a specified custom secret version. The deletion takes effect immediately. A version bound to the Stage_Current label cannot be deleted. Migrate the label to another version through UpdateSecret first.
  * @method Models\DescribeAsyncRequestInfoResponse DescribeAsyncRequestInfo(Models\DescribeAsyncRequestInfoRequest $req) This API is used to query the execution result of an async task.
- * @method Models\DescribeRotationDetailResponse DescribeRotationDetail(Models\DescribeRotationDetailRequest $req) This API is used to query the details of a credential rotation policy.
-This API is only applicable to Tencent Cloud service credentials.
- * @method Models\DescribeRotationHistoryResponse DescribeRotationHistory(Models\DescribeRotationHistoryRequest $req) This API is used to query the historical versions of a rotated credential.
-This API is only applicable to Tencent Cloud service credentials.
- * @method Models\DescribeSecretResponse DescribeSecret(Models\DescribeSecretRequest $req) This API is used to obtain the detailed attribute information of a Secret.
- * @method Models\DescribeSupportedProductsResponse DescribeSupportedProducts(Models\DescribeSupportedProductsRequest $req) This API is used to query the list of supported Tencent Cloud services.
- * @method Models\DisableSecretResponse DisableSecret(Models\DisableSecretRequest $req) This API is used to disable a Secret and will change its status to `Disabled`. The plaintext of a disabled Secret cannot be obtained through APIs.
- * @method Models\EnableSecretResponse EnableSecret(Models\EnableSecretRequest $req) This API is used to enable a Secret and will change its status to `Enabled`. You can call the `GetSecretValue` API to obtain the plaintext of this Secret. Secrets in `PendingDelete` status can only be enabled after being restored by using `RestoreSecret`.
- * @method Models\GetRegionsResponse GetRegions(Models\GetRegionsRequest $req) This API is used to obtain the list of regions displayed on Console.
- * @method Models\GetSSHKeyPairValueResponse GetSSHKeyPairValue(Models\GetSSHKeyPairValueRequest $req) This API is used to obtain the plaintext value of the SSH key secret.
- * @method Models\GetSecretValueResponse GetSecretValue(Models\GetSecretValueRequest $req) For user-defined credentials, this API is used to get the plaintext information of a credential by specifying the credential name and version.
-For Tencent Cloud service credentials such as MySQL credentials, this API is used to get the plaintext information of a previously rotated credential by specifying the credential name and historical version number. If you want to get the plaintext of the credential version currently in use, you need to specify the version number as `SSM_Current`.
- * @method Models\GetServiceStatusResponse GetServiceStatus(Models\GetServiceStatusRequest $req) This API is used to obtain the SecretsManager service status of a user.
- * @method Models\ListSecretVersionIdsResponse ListSecretVersionIds(Models\ListSecretVersionIdsRequest $req) This API is used to obtain list of versions of a Secret.
- * @method Models\ListSecretsResponse ListSecrets(Models\ListSecretsRequest $req) This API is used to obtain the detailed information list of all Secrets. You can specify the filter fields and sorting order as needed.
- * @method Models\PutSecretValueResponse PutSecretValue(Models\PutSecretValueRequest $req) This API adds the new version of the credential content under the specified credential. One credential can have up to 10 versions. New versions can be added to credentials only in `Enabled` or `Disabled` status.
-This API is only applicable to user-defined credentials but not Tencent Cloud service credentials.
- * @method Models\RestoreSecretResponse RestoreSecret(Models\RestoreSecretRequest $req) This API is used to restore a `PendingDelete` Secret, canceling its scheduled deletion. The restored Secret will be in `Disabled` status. You can call the `EnableSecret` API to enable this Secret again.
- * @method Models\RotateProductSecretResponse RotateProductSecret(Models\RotateProductSecretRequest $req) This API is used to rotate secrets for Tencent Cloud services or Tencent Cloud API key pairs.
-Note that only the secrets with the "Enabled" status can be rotated.
- * @method Models\UpdateDescriptionResponse UpdateDescription(Models\UpdateDescriptionRequest $req) This API is used to update the description of a Secret. This API can only update Secrets in `Enabled` or `Disabled` status.
- * @method Models\UpdateRotationStatusResponse UpdateRotationStatus(Models\UpdateRotationStatusRequest $req) This API is used to set a Tencent Cloud service credential rotation policy, including the following parameters:
-Specifies whether to enable rotation
-Rotation frequency
+ * @method Models\DescribeRotationDetailResponse DescribeRotationDetail(Models\DescribeRotationDetailRequest $req) This API is used to query the details of a secret rotation policy.
+This API is only applicable to cloud product secrets.
+ * @method Models\DescribeRotationHistoryResponse DescribeRotationHistory(Models\DescribeRotationHistoryRequest $req) This API is used to query the rotation history versions of a secret.
+This API is only applicable to cloud product secrets.
+ * @method Models\DescribeSecretResponse DescribeSecret(Models\DescribeSecretRequest $req) This API is used to obtain the detailed attribute information of a credential.
+ * @method Models\DescribeSupportedProductsResponse DescribeSupportedProducts(Models\DescribeSupportedProductsRequest $req) This API is used to query the list of supported cloud products.
+ * @method Models\DisableSecretResponse DisableSecret(Models\DisableSecretRequest $req) This API is used to disable a specified secret. After being disabled, the secret status is Disabled, and its plaintext cannot be obtained through the API.
+ * @method Models\EnableSecretResponse EnableSecret(Models\EnableSecretRequest $req) This API is used to enable a secret and set its status to Enabled. You can obtain the plaintext of the secret by calling the GetSecretValue API. A secret in the PendingDelete state cannot be enabled directly. You need to restore it by calling the RestoreSecret API before enabling it.
+ * @method Models\GetRegionsResponse GetRegions(Models\GetRegionsRequest $req) Obtaining the List of Regions Displayed in the Console
+ * @method Models\GetSSHKeyPairValueResponse GetSSHKeyPairValue(Models\GetSSHKeyPairValueRequest $req) This API is used to obtain the plaintext information of an SSH key pair credential.
+ * @method Models\GetSecretValueResponse GetSecretValue(Models\GetSecretValueRequest $req) For a user-defined secret, this API is used to obtain the plaintext information of the secret by specifying the secret name and version.
+For a cloud product secret such as a Mysql secret, this API is used to obtain the plaintext information of a historical rotated secret by specifying the secret name and historical version number. To obtain the plaintext of the secret version currently in use, set the version number to SSM_Current.
+ * @method Models\GetServiceStatusResponse GetServiceStatus(Models\GetServiceStatusRequest $req) This API is used to obtain the user's SecretsManager service activation status.
+ * @method Models\ListSecretVersionIdsResponse ListSecretVersionIds(Models\ListSecretVersionIdsRequest $req) This API is used to obtain the version list information of a specified secret.
+ * @method Models\ListSecretsResponse ListSecrets(Models\ListSecretsRequest $req) This API is used to obtain a detailed list of all credentials. You can specify filter fields, sorting methods, and so on.
+ * @method Models\PutSecretValueResponse PutSecretValue(Models\PutSecretValueRequest $req) This API is used to create a version under a specified secret. Custom secrets are supported. If VersionId is not specified, the system generates a version number and returns it in the response. You can specify Stage_Current to bind a stage label to the new version.
+A secret can contain up to 10 versions. You must specify either SecretBinary or SecretString, but not both.
+ * @method Models\RestoreSecretResponse RestoreSecret(Models\RestoreSecretRequest $req) This API is used to restore a secret that is pending deletion (in the PendingDelete state) and cancel its scheduled deletion. A secret whose scheduled deletion is canceled will be in the Disabled state. To resume using it, enable the secret by calling the EnableSecret API.
+ * @method Models\RotateProductSecretResponse RotateProductSecret(Models\RotateProductSecretRequest $req) This API is used to rotate a cloud product secret or a cloud API key pair secret.
+This API is only applicable to cloud product secrets in the Enabled state or cloud API key pair secrets in the Enable state. It is not applicable to cloud product secrets or cloud API key pair secrets in other states, or to user-defined secrets.
+ * @method Models\UpdateDescriptionResponse UpdateDescription(Models\UpdateDescriptionRequest $req) This API is used to modify the description of a specified secret. Only secrets in the Enabled or Disabled state can be modified.
+ * @method Models\UpdateRotationStatusResponse UpdateRotationStatus(Models\UpdateRotationStatusRequest $req) This API is used to set the rotation policy for a cloud product secret. You can set:
+Whether to enable rotation
+Rotation period
 Rotation start time
- * @method Models\UpdateSecretResponse UpdateSecret(Models\UpdateSecretRequest $req) This API is used to update the credential content of the specified credential name and version number. Calling this API will encrypt the content of the new credential and overwrite the old content. Only credentials in `Enabled` or `Disabled` status can be updated.
-This API is only applicable to user-defined credentials but not Tencent Cloud service credentials.
+ * @method Models\UpdateSecretResponse UpdateSecret(Models\UpdateSecretRequest $req) This API is used to update the content of a specified secret version, or to set or migrate the Stage_Current label of an existing version.
+This API is used to update secret content. It supports custom secrets, and the new content is encrypted and overwrites the original content. Setting version labels supports custom secrets, cloud product secrets, and Redis/MongoDB secrets. Cloud product secrets and Redis/MongoDB secrets only support setting or migrating labels.
  */
 
 class SsmClient extends AbstractClient

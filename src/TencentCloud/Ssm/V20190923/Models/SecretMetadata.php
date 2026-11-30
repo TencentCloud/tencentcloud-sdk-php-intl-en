@@ -18,204 +18,196 @@ namespace TencentCloud\Ssm\V20190923\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Basic information of the Secret.
+ * Basic information of the credential
  *
- * @method string getSecretName() Obtain Credential name
- * @method void setSecretName(string $SecretName) Set Credential name
- * @method string getDescription() Obtain Credential description
- * @method void setDescription(string $Description) Set Credential description
- * @method string getKmsKeyId() Obtain KMS `KeyId` used to encrypt the credential
- * @method void setKmsKeyId(string $KmsKeyId) Set KMS `KeyId` used to encrypt the credential
- * @method integer getCreateUin() Obtain Creator UIN
- * @method void setCreateUin(integer $CreateUin) Set Creator UIN
- * @method string getStatus() Obtain Credential status: Enabled, Disabled, PendingDelete, Creating, Failed.
- * @method void setStatus(string $Status) Set Credential status: Enabled, Disabled, PendingDelete, Creating, Failed.
- * @method integer getDeleteTime() Obtain Credential deletion date, which takes effect for credentials in `PendingDelete` status and is in UNIX timestamp format
- * @method void setDeleteTime(integer $DeleteTime) Set Credential deletion date, which takes effect for credentials in `PendingDelete` status and is in UNIX timestamp format
- * @method integer getCreateTime() Obtain Credential creation time in UNIX timestamp format
- * @method void setCreateTime(integer $CreateTime) Set Credential creation time in UNIX timestamp format
- * @method string getKmsKeyType() Obtain Type of the KMS CMK used to encrypt the credential. `DEFAULT` represents the default key created by Secrets Manager, and `CUSTOMER` represents the user-specified key
- * @method void setKmsKeyType(string $KmsKeyType) Set Type of the KMS CMK used to encrypt the credential. `DEFAULT` represents the default key created by Secrets Manager, and `CUSTOMER` represents the user-specified key
- * @method integer getRotationStatus() Obtain 1: enable rotation; 0: disable rotation
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setRotationStatus(integer $RotationStatus) Set 1: enable rotation; 0: disable rotation
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getNextRotationTime() Obtain Start time of the next rotation in UNIX timestamp format
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setNextRotationTime(integer $NextRotationTime) Set Start time of the next rotation in UNIX timestamp format
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getSecretType() Obtain 0: custom secret;1: database credential;2: SSH key secret;3: cloud API key secret;4: Redis secret;Note: This field may return `null`, indicating no valid value can be obtained.
- * @method void setSecretType(integer $SecretType) Set 0: custom secret;1: database credential;2: SSH key secret;3: cloud API key secret;4: Redis secret;Note: This field may return `null`, indicating no valid value can be obtained.
- * @method string getProductName() Obtain Tencent Cloud service name, which takes effect only when `SecretType` is 1 (Tencent Cloud service credential)
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setProductName(string $ProductName) Set Tencent Cloud service name, which takes effect only when `SecretType` is 1 (Tencent Cloud service credential)
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getResourceName() Obtain Secret name. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
- * @method void setResourceName(string $ResourceName) Set Secret name. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
- * @method integer getProjectID() Obtain Project ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
- * @method void setProjectID(integer $ProjectID) Set Project ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
- * @method array getAssociatedInstanceIDs() Obtain ID of the CVM instance associated with the SSH key. ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
- * @method void setAssociatedInstanceIDs(array $AssociatedInstanceIDs) Set ID of the CVM instance associated with the SSH key. ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
- * @method integer getTargetUin() Obtain UIN of the Tencent Cloud API key. This field is valid when the secret type is Tencent Cloud API key secret.
-Note: this field may return `null`, indicating that no valid values can be obtained.
- * @method void setTargetUin(integer $TargetUin) Set UIN of the Tencent Cloud API key. This field is valid when the secret type is Tencent Cloud API key secret.
-Note: this field may return `null`, indicating that no valid values can be obtained.
- * @method integer getRotationFrequency() Obtain Rotation frequency in days. It takes effect when the rotation feature is enabled. 
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setRotationFrequency(integer $RotationFrequency) Set Rotation frequency in days. It takes effect when the rotation feature is enabled. 
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getResourceID() Obtain ID of Tencent Cloud resource corresponding with the Secret. 
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setResourceID(string $ResourceID) Set ID of Tencent Cloud resource corresponding with the Secret. 
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getRotationBeginTime() Obtain The rotation start time.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setRotationBeginTime(string $RotationBeginTime) Set The rotation start time.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getSecretName() Obtain <p>Credential name</p>
+ * @method void setSecretName(string $SecretName) Set <p>Credential name</p>
+ * @method string getDescription() Obtain <p>Description of the credential</p>
+ * @method void setDescription(string $Description) Set <p>Description of the credential</p>
+ * @method string getKmsKeyId() Obtain <p>KMS KeyId used to encrypt the credential</p>
+ * @method void setKmsKeyId(string $KmsKeyId) Set <p>KMS KeyId used to encrypt the credential</p>
+ * @method integer getCreateUin() Obtain <p>Creator UIN</p>
+ * @method void setCreateUin(integer $CreateUin) Set <p>Creator UIN</p>
+ * @method string getStatus() Obtain <p>Credential status: Enabled, Disabled, PendingDelete, Creating, Failed</p>
+ * @method void setStatus(string $Status) Set <p>Credential status: Enabled, Disabled, PendingDelete, Creating, Failed</p>
+ * @method integer getDeleteTime() Obtain <p>Deletion date of the credential, valid when the status is PendingDelete, in unix timestamp</p>
+ * @method void setDeleteTime(integer $DeleteTime) Set <p>Deletion date of the credential, valid when the status is PendingDelete, in unix timestamp</p>
+ * @method integer getCreateTime() Obtain <p>Creation time of the credential, in unix timestamp</p>
+ * @method void setCreateTime(integer $CreateTime) Set <p>Creation time of the credential, in unix timestamp</p>
+ * @method string getKmsKeyType() Obtain <p>KMS CMK type used to encrypt the credential. DEFAULT indicates the default key created by SecretsManager, and CUSTOMER indicates a user-specified key</p>
+ * @method void setKmsKeyType(string $KmsKeyType) Set <p>KMS CMK type used to encrypt the credential. DEFAULT indicates the default key created by SecretsManager, and CUSTOMER indicates a user-specified key</p>
+ * @method integer getRotationStatus() Obtain <p>1: -- Rotation enabled; 0: -- Rotation disabled</p>
+ * @method void setRotationStatus(integer $RotationStatus) Set <p>1: -- Rotation enabled; 0: -- Rotation disabled</p>
+ * @method integer getNextRotationTime() Obtain <p>Start time of the next rotation, in unix timestamp</p>
+ * @method void setNextRotationTime(integer $NextRotationTime) Set <p>Start time of the next rotation, in unix timestamp</p>
+ * @method integer getSecretType() Obtain <p>0: -- User-defined credential; <br>1: -- Cloud product credential; <br>2: -- SSH key pair credential; <br>3: -- Cloud API key pair credential; <br>4: -- Redis credential;</p>
+ * @method void setSecretType(integer $SecretType) Set <p>0: -- User-defined credential; <br>1: -- Cloud product credential; <br>2: -- SSH key pair credential; <br>3: -- Cloud API key pair credential; <br>4: -- Redis credential;</p>
+ * @method string getProductName() Obtain <p>Cloud product name, effective only when SecretType is 1, that is, the credential type is cloud product credential</p>
+ * @method void setProductName(string $ProductName) Set <p>Cloud product name, effective only when SecretType is 1, that is, the credential type is cloud product credential</p>
+ * @method string getResourceName() Obtain <p>Effective when the credential type is SSH key pair credential, used to indicate the name of the SSH key pair credential.</p>
+ * @method void setResourceName(string $ResourceName) Set <p>Effective when the credential type is SSH key pair credential, used to indicate the name of the SSH key pair credential.</p>
+ * @method integer getProjectID() Obtain <p>Effective when the credential type is SSH key pair credential, used to indicate the project ID to which the SSH key pair belongs.</p>
+ * @method void setProjectID(integer $ProjectID) Set <p>Effective when the credential type is SSH key pair credential, used to indicate the project ID to which the SSH key pair belongs.</p>
+ * @method array getAssociatedInstanceIDs() Obtain <p>Effective when the credential type is SSH key pair credential, used to indicate the ID of the CVM instance associated with the SSH key pair.</p>
+ * @method void setAssociatedInstanceIDs(array $AssociatedInstanceIDs) Set <p>Effective when the credential type is SSH key pair credential, used to indicate the ID of the CVM instance associated with the SSH key pair.</p>
+ * @method integer getTargetUin() Obtain <p>Effective when the credential type is cloud API key pair credential, used to indicate the UIN of the user to which the cloud API key pair belongs.</p>
+ * @method void setTargetUin(integer $TargetUin) Set <p>Effective when the credential type is cloud API key pair credential, used to indicate the UIN of the user to which the cloud API key pair belongs.</p>
+ * @method integer getRotationFrequency() Obtain <p>Rotation frequency, in days, effective when rotation is enabled.</p>
+ * @method void setRotationFrequency(integer $RotationFrequency) Set <p>Rotation frequency, in days, effective when rotation is enabled.</p>
+ * @method string getResourceID() Obtain <p>ID of the cloud product instance corresponding to the cloud product credential.</p>
+ * @method void setResourceID(string $ResourceID) Set <p>ID of the cloud product instance corresponding to the cloud product credential.</p>
+ * @method string getRotationBeginTime() Obtain <p>User-specified start time of rotation.</p>
+ * @method void setRotationBeginTime(string $RotationBeginTime) Set <p>User-specified start time of rotation.</p>
+ * @method integer getEncryptType() Obtain <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+ * @method void setEncryptType(integer $EncryptType) Set <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+ * @method boolean getEncryptSwitching() Obtain <p>Credential key encryption switching in progress</p>
+ * @method void setEncryptSwitching(boolean $EncryptSwitching) Set <p>Credential key encryption switching in progress</p>
+ * @method string getCreateUinString() Obtain <p>Creator UIN string</p>
+ * @method void setCreateUinString(string $CreateUinString) Set <p>Creator UIN string</p>
+ * @method string getTargetUinString() Obtain <p>Owner UIN string</p><p>Used for compatibility with uint64 to prevent precision loss</p>
+ * @method void setTargetUinString(string $TargetUinString) Set <p>Owner UIN string</p><p>Used for compatibility with uint64 to prevent precision loss</p>
  */
 class SecretMetadata extends AbstractModel
 {
     /**
-     * @var string Credential name
+     * @var string <p>Credential name</p>
      */
     public $SecretName;
 
     /**
-     * @var string Credential description
+     * @var string <p>Description of the credential</p>
      */
     public $Description;
 
     /**
-     * @var string KMS `KeyId` used to encrypt the credential
+     * @var string <p>KMS KeyId used to encrypt the credential</p>
      */
     public $KmsKeyId;
 
     /**
-     * @var integer Creator UIN
+     * @var integer <p>Creator UIN</p>
      */
     public $CreateUin;
 
     /**
-     * @var string Credential status: Enabled, Disabled, PendingDelete, Creating, Failed.
+     * @var string <p>Credential status: Enabled, Disabled, PendingDelete, Creating, Failed</p>
      */
     public $Status;
 
     /**
-     * @var integer Credential deletion date, which takes effect for credentials in `PendingDelete` status and is in UNIX timestamp format
+     * @var integer <p>Deletion date of the credential, valid when the status is PendingDelete, in unix timestamp</p>
      */
     public $DeleteTime;
 
     /**
-     * @var integer Credential creation time in UNIX timestamp format
+     * @var integer <p>Creation time of the credential, in unix timestamp</p>
      */
     public $CreateTime;
 
     /**
-     * @var string Type of the KMS CMK used to encrypt the credential. `DEFAULT` represents the default key created by Secrets Manager, and `CUSTOMER` represents the user-specified key
+     * @var string <p>KMS CMK type used to encrypt the credential. DEFAULT indicates the default key created by SecretsManager, and CUSTOMER indicates a user-specified key</p>
      */
     public $KmsKeyType;
 
     /**
-     * @var integer 1: enable rotation; 0: disable rotation
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>1: -- Rotation enabled; 0: -- Rotation disabled</p>
      */
     public $RotationStatus;
 
     /**
-     * @var integer Start time of the next rotation in UNIX timestamp format
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Start time of the next rotation, in unix timestamp</p>
      */
     public $NextRotationTime;
 
     /**
-     * @var integer 0: custom secret;1: database credential;2: SSH key secret;3: cloud API key secret;4: Redis secret;Note: This field may return `null`, indicating no valid value can be obtained.
+     * @var integer <p>0: -- User-defined credential; <br>1: -- Cloud product credential; <br>2: -- SSH key pair credential; <br>3: -- Cloud API key pair credential; <br>4: -- Redis credential;</p>
      */
     public $SecretType;
 
     /**
-     * @var string Tencent Cloud service name, which takes effect only when `SecretType` is 1 (Tencent Cloud service credential)
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Cloud product name, effective only when SecretType is 1, that is, the credential type is cloud product credential</p>
      */
     public $ProductName;
 
     /**
-     * @var string Secret name. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
+     * @var string <p>Effective when the credential type is SSH key pair credential, used to indicate the name of the SSH key pair credential.</p>
      */
     public $ResourceName;
 
     /**
-     * @var integer Project ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
+     * @var integer <p>Effective when the credential type is SSH key pair credential, used to indicate the project ID to which the SSH key pair belongs.</p>
      */
     public $ProjectID;
 
     /**
-     * @var array ID of the CVM instance associated with the SSH key. ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
+     * @var array <p>Effective when the credential type is SSH key pair credential, used to indicate the ID of the CVM instance associated with the SSH key pair.</p>
      */
     public $AssociatedInstanceIDs;
 
     /**
-     * @var integer UIN of the Tencent Cloud API key. This field is valid when the secret type is Tencent Cloud API key secret.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+     * @var integer <p>Effective when the credential type is cloud API key pair credential, used to indicate the UIN of the user to which the cloud API key pair belongs.</p>
      */
     public $TargetUin;
 
     /**
-     * @var integer Rotation frequency in days. It takes effect when the rotation feature is enabled. 
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Rotation frequency, in days, effective when rotation is enabled.</p>
      */
     public $RotationFrequency;
 
     /**
-     * @var string ID of Tencent Cloud resource corresponding with the Secret. 
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>ID of the cloud product instance corresponding to the cloud product credential.</p>
      */
     public $ResourceID;
 
     /**
-     * @var string The rotation start time.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>User-specified start time of rotation.</p>
      */
     public $RotationBeginTime;
 
     /**
-     * @param string $SecretName Credential name
-     * @param string $Description Credential description
-     * @param string $KmsKeyId KMS `KeyId` used to encrypt the credential
-     * @param integer $CreateUin Creator UIN
-     * @param string $Status Credential status: Enabled, Disabled, PendingDelete, Creating, Failed.
-     * @param integer $DeleteTime Credential deletion date, which takes effect for credentials in `PendingDelete` status and is in UNIX timestamp format
-     * @param integer $CreateTime Credential creation time in UNIX timestamp format
-     * @param string $KmsKeyType Type of the KMS CMK used to encrypt the credential. `DEFAULT` represents the default key created by Secrets Manager, and `CUSTOMER` represents the user-specified key
-     * @param integer $RotationStatus 1: enable rotation; 0: disable rotation
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $NextRotationTime Start time of the next rotation in UNIX timestamp format
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $SecretType 0: custom secret;1: database credential;2: SSH key secret;3: cloud API key secret;4: Redis secret;Note: This field may return `null`, indicating no valid value can be obtained.
-     * @param string $ProductName Tencent Cloud service name, which takes effect only when `SecretType` is 1 (Tencent Cloud service credential)
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $ResourceName Secret name. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
-     * @param integer $ProjectID Project ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
-     * @param array $AssociatedInstanceIDs ID of the CVM instance associated with the SSH key. ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
-     * @param integer $TargetUin UIN of the Tencent Cloud API key. This field is valid when the secret type is Tencent Cloud API key secret.
-Note: this field may return `null`, indicating that no valid values can be obtained.
-     * @param integer $RotationFrequency Rotation frequency in days. It takes effect when the rotation feature is enabled. 
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $ResourceID ID of Tencent Cloud resource corresponding with the Secret. 
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $RotationBeginTime The rotation start time.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+     */
+    public $EncryptType;
+
+    /**
+     * @var boolean <p>Credential key encryption switching in progress</p>
+     */
+    public $EncryptSwitching;
+
+    /**
+     * @var string <p>Creator UIN string</p>
+     */
+    public $CreateUinString;
+
+    /**
+     * @var string <p>Owner UIN string</p><p>Used for compatibility with uint64 to prevent precision loss</p>
+     */
+    public $TargetUinString;
+
+    /**
+     * @param string $SecretName <p>Credential name</p>
+     * @param string $Description <p>Description of the credential</p>
+     * @param string $KmsKeyId <p>KMS KeyId used to encrypt the credential</p>
+     * @param integer $CreateUin <p>Creator UIN</p>
+     * @param string $Status <p>Credential status: Enabled, Disabled, PendingDelete, Creating, Failed</p>
+     * @param integer $DeleteTime <p>Deletion date of the credential, valid when the status is PendingDelete, in unix timestamp</p>
+     * @param integer $CreateTime <p>Creation time of the credential, in unix timestamp</p>
+     * @param string $KmsKeyType <p>KMS CMK type used to encrypt the credential. DEFAULT indicates the default key created by SecretsManager, and CUSTOMER indicates a user-specified key</p>
+     * @param integer $RotationStatus <p>1: -- Rotation enabled; 0: -- Rotation disabled</p>
+     * @param integer $NextRotationTime <p>Start time of the next rotation, in unix timestamp</p>
+     * @param integer $SecretType <p>0: -- User-defined credential; <br>1: -- Cloud product credential; <br>2: -- SSH key pair credential; <br>3: -- Cloud API key pair credential; <br>4: -- Redis credential;</p>
+     * @param string $ProductName <p>Cloud product name, effective only when SecretType is 1, that is, the credential type is cloud product credential</p>
+     * @param string $ResourceName <p>Effective when the credential type is SSH key pair credential, used to indicate the name of the SSH key pair credential.</p>
+     * @param integer $ProjectID <p>Effective when the credential type is SSH key pair credential, used to indicate the project ID to which the SSH key pair belongs.</p>
+     * @param array $AssociatedInstanceIDs <p>Effective when the credential type is SSH key pair credential, used to indicate the ID of the CVM instance associated with the SSH key pair.</p>
+     * @param integer $TargetUin <p>Effective when the credential type is cloud API key pair credential, used to indicate the UIN of the user to which the cloud API key pair belongs.</p>
+     * @param integer $RotationFrequency <p>Rotation frequency, in days, effective when rotation is enabled.</p>
+     * @param string $ResourceID <p>ID of the cloud product instance corresponding to the cloud product credential.</p>
+     * @param string $RotationBeginTime <p>User-specified start time of rotation.</p>
+     * @param integer $EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+     * @param boolean $EncryptSwitching <p>Credential key encryption switching in progress</p>
+     * @param string $CreateUinString <p>Creator UIN string</p>
+     * @param string $TargetUinString <p>Owner UIN string</p><p>Used for compatibility with uint64 to prevent precision loss</p>
      */
     function __construct()
     {
@@ -304,6 +296,22 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("RotationBeginTime",$param) and $param["RotationBeginTime"] !== null) {
             $this->RotationBeginTime = $param["RotationBeginTime"];
+        }
+
+        if (array_key_exists("EncryptType",$param) and $param["EncryptType"] !== null) {
+            $this->EncryptType = $param["EncryptType"];
+        }
+
+        if (array_key_exists("EncryptSwitching",$param) and $param["EncryptSwitching"] !== null) {
+            $this->EncryptSwitching = $param["EncryptSwitching"];
+        }
+
+        if (array_key_exists("CreateUinString",$param) and $param["CreateUinString"] !== null) {
+            $this->CreateUinString = $param["CreateUinString"];
+        }
+
+        if (array_key_exists("TargetUinString",$param) and $param["TargetUinString"] !== null) {
+            $this->TargetUinString = $param["TargetUinString"];
         }
     }
 }

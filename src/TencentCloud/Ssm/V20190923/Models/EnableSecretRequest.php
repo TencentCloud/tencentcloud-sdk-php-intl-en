@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * EnableSecret request structure.
  *
- * @method string getSecretName() Obtain Name of the Secret to be enabled.
- * @method void setSecretName(string $SecretName) Set Name of the Secret to be enabled.
+ * @method string getSecretName() Obtain Specifies the name of the secret to enable.
+ * @method void setSecretName(string $SecretName) Set Specifies the name of the secret to enable.
  */
 class EnableSecretRequest extends AbstractModel
 {
     /**
-     * @var string Name of the Secret to be enabled.
+     * @var string Specifies the name of the secret to enable.
      */
     public $SecretName;
 
     /**
-     * @param string $SecretName Name of the Secret to be enabled.
+     * @param string $SecretName Specifies the name of the secret to enable.
      */
     function __construct()
     {

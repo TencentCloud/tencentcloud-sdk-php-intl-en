@@ -18,16 +18,16 @@ namespace TencentCloud\Cfs\V20190719\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Versioning - array of classes
+ * Version Control - Type Array
  *
  * @method array getProtocols() Obtain <p>Protocol and sale details</p>
  * @method void setProtocols(array $Protocols) Set <p>Protocol and sale details</p>
- * @method string getType() Obtain <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
- * @method void setType(string $Type) Set <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
- * @method boolean getPrepayment() Obtain <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
- * @method void setPrepayment(boolean $Prepayment) Set <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
- * @method string getVersion() Obtain <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
- * @method void setVersion(string $Version) Set <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+ * @method string getType() Obtain <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
+ * @method void setType(string $Type) Set <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
+ * @method boolean getPrepayment() Obtain <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
+ * @method void setPrepayment(boolean $Prepayment) Set <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
+ * @method string getVersion() Obtain <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+ * @method void setVersion(string $Version) Set <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
  */
 class AvailableType extends AbstractModel
 {
@@ -37,25 +37,25 @@ class AvailableType extends AbstractModel
     public $Protocols;
 
     /**
-     * @var string <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
+     * @var string <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
      */
     public $Type;
 
     /**
-     * @var boolean <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
+     * @var boolean <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
      */
     public $Prepayment;
 
     /**
-     * @var string <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+     * @var string <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
      */
     public $Version;
 
     /**
      * @param array $Protocols <p>Protocol and sale details</p>
-     * @param string $Type <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
-     * @param boolean $Prepayment <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
-     * @param string $Version <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+     * @param string $Type <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
+     * @param boolean $Prepayment <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
+     * @param string $Version <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
      */
     function __construct()
     {

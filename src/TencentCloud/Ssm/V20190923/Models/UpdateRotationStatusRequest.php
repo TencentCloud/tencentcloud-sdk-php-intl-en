@@ -20,54 +20,54 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateRotationStatus request structure.
  *
- * @method string getSecretName() Obtain Tencent Cloud service credential name.
- * @method void setSecretName(string $SecretName) Set Tencent Cloud service credential name.
- * @method boolean getEnableRotation() Obtain Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
- * @method void setEnableRotation(boolean $EnableRotation) Set Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
- * @method integer getFrequency() Obtain Rotation frequency in days. Value range: 30–365.
- * @method void setFrequency(integer $Frequency) Set Rotation frequency in days. Value range: 30–365.
- * @method string getRotationBeginTime() Obtain User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
- * @method void setRotationBeginTime(string $RotationBeginTime) Set User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
+ * @method string getSecretName() Obtain Name of the cloud product credential.
+ * @method void setSecretName(string $SecretName) Set Name of the cloud product credential.
+ * @method boolean getEnableRotation() Obtain Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
+ * @method void setEnableRotation(boolean $EnableRotation) Set Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
+ * @method integer getFrequency() Obtain Rotation period in days. Valid range: 30 to 365.
+ * @method void setFrequency(integer $Frequency) Set Rotation period in days. Valid range: 30 to 365.
+ * @method string getRotationBeginTime() Obtain User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
+ * @method void setRotationBeginTime(string $RotationBeginTime) Set User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
  */
 class UpdateRotationStatusRequest extends AbstractModel
 {
     /**
-     * @var string Tencent Cloud service credential name.
+     * @var string Name of the cloud product credential.
      */
     public $SecretName;
 
     /**
-     * @var boolean Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
+     * @var boolean Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
      */
     public $EnableRotation;
 
     /**
-     * @var integer Rotation frequency in days. Value range: 30–365.
+     * @var integer Rotation period in days. Valid range: 30 to 365.
      */
     public $Frequency;
 
     /**
-     * @var string User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
+     * @var string User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
      */
     public $RotationBeginTime;
 
     /**
-     * @param string $SecretName Tencent Cloud service credential name.
-     * @param boolean $EnableRotation Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
-     * @param integer $Frequency Rotation frequency in days. Value range: 30–365.
-     * @param string $RotationBeginTime User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
+     * @param string $SecretName Name of the cloud product credential.
+     * @param boolean $EnableRotation Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
+     * @param integer $Frequency Rotation period in days. Valid range: 30 to 365.
+     * @param string $RotationBeginTime User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
      */
     function __construct()
     {

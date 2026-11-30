@@ -20,118 +20,90 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ListSecrets request structure.
  *
- * @method integer getOffset() Obtain Starting position of the list, starting at 0. If not specified, 0 is used by default.
- * @method void setOffset(integer $Offset) Set Starting position of the list, starting at 0. If not specified, 0 is used by default.
- * @method integer getLimit() Obtain Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
- * @method void setLimit(integer $Limit) Set Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
- * @method integer getOrderType() Obtain Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
- * @method void setOrderType(integer $OrderType) Set Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
- * @method integer getState() Obtain Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
- * @method void setState(integer $State) Set Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
- * @method string getSearchSecretName() Obtain Filter according to Secret names. If left empty, this filter is not applied.
- * @method void setSearchSecretName(string $SearchSecretName) Set Filter according to Secret names. If left empty, this filter is not applied.
- * @method array getTagFilters() Obtain Tag filter.
- * @method void setTagFilters(array $TagFilters) Set Tag filter.
- * @method integer getSecretType() Obtain `0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
- * @method void setSecretType(integer $SecretType) Set `0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
- * @method string getProductName() Obtain This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
- * @method void setProductName(string $ProductName) Set This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
+ * @method integer getOffset() Obtain <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
+ * @method void setOffset(integer $Offset) Set <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
+ * @method integer getLimit() Obtain <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
+ * @method void setLimit(integer $Limit) Set <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
+ * @method integer getOrderType() Obtain <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
+ * @method void setOrderType(integer $OrderType) Set <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
+ * @method integer getState() Obtain <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
+ * @method void setState(integer $State) Set <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
+ * @method string getSearchSecretName() Obtain <p>Filters by credential name. An empty value indicates no filtering.</p>
+ * @method void setSearchSecretName(string $SearchSecretName) Set <p>Filters by credential name. An empty value indicates no filtering.</p>
+ * @method array getTagFilters() Obtain <p>Tag filter condition.</p>
+ * @method void setTagFilters(array $TagFilters) Set <p>Tag filter condition.</p>
+ * @method integer getSecretType() Obtain <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
+ * @method void setSecretType(integer $SecretType) Set <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
+ * @method string getProductName() Obtain <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
+ * @method void setProductName(string $ProductName) Set <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
+ * @method integer getEncryptType() Obtain <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+ * @method void setEncryptType(integer $EncryptType) Set <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+ * @method string getInstanceID() Obtain <p>Cloud product instance ID</p>
+ * @method void setInstanceID(string $InstanceID) Set <p>Cloud product instance ID</p>
  */
 class ListSecretsRequest extends AbstractModel
 {
     /**
-     * @var integer Starting position of the list, starting at 0. If not specified, 0 is used by default.
+     * @var integer <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
      */
     public $Offset;
 
     /**
-     * @var integer Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
+     * @var integer <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
      */
     public $Limit;
 
     /**
-     * @var integer Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
+     * @var integer <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
      */
     public $OrderType;
 
     /**
-     * @var integer Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
+     * @var integer <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
      */
     public $State;
 
     /**
-     * @var string Filter according to Secret names. If left empty, this filter is not applied.
+     * @var string <p>Filters by credential name. An empty value indicates no filtering.</p>
      */
     public $SearchSecretName;
 
     /**
-     * @var array Tag filter.
+     * @var array <p>Tag filter condition.</p>
      */
     public $TagFilters;
 
     /**
-     * @var integer `0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
+     * @var integer <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
      */
     public $SecretType;
 
     /**
-     * @var string This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
+     * @var string <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
      */
     public $ProductName;
 
     /**
-     * @param integer $Offset Starting position of the list, starting at 0. If not specified, 0 is used by default.
-     * @param integer $Limit Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
-     * @param integer $OrderType Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
-     * @param integer $State Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
-     * @param string $SearchSecretName Filter according to Secret names. If left empty, this filter is not applied.
-     * @param array $TagFilters Tag filter.
-     * @param integer $SecretType `0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
-     * @param string $ProductName This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
+     * @var integer <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+     */
+    public $EncryptType;
+
+    /**
+     * @var string <p>Cloud product instance ID</p>
+     */
+    public $InstanceID;
+
+    /**
+     * @param integer $Offset <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
+     * @param integer $Limit <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
+     * @param integer $OrderType <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
+     * @param integer $State <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
+     * @param string $SearchSecretName <p>Filters by credential name. An empty value indicates no filtering.</p>
+     * @param array $TagFilters <p>Tag filter condition.</p>
+     * @param integer $SecretType <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
+     * @param string $ProductName <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
+     * @param integer $EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+     * @param string $InstanceID <p>Cloud product instance ID</p>
      */
     function __construct()
     {
@@ -181,6 +153,14 @@ If the ProductName value is empty, it means querying all types of Tencent Cloud 
 
         if (array_key_exists("ProductName",$param) and $param["ProductName"] !== null) {
             $this->ProductName = $param["ProductName"];
+        }
+
+        if (array_key_exists("EncryptType",$param) and $param["EncryptType"] !== null) {
+            $this->EncryptType = $param["EncryptType"];
+        }
+
+        if (array_key_exists("InstanceID",$param) and $param["InstanceID"] !== null) {
+            $this->InstanceID = $param["InstanceID"];
         }
     }
 }

@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyLifecyclePolicy request structure.
  *
- * @method string getLifecyclePolicyName() Obtain Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
- * @method void setLifecyclePolicyName(string $LifecyclePolicyName) Set Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
+ * @method string getLifecyclePolicyName() Obtain Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
+ * @method void setLifecyclePolicyName(string $LifecyclePolicyName) Set Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
  * @method array getLifecycleRules() Obtain List of management rules associated with the lifecycle management policy.
  * @method void setLifecycleRules(array $LifecycleRules) Set List of management rules associated with the lifecycle management policy.
  * @method string getLifecyclePolicyID() Obtain Lifecycle management policy ID.
@@ -30,7 +30,7 @@ use TencentCloud\Common\AbstractModel;
 class ModifyLifecyclePolicyRequest extends AbstractModel
 {
     /**
-     * @var string Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
+     * @var string Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
      */
     public $LifecyclePolicyName;
 
@@ -45,7 +45,7 @@ class ModifyLifecyclePolicyRequest extends AbstractModel
     public $LifecyclePolicyID;
 
     /**
-     * @param string $LifecyclePolicyName Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
+     * @param string $LifecyclePolicyName Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
      * @param array $LifecycleRules List of management rules associated with the lifecycle management policy.
      * @param string $LifecyclePolicyID Lifecycle management policy ID.
      */

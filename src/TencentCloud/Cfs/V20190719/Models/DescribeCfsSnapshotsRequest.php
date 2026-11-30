@@ -20,94 +20,94 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCfsSnapshots request structure.
  *
- * @method string getFileSystemId() Obtain File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
- * @method void setFileSystemId(string $FileSystemId) Set File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
- * @method string getSnapshotId() Obtain Snapshot ID.
- * @method void setSnapshotId(string $SnapshotId) Set Snapshot ID.
- * @method integer getOffset() Obtain Paging start position, defaults to 0.
- * @method void setOffset(integer $Offset) Set Paging start position, defaults to 0.
- * @method integer getLimit() Obtain Page length. default value 20.
- * @method void setLimit(integer $Limit) Set Page length. default value 20.
- * @method array getFilters() Obtain Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
- * @method void setFilters(array $Filters) Set Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
- * @method string getOrderField() Obtain Sort by creation time to obtain value.
- * @method void setOrderField(string $OrderField) Set Sort by creation time to obtain value.
- * @method string getOrder() Obtain Sorting order; ascending or descending order.
- * @method void setOrder(string $Order) Set Sorting order; ascending or descending order.
+ * @method string getFileSystemId() Obtain File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+ * @method void setFileSystemId(string $FileSystemId) Set File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+ * @method string getSnapshotId() Obtain Snapshot ID
+ * @method void setSnapshotId(string $SnapshotId) Set Snapshot ID
+ * @method integer getOffset() Obtain Pagination offset. Default value: 0.
+ * @method void setOffset(integer $Offset) Set Pagination offset. Default value: 0.
+ * @method integer getLimit() Obtain Page size. Default value: 20.
+ * @method void setLimit(integer $Limit) Set Page size. Default value: 20.
+ * @method array getFilters() Obtain Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
+ * @method void setFilters(array $Filters) Set Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
+ * @method string getOrderField() Obtain Sort by creation time.
+ * @method void setOrderField(string $OrderField) Set Sort by creation time.
+ * @method string getOrder() Obtain Sort order: ascending or descending.
+ * @method void setOrder(string $Order) Set Sort order: ascending or descending.
  */
 class DescribeCfsSnapshotsRequest extends AbstractModel
 {
     /**
-     * @var string File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+     * @var string File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public $FileSystemId;
 
     /**
-     * @var string Snapshot ID.
+     * @var string Snapshot ID
      */
     public $SnapshotId;
 
     /**
-     * @var integer Paging start position, defaults to 0.
+     * @var integer Pagination offset. Default value: 0.
      */
     public $Offset;
 
     /**
-     * @var integer Page length. default value 20.
+     * @var integer Page size. Default value: 20.
      */
     public $Limit;
 
     /**
-     * @var array Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
+     * @var array Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
      */
     public $Filters;
 
     /**
-     * @var string Sort by creation time to obtain value.
+     * @var string Sort by creation time.
      */
     public $OrderField;
 
     /**
-     * @var string Sorting order; ascending or descending order.
+     * @var string Sort order: ascending or descending.
      */
     public $Order;
 
     /**
-     * @param string $FileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
-     * @param string $SnapshotId Snapshot ID.
-     * @param integer $Offset Paging start position, defaults to 0.
-     * @param integer $Limit Page length. default value 20.
-     * @param array $Filters Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
-     * @param string $OrderField Sort by creation time to obtain value.
-     * @param string $Order Sorting order; ascending or descending order.
+     * @param string $FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * @param string $SnapshotId Snapshot ID
+     * @param integer $Offset Pagination offset. Default value: 0.
+     * @param integer $Limit Page size. Default value: 20.
+     * @param array $Filters Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
+     * @param string $OrderField Sort by creation time.
+     * @param string $Order Sort order: ascending or descending.
      */
     function __construct()
     {

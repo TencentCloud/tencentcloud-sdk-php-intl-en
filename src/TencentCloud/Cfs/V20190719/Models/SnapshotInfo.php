@@ -20,138 +20,138 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Snapshot information
  *
- * @method string getCreationTime() Obtain <P>Snapshot creation time</p>.
- * @method void setCreationTime(string $CreationTime) Set <P>Snapshot creation time</p>.
- * @method string getSnapshotName() Obtain <P>Snapshot name</p>.
- * @method void setSnapshotName(string $SnapshotName) Set <P>Snapshot name</p>.
- * @method string getSnapshotId() Obtain <p>Snapshot ID.</p>.
- * @method void setSnapshotId(string $SnapshotId) Set <p>Snapshot ID.</p>.
- * @method string getStatus() Obtain <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
- * @method void setStatus(string $Status) Set <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
- * @method string getRegionName() Obtain <P>Region name</p>.
- * @method void setRegionName(string $RegionName) Set <P>Region name</p>.
- * @method string getFileSystemId() Obtain <p>File system ID</p>.
- * @method void setFileSystemId(string $FileSystemId) Set <p>File system ID</p>.
- * @method integer getSize() Obtain <p>Snapshot size</p><p>unit: MiB</p>.
- * @method void setSize(integer $Size) Set <p>Snapshot size</p><p>unit: MiB</p>.
- * @method integer getAliveDay() Obtain <P>Retention duration days</p>.
- * @method void setAliveDay(integer $AliveDay) Set <P>Retention duration days</p>.
- * @method integer getPercent() Obtain <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
- * @method void setPercent(integer $Percent) Set <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
- * @method integer getAppId() Obtain <p>Account ID.</p>.
- * @method void setAppId(integer $AppId) Set <p>Account ID.</p>.
- * @method string getDeleteTime() Obtain <P>Snapshot deletion time</p>.
- * @method void setDeleteTime(string $DeleteTime) Set <P>Snapshot deletion time</p>.
- * @method string getFsName() Obtain <P>File system name</p>.
- * @method void setFsName(string $FsName) Set <P>File system name</p>.
- * @method array getTags() Obtain <P>Snapshot tag.</p>.
- * @method void setTags(array $Tags) Set <P>Snapshot tag.</p>.
- * @method string getSnapshotType() Obtain <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSnapshotType(string $SnapshotType) Set <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getSnapshotTime() Obtain <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSnapshotTime(string $SnapshotTime) Set <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getCreationTime() Obtain <p>Snapshot creation time.</p>
+ * @method void setCreationTime(string $CreationTime) Set <p>Snapshot creation time.</p>
+ * @method string getSnapshotName() Obtain <p>Snapshot name.</p>
+ * @method void setSnapshotName(string $SnapshotName) Set <p>Snapshot name.</p>
+ * @method string getSnapshotId() Obtain <p>Snapshot ID.</p>
+ * @method void setSnapshotId(string $SnapshotId) Set <p>Snapshot ID.</p>
+ * @method string getStatus() Obtain <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
+ * @method void setStatus(string $Status) Set <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
+ * @method string getRegionName() Obtain <p>Region name.</p>
+ * @method void setRegionName(string $RegionName) Set <p>Region name.</p>
+ * @method string getFileSystemId() Obtain <p>File system ID</p>
+ * @method void setFileSystemId(string $FileSystemId) Set <p>File system ID</p>
+ * @method integer getSize() Obtain <p>Snapshot size</p><p>Unit: MiB</p>
+ * @method void setSize(integer $Size) Set <p>Snapshot size</p><p>Unit: MiB</p>
+ * @method integer getAliveDay() Obtain <p>Retention period in days</p>
+ * @method void setAliveDay(integer $AliveDay) Set <p>Retention period in days</p>
+ * @method integer getPercent() Obtain <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
+ * @method void setPercent(integer $Percent) Set <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
+ * @method integer getAppId() Obtain <p>Account ID</p>
+ * @method void setAppId(integer $AppId) Set <p>Account ID</p>
+ * @method string getDeleteTime() Obtain <p>Snapshot deletion time.</p>
+ * @method void setDeleteTime(string $DeleteTime) Set <p>Snapshot deletion time.</p>
+ * @method string getFsName() Obtain <p>File system name</p>
+ * @method void setFsName(string $FsName) Set <p>File system name</p>
+ * @method array getTags() Obtain <p>Snapshot tag</p>
+ * @method void setTags(array $Tags) Set <p>Snapshot tag</p>
+ * @method string getSnapshotType() Obtain <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
+ * @method void setSnapshotType(string $SnapshotType) Set <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
+ * @method string getSnapshotTime() Obtain <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
+ * @method void setSnapshotTime(string $SnapshotTime) Set <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
+ * @method string getFinishTime() Obtain <p>Snapshot completion time.</p>
+ * @method void setFinishTime(string $FinishTime) Set <p>Snapshot completion time.</p>
  */
 class SnapshotInfo extends AbstractModel
 {
     /**
-     * @var string <P>Snapshot creation time</p>.
+     * @var string <p>Snapshot creation time.</p>
      */
     public $CreationTime;
 
     /**
-     * @var string <P>Snapshot name</p>.
+     * @var string <p>Snapshot name.</p>
      */
     public $SnapshotName;
 
     /**
-     * @var string <p>Snapshot ID.</p>.
+     * @var string <p>Snapshot ID.</p>
      */
     public $SnapshotId;
 
     /**
-     * @var string <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
+     * @var string <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
      */
     public $Status;
 
     /**
-     * @var string <P>Region name</p>.
+     * @var string <p>Region name.</p>
      */
     public $RegionName;
 
     /**
-     * @var string <p>File system ID</p>.
+     * @var string <p>File system ID</p>
      */
     public $FileSystemId;
 
     /**
-     * @var integer <p>Snapshot size</p><p>unit: MiB</p>.
+     * @var integer <p>Snapshot size</p><p>Unit: MiB</p>
      */
     public $Size;
 
     /**
-     * @var integer <P>Retention duration days</p>.
+     * @var integer <p>Retention period in days</p>
      */
     public $AliveDay;
 
     /**
-     * @var integer <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
+     * @var integer <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
      */
     public $Percent;
 
     /**
-     * @var integer <p>Account ID.</p>.
+     * @var integer <p>Account ID</p>
      */
     public $AppId;
 
     /**
-     * @var string <P>Snapshot deletion time</p>.
+     * @var string <p>Snapshot deletion time.</p>
      */
     public $DeleteTime;
 
     /**
-     * @var string <P>File system name</p>.
+     * @var string <p>File system name</p>
      */
     public $FsName;
 
     /**
-     * @var array <P>Snapshot tag.</p>.
+     * @var array <p>Snapshot tag</p>
      */
     public $Tags;
 
     /**
-     * @var string <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
      */
     public $SnapshotType;
 
     /**
-     * @var string <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
      */
     public $SnapshotTime;
 
     /**
-     * @param string $CreationTime <P>Snapshot creation time</p>.
-     * @param string $SnapshotName <P>Snapshot name</p>.
-     * @param string $SnapshotId <p>Snapshot ID.</p>.
-     * @param string $Status <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
-     * @param string $RegionName <P>Region name</p>.
-     * @param string $FileSystemId <p>File system ID</p>.
-     * @param integer $Size <p>Snapshot size</p><p>unit: MiB</p>.
-     * @param integer $AliveDay <P>Retention duration days</p>.
-     * @param integer $Percent <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
-     * @param integer $AppId <p>Account ID.</p>.
-     * @param string $DeleteTime <P>Snapshot deletion time</p>.
-     * @param string $FsName <P>File system name</p>.
-     * @param array $Tags <P>Snapshot tag.</p>.
-     * @param string $SnapshotType <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $SnapshotTime <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Snapshot completion time.</p>
+     */
+    public $FinishTime;
+
+    /**
+     * @param string $CreationTime <p>Snapshot creation time.</p>
+     * @param string $SnapshotName <p>Snapshot name.</p>
+     * @param string $SnapshotId <p>Snapshot ID.</p>
+     * @param string $Status <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
+     * @param string $RegionName <p>Region name.</p>
+     * @param string $FileSystemId <p>File system ID</p>
+     * @param integer $Size <p>Snapshot size</p><p>Unit: MiB</p>
+     * @param integer $AliveDay <p>Retention period in days</p>
+     * @param integer $Percent <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
+     * @param integer $AppId <p>Account ID</p>
+     * @param string $DeleteTime <p>Snapshot deletion time.</p>
+     * @param string $FsName <p>File system name</p>
+     * @param array $Tags <p>Snapshot tag</p>
+     * @param string $SnapshotType <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
+     * @param string $SnapshotTime <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
+     * @param string $FinishTime <p>Snapshot completion time.</p>
      */
     function __construct()
     {
@@ -229,6 +229,10 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("SnapshotTime",$param) and $param["SnapshotTime"] !== null) {
             $this->SnapshotTime = $param["SnapshotTime"];
+        }
+
+        if (array_key_exists("FinishTime",$param) and $param["FinishTime"] !== null) {
+            $this->FinishTime = $param["FinishTime"];
         }
     }
 }

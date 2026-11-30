@@ -21,50 +21,50 @@ use TencentCloud\Common\AbstractModel;
  * Snapshot operation log
  *
  * @method string getAction() Obtain Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
  * @method void setAction(string $Action) Set Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
- * @method string getActionTime() Obtain Operation time
- * @method void setActionTime(string $ActionTime) Set Operation time
- * @method string getActionName() Obtain Operation name.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
+ * @method string getActionTime() Obtain Operation time.
+ * @method void setActionTime(string $ActionTime) Set Operation time.
+ * @method string getActionName() Obtain Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
 UpdateCfsSnapshotAttribute
- * @method void setActionName(string $ActionName) Set Operation name.
+ * @method void setActionName(string $ActionName) Set Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
 UpdateCfsSnapshotAttribute
  * @method string getOperator() Obtain Operator uin.
  * @method void setOperator(string $Operator) Set Operator uin.
- * @method integer getResult() Obtain 1- task in progress; 2- task success; 3- task failure.
- * @method void setResult(integer $Result) Set 1- task in progress; 2- task success; 3- task failure.
+ * @method integer getResult() Obtain 1-In progress; 2-Succeeded; 3-Failed.
+ * @method void setResult(integer $Result) Set 1-In progress; 2-Succeeded; 3-Failed.
  */
 class SnapshotOperateLog extends AbstractModel
 {
     /**
      * @var string Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
      */
     public $Action;
 
     /**
-     * @var string Operation time
+     * @var string Operation time.
      */
     public $ActionTime;
 
     /**
-     * @var string Operation name.
+     * @var string Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
@@ -78,24 +78,24 @@ UpdateCfsSnapshotAttribute
     public $Operator;
 
     /**
-     * @var integer 1- task in progress; 2- task success; 3- task failure.
+     * @var integer 1-In progress; 2-Succeeded; 3-Failed.
      */
     public $Result;
 
     /**
      * @param string $Action Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
-     * @param string $ActionTime Operation time
-     * @param string $ActionName Operation name.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
+     * @param string $ActionTime Operation time.
+     * @param string $ActionName Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
 UpdateCfsSnapshotAttribute
      * @param string $Operator Operator uin.
-     * @param integer $Result 1- task in progress; 2- task success; 3- task failure.
+     * @param integer $Result 1-In progress; 2-Succeeded; 3-Failed.
      */
     function __construct()
     {

@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSecret request structure.
  *
- * @method string getSecretName() Obtain Name of a Secret whose detailed information is to be obtained.
- * @method void setSecretName(string $SecretName) Set Name of a Secret whose detailed information is to be obtained.
+ * @method string getSecretName() Obtain <p>Specifies the name of the credential whose details are to be obtained.</p>
+ * @method void setSecretName(string $SecretName) Set <p>Specifies the name of the credential whose details are to be obtained.</p>
  */
 class DescribeSecretRequest extends AbstractModel
 {
     /**
-     * @var string Name of a Secret whose detailed information is to be obtained.
+     * @var string <p>Specifies the name of the credential whose details are to be obtained.</p>
      */
     public $SecretName;
 
     /**
-     * @param string $SecretName Name of a Secret whose detailed information is to be obtained.
+     * @param string $SecretName <p>Specifies the name of the credential whose details are to be obtained.</p>
      */
     function __construct()
     {

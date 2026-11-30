@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RestoreSecret request structure.
  *
- * @method string getSecretName() Obtain Name of the Secret to be restored.
- * @method void setSecretName(string $SecretName) Set Name of the Secret to be restored.
+ * @method string getSecretName() Obtain Specifies the name of the credential to restore.
+ * @method void setSecretName(string $SecretName) Set Specifies the name of the credential to restore.
  */
 class RestoreSecretRequest extends AbstractModel
 {
     /**
-     * @var string Name of the Secret to be restored.
+     * @var string Specifies the name of the credential to restore.
      */
     public $SecretName;
 
     /**
-     * @param string $SecretName Name of the Secret to be restored.
+     * @param string $SecretName Specifies the name of the credential to restore.
      */
     function __construct()
     {

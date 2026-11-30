@@ -18,64 +18,60 @@ namespace TencentCloud\Cfs\V20190719\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information on the file system client
+ * File System Client Information
  *
- * @method string getCfsVip() Obtain IP address of the file system
- * @method void setCfsVip(string $CfsVip) Set IP address of the file system
- * @method string getClientIp() Obtain Client IP
- * @method void setClientIp(string $ClientIp) Set Client IP
- * @method string getVpcId() Obtain File system VPCID
- * @method void setVpcId(string $VpcId) Set File system VPCID
- * @method string getZone() Obtain Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
- * @method void setZone(string $Zone) Set Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
- * @method string getZoneName() Obtain AZ name
- * @method void setZoneName(string $ZoneName) Set AZ name
- * @method string getMountDirectory() Obtain Path in which the file system is mounted to the client
- * @method void setMountDirectory(string $MountDirectory) Set Path in which the file system is mounted to the client
+ * @method string getCfsVip() Obtain File System IP Address
+ * @method void setCfsVip(string $CfsVip) Set File System IP Address
+ * @method string getClientIp() Obtain Client IP Address
+ * @method void setClientIp(string $ClientIp) Set Client IP Address
+ * @method string getVpcId() Obtain VPCID That File System Belongs to
+ * @method void setVpcId(string $VpcId) Set VPCID That File System Belongs to
+ * @method string getZone() Obtain AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
+ * @method void setZone(string $Zone) Set AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
+ * @method string getZoneName() Obtain AZ Chinese name.
+ * @method void setZoneName(string $ZoneName) Set AZ Chinese name.
+ * @method string getMountDirectory() Obtain Path Information About File System Mounted to the Client
+ * @method void setMountDirectory(string $MountDirectory) Set Path Information About File System Mounted to the Client
  */
 class FileSystemClient extends AbstractModel
 {
     /**
-     * @var string IP address of the file system
+     * @var string File System IP Address
      */
     public $CfsVip;
 
     /**
-     * @var string Client IP
+     * @var string Client IP Address
      */
     public $ClientIp;
 
     /**
-     * @var string File system VPCID
+     * @var string VPCID That File System Belongs to
      */
     public $VpcId;
 
     /**
-     * @var string Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
+     * @var string AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
      */
     public $Zone;
 
     /**
-     * @var string AZ name
+     * @var string AZ Chinese name.
      */
     public $ZoneName;
 
     /**
-     * @var string Path in which the file system is mounted to the client
+     * @var string Path Information About File System Mounted to the Client
      */
     public $MountDirectory;
 
     /**
-     * @param string $CfsVip IP address of the file system
-     * @param string $ClientIp Client IP
-     * @param string $VpcId File system VPCID
-     * @param string $Zone Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
-     * @param string $ZoneName AZ name
-     * @param string $MountDirectory Path in which the file system is mounted to the client
+     * @param string $CfsVip File System IP Address
+     * @param string $ClientIp Client IP Address
+     * @param string $VpcId VPCID That File System Belongs to
+     * @param string $Zone AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
+     * @param string $ZoneName AZ Chinese name.
+     * @param string $MountDirectory Path Information About File System Mounted to the Client
      */
     function __construct()
     {

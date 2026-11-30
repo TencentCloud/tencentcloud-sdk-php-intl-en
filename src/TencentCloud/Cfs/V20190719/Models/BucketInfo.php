@@ -18,14 +18,12 @@ namespace TencentCloud\Cfs\V20190719\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Bucket information
+ * COS bucket
  *
  * @method string getName() Obtain Bucket name
  * @method void setName(string $Name) Set Bucket name
  * @method string getRegion() Obtain Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setRegion(string $Region) Set Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
  */
 class BucketInfo extends AbstractModel
 {
@@ -36,14 +34,12 @@ class BucketInfo extends AbstractModel
 
     /**
      * @var string Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $Region;
 
     /**
      * @param string $Name Bucket name
      * @param string $Region Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     function __construct()
     {

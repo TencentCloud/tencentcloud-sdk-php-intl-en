@@ -20,30 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateCfsFileSystemPGroup request structure.
  *
- * @method string getPGroupId() Obtain Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
- * @method void setPGroupId(string $PGroupId) Set Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
- * @method string getFileSystemId() Obtain File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514)
- * @method void setFileSystemId(string $FileSystemId) Set File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514)
+ * @method string getPGroupId() Obtain Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+ * @method void setPGroupId(string $PGroupId) Set Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+ * @method string getFileSystemId() Obtain File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
+ * @method void setFileSystemId(string $FileSystemId) Set File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
  */
 class UpdateCfsFileSystemPGroupRequest extends AbstractModel
 {
     /**
-     * @var string Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+     * @var string Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
      */
     public $PGroupId;
 
     /**
-     * @var string File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514)
+     * @var string File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
      */
     public $FileSystemId;
 
     /**
-     * @param string $PGroupId Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
-     * @param string $FileSystemId File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514)
+     * @param string $PGroupId Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+     * @param string $FileSystemId File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
      */
     function __construct()
     {

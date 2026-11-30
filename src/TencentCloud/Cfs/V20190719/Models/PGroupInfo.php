@@ -18,18 +18,18 @@ namespace TencentCloud\Cfs\V20190719\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Array of permission groups
+ * Permission Group Array
  *
  * @method string getPGroupId() Obtain Permission group ID
  * @method void setPGroupId(string $PGroupId) Set Permission group ID
  * @method string getName() Obtain Permission group name
  * @method void setName(string $Name) Set Permission group name
- * @method string getDescInfo() Obtain Description
- * @method void setDescInfo(string $DescInfo) Set Description
- * @method string getCDate() Obtain Creation time
- * @method void setCDate(string $CDate) Set Creation time
- * @method integer getBindCfsNum() Obtain The number of bound file system
- * @method void setBindCfsNum(integer $BindCfsNum) Set The number of bound file system
+ * @method string getDescInfo() Obtain Description information
+ * @method void setDescInfo(string $DescInfo) Set Description information
+ * @method string getCDate() Obtain Creation time.
+ * @method void setCDate(string $CDate) Set Creation time.
+ * @method integer getBindCfsNum() Obtain Number of Associated File Systems
+ * @method void setBindCfsNum(integer $BindCfsNum) Set Number of Associated File Systems
  */
 class PGroupInfo extends AbstractModel
 {
@@ -44,26 +44,26 @@ class PGroupInfo extends AbstractModel
     public $Name;
 
     /**
-     * @var string Description
+     * @var string Description information
      */
     public $DescInfo;
 
     /**
-     * @var string Creation time
+     * @var string Creation time.
      */
     public $CDate;
 
     /**
-     * @var integer The number of bound file system
+     * @var integer Number of Associated File Systems
      */
     public $BindCfsNum;
 
     /**
      * @param string $PGroupId Permission group ID
      * @param string $Name Permission group name
-     * @param string $DescInfo Description
-     * @param string $CDate Creation time
-     * @param integer $BindCfsNum The number of bound file system
+     * @param string $DescInfo Description information
+     * @param string $CDate Creation time.
+     * @param integer $BindCfsNum Number of Associated File Systems
      */
     function __construct()
     {

@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * StopMigrationTask request structure.
  *
- * @method string getTaskId() Obtain Migration task Id.
- * @method void setTaskId(string $TaskId) Set Migration task Id.
+ * @method string getTaskId() Obtain Migration Task Id
+ * @method void setTaskId(string $TaskId) Set Migration Task Id
  */
 class StopMigrationTaskRequest extends AbstractModel
 {
     /**
-     * @var string Migration task Id.
+     * @var string Migration Task Id
      */
     public $TaskId;
 
     /**
-     * @param string $TaskId Migration task Id.
+     * @param string $TaskId Migration Task Id
      */
     function __construct()
     {

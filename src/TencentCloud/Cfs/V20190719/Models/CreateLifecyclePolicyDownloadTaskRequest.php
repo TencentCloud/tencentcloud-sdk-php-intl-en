@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getTaskId() Obtain Task ID
  * @method void setTaskId(string $TaskId) Set Task ID
- * @method string getType() Obtain Download file type, including FileSuccessList, FileTotalList, FileFailedList.
- * @method void setType(string $Type) Set Download file type, including FileSuccessList, FileTotalList, FileFailedList.
+ * @method string getType() Obtain Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
+ * @method void setType(string $Type) Set Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
  */
 class CreateLifecyclePolicyDownloadTaskRequest extends AbstractModel
 {
@@ -33,13 +33,13 @@ class CreateLifecyclePolicyDownloadTaskRequest extends AbstractModel
     public $TaskId;
 
     /**
-     * @var string Download file type, including FileSuccessList, FileTotalList, FileFailedList.
+     * @var string Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
      */
     public $Type;
 
     /**
      * @param string $TaskId Task ID
-     * @param string $Type Download file type, including FileSuccessList, FileTotalList, FileFailedList.
+     * @param string $Type Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
      */
     function __construct()
     {

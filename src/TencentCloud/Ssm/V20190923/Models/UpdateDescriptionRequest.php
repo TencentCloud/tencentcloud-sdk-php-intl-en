@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateDescription request structure.
  *
- * @method string getSecretName() Obtain Name of a Secret whose description is to be updated.
- * @method void setSecretName(string $SecretName) Set Name of a Secret whose description is to be updated.
- * @method string getDescription() Obtain New description information, which can be up to 2048 bytes.
- * @method void setDescription(string $Description) Set New description information, which can be up to 2048 bytes.
+ * @method string getSecretName() Obtain Specifies the name of the credential whose description is to be updated.
+ * @method void setSecretName(string $SecretName) Set Specifies the name of the credential whose description is to be updated.
+ * @method string getDescription() Obtain New description, with a maximum length of 2048 bytes.
+ * @method void setDescription(string $Description) Set New description, with a maximum length of 2048 bytes.
  */
 class UpdateDescriptionRequest extends AbstractModel
 {
     /**
-     * @var string Name of a Secret whose description is to be updated.
+     * @var string Specifies the name of the credential whose description is to be updated.
      */
     public $SecretName;
 
     /**
-     * @var string New description information, which can be up to 2048 bytes.
+     * @var string New description, with a maximum length of 2048 bytes.
      */
     public $Description;
 
     /**
-     * @param string $SecretName Name of a Secret whose description is to be updated.
-     * @param string $Description New description information, which can be up to 2048 bytes.
+     * @param string $SecretName Specifies the name of the credential whose description is to be updated.
+     * @param string $Description New description, with a maximum length of 2048 bytes.
      */
     function __construct()
     {

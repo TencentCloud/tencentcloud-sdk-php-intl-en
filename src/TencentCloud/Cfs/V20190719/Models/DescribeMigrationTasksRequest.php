@@ -20,17 +20,17 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeMigrationTasks request structure.
  *
- * @method integer getOffset() Obtain The pagination offset. Default value: 0.
- * @method void setOffset(integer $Offset) Set The pagination offset. Default value: 0.
+ * @method integer getOffset() Obtain Page offset. Default value: 0
+ * @method void setOffset(integer $Offset) Set Page offset. Default value: 0
  * @method integer getLimit() Obtain Maximum number of entries per page. Default value: 20. Maximum value: 100.
  * @method void setLimit(integer $Limit) Set Maximum number of entries per page. Default value: 20. Maximum value: 100.
- * @method array getFilters() Obtain <br><li> taskId Filters by [migration task id]. type: String required: no<br></li><br><li> taskName does fuzzy search filtering by [migration task name]. type: String required: no the maximum number of Filters per request is 10, and the maximum number of Filter.Values is 100.</li>.
- * @method void setFilters(array $Filters) Set <br><li> taskId Filters by [migration task id]. type: String required: no<br></li><br><li> taskName does fuzzy search filtering by [migration task name]. type: String required: no the maximum number of Filters per request is 10, and the maximum number of Filter.Values is 100.</li>.
+ * @method array getFilters() Obtain <br><li> taskId: Filters by migration task id. Type: String. Optional: No<br></li><br><li> taskName: Filters by migration task name with fuzzy search. Type: String. Optional: No. The maximum number of Filters per request is 10, and the maximum number of Filter.Values is 100.</li>
+ * @method void setFilters(array $Filters) Set <br><li> taskId: Filters by migration task id. Type: String. Optional: No<br></li><br><li> taskName: Filters by migration task name with fuzzy search. Type: String. Optional: No. The maximum number of Filters per request is 10, and the maximum number of Filter.Values is 100.</li>
  */
 class DescribeMigrationTasksRequest extends AbstractModel
 {
     /**
-     * @var integer The pagination offset. Default value: 0.
+     * @var integer Page offset. Default value: 0
      */
     public $Offset;
 
@@ -40,14 +40,14 @@ class DescribeMigrationTasksRequest extends AbstractModel
     public $Limit;
 
     /**
-     * @var array <br><li> taskId Filters by [migration task id]. type: String required: no<br></li><br><li> taskName does fuzzy search filtering by [migration task name]. type: String required: no the maximum number of Filters per request is 10, and the maximum number of Filter.Values is 100.</li>.
+     * @var array <br><li> taskId: Filters by migration task id. Type: String. Optional: No<br></li><br><li> taskName: Filters by migration task name with fuzzy search. Type: String. Optional: No. The maximum number of Filters per request is 10, and the maximum number of Filter.Values is 100.</li>
      */
     public $Filters;
 
     /**
-     * @param integer $Offset The pagination offset. Default value: 0.
+     * @param integer $Offset Page offset. Default value: 0
      * @param integer $Limit Maximum number of entries per page. Default value: 20. Maximum value: 100.
-     * @param array $Filters <br><li> taskId Filters by [migration task id]. type: String required: no<br></li><br><li> taskName does fuzzy search filtering by [migration task name]. type: String required: no the maximum number of Filters per request is 10, and the maximum number of Filter.Values is 100.</li>.
+     * @param array $Filters <br><li> taskId: Filters by migration task id. Type: String. Optional: No<br></li><br><li> taskName: Filters by migration task name with fuzzy search. Type: String. Optional: No. The maximum number of Filters per request is 10, and the maximum number of Filter.Values is 100.</li>
      */
     function __construct()
     {

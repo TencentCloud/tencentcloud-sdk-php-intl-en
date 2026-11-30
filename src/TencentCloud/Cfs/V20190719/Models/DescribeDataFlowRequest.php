@@ -20,31 +20,31 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDataFlow request structure.
  *
- * @method string getFileSystemId() Obtain File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
- * @method void setFileSystemId(string $FileSystemId) Set File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
- * @method string getDataFlowId() Obtain Data flow ID, returned by creating a data flow.
- * @method void setDataFlowId(string $DataFlowId) Set Data flow ID, returned by creating a data flow.
- * @method integer getLimit() Obtain Number of query return values. it is 20 by default, and the maximum value is 100.
- * @method void setLimit(integer $Limit) Set Number of query return values. it is 20 by default, and the maximum value is 100.
+ * @method string getFileSystemId() Obtain File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+ * @method void setFileSystemId(string $FileSystemId) Set File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+ * @method string getDataFlowId() Obtain Data flow ID, which is returned by the data flow creation.
+ * @method void setDataFlowId(string $DataFlowId) Set Data flow ID, which is returned by the data flow creation.
+ * @method integer getLimit() Obtain Number of returned entries per query. Default value: 20. Maximum value: 100.
+ * @method void setLimit(integer $Limit) Set Number of returned entries per query. Default value: 20. Maximum value: 100.
  * @method integer getOffset() Obtain Offset. Default value: 0.
  * @method void setOffset(integer $Offset) Set Offset. Default value: 0.
- * @method string getCfsVersion() Obtain File system version; version number: v1.5, v3.0, v3.1, v4.0.
- * @method void setCfsVersion(string $CfsVersion) Set File system version; version number: v1.5, v3.0, v3.1, v4.0.
+ * @method string getCfsVersion() Obtain File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
+ * @method void setCfsVersion(string $CfsVersion) Set File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
  */
 class DescribeDataFlowRequest extends AbstractModel
 {
     /**
-     * @var string File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+     * @var string File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public $FileSystemId;
 
     /**
-     * @var string Data flow ID, returned by creating a data flow.
+     * @var string Data flow ID, which is returned by the data flow creation.
      */
     public $DataFlowId;
 
     /**
-     * @var integer Number of query return values. it is 20 by default, and the maximum value is 100.
+     * @var integer Number of returned entries per query. Default value: 20. Maximum value: 100.
      */
     public $Limit;
 
@@ -54,16 +54,16 @@ class DescribeDataFlowRequest extends AbstractModel
     public $Offset;
 
     /**
-     * @var string File system version; version number: v1.5, v3.0, v3.1, v4.0.
+     * @var string File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
      */
     public $CfsVersion;
 
     /**
-     * @param string $FileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
-     * @param string $DataFlowId Data flow ID, returned by creating a data flow.
-     * @param integer $Limit Number of query return values. it is 20 by default, and the maximum value is 100.
+     * @param string $FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * @param string $DataFlowId Data flow ID, which is returned by the data flow creation.
+     * @param integer $Limit Number of returned entries per query. Default value: 20. Maximum value: 100.
      * @param integer $Offset Offset. Default value: 0.
-     * @param string $CfsVersion File system version; version number: v1.5, v3.0, v3.1, v4.0.
+     * @param string $CfsVersion File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
      */
     function __construct()
     {

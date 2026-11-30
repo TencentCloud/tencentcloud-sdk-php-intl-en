@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSnapshotOperationLogs request structure.
  *
- * @method string getSnapshotId() Obtain Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
- * @method void setSnapshotId(string $SnapshotId) Set Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
- * @method string getStartTime() Obtain Start time, format "YYYY-MM-DD hh:MM:ss".
- * @method void setStartTime(string $StartTime) Set Start time, format "YYYY-MM-DD hh:MM:ss".
- * @method string getEndTime() Obtain End time, format "YYYY-MM-DD hh:MM:ss".
- * @method void setEndTime(string $EndTime) Set End time, format "YYYY-MM-DD hh:MM:ss".
+ * @method string getSnapshotId() Obtain Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
+ * @method void setSnapshotId(string $SnapshotId) Set Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
+ * @method string getStartTime() Obtain Start time in the format of "YYYY-MM-DD hh:mm:ss".
+ * @method void setStartTime(string $StartTime) Set Start time in the format of "YYYY-MM-DD hh:mm:ss".
+ * @method string getEndTime() Obtain End time in the format of "YYYY-MM-DD hh:mm:ss".
+ * @method void setEndTime(string $EndTime) Set End time in the format of "YYYY-MM-DD hh:mm:ss".
  */
 class DescribeSnapshotOperationLogsRequest extends AbstractModel
 {
     /**
-     * @var string Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
+     * @var string Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
      */
     public $SnapshotId;
 
     /**
-     * @var string Start time, format "YYYY-MM-DD hh:MM:ss".
+     * @var string Start time in the format of "YYYY-MM-DD hh:mm:ss".
      */
     public $StartTime;
 
     /**
-     * @var string End time, format "YYYY-MM-DD hh:MM:ss".
+     * @var string End time in the format of "YYYY-MM-DD hh:mm:ss".
      */
     public $EndTime;
 
     /**
-     * @param string $SnapshotId Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
-     * @param string $StartTime Start time, format "YYYY-MM-DD hh:MM:ss".
-     * @param string $EndTime End time, format "YYYY-MM-DD hh:MM:ss".
+     * @param string $SnapshotId Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
+     * @param string $StartTime Start time in the format of "YYYY-MM-DD hh:mm:ss".
+     * @param string $EndTime End time in the format of "YYYY-MM-DD hh:mm:ss".
      */
     function __construct()
     {

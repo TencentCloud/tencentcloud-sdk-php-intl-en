@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyFileSystemAutoScaleUpRule request structure.
  *
- * @method string getFileSystemId() Obtain File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
- * @method void setFileSystemId(string $FileSystemId) Set File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
- * @method integer getScaleUpThreshold() Obtain Threshold for triggering scaling. Value range: 10-90
- * @method void setScaleUpThreshold(integer $ScaleUpThreshold) Set Threshold for triggering scaling. Value range: 10-90
- * @method integer getTargetThreshold() Obtain Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
- * @method void setTargetThreshold(integer $TargetThreshold) Set Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
- * @method integer getStatus() Obtain Rule status 0: turn off, 1: turn on; keep the original status if not specified.
- * @method void setStatus(integer $Status) Set Rule status 0: turn off, 1: turn on; keep the original status if not specified.
+ * @method string getFileSystemId() Obtain File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+ * @method void setFileSystemId(string $FileSystemId) Set File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+ * @method integer getScaleUpThreshold() Obtain Scale-up threshold. The valid range is 10–90.
+ * @method void setScaleUpThreshold(integer $ScaleUpThreshold) Set Scale-up threshold. The valid range is 10–90.
+ * @method integer getTargetThreshold() Obtain Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
+ * @method void setTargetThreshold(integer $TargetThreshold) Set Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
+ * @method integer getStatus() Obtain Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
+ * @method void setStatus(integer $Status) Set Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
  */
 class ModifyFileSystemAutoScaleUpRuleRequest extends AbstractModel
 {
     /**
-     * @var string File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * @var string File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public $FileSystemId;
 
     /**
-     * @var integer Threshold for triggering scaling. Value range: 10-90
+     * @var integer Scale-up threshold. The valid range is 10–90.
      */
     public $ScaleUpThreshold;
 
     /**
-     * @var integer Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
+     * @var integer Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
      */
     public $TargetThreshold;
 
     /**
-     * @var integer Rule status 0: turn off, 1: turn on; keep the original status if not specified.
+     * @var integer Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
      */
     public $Status;
 
     /**
-     * @param string $FileSystemId File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
-     * @param integer $ScaleUpThreshold Threshold for triggering scaling. Value range: 10-90
-     * @param integer $TargetThreshold Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
-     * @param integer $Status Rule status 0: turn off, 1: turn on; keep the original status if not specified.
+     * @param string $FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * @param integer $ScaleUpThreshold Scale-up threshold. The valid range is 10–90.
+     * @param integer $TargetThreshold Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
+     * @param integer $Status Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
      */
     function __construct()
     {

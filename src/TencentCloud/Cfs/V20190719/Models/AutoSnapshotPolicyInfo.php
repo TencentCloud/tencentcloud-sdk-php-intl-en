@@ -22,42 +22,38 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getAutoSnapshotPolicyId() Obtain Snapshot policy ID
  * @method void setAutoSnapshotPolicyId(string $AutoSnapshotPolicyId) Set Snapshot policy ID
- * @method string getPolicyName() Obtain Snapshot policy name.
- * @method void setPolicyName(string $PolicyName) Set Snapshot policy name.
+ * @method string getPolicyName() Obtain Snapshot policy name
+ * @method void setPolicyName(string $PolicyName) Set Snapshot policy name
  * @method string getCreationTime() Obtain Snapshot policy creation time
  * @method void setCreationTime(string $CreationTime) Set Snapshot policy creation time
- * @method integer getFileSystemNums() Obtain Number of bound file systems
- * @method void setFileSystemNums(integer $FileSystemNums) Set Number of bound file systems
- * @method string getDayOfWeek() Obtain The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
- * @method void setDayOfWeek(string $DayOfWeek) Set The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
- * @method string getHour() Obtain The hour of a day at which to regularly back up the snapshot
- * @method void setHour(string $Hour) Set The hour of a day at which to regularly back up the snapshot
- * @method integer getIsActivated() Obtain Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
- * @method void setIsActivated(integer $IsActivated) Set Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
- * @method string getNextActiveTime() Obtain Next time to trigger snapshot
- * @method void setNextActiveTime(string $NextActiveTime) Set Next time to trigger snapshot
- * @method string getStatus() Obtain Snapshot policy status. available represents normal status. only status here.
- * @method void setStatus(string $Status) Set Snapshot policy status. available represents normal status. only status here.
+ * @method integer getFileSystemNums() Obtain Number of Associated File Systems
+ * @method void setFileSystemNums(integer $FileSystemNums) Set Number of Associated File Systems
+ * @method string getDayOfWeek() Obtain Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
+ * @method void setDayOfWeek(string $DayOfWeek) Set Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
+ * @method string getHour() Obtain Hour for scheduled snapshot backups
+ * @method void setHour(string $Hour) Set Hour for scheduled snapshot backups
+ * @method integer getIsActivated() Obtain Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
+ * @method void setIsActivated(integer $IsActivated) Set Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
+ * @method string getNextActiveTime() Obtain Next snapshot trigger time
+ * @method void setNextActiveTime(string $NextActiveTime) Set Next snapshot trigger time
+ * @method string getStatus() Obtain Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
+ * @method void setStatus(string $Status) Set Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
  * @method integer getAppId() Obtain Account ID.
  * @method void setAppId(integer $AppId) Set Account ID.
- * @method integer getAliveDays() Obtain Retention period
- * @method void setAliveDays(integer $AliveDays) Set Retention period
- * @method string getRegionName() Obtain Region
- * @method void setRegionName(string $RegionName) Set Region
- * @method array getFileSystems() Obtain File system information
- * @method void setFileSystems(array $FileSystems) Set File system information
- * @method string getDayOfMonth() Obtain The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDayOfMonth(string $DayOfMonth) Set The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getIntervalDays() Obtain The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setIntervalDays(integer $IntervalDays) Set The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getCrossRegionsAliveDays() Obtain Snapshot retention time for cross-region replication, in days.
- * @method void setCrossRegionsAliveDays(integer $CrossRegionsAliveDays) Set Snapshot retention time for cross-region replication, in days.
- * @method array getTags() Obtain Snapshot policy tag.
- * @method void setTags(array $Tags) Set Snapshot policy tag.
+ * @method integer getAliveDays() Obtain Retention period.
+ * @method void setAliveDays(integer $AliveDays) Set Retention period.
+ * @method string getRegionName() Obtain Region.
+ * @method void setRegionName(string $RegionName) Set Region.
+ * @method array getFileSystems() Obtain File System Information
+ * @method void setFileSystems(array $FileSystems) Set File System Information
+ * @method string getDayOfMonth() Obtain Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
+ * @method void setDayOfMonth(string $DayOfMonth) Set Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
+ * @method integer getIntervalDays() Obtain Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
+ * @method void setIntervalDays(integer $IntervalDays) Set Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
+ * @method integer getCrossRegionsAliveDays() Obtain Retention period of cross-region snapshot replication, in days.
+ * @method void setCrossRegionsAliveDays(integer $CrossRegionsAliveDays) Set Retention period of cross-region snapshot replication, in days.
+ * @method array getTags() Obtain Snapshot policy tag
+ * @method void setTags(array $Tags) Set Snapshot policy tag
  */
 class AutoSnapshotPolicyInfo extends AbstractModel
 {
@@ -67,7 +63,7 @@ class AutoSnapshotPolicyInfo extends AbstractModel
     public $AutoSnapshotPolicyId;
 
     /**
-     * @var string Snapshot policy name.
+     * @var string Snapshot policy name
      */
     public $PolicyName;
 
@@ -77,32 +73,32 @@ class AutoSnapshotPolicyInfo extends AbstractModel
     public $CreationTime;
 
     /**
-     * @var integer Number of bound file systems
+     * @var integer Number of Associated File Systems
      */
     public $FileSystemNums;
 
     /**
-     * @var string The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
+     * @var string Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
      */
     public $DayOfWeek;
 
     /**
-     * @var string The hour of a day at which to regularly back up the snapshot
+     * @var string Hour for scheduled snapshot backups
      */
     public $Hour;
 
     /**
-     * @var integer Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
+     * @var integer Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
      */
     public $IsActivated;
 
     /**
-     * @var string Next time to trigger snapshot
+     * @var string Next snapshot trigger time
      */
     public $NextActiveTime;
 
     /**
-     * @var string Snapshot policy status. available represents normal status. only status here.
+     * @var string Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
      */
     public $Status;
 
@@ -112,62 +108,58 @@ class AutoSnapshotPolicyInfo extends AbstractModel
     public $AppId;
 
     /**
-     * @var integer Retention period
+     * @var integer Retention period.
      */
     public $AliveDays;
 
     /**
-     * @var string Region
+     * @var string Region.
      */
     public $RegionName;
 
     /**
-     * @var array File system information
+     * @var array File System Information
      */
     public $FileSystems;
 
     /**
-     * @var string The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
      */
     public $DayOfMonth;
 
     /**
-     * @var integer The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
      */
     public $IntervalDays;
 
     /**
-     * @var integer Snapshot retention time for cross-region replication, in days.
+     * @var integer Retention period of cross-region snapshot replication, in days.
      */
     public $CrossRegionsAliveDays;
 
     /**
-     * @var array Snapshot policy tag.
+     * @var array Snapshot policy tag
      */
     public $Tags;
 
     /**
      * @param string $AutoSnapshotPolicyId Snapshot policy ID
-     * @param string $PolicyName Snapshot policy name.
+     * @param string $PolicyName Snapshot policy name
      * @param string $CreationTime Snapshot policy creation time
-     * @param integer $FileSystemNums Number of bound file systems
-     * @param string $DayOfWeek The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
-     * @param string $Hour The hour of a day at which to regularly back up the snapshot
-     * @param integer $IsActivated Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
-     * @param string $NextActiveTime Next time to trigger snapshot
-     * @param string $Status Snapshot policy status. available represents normal status. only status here.
+     * @param integer $FileSystemNums Number of Associated File Systems
+     * @param string $DayOfWeek Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
+     * @param string $Hour Hour for scheduled snapshot backups
+     * @param integer $IsActivated Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
+     * @param string $NextActiveTime Next snapshot trigger time
+     * @param string $Status Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
      * @param integer $AppId Account ID.
-     * @param integer $AliveDays Retention period
-     * @param string $RegionName Region
-     * @param array $FileSystems File system information
-     * @param string $DayOfMonth The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $IntervalDays The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $CrossRegionsAliveDays Snapshot retention time for cross-region replication, in days.
-     * @param array $Tags Snapshot policy tag.
+     * @param integer $AliveDays Retention period.
+     * @param string $RegionName Region.
+     * @param array $FileSystems File System Information
+     * @param string $DayOfMonth Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
+     * @param integer $IntervalDays Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
+     * @param integer $CrossRegionsAliveDays Retention period of cross-region snapshot replication, in days.
+     * @param array $Tags Snapshot policy tag
      */
     function __construct()
     {

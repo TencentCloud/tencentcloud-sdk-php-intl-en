@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ListSecretVersionIds request structure.
  *
- * @method string getSecretName() Obtain Name of the Secret.
- * @method void setSecretName(string $SecretName) Set Name of the Secret.
+ * @method string getSecretName() Obtain Credential name
+ * @method void setSecretName(string $SecretName) Set Credential name
  */
 class ListSecretVersionIdsRequest extends AbstractModel
 {
     /**
-     * @var string Name of the Secret.
+     * @var string Credential name
      */
     public $SecretName;
 
     /**
-     * @param string $SecretName Name of the Secret.
+     * @param string $SecretName Credential name
      */
     function __construct()
     {

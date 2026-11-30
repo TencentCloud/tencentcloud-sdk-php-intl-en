@@ -18,37 +18,37 @@ namespace TencentCloud\Cfs\V20190719\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of the file system bound to the snapshot policy
+ * Information About File System Bound with Snapshot Policy
  *
- * @method string getCreationToken() Obtain File system name
- * @method void setCreationToken(string $CreationToken) Set File system name
- * @method string getFileSystemId() Obtain File system ID
- * @method void setFileSystemId(string $FileSystemId) Set File system ID
- * @method integer getSizeByte() Obtain File system size, in Byte.
- * @method void setSizeByte(integer $SizeByte) Set File system size, in Byte.
+ * @method string getCreationToken() Obtain File System Name
+ * @method void setCreationToken(string $CreationToken) Set File System Name
+ * @method string getFileSystemId() Obtain File system ID.
+ * @method void setFileSystemId(string $FileSystemId) Set File system ID.
+ * @method integer getSizeByte() Obtain File system size, in bytes.
+ * @method void setSizeByte(integer $SizeByte) Set File system size, in bytes.
  * @method string getStorageType() Obtain Storage type. HP: high-performance; SD: standard; TP: high-performance Turbo; TB: standard Turbo; THP: throughput.
  * @method void setStorageType(string $StorageType) Set Storage type. HP: high-performance; SD: standard; TP: high-performance Turbo; TB: standard Turbo; THP: throughput.
- * @method integer getTotalSnapshotSize() Obtain Total snapshot size in GiB.
- * @method void setTotalSnapshotSize(integer $TotalSnapshotSize) Set Total snapshot size in GiB.
- * @method string getCreationTime() Obtain File system creation time
- * @method void setCreationTime(string $CreationTime) Set File system creation time
- * @method integer getZoneId() Obtain Region ID of the file system
- * @method void setZoneId(integer $ZoneId) Set Region ID of the file system
+ * @method integer getTotalSnapshotSize() Obtain Total snapshot size, in GiB.
+ * @method void setTotalSnapshotSize(integer $TotalSnapshotSize) Set Total snapshot size, in GiB.
+ * @method string getCreationTime() Obtain File System Creation Time
+ * @method void setCreationTime(string $CreationTime) Set File System Creation Time
+ * @method integer getZoneId() Obtain ID of the Zone Where the File System Resides
+ * @method void setZoneId(integer $ZoneId) Set ID of the Zone Where the File System Resides
  */
 class FileSystemByPolicy extends AbstractModel
 {
     /**
-     * @var string File system name
+     * @var string File System Name
      */
     public $CreationToken;
 
     /**
-     * @var string File system ID
+     * @var string File system ID.
      */
     public $FileSystemId;
 
     /**
-     * @var integer File system size, in Byte.
+     * @var integer File system size, in bytes.
      */
     public $SizeByte;
 
@@ -58,28 +58,28 @@ class FileSystemByPolicy extends AbstractModel
     public $StorageType;
 
     /**
-     * @var integer Total snapshot size in GiB.
+     * @var integer Total snapshot size, in GiB.
      */
     public $TotalSnapshotSize;
 
     /**
-     * @var string File system creation time
+     * @var string File System Creation Time
      */
     public $CreationTime;
 
     /**
-     * @var integer Region ID of the file system
+     * @var integer ID of the Zone Where the File System Resides
      */
     public $ZoneId;
 
     /**
-     * @param string $CreationToken File system name
-     * @param string $FileSystemId File system ID
-     * @param integer $SizeByte File system size, in Byte.
+     * @param string $CreationToken File System Name
+     * @param string $FileSystemId File system ID.
+     * @param integer $SizeByte File system size, in bytes.
      * @param string $StorageType Storage type. HP: high-performance; SD: standard; TP: high-performance Turbo; TB: standard Turbo; THP: throughput.
-     * @param integer $TotalSnapshotSize Total snapshot size in GiB.
-     * @param string $CreationTime File system creation time
-     * @param integer $ZoneId Region ID of the file system
+     * @param integer $TotalSnapshotSize Total snapshot size, in GiB.
+     * @param string $CreationTime File System Creation Time
+     * @param integer $ZoneId ID of the Zone Where the File System Resides
      */
     function __construct()
     {

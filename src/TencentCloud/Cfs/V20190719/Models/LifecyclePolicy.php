@@ -18,64 +18,52 @@ namespace TencentCloud\Cfs\V20190719\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Lifecycle management policy information.
+ * Lifecycle management policy information
  *
- * @method string getCreateTime() Obtain <P>The time when the lifecycle management policy was created</p>.
- * @method void setCreateTime(string $CreateTime) Set <P>The time when the lifecycle management policy was created</p>.
- * @method string getLifecyclePolicyID() Obtain <p>Lifecycle management policy ID.</p>.
- * @method void setLifecyclePolicyID(string $LifecyclePolicyID) Set <p>Lifecycle management policy ID.</p>.
- * @method string getLifecyclePolicyName() Obtain <P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setLifecyclePolicyName(string $LifecyclePolicyName) Set <P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getLifecycleRules() Obtain <P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setLifecycleRules(array $LifecycleRules) Set <P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getPaths() Obtain <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setPaths(array $Paths) Set <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getCreateTime() Obtain <p>Time when the lifecycle management policy was created.</p>
+ * @method void setCreateTime(string $CreateTime) Set <p>Time when the lifecycle management policy was created.</p>
+ * @method string getLifecyclePolicyID() Obtain <p>Lifecycle management policy ID.</p>
+ * @method void setLifecyclePolicyID(string $LifecyclePolicyID) Set <p>Lifecycle management policy ID.</p>
+ * @method string getLifecyclePolicyName() Obtain <p>Lifecycle management policy name.</p>
+ * @method void setLifecyclePolicyName(string $LifecyclePolicyName) Set <p>Lifecycle management policy name.</p>
+ * @method array getLifecycleRules() Obtain <p>List of management rules associated with the lifecycle management policy.</p>
+ * @method void setLifecycleRules(array $LifecycleRules) Set <p>List of management rules associated with the lifecycle management policy.</p>
+ * @method array getPaths() Obtain <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
+ * @method void setPaths(array $Paths) Set <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
  */
 class LifecyclePolicy extends AbstractModel
 {
     /**
-     * @var string <P>The time when the lifecycle management policy was created</p>.
+     * @var string <p>Time when the lifecycle management policy was created.</p>
      */
     public $CreateTime;
 
     /**
-     * @var string <p>Lifecycle management policy ID.</p>.
+     * @var string <p>Lifecycle management policy ID.</p>
      */
     public $LifecyclePolicyID;
 
     /**
-     * @var string <P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Lifecycle management policy name.</p>
      */
     public $LifecyclePolicyName;
 
     /**
-     * @var array <P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array <p>List of management rules associated with the lifecycle management policy.</p>
      */
     public $LifecycleRules;
 
     /**
-     * @var array <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
      */
     public $Paths;
 
     /**
-     * @param string $CreateTime <P>The time when the lifecycle management policy was created</p>.
-     * @param string $LifecyclePolicyID <p>Lifecycle management policy ID.</p>.
-     * @param string $LifecyclePolicyName <P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $LifecycleRules <P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $Paths <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $CreateTime <p>Time when the lifecycle management policy was created.</p>
+     * @param string $LifecyclePolicyID <p>Lifecycle management policy ID.</p>
+     * @param string $LifecyclePolicyName <p>Lifecycle management policy name.</p>
+     * @param array $LifecycleRules <p>List of management rules associated with the lifecycle management policy.</p>
+     * @param array $Paths <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
      */
     function __construct()
     {

@@ -22,16 +22,16 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getAutoSnapshotPolicyId() Obtain Snapshot policy ID
  * @method void setAutoSnapshotPolicyId(string $AutoSnapshotPolicyId) Set Snapshot policy ID
- * @method integer getOffset() Obtain Page offset
- * @method void setOffset(integer $Offset) Set Page offset
- * @method integer getLimit() Obtain Page length
- * @method void setLimit(integer $Limit) Set Page length
- * @method array getFilters() Obtain Filters
- * @method void setFilters(array $Filters) Set Filters
- * @method string getOrder() Obtain Ascending or descending order
- * @method void setOrder(string $Order) Set Ascending or descending order
- * @method string getOrderField() Obtain Sorting field
- * @method void setOrderField(string $OrderField) Set Sorting field
+ * @method integer getOffset() Obtain Page number.
+ * @method void setOffset(integer $Offset) Set Page number.
+ * @method integer getLimit() Obtain Page length.
+ * @method void setLimit(integer $Limit) Set Page length.
+ * @method array getFilters() Obtain Filter criteria.
+ * @method void setFilters(array $Filters) Set Filter criteria.
+ * @method string getOrder() Obtain Ascending or descending order.
+ * @method void setOrder(string $Order) Set Ascending or descending order.
+ * @method string getOrderField() Obtain Sorting field. Valid values:
+ * @method void setOrderField(string $OrderField) Set Sorting field. Valid values:
  */
 class DescribeAutoSnapshotPoliciesRequest extends AbstractModel
 {
@@ -41,37 +41,37 @@ class DescribeAutoSnapshotPoliciesRequest extends AbstractModel
     public $AutoSnapshotPolicyId;
 
     /**
-     * @var integer Page offset
+     * @var integer Page number.
      */
     public $Offset;
 
     /**
-     * @var integer Page length
+     * @var integer Page length.
      */
     public $Limit;
 
     /**
-     * @var array Filters
+     * @var array Filter criteria.
      */
     public $Filters;
 
     /**
-     * @var string Ascending or descending order
+     * @var string Ascending or descending order.
      */
     public $Order;
 
     /**
-     * @var string Sorting field
+     * @var string Sorting field. Valid values:
      */
     public $OrderField;
 
     /**
      * @param string $AutoSnapshotPolicyId Snapshot policy ID
-     * @param integer $Offset Page offset
-     * @param integer $Limit Page length
-     * @param array $Filters Filters
-     * @param string $Order Ascending or descending order
-     * @param string $OrderField Sorting field
+     * @param integer $Offset Page number.
+     * @param integer $Limit Page length.
+     * @param array $Filters Filter criteria.
+     * @param string $Order Ascending or descending order.
+     * @param string $OrderField Sorting field. Valid values:
      */
     function __construct()
     {

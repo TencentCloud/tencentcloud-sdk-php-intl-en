@@ -20,51 +20,51 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyDataFlow request structure.
  *
- * @method string getDataFlowId() Obtain Data flow manage ID, obtained through the api for querying data flow.
- * @method void setDataFlowId(string $DataFlowId) Set Data flow manage ID, obtained through the api for querying data flow.
- * @method string getFileSystemId() Obtain File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
- * @method void setFileSystemId(string $FileSystemId) Set File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
- * @method string getDataFlowName() Obtain Data flow name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
- * @method void setDataFlowName(string $DataFlowName) Set Data flow name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
- * @method string getSecretId() Obtain Key ID.
- * @method void setSecretId(string $SecretId) Set Key ID.
- * @method string getSecretKey() Obtain key.
- * @method void setSecretKey(string $SecretKey) Set key.
+ * @method string getDataFlowId() Obtain Data flow management ID, obtained through the data flow query API.
+ * @method void setDataFlowId(string $DataFlowId) Set Data flow management ID, obtained through the data flow query API.
+ * @method string getFileSystemId() Obtain File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+ * @method void setFileSystemId(string $FileSystemId) Set File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+ * @method string getDataFlowName() Obtain Data flow name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
+ * @method void setDataFlowName(string $DataFlowName) Set Data flow name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
+ * @method string getSecretId() Obtain Secret ID.
+ * @method void setSecretId(string $SecretId) Set Secret ID.
+ * @method string getSecretKey() Obtain Secret key.
+ * @method void setSecretKey(string $SecretKey) Set Secret key.
  * @method string getUserKafkaTopic() Obtain Topic Parameter used by KafkaConsumer during consumption
  * @method void setUserKafkaTopic(string $UserKafkaTopic) Set Topic Parameter used by KafkaConsumer during consumption
- * @method string getServerAddr() Obtain Service address.
- * @method void setServerAddr(string $ServerAddr) Set Service address.
+ * @method string getServerAddr() Obtain Service address
+ * @method void setServerAddr(string $ServerAddr) Set Service address
  * @method string getUserName() Obtain name
  * @method void setUserName(string $UserName) Set name
- * @method string getPassword() Obtain Kafka consuming user password.
- * @method void setPassword(string $Password) Set Kafka consuming user password.
- * @method integer getAutoRefresh() Obtain Metadata incremental update switch; 1 enables, 0 disables.
- * @method void setAutoRefresh(integer $AutoRefresh) Set Metadata incremental update switch; 1 enables, 0 disables.
+ * @method string getPassword() Obtain Kafka consumer password
+ * @method void setPassword(string $Password) Set Kafka consumer password
+ * @method integer getAutoRefresh() Obtain Metadata incremental update switch. 1: Enable; 0: Disable.
+ * @method void setAutoRefresh(integer $AutoRefresh) Set Metadata incremental update switch. 1: Enable; 0: Disable.
  */
 class ModifyDataFlowRequest extends AbstractModel
 {
     /**
-     * @var string Data flow manage ID, obtained through the api for querying data flow.
+     * @var string Data flow management ID, obtained through the data flow query API.
      */
     public $DataFlowId;
 
     /**
-     * @var string File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+     * @var string File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public $FileSystemId;
 
     /**
-     * @var string Data flow name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
+     * @var string Data flow name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
      */
     public $DataFlowName;
 
     /**
-     * @var string Key ID.
+     * @var string Secret ID.
      */
     public $SecretId;
 
     /**
-     * @var string key.
+     * @var string Secret key.
      */
     public $SecretKey;
 
@@ -74,7 +74,7 @@ class ModifyDataFlowRequest extends AbstractModel
     public $UserKafkaTopic;
 
     /**
-     * @var string Service address.
+     * @var string Service address
      */
     public $ServerAddr;
 
@@ -84,26 +84,26 @@ class ModifyDataFlowRequest extends AbstractModel
     public $UserName;
 
     /**
-     * @var string Kafka consuming user password.
+     * @var string Kafka consumer password
      */
     public $Password;
 
     /**
-     * @var integer Metadata incremental update switch; 1 enables, 0 disables.
+     * @var integer Metadata incremental update switch. 1: Enable; 0: Disable.
      */
     public $AutoRefresh;
 
     /**
-     * @param string $DataFlowId Data flow manage ID, obtained through the api for querying data flow.
-     * @param string $FileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
-     * @param string $DataFlowName Data flow name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
-     * @param string $SecretId Key ID.
-     * @param string $SecretKey key.
+     * @param string $DataFlowId Data flow management ID, obtained through the data flow query API.
+     * @param string $FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * @param string $DataFlowName Data flow name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
+     * @param string $SecretId Secret ID.
+     * @param string $SecretKey Secret key.
      * @param string $UserKafkaTopic Topic Parameter used by KafkaConsumer during consumption
-     * @param string $ServerAddr Service address.
+     * @param string $ServerAddr Service address
      * @param string $UserName name
-     * @param string $Password Kafka consuming user password.
-     * @param integer $AutoRefresh Metadata incremental update switch; 1 enables, 0 disables.
+     * @param string $Password Kafka consumer password
+     * @param integer $AutoRefresh Metadata incremental update switch. 1: Enable; 0: Disable.
      */
     function __construct()
     {

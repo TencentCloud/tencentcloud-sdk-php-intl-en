@@ -18,52 +18,52 @@ namespace TencentCloud\Cfs\V20190719\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Versioning - array of AZs
+ * Version Control - Availability Zone Array
  *
- * @method string getZone() Obtain AZ name
- * @method void setZone(string $Zone) Set AZ name
- * @method integer getZoneId() Obtain AZ ID
- * @method void setZoneId(integer $ZoneId) Set AZ ID
- * @method string getZoneCnName() Obtain Chinese name of an AZ
- * @method void setZoneCnName(string $ZoneCnName) Set Chinese name of an AZ
- * @method array getTypes() Obtain Array of classes
- * @method void setTypes(array $Types) Set Array of classes
- * @method string getZoneName() Obtain Chinese and English names of an AZ
- * @method void setZoneName(string $ZoneName) Set Chinese and English names of an AZ
+ * @method string getZone() Obtain AZ name.
+ * @method void setZone(string $Zone) Set AZ name.
+ * @method integer getZoneId() Obtain AZ ID.
+ * @method void setZoneId(integer $ZoneId) Set AZ ID.
+ * @method string getZoneCnName() Obtain AZ Chinese name.
+ * @method void setZoneCnName(string $ZoneCnName) Set AZ Chinese name.
+ * @method array getTypes() Obtain Type Array
+ * @method void setTypes(array $Types) Set Type Array
+ * @method string getZoneName() Obtain AZ name in Chinese and English.
+ * @method void setZoneName(string $ZoneName) Set AZ name in Chinese and English.
  */
 class AvailableZone extends AbstractModel
 {
     /**
-     * @var string AZ name
+     * @var string AZ name.
      */
     public $Zone;
 
     /**
-     * @var integer AZ ID
+     * @var integer AZ ID.
      */
     public $ZoneId;
 
     /**
-     * @var string Chinese name of an AZ
+     * @var string AZ Chinese name.
      */
     public $ZoneCnName;
 
     /**
-     * @var array Array of classes
+     * @var array Type Array
      */
     public $Types;
 
     /**
-     * @var string Chinese and English names of an AZ
+     * @var string AZ name in Chinese and English.
      */
     public $ZoneName;
 
     /**
-     * @param string $Zone AZ name
-     * @param integer $ZoneId AZ ID
-     * @param string $ZoneCnName Chinese name of an AZ
-     * @param array $Types Array of classes
-     * @param string $ZoneName Chinese and English names of an AZ
+     * @param string $Zone AZ name.
+     * @param integer $ZoneId AZ ID.
+     * @param string $ZoneCnName AZ Chinese name.
+     * @param array $Types Type Array
+     * @param string $ZoneName AZ name in Chinese and English.
      */
     function __construct()
     {

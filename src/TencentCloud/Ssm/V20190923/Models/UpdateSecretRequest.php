@@ -20,46 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateSecret request structure.
  *
- * @method string getSecretName() Obtain Name of a Secret whose content is to be updated.
- * @method void setSecretName(string $SecretName) Set Name of a Secret whose content is to be updated.
- * @method string getVersionId() Obtain ID of the Secret version whose content is to be updated.
- * @method void setVersionId(string $VersionId) Set ID of the Secret version whose content is to be updated.
- * @method string getSecretBinary() Obtain This field should be used and Base64-encoded if the content of the new credential is binary.
-Either `SecretBinary` or `SecretString` cannot be empty.
- * @method void setSecretBinary(string $SecretBinary) Set This field should be used and Base64-encoded if the content of the new credential is binary.
-Either `SecretBinary` or `SecretString` cannot be empty.
- * @method string getSecretString() Obtain This field should be used without being Base64-encoded if the content of the new credential is text. Either `SecretBinary` or `SecretString` cannot be empty.
- * @method void setSecretString(string $SecretString) Set This field should be used without being Base64-encoded if the content of the new credential is text. Either `SecretBinary` or `SecretString` cannot be empty.
+ * @method string getSecretName() Obtain <p>Specifies the name of the credential content to update.</p>
+ * @method void setSecretName(string $SecretName) Set <p>Specifies the name of the credential content to update.</p>
+ * @method string getVersionId() Obtain <p>Specifies the existing version number whose content is to be updated or version label is to be set. This parameter is required.</p><p>If VersionStage is specified, the label is migrated to this version. If the target version does not exist, ResourceNotFound is returned. If the credential is in the PendingCreate or CreateFailed state, FailedOperation is returned.</p>
+ * @method void setVersionId(string $VersionId) Set <p>Specifies the existing version number whose content is to be updated or version label is to be set. This parameter is required.</p><p>If VersionStage is specified, the label is migrated to this version. If the target version does not exist, ResourceNotFound is returned. If the credential is in the PendingCreate or CreateFailed state, FailedOperation is returned.</p>
+ * @method string getSecretBinary() Obtain <p>New binary credential content, which must be Base64-encoded. Only custom credentials support content update through this API.</p><p>Input limits: If VersionStage is not specified, one and only one of SecretString and SecretBinary must be non-empty. If VersionStage is specified, both can be omitted to only migrate the label, but they cannot be non-empty at the same time. For cloud product credentials and Redis/MongoDB credentials, both fields must be omitted.</p>
+ * @method void setSecretBinary(string $SecretBinary) Set <p>New binary credential content, which must be Base64-encoded. Only custom credentials support content update through this API.</p><p>Input limits: If VersionStage is not specified, one and only one of SecretString and SecretBinary must be non-empty. If VersionStage is specified, both can be omitted to only migrate the label, but they cannot be non-empty at the same time. For cloud product credentials and Redis/MongoDB credentials, both fields must be omitted.</p>
+ * @method string getSecretString() Obtain <p>New text credential content, which does not need to be Base64-encoded. Only custom credentials support content update through this API.</p><p>Input limits: If VersionStage is not specified, one and only one of SecretString and SecretBinary must be non-empty. If VersionStage is specified, both can be omitted to only migrate the label, but they cannot be non-empty at the same time. For cloud product credentials and Redis/MongoDB credentials, both fields must be omitted.</p>
+ * @method void setSecretString(string $SecretString) Set <p>New text credential content, which does not need to be Base64-encoded. Only custom credentials support content update through this API.</p><p>Input limits: If VersionStage is not specified, one and only one of SecretString and SecretBinary must be non-empty. If VersionStage is specified, both can be omitted to only migrate the label, but they cannot be non-empty at the same time. For cloud product credentials and Redis/MongoDB credentials, both fields must be omitted.</p>
+ * @method string getVersionStage() Obtain <p>Sets or migrates the Stage_Current label to the existing version specified by VersionId. This parameter is case-sensitive.</p><p>Input limits: This parameter supports custom credentials, cloud product credentials, and Redis/MongoDB credentials. VersionId is required.</p><p>For custom credentials, you can set only the label or update the content at the same time. SecretString and SecretBinary cannot be non-empty at the same time. For cloud product credentials and Redis/MongoDB credentials, only label operations are supported, and both content fields must be omitted. The label is bound to the version number, and the original rotation process remains unchanged. Binding a historical version does not guarantee that the account and password are still valid.</p>
+ * @method void setVersionStage(string $VersionStage) Set <p>Sets or migrates the Stage_Current label to the existing version specified by VersionId. This parameter is case-sensitive.</p><p>Input limits: This parameter supports custom credentials, cloud product credentials, and Redis/MongoDB credentials. VersionId is required.</p><p>For custom credentials, you can set only the label or update the content at the same time. SecretString and SecretBinary cannot be non-empty at the same time. For cloud product credentials and Redis/MongoDB credentials, only label operations are supported, and both content fields must be omitted. The label is bound to the version number, and the original rotation process remains unchanged. Binding a historical version does not guarantee that the account and password are still valid.</p>
  */
 class UpdateSecretRequest extends AbstractModel
 {
     /**
-     * @var string Name of a Secret whose content is to be updated.
+     * @var string <p>Specifies the name of the credential content to update.</p>
      */
     public $SecretName;
 
     /**
-     * @var string ID of the Secret version whose content is to be updated.
+     * @var string <p>Specifies the existing version number whose content is to be updated or version label is to be set. This parameter is required.</p><p>If VersionStage is specified, the label is migrated to this version. If the target version does not exist, ResourceNotFound is returned. If the credential is in the PendingCreate or CreateFailed state, FailedOperation is returned.</p>
      */
     public $VersionId;
 
     /**
-     * @var string This field should be used and Base64-encoded if the content of the new credential is binary.
-Either `SecretBinary` or `SecretString` cannot be empty.
+     * @var string <p>New binary credential content, which must be Base64-encoded. Only custom credentials support content update through this API.</p><p>Input limits: If VersionStage is not specified, one and only one of SecretString and SecretBinary must be non-empty. If VersionStage is specified, both can be omitted to only migrate the label, but they cannot be non-empty at the same time. For cloud product credentials and Redis/MongoDB credentials, both fields must be omitted.</p>
      */
     public $SecretBinary;
 
     /**
-     * @var string This field should be used without being Base64-encoded if the content of the new credential is text. Either `SecretBinary` or `SecretString` cannot be empty.
+     * @var string <p>New text credential content, which does not need to be Base64-encoded. Only custom credentials support content update through this API.</p><p>Input limits: If VersionStage is not specified, one and only one of SecretString and SecretBinary must be non-empty. If VersionStage is specified, both can be omitted to only migrate the label, but they cannot be non-empty at the same time. For cloud product credentials and Redis/MongoDB credentials, both fields must be omitted.</p>
      */
     public $SecretString;
 
     /**
-     * @param string $SecretName Name of a Secret whose content is to be updated.
-     * @param string $VersionId ID of the Secret version whose content is to be updated.
-     * @param string $SecretBinary This field should be used and Base64-encoded if the content of the new credential is binary.
-Either `SecretBinary` or `SecretString` cannot be empty.
-     * @param string $SecretString This field should be used without being Base64-encoded if the content of the new credential is text. Either `SecretBinary` or `SecretString` cannot be empty.
+     * @var string <p>Sets or migrates the Stage_Current label to the existing version specified by VersionId. This parameter is case-sensitive.</p><p>Input limits: This parameter supports custom credentials, cloud product credentials, and Redis/MongoDB credentials. VersionId is required.</p><p>For custom credentials, you can set only the label or update the content at the same time. SecretString and SecretBinary cannot be non-empty at the same time. For cloud product credentials and Redis/MongoDB credentials, only label operations are supported, and both content fields must be omitted. The label is bound to the version number, and the original rotation process remains unchanged. Binding a historical version does not guarantee that the account and password are still valid.</p>
+     */
+    public $VersionStage;
+
+    /**
+     * @param string $SecretName <p>Specifies the name of the credential content to update.</p>
+     * @param string $VersionId <p>Specifies the existing version number whose content is to be updated or version label is to be set. This parameter is required.</p><p>If VersionStage is specified, the label is migrated to this version. If the target version does not exist, ResourceNotFound is returned. If the credential is in the PendingCreate or CreateFailed state, FailedOperation is returned.</p>
+     * @param string $SecretBinary <p>New binary credential content, which must be Base64-encoded. Only custom credentials support content update through this API.</p><p>Input limits: If VersionStage is not specified, one and only one of SecretString and SecretBinary must be non-empty. If VersionStage is specified, both can be omitted to only migrate the label, but they cannot be non-empty at the same time. For cloud product credentials and Redis/MongoDB credentials, both fields must be omitted.</p>
+     * @param string $SecretString <p>New text credential content, which does not need to be Base64-encoded. Only custom credentials support content update through this API.</p><p>Input limits: If VersionStage is not specified, one and only one of SecretString and SecretBinary must be non-empty. If VersionStage is specified, both can be omitted to only migrate the label, but they cannot be non-empty at the same time. For cloud product credentials and Redis/MongoDB credentials, both fields must be omitted.</p>
+     * @param string $VersionStage <p>Sets or migrates the Stage_Current label to the existing version specified by VersionId. This parameter is case-sensitive.</p><p>Input limits: This parameter supports custom credentials, cloud product credentials, and Redis/MongoDB credentials. VersionId is required.</p><p>For custom credentials, you can set only the label or update the content at the same time. SecretString and SecretBinary cannot be non-empty at the same time. For cloud product credentials and Redis/MongoDB credentials, only label operations are supported, and both content fields must be omitted. The label is bound to the version number, and the original rotation process remains unchanged. Binding a historical version does not guarantee that the account and password are still valid.</p>
      */
     function __construct()
     {
@@ -88,6 +92,10 @@ Either `SecretBinary` or `SecretString` cannot be empty.
 
         if (array_key_exists("SecretString",$param) and $param["SecretString"] !== null) {
             $this->SecretString = $param["SecretString"];
+        }
+
+        if (array_key_exists("VersionStage",$param) and $param["VersionStage"] !== null) {
+            $this->VersionStage = $param["VersionStage"];
         }
     }
 }

@@ -18,160 +18,132 @@ namespace TencentCloud\Cfs\V20190719\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Data flow information.
+ * Data flow information
  *
- * @method string getDataFlowId() Obtain Data flow manage ID.
- * @method void setDataFlowId(string $DataFlowId) Set Data flow manage ID.
- * @method string getDataFlowName() Obtain Data flow name.
- * @method void setDataFlowName(string $DataFlowName) Set Data flow name.
- * @method string getSourceStorageType() Obtain Source data type.
- * @method void setSourceStorageType(string $SourceStorageType) Set Source data type.
- * @method string getSourceStorageAddress() Obtain Source storage address.
- * @method void setSourceStorageAddress(string $SourceStorageAddress) Set Source storage address.
- * @method string getSourcePath() Obtain Source path.
- * @method void setSourcePath(string $SourcePath) Set Source path.
- * @method string getTargetPath() Obtain Directory path.
- * @method void setTargetPath(string $TargetPath) Set Directory path.
- * @method string getStatus() Obtain available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
- * @method void setStatus(string $Status) Set available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
- * @method string getCreationTime() Obtain Creation time.
- * @method void setCreationTime(string $CreationTime) Set Creation time.
- * @method string getFileSystemId() Obtain File system ID
- * @method void setFileSystemId(string $FileSystemId) Set File system ID
- * @method integer getAutoRefresh() Obtain 0: disable auto-update.
-
-1: enable auto-update.
- * @method void setAutoRefresh(integer $AutoRefresh) Set 0: disable auto-update.
-
-1: enable auto-update.
- * @method string getUserKafkaTopic() Obtain Topic Parameter used by KafkaConsumer during consumption
- * @method void setUserKafkaTopic(string $UserKafkaTopic) Set Topic Parameter used by KafkaConsumer during consumption
- * @method string getServerAddr() Obtain Service address.
- * @method void setServerAddr(string $ServerAddr) Set Service address.
- * @method string getUserName() Obtain Kafka consuming user name.
- * @method void setUserName(string $UserName) Set Kafka consuming user name.
- * @method string getAutoRefreshStatus() Obtain Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
- * @method void setAutoRefreshStatus(string $AutoRefreshStatus) Set Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
- * @method string getAutoRefreshTime() Obtain Automatically refresh start time.
- * @method void setAutoRefreshTime(string $AutoRefreshTime) Set Automatically refresh start time.
+ * @method string getDataFlowId() Obtain <p>Data flow management ID</p>
+ * @method void setDataFlowId(string $DataFlowId) Set <p>Data flow management ID</p>
+ * @method string getDataFlowName() Obtain <p>Data flow name</p>
+ * @method void setDataFlowName(string $DataFlowName) Set <p>Data flow name</p>
+ * @method string getSourceStorageType() Obtain <p>Source data type</p>
+ * @method void setSourceStorageType(string $SourceStorageType) Set <p>Source data type</p>
+ * @method string getSourceStorageAddress() Obtain <p>Source storage address</p>
+ * @method void setSourceStorageAddress(string $SourceStorageAddress) Set <p>Source storage address</p>
+ * @method string getSourcePath() Obtain <p>Source path</p>
+ * @method void setSourcePath(string $SourcePath) Set <p>Source path</p>
+ * @method string getTargetPath() Obtain <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
+ * @method void setTargetPath(string $TargetPath) Set <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
+ * @method string getStatus() Obtain <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
+ * @method void setStatus(string $Status) Set <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
+ * @method string getCreationTime() Obtain <p>Creation time.</p>
+ * @method void setCreationTime(string $CreationTime) Set <p>Creation time.</p>
+ * @method string getFileSystemId() Obtain <p>File system ID</p>
+ * @method void setFileSystemId(string $FileSystemId) Set <p>File system ID</p>
+ * @method integer getAutoRefresh() Obtain <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
+ * @method void setAutoRefresh(integer $AutoRefresh) Set <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
+ * @method string getUserKafkaTopic() Obtain <p>Topic parameter used by KafkaConsumer for consumption</p>
+ * @method void setUserKafkaTopic(string $UserKafkaTopic) Set <p>Topic parameter used by KafkaConsumer for consumption</p>
+ * @method string getServerAddr() Obtain <p>Service address</p>
+ * @method void setServerAddr(string $ServerAddr) Set <p>Service address</p>
+ * @method string getUserName() Obtain <p>Kafka consumer username</p>
+ * @method void setUserName(string $UserName) Set <p>Kafka consumer username</p>
+ * @method string getAutoRefreshStatus() Obtain <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
+ * @method void setAutoRefreshStatus(string $AutoRefreshStatus) Set <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
+ * @method string getAutoRefreshTime() Obtain <p>Time when automatic refresh is enabled</p>
+ * @method void setAutoRefreshTime(string $AutoRefreshTime) Set <p>Time when automatic refresh is enabled</p>
  */
 class DataFlowInfo extends AbstractModel
 {
     /**
-     * @var string Data flow manage ID.
+     * @var string <p>Data flow management ID</p>
      */
     public $DataFlowId;
 
     /**
-     * @var string Data flow name.
+     * @var string <p>Data flow name</p>
      */
     public $DataFlowName;
 
     /**
-     * @var string Source data type.
+     * @var string <p>Source data type</p>
      */
     public $SourceStorageType;
 
     /**
-     * @var string Source storage address.
+     * @var string <p>Source storage address</p>
      */
     public $SourceStorageAddress;
 
     /**
-     * @var string Source path.
+     * @var string <p>Source path</p>
      */
     public $SourcePath;
 
     /**
-     * @var string Directory path.
+     * @var string <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
      */
     public $TargetPath;
 
     /**
-     * @var string available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
+     * @var string <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
      */
     public $Status;
 
     /**
-     * @var string Creation time.
+     * @var string <p>Creation time.</p>
      */
     public $CreationTime;
 
     /**
-     * @var string File system ID
+     * @var string <p>File system ID</p>
      */
     public $FileSystemId;
 
     /**
-     * @var integer 0: disable auto-update.
-
-1: enable auto-update.
+     * @var integer <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
      */
     public $AutoRefresh;
 
     /**
-     * @var string Topic Parameter used by KafkaConsumer during consumption
+     * @var string <p>Topic parameter used by KafkaConsumer for consumption</p>
      */
     public $UserKafkaTopic;
 
     /**
-     * @var string Service address.
+     * @var string <p>Service address</p>
      */
     public $ServerAddr;
 
     /**
-     * @var string Kafka consuming user name.
+     * @var string <p>Kafka consumer username</p>
      */
     public $UserName;
 
     /**
-     * @var string Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
+     * @var string <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
      */
     public $AutoRefreshStatus;
 
     /**
-     * @var string Automatically refresh start time.
+     * @var string <p>Time when automatic refresh is enabled</p>
      */
     public $AutoRefreshTime;
 
     /**
-     * @param string $DataFlowId Data flow manage ID.
-     * @param string $DataFlowName Data flow name.
-     * @param string $SourceStorageType Source data type.
-     * @param string $SourceStorageAddress Source storage address.
-     * @param string $SourcePath Source path.
-     * @param string $TargetPath Directory path.
-     * @param string $Status available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
-     * @param string $CreationTime Creation time.
-     * @param string $FileSystemId File system ID
-     * @param integer $AutoRefresh 0: disable auto-update.
-
-1: enable auto-update.
-     * @param string $UserKafkaTopic Topic Parameter used by KafkaConsumer during consumption
-     * @param string $ServerAddr Service address.
-     * @param string $UserName Kafka consuming user name.
-     * @param string $AutoRefreshStatus Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
-     * @param string $AutoRefreshTime Automatically refresh start time.
+     * @param string $DataFlowId <p>Data flow management ID</p>
+     * @param string $DataFlowName <p>Data flow name</p>
+     * @param string $SourceStorageType <p>Source data type</p>
+     * @param string $SourceStorageAddress <p>Source storage address</p>
+     * @param string $SourcePath <p>Source path</p>
+     * @param string $TargetPath <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
+     * @param string $Status <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
+     * @param string $CreationTime <p>Creation time.</p>
+     * @param string $FileSystemId <p>File system ID</p>
+     * @param integer $AutoRefresh <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
+     * @param string $UserKafkaTopic <p>Topic parameter used by KafkaConsumer for consumption</p>
+     * @param string $ServerAddr <p>Service address</p>
+     * @param string $UserName <p>Kafka consumer username</p>
+     * @param string $AutoRefreshStatus <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
+     * @param string $AutoRefreshTime <p>Time when automatic refresh is enabled</p>
      */
     function __construct()
     {

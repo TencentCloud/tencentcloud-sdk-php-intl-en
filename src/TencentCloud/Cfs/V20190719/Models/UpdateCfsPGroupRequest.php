@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateCfsPGroup request structure.
  *
- * @method string getPGroupId() Obtain Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
- * @method void setPGroupId(string $PGroupId) Set Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
- * @method string getName() Obtain Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
- * @method void setName(string $Name) Set Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
- * @method string getDescInfo() Obtain Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
- * @method void setDescInfo(string $DescInfo) Set Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
+ * @method string getPGroupId() Obtain Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+ * @method void setPGroupId(string $PGroupId) Set Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+ * @method string getName() Obtain Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
+ * @method void setName(string $Name) Set Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
+ * @method string getDescInfo() Obtain Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
+ * @method void setDescInfo(string $DescInfo) Set Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
  */
 class UpdateCfsPGroupRequest extends AbstractModel
 {
     /**
-     * @var string Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+     * @var string Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
      */
     public $PGroupId;
 
     /**
-     * @var string Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
+     * @var string Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
      */
     public $Name;
 
     /**
-     * @var string Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
+     * @var string Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
      */
     public $DescInfo;
 
     /**
-     * @param string $PGroupId Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
-     * @param string $Name Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
-     * @param string $DescInfo Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
+     * @param string $PGroupId Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+     * @param string $Name Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
+     * @param string $DescInfo Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
      */
     function __construct()
     {

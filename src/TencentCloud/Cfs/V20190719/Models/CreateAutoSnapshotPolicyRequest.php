@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateAutoSnapshotPolicy request structure.
  *
- * @method string getHour() Obtain Snapshot repeat time point. value range: 0-23 hr.
- * @method void setHour(string $Hour) Set Snapshot repeat time point. value range: 0-23 hr.
- * @method string getPolicyName() Obtain Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
- * @method void setPolicyName(string $PolicyName) Set Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
- * @method string getDayOfWeek() Obtain Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
- * @method void setDayOfWeek(string $DayOfWeek) Set Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
- * @method integer getAliveDays() Obtain Specifies the snapshot retention duration in days. the default value is 0 (permanent).
- * @method void setAliveDays(integer $AliveDays) Set Specifies the snapshot retention duration in days. the default value is 0 (permanent).
- * @method string getDayOfMonth() Obtain Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
- * @method void setDayOfMonth(string $DayOfMonth) Set Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
- * @method integer getIntervalDays() Obtain Interval days. choose one of the three with DayOfWeek and DayOfMonth.
- * @method void setIntervalDays(integer $IntervalDays) Set Interval days. choose one of the three with DayOfWeek and DayOfMonth.
- * @method array getResourceTags() Obtain Snapshot policy tag.
- * @method void setResourceTags(array $ResourceTags) Set Snapshot policy tag.
+ * @method string getHour() Obtain Snapshot repeat time point, 0-23, in hours.
+ * @method void setHour(string $Hour) Set Snapshot repeat time point, 0-23, in hours.
+ * @method string getPolicyName() Obtain Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
+ * @method void setPolicyName(string $PolicyName) Set Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
+ * @method string getDayOfWeek() Obtain Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
+ * @method void setDayOfWeek(string $DayOfWeek) Set Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
+ * @method integer getAliveDays() Obtain Snapshot retention period in days. Default value: 0, which indicates permanent retention.
+ * @method void setAliveDays(integer $AliveDays) Set Snapshot retention period in days. Default value: 0, which indicates permanent retention.
+ * @method string getDayOfMonth() Obtain Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
+ * @method void setDayOfMonth(string $DayOfMonth) Set Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
+ * @method integer getIntervalDays() Obtain Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
+ * @method void setIntervalDays(integer $IntervalDays) Set Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
+ * @method array getResourceTags() Obtain Snapshot policy tag
+ * @method void setResourceTags(array $ResourceTags) Set Snapshot policy tag
  */
 class CreateAutoSnapshotPolicyRequest extends AbstractModel
 {
     /**
-     * @var string Snapshot repeat time point. value range: 0-23 hr.
+     * @var string Snapshot repeat time point, 0-23, in hours.
      */
     public $Hour;
 
     /**
-     * @var string Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
+     * @var string Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
      */
     public $PolicyName;
 
     /**
-     * @var string Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+     * @var string Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
      */
     public $DayOfWeek;
 
     /**
-     * @var integer Specifies the snapshot retention duration in days. the default value is 0 (permanent).
+     * @var integer Snapshot retention period in days. Default value: 0, which indicates permanent retention.
      */
     public $AliveDays;
 
     /**
-     * @var string Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
+     * @var string Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
      */
     public $DayOfMonth;
 
     /**
-     * @var integer Interval days. choose one of the three with DayOfWeek and DayOfMonth.
+     * @var integer Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
      */
     public $IntervalDays;
 
     /**
-     * @var array Snapshot policy tag.
+     * @var array Snapshot policy tag
      */
     public $ResourceTags;
 
     /**
-     * @param string $Hour Snapshot repeat time point. value range: 0-23 hr.
-     * @param string $PolicyName Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
-     * @param string $DayOfWeek Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
-     * @param integer $AliveDays Specifies the snapshot retention duration in days. the default value is 0 (permanent).
-     * @param string $DayOfMonth Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
-     * @param integer $IntervalDays Interval days. choose one of the three with DayOfWeek and DayOfMonth.
-     * @param array $ResourceTags Snapshot policy tag.
+     * @param string $Hour Snapshot repeat time point, 0-23, in hours.
+     * @param string $PolicyName Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
+     * @param string $DayOfWeek Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
+     * @param integer $AliveDays Snapshot retention period in days. Default value: 0, which indicates permanent retention.
+     * @param string $DayOfMonth Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
+     * @param integer $IntervalDays Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
+     * @param array $ResourceTags Snapshot policy tag
      */
     function __construct()
     {

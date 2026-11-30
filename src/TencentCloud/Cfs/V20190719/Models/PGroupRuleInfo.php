@@ -18,26 +18,26 @@ namespace TencentCloud\Cfs\V20190719\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * List of permission group rules
+ * Permission Group Rule List
  *
  * @method string getRuleId() Obtain Rule ID
  * @method void setRuleId(string $RuleId) Set Rule ID
- * @method string getAuthClientIp() Obtain Client IP allowed for access
- * @method void setAuthClientIp(string $AuthClientIp) Set Client IP allowed for access
- * @method string getRWPermission() Obtain Read/write permission. ro: read-only; rw: read & write
- * @method void setRWPermission(string $RWPermission) Set Read/write permission. ro: read-only; rw: read & write
- * @method string getUserPermission() Obtain All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+ * @method string getAuthClientIp() Obtain Accessible Client IP
+ * @method void setAuthClientIp(string $AuthClientIp) Set Accessible Client IP
+ * @method string getRWPermission() Obtain Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
+ * @method void setRWPermission(string $RWPermission) Set Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
+ * @method string getUserPermission() Obtain all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
- * @method void setUserPermission(string $UserPermission) Set All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+ * @method void setUserPermission(string $UserPermission) Set all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
- * @method integer getPriority() Obtain Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
- * @method void setPriority(integer $Priority) Set Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+ * @method integer getPriority() Obtain Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
+ * @method void setPriority(integer $Priority) Set Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
  */
 class PGroupRuleInfo extends AbstractModel
 {
@@ -47,39 +47,39 @@ class PGroupRuleInfo extends AbstractModel
     public $RuleId;
 
     /**
-     * @var string Client IP allowed for access
+     * @var string Accessible Client IP
      */
     public $AuthClientIp;
 
     /**
-     * @var string Read/write permission. ro: read-only; rw: read & write
+     * @var string Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
      */
     public $RWPermission;
 
     /**
-     * @var string All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+     * @var string all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
      */
     public $UserPermission;
 
     /**
-     * @var integer Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+     * @var integer Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
      */
     public $Priority;
 
     /**
      * @param string $RuleId Rule ID
-     * @param string $AuthClientIp Client IP allowed for access
-     * @param string $RWPermission Read/write permission. ro: read-only; rw: read & write
-     * @param string $UserPermission All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+     * @param string $AuthClientIp Accessible Client IP
+     * @param string $RWPermission Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
+     * @param string $UserPermission all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
-     * @param integer $Priority Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+     * @param integer $Priority Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
      */
     function __construct()
     {
