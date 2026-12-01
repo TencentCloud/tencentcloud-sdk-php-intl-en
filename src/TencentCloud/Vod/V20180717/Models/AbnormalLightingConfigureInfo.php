@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameters for detecting low brightness and overexposure of video.
+ * Control parameters for low-light and overexposure detection in video frames.
  *
- * @method string getSwitch() Obtain low brightness and overexposure inspection switch, optional values: 
-<li>ON: enabled;</li> 
-<li>OFF: disabled.</li>
- * @method void setSwitch(string $Switch) Set low brightness and overexposure inspection switch, optional values: 
-<li>ON: enabled;</li> 
-<li>OFF: disabled.</li>
+ * @method string getSwitch() Obtain Video low-light and overexposure detection switch. Available values:
+<li>ON: enabled;</li>
+<li>OFF: disabled</li>
+ * @method void setSwitch(string $Switch) Set Video low-light and overexposure detection switch. Available values:
+<li>ON: enabled;</li>
+<li>OFF: disabled</li>
  */
 class AbnormalLightingConfigureInfo extends AbstractModel
 {
     /**
-     * @var string low brightness and overexposure inspection switch, optional values: 
-<li>ON: enabled;</li> 
-<li>OFF: disabled.</li>
+     * @var string Video low-light and overexposure detection switch. Available values:
+<li>ON: enabled;</li>
+<li>OFF: disabled</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch low brightness and overexposure inspection switch, optional values: 
-<li>ON: enabled;</li> 
-<li>OFF: disabled.</li>
+     * @param string $Switch Video low-light and overexposure detection switch. Available values:
+<li>ON: enabled;</li>
+<li>OFF: disabled</li>
      */
     function __construct()
     {

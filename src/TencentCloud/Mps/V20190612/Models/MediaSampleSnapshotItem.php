@@ -18,76 +18,60 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of a sampled screenshot
+ * Sampling screenshot information
  *
- * @method integer getDefinition() Obtain Sampled screenshot specification ID. For more information, please see [Sampled Screenshot Parameter Template](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
- * @method void setDefinition(integer $Definition) Set Sampled screenshot specification ID. For more information, please see [Sampled Screenshot Parameter Template](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
- * @method string getSampleType() Obtain Sample type. Valid values:
-<li>Percent: Samples at the specified percentage interval.</li>
-<li>Time: Samples at the specified time interval.</li>
- * @method void setSampleType(string $SampleType) Set Sample type. Valid values:
-<li>Percent: Samples at the specified percentage interval.</li>
-<li>Time: Samples at the specified time interval.</li>
- * @method integer getInterval() Obtain Sampling interval
-<li>If `SampleType` is `Percent`, this value means taking a screenshot at an interval of the specified percentage.</li>
-<li>If `SampleType` is `Time`, this value means taking a screenshot at an interval of the specified time (in seconds). The first screenshot is always the first video frame.</li>
- * @method void setInterval(integer $Interval) Set Sampling interval
-<li>If `SampleType` is `Percent`, this value means taking a screenshot at an interval of the specified percentage.</li>
-<li>If `SampleType` is `Time`, this value means taking a screenshot at an interval of the specified time (in seconds). The first screenshot is always the first video frame.</li>
- * @method TaskOutputStorage getStorage() Obtain Storage location of a generated screenshot file.
- * @method void setStorage(TaskOutputStorage $Storage) Set Storage location of a generated screenshot file.
- * @method array getImagePathSet() Obtain List of paths to generated screenshots.
- * @method void setImagePathSet(array $ImagePathSet) Set List of paths to generated screenshots.
- * @method array getWaterMarkDefinition() Obtain List of watermarking template IDs if the screenshots are watermarked.
- * @method void setWaterMarkDefinition(array $WaterMarkDefinition) Set List of watermarking template IDs if the screenshots are watermarked.
+ * @method integer getDefinition() Obtain <p>Sampled screenshot specification ID. Please refer to <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF">sampling screenshot parameter template</a>.</p>
+ * @method void setDefinition(integer $Definition) Set <p>Sampled screenshot specification ID. Please refer to <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF">sampling screenshot parameter template</a>.</p>
+ * @method string getSampleType() Obtain <p>Sampling method, valid value:</p><li>Percent: Sampling based on percentage interval.</li><li>Time: Sampling based on time interval.</li>
+ * @method void setSampleType(string $SampleType) Set <p>Sampling method, valid value:</p><li>Percent: Sampling based on percentage interval.</li><li>Time: Sampling based on time interval.</li>
+ * @method integer getInterval() Obtain <p>Sampling interval</p><li>When SampleType is Percent, this value indicates the percentage of images.</li><li>When SampleType is Time, this value indicates the time interval for each image, in seconds. The first image is always the first video frame.</li>
+ * @method void setInterval(integer $Interval) Set <p>Sampling interval</p><li>When SampleType is Percent, this value indicates the percentage of images.</li><li>When SampleType is Time, this value indicates the time interval for each image, in seconds. The first image is always the first video frame.</li>
+ * @method TaskOutputStorage getStorage() Obtain <p>Storage location of a file after screenshot.</p>
+ * @method void setStorage(TaskOutputStorage $Storage) Set <p>Storage location of a file after screenshot.</p>
+ * @method array getImagePathSet() Obtain <p>List of generated screenshot paths.</p>
+ * @method void setImagePathSet(array $ImagePathSet) Set <p>List of generated screenshot paths.</p>
+ * @method array getWaterMarkDefinition() Obtain <p>List of template IDs of watermarked screenshots.</p>
+ * @method void setWaterMarkDefinition(array $WaterMarkDefinition) Set <p>List of template IDs of watermarked screenshots.</p>
  */
 class MediaSampleSnapshotItem extends AbstractModel
 {
     /**
-     * @var integer Sampled screenshot specification ID. For more information, please see [Sampled Screenshot Parameter Template](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+     * @var integer <p>Sampled screenshot specification ID. Please refer to <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF">sampling screenshot parameter template</a>.</p>
      */
     public $Definition;
 
     /**
-     * @var string Sample type. Valid values:
-<li>Percent: Samples at the specified percentage interval.</li>
-<li>Time: Samples at the specified time interval.</li>
+     * @var string <p>Sampling method, valid value:</p><li>Percent: Sampling based on percentage interval.</li><li>Time: Sampling based on time interval.</li>
      */
     public $SampleType;
 
     /**
-     * @var integer Sampling interval
-<li>If `SampleType` is `Percent`, this value means taking a screenshot at an interval of the specified percentage.</li>
-<li>If `SampleType` is `Time`, this value means taking a screenshot at an interval of the specified time (in seconds). The first screenshot is always the first video frame.</li>
+     * @var integer <p>Sampling interval</p><li>When SampleType is Percent, this value indicates the percentage of images.</li><li>When SampleType is Time, this value indicates the time interval for each image, in seconds. The first image is always the first video frame.</li>
      */
     public $Interval;
 
     /**
-     * @var TaskOutputStorage Storage location of a generated screenshot file.
+     * @var TaskOutputStorage <p>Storage location of a file after screenshot.</p>
      */
     public $Storage;
 
     /**
-     * @var array List of paths to generated screenshots.
+     * @var array <p>List of generated screenshot paths.</p>
      */
     public $ImagePathSet;
 
     /**
-     * @var array List of watermarking template IDs if the screenshots are watermarked.
+     * @var array <p>List of template IDs of watermarked screenshots.</p>
      */
     public $WaterMarkDefinition;
 
     /**
-     * @param integer $Definition Sampled screenshot specification ID. For more information, please see [Sampled Screenshot Parameter Template](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-     * @param string $SampleType Sample type. Valid values:
-<li>Percent: Samples at the specified percentage interval.</li>
-<li>Time: Samples at the specified time interval.</li>
-     * @param integer $Interval Sampling interval
-<li>If `SampleType` is `Percent`, this value means taking a screenshot at an interval of the specified percentage.</li>
-<li>If `SampleType` is `Time`, this value means taking a screenshot at an interval of the specified time (in seconds). The first screenshot is always the first video frame.</li>
-     * @param TaskOutputStorage $Storage Storage location of a generated screenshot file.
-     * @param array $ImagePathSet List of paths to generated screenshots.
-     * @param array $WaterMarkDefinition List of watermarking template IDs if the screenshots are watermarked.
+     * @param integer $Definition <p>Sampled screenshot specification ID. Please refer to <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF">sampling screenshot parameter template</a>.</p>
+     * @param string $SampleType <p>Sampling method, valid value:</p><li>Percent: Sampling based on percentage interval.</li><li>Time: Sampling based on time interval.</li>
+     * @param integer $Interval <p>Sampling interval</p><li>When SampleType is Percent, this value indicates the percentage of images.</li><li>When SampleType is Time, this value indicates the time interval for each image, in seconds. The first image is always the first video frame.</li>
+     * @param TaskOutputStorage $Storage <p>Storage location of a file after screenshot.</p>
+     * @param array $ImagePathSet <p>List of generated screenshot paths.</p>
+     * @param array $WaterMarkDefinition <p>List of template IDs of watermarked screenshots.</p>
      */
     function __construct()
     {

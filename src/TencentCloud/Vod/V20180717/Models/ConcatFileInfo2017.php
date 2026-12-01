@@ -18,80 +18,60 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of source file for video splicing (v2017)
+ * Source file information for video stitching (2017)
  *
- * @method integer getErrCode() Obtain Error code
+ * @method integer getErrCode() Obtain Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setErrCode(integer $ErrCode) Set Error code
+<li>Other value: failure.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
  * @method string getMessage() Obtain Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
  * @method void setMessage(string $Message) Set Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getFileId() Obtain ID of source file for video splicing.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setFileId(string $FileId) Set ID of source file for video splicing.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getFileUrl() Obtain Address of source file for video splicing.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setFileUrl(string $FileUrl) Set Address of source file for video splicing.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getFileType() Obtain Format of source file for video splicing.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setFileType(string $FileType) Set Format of source file for video splicing.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method string getFileId() Obtain ID of the source file for video splicing.
+ * @method void setFileId(string $FileId) Set ID of the source file for video splicing.
+ * @method string getFileUrl() Obtain Addresses of the source files for video stitching.
+ * @method void setFileUrl(string $FileUrl) Set Addresses of the source files for video stitching.
+ * @method string getFileType() Obtain Format of the source file for video splicing.
+ * @method void setFileType(string $FileType) Set Format of the source file for video splicing.
  */
 class ConcatFileInfo2017 extends AbstractModel
 {
     /**
-     * @var integer Error code
+     * @var integer Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
      */
     public $ErrCode;
 
     /**
      * @var string Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     public $Message;
 
     /**
-     * @var string ID of source file for video splicing.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string ID of the source file for video splicing.
      */
     public $FileId;
 
     /**
-     * @var string Address of source file for video splicing.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Addresses of the source files for video stitching.
      */
     public $FileUrl;
 
     /**
-     * @var string Format of source file for video splicing.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Format of the source file for video splicing.
      */
     public $FileType;
 
     /**
-     * @param integer $ErrCode Error code
+     * @param integer $ErrCode Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
      * @param string $Message Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $FileId ID of source file for video splicing.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $FileUrl Address of source file for video splicing.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $FileType Format of source file for video splicing.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param string $FileId ID of the source file for video splicing.
+     * @param string $FileUrl Addresses of the source files for video stitching.
+     * @param string $FileType Format of the source file for video splicing.
      */
     function __construct()
     {

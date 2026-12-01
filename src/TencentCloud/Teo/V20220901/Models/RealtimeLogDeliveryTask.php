@@ -18,172 +18,164 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Real-time log delivery task
+ * Real-time log delivery task.
  *
- * @method string getTaskId() Obtain ID of a real-time log shipping task.
- * @method void setTaskId(string $TaskId) Set ID of a real-time log shipping task.
- * @method string getTaskName() Obtain Name of a real-time log shipping task.
- * @method void setTaskName(string $TaskName) Set Name of a real-time log shipping task.
- * @method string getDeliveryStatus() Obtain Status of a real-time log shipping task. Valid values: <li>enabled: enabled;</li><li>disabled: disabled;</li><li>deleted: deleted abnormally. Check whether the destination log set/log topic of Tencent Cloud CLS has been deleted.</li>
- * @method void setDeliveryStatus(string $DeliveryStatus) Set Status of a real-time log shipping task. Valid values: <li>enabled: enabled;</li><li>disabled: disabled;</li><li>deleted: deleted abnormally. Check whether the destination log set/log topic of Tencent Cloud CLS has been deleted.</li>
- * @method string getTaskType() Obtain Type of a real-time log shipping task. Valid values:<li>cls: push to Tencent Cloud CLS;</li><li>custom_endpoint: push to a custom HTTP(S) address;</li><li>s3: push to an AWS S3-compatible bucket address.</li>
- * @method void setTaskType(string $TaskType) Set Type of a real-time log shipping task. Valid values:<li>cls: push to Tencent Cloud CLS;</li><li>custom_endpoint: push to a custom HTTP(S) address;</li><li>s3: push to an AWS S3-compatible bucket address.</li>
- * @method array getEntityList() Obtain List of entities (L7 domain names or L4 proxy instances) corresponding to a real-time log shipping task. Valid value examples: <li>L7 domain name: domain.example.com;</li><li>L4 proxy instance: sid-2s69eb5wcms7.</li>	
- * @method void setEntityList(array $EntityList) Set List of entities (L7 domain names or L4 proxy instances) corresponding to a real-time log shipping task. Valid value examples: <li>L7 domain name: domain.example.com;</li><li>L4 proxy instance: sid-2s69eb5wcms7.</li>	
- * @method string getLogType() Obtain Data shipping type. Valid values: <li>domain: site acceleration logs;</li><li>application: L4 proxy logs;</li><li>web-rateLiming: rate limiting and CC attack defense logs;</li><li>web-attack: managed rule logs;</li><li>web-rule: custom rule logs;</li><li>web-bot: Bot management logs.</li>
- * @method void setLogType(string $LogType) Set Data shipping type. Valid values: <li>domain: site acceleration logs;</li><li>application: L4 proxy logs;</li><li>web-rateLiming: rate limiting and CC attack defense logs;</li><li>web-attack: managed rule logs;</li><li>web-rule: custom rule logs;</li><li>web-bot: Bot management logs.</li>
- * @method string getArea() Obtain Data shipping area. Valid values:<li>mainland: within the Chinese mainland;</li><li>overseas: global (excluding the Chinese mainland).</li>
- * @method void setArea(string $Area) Set Data shipping area. Valid values:<li>mainland: within the Chinese mainland;</li><li>overseas: global (excluding the Chinese mainland).</li>
- * @method array getFields() Obtain List of predefined fields for shipping.
- * @method void setFields(array $Fields) Set List of predefined fields for shipping.
- * @method array getCustomFields() Obtain List of custom fields for shipping.
- * @method void setCustomFields(array $CustomFields) Set List of custom fields for shipping.
- * @method array getDeliveryConditions() Obtain Filter criteria of log shipping.
- * @method void setDeliveryConditions(array $DeliveryConditions) Set Filter criteria of log shipping.
- * @method integer getSample() Obtain Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.
- * @method void setSample(integer $Sample) Set Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.
- * @method LogFormat getLogFormat() Obtain Output format for log delivery. When the output parameter is null, the default format is used, which works as follows:
-<li>When TaskType is 'custom_endpoint', the default format is an array of JSON objects, with each JSON object representing a log entry;</li>
-<li>When TaskType is 's3', the default format is JSON Lines. </li>
-Note: This field may return 'null', which indicates a failure to obtain a valid value.
- * @method void setLogFormat(LogFormat $LogFormat) Set Output format for log delivery. When the output parameter is null, the default format is used, which works as follows:
-<li>When TaskType is 'custom_endpoint', the default format is an array of JSON objects, with each JSON object representing a log entry;</li>
-<li>When TaskType is 's3', the default format is JSON Lines. </li>
-Note: This field may return 'null', which indicates a failure to obtain a valid value.
- * @method CLSTopic getCLS() Obtain Configuration information of the CLS.
-Note: This field may return null, which indicates a failure to obtain a valid value.
- * @method void setCLS(CLSTopic $CLS) Set Configuration information of the CLS.
-Note: This field may return null, which indicates a failure to obtain a valid value.
- * @method CustomEndpoint getCustomEndpoint() Obtain Configuration information of the custom HTTP service.
-Note: This field may return null, which indicates a failure to obtain a valid value.
- * @method void setCustomEndpoint(CustomEndpoint $CustomEndpoint) Set Configuration information of the custom HTTP service.
-Note: This field may return null, which indicates a failure to obtain a valid value.
- * @method S3 getS3() Obtain Configuration information of the AWS S3-compatible bucket.
-Note: This field may return null, which indicates a failure to obtain a valid value.
- * @method void setS3(S3 $S3) Set Configuration information of the AWS S3-compatible bucket.
-Note: This field may return null, which indicates a failure to obtain a valid value.
- * @method string getCreateTime() Obtain Creation time.
- * @method void setCreateTime(string $CreateTime) Set Creation time.
- * @method string getUpdateTime() Obtain Update time.
- * @method void setUpdateTime(string $UpdateTime) Set Update time.
+ * @method string getTaskId() Obtain <p>ID of the real-time log delivery task.</p>
+ * @method void setTaskId(string $TaskId) Set <p>ID of the real-time log delivery task.</p>
+ * @method string getTaskName() Obtain <p>Name of the real-time log delivery task.</p>
+ * @method void setTaskName(string $TaskName) Set <p>Name of the real-time log delivery task.</p>
+ * @method string getDeliveryStatus() Obtain <p>Status of the real-time log delivery task. Valid values:</p><ul><li>`enabled`: enabled;</li><li>`disabled`: disabled;</li><li>`deleted`: abnormally deleted. Check whether the destination Tencent Cloud CLS log set or log topic has been deleted.</li></ul>
+ * @method void setDeliveryStatus(string $DeliveryStatus) Set <p>Status of the real-time log delivery task. Valid values:</p><ul><li>`enabled`: enabled;</li><li>`disabled`: disabled;</li><li>`deleted`: abnormally deleted. Check whether the destination Tencent Cloud CLS log set or log topic has been deleted.</li></ul>
+ * @method string getTaskType() Obtain <p>Type of the real-time log delivery task. Valid values:</p><ul><li>`cls`: deliver to Tencent Cloud CLS;</li><li>`custom_endpoint`: deliver to a custom HTTP(S) endpoint;</li><li>`s3`: deliver to an S3-compatible (SigV4 authentication algorithm compatible) object storage endpoint;</li><li>`aws_s3`: deliver to an AWS S3 bucket;</li><li>`log_analysis`: deliver to EdgeOne Log Analysis.</li></ul>
+ * @method void setTaskType(string $TaskType) Set <p>Type of the real-time log delivery task. Valid values:</p><ul><li>`cls`: deliver to Tencent Cloud CLS;</li><li>`custom_endpoint`: deliver to a custom HTTP(S) endpoint;</li><li>`s3`: deliver to an S3-compatible (SigV4 authentication algorithm compatible) object storage endpoint;</li><li>`aws_s3`: deliver to an AWS S3 bucket;</li><li>`log_analysis`: deliver to EdgeOne Log Analysis.</li></ul>
+ * @method array getEntityList() Obtain <p>List of entities that the real-time log delivery task applies to (Layer 7 domain names or Layer 4 proxy instances). Examples:</p><ul><li>Layer 7 domain name: `domain.example.com`;</li><li>Layer 4 proxy instance: `sid-2s69eb5wcms7`.</li></ul>
+ * @method void setEntityList(array $EntityList) Set <p>List of entities that the real-time log delivery task applies to (Layer 7 domain names or Layer 4 proxy instances). Examples:</p><ul><li>Layer 7 domain name: `domain.example.com`;</li><li>Layer 4 proxy instance: `sid-2s69eb5wcms7`.</li></ul>
+ * @method string getLogType() Obtain <p>Data delivery type. Valid values:</p><ul><li>`l7-access-logs`: Layer 7 access logs;</li><li>`application`: Layer 4 proxy logs;</li><li>`function`: Edge Function execution logs;</li><li>`web-attack`: managed rule logs;</li><li>`domain`: site acceleration logs;</li><li>`web-rateLiming`: rate limiting and CC attack defense logs;</li><li>`web-rule`: custom rule logs;</li><li>`web-bot`: Bot management logs.</li></ul>
+ * @method void setLogType(string $LogType) Set <p>Data delivery type. Valid values:</p><ul><li>`l7-access-logs`: Layer 7 access logs;</li><li>`application`: Layer 4 proxy logs;</li><li>`function`: Edge Function execution logs;</li><li>`web-attack`: managed rule logs;</li><li>`domain`: site acceleration logs;</li><li>`web-rateLiming`: rate limiting and CC attack defense logs;</li><li>`web-rule`: custom rule logs;</li><li>`web-bot`: Bot management logs.</li></ul>
+ * @method string getArea() Obtain <p>Data delivery area. Valid values:</p><ul><li>`mainland`: Chinese mainland;</li><li>`overseas`: Global (excluding the Chinese mainland).</li></ul>
+ * @method void setArea(string $Area) Set <p>Data delivery area. Valid values:</p><ul><li>`mainland`: Chinese mainland;</li><li>`overseas`: Global (excluding the Chinese mainland).</li></ul>
+ * @method array getFields() Obtain <p>List of preset fields to deliver.</p>
+ * @method void setFields(array $Fields) Set <p>List of preset fields to deliver.</p>
+ * @method array getCustomFields() Obtain <p>List of custom fields to deliver.</p>
+ * @method void setCustomFields(array $CustomFields) Set <p>List of custom fields to deliver.</p>
+ * @method array getCustomExpressionFields() Obtain <p>List of custom expression fields to deliver.</p>
+ * @method void setCustomExpressionFields(array $CustomExpressionFields) Set <p>List of custom expression fields to deliver.</p>
+ * @method array getDeliveryConditions() Obtain <p>Filter conditions for log delivery.</p>
+ * @method void setDeliveryConditions(array $DeliveryConditions) Set <p>Filter conditions for log delivery.</p>
+ * @method integer getSample() Obtain <p>Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
+ * @method void setSample(integer $Sample) Set <p>Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
+ * @method LogFormat getLogFormat() Obtain <p>Output format for log delivery. A null value indicates the default format. The default format logic is as follows:</p><ul><li>When `TaskType` is `custom_endpoint`, the default format is an array of JSON objects, each JSON object represents a log entry;</li><li>When `TaskType` is `s3`, the default format is JSON Lines.</li></ul>
+ * @method void setLogFormat(LogFormat $LogFormat) Set <p>Output format for log delivery. A null value indicates the default format. The default format logic is as follows:</p><ul><li>When `TaskType` is `custom_endpoint`, the default format is an array of JSON objects, each JSON object represents a log entry;</li><li>When `TaskType` is `s3`, the default format is JSON Lines.</li></ul>
+ * @method CLSTopic getCLS() Obtain <p>Configuration of CLS.</p>
+ * @method void setCLS(CLSTopic $CLS) Set <p>Configuration of CLS.</p>
+ * @method CustomEndpoint getCustomEndpoint() Obtain <p>Configuration of the custom HTTP service.</p>
+ * @method void setCustomEndpoint(CustomEndpoint $CustomEndpoint) Set <p>Configuration of the custom HTTP service.</p>
+ * @method S3 getS3() Obtain <p>Configuration of the S3-compatible (SigV4 authentication algorithm compatible) object storage.</p>
+ * @method void setS3(S3 $S3) Set <p>Configuration of the S3-compatible (SigV4 authentication algorithm compatible) object storage.</p>
+ * @method AWSS3 getAWSS3() Obtain <p>Configuration of the AWS S3 object storage. It uses IAM role authorization, requires no long-term key, and applies only to AWS native S3.</p>
+ * @method void setAWSS3(AWSS3 $AWSS3) Set <p>Configuration of the AWS S3 object storage. It uses IAM role authorization, requires no long-term key, and applies only to AWS native S3.</p>
+ * @method string getCreateTime() Obtain <p>Creation time.</p>
+ * @method void setCreateTime(string $CreateTime) Set <p>Creation time.</p>
+ * @method string getUpdateTime() Obtain <p>Update time.</p>
+ * @method void setUpdateTime(string $UpdateTime) Set <p>Update time.</p>
  */
 class RealtimeLogDeliveryTask extends AbstractModel
 {
     /**
-     * @var string ID of a real-time log shipping task.
+     * @var string <p>ID of the real-time log delivery task.</p>
      */
     public $TaskId;
 
     /**
-     * @var string Name of a real-time log shipping task.
+     * @var string <p>Name of the real-time log delivery task.</p>
      */
     public $TaskName;
 
     /**
-     * @var string Status of a real-time log shipping task. Valid values: <li>enabled: enabled;</li><li>disabled: disabled;</li><li>deleted: deleted abnormally. Check whether the destination log set/log topic of Tencent Cloud CLS has been deleted.</li>
+     * @var string <p>Status of the real-time log delivery task. Valid values:</p><ul><li>`enabled`: enabled;</li><li>`disabled`: disabled;</li><li>`deleted`: abnormally deleted. Check whether the destination Tencent Cloud CLS log set or log topic has been deleted.</li></ul>
      */
     public $DeliveryStatus;
 
     /**
-     * @var string Type of a real-time log shipping task. Valid values:<li>cls: push to Tencent Cloud CLS;</li><li>custom_endpoint: push to a custom HTTP(S) address;</li><li>s3: push to an AWS S3-compatible bucket address.</li>
+     * @var string <p>Type of the real-time log delivery task. Valid values:</p><ul><li>`cls`: deliver to Tencent Cloud CLS;</li><li>`custom_endpoint`: deliver to a custom HTTP(S) endpoint;</li><li>`s3`: deliver to an S3-compatible (SigV4 authentication algorithm compatible) object storage endpoint;</li><li>`aws_s3`: deliver to an AWS S3 bucket;</li><li>`log_analysis`: deliver to EdgeOne Log Analysis.</li></ul>
      */
     public $TaskType;
 
     /**
-     * @var array List of entities (L7 domain names or L4 proxy instances) corresponding to a real-time log shipping task. Valid value examples: <li>L7 domain name: domain.example.com;</li><li>L4 proxy instance: sid-2s69eb5wcms7.</li>	
+     * @var array <p>List of entities that the real-time log delivery task applies to (Layer 7 domain names or Layer 4 proxy instances). Examples:</p><ul><li>Layer 7 domain name: `domain.example.com`;</li><li>Layer 4 proxy instance: `sid-2s69eb5wcms7`.</li></ul>
      */
     public $EntityList;
 
     /**
-     * @var string Data shipping type. Valid values: <li>domain: site acceleration logs;</li><li>application: L4 proxy logs;</li><li>web-rateLiming: rate limiting and CC attack defense logs;</li><li>web-attack: managed rule logs;</li><li>web-rule: custom rule logs;</li><li>web-bot: Bot management logs.</li>
+     * @var string <p>Data delivery type. Valid values:</p><ul><li>`l7-access-logs`: Layer 7 access logs;</li><li>`application`: Layer 4 proxy logs;</li><li>`function`: Edge Function execution logs;</li><li>`web-attack`: managed rule logs;</li><li>`domain`: site acceleration logs;</li><li>`web-rateLiming`: rate limiting and CC attack defense logs;</li><li>`web-rule`: custom rule logs;</li><li>`web-bot`: Bot management logs.</li></ul>
      */
     public $LogType;
 
     /**
-     * @var string Data shipping area. Valid values:<li>mainland: within the Chinese mainland;</li><li>overseas: global (excluding the Chinese mainland).</li>
+     * @var string <p>Data delivery area. Valid values:</p><ul><li>`mainland`: Chinese mainland;</li><li>`overseas`: Global (excluding the Chinese mainland).</li></ul>
      */
     public $Area;
 
     /**
-     * @var array List of predefined fields for shipping.
+     * @var array <p>List of preset fields to deliver.</p>
      */
     public $Fields;
 
     /**
-     * @var array List of custom fields for shipping.
+     * @var array <p>List of custom fields to deliver.</p>
      */
     public $CustomFields;
 
     /**
-     * @var array Filter criteria of log shipping.
+     * @var array <p>List of custom expression fields to deliver.</p>
+     */
+    public $CustomExpressionFields;
+
+    /**
+     * @var array <p>Filter conditions for log delivery.</p>
      */
     public $DeliveryConditions;
 
     /**
-     * @var integer Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.
+     * @var integer <p>Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
      */
     public $Sample;
 
     /**
-     * @var LogFormat Output format for log delivery. When the output parameter is null, the default format is used, which works as follows:
-<li>When TaskType is 'custom_endpoint', the default format is an array of JSON objects, with each JSON object representing a log entry;</li>
-<li>When TaskType is 's3', the default format is JSON Lines. </li>
-Note: This field may return 'null', which indicates a failure to obtain a valid value.
+     * @var LogFormat <p>Output format for log delivery. A null value indicates the default format. The default format logic is as follows:</p><ul><li>When `TaskType` is `custom_endpoint`, the default format is an array of JSON objects, each JSON object represents a log entry;</li><li>When `TaskType` is `s3`, the default format is JSON Lines.</li></ul>
      */
     public $LogFormat;
 
     /**
-     * @var CLSTopic Configuration information of the CLS.
-Note: This field may return null, which indicates a failure to obtain a valid value.
+     * @var CLSTopic <p>Configuration of CLS.</p>
      */
     public $CLS;
 
     /**
-     * @var CustomEndpoint Configuration information of the custom HTTP service.
-Note: This field may return null, which indicates a failure to obtain a valid value.
+     * @var CustomEndpoint <p>Configuration of the custom HTTP service.</p>
      */
     public $CustomEndpoint;
 
     /**
-     * @var S3 Configuration information of the AWS S3-compatible bucket.
-Note: This field may return null, which indicates a failure to obtain a valid value.
+     * @var S3 <p>Configuration of the S3-compatible (SigV4 authentication algorithm compatible) object storage.</p>
      */
     public $S3;
 
     /**
-     * @var string Creation time.
+     * @var AWSS3 <p>Configuration of the AWS S3 object storage. It uses IAM role authorization, requires no long-term key, and applies only to AWS native S3.</p>
+     */
+    public $AWSS3;
+
+    /**
+     * @var string <p>Creation time.</p>
      */
     public $CreateTime;
 
     /**
-     * @var string Update time.
+     * @var string <p>Update time.</p>
      */
     public $UpdateTime;
 
     /**
-     * @param string $TaskId ID of a real-time log shipping task.
-     * @param string $TaskName Name of a real-time log shipping task.
-     * @param string $DeliveryStatus Status of a real-time log shipping task. Valid values: <li>enabled: enabled;</li><li>disabled: disabled;</li><li>deleted: deleted abnormally. Check whether the destination log set/log topic of Tencent Cloud CLS has been deleted.</li>
-     * @param string $TaskType Type of a real-time log shipping task. Valid values:<li>cls: push to Tencent Cloud CLS;</li><li>custom_endpoint: push to a custom HTTP(S) address;</li><li>s3: push to an AWS S3-compatible bucket address.</li>
-     * @param array $EntityList List of entities (L7 domain names or L4 proxy instances) corresponding to a real-time log shipping task. Valid value examples: <li>L7 domain name: domain.example.com;</li><li>L4 proxy instance: sid-2s69eb5wcms7.</li>	
-     * @param string $LogType Data shipping type. Valid values: <li>domain: site acceleration logs;</li><li>application: L4 proxy logs;</li><li>web-rateLiming: rate limiting and CC attack defense logs;</li><li>web-attack: managed rule logs;</li><li>web-rule: custom rule logs;</li><li>web-bot: Bot management logs.</li>
-     * @param string $Area Data shipping area. Valid values:<li>mainland: within the Chinese mainland;</li><li>overseas: global (excluding the Chinese mainland).</li>
-     * @param array $Fields List of predefined fields for shipping.
-     * @param array $CustomFields List of custom fields for shipping.
-     * @param array $DeliveryConditions Filter criteria of log shipping.
-     * @param integer $Sample Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.
-     * @param LogFormat $LogFormat Output format for log delivery. When the output parameter is null, the default format is used, which works as follows:
-<li>When TaskType is 'custom_endpoint', the default format is an array of JSON objects, with each JSON object representing a log entry;</li>
-<li>When TaskType is 's3', the default format is JSON Lines. </li>
-Note: This field may return 'null', which indicates a failure to obtain a valid value.
-     * @param CLSTopic $CLS Configuration information of the CLS.
-Note: This field may return null, which indicates a failure to obtain a valid value.
-     * @param CustomEndpoint $CustomEndpoint Configuration information of the custom HTTP service.
-Note: This field may return null, which indicates a failure to obtain a valid value.
-     * @param S3 $S3 Configuration information of the AWS S3-compatible bucket.
-Note: This field may return null, which indicates a failure to obtain a valid value.
-     * @param string $CreateTime Creation time.
-     * @param string $UpdateTime Update time.
+     * @param string $TaskId <p>ID of the real-time log delivery task.</p>
+     * @param string $TaskName <p>Name of the real-time log delivery task.</p>
+     * @param string $DeliveryStatus <p>Status of the real-time log delivery task. Valid values:</p><ul><li>`enabled`: enabled;</li><li>`disabled`: disabled;</li><li>`deleted`: abnormally deleted. Check whether the destination Tencent Cloud CLS log set or log topic has been deleted.</li></ul>
+     * @param string $TaskType <p>Type of the real-time log delivery task. Valid values:</p><ul><li>`cls`: deliver to Tencent Cloud CLS;</li><li>`custom_endpoint`: deliver to a custom HTTP(S) endpoint;</li><li>`s3`: deliver to an S3-compatible (SigV4 authentication algorithm compatible) object storage endpoint;</li><li>`aws_s3`: deliver to an AWS S3 bucket;</li><li>`log_analysis`: deliver to EdgeOne Log Analysis.</li></ul>
+     * @param array $EntityList <p>List of entities that the real-time log delivery task applies to (Layer 7 domain names or Layer 4 proxy instances). Examples:</p><ul><li>Layer 7 domain name: `domain.example.com`;</li><li>Layer 4 proxy instance: `sid-2s69eb5wcms7`.</li></ul>
+     * @param string $LogType <p>Data delivery type. Valid values:</p><ul><li>`l7-access-logs`: Layer 7 access logs;</li><li>`application`: Layer 4 proxy logs;</li><li>`function`: Edge Function execution logs;</li><li>`web-attack`: managed rule logs;</li><li>`domain`: site acceleration logs;</li><li>`web-rateLiming`: rate limiting and CC attack defense logs;</li><li>`web-rule`: custom rule logs;</li><li>`web-bot`: Bot management logs.</li></ul>
+     * @param string $Area <p>Data delivery area. Valid values:</p><ul><li>`mainland`: Chinese mainland;</li><li>`overseas`: Global (excluding the Chinese mainland).</li></ul>
+     * @param array $Fields <p>List of preset fields to deliver.</p>
+     * @param array $CustomFields <p>List of custom fields to deliver.</p>
+     * @param array $CustomExpressionFields <p>List of custom expression fields to deliver.</p>
+     * @param array $DeliveryConditions <p>Filter conditions for log delivery.</p>
+     * @param integer $Sample <p>Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
+     * @param LogFormat $LogFormat <p>Output format for log delivery. A null value indicates the default format. The default format logic is as follows:</p><ul><li>When `TaskType` is `custom_endpoint`, the default format is an array of JSON objects, each JSON object represents a log entry;</li><li>When `TaskType` is `s3`, the default format is JSON Lines.</li></ul>
+     * @param CLSTopic $CLS <p>Configuration of CLS.</p>
+     * @param CustomEndpoint $CustomEndpoint <p>Configuration of the custom HTTP service.</p>
+     * @param S3 $S3 <p>Configuration of the S3-compatible (SigV4 authentication algorithm compatible) object storage.</p>
+     * @param AWSS3 $AWSS3 <p>Configuration of the AWS S3 object storage. It uses IAM role authorization, requires no long-term key, and applies only to AWS native S3.</p>
+     * @param string $CreateTime <p>Creation time.</p>
+     * @param string $UpdateTime <p>Update time.</p>
      */
     function __construct()
     {
@@ -239,6 +231,15 @@ Note: This field may return null, which indicates a failure to obtain a valid va
             }
         }
 
+        if (array_key_exists("CustomExpressionFields",$param) and $param["CustomExpressionFields"] !== null) {
+            $this->CustomExpressionFields = [];
+            foreach ($param["CustomExpressionFields"] as $key => $value){
+                $obj = new CustomExpressionField();
+                $obj->deserialize($value);
+                array_push($this->CustomExpressionFields, $obj);
+            }
+        }
+
         if (array_key_exists("DeliveryConditions",$param) and $param["DeliveryConditions"] !== null) {
             $this->DeliveryConditions = [];
             foreach ($param["DeliveryConditions"] as $key => $value){
@@ -270,6 +271,11 @@ Note: This field may return null, which indicates a failure to obtain a valid va
         if (array_key_exists("S3",$param) and $param["S3"] !== null) {
             $this->S3 = new S3();
             $this->S3->deserialize($param["S3"]);
+        }
+
+        if (array_key_exists("AWSS3",$param) and $param["AWSS3"] !== null) {
+            $this->AWSS3 = new AWSS3();
+            $this->AWSS3->deserialize($param["AWSS3"]);
         }
 
         if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {

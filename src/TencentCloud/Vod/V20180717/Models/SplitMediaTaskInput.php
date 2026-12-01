@@ -18,30 +18,30 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input information of a video splitting task.
+ * Input information of the video splitting task
  *
  * @method string getFileId() Obtain Video ID.
  * @method void setFileId(string $FileId) Set Video ID.
- * @method float getStartTimeOffset() Obtain Offset of the video splitting start time in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will start at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will start at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will start at the nth second before the end of the original video.</li>
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Offset of the video splitting start time in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will start at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will start at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will start at the nth second before the end of the original video.</li>
- * @method float getEndTimeOffset() Obtain Offset of the video splitting end time in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will end at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will end at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will end at the nth second before the end of the original video.</li>
- * @method void setEndTimeOffset(float $EndTimeOffset) Set Offset of the video splitting end time in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will end at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will end at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will end at the nth second before the end of the original video.</li>
- * @method string getProcedureName() Obtain [Task flow template](https://intl.cloud.tencent.com/document/product/266/33931?lang=en&pg=) name, which should be entered if you want to perform a task flow on the generated new video.
- * @method void setProcedureName(string $ProcedureName) Set [Task flow template](https://intl.cloud.tencent.com/document/product/266/33931?lang=en&pg=) name, which should be entered if you want to perform a task flow on the generated new video.
- * @method SplitMediaOutputConfig getOutputConfig() Obtain Output information of a video splitting task.
- * @method void setOutputConfig(SplitMediaOutputConfig $OutputConfig) Set Output information of a video splitting task.
+ * @method float getStartTimeOffset() Obtain Start time offset of video splitting, in seconds.
+<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of video splitting, in seconds.
+<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
+ * @method float getEndTimeOffset() Obtain End time offset of video splitting, in seconds.
+<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
+<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of video splitting, in seconds.
+<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
+<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
+ * @method string getProcedureName() Obtain [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
+ * @method void setProcedureName(string $ProcedureName) Set [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
+ * @method SplitMediaOutputConfig getOutputConfig() Obtain Output information of video splitting.
+ * @method void setOutputConfig(SplitMediaOutputConfig $OutputConfig) Set Output information of video splitting.
  */
 class SplitMediaTaskInput extends AbstractModel
 {
@@ -51,43 +51,43 @@ class SplitMediaTaskInput extends AbstractModel
     public $FileId;
 
     /**
-     * @var float Offset of the video splitting start time in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will start at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will start at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will start at the nth second before the end of the original video.</li>
+     * @var float Start time offset of video splitting, in seconds.
+<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
      */
     public $StartTimeOffset;
 
     /**
-     * @var float Offset of the video splitting end time in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will end at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will end at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will end at the nth second before the end of the original video.</li>
+     * @var float End time offset of video splitting, in seconds.
+<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
+<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
      */
     public $EndTimeOffset;
 
     /**
-     * @var string [Task flow template](https://intl.cloud.tencent.com/document/product/266/33931?lang=en&pg=) name, which should be entered if you want to perform a task flow on the generated new video.
+     * @var string [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
      */
     public $ProcedureName;
 
     /**
-     * @var SplitMediaOutputConfig Output information of a video splitting task.
+     * @var SplitMediaOutputConfig Output information of video splitting.
      */
     public $OutputConfig;
 
     /**
      * @param string $FileId Video ID.
-     * @param float $StartTimeOffset Offset of the video splitting start time in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will start at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will start at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will start at the nth second before the end of the original video.</li>
-     * @param float $EndTimeOffset Offset of the video splitting end time in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will end at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will end at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will end at the nth second before the end of the original video.</li>
-     * @param string $ProcedureName [Task flow template](https://intl.cloud.tencent.com/document/product/266/33931?lang=en&pg=) name, which should be entered if you want to perform a task flow on the generated new video.
-     * @param SplitMediaOutputConfig $OutputConfig Output information of a video splitting task.
+     * @param float $StartTimeOffset Start time offset of video splitting, in seconds.
+<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
+     * @param float $EndTimeOffset End time offset of video splitting, in seconds.
+<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
+<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
+     * @param string $ProcedureName [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
+     * @param SplitMediaOutputConfig $OutputConfig Output information of video splitting.
      */
     function __construct()
     {

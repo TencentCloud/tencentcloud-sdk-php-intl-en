@@ -20,54 +20,54 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeClientUploadAccelerationUsageData request structure.
  *
- * @method string getStartTime() Obtain The start date for the query in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format).
- * @method void setStartTime(string $StartTime) Set The start date for the query in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format).
- * @method string getEndTime() Obtain The end date for the query in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format). The end date must be later than the start date.
- * @method void setEndTime(string $EndTime) Set The end date for the query in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format). The end date must be later than the start date.
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getType() Obtain The client upload acceleration type. Valid values:
-<li> AccelerationWithHTTP: Acceleration of HTTP transmission</li>
-<li> AccelerationWithQUIC: Acceleration of QUIC transmission</li>
-If you do not specify this parameter, the usage of both types will be queried.
- * @method void setType(string $Type) Set The client upload acceleration type. Valid values:
-<li> AccelerationWithHTTP: Acceleration of HTTP transmission</li>
-<li> AccelerationWithQUIC: Acceleration of QUIC transmission</li>
-If you do not specify this parameter, the usage of both types will be queried.
+ * @method string getStartTime() Obtain Start date. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+ * @method void setStartTime(string $StartTime) Set Start date. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+ * @method string getEndTime() Obtain End date, which should be greater than or equal to the start date. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+ * @method void setEndTime(string $EndTime) Set End date, which should be greater than or equal to the start date. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
+ * @method string getType() Obtain Client upload acceleration type. Valid values:
+<li> AccelerationWithHTTP: upload acceleration over HTTP transmission method.</li>
+<li> AccelerationWithQUIC: Upload acceleration over QUIC transmission mode.</li>
+Default query for the amount of all acceleration types.
+ * @method void setType(string $Type) Set Client upload acceleration type. Valid values:
+<li> AccelerationWithHTTP: upload acceleration over HTTP transmission method.</li>
+<li> AccelerationWithQUIC: Upload acceleration over QUIC transmission mode.</li>
+Default query for the amount of all acceleration types.
  */
 class DescribeClientUploadAccelerationUsageDataRequest extends AbstractModel
 {
     /**
-     * @var string The start date for the query in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format).
+     * @var string Start date. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
      */
     public $StartTime;
 
     /**
-     * @var string The end date for the query in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format). The end date must be later than the start date.
+     * @var string End date, which should be greater than or equal to the start date. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
      */
     public $EndTime;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
      */
     public $SubAppId;
 
     /**
-     * @var string The client upload acceleration type. Valid values:
-<li> AccelerationWithHTTP: Acceleration of HTTP transmission</li>
-<li> AccelerationWithQUIC: Acceleration of QUIC transmission</li>
-If you do not specify this parameter, the usage of both types will be queried.
+     * @var string Client upload acceleration type. Valid values:
+<li> AccelerationWithHTTP: upload acceleration over HTTP transmission method.</li>
+<li> AccelerationWithQUIC: Upload acceleration over QUIC transmission mode.</li>
+Default query for the amount of all acceleration types.
      */
     public $Type;
 
     /**
-     * @param string $StartTime The start date for the query in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format).
-     * @param string $EndTime The end date for the query in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format). The end date must be later than the start date.
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $Type The client upload acceleration type. Valid values:
-<li> AccelerationWithHTTP: Acceleration of HTTP transmission</li>
-<li> AccelerationWithQUIC: Acceleration of QUIC transmission</li>
-If you do not specify this parameter, the usage of both types will be queried.
+     * @param string $StartTime Start date. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+     * @param string $EndTime End date, which should be greater than or equal to the start date. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
+     * @param string $Type Client upload acceleration type. Valid values:
+<li> AccelerationWithHTTP: upload acceleration over HTTP transmission method.</li>
+<li> AccelerationWithQUIC: Upload acceleration over QUIC transmission mode.</li>
+Default query for the amount of all acceleration types.
      */
     function __construct()
     {

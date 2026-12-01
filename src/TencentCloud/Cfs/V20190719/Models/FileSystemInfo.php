@@ -20,238 +20,266 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Basic information of a file system
  *
- * @method string getCreationTime() Obtain Creation time
- * @method void setCreationTime(string $CreationTime) Set Creation time
- * @method string getCreationToken() Obtain Custom name
- * @method void setCreationToken(string $CreationToken) Set Custom name
- * @method string getFileSystemId() Obtain File system ID
- * @method void setFileSystemId(string $FileSystemId) Set File system ID
- * @method string getLifeCycleState() Obtain File system status. Valid values:
-- creating
-- mounting
-- create_failed
-- available
-- unserviced
-- upgrading
- * @method void setLifeCycleState(string $LifeCycleState) Set File system status. Valid values:
-- creating
-- mounting
-- create_failed
-- available
-- unserviced
-- upgrading
- * @method integer getSizeByte() Obtain Used file system capacity
- * @method void setSizeByte(integer $SizeByte) Set Used file system capacity
- * @method integer getSizeLimit() Obtain Maximum storage limit of a file system
- * @method void setSizeLimit(integer $SizeLimit) Set Maximum storage limit of a file system
- * @method integer getZoneId() Obtain Region ID
- * @method void setZoneId(integer $ZoneId) Set Region ID
- * @method string getZone() Obtain Region name
- * @method void setZone(string $Zone) Set Region name
- * @method string getProtocol() Obtain File system protocol type
- * @method void setProtocol(string $Protocol) Set File system protocol type
- * @method string getStorageType() Obtain File system storage class
- * @method void setStorageType(string $StorageType) Set File system storage class
- * @method string getStorageResourcePkg() Obtain Prepaid storage pack bound with the file system
- * @method void setStorageResourcePkg(string $StorageResourcePkg) Set Prepaid storage pack bound with the file system
- * @method string getBandwidthResourcePkg() Obtain Prepaid bandwidth pack bound to a file system (not supported currently)
- * @method void setBandwidthResourcePkg(string $BandwidthResourcePkg) Set Prepaid bandwidth pack bound to a file system (not supported currently)
- * @method PGroup getPGroup() Obtain Information of permission groups bound to a file system
- * @method void setPGroup(PGroup $PGroup) Set Information of permission groups bound to a file system
- * @method string getFsName() Obtain Custom name
- * @method void setFsName(string $FsName) Set Custom name
- * @method boolean getEncrypted() Obtain Whether a file system is encrypted
- * @method void setEncrypted(boolean $Encrypted) Set Whether a file system is encrypted
- * @method string getKmsKeyId() Obtain Key used for encryption, which can be the key ID or ARN
- * @method void setKmsKeyId(string $KmsKeyId) Set Key used for encryption, which can be the key ID or ARN
- * @method integer getAppId() Obtain Application ID
- * @method void setAppId(integer $AppId) Set Application ID
- * @method float getBandwidthLimit() Obtain The upper limit on the file system’s throughput, which is determined based on its current usage, and bound resource packs for both storage and throughput
- * @method void setBandwidthLimit(float $BandwidthLimit) Set The upper limit on the file system’s throughput, which is determined based on its current usage, and bound resource packs for both storage and throughput
- * @method string getAutoSnapshotPolicyId() Obtain 
- * @method void setAutoSnapshotPolicyId(string $AutoSnapshotPolicyId) Set 
- * @method string getSnapStatus() Obtain 
- * @method void setSnapStatus(string $SnapStatus) Set 
- * @method integer getCapacity() Obtain Total capacity of the file system
- * @method void setCapacity(integer $Capacity) Set Total capacity of the file system
- * @method array getTags() Obtain File system tag list
- * @method void setTags(array $Tags) Set File system tag list
- * @method string getTieringState() Obtain The lifecycle management status of a file system.
- * @method void setTieringState(string $TieringState) Set The lifecycle management status of a file system.
- * @method TieringDetailInfo getTieringDetail() Obtain The details about tiered storage.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTieringDetail(TieringDetailInfo $TieringDetail) Set The details about tiered storage.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method AutoScaleUpRule getAutoScaleUpRule() Obtain 
- * @method void setAutoScaleUpRule(AutoScaleUpRule $AutoScaleUpRule) Set 
+ * @method string getCreationTime() Obtain <p>Creation time.</p>
+ * @method void setCreationTime(string $CreationTime) Set <p>Creation time.</p>
+ * @method string getCreationToken() Obtain <p>User-defined name.</p>
+ * @method void setCreationToken(string $CreationToken) Set <p>User-defined name.</p>
+ * @method string getFileSystemId() Obtain <p>File system ID.</p>
+ * @method void setFileSystemId(string $FileSystemId) Set <p>File system ID.</p>
+ * @method string getLifeCycleState() Obtain <p>File system status. Valid values:</p><ul><li>creating: Creating</li><li>mounting: Mounting</li><li>create_failed: Failed to create</li><li>available: Available</li><li>unserviced: Service suspended</li><li>upgrading: Upgrading</li></ul>
+ * @method void setLifeCycleState(string $LifeCycleState) Set <p>File system status. Valid values:</p><ul><li>creating: Creating</li><li>mounting: Mounting</li><li>create_failed: Failed to create</li><li>available: Available</li><li>unserviced: Service suspended</li><li>upgrading: Upgrading</li></ul>
+ * @method integer getSizeByte() Obtain <p>Used capacity of the file system. Unit: Byte.</p>
+ * @method void setSizeByte(integer $SizeByte) Set <p>Used capacity of the file system. Unit: Byte.</p>
+ * @method integer getSizeLimit() Obtain <p>File system space limit. Unit: GiB.</p>
+ * @method void setSizeLimit(integer $SizeLimit) Set <p>File system space limit. Unit: GiB.</p>
+ * @method integer getZoneId() Obtain <p>Region ID.</p>
+ * @method void setZoneId(integer $ZoneId) Set <p>Region ID.</p>
+ * @method string getZone() Obtain <p>Region name.</p>
+ * @method void setZone(string $Zone) Set <p>Region name.</p>
+ * @method string getProtocol() Obtain <p>File system protocol type. Valid values: NFS, CIFS, and TURBO.</p>
+ * @method void setProtocol(string $Protocol) Set <p>File system protocol type. Valid values: NFS, CIFS, and TURBO.</p>
+ * @method string getStorageType() Obtain <p>Storage type. Valid values: HP: General performance; SD: General standard; TP: turbo performance; TB: turbo standard; THP: Throughput.</p>
+ * @method void setStorageType(string $StorageType) Set <p>Storage type. Valid values: HP: General performance; SD: General standard; TP: turbo performance; TB: turbo standard; THP: Throughput.</p>
+ * @method string getStorageResourcePkg() Obtain <p>Prepaid storage pack bound to the file system.</p>
+ * @method void setStorageResourcePkg(string $StorageResourcePkg) Set <p>Prepaid storage pack bound to the file system.</p>
+ * @method string getBandwidthResourcePkg() Obtain <p>Prepaid bandwidth pack bound to the file system (not supported yet).</p>
+ * @method void setBandwidthResourcePkg(string $BandwidthResourcePkg) Set <p>Prepaid bandwidth pack bound to the file system (not supported yet).</p>
+ * @method PGroup getPGroup() Obtain <p>Information of the permission group bound to the file system.</p>
+ * @method void setPGroup(PGroup $PGroup) Set <p>Information of the permission group bound to the file system.</p>
+ * @method string getFsName() Obtain <p>User-defined name.</p>
+ * @method void setFsName(string $FsName) Set <p>User-defined name.</p>
+ * @method boolean getEncrypted() Obtain <p>Whether the file system is encrypted. true: encrypted; false: not encrypted.</p>
+ * @method void setEncrypted(boolean $Encrypted) Set <p>Whether the file system is encrypted. true: encrypted; false: not encrypted.</p>
+ * @method string getKmsKeyId() Obtain <p>Key used for encryption, which can be the key ID or ARN.</p>
+ * @method void setKmsKeyId(string $KmsKeyId) Set <p>Key used for encryption, which can be the key ID or ARN.</p>
+ * @method integer getAppId() Obtain <p>Application ID.</p>
+ * @method void setAppId(integer $AppId) Set <p>Application ID.</p>
+ * @method float getBandwidthLimit() Obtain <p>Maximum file system throughput, which is determined by the current used storage capacity of the file system, the bound storage pack, and the throughput pack. Unit: MiB/s.</p>
+ * @method void setBandwidthLimit(float $BandwidthLimit) Set <p>Maximum file system throughput, which is determined by the current used storage capacity of the file system, the bound storage pack, and the throughput pack. Unit: MiB/s.</p>
+ * @method string getAutoSnapshotPolicyId() Obtain <p>Snapshot policy associated with the file system.</p>
+ * @method void setAutoSnapshotPolicyId(string $AutoSnapshotPolicyId) Set <p>Snapshot policy associated with the file system.</p>
+ * @method string getSnapStatus() Obtain <p>Snapshot processing status of the file system. snapping: snapshot in progress; normal: normal status.</p>
+ * @method void setSnapStatus(string $SnapStatus) Set <p>Snapshot processing status of the file system. snapping: snapshot in progress; normal: normal status.</p>
+ * @method integer getCapacity() Obtain <p>Maximum capacity specification of the file system.<br>Unit: GiB.</p>
+ * @method void setCapacity(integer $Capacity) Set <p>Maximum capacity specification of the file system.<br>Unit: GiB.</p>
+ * @method array getTags() Obtain <p>List of file system tags.</p>
+ * @method void setTags(array $Tags) Set <p>List of file system tags.</p>
+ * @method string getTieringState() Obtain <p>Lifecycle management status of the file system.<br>NotAvailable: Unavailable.<br>Available: Available.</p>
+ * @method void setTieringState(string $TieringState) Set <p>Lifecycle management status of the file system.<br>NotAvailable: Unavailable.<br>Available: Available.</p>
+ * @method TieringDetailInfo getTieringDetail() Obtain <p>Tiered storage details.</p>
+ * @method void setTieringDetail(TieringDetailInfo $TieringDetail) Set <p>Tiered storage details.</p>
+ * @method AutoScaleUpRule getAutoScaleUpRule() Obtain <p>Automatic scaling policy of the file system.</p>
+ * @method void setAutoScaleUpRule(AutoScaleUpRule $AutoScaleUpRule) Set <p>Automatic scaling policy of the file system.</p>
+ * @method string getVersion() Obtain <p>File system version.</p>
+ * @method void setVersion(string $Version) Set <p>File system version.</p>
+ * @method array getExstraPerformanceInfo() Obtain <p>Additional performance information.</p>
+ * @method void setExstraPerformanceInfo(array $ExstraPerformanceInfo) Set <p>Additional performance information.</p>
+ * @method string getMetaType() Obtain <p>basic: standard metadata type.<br>enhanced: enhanced metadata type.</p>
+ * @method void setMetaType(string $MetaType) Set <p>basic: standard metadata type.<br>enhanced: enhanced metadata type.</p>
+ * @method string getScenario() Obtain <p>Business scenario.</p><p>Valid values:</p><ul><li>AgentSandbox: Create AgentCFS.</li></ul>
+ * @method void setScenario(string $Scenario) Set <p>Business scenario.</p><p>Valid values:</p><ul><li>AgentSandbox: Create AgentCFS.</li></ul>
+ * @method float getFullDeleteCapacityUsage() Obtain <p>Overfull deletion capacity ratio. 0.0 indicates disabled.</p><p>Value range: [0.0, 1.0].</p>
+ * @method void setFullDeleteCapacityUsage(float $FullDeleteCapacityUsage) Set <p>Overfull deletion capacity ratio. 0.0 indicates disabled.</p><p>Value range: [0.0, 1.0].</p>
+ * @method integer getFullDeleteMinTtl() Obtain <p>Minimum survival time before overfull deletion, in seconds.</p><p>Unit: seconds.</p>
+ * @method void setFullDeleteMinTtl(integer $FullDeleteMinTtl) Set <p>Minimum survival time before overfull deletion, in seconds.</p><p>Unit: seconds.</p>
+ * @method integer getExpireDeleteTtl() Obtain <p>Expiration deletion TTL, in seconds. 0 indicates disabled.</p><p>Unit: seconds.</p>
+ * @method void setExpireDeleteTtl(integer $ExpireDeleteTtl) Set <p>Expiration deletion TTL, in seconds. 0 indicates disabled.</p><p>Unit: seconds.</p>
  */
 class FileSystemInfo extends AbstractModel
 {
     /**
-     * @var string Creation time
+     * @var string <p>Creation time.</p>
      */
     public $CreationTime;
 
     /**
-     * @var string Custom name
+     * @var string <p>User-defined name.</p>
      */
     public $CreationToken;
 
     /**
-     * @var string File system ID
+     * @var string <p>File system ID.</p>
      */
     public $FileSystemId;
 
     /**
-     * @var string File system status. Valid values:
-- creating
-- mounting
-- create_failed
-- available
-- unserviced
-- upgrading
+     * @var string <p>File system status. Valid values:</p><ul><li>creating: Creating</li><li>mounting: Mounting</li><li>create_failed: Failed to create</li><li>available: Available</li><li>unserviced: Service suspended</li><li>upgrading: Upgrading</li></ul>
      */
     public $LifeCycleState;
 
     /**
-     * @var integer Used file system capacity
+     * @var integer <p>Used capacity of the file system. Unit: Byte.</p>
      */
     public $SizeByte;
 
     /**
-     * @var integer Maximum storage limit of a file system
+     * @var integer <p>File system space limit. Unit: GiB.</p>
      */
     public $SizeLimit;
 
     /**
-     * @var integer Region ID
+     * @var integer <p>Region ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string Region name
+     * @var string <p>Region name.</p>
      */
     public $Zone;
 
     /**
-     * @var string File system protocol type
+     * @var string <p>File system protocol type. Valid values: NFS, CIFS, and TURBO.</p>
      */
     public $Protocol;
 
     /**
-     * @var string File system storage class
+     * @var string <p>Storage type. Valid values: HP: General performance; SD: General standard; TP: turbo performance; TB: turbo standard; THP: Throughput.</p>
      */
     public $StorageType;
 
     /**
-     * @var string Prepaid storage pack bound with the file system
+     * @var string <p>Prepaid storage pack bound to the file system.</p>
      */
     public $StorageResourcePkg;
 
     /**
-     * @var string Prepaid bandwidth pack bound to a file system (not supported currently)
+     * @var string <p>Prepaid bandwidth pack bound to the file system (not supported yet).</p>
      */
     public $BandwidthResourcePkg;
 
     /**
-     * @var PGroup Information of permission groups bound to a file system
+     * @var PGroup <p>Information of the permission group bound to the file system.</p>
      */
     public $PGroup;
 
     /**
-     * @var string Custom name
+     * @var string <p>User-defined name.</p>
      */
     public $FsName;
 
     /**
-     * @var boolean Whether a file system is encrypted
+     * @var boolean <p>Whether the file system is encrypted. true: encrypted; false: not encrypted.</p>
      */
     public $Encrypted;
 
     /**
-     * @var string Key used for encryption, which can be the key ID or ARN
+     * @var string <p>Key used for encryption, which can be the key ID or ARN.</p>
      */
     public $KmsKeyId;
 
     /**
-     * @var integer Application ID
+     * @var integer <p>Application ID.</p>
      */
     public $AppId;
 
     /**
-     * @var float The upper limit on the file system’s throughput, which is determined based on its current usage, and bound resource packs for both storage and throughput
+     * @var float <p>Maximum file system throughput, which is determined by the current used storage capacity of the file system, the bound storage pack, and the throughput pack. Unit: MiB/s.</p>
      */
     public $BandwidthLimit;
 
     /**
-     * @var string 
+     * @var string <p>Snapshot policy associated with the file system.</p>
      */
     public $AutoSnapshotPolicyId;
 
     /**
-     * @var string 
+     * @var string <p>Snapshot processing status of the file system. snapping: snapshot in progress; normal: normal status.</p>
      */
     public $SnapStatus;
 
     /**
-     * @var integer Total capacity of the file system
+     * @var integer <p>Maximum capacity specification of the file system.<br>Unit: GiB.</p>
      */
     public $Capacity;
 
     /**
-     * @var array File system tag list
+     * @var array <p>List of file system tags.</p>
      */
     public $Tags;
 
     /**
-     * @var string The lifecycle management status of a file system.
+     * @var string <p>Lifecycle management status of the file system.<br>NotAvailable: Unavailable.<br>Available: Available.</p>
      */
     public $TieringState;
 
     /**
-     * @var TieringDetailInfo The details about tiered storage.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var TieringDetailInfo <p>Tiered storage details.</p>
      */
     public $TieringDetail;
 
     /**
-     * @var AutoScaleUpRule 
+     * @var AutoScaleUpRule <p>Automatic scaling policy of the file system.</p>
      */
     public $AutoScaleUpRule;
 
     /**
-     * @param string $CreationTime Creation time
-     * @param string $CreationToken Custom name
-     * @param string $FileSystemId File system ID
-     * @param string $LifeCycleState File system status. Valid values:
-- creating
-- mounting
-- create_failed
-- available
-- unserviced
-- upgrading
-     * @param integer $SizeByte Used file system capacity
-     * @param integer $SizeLimit Maximum storage limit of a file system
-     * @param integer $ZoneId Region ID
-     * @param string $Zone Region name
-     * @param string $Protocol File system protocol type
-     * @param string $StorageType File system storage class
-     * @param string $StorageResourcePkg Prepaid storage pack bound with the file system
-     * @param string $BandwidthResourcePkg Prepaid bandwidth pack bound to a file system (not supported currently)
-     * @param PGroup $PGroup Information of permission groups bound to a file system
-     * @param string $FsName Custom name
-     * @param boolean $Encrypted Whether a file system is encrypted
-     * @param string $KmsKeyId Key used for encryption, which can be the key ID or ARN
-     * @param integer $AppId Application ID
-     * @param float $BandwidthLimit The upper limit on the file system’s throughput, which is determined based on its current usage, and bound resource packs for both storage and throughput
-     * @param string $AutoSnapshotPolicyId 
-     * @param string $SnapStatus 
-     * @param integer $Capacity Total capacity of the file system
-     * @param array $Tags File system tag list
-     * @param string $TieringState The lifecycle management status of a file system.
-     * @param TieringDetailInfo $TieringDetail The details about tiered storage.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param AutoScaleUpRule $AutoScaleUpRule 
+     * @var string <p>File system version.</p>
+     */
+    public $Version;
+
+    /**
+     * @var array <p>Additional performance information.</p>
+     */
+    public $ExstraPerformanceInfo;
+
+    /**
+     * @var string <p>basic: standard metadata type.<br>enhanced: enhanced metadata type.</p>
+     */
+    public $MetaType;
+
+    /**
+     * @var string <p>Business scenario.</p><p>Valid values:</p><ul><li>AgentSandbox: Create AgentCFS.</li></ul>
+     */
+    public $Scenario;
+
+    /**
+     * @var float <p>Overfull deletion capacity ratio. 0.0 indicates disabled.</p><p>Value range: [0.0, 1.0].</p>
+     */
+    public $FullDeleteCapacityUsage;
+
+    /**
+     * @var integer <p>Minimum survival time before overfull deletion, in seconds.</p><p>Unit: seconds.</p>
+     */
+    public $FullDeleteMinTtl;
+
+    /**
+     * @var integer <p>Expiration deletion TTL, in seconds. 0 indicates disabled.</p><p>Unit: seconds.</p>
+     */
+    public $ExpireDeleteTtl;
+
+    /**
+     * @param string $CreationTime <p>Creation time.</p>
+     * @param string $CreationToken <p>User-defined name.</p>
+     * @param string $FileSystemId <p>File system ID.</p>
+     * @param string $LifeCycleState <p>File system status. Valid values:</p><ul><li>creating: Creating</li><li>mounting: Mounting</li><li>create_failed: Failed to create</li><li>available: Available</li><li>unserviced: Service suspended</li><li>upgrading: Upgrading</li></ul>
+     * @param integer $SizeByte <p>Used capacity of the file system. Unit: Byte.</p>
+     * @param integer $SizeLimit <p>File system space limit. Unit: GiB.</p>
+     * @param integer $ZoneId <p>Region ID.</p>
+     * @param string $Zone <p>Region name.</p>
+     * @param string $Protocol <p>File system protocol type. Valid values: NFS, CIFS, and TURBO.</p>
+     * @param string $StorageType <p>Storage type. Valid values: HP: General performance; SD: General standard; TP: turbo performance; TB: turbo standard; THP: Throughput.</p>
+     * @param string $StorageResourcePkg <p>Prepaid storage pack bound to the file system.</p>
+     * @param string $BandwidthResourcePkg <p>Prepaid bandwidth pack bound to the file system (not supported yet).</p>
+     * @param PGroup $PGroup <p>Information of the permission group bound to the file system.</p>
+     * @param string $FsName <p>User-defined name.</p>
+     * @param boolean $Encrypted <p>Whether the file system is encrypted. true: encrypted; false: not encrypted.</p>
+     * @param string $KmsKeyId <p>Key used for encryption, which can be the key ID or ARN.</p>
+     * @param integer $AppId <p>Application ID.</p>
+     * @param float $BandwidthLimit <p>Maximum file system throughput, which is determined by the current used storage capacity of the file system, the bound storage pack, and the throughput pack. Unit: MiB/s.</p>
+     * @param string $AutoSnapshotPolicyId <p>Snapshot policy associated with the file system.</p>
+     * @param string $SnapStatus <p>Snapshot processing status of the file system. snapping: snapshot in progress; normal: normal status.</p>
+     * @param integer $Capacity <p>Maximum capacity specification of the file system.<br>Unit: GiB.</p>
+     * @param array $Tags <p>List of file system tags.</p>
+     * @param string $TieringState <p>Lifecycle management status of the file system.<br>NotAvailable: Unavailable.<br>Available: Available.</p>
+     * @param TieringDetailInfo $TieringDetail <p>Tiered storage details.</p>
+     * @param AutoScaleUpRule $AutoScaleUpRule <p>Automatic scaling policy of the file system.</p>
+     * @param string $Version <p>File system version.</p>
+     * @param array $ExstraPerformanceInfo <p>Additional performance information.</p>
+     * @param string $MetaType <p>basic: standard metadata type.<br>enhanced: enhanced metadata type.</p>
+     * @param string $Scenario <p>Business scenario.</p><p>Valid values:</p><ul><li>AgentSandbox: Create AgentCFS.</li></ul>
+     * @param float $FullDeleteCapacityUsage <p>Overfull deletion capacity ratio. 0.0 indicates disabled.</p><p>Value range: [0.0, 1.0].</p>
+     * @param integer $FullDeleteMinTtl <p>Minimum survival time before overfull deletion, in seconds.</p><p>Unit: seconds.</p>
+     * @param integer $ExpireDeleteTtl <p>Expiration deletion TTL, in seconds. 0 indicates disabled.</p><p>Unit: seconds.</p>
      */
     function __construct()
     {
@@ -372,6 +400,39 @@ Note: This field may return null, indicating that no valid values can be obtaine
         if (array_key_exists("AutoScaleUpRule",$param) and $param["AutoScaleUpRule"] !== null) {
             $this->AutoScaleUpRule = new AutoScaleUpRule();
             $this->AutoScaleUpRule->deserialize($param["AutoScaleUpRule"]);
+        }
+
+        if (array_key_exists("Version",$param) and $param["Version"] !== null) {
+            $this->Version = $param["Version"];
+        }
+
+        if (array_key_exists("ExstraPerformanceInfo",$param) and $param["ExstraPerformanceInfo"] !== null) {
+            $this->ExstraPerformanceInfo = [];
+            foreach ($param["ExstraPerformanceInfo"] as $key => $value){
+                $obj = new ExstraPerformanceInfo();
+                $obj->deserialize($value);
+                array_push($this->ExstraPerformanceInfo, $obj);
+            }
+        }
+
+        if (array_key_exists("MetaType",$param) and $param["MetaType"] !== null) {
+            $this->MetaType = $param["MetaType"];
+        }
+
+        if (array_key_exists("Scenario",$param) and $param["Scenario"] !== null) {
+            $this->Scenario = $param["Scenario"];
+        }
+
+        if (array_key_exists("FullDeleteCapacityUsage",$param) and $param["FullDeleteCapacityUsage"] !== null) {
+            $this->FullDeleteCapacityUsage = $param["FullDeleteCapacityUsage"];
+        }
+
+        if (array_key_exists("FullDeleteMinTtl",$param) and $param["FullDeleteMinTtl"] !== null) {
+            $this->FullDeleteMinTtl = $param["FullDeleteMinTtl"];
+        }
+
+        if (array_key_exists("ExpireDeleteTtl",$param) and $param["ExpireDeleteTtl"] !== null) {
+            $this->ExpireDeleteTtl = $param["ExpireDeleteTtl"];
         }
     }
 }

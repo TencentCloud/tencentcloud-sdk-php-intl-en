@@ -18,24 +18,22 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * AI video intelligent analysis input parameter types
+ * Input parameter type for AI smart video analysis
  *
  * @method integer getDefinition() Obtain Video content analysis template ID.
  * @method void setDefinition(integer $Definition) Set Video content analysis template ID.
- * @method string getExtendedParameter() Obtain Additional parameter. Its value is a serialized JSON string.
+ * @method string getExtendedParameter() Obtain Extended parameter, whose value is a serialized json string.
 Note: This parameter is used to meet customization requirements. References:
-[Smart Erase Tutorial]: https://intl.cloud.tencent.com/document/product/862/101530?from_cn_redirect=1
-[Video Splitting (Long Videos to Short Videos) Tutorial](https://intl.cloud.tencent.com/document/product/862/112098?from_cn_redirect=1)
-[Intelligent Highlights Tutorial](https://intl.cloud.tencent.com/document/product/862/107280?from_cn_redirect=1)
-[Horizontal-to-Vertical Video Transformation Tutorial](https://intl.cloud.tencent.com/document/product/862/112112?from_cn_redirect=1)
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setExtendedParameter(string $ExtendedParameter) Set Additional parameter. Its value is a serialized JSON string.
+[Smart Erase Tutorial]: https://www.tencentcloud.com/document/product/862/101530?from_cn_redirect=1
+[Video Splitting (Long Videos to Short Videos) Tutorial](https://www.tencentcloud.com/document/product/862/112098?from_cn_redirect=1)
+[Intelligent Highlights Tutorial](https://www.tencentcloud.com/document/product/862/107280?from_cn_redirect=1)
+[Horizontal-to-Vertical Video Transformation](https://www.tencentcloud.com/document/product/862/112112?from_cn_redirect=1)
+ * @method void setExtendedParameter(string $ExtendedParameter) Set Extended parameter, whose value is a serialized json string.
 Note: This parameter is used to meet customization requirements. References:
-[Smart Erase Tutorial]: https://intl.cloud.tencent.com/document/product/862/101530?from_cn_redirect=1
-[Video Splitting (Long Videos to Short Videos) Tutorial](https://intl.cloud.tencent.com/document/product/862/112098?from_cn_redirect=1)
-[Intelligent Highlights Tutorial](https://intl.cloud.tencent.com/document/product/862/107280?from_cn_redirect=1)
-[Horizontal-to-Vertical Video Transformation Tutorial](https://intl.cloud.tencent.com/document/product/862/112112?from_cn_redirect=1)
-Note: This field may return null, indicating that no valid value can be obtained.
+[Smart Erase Tutorial]: https://www.tencentcloud.com/document/product/862/101530?from_cn_redirect=1
+[Video Splitting (Long Videos to Short Videos) Tutorial](https://www.tencentcloud.com/document/product/862/112098?from_cn_redirect=1)
+[Intelligent Highlights Tutorial](https://www.tencentcloud.com/document/product/862/107280?from_cn_redirect=1)
+[Horizontal-to-Vertical Video Transformation](https://www.tencentcloud.com/document/product/862/112112?from_cn_redirect=1)
  */
 class AiAnalysisTaskInput extends AbstractModel
 {
@@ -45,25 +43,23 @@ class AiAnalysisTaskInput extends AbstractModel
     public $Definition;
 
     /**
-     * @var string Additional parameter. Its value is a serialized JSON string.
+     * @var string Extended parameter, whose value is a serialized json string.
 Note: This parameter is used to meet customization requirements. References:
-[Smart Erase Tutorial]: https://intl.cloud.tencent.com/document/product/862/101530?from_cn_redirect=1
-[Video Splitting (Long Videos to Short Videos) Tutorial](https://intl.cloud.tencent.com/document/product/862/112098?from_cn_redirect=1)
-[Intelligent Highlights Tutorial](https://intl.cloud.tencent.com/document/product/862/107280?from_cn_redirect=1)
-[Horizontal-to-Vertical Video Transformation Tutorial](https://intl.cloud.tencent.com/document/product/862/112112?from_cn_redirect=1)
-Note: This field may return null, indicating that no valid value can be obtained.
+[Smart Erase Tutorial]: https://www.tencentcloud.com/document/product/862/101530?from_cn_redirect=1
+[Video Splitting (Long Videos to Short Videos) Tutorial](https://www.tencentcloud.com/document/product/862/112098?from_cn_redirect=1)
+[Intelligent Highlights Tutorial](https://www.tencentcloud.com/document/product/862/107280?from_cn_redirect=1)
+[Horizontal-to-Vertical Video Transformation](https://www.tencentcloud.com/document/product/862/112112?from_cn_redirect=1)
      */
     public $ExtendedParameter;
 
     /**
      * @param integer $Definition Video content analysis template ID.
-     * @param string $ExtendedParameter Additional parameter. Its value is a serialized JSON string.
+     * @param string $ExtendedParameter Extended parameter, whose value is a serialized json string.
 Note: This parameter is used to meet customization requirements. References:
-[Smart Erase Tutorial]: https://intl.cloud.tencent.com/document/product/862/101530?from_cn_redirect=1
-[Video Splitting (Long Videos to Short Videos) Tutorial](https://intl.cloud.tencent.com/document/product/862/112098?from_cn_redirect=1)
-[Intelligent Highlights Tutorial](https://intl.cloud.tencent.com/document/product/862/107280?from_cn_redirect=1)
-[Horizontal-to-Vertical Video Transformation Tutorial](https://intl.cloud.tencent.com/document/product/862/112112?from_cn_redirect=1)
-Note: This field may return null, indicating that no valid value can be obtained.
+[Smart Erase Tutorial]: https://www.tencentcloud.com/document/product/862/101530?from_cn_redirect=1
+[Video Splitting (Long Videos to Short Videos) Tutorial](https://www.tencentcloud.com/document/product/862/112098?from_cn_redirect=1)
+[Intelligent Highlights Tutorial](https://www.tencentcloud.com/document/product/862/107280?from_cn_redirect=1)
+[Horizontal-to-Vertical Video Transformation](https://www.tencentcloud.com/document/product/862/112112?from_cn_redirect=1)
      */
     function __construct()
     {

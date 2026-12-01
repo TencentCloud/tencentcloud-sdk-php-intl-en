@@ -18,64 +18,64 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The moderation result for pornographic content in an image.
+ * Task result type of image moderation involving offensive content.
  *
- * @method float getConfidence() Obtain The confidence score for the moderation result. Value range: 0-100.
- * @method void setConfidence(float $Confidence) Set The confidence score for the moderation result. Value range: 0-100.
- * @method string getSuggestion() Obtain The suggestion for handling the detected pornographic content. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
- * @method void setSuggestion(string $Suggestion) Set The suggestion for handling the detected pornographic content. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
- * @method string getLabel() Obtain The label for the detected pornographic content. Valid values:
-<li>porn</li>
-<li>sexy</li>
-<li>vulgar</li>
-<li>intimacy</li>
- * @method void setLabel(string $Label) Set The label for the detected pornographic content. Valid values:
-<li>porn</li>
-<li>sexy</li>
-<li>vulgar</li>
-<li>intimacy</li>
+ * @method float getConfidence() Obtain Authentication involves scoring offensive content, with a score from 0 to 100.
+ * @method void setConfidence(float $Confidence) Set Authentication involves scoring offensive content, with a score from 0 to 100.
+ * @method string getSuggestion() Obtain Result suggestions for identifying offensive content. Value range:
+<li>pass;</li>
+<li>review;</li>
+<li>block.</li>
+ * @method void setSuggestion(string $Suggestion) Set Result suggestions for identifying offensive content. Value range:
+<li>pass;</li>
+<li>review;</li>
+<li>block.</li>
+ * @method string getLabel() Obtain Authentication result tag for offensive content. Value range:
+<li>porn: pornography;</li>
+<li>sexy: sexiness;</li>
+<li>vulgar: Vulgar;</li>
+<li>intimacy: intimate behavior.</li>
+ * @method void setLabel(string $Label) Set Authentication result tag for offensive content. Value range:
+<li>porn: pornography;</li>
+<li>sexy: sexiness;</li>
+<li>vulgar: Vulgar;</li>
+<li>intimacy: intimate behavior.</li>
  */
 class PornImageResult extends AbstractModel
 {
     /**
-     * @var float The confidence score for the moderation result. Value range: 0-100.
+     * @var float Authentication involves scoring offensive content, with a score from 0 to 100.
      */
     public $Confidence;
 
     /**
-     * @var string The suggestion for handling the detected pornographic content. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
+     * @var string Result suggestions for identifying offensive content. Value range:
+<li>pass;</li>
+<li>review;</li>
+<li>block.</li>
      */
     public $Suggestion;
 
     /**
-     * @var string The label for the detected pornographic content. Valid values:
-<li>porn</li>
-<li>sexy</li>
-<li>vulgar</li>
-<li>intimacy</li>
+     * @var string Authentication result tag for offensive content. Value range:
+<li>porn: pornography;</li>
+<li>sexy: sexiness;</li>
+<li>vulgar: Vulgar;</li>
+<li>intimacy: intimate behavior.</li>
      */
     public $Label;
 
     /**
-     * @param float $Confidence The confidence score for the moderation result. Value range: 0-100.
-     * @param string $Suggestion The suggestion for handling the detected pornographic content. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
-     * @param string $Label The label for the detected pornographic content. Valid values:
-<li>porn</li>
-<li>sexy</li>
-<li>vulgar</li>
-<li>intimacy</li>
+     * @param float $Confidence Authentication involves scoring offensive content, with a score from 0 to 100.
+     * @param string $Suggestion Result suggestions for identifying offensive content. Value range:
+<li>pass;</li>
+<li>review;</li>
+<li>block.</li>
+     * @param string $Label Authentication result tag for offensive content. Value range:
+<li>porn: pornography;</li>
+<li>sexy: sexiness;</li>
+<li>vulgar: Vulgar;</li>
+<li>intimacy: intimate behavior.</li>
      */
     function __construct()
     {

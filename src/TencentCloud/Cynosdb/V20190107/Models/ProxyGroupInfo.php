@@ -18,68 +18,60 @@ namespace TencentCloud\Cynosdb\V20190107\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Database proxy group details
+ * Detailed information of the database proxy group
  *
- * @method ProxyGroup getProxyGroup() Obtain Database proxy group.
- * @method void setProxyGroup(ProxyGroup $ProxyGroup) Set Database proxy group.
- * @method ProxyGroupRwInfo getProxyGroupRwInfo() Obtain Database proxy group read-write separation information.
- * @method void setProxyGroupRwInfo(ProxyGroupRwInfo $ProxyGroupRwInfo) Set Database proxy group read-write separation information.
- * @method array getProxyNodes() Obtain Node information of the database proxy
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setProxyNodes(array $ProxyNodes) Set Node information of the database proxy
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method ProxyConnectionPoolInfo getConnectionPool() Obtain Database proxy connection pool information.
- * @method void setConnectionPool(ProxyConnectionPoolInfo $ConnectionPool) Set Database proxy connection pool information.
- * @method array getNetAddrInfos() Obtain Network information for database proxy
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setNetAddrInfos(array $NetAddrInfos) Set Network information for database proxy
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getTasks() Obtain Database proxy task set.
- * @method void setTasks(array $Tasks) Set Database proxy task set.
+ * @method ProxyGroup getProxyGroup() Obtain Database Proxy Group
+ * @method void setProxyGroup(ProxyGroup $ProxyGroup) Set Database Proxy Group
+ * @method ProxyGroupRwInfo getProxyGroupRwInfo() Obtain Read-write separation info of the Database Proxy Group
+ * @method void setProxyGroupRwInfo(ProxyGroupRwInfo $ProxyGroupRwInfo) Set Read-write separation info of the Database Proxy Group
+ * @method array getProxyNodes() Obtain Database proxy node info
+ * @method void setProxyNodes(array $ProxyNodes) Set Database proxy node info
+ * @method ProxyConnectionPoolInfo getConnectionPool() Obtain Database proxy connection pool information
+ * @method void setConnectionPool(ProxyConnectionPoolInfo $ConnectionPool) Set Database proxy connection pool information
+ * @method array getNetAddrInfos() Obtain Database proxy network info
+ * @method void setNetAddrInfos(array $NetAddrInfos) Set Database proxy network info
+ * @method array getTasks() Obtain Task set of the database proxy
+ * @method void setTasks(array $Tasks) Set Task set of the database proxy
  */
 class ProxyGroupInfo extends AbstractModel
 {
     /**
-     * @var ProxyGroup Database proxy group.
+     * @var ProxyGroup Database Proxy Group
      */
     public $ProxyGroup;
 
     /**
-     * @var ProxyGroupRwInfo Database proxy group read-write separation information.
+     * @var ProxyGroupRwInfo Read-write separation info of the Database Proxy Group
      */
     public $ProxyGroupRwInfo;
 
     /**
-     * @var array Node information of the database proxy
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array Database proxy node info
      */
     public $ProxyNodes;
 
     /**
-     * @var ProxyConnectionPoolInfo Database proxy connection pool information.
+     * @var ProxyConnectionPoolInfo Database proxy connection pool information
      */
     public $ConnectionPool;
 
     /**
-     * @var array Network information for database proxy
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array Database proxy network info
      */
     public $NetAddrInfos;
 
     /**
-     * @var array Database proxy task set.
+     * @var array Task set of the database proxy
      */
     public $Tasks;
 
     /**
-     * @param ProxyGroup $ProxyGroup Database proxy group.
-     * @param ProxyGroupRwInfo $ProxyGroupRwInfo Database proxy group read-write separation information.
-     * @param array $ProxyNodes Node information of the database proxy
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ProxyConnectionPoolInfo $ConnectionPool Database proxy connection pool information.
-     * @param array $NetAddrInfos Network information for database proxy
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $Tasks Database proxy task set.
+     * @param ProxyGroup $ProxyGroup Database Proxy Group
+     * @param ProxyGroupRwInfo $ProxyGroupRwInfo Read-write separation info of the Database Proxy Group
+     * @param array $ProxyNodes Database proxy node info
+     * @param ProxyConnectionPoolInfo $ConnectionPool Database proxy connection pool information
+     * @param array $NetAddrInfos Database proxy network info
+     * @param array $Tasks Task set of the database proxy
      */
     function __construct()
     {

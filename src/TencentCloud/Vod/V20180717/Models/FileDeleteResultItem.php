@@ -18,32 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The result of file deletion.
+ * File deletion result information
  *
- * @method string getFileId() Obtain The ID of the file deleted.
- * @method void setFileId(string $FileId) Set The ID of the file deleted.
- * @method array getDeleteParts() Obtain The type of the file deleted.
-Note: This field may return `null`, indicating that no valid value can be obtained.
- * @method void setDeleteParts(array $DeleteParts) Set The type of the file deleted.
-Note: This field may return `null`, indicating that no valid value can be obtained.
+ * @method string getFileId() Obtain File ID deleted.
+ * @method void setFileId(string $FileId) Set File ID deleted.
+ * @method array getDeleteParts() Obtain Part of the files deleted this time.
+ * @method void setDeleteParts(array $DeleteParts) Set Part of the files deleted this time.
  */
 class FileDeleteResultItem extends AbstractModel
 {
     /**
-     * @var string The ID of the file deleted.
+     * @var string File ID deleted.
      */
     public $FileId;
 
     /**
-     * @var array The type of the file deleted.
-Note: This field may return `null`, indicating that no valid value can be obtained.
+     * @var array Part of the files deleted this time.
      */
     public $DeleteParts;
 
     /**
-     * @param string $FileId The ID of the file deleted.
-     * @param array $DeleteParts The type of the file deleted.
-Note: This field may return `null`, indicating that no valid value can be obtained.
+     * @param string $FileId File ID deleted.
+     * @param array $DeleteParts Part of the files deleted this time.
      */
     function __construct()
     {

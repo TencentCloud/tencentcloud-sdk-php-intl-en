@@ -18,60 +18,52 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Playlist Program Playback Information
+ * Playback information of the carousel program
  *
- * @method string getItemId() Obtain Playlist program id, assigned by the system.
- * @method void setItemId(string $ItemId) Set Playlist program id, assigned by the system.
- * @method string getFileId() Obtain The media file id.
- * @method void setFileId(string $FileId) Set The media file id.
- * @method string getStartPlayTime() Obtain The playback start time, in [iso 8601 date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
- * @method void setStartPlayTime(string $StartPlayTime) Set The playback start time, in [iso 8601 date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
- * @method float getDuration() Obtain Playback duration, in seconds.
-Note: this field may return null, indicating that no valid value was found.
- * @method void setDuration(float $Duration) Set Playback duration, in seconds.
-Note: this field may return null, indicating that no valid value was found.
+ * @method string getItemId() Obtain Playlist item ID, assigned by the system.
+ * @method void setItemId(string $ItemId) Set Playlist item ID, assigned by the system.
+ * @method string getFileId() Obtain Media file identifier.
+ * @method void setFileId(string $FileId) Set Media file identifier.
+ * @method string getStartPlayTime() Obtain Playback start time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+ * @method void setStartPlayTime(string $StartPlayTime) Set Playback start time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+ * @method float getDuration() Obtain Playback duration in seconds.
+ * @method void setDuration(float $Duration) Set Playback duration in seconds.
  * @method float getProgress() Obtain Playback progress, in seconds.
-Note: this field may return null, indicating that no valid value was found.
  * @method void setProgress(float $Progress) Set Playback progress, in seconds.
-Note: this field may return null, indicating that no valid value was found.
  */
 class RoundPlayFilePlayInfo extends AbstractModel
 {
     /**
-     * @var string Playlist program id, assigned by the system.
+     * @var string Playlist item ID, assigned by the system.
      */
     public $ItemId;
 
     /**
-     * @var string The media file id.
+     * @var string Media file identifier.
      */
     public $FileId;
 
     /**
-     * @var string The playback start time, in [iso 8601 date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
+     * @var string Playback start time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
      */
     public $StartPlayTime;
 
     /**
-     * @var float Playback duration, in seconds.
-Note: this field may return null, indicating that no valid value was found.
+     * @var float Playback duration in seconds.
      */
     public $Duration;
 
     /**
      * @var float Playback progress, in seconds.
-Note: this field may return null, indicating that no valid value was found.
      */
     public $Progress;
 
     /**
-     * @param string $ItemId Playlist program id, assigned by the system.
-     * @param string $FileId The media file id.
-     * @param string $StartPlayTime The playback start time, in [iso 8601 date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
-     * @param float $Duration Playback duration, in seconds.
-Note: this field may return null, indicating that no valid value was found.
+     * @param string $ItemId Playlist item ID, assigned by the system.
+     * @param string $FileId Media file identifier.
+     * @param string $StartPlayTime Playback start time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+     * @param float $Duration Playback duration in seconds.
      * @param float $Progress Playback progress, in seconds.
-Note: this field may return null, indicating that no valid value was found.
      */
     function __construct()
     {

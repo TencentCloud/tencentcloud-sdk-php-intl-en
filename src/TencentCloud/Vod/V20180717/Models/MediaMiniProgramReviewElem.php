@@ -18,76 +18,76 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- *  
+ * Mini Program Audio and Video review overview meta information
  *
- * @method string getType() Obtain Audit type. 
-<li>Porn: porn image,</li>
-<li>Porn.Ocr: porn text,</li>
-<li>Porn.Asr: porn speech,</li>
-<li>Terrorism: terrorism image,</li>
-<li>Political: politically sensitive image,</li>
-<li>Political.Ocr: politically sensitive text</li>
-<li>Political.Asr: politically sensitive speech</li>
- * @method void setType(string $Type) Set Audit type. 
-<li>Porn: porn image,</li>
-<li>Porn.Ocr: porn text,</li>
-<li>Porn.Asr: porn speech,</li>
-<li>Terrorism: terrorism image,</li>
-<li>Political: politically sensitive image,</li>
-<li>Political.Ocr: politically sensitive text</li>
-<li>Political.Asr: politically sensitive speech</li>
- * @method string getSuggestion() Obtain Audit suggestion.
-<li>pass: normal,</li>
-<li>block: violating,</li>
-<li>review: suspected of violation.</li>
- * @method void setSuggestion(string $Suggestion) Set Audit suggestion.
-<li>pass: normal,</li>
-<li>block: violating,</li>
-<li>review: suspected of violation.</li>
- * @method float getConfidence() Obtain Confidence of audit result between 0 and 100.
- * @method void setConfidence(float $Confidence) Set Confidence of audit result between 0 and 100.
+ * @method string getType() Obtain Audio and video moderation type. 
+<li>Porn: The visual involves offensive content,</li>
+<li>Porn.Ocr: The text involves offensive content,</li>
+<li>Porn.Asr: Sound involves offensive content,</li>
+<li>Terrorism: The visual involves unsafe information,</li>
+<li>Political: The visual involves inappropriate information,</li>
+<li>Political.Ocr: The text involves inappropriate information,</li>
+<li>Political.Asr: The sound involves inappropriate information.</li>
+ * @method void setType(string $Type) Set Audio and video moderation type. 
+<li>Porn: The visual involves offensive content,</li>
+<li>Porn.Ocr: The text involves offensive content,</li>
+<li>Porn.Asr: Sound involves offensive content,</li>
+<li>Terrorism: The visual involves unsafe information,</li>
+<li>Political: The visual involves inappropriate information,</li>
+<li>Political.Ocr: The text involves inappropriate information,</li>
+<li>Political.Asr: The sound involves inappropriate information.</li>
+ * @method string getSuggestion() Obtain Audio/video moderation feedback.
+<li>pass: confirm normal,</li>
+<li>block: confirmed violation,</li>
+<li>review: suspected violation.</li>
+ * @method void setSuggestion(string $Suggestion) Set Audio/video moderation feedback.
+<li>pass: confirm normal,</li>
+<li>block: confirmed violation,</li>
+<li>review: suspected violation.</li>
+ * @method float getConfidence() Obtain Confidence of the audio/video moderation result. Value range: 0-100.
+ * @method void setConfidence(float $Confidence) Set Confidence of the audio/video moderation result. Value range: 0-100.
  */
 class MediaMiniProgramReviewElem extends AbstractModel
 {
     /**
-     * @var string Audit type. 
-<li>Porn: porn image,</li>
-<li>Porn.Ocr: porn text,</li>
-<li>Porn.Asr: porn speech,</li>
-<li>Terrorism: terrorism image,</li>
-<li>Political: politically sensitive image,</li>
-<li>Political.Ocr: politically sensitive text</li>
-<li>Political.Asr: politically sensitive speech</li>
+     * @var string Audio and video moderation type. 
+<li>Porn: The visual involves offensive content,</li>
+<li>Porn.Ocr: The text involves offensive content,</li>
+<li>Porn.Asr: Sound involves offensive content,</li>
+<li>Terrorism: The visual involves unsafe information,</li>
+<li>Political: The visual involves inappropriate information,</li>
+<li>Political.Ocr: The text involves inappropriate information,</li>
+<li>Political.Asr: The sound involves inappropriate information.</li>
      */
     public $Type;
 
     /**
-     * @var string Audit suggestion.
-<li>pass: normal,</li>
-<li>block: violating,</li>
-<li>review: suspected of violation.</li>
+     * @var string Audio/video moderation feedback.
+<li>pass: confirm normal,</li>
+<li>block: confirmed violation,</li>
+<li>review: suspected violation.</li>
      */
     public $Suggestion;
 
     /**
-     * @var float Confidence of audit result between 0 and 100.
+     * @var float Confidence of the audio/video moderation result. Value range: 0-100.
      */
     public $Confidence;
 
     /**
-     * @param string $Type Audit type. 
-<li>Porn: porn image,</li>
-<li>Porn.Ocr: porn text,</li>
-<li>Porn.Asr: porn speech,</li>
-<li>Terrorism: terrorism image,</li>
-<li>Political: politically sensitive image,</li>
-<li>Political.Ocr: politically sensitive text</li>
-<li>Political.Asr: politically sensitive speech</li>
-     * @param string $Suggestion Audit suggestion.
-<li>pass: normal,</li>
-<li>block: violating,</li>
-<li>review: suspected of violation.</li>
-     * @param float $Confidence Confidence of audit result between 0 and 100.
+     * @param string $Type Audio and video moderation type. 
+<li>Porn: The visual involves offensive content,</li>
+<li>Porn.Ocr: The text involves offensive content,</li>
+<li>Porn.Asr: Sound involves offensive content,</li>
+<li>Terrorism: The visual involves unsafe information,</li>
+<li>Political: The visual involves inappropriate information,</li>
+<li>Political.Ocr: The text involves inappropriate information,</li>
+<li>Political.Asr: The sound involves inappropriate information.</li>
+     * @param string $Suggestion Audio/video moderation feedback.
+<li>pass: confirm normal,</li>
+<li>block: confirmed violation,</li>
+<li>review: suspected violation.</li>
+     * @param float $Confidence Confidence of the audio/video moderation result. Value range: 0-100.
      */
     function __construct()
     {

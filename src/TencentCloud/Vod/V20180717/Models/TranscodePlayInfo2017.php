@@ -18,18 +18,18 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Video transcoding playback information (v2017)
+ * Playback information of video transcoding (2017)
  *
  * @method string getUrl() Obtain Playback address.
  * @method void setUrl(string $Url) Set Playback address.
- * @method integer getDefinition() Obtain Transcoding specification ID. For more information, please see [Transcoding Parameter Template](https://intl.cloud.tencent.com/document/product/266/33478?from_cn_redirect=1#.E8.BD.AC.E7.A0.81.E6.A8.A1.E6.9D.BF).
- * @method void setDefinition(integer $Definition) Set Transcoding specification ID. For more information, please see [Transcoding Parameter Template](https://intl.cloud.tencent.com/document/product/266/33478?from_cn_redirect=1#.E8.BD.AC.E7.A0.81.E6.A8.A1.E6.9D.BF).
- * @method integer getBitrate() Obtain Sum of the average bitrate of a video stream and that of an audio stream in bps.
- * @method void setBitrate(integer $Bitrate) Set Sum of the average bitrate of a video stream and that of an audio stream in bps.
- * @method integer getHeight() Obtain Maximum value of the height of a video stream in px.
- * @method void setHeight(integer $Height) Set Maximum value of the height of a video stream in px.
- * @method integer getWidth() Obtain Maximum value of the width of a video stream in px.
- * @method void setWidth(integer $Width) Set Maximum value of the width of a video stream in px.
+ * @method integer getDefinition() Obtain Transcoding specification ID. See [transcoding parameter template](https://www.tencentcloud.com/document/product/266/33476?from_cn_redirect=1).
+ * @method void setDefinition(integer $Definition) Set Transcoding specification ID. See [transcoding parameter template](https://www.tencentcloud.com/document/product/266/33476?from_cn_redirect=1).
+ * @method integer getBitrate() Obtain Sum of the mean video stream bitrate and mean audio stream bitrate. Unit: bps.
+ * @method void setBitrate(integer $Bitrate) Set Sum of the mean video stream bitrate and mean audio stream bitrate. Unit: bps.
+ * @method integer getHeight() Obtain Maximum height of the video stream. Measurement unit: px.
+ * @method void setHeight(integer $Height) Set Maximum height of the video stream. Measurement unit: px.
+ * @method integer getWidth() Obtain Maximum video stream width in px.
+ * @method void setWidth(integer $Width) Set Maximum video stream width in px.
  */
 class TranscodePlayInfo2017 extends AbstractModel
 {
@@ -39,31 +39,31 @@ class TranscodePlayInfo2017 extends AbstractModel
     public $Url;
 
     /**
-     * @var integer Transcoding specification ID. For more information, please see [Transcoding Parameter Template](https://intl.cloud.tencent.com/document/product/266/33478?from_cn_redirect=1#.E8.BD.AC.E7.A0.81.E6.A8.A1.E6.9D.BF).
+     * @var integer Transcoding specification ID. See [transcoding parameter template](https://www.tencentcloud.com/document/product/266/33476?from_cn_redirect=1).
      */
     public $Definition;
 
     /**
-     * @var integer Sum of the average bitrate of a video stream and that of an audio stream in bps.
+     * @var integer Sum of the mean video stream bitrate and mean audio stream bitrate. Unit: bps.
      */
     public $Bitrate;
 
     /**
-     * @var integer Maximum value of the height of a video stream in px.
+     * @var integer Maximum height of the video stream. Measurement unit: px.
      */
     public $Height;
 
     /**
-     * @var integer Maximum value of the width of a video stream in px.
+     * @var integer Maximum video stream width in px.
      */
     public $Width;
 
     /**
      * @param string $Url Playback address.
-     * @param integer $Definition Transcoding specification ID. For more information, please see [Transcoding Parameter Template](https://intl.cloud.tencent.com/document/product/266/33478?from_cn_redirect=1#.E8.BD.AC.E7.A0.81.E6.A8.A1.E6.9D.BF).
-     * @param integer $Bitrate Sum of the average bitrate of a video stream and that of an audio stream in bps.
-     * @param integer $Height Maximum value of the height of a video stream in px.
-     * @param integer $Width Maximum value of the width of a video stream in px.
+     * @param integer $Definition Transcoding specification ID. See [transcoding parameter template](https://www.tencentcloud.com/document/product/266/33476?from_cn_redirect=1).
+     * @param integer $Bitrate Sum of the mean video stream bitrate and mean audio stream bitrate. Unit: bps.
+     * @param integer $Height Maximum height of the video stream. Measurement unit: px.
+     * @param integer $Width Maximum video stream width in px.
      */
     function __construct()
     {

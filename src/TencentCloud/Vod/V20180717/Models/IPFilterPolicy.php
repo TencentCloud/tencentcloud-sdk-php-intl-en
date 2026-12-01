@@ -18,36 +18,48 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * IP access restriction rule. It currently supports IP blocklist and allowlist configuration.
  *
- * @method string getStatus() Obtain 
- * @method void setStatus(string $Status) Set 
- * @method string getFilterType() Obtain 
- * @method void setFilterType(string $FilterType) Set 
- * @method array getIPList() Obtain 
- * @method void setIPList(array $IPList) Set 
+ * @method string getStatus() Obtain IP access restriction status. Available values:
+<li>Enabled: enabled;</li>
+<li>Disabled: Disabled.</li>
+ * @method void setStatus(string $Status) Set IP access restriction status. Available values:
+<li>Enabled: enabled;</li>
+<li>Disabled: Disabled.</li>
+ * @method string getFilterType() Obtain IP access restriction type: <li>Black: blocklist validation. Only IP requests from the IPList are intercepted.</li>
+<li>White: whitelist method verification. Only IP requests from the IPList will be allowed.</li>When Status is Enabled, FilterType must be assigned a value.
+ * @method void setFilterType(string $FilterType) Set IP access restriction type: <li>Black: blocklist validation. Only IP requests from the IPList are intercepted.</li>
+<li>White: whitelist method verification. Only IP requests from the IPList will be allowed.</li>When Status is Enabled, FilterType must be assigned a value.
+ * @method array getIPList() Obtain IP list. Supports IPV4 addresses in X.X.X.X format, IPV6 addresses in X:X:X:X:X:X:X:X format, or IP ranges in /N format (IPV4: 1≤N≤32; IPV6: 1≤N≤128). You can fill up to 200 IPs or ranges. When Status is Enabled, IPList must be assigned a value.
+ * @method void setIPList(array $IPList) Set IP list. Supports IPV4 addresses in X.X.X.X format, IPV6 addresses in X:X:X:X:X:X:X:X format, or IP ranges in /N format (IPV4: 1≤N≤32; IPV6: 1≤N≤128). You can fill up to 200 IPs or ranges. When Status is Enabled, IPList must be assigned a value.
  */
 class IPFilterPolicy extends AbstractModel
 {
     /**
-     * @var string 
+     * @var string IP access restriction status. Available values:
+<li>Enabled: enabled;</li>
+<li>Disabled: Disabled.</li>
      */
     public $Status;
 
     /**
-     * @var string 
+     * @var string IP access restriction type: <li>Black: blocklist validation. Only IP requests from the IPList are intercepted.</li>
+<li>White: whitelist method verification. Only IP requests from the IPList will be allowed.</li>When Status is Enabled, FilterType must be assigned a value.
      */
     public $FilterType;
 
     /**
-     * @var array 
+     * @var array IP list. Supports IPV4 addresses in X.X.X.X format, IPV6 addresses in X:X:X:X:X:X:X:X format, or IP ranges in /N format (IPV4: 1≤N≤32; IPV6: 1≤N≤128). You can fill up to 200 IPs or ranges. When Status is Enabled, IPList must be assigned a value.
      */
     public $IPList;
 
     /**
-     * @param string $Status 
-     * @param string $FilterType 
-     * @param array $IPList 
+     * @param string $Status IP access restriction status. Available values:
+<li>Enabled: enabled;</li>
+<li>Disabled: Disabled.</li>
+     * @param string $FilterType IP access restriction type: <li>Black: blocklist validation. Only IP requests from the IPList are intercepted.</li>
+<li>White: whitelist method verification. Only IP requests from the IPList will be allowed.</li>When Status is Enabled, FilterType must be assigned a value.
+     * @param array $IPList IP list. Supports IPV4 addresses in X.X.X.X format, IPV6 addresses in X:X:X:X:X:X:X:X format, or IP ranges in /N format (IPV4: 1≤N≤32; IPV6: 1≤N≤128). You can fill up to 200 IPs or ranges. When Status is Enabled, IPList must be assigned a value.
      */
     function __construct()
     {

@@ -18,30 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * CDN domain name information
+ * cdn domain information
  *
- * @method string getDomain() Obtain Domain.
- * @method void setDomain(string $Domain) Set Domain.
- * @method string getDeployStatus() Obtain Deployment status.
- * @method void setDeployStatus(string $DeployStatus) Set Deployment status.
+ * @method string getDomain() Obtain Domain name.
+ * @method void setDomain(string $Domain) Set Domain name.
+ * @method string getDeployStatus() Obtain Deployment state.
+ * @method void setDeployStatus(string $DeployStatus) Set Deployment state.
  * @method string getCname() Obtain Cname record.
  * @method void setCname(string $Cname) Set Cname record.
- * @method string getCreateTime() Obtain Create Time
- * @method void setCreateTime(string $CreateTime) Set Create Time
- * @method CDNDomainConfig getConfig() Obtain CDN domain name configuration information. 
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setConfig(CDNDomainConfig $Config) Set CDN domain name configuration information. 
-Note: This field may return null, indicating that no valid value can be obtained.
+ * @method string getCreateTime() Obtain Creation time.
+ * @method void setCreateTime(string $CreateTime) Set Creation time.
+ * @method CDNDomainConfig getConfig() Obtain cdn domain configuration information.
+ * @method void setConfig(CDNDomainConfig $Config) Set cdn domain configuration information.
  */
 class CDNDomainInfo extends AbstractModel
 {
     /**
-     * @var string Domain.
+     * @var string Domain name.
      */
     public $Domain;
 
     /**
-     * @var string Deployment status.
+     * @var string Deployment state.
      */
     public $DeployStatus;
 
@@ -51,23 +49,21 @@ class CDNDomainInfo extends AbstractModel
     public $Cname;
 
     /**
-     * @var string Create Time
+     * @var string Creation time.
      */
     public $CreateTime;
 
     /**
-     * @var CDNDomainConfig CDN domain name configuration information. 
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var CDNDomainConfig cdn domain configuration information.
      */
     public $Config;
 
     /**
-     * @param string $Domain Domain.
-     * @param string $DeployStatus Deployment status.
+     * @param string $Domain Domain name.
+     * @param string $DeployStatus Deployment state.
      * @param string $Cname Cname record.
-     * @param string $CreateTime Create Time
-     * @param CDNDomainConfig $Config CDN domain name configuration information. 
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @param string $CreateTime Creation time.
+     * @param CDNDomainConfig $Config cdn domain configuration information.
      */
     function __construct()
     {

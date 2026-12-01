@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeMountTargets request structure.
  *
- * @method string getFileSystemId() Obtain File system ID
- * @method void setFileSystemId(string $FileSystemId) Set File system ID
+ * @method string getFileSystemId() Obtain File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
+ * @method void setFileSystemId(string $FileSystemId) Set File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
  */
 class DescribeMountTargetsRequest extends AbstractModel
 {
     /**
-     * @var string File system ID
+     * @var string File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
      */
     public $FileSystemId;
 
     /**
-     * @param string $FileSystemId File system ID
+     * @param string $FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
      */
     function __construct()
     {

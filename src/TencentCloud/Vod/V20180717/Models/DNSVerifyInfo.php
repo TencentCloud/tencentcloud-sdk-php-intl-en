@@ -18,36 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * DNS verification information
+ * DNS resolution verification info
  *
- * @method string getSubDomain() Obtain sub-parsing.
- * @method void setSubDomain(string $SubDomain) Set sub-parsing.
- * @method string getRecord() Obtain parse value.
- * @method void setRecord(string $Record) Set parse value.
- * @method string getRecordType() Obtain parsing type.
- * @method void setRecordType(string $RecordType) Set parsing type.
+ * @method string getSubDomain() Obtain Sub-parsing.
+ * @method void setSubDomain(string $SubDomain) Set Sub-parsing.
+ * @method string getRecord() Obtain Parse the value.
+ * @method void setRecord(string $Record) Set Parse the value.
+ * @method string getRecordType() Obtain Parsing type.
+ * @method void setRecordType(string $RecordType) Set Parsing type.
  */
 class DNSVerifyInfo extends AbstractModel
 {
     /**
-     * @var string sub-parsing.
+     * @var string Sub-parsing.
      */
     public $SubDomain;
 
     /**
-     * @var string parse value.
+     * @var string Parse the value.
      */
     public $Record;
 
     /**
-     * @var string parsing type.
+     * @var string Parsing type.
      */
     public $RecordType;
 
     /**
-     * @param string $SubDomain sub-parsing.
-     * @param string $Record parse value.
-     * @param string $RecordType parsing type.
+     * @param string $SubDomain Sub-parsing.
+     * @param string $Record Parse the value.
+     * @param string $RecordType Parsing type.
      */
     function __construct()
     {

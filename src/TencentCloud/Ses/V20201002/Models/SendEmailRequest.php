@@ -20,106 +20,122 @@ use TencentCloud\Common\AbstractModel;
 /**
  * SendEmail request structure.
  *
- * @method string getFromEmailAddress() Obtain Sender address. Enter a sender address, for example, noreply@mail.qcloud.com.
-To display the sender name, enter the address in the following format: 
-Sender <email address>
- * @method void setFromEmailAddress(string $FromEmailAddress) Set Sender address. Enter a sender address, for example, noreply@mail.qcloud.com.
-To display the sender name, enter the address in the following format: 
-Sender <email address>
- * @method array getDestination() Obtain Recipient email addresses. You can send an email to up to 50 recipients at a time. Note: the email content will display all recipient addresses. To send one-to-one emails to several recipients, please call the API multiple times to send the emails.
- * @method void setDestination(array $Destination) Set Recipient email addresses. You can send an email to up to 50 recipients at a time. Note: the email content will display all recipient addresses. To send one-to-one emails to several recipients, please call the API multiple times to send the emails.
- * @method string getSubject() Obtain Email subject.
- * @method void setSubject(string $Subject) Set Email subject.
- * @method string getReplyToAddresses() Obtain Reply-to address. You can enter a valid personal email address that can receive emails. If this parameter is left empty, reply emails will fail to be sent.
- * @method void setReplyToAddresses(string $ReplyToAddresses) Set Reply-to address. You can enter a valid personal email address that can receive emails. If this parameter is left empty, reply emails will fail to be sent.
- * @method array getCc() Obtain 
- * @method void setCc(array $Cc) Set 
- * @method array getBcc() Obtain 
- * @method void setBcc(array $Bcc) Set 
- * @method Template getTemplate() Obtain Template parameters for template-based sending. As `Simple` has been disused, `Template` is required.
- * @method void setTemplate(Template $Template) Set Template parameters for template-based sending. As `Simple` has been disused, `Template` is required.
- * @method Simple getSimple() Obtain Disused
- * @method void setSimple(Simple $Simple) Set Disused
- * @method array getAttachments() Obtain Parameters for the attachments to be sent. The TencentCloud API supports a request packet of up to 8 MB in size, and the size of the attachment content will increase by 1.5 times after Base64 encoding. Therefore, you need to keep the total size of all attachments below 4 MB. If the entire request exceeds 8 MB, the API will return an error.
- * @method void setAttachments(array $Attachments) Set Parameters for the attachments to be sent. The TencentCloud API supports a request packet of up to 8 MB in size, and the size of the attachment content will increase by 1.5 times after Base64 encoding. Therefore, you need to keep the total size of all attachments below 4 MB. If the entire request exceeds 8 MB, the API will return an error.
- * @method string getUnsubscribe() Obtain Unsubscribe link option. `0`: Do not add unsubscribe link; `1`: English `2`: Simplified Chinese; `3`: Traditional Chinese; `4`: Spanish; `5`: French; `6`: German; `7`: Japanese; `8`: Korean; `9`: Arabic; `10`: Thai
- * @method void setUnsubscribe(string $Unsubscribe) Set Unsubscribe link option. `0`: Do not add unsubscribe link; `1`: English `2`: Simplified Chinese; `3`: Traditional Chinese; `4`: Spanish; `5`: French; `6`: German; `7`: Japanese; `8`: Korean; `9`: Arabic; `10`: Thai
- * @method integer getTriggerType() Obtain Email triggering type. `0` (default): non-trigger-based, suitable for marketing emails and non-immediate emails; `1`: trigger-based, suitable for immediate emails such as emails containing verification codes. If the size of an email exceeds a specified value, the system will automatically choose the non-trigger-based type.
- * @method void setTriggerType(integer $TriggerType) Set Email triggering type. `0` (default): non-trigger-based, suitable for marketing emails and non-immediate emails; `1`: trigger-based, suitable for immediate emails such as emails containing verification codes. If the size of an email exceeds a specified value, the system will automatically choose the non-trigger-based type.
+ * @method string getFromEmailAddress() Obtain <p>Sender's email address. If no alias is used, enter the sender's email address directly, for example: noreply@mail.qcloud.com. To use a sender alias, follow this format (note that a space must be used between the alias and the email address): alias+space+&lt;email address&gt;. The alias cannot contain a colon (:).</p>
+ * @method void setFromEmailAddress(string $FromEmailAddress) Set <p>Sender's email address. If no alias is used, enter the sender's email address directly, for example: noreply@mail.qcloud.com. To use a sender alias, follow this format (note that a space must be used between the alias and the email address): alias+space+&lt;email address&gt;. The alias cannot contain a colon (:).</p>
+ * @method string getSubject() Obtain <p>Email Subject</p><p>When using templates to send, support using template variable parameters for population.</p>
+ * @method void setSubject(string $Subject) Set <p>Email Subject</p><p>When using templates to send, support using template variable parameters for population.</p>
+ * @method array getDestination() Obtain <p>Recipient email address, supports up to 50 recipients in mass sending. Note: The email content displays all recipient addresses. For non-mass sending, call the API multiple times to send.<br>At least one of the three parameters Destination/Cc/Bcc must exist.</p>
+ * @method void setDestination(array $Destination) Set <p>Recipient email address, supports up to 50 recipients in mass sending. Note: The email content displays all recipient addresses. For non-mass sending, call the API multiple times to send.<br>At least one of the three parameters Destination/Cc/Bcc must exist.</p>
+ * @method string getReplyToAddresses() Obtain <p>The "reply" email address of the mail. Can be filled with a mailbox address where you can receive emails, which can be a personal mailbox. If left empty, the recipient's reply mail will fail to send.</p>
+ * @method void setReplyToAddresses(string $ReplyToAddresses) Set <p>The "reply" email address of the mail. Can be filled with a mailbox address where you can receive emails, which can be a personal mailbox. If left empty, the recipient's reply mail will fail to send.</p>
+ * @method array getCc() Obtain <p>Email address of CC recipients, supports up to 20 carbon copies.</p>
+ * @method void setCc(array $Cc) Set <p>Email address of CC recipients, supports up to 20 carbon copies.</p>
+ * @method array getBcc() Obtain <p>Bcc email address, supports up to 20 carbon copies. Bcc and Destination must be unique.</p>
+ * @method void setBcc(array $Bcc) Set <p>Bcc email address, supports up to 20 carbon copies. Bcc and Destination must be unique.</p>
+ * @method Template getTemplate() Obtain <p>Fill in the template parameters when sending with a template.</p><blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Note</div>        <div class="rno-document-tip-desc"><p>This field must be specified if you have not applied for special configuration</p></div>    </div></blockquote>
+ * @method void setTemplate(Template $Template) Set <p>Fill in the template parameters when sending with a template.</p><blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Note</div>        <div class="rno-document-tip-desc"><p>This field must be specified if you have not applied for special configuration</p></div>    </div></blockquote>
+ * @method Simple getSimple() Obtain <p>Abandoned</p><blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Description</div>        <div class="rno-document-tip-desc"><p>Only customers who historically applied for special configuration require the use of this. If you have not applied for special configuration, this field does not exist.</p></div>    </div></blockquote>
+ * @method void setSimple(Simple $Simple) Set <p>Abandoned</p><blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Description</div>        <div class="rno-document-tip-desc"><p>Only customers who historically applied for special configuration require the use of this. If you have not applied for special configuration, this field does not exist.</p></div>    </div></blockquote>
+ * @method array getAttachments() Obtain <p>To send an attachment, fill in the relevant parameters. The Tencent Cloud API request supports a maximum of 8M request packet. The attachment content is expected to expand by 1.5 times after Base64 encoding. The total size of all attachments should not exceed 4M. The API will return an error if the overall request exceeds 8M.</p>
+ * @method void setAttachments(array $Attachments) Set <p>To send an attachment, fill in the relevant parameters. The Tencent Cloud API request supports a maximum of 8M request packet. The attachment content is expected to expand by 1.5 times after Base64 encoding. The total size of all attachments should not exceed 4M. The API will return an error if the overall request exceeds 8M.</p>
+ * @method string getUnsubscribe() Obtain Unsubscription link options 0: do not add unsubscription link 1: english 2: simplified chinese 3: traditional chinese 4: spanish 5: french 6: german 7: japanese 8: korean 9: arabic 10: thai 11: indonesian.
+ * @method void setUnsubscribe(string $Unsubscribe) Set Unsubscription link options 0: do not add unsubscription link 1: english 2: simplified chinese 3: traditional chinese 4: spanish 5: french 6: german 7: japanese 8: korean 9: arabic 10: thai 11: indonesian.
+ * @method integer getTriggerType() Obtain <p>Mail trigger type 0: Non-trigger class, default type, select this type for marketing email, non-instant mail. 1: Trigger class, instant delivery mail such as verification code. If the mail exceeds a certain size, the system will automatically select a non-trigger type channel.</p>
+ * @method void setTriggerType(integer $TriggerType) Set <p>Mail trigger type 0: Non-trigger class, default type, select this type for marketing email, non-instant mail. 1: Trigger class, instant delivery mail such as verification code. If the mail exceeds a certain size, the system will automatically select a non-trigger type channel.</p>
+ * @method string getSmtpMessageId() Obtain <p>Message-Id field in the smtp header</p>
+ * @method void setSmtpMessageId(string $SmtpMessageId) Set <p>Message-Id field in the smtp header</p>
+ * @method string getSmtpHeaders() Obtain <p>Other fields that can be set in the smtp header</p>
+ * @method void setSmtpHeaders(string $SmtpHeaders) Set <p>Other fields that can be set in the smtp header</p>
+ * @method string getHeaderFrom() Obtain <p>The from field in the smtp header. The domain name should be consistent with the FromEmailAddress.</p>
+ * @method void setHeaderFrom(string $HeaderFrom) Set <p>The from field in the smtp header. The domain name should be consistent with the FromEmailAddress.</p>
  */
 class SendEmailRequest extends AbstractModel
 {
     /**
-     * @var string Sender address. Enter a sender address, for example, noreply@mail.qcloud.com.
-To display the sender name, enter the address in the following format: 
-Sender <email address>
+     * @var string <p>Sender's email address. If no alias is used, enter the sender's email address directly, for example: noreply@mail.qcloud.com. To use a sender alias, follow this format (note that a space must be used between the alias and the email address): alias+space+&lt;email address&gt;. The alias cannot contain a colon (:).</p>
      */
     public $FromEmailAddress;
 
     /**
-     * @var array Recipient email addresses. You can send an email to up to 50 recipients at a time. Note: the email content will display all recipient addresses. To send one-to-one emails to several recipients, please call the API multiple times to send the emails.
-     */
-    public $Destination;
-
-    /**
-     * @var string Email subject.
+     * @var string <p>Email Subject</p><p>When using templates to send, support using template variable parameters for population.</p>
      */
     public $Subject;
 
     /**
-     * @var string Reply-to address. You can enter a valid personal email address that can receive emails. If this parameter is left empty, reply emails will fail to be sent.
+     * @var array <p>Recipient email address, supports up to 50 recipients in mass sending. Note: The email content displays all recipient addresses. For non-mass sending, call the API multiple times to send.<br>At least one of the three parameters Destination/Cc/Bcc must exist.</p>
+     */
+    public $Destination;
+
+    /**
+     * @var string <p>The "reply" email address of the mail. Can be filled with a mailbox address where you can receive emails, which can be a personal mailbox. If left empty, the recipient's reply mail will fail to send.</p>
      */
     public $ReplyToAddresses;
 
     /**
-     * @var array 
+     * @var array <p>Email address of CC recipients, supports up to 20 carbon copies.</p>
      */
     public $Cc;
 
     /**
-     * @var array 
+     * @var array <p>Bcc email address, supports up to 20 carbon copies. Bcc and Destination must be unique.</p>
      */
     public $Bcc;
 
     /**
-     * @var Template Template parameters for template-based sending. As `Simple` has been disused, `Template` is required.
+     * @var Template <p>Fill in the template parameters when sending with a template.</p><blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Note</div>        <div class="rno-document-tip-desc"><p>This field must be specified if you have not applied for special configuration</p></div>    </div></blockquote>
      */
     public $Template;
 
     /**
-     * @var Simple Disused
+     * @var Simple <p>Abandoned</p><blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Description</div>        <div class="rno-document-tip-desc"><p>Only customers who historically applied for special configuration require the use of this. If you have not applied for special configuration, this field does not exist.</p></div>    </div></blockquote>
      */
     public $Simple;
 
     /**
-     * @var array Parameters for the attachments to be sent. The TencentCloud API supports a request packet of up to 8 MB in size, and the size of the attachment content will increase by 1.5 times after Base64 encoding. Therefore, you need to keep the total size of all attachments below 4 MB. If the entire request exceeds 8 MB, the API will return an error.
+     * @var array <p>To send an attachment, fill in the relevant parameters. The Tencent Cloud API request supports a maximum of 8M request packet. The attachment content is expected to expand by 1.5 times after Base64 encoding. The total size of all attachments should not exceed 4M. The API will return an error if the overall request exceeds 8M.</p>
      */
     public $Attachments;
 
     /**
-     * @var string Unsubscribe link option. `0`: Do not add unsubscribe link; `1`: English `2`: Simplified Chinese; `3`: Traditional Chinese; `4`: Spanish; `5`: French; `6`: German; `7`: Japanese; `8`: Korean; `9`: Arabic; `10`: Thai
+     * @var string Unsubscription link options 0: do not add unsubscription link 1: english 2: simplified chinese 3: traditional chinese 4: spanish 5: french 6: german 7: japanese 8: korean 9: arabic 10: thai 11: indonesian.
      */
     public $Unsubscribe;
 
     /**
-     * @var integer Email triggering type. `0` (default): non-trigger-based, suitable for marketing emails and non-immediate emails; `1`: trigger-based, suitable for immediate emails such as emails containing verification codes. If the size of an email exceeds a specified value, the system will automatically choose the non-trigger-based type.
+     * @var integer <p>Mail trigger type 0: Non-trigger class, default type, select this type for marketing email, non-instant mail. 1: Trigger class, instant delivery mail such as verification code. If the mail exceeds a certain size, the system will automatically select a non-trigger type channel.</p>
      */
     public $TriggerType;
 
     /**
-     * @param string $FromEmailAddress Sender address. Enter a sender address, for example, noreply@mail.qcloud.com.
-To display the sender name, enter the address in the following format: 
-Sender <email address>
-     * @param array $Destination Recipient email addresses. You can send an email to up to 50 recipients at a time. Note: the email content will display all recipient addresses. To send one-to-one emails to several recipients, please call the API multiple times to send the emails.
-     * @param string $Subject Email subject.
-     * @param string $ReplyToAddresses Reply-to address. You can enter a valid personal email address that can receive emails. If this parameter is left empty, reply emails will fail to be sent.
-     * @param array $Cc 
-     * @param array $Bcc 
-     * @param Template $Template Template parameters for template-based sending. As `Simple` has been disused, `Template` is required.
-     * @param Simple $Simple Disused
-     * @param array $Attachments Parameters for the attachments to be sent. The TencentCloud API supports a request packet of up to 8 MB in size, and the size of the attachment content will increase by 1.5 times after Base64 encoding. Therefore, you need to keep the total size of all attachments below 4 MB. If the entire request exceeds 8 MB, the API will return an error.
-     * @param string $Unsubscribe Unsubscribe link option. `0`: Do not add unsubscribe link; `1`: English `2`: Simplified Chinese; `3`: Traditional Chinese; `4`: Spanish; `5`: French; `6`: German; `7`: Japanese; `8`: Korean; `9`: Arabic; `10`: Thai
-     * @param integer $TriggerType Email triggering type. `0` (default): non-trigger-based, suitable for marketing emails and non-immediate emails; `1`: trigger-based, suitable for immediate emails such as emails containing verification codes. If the size of an email exceeds a specified value, the system will automatically choose the non-trigger-based type.
+     * @var string <p>Message-Id field in the smtp header</p>
+     */
+    public $SmtpMessageId;
+
+    /**
+     * @var string <p>Other fields that can be set in the smtp header</p>
+     */
+    public $SmtpHeaders;
+
+    /**
+     * @var string <p>The from field in the smtp header. The domain name should be consistent with the FromEmailAddress.</p>
+     */
+    public $HeaderFrom;
+
+    /**
+     * @param string $FromEmailAddress <p>Sender's email address. If no alias is used, enter the sender's email address directly, for example: noreply@mail.qcloud.com. To use a sender alias, follow this format (note that a space must be used between the alias and the email address): alias+space+&lt;email address&gt;. The alias cannot contain a colon (:).</p>
+     * @param string $Subject <p>Email Subject</p><p>When using templates to send, support using template variable parameters for population.</p>
+     * @param array $Destination <p>Recipient email address, supports up to 50 recipients in mass sending. Note: The email content displays all recipient addresses. For non-mass sending, call the API multiple times to send.<br>At least one of the three parameters Destination/Cc/Bcc must exist.</p>
+     * @param string $ReplyToAddresses <p>The "reply" email address of the mail. Can be filled with a mailbox address where you can receive emails, which can be a personal mailbox. If left empty, the recipient's reply mail will fail to send.</p>
+     * @param array $Cc <p>Email address of CC recipients, supports up to 20 carbon copies.</p>
+     * @param array $Bcc <p>Bcc email address, supports up to 20 carbon copies. Bcc and Destination must be unique.</p>
+     * @param Template $Template <p>Fill in the template parameters when sending with a template.</p><blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Note</div>        <div class="rno-document-tip-desc"><p>This field must be specified if you have not applied for special configuration</p></div>    </div></blockquote>
+     * @param Simple $Simple <p>Abandoned</p><blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Description</div>        <div class="rno-document-tip-desc"><p>Only customers who historically applied for special configuration require the use of this. If you have not applied for special configuration, this field does not exist.</p></div>    </div></blockquote>
+     * @param array $Attachments <p>To send an attachment, fill in the relevant parameters. The Tencent Cloud API request supports a maximum of 8M request packet. The attachment content is expected to expand by 1.5 times after Base64 encoding. The total size of all attachments should not exceed 4M. The API will return an error if the overall request exceeds 8M.</p>
+     * @param string $Unsubscribe Unsubscription link options 0: do not add unsubscription link 1: english 2: simplified chinese 3: traditional chinese 4: spanish 5: french 6: german 7: japanese 8: korean 9: arabic 10: thai 11: indonesian.
+     * @param integer $TriggerType <p>Mail trigger type 0: Non-trigger class, default type, select this type for marketing email, non-instant mail. 1: Trigger class, instant delivery mail such as verification code. If the mail exceeds a certain size, the system will automatically select a non-trigger type channel.</p>
+     * @param string $SmtpMessageId <p>Message-Id field in the smtp header</p>
+     * @param string $SmtpHeaders <p>Other fields that can be set in the smtp header</p>
+     * @param string $HeaderFrom <p>The from field in the smtp header. The domain name should be consistent with the FromEmailAddress.</p>
      */
     function __construct()
     {
@@ -138,12 +154,12 @@ Sender <email address>
             $this->FromEmailAddress = $param["FromEmailAddress"];
         }
 
-        if (array_key_exists("Destination",$param) and $param["Destination"] !== null) {
-            $this->Destination = $param["Destination"];
-        }
-
         if (array_key_exists("Subject",$param) and $param["Subject"] !== null) {
             $this->Subject = $param["Subject"];
+        }
+
+        if (array_key_exists("Destination",$param) and $param["Destination"] !== null) {
+            $this->Destination = $param["Destination"];
         }
 
         if (array_key_exists("ReplyToAddresses",$param) and $param["ReplyToAddresses"] !== null) {
@@ -183,6 +199,18 @@ Sender <email address>
 
         if (array_key_exists("TriggerType",$param) and $param["TriggerType"] !== null) {
             $this->TriggerType = $param["TriggerType"];
+        }
+
+        if (array_key_exists("SmtpMessageId",$param) and $param["SmtpMessageId"] !== null) {
+            $this->SmtpMessageId = $param["SmtpMessageId"];
+        }
+
+        if (array_key_exists("SmtpHeaders",$param) and $param["SmtpHeaders"] !== null) {
+            $this->SmtpHeaders = $param["SmtpHeaders"];
+        }
+
+        if (array_key_exists("HeaderFrom",$param) and $param["HeaderFrom"] !== null) {
+            $this->HeaderFrom = $param["HeaderFrom"];
         }
     }
 }

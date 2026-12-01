@@ -18,592 +18,356 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Rule engine operations.
+ * Rule engine operation.
  *
- * @method string getName() Obtain Operation Name. the Name must correspond to the parameter structure, for example, if Name=Cache, CacheParameters is required.
-<li>Cache: specifies the node Cache TTL.</li>.
-<Li>CacheKey: specifies the custom cache key.</li>.
-<Li>CachePrefresh: cache pre-refresh;</li>.
-<Li>AccessURLRedirect: url redirection;</li>.
-<Li>UpstreamURLRewrite: specifies the origin-pull url rewrite.</li>.
-<li>QUIC:QUIC;</li>
-<li>WebSocket:WebSocket;</li>
-<li>Authentication: Token Authentication;</li>.
-<li>MaxAge: browser caching TTL;</li>.
-<li>StatusCodeCache: specifies the status code cache TTL.</li>.
-<Li>OfflineCache: offline caching;</li>.
-<Li>SmartRouting: smart acceleration;</li>.
-<Li>RangeOriginPull: range-based origin pull;</li>.
-<Li>UpstreamHTTP2: http/2 origin pull;</li>.
-<Li>HostHeader: host header rewrite;</li>.
-<Li>`ForceRedirectHTTPS`: force https redirect configuration for access protocol.</li>.
-<li>OriginPullProtocol: HTTPS origin pull;</li>.
-<Li>Compression: intelligent compression configuration;</li>.
-<li>HSTS:HSTS;</li>
-<Li>ClientIPHeader: configuration for storing client request ip in header information;</li>.
-<Li>OCSPStapling: ocsp stapling;</li>.
-<Li>HTTP2: http/2 integration;</li>.
-<li>PostMaxSize: maximum size of the file uploaded for streaming via a POST request;</li>.
-<Li>ClientIPCountry: region of the client ip during origin-pull;</li>.
-<Li>UpstreamFollowRedirect: specifies the parameter configuration for redirection during origin pull.</li>.
-<Li>UpstreamRequest: origin pull request parameter;</li>.
-<li>TLSConfig: specifies SSL/TLS security.</li>.
-<Li>ModifyOrigin: modify origin server;</li>.
-<Li>HTTPUpstreamTimeout: specifies the layer 7 origin pull timeout configuration.</li>.
-<li>HttpResponse: HTTP response;</li>.
-<Li>ErrorPage: specifies the custom error page.</li>.
-<li>ModifyResponseHeader: modifies the HTTP node response header.</li>.
-<li>ModifyRequestHeader: modifies the HTTP node request header.</li>.
-<Li>ResponseSpeedLimit: download speed limit for a single connection;</li>.
-<Li>SetContentIdentifier: sets the content identifier;</li>.
-<Li>Vary: vary feature configuration.</li>.
- * @method void setName(string $Name) Set Operation Name. the Name must correspond to the parameter structure, for example, if Name=Cache, CacheParameters is required.
-<li>Cache: specifies the node Cache TTL.</li>.
-<Li>CacheKey: specifies the custom cache key.</li>.
-<Li>CachePrefresh: cache pre-refresh;</li>.
-<Li>AccessURLRedirect: url redirection;</li>.
-<Li>UpstreamURLRewrite: specifies the origin-pull url rewrite.</li>.
-<li>QUIC:QUIC;</li>
-<li>WebSocket:WebSocket;</li>
-<li>Authentication: Token Authentication;</li>.
-<li>MaxAge: browser caching TTL;</li>.
-<li>StatusCodeCache: specifies the status code cache TTL.</li>.
-<Li>OfflineCache: offline caching;</li>.
-<Li>SmartRouting: smart acceleration;</li>.
-<Li>RangeOriginPull: range-based origin pull;</li>.
-<Li>UpstreamHTTP2: http/2 origin pull;</li>.
-<Li>HostHeader: host header rewrite;</li>.
-<Li>`ForceRedirectHTTPS`: force https redirect configuration for access protocol.</li>.
-<li>OriginPullProtocol: HTTPS origin pull;</li>.
-<Li>Compression: intelligent compression configuration;</li>.
-<li>HSTS:HSTS;</li>
-<Li>ClientIPHeader: configuration for storing client request ip in header information;</li>.
-<Li>OCSPStapling: ocsp stapling;</li>.
-<Li>HTTP2: http/2 integration;</li>.
-<li>PostMaxSize: maximum size of the file uploaded for streaming via a POST request;</li>.
-<Li>ClientIPCountry: region of the client ip during origin-pull;</li>.
-<Li>UpstreamFollowRedirect: specifies the parameter configuration for redirection during origin pull.</li>.
-<Li>UpstreamRequest: origin pull request parameter;</li>.
-<li>TLSConfig: specifies SSL/TLS security.</li>.
-<Li>ModifyOrigin: modify origin server;</li>.
-<Li>HTTPUpstreamTimeout: specifies the layer 7 origin pull timeout configuration.</li>.
-<li>HttpResponse: HTTP response;</li>.
-<Li>ErrorPage: specifies the custom error page.</li>.
-<li>ModifyResponseHeader: modifies the HTTP node response header.</li>.
-<li>ModifyRequestHeader: modifies the HTTP node request header.</li>.
-<Li>ResponseSpeedLimit: download speed limit for a single connection;</li>.
-<Li>SetContentIdentifier: sets the content identifier;</li>.
-<Li>Vary: vary feature configuration.</li>.
- * @method CacheParameters getCacheParameters() Obtain Node cache ttl configuration parameter. when name is cache, this parameter is required.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setCacheParameters(CacheParameters $CacheParameters) Set Node cache ttl configuration parameter. when name is cache, this parameter is required.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method CacheKeyParameters getCacheKeyParameters() Obtain Custom cache key configuration parameter. when name is cachekey, this parameter is required.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setCacheKeyParameters(CacheKeyParameters $CacheKeyParameters) Set Custom cache key configuration parameter. when name is cachekey, this parameter is required.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method CachePrefreshParameters getCachePrefreshParameters() Obtain The cache prefresh configuration parameter. this parameter is required when `name` is `cacheprefresh`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setCachePrefreshParameters(CachePrefreshParameters $CachePrefreshParameters) Set The cache prefresh configuration parameter. this parameter is required when `name` is `cacheprefresh`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method AccessURLRedirectParameters getAccessURLRedirectParameters() Obtain The access url redirection configuration parameter. this parameter is required when `name` is `accessurlredirect`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setAccessURLRedirectParameters(AccessURLRedirectParameters $AccessURLRedirectParameters) Set The access url redirection configuration parameter. this parameter is required when `name` is `accessurlredirect`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method UpstreamURLRewriteParameters getUpstreamURLRewriteParameters() Obtain The origin-pull url rewrite configuration parameter. this parameter is required when `name` is `upstreamurlrewrite`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setUpstreamURLRewriteParameters(UpstreamURLRewriteParameters $UpstreamURLRewriteParameters) Set The origin-pull url rewrite configuration parameter. this parameter is required when `name` is `upstreamurlrewrite`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method QUICParameters getQUICParameters() Obtain The quic configuration parameter. this parameter is required when `name` is `quic`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setQUICParameters(QUICParameters $QUICParameters) Set The quic configuration parameter. this parameter is required when `name` is `quic`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method WebSocketParameters getWebSocketParameters() Obtain The websocket configuration parameter. this parameter is required when `name` is `websocket`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setWebSocketParameters(WebSocketParameters $WebSocketParameters) Set The websocket configuration parameter. this parameter is required when `name` is `websocket`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method AuthenticationParameters getAuthenticationParameters() Obtain Token authentication configuration parameter. this parameter is required when `name` is `authentication`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setAuthenticationParameters(AuthenticationParameters $AuthenticationParameters) Set Token authentication configuration parameter. this parameter is required when `name` is `authentication`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method MaxAgeParameters getMaxAgeParameters() Obtain Browser cache ttl configuration parameter. this parameter is required when `name` is `maxage`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setMaxAgeParameters(MaxAgeParameters $MaxAgeParameters) Set Browser cache ttl configuration parameter. this parameter is required when `name` is `maxage`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method StatusCodeCacheParameters getStatusCodeCacheParameters() Obtain Status code cache ttl configuration parameter. this parameter is required when `name` is `statuscodecache`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setStatusCodeCacheParameters(StatusCodeCacheParameters $StatusCodeCacheParameters) Set Status code cache ttl configuration parameter. this parameter is required when `name` is `statuscodecache`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method OfflineCacheParameters getOfflineCacheParameters() Obtain Offline cache configuration parameter. this parameter is required when `name` is `offlinecache`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setOfflineCacheParameters(OfflineCacheParameters $OfflineCacheParameters) Set Offline cache configuration parameter. this parameter is required when `name` is `offlinecache`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method SmartRoutingParameters getSmartRoutingParameters() Obtain Smart acceleration configuration parameter. this parameter is required when `name` is `smartrouting`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setSmartRoutingParameters(SmartRoutingParameters $SmartRoutingParameters) Set Smart acceleration configuration parameter. this parameter is required when `name` is `smartrouting`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method RangeOriginPullParameters getRangeOriginPullParameters() Obtain Shard source retrieval configuration parameter. this parameter is required when name is set to rangeoriginpull.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setRangeOriginPullParameters(RangeOriginPullParameters $RangeOriginPullParameters) Set Shard source retrieval configuration parameter. this parameter is required when name is set to rangeoriginpull.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method UpstreamHTTP2Parameters getUpstreamHTTP2Parameters() Obtain HTTP2 origin-pull configuration parameter. this parameter is required when name is set to upstreamhttp2.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setUpstreamHTTP2Parameters(UpstreamHTTP2Parameters $UpstreamHTTP2Parameters) Set HTTP2 origin-pull configuration parameter. this parameter is required when name is set to upstreamhttp2.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method HostHeaderParameters getHostHeaderParameters() Obtain Host header rewrite configuration parameter. this parameter is required when name is set to hostheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setHostHeaderParameters(HostHeaderParameters $HostHeaderParameters) Set Host header rewrite configuration parameter. this parameter is required when name is set to hostheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method ForceRedirectHTTPSParameters getForceRedirectHTTPSParameters() Obtain Force https redirect configuration parameter. this parameter is required when the name is set to forceredirecthttps.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setForceRedirectHTTPSParameters(ForceRedirectHTTPSParameters $ForceRedirectHTTPSParameters) Set Force https redirect configuration parameter. this parameter is required when the name is set to forceredirecthttps.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method OriginPullProtocolParameters getOriginPullProtocolParameters() Obtain 
- * @method void setOriginPullProtocolParameters(OriginPullProtocolParameters $OriginPullProtocolParameters) Set 
- * @method CompressionParameters getCompressionParameters() Obtain Intelligent compression configuration. this parameter is required when name is set to compression.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setCompressionParameters(CompressionParameters $CompressionParameters) Set Intelligent compression configuration. this parameter is required when name is set to compression.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method HSTSParameters getHSTSParameters() Obtain HSTS configuration parameter. this parameter is required when name is hsts.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setHSTSParameters(HSTSParameters $HSTSParameters) Set HSTS configuration parameter. this parameter is required when name is hsts.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method ClientIPHeaderParameters getClientIPHeaderParameters() Obtain Client ip header configuration for storing client request ip information. this parameter is required when name is clientipheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setClientIPHeaderParameters(ClientIPHeaderParameters $ClientIPHeaderParameters) Set Client ip header configuration for storing client request ip information. this parameter is required when name is clientipheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method OCSPStaplingParameters getOCSPStaplingParameters() Obtain OCSP stapling configuration parameter. this parameter is required when the name is set to ocspstapling.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setOCSPStaplingParameters(OCSPStaplingParameters $OCSPStaplingParameters) Set OCSP stapling configuration parameter. this parameter is required when the name is set to ocspstapling.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method HTTP2Parameters getHTTP2Parameters() Obtain HTTP2 access configuration parameter. this parameter is required when name is http2.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setHTTP2Parameters(HTTP2Parameters $HTTP2Parameters) Set HTTP2 access configuration parameter. this parameter is required when name is http2.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method PostMaxSizeParameters getPostMaxSizeParameters() Obtain Maximum size configuration for file streaming upload via a post request. this parameter is required when name is postmaxsize.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setPostMaxSizeParameters(PostMaxSizeParameters $PostMaxSizeParameters) Set Maximum size configuration for file streaming upload via a post request. this parameter is required when name is postmaxsize.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method ClientIPCountryParameters getClientIPCountryParameters() Obtain Configuration parameter for carrying the region information of the client ip during origin-pull. this parameter is required when the name is set to clientipcountry.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setClientIPCountryParameters(ClientIPCountryParameters $ClientIPCountryParameters) Set Configuration parameter for carrying the region information of the client ip during origin-pull. this parameter is required when the name is set to clientipcountry.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method UpstreamFollowRedirectParameters getUpstreamFollowRedirectParameters() Obtain Configuration parameter for following redirects during origin-pull. this parameter is required when the name is set to upstreamfollowredirect.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setUpstreamFollowRedirectParameters(UpstreamFollowRedirectParameters $UpstreamFollowRedirectParameters) Set Configuration parameter for following redirects during origin-pull. this parameter is required when the name is set to upstreamfollowredirect.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method UpstreamRequestParameters getUpstreamRequestParameters() Obtain Configuration parameter for origin-pull request. this parameter is required when the name is set to upstreamrequest.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setUpstreamRequestParameters(UpstreamRequestParameters $UpstreamRequestParameters) Set Configuration parameter for origin-pull request. this parameter is required when the name is set to upstreamrequest.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method TLSConfigParameters getTLSConfigParameters() Obtain SSL/TLS security configuration parameter. this parameter is required when the name is set to tlsconfig.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setTLSConfigParameters(TLSConfigParameters $TLSConfigParameters) Set SSL/TLS security configuration parameter. this parameter is required when the name is set to tlsconfig.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method ModifyOriginParameters getModifyOriginParameters() Obtain Configuration parameter for modifying the origin server. this parameter is required when the name is set to modifyorigin.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setModifyOriginParameters(ModifyOriginParameters $ModifyOriginParameters) Set Configuration parameter for modifying the origin server. this parameter is required when the name is set to modifyorigin.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method HTTPUpstreamTimeoutParameters getHTTPUpstreamTimeoutParameters() Obtain Configuration of layer 7 origin timeout. this parameter is required when name is httpupstreamtimeout.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setHTTPUpstreamTimeoutParameters(HTTPUpstreamTimeoutParameters $HTTPUpstreamTimeoutParameters) Set Configuration of layer 7 origin timeout. this parameter is required when name is httpupstreamtimeout.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method HTTPResponseParameters getHttpResponseParameters() Obtain HTTP response configuration parameters. this parameter is required when name is httpresponse.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setHttpResponseParameters(HTTPResponseParameters $HttpResponseParameters) Set HTTP response configuration parameters. this parameter is required when name is httpresponse.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method ErrorPageParameters getErrorPageParameters() Obtain Custom error page configuration parameters. this parameter is required when name is errorpage.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setErrorPageParameters(ErrorPageParameters $ErrorPageParameters) Set Custom error page configuration parameters. this parameter is required when name is errorpage.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method ModifyResponseHeaderParameters getModifyResponseHeaderParameters() Obtain Modify http node response header configuration parameters. this parameter is required when name is modifyresponseheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setModifyResponseHeaderParameters(ModifyResponseHeaderParameters $ModifyResponseHeaderParameters) Set Modify http node response header configuration parameters. this parameter is required when name is modifyresponseheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method ModifyRequestHeaderParameters getModifyRequestHeaderParameters() Obtain Modify http node request header configuration parameters. this parameter is required when name is modifyrequestheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setModifyRequestHeaderParameters(ModifyRequestHeaderParameters $ModifyRequestHeaderParameters) Set Modify http node request header configuration parameters. this parameter is required when name is modifyrequestheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method ResponseSpeedLimitParameters getResponseSpeedLimitParameters() Obtain Single connection download speed limit configuration parameter. this parameter is required when name is responsespeedlimit.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setResponseSpeedLimitParameters(ResponseSpeedLimitParameters $ResponseSpeedLimitParameters) Set Single connection download speed limit configuration parameter. this parameter is required when name is responsespeedlimit.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method SetContentIdentifierParameters getSetContentIdentifierParameters() Obtain Specifies the content identification configuration parameter. this parameter is required when the Name value is SetContentIdentifier.
-
-Note: This field may return null, which indicates a failure to obtain a valid value.
- * @method void setSetContentIdentifierParameters(SetContentIdentifierParameters $SetContentIdentifierParameters) Set Specifies the content identification configuration parameter. this parameter is required when the Name value is SetContentIdentifier.
-
-Note: This field may return null, which indicates a failure to obtain a valid value.
- * @method VaryParameters getVaryParameters() Obtain Vary feature configuration parameter. when Name value is Vary, this parameter is required.
- * @method void setVaryParameters(VaryParameters $VaryParameters) Set Vary feature configuration parameter. when Name value is Vary, this parameter is required.
+ * @method string getName() Obtain <p>Operation Name. The Name must correspond to the parameter structure. For example, if Name=Cache, CacheParameters is required.<li>Cache: node Cache TTL;</li><li>CacheKey: custom Cache Key;</li><li>CachePrefresh: Cache pre-refresh;</li><li>AccessURLRedirect: access URL redirection;</li><li>UpstreamURLRewrite: origin-pull URL rewrite;</li><li>QUIC: QUIC;</li><li>WebSocket: WebSocket;</li><li>Authentication: Token Authentication;</li><li>MaxAge: browser Cache TTL;</li><li>StatusCodeCache: status code Cache TTL;</li><li>OfflineCache: offline Cache;</li><li>SmartRouting: smart acceleration;</li><li>AdvancedOriginRouting: advanced origin optimization;</li><li>RangeOriginPull: range-based origin pull;</li><li>UpstreamHTTP2: HTTP2 origin pull;</li><li>HostHeader: Host Header rewrite;</li><li>ForceRedirectHTTPS: forced HTTPS redirect configuration for access protocol;</li><li>OriginPullProtocol: origin-pull HTTPS;</li><li>Compression: intelligent Compression configuration;</li><li>HSTS: HSTS;</li><li>ClientIPHeader: Header information configuration for storing client request IP;</li><li>OCSPStapling: OCSP stapling;</li><li>HTTP2: HTTP2 integration;</li><li>PostMaxSize: maximum limit configuration for streaming transmission of POST request upload files;</li><li>ClientIPCountry: carry the regional information of the client IP during origin-pull;</li><li>UpstreamFollowRedirect: origin-pull follow redirect parameter configuration;</li><li>UpstreamRequest: origin-pull request parameters;</li><li>Shield: origin server uninstallation configuration;</li><li>TLSConfig: SSL/TLS security;</li><li>ModifyOrigin: modify origin server;</li><li>SiteFailover: origin server fault migration;</li><li>HTTPUpstreamTimeout: Layer 7 origin pull timeout configuration;</li><li>HttpResponse: HTTP response;</li><li>ErrorPage: custom error page;</li><li>ModifyResponseHeader: modify HTTP node response Header;</li><li>ModifyRequestHeader: modify HTTP node request Header;</li><li>ResponseSpeedLimit: single connection download speed limit;</li><li>SetContentIdentifier: set content identifier;</li><li>Vary: Vary feature configuration;</li><li>ContentCompression: content Compression configuration;</li><li>OriginAuthentication: origin-pull Authentication configuration;</li><li>CustomAction: custom configuration.</li></p>
+ * @method void setName(string $Name) Set <p>Operation Name. The Name must correspond to the parameter structure. For example, if Name=Cache, CacheParameters is required.<li>Cache: node Cache TTL;</li><li>CacheKey: custom Cache Key;</li><li>CachePrefresh: Cache pre-refresh;</li><li>AccessURLRedirect: access URL redirection;</li><li>UpstreamURLRewrite: origin-pull URL rewrite;</li><li>QUIC: QUIC;</li><li>WebSocket: WebSocket;</li><li>Authentication: Token Authentication;</li><li>MaxAge: browser Cache TTL;</li><li>StatusCodeCache: status code Cache TTL;</li><li>OfflineCache: offline Cache;</li><li>SmartRouting: smart acceleration;</li><li>AdvancedOriginRouting: advanced origin optimization;</li><li>RangeOriginPull: range-based origin pull;</li><li>UpstreamHTTP2: HTTP2 origin pull;</li><li>HostHeader: Host Header rewrite;</li><li>ForceRedirectHTTPS: forced HTTPS redirect configuration for access protocol;</li><li>OriginPullProtocol: origin-pull HTTPS;</li><li>Compression: intelligent Compression configuration;</li><li>HSTS: HSTS;</li><li>ClientIPHeader: Header information configuration for storing client request IP;</li><li>OCSPStapling: OCSP stapling;</li><li>HTTP2: HTTP2 integration;</li><li>PostMaxSize: maximum limit configuration for streaming transmission of POST request upload files;</li><li>ClientIPCountry: carry the regional information of the client IP during origin-pull;</li><li>UpstreamFollowRedirect: origin-pull follow redirect parameter configuration;</li><li>UpstreamRequest: origin-pull request parameters;</li><li>Shield: origin server uninstallation configuration;</li><li>TLSConfig: SSL/TLS security;</li><li>ModifyOrigin: modify origin server;</li><li>SiteFailover: origin server fault migration;</li><li>HTTPUpstreamTimeout: Layer 7 origin pull timeout configuration;</li><li>HttpResponse: HTTP response;</li><li>ErrorPage: custom error page;</li><li>ModifyResponseHeader: modify HTTP node response Header;</li><li>ModifyRequestHeader: modify HTTP node request Header;</li><li>ResponseSpeedLimit: single connection download speed limit;</li><li>SetContentIdentifier: set content identifier;</li><li>Vary: Vary feature configuration;</li><li>ContentCompression: content Compression configuration;</li><li>OriginAuthentication: origin-pull Authentication configuration;</li><li>CustomAction: custom configuration.</li></p>
+ * @method CacheParameters getCacheParameters() Obtain <p>Node cache TTL configuration parameter. This parameter is required when Name is Cache.</p>
+ * @method void setCacheParameters(CacheParameters $CacheParameters) Set <p>Node cache TTL configuration parameter. This parameter is required when Name is Cache.</p>
+ * @method CacheKeyParameters getCacheKeyParameters() Obtain <p>Custom Cache Key configuration parameter. When Name is CacheKey, this parameter is required.</p>
+ * @method void setCacheKeyParameters(CacheKeyParameters $CacheKeyParameters) Set <p>Custom Cache Key configuration parameter. When Name is CacheKey, this parameter is required.</p>
+ * @method CachePrefreshParameters getCachePrefreshParameters() Obtain <p>Cache pre-refresh configuration parameter. This parameter is required when Name value is CachePrefresh.</p>
+ * @method void setCachePrefreshParameters(CachePrefreshParameters $CachePrefreshParameters) Set <p>Cache pre-refresh configuration parameter. This parameter is required when Name value is CachePrefresh.</p>
+ * @method AccessURLRedirectParameters getAccessURLRedirectParameters() Obtain <p>Access URL redirection configuration parameter. This parameter is required when Name is AccessURLRedirect.</p>
+ * @method void setAccessURLRedirectParameters(AccessURLRedirectParameters $AccessURLRedirectParameters) Set <p>Access URL redirection configuration parameter. This parameter is required when Name is AccessURLRedirect.</p>
+ * @method UpstreamURLRewriteParameters getUpstreamURLRewriteParameters() Obtain <p>Origin-pull URL rewrite configuration parameter. This parameter is required if Name is UpstreamURLRewrite.</p>
+ * @method void setUpstreamURLRewriteParameters(UpstreamURLRewriteParameters $UpstreamURLRewriteParameters) Set <p>Origin-pull URL rewrite configuration parameter. This parameter is required if Name is UpstreamURLRewrite.</p>
+ * @method QUICParameters getQUICParameters() Obtain <p>QUIC configuration parameter. This parameter is required when the value of Name is QUIC.</p>
+ * @method void setQUICParameters(QUICParameters $QUICParameters) Set <p>QUIC configuration parameter. This parameter is required when the value of Name is QUIC.</p>
+ * @method WebSocketParameters getWebSocketParameters() Obtain <p>WebSocket configuration parameter. This parameter is required when Name is WebSocket.</p>
+ * @method void setWebSocketParameters(WebSocketParameters $WebSocketParameters) Set <p>WebSocket configuration parameter. This parameter is required when Name is WebSocket.</p>
+ * @method AuthenticationParameters getAuthenticationParameters() Obtain <p>Token authentication configuration parameter. When the value of Name is Authentication, this parameter is required.</p>
+ * @method void setAuthenticationParameters(AuthenticationParameters $AuthenticationParameters) Set <p>Token authentication configuration parameter. When the value of Name is Authentication, this parameter is required.</p>
+ * @method MaxAgeParameters getMaxAgeParameters() Obtain <p>Browser cache TTL configuration parameter. This parameter is required when Name is MaxAge.</p>
+ * @method void setMaxAgeParameters(MaxAgeParameters $MaxAgeParameters) Set <p>Browser cache TTL configuration parameter. This parameter is required when Name is MaxAge.</p>
+ * @method StatusCodeCacheParameters getStatusCodeCacheParameters() Obtain <p>Status code cache TTL configuration parameter. This parameter is required when Name is StatusCodeCache.</p>
+ * @method void setStatusCodeCacheParameters(StatusCodeCacheParameters $StatusCodeCacheParameters) Set <p>Status code cache TTL configuration parameter. This parameter is required when Name is StatusCodeCache.</p>
+ * @method OfflineCacheParameters getOfflineCacheParameters() Obtain <p>Offline cache configuration parameter. This parameter is required when Name value is OfflineCache.</p>
+ * @method void setOfflineCacheParameters(OfflineCacheParameters $OfflineCacheParameters) Set <p>Offline cache configuration parameter. This parameter is required when Name value is OfflineCache.</p>
+ * @method SmartRoutingParameters getSmartRoutingParameters() Obtain <p>Smart acceleration configuration parameter. This parameter is required when the value of Name is SmartRouting.</p>
+ * @method void setSmartRoutingParameters(SmartRoutingParameters $SmartRoutingParameters) Set <p>Smart acceleration configuration parameter. This parameter is required when the value of Name is SmartRouting.</p>
+ * @method AdvancedOriginRoutingParameters getAdvancedOriginRoutingParameters() Obtain <p>Advanced origin-pull optimization configuration parameters. When the value of Name is AdvancedOriginRouting, this parameter is required.</p>
+ * @method void setAdvancedOriginRoutingParameters(AdvancedOriginRoutingParameters $AdvancedOriginRoutingParameters) Set <p>Advanced origin-pull optimization configuration parameters. When the value of Name is AdvancedOriginRouting, this parameter is required.</p>
+ * @method RangeOriginPullParameters getRangeOriginPullParameters() Obtain <p>Range-based origin pull configuration parameter. This parameter is required when Name is RangeOriginPull.</p>
+ * @method void setRangeOriginPullParameters(RangeOriginPullParameters $RangeOriginPullParameters) Set <p>Range-based origin pull configuration parameter. This parameter is required when Name is RangeOriginPull.</p>
+ * @method UpstreamHTTP2Parameters getUpstreamHTTP2Parameters() Obtain <p>HTTP2 origin-pull configuration parameter. This parameter is required if Name is UpstreamHTTP2.</p>
+ * @method void setUpstreamHTTP2Parameters(UpstreamHTTP2Parameters $UpstreamHTTP2Parameters) Set <p>HTTP2 origin-pull configuration parameter. This parameter is required if Name is UpstreamHTTP2.</p>
+ * @method HostHeaderParameters getHostHeaderParameters() Obtain <p>Host Header rewrite configuration parameters. When the value of Name is HostHeader, this parameter is required.</p>
+ * @method void setHostHeaderParameters(HostHeaderParameters $HostHeaderParameters) Set <p>Host Header rewrite configuration parameters. When the value of Name is HostHeader, this parameter is required.</p>
+ * @method ForceRedirectHTTPSParameters getForceRedirectHTTPSParameters() Obtain <p>Access protocol forced HTTPS redirect configuration. This parameter is required when Name is ForceRedirectHTTPS.</p>
+ * @method void setForceRedirectHTTPSParameters(ForceRedirectHTTPSParameters $ForceRedirectHTTPSParameters) Set <p>Access protocol forced HTTPS redirect configuration. This parameter is required when Name is ForceRedirectHTTPS.</p>
+ * @method OriginPullProtocolParameters getOriginPullProtocolParameters() Obtain <p>Origin-pull HTTPS configuration parameter. This is required if Name is OriginPullProtocol.</p>
+ * @method void setOriginPullProtocolParameters(OriginPullProtocolParameters $OriginPullProtocolParameters) Set <p>Origin-pull HTTPS configuration parameter. This is required if Name is OriginPullProtocol.</p>
+ * @method CompressionParameters getCompressionParameters() Obtain <p>Intelligent compression configuration. This parameter is required when the value of Name is Compression.</p>
+ * @method void setCompressionParameters(CompressionParameters $CompressionParameters) Set <p>Intelligent compression configuration. This parameter is required when the value of Name is Compression.</p>
+ * @method HSTSParameters getHSTSParameters() Obtain <p>HSTS configuration parameter. This parameter is required when the value of Name is HSTS.</p>
+ * @method void setHSTSParameters(HSTSParameters $HSTSParameters) Set <p>HSTS configuration parameter. This parameter is required when the value of Name is HSTS.</p>
+ * @method ClientIPHeaderParameters getClientIPHeaderParameters() Obtain <p>Header information configuration for storing client request IPs. This parameter is required when Name is ClientIPHeader.</p>
+ * @method void setClientIPHeaderParameters(ClientIPHeaderParameters $ClientIPHeaderParameters) Set <p>Header information configuration for storing client request IPs. This parameter is required when Name is ClientIPHeader.</p>
+ * @method OCSPStaplingParameters getOCSPStaplingParameters() Obtain <p>OCSP stapling configuration parameter. This parameter is required when Name is OCSPStapling.</p>
+ * @method void setOCSPStaplingParameters(OCSPStaplingParameters $OCSPStaplingParameters) Set <p>OCSP stapling configuration parameter. This parameter is required when Name is OCSPStapling.</p>
+ * @method HTTP2Parameters getHTTP2Parameters() Obtain <p>HTTP2 integration configuration parameter. This parameter is required when Name is HTTP2.</p>
+ * @method void setHTTP2Parameters(HTTP2Parameters $HTTP2Parameters) Set <p>HTTP2 integration configuration parameter. This parameter is required when Name is HTTP2.</p>
+ * @method PostMaxSizeParameters getPostMaxSizeParameters() Obtain <p>POST request upload file streaming transmission maximum limit configuration. When the value of Name is PostMaxSize, this parameter is required.</p>
+ * @method void setPostMaxSizeParameters(PostMaxSizeParameters $PostMaxSizeParameters) Set <p>POST request upload file streaming transmission maximum limit configuration. When the value of Name is PostMaxSize, this parameter is required.</p>
+ * @method ClientIPCountryParameters getClientIPCountryParameters() Obtain <p>Configuration parameter for carrying the client IP region information during origin-pull. This parameter is required when the value of Name is ClientIPCountry.</p>
+ * @method void setClientIPCountryParameters(ClientIPCountryParameters $ClientIPCountryParameters) Set <p>Configuration parameter for carrying the client IP region information during origin-pull. This parameter is required when the value of Name is ClientIPCountry.</p>
+ * @method UpstreamFollowRedirectParameters getUpstreamFollowRedirectParameters() Obtain <p>Origin-pull follow redirect parameter configuration. When the value of Name is UpstreamFollowRedirect, this parameter is required.</p>
+ * @method void setUpstreamFollowRedirectParameters(UpstreamFollowRedirectParameters $UpstreamFollowRedirectParameters) Set <p>Origin-pull follow redirect parameter configuration. When the value of Name is UpstreamFollowRedirect, this parameter is required.</p>
+ * @method UpstreamRequestParameters getUpstreamRequestParameters() Obtain <p>Origin-pull request parameter configuration parameter. This parameter is required when Name is UpstreamRequest.</p>
+ * @method void setUpstreamRequestParameters(UpstreamRequestParameters $UpstreamRequestParameters) Set <p>Origin-pull request parameter configuration parameter. This parameter is required when Name is UpstreamRequest.</p>
+ * @method ShieldParameters getShieldParameters() Obtain <p>Origin server uninstallation configuration parameter. This parameter is required when the value of Name is Shield.</p>
+ * @method void setShieldParameters(ShieldParameters $ShieldParameters) Set <p>Origin server uninstallation configuration parameter. This parameter is required when the value of Name is Shield.</p>
+ * @method TLSConfigParameters getTLSConfigParameters() Obtain <p>SSL/TLS security configuration parameter. This parameter is required when Name is TLSConfig.</p>
+ * @method void setTLSConfigParameters(TLSConfigParameters $TLSConfigParameters) Set <p>SSL/TLS security configuration parameter. This parameter is required when Name is TLSConfig.</p>
+ * @method ModifyOriginParameters getModifyOriginParameters() Obtain <p>Modify origin configuration parameters. When the value of Name is ModifyOrigin, this parameter is required.</p>
+ * @method void setModifyOriginParameters(ModifyOriginParameters $ModifyOriginParameters) Set <p>Modify origin configuration parameters. When the value of Name is ModifyOrigin, this parameter is required.</p>
+ * @method SiteFailoverParameters getSiteFailoverParameters() Obtain <p>Origin server failover configuration parameter. This parameter is required when Name is SiteFailover.</p>
+ * @method void setSiteFailoverParameters(SiteFailoverParameters $SiteFailoverParameters) Set <p>Origin server failover configuration parameter. This parameter is required when Name is SiteFailover.</p>
+ * @method HTTPUpstreamTimeoutParameters getHTTPUpstreamTimeoutParameters() Obtain <p>Layer 7 origin pull timeout configuration. This parameter is required when Name is HTTPUpstreamTimeout.</p>
+ * @method void setHTTPUpstreamTimeoutParameters(HTTPUpstreamTimeoutParameters $HTTPUpstreamTimeoutParameters) Set <p>Layer 7 origin pull timeout configuration. This parameter is required when Name is HTTPUpstreamTimeout.</p>
+ * @method HTTPResponseParameters getHttpResponseParameters() Obtain <p>HTTP response configuration parameter. This parameter is required when Name is HttpResponse.</p>
+ * @method void setHttpResponseParameters(HTTPResponseParameters $HttpResponseParameters) Set <p>HTTP response configuration parameter. This parameter is required when Name is HttpResponse.</p>
+ * @method ErrorPageParameters getErrorPageParameters() Obtain <p>Custom error page configuration parameter. This parameter is required when Name is ErrorPage.</p>
+ * @method void setErrorPageParameters(ErrorPageParameters $ErrorPageParameters) Set <p>Custom error page configuration parameter. This parameter is required when Name is ErrorPage.</p>
+ * @method ModifyResponseHeaderParameters getModifyResponseHeaderParameters() Obtain <p>Modify HTTP node response header configuration parameters. This parameter is required when Name is ModifyResponseHeader.</p>
+ * @method void setModifyResponseHeaderParameters(ModifyResponseHeaderParameters $ModifyResponseHeaderParameters) Set <p>Modify HTTP node response header configuration parameters. This parameter is required when Name is ModifyResponseHeader.</p>
+ * @method ModifyRequestHeaderParameters getModifyRequestHeaderParameters() Obtain <p>Modify the HTTP node request header configuration parameter. This parameter is required if Name is ModifyRequestHeader.</p>
+ * @method void setModifyRequestHeaderParameters(ModifyRequestHeaderParameters $ModifyRequestHeaderParameters) Set <p>Modify the HTTP node request header configuration parameter. This parameter is required if Name is ModifyRequestHeader.</p>
+ * @method ResponseSpeedLimitParameters getResponseSpeedLimitParameters() Obtain <p>Single connection download speed limit configuration parameter. This parameter is required when Name is ResponseSpeedLimit.</p>
+ * @method void setResponseSpeedLimitParameters(ResponseSpeedLimitParameters $ResponseSpeedLimitParameters) Set <p>Single connection download speed limit configuration parameter. This parameter is required when Name is ResponseSpeedLimit.</p>
+ * @method SetContentIdentifierParameters getSetContentIdentifierParameters() Obtain <p>Content identification configuration parameter. This parameter is required when the value of Name is SetContentIdentifier.</p>
+ * @method void setSetContentIdentifierParameters(SetContentIdentifierParameters $SetContentIdentifierParameters) Set <p>Content identification configuration parameter. This parameter is required when the value of Name is SetContentIdentifier.</p>
+ * @method VaryParameters getVaryParameters() Obtain <p>Vary feature configuration parameter. When the value of Name is Vary, this parameter is required.</p>
+ * @method void setVaryParameters(VaryParameters $VaryParameters) Set <p>Vary feature configuration parameter. When the value of Name is Vary, this parameter is required.</p>
+ * @method ContentCompressionParameters getContentCompressionParameters() Obtain <p>Content compression configuration parameter. When the value of Name is ContentCompression, this parameter is required. This parameter is an allowlist feature. If needed, contact Tencent Cloud Engineers.</p>
+ * @method void setContentCompressionParameters(ContentCompressionParameters $ContentCompressionParameters) Set <p>Content compression configuration parameter. When the value of Name is ContentCompression, this parameter is required. This parameter is an allowlist feature. If needed, contact Tencent Cloud Engineers.</p>
+ * @method OriginAuthenticationParameters getOriginAuthenticationParameters() Obtain <p>Origin authentication configuration parameter. When the value of Name is OriginAuthentication, this parameter is required. This parameter is an allowlist feature. If needed, contact Tencent Cloud Engineers.</p>
+ * @method void setOriginAuthenticationParameters(OriginAuthenticationParameters $OriginAuthenticationParameters) Set <p>Origin authentication configuration parameter. When the value of Name is OriginAuthentication, this parameter is required. This parameter is an allowlist feature. If needed, contact Tencent Cloud Engineers.</p>
+ * @method CustomActionParameters getCustomActionParameters() Obtain <p>Custom configuration operation parameter. This parameter is required when the value of Name is CustomAction.</p><p>You can get the list of currently supported custom configuration items through the returned value CustomActionSet of the DescribeAvailableCustomActionsForRuleEngine API.</p>
+ * @method void setCustomActionParameters(CustomActionParameters $CustomActionParameters) Set <p>Custom configuration operation parameter. This parameter is required when the value of Name is CustomAction.</p><p>You can get the list of currently supported custom configuration items through the returned value CustomActionSet of the DescribeAvailableCustomActionsForRuleEngine API.</p>
  */
 class RuleEngineAction extends AbstractModel
 {
     /**
-     * @var string Operation Name. the Name must correspond to the parameter structure, for example, if Name=Cache, CacheParameters is required.
-<li>Cache: specifies the node Cache TTL.</li>.
-<Li>CacheKey: specifies the custom cache key.</li>.
-<Li>CachePrefresh: cache pre-refresh;</li>.
-<Li>AccessURLRedirect: url redirection;</li>.
-<Li>UpstreamURLRewrite: specifies the origin-pull url rewrite.</li>.
-<li>QUIC:QUIC;</li>
-<li>WebSocket:WebSocket;</li>
-<li>Authentication: Token Authentication;</li>.
-<li>MaxAge: browser caching TTL;</li>.
-<li>StatusCodeCache: specifies the status code cache TTL.</li>.
-<Li>OfflineCache: offline caching;</li>.
-<Li>SmartRouting: smart acceleration;</li>.
-<Li>RangeOriginPull: range-based origin pull;</li>.
-<Li>UpstreamHTTP2: http/2 origin pull;</li>.
-<Li>HostHeader: host header rewrite;</li>.
-<Li>`ForceRedirectHTTPS`: force https redirect configuration for access protocol.</li>.
-<li>OriginPullProtocol: HTTPS origin pull;</li>.
-<Li>Compression: intelligent compression configuration;</li>.
-<li>HSTS:HSTS;</li>
-<Li>ClientIPHeader: configuration for storing client request ip in header information;</li>.
-<Li>OCSPStapling: ocsp stapling;</li>.
-<Li>HTTP2: http/2 integration;</li>.
-<li>PostMaxSize: maximum size of the file uploaded for streaming via a POST request;</li>.
-<Li>ClientIPCountry: region of the client ip during origin-pull;</li>.
-<Li>UpstreamFollowRedirect: specifies the parameter configuration for redirection during origin pull.</li>.
-<Li>UpstreamRequest: origin pull request parameter;</li>.
-<li>TLSConfig: specifies SSL/TLS security.</li>.
-<Li>ModifyOrigin: modify origin server;</li>.
-<Li>HTTPUpstreamTimeout: specifies the layer 7 origin pull timeout configuration.</li>.
-<li>HttpResponse: HTTP response;</li>.
-<Li>ErrorPage: specifies the custom error page.</li>.
-<li>ModifyResponseHeader: modifies the HTTP node response header.</li>.
-<li>ModifyRequestHeader: modifies the HTTP node request header.</li>.
-<Li>ResponseSpeedLimit: download speed limit for a single connection;</li>.
-<Li>SetContentIdentifier: sets the content identifier;</li>.
-<Li>Vary: vary feature configuration.</li>.
+     * @var string <p>Operation Name. The Name must correspond to the parameter structure. For example, if Name=Cache, CacheParameters is required.<li>Cache: node Cache TTL;</li><li>CacheKey: custom Cache Key;</li><li>CachePrefresh: Cache pre-refresh;</li><li>AccessURLRedirect: access URL redirection;</li><li>UpstreamURLRewrite: origin-pull URL rewrite;</li><li>QUIC: QUIC;</li><li>WebSocket: WebSocket;</li><li>Authentication: Token Authentication;</li><li>MaxAge: browser Cache TTL;</li><li>StatusCodeCache: status code Cache TTL;</li><li>OfflineCache: offline Cache;</li><li>SmartRouting: smart acceleration;</li><li>AdvancedOriginRouting: advanced origin optimization;</li><li>RangeOriginPull: range-based origin pull;</li><li>UpstreamHTTP2: HTTP2 origin pull;</li><li>HostHeader: Host Header rewrite;</li><li>ForceRedirectHTTPS: forced HTTPS redirect configuration for access protocol;</li><li>OriginPullProtocol: origin-pull HTTPS;</li><li>Compression: intelligent Compression configuration;</li><li>HSTS: HSTS;</li><li>ClientIPHeader: Header information configuration for storing client request IP;</li><li>OCSPStapling: OCSP stapling;</li><li>HTTP2: HTTP2 integration;</li><li>PostMaxSize: maximum limit configuration for streaming transmission of POST request upload files;</li><li>ClientIPCountry: carry the regional information of the client IP during origin-pull;</li><li>UpstreamFollowRedirect: origin-pull follow redirect parameter configuration;</li><li>UpstreamRequest: origin-pull request parameters;</li><li>Shield: origin server uninstallation configuration;</li><li>TLSConfig: SSL/TLS security;</li><li>ModifyOrigin: modify origin server;</li><li>SiteFailover: origin server fault migration;</li><li>HTTPUpstreamTimeout: Layer 7 origin pull timeout configuration;</li><li>HttpResponse: HTTP response;</li><li>ErrorPage: custom error page;</li><li>ModifyResponseHeader: modify HTTP node response Header;</li><li>ModifyRequestHeader: modify HTTP node request Header;</li><li>ResponseSpeedLimit: single connection download speed limit;</li><li>SetContentIdentifier: set content identifier;</li><li>Vary: Vary feature configuration;</li><li>ContentCompression: content Compression configuration;</li><li>OriginAuthentication: origin-pull Authentication configuration;</li><li>CustomAction: custom configuration.</li></p>
      */
     public $Name;
 
     /**
-     * @var CacheParameters Node cache ttl configuration parameter. when name is cache, this parameter is required.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var CacheParameters <p>Node cache TTL configuration parameter. This parameter is required when Name is Cache.</p>
      */
     public $CacheParameters;
 
     /**
-     * @var CacheKeyParameters Custom cache key configuration parameter. when name is cachekey, this parameter is required.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var CacheKeyParameters <p>Custom Cache Key configuration parameter. When Name is CacheKey, this parameter is required.</p>
      */
     public $CacheKeyParameters;
 
     /**
-     * @var CachePrefreshParameters The cache prefresh configuration parameter. this parameter is required when `name` is `cacheprefresh`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var CachePrefreshParameters <p>Cache pre-refresh configuration parameter. This parameter is required when Name value is CachePrefresh.</p>
      */
     public $CachePrefreshParameters;
 
     /**
-     * @var AccessURLRedirectParameters The access url redirection configuration parameter. this parameter is required when `name` is `accessurlredirect`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var AccessURLRedirectParameters <p>Access URL redirection configuration parameter. This parameter is required when Name is AccessURLRedirect.</p>
      */
     public $AccessURLRedirectParameters;
 
     /**
-     * @var UpstreamURLRewriteParameters The origin-pull url rewrite configuration parameter. this parameter is required when `name` is `upstreamurlrewrite`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var UpstreamURLRewriteParameters <p>Origin-pull URL rewrite configuration parameter. This parameter is required if Name is UpstreamURLRewrite.</p>
      */
     public $UpstreamURLRewriteParameters;
 
     /**
-     * @var QUICParameters The quic configuration parameter. this parameter is required when `name` is `quic`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var QUICParameters <p>QUIC configuration parameter. This parameter is required when the value of Name is QUIC.</p>
      */
     public $QUICParameters;
 
     /**
-     * @var WebSocketParameters The websocket configuration parameter. this parameter is required when `name` is `websocket`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var WebSocketParameters <p>WebSocket configuration parameter. This parameter is required when Name is WebSocket.</p>
      */
     public $WebSocketParameters;
 
     /**
-     * @var AuthenticationParameters Token authentication configuration parameter. this parameter is required when `name` is `authentication`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var AuthenticationParameters <p>Token authentication configuration parameter. When the value of Name is Authentication, this parameter is required.</p>
      */
     public $AuthenticationParameters;
 
     /**
-     * @var MaxAgeParameters Browser cache ttl configuration parameter. this parameter is required when `name` is `maxage`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var MaxAgeParameters <p>Browser cache TTL configuration parameter. This parameter is required when Name is MaxAge.</p>
      */
     public $MaxAgeParameters;
 
     /**
-     * @var StatusCodeCacheParameters Status code cache ttl configuration parameter. this parameter is required when `name` is `statuscodecache`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var StatusCodeCacheParameters <p>Status code cache TTL configuration parameter. This parameter is required when Name is StatusCodeCache.</p>
      */
     public $StatusCodeCacheParameters;
 
     /**
-     * @var OfflineCacheParameters Offline cache configuration parameter. this parameter is required when `name` is `offlinecache`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var OfflineCacheParameters <p>Offline cache configuration parameter. This parameter is required when Name value is OfflineCache.</p>
      */
     public $OfflineCacheParameters;
 
     /**
-     * @var SmartRoutingParameters Smart acceleration configuration parameter. this parameter is required when `name` is `smartrouting`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var SmartRoutingParameters <p>Smart acceleration configuration parameter. This parameter is required when the value of Name is SmartRouting.</p>
      */
     public $SmartRoutingParameters;
 
     /**
-     * @var RangeOriginPullParameters Shard source retrieval configuration parameter. this parameter is required when name is set to rangeoriginpull.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var AdvancedOriginRoutingParameters <p>Advanced origin-pull optimization configuration parameters. When the value of Name is AdvancedOriginRouting, this parameter is required.</p>
+     */
+    public $AdvancedOriginRoutingParameters;
+
+    /**
+     * @var RangeOriginPullParameters <p>Range-based origin pull configuration parameter. This parameter is required when Name is RangeOriginPull.</p>
      */
     public $RangeOriginPullParameters;
 
     /**
-     * @var UpstreamHTTP2Parameters HTTP2 origin-pull configuration parameter. this parameter is required when name is set to upstreamhttp2.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var UpstreamHTTP2Parameters <p>HTTP2 origin-pull configuration parameter. This parameter is required if Name is UpstreamHTTP2.</p>
      */
     public $UpstreamHTTP2Parameters;
 
     /**
-     * @var HostHeaderParameters Host header rewrite configuration parameter. this parameter is required when name is set to hostheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var HostHeaderParameters <p>Host Header rewrite configuration parameters. When the value of Name is HostHeader, this parameter is required.</p>
      */
     public $HostHeaderParameters;
 
     /**
-     * @var ForceRedirectHTTPSParameters Force https redirect configuration parameter. this parameter is required when the name is set to forceredirecthttps.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var ForceRedirectHTTPSParameters <p>Access protocol forced HTTPS redirect configuration. This parameter is required when Name is ForceRedirectHTTPS.</p>
      */
     public $ForceRedirectHTTPSParameters;
 
     /**
-     * @var OriginPullProtocolParameters 
+     * @var OriginPullProtocolParameters <p>Origin-pull HTTPS configuration parameter. This is required if Name is OriginPullProtocol.</p>
      */
     public $OriginPullProtocolParameters;
 
     /**
-     * @var CompressionParameters Intelligent compression configuration. this parameter is required when name is set to compression.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var CompressionParameters <p>Intelligent compression configuration. This parameter is required when the value of Name is Compression.</p>
      */
     public $CompressionParameters;
 
     /**
-     * @var HSTSParameters HSTS configuration parameter. this parameter is required when name is hsts.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var HSTSParameters <p>HSTS configuration parameter. This parameter is required when the value of Name is HSTS.</p>
      */
     public $HSTSParameters;
 
     /**
-     * @var ClientIPHeaderParameters Client ip header configuration for storing client request ip information. this parameter is required when name is clientipheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var ClientIPHeaderParameters <p>Header information configuration for storing client request IPs. This parameter is required when Name is ClientIPHeader.</p>
      */
     public $ClientIPHeaderParameters;
 
     /**
-     * @var OCSPStaplingParameters OCSP stapling configuration parameter. this parameter is required when the name is set to ocspstapling.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var OCSPStaplingParameters <p>OCSP stapling configuration parameter. This parameter is required when Name is OCSPStapling.</p>
      */
     public $OCSPStaplingParameters;
 
     /**
-     * @var HTTP2Parameters HTTP2 access configuration parameter. this parameter is required when name is http2.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var HTTP2Parameters <p>HTTP2 integration configuration parameter. This parameter is required when Name is HTTP2.</p>
      */
     public $HTTP2Parameters;
 
     /**
-     * @var PostMaxSizeParameters Maximum size configuration for file streaming upload via a post request. this parameter is required when name is postmaxsize.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var PostMaxSizeParameters <p>POST request upload file streaming transmission maximum limit configuration. When the value of Name is PostMaxSize, this parameter is required.</p>
      */
     public $PostMaxSizeParameters;
 
     /**
-     * @var ClientIPCountryParameters Configuration parameter for carrying the region information of the client ip during origin-pull. this parameter is required when the name is set to clientipcountry.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var ClientIPCountryParameters <p>Configuration parameter for carrying the client IP region information during origin-pull. This parameter is required when the value of Name is ClientIPCountry.</p>
      */
     public $ClientIPCountryParameters;
 
     /**
-     * @var UpstreamFollowRedirectParameters Configuration parameter for following redirects during origin-pull. this parameter is required when the name is set to upstreamfollowredirect.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var UpstreamFollowRedirectParameters <p>Origin-pull follow redirect parameter configuration. When the value of Name is UpstreamFollowRedirect, this parameter is required.</p>
      */
     public $UpstreamFollowRedirectParameters;
 
     /**
-     * @var UpstreamRequestParameters Configuration parameter for origin-pull request. this parameter is required when the name is set to upstreamrequest.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var UpstreamRequestParameters <p>Origin-pull request parameter configuration parameter. This parameter is required when Name is UpstreamRequest.</p>
      */
     public $UpstreamRequestParameters;
 
     /**
-     * @var TLSConfigParameters SSL/TLS security configuration parameter. this parameter is required when the name is set to tlsconfig.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var ShieldParameters <p>Origin server uninstallation configuration parameter. This parameter is required when the value of Name is Shield.</p>
+     */
+    public $ShieldParameters;
+
+    /**
+     * @var TLSConfigParameters <p>SSL/TLS security configuration parameter. This parameter is required when Name is TLSConfig.</p>
      */
     public $TLSConfigParameters;
 
     /**
-     * @var ModifyOriginParameters Configuration parameter for modifying the origin server. this parameter is required when the name is set to modifyorigin.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var ModifyOriginParameters <p>Modify origin configuration parameters. When the value of Name is ModifyOrigin, this parameter is required.</p>
      */
     public $ModifyOriginParameters;
 
     /**
-     * @var HTTPUpstreamTimeoutParameters Configuration of layer 7 origin timeout. this parameter is required when name is httpupstreamtimeout.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var SiteFailoverParameters <p>Origin server failover configuration parameter. This parameter is required when Name is SiteFailover.</p>
+     */
+    public $SiteFailoverParameters;
+
+    /**
+     * @var HTTPUpstreamTimeoutParameters <p>Layer 7 origin pull timeout configuration. This parameter is required when Name is HTTPUpstreamTimeout.</p>
      */
     public $HTTPUpstreamTimeoutParameters;
 
     /**
-     * @var HTTPResponseParameters HTTP response configuration parameters. this parameter is required when name is httpresponse.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var HTTPResponseParameters <p>HTTP response configuration parameter. This parameter is required when Name is HttpResponse.</p>
      */
     public $HttpResponseParameters;
 
     /**
-     * @var ErrorPageParameters Custom error page configuration parameters. this parameter is required when name is errorpage.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var ErrorPageParameters <p>Custom error page configuration parameter. This parameter is required when Name is ErrorPage.</p>
      */
     public $ErrorPageParameters;
 
     /**
-     * @var ModifyResponseHeaderParameters Modify http node response header configuration parameters. this parameter is required when name is modifyresponseheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var ModifyResponseHeaderParameters <p>Modify HTTP node response header configuration parameters. This parameter is required when Name is ModifyResponseHeader.</p>
      */
     public $ModifyResponseHeaderParameters;
 
     /**
-     * @var ModifyRequestHeaderParameters Modify http node request header configuration parameters. this parameter is required when name is modifyrequestheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var ModifyRequestHeaderParameters <p>Modify the HTTP node request header configuration parameter. This parameter is required if Name is ModifyRequestHeader.</p>
      */
     public $ModifyRequestHeaderParameters;
 
     /**
-     * @var ResponseSpeedLimitParameters Single connection download speed limit configuration parameter. this parameter is required when name is responsespeedlimit.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var ResponseSpeedLimitParameters <p>Single connection download speed limit configuration parameter. This parameter is required when Name is ResponseSpeedLimit.</p>
      */
     public $ResponseSpeedLimitParameters;
 
     /**
-     * @var SetContentIdentifierParameters Specifies the content identification configuration parameter. this parameter is required when the Name value is SetContentIdentifier.
-
-Note: This field may return null, which indicates a failure to obtain a valid value.
+     * @var SetContentIdentifierParameters <p>Content identification configuration parameter. This parameter is required when the value of Name is SetContentIdentifier.</p>
      */
     public $SetContentIdentifierParameters;
 
     /**
-     * @var VaryParameters Vary feature configuration parameter. when Name value is Vary, this parameter is required.
+     * @var VaryParameters <p>Vary feature configuration parameter. When the value of Name is Vary, this parameter is required.</p>
      */
     public $VaryParameters;
 
     /**
-     * @param string $Name Operation Name. the Name must correspond to the parameter structure, for example, if Name=Cache, CacheParameters is required.
-<li>Cache: specifies the node Cache TTL.</li>.
-<Li>CacheKey: specifies the custom cache key.</li>.
-<Li>CachePrefresh: cache pre-refresh;</li>.
-<Li>AccessURLRedirect: url redirection;</li>.
-<Li>UpstreamURLRewrite: specifies the origin-pull url rewrite.</li>.
-<li>QUIC:QUIC;</li>
-<li>WebSocket:WebSocket;</li>
-<li>Authentication: Token Authentication;</li>.
-<li>MaxAge: browser caching TTL;</li>.
-<li>StatusCodeCache: specifies the status code cache TTL.</li>.
-<Li>OfflineCache: offline caching;</li>.
-<Li>SmartRouting: smart acceleration;</li>.
-<Li>RangeOriginPull: range-based origin pull;</li>.
-<Li>UpstreamHTTP2: http/2 origin pull;</li>.
-<Li>HostHeader: host header rewrite;</li>.
-<Li>`ForceRedirectHTTPS`: force https redirect configuration for access protocol.</li>.
-<li>OriginPullProtocol: HTTPS origin pull;</li>.
-<Li>Compression: intelligent compression configuration;</li>.
-<li>HSTS:HSTS;</li>
-<Li>ClientIPHeader: configuration for storing client request ip in header information;</li>.
-<Li>OCSPStapling: ocsp stapling;</li>.
-<Li>HTTP2: http/2 integration;</li>.
-<li>PostMaxSize: maximum size of the file uploaded for streaming via a POST request;</li>.
-<Li>ClientIPCountry: region of the client ip during origin-pull;</li>.
-<Li>UpstreamFollowRedirect: specifies the parameter configuration for redirection during origin pull.</li>.
-<Li>UpstreamRequest: origin pull request parameter;</li>.
-<li>TLSConfig: specifies SSL/TLS security.</li>.
-<Li>ModifyOrigin: modify origin server;</li>.
-<Li>HTTPUpstreamTimeout: specifies the layer 7 origin pull timeout configuration.</li>.
-<li>HttpResponse: HTTP response;</li>.
-<Li>ErrorPage: specifies the custom error page.</li>.
-<li>ModifyResponseHeader: modifies the HTTP node response header.</li>.
-<li>ModifyRequestHeader: modifies the HTTP node request header.</li>.
-<Li>ResponseSpeedLimit: download speed limit for a single connection;</li>.
-<Li>SetContentIdentifier: sets the content identifier;</li>.
-<Li>Vary: vary feature configuration.</li>.
-     * @param CacheParameters $CacheParameters Node cache ttl configuration parameter. when name is cache, this parameter is required.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param CacheKeyParameters $CacheKeyParameters Custom cache key configuration parameter. when name is cachekey, this parameter is required.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param CachePrefreshParameters $CachePrefreshParameters The cache prefresh configuration parameter. this parameter is required when `name` is `cacheprefresh`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param AccessURLRedirectParameters $AccessURLRedirectParameters The access url redirection configuration parameter. this parameter is required when `name` is `accessurlredirect`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param UpstreamURLRewriteParameters $UpstreamURLRewriteParameters The origin-pull url rewrite configuration parameter. this parameter is required when `name` is `upstreamurlrewrite`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param QUICParameters $QUICParameters The quic configuration parameter. this parameter is required when `name` is `quic`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param WebSocketParameters $WebSocketParameters The websocket configuration parameter. this parameter is required when `name` is `websocket`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param AuthenticationParameters $AuthenticationParameters Token authentication configuration parameter. this parameter is required when `name` is `authentication`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param MaxAgeParameters $MaxAgeParameters Browser cache ttl configuration parameter. this parameter is required when `name` is `maxage`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param StatusCodeCacheParameters $StatusCodeCacheParameters Status code cache ttl configuration parameter. this parameter is required when `name` is `statuscodecache`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param OfflineCacheParameters $OfflineCacheParameters Offline cache configuration parameter. this parameter is required when `name` is `offlinecache`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param SmartRoutingParameters $SmartRoutingParameters Smart acceleration configuration parameter. this parameter is required when `name` is `smartrouting`.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param RangeOriginPullParameters $RangeOriginPullParameters Shard source retrieval configuration parameter. this parameter is required when name is set to rangeoriginpull.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param UpstreamHTTP2Parameters $UpstreamHTTP2Parameters HTTP2 origin-pull configuration parameter. this parameter is required when name is set to upstreamhttp2.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param HostHeaderParameters $HostHeaderParameters Host header rewrite configuration parameter. this parameter is required when name is set to hostheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param ForceRedirectHTTPSParameters $ForceRedirectHTTPSParameters Force https redirect configuration parameter. this parameter is required when the name is set to forceredirecthttps.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param OriginPullProtocolParameters $OriginPullProtocolParameters 
-     * @param CompressionParameters $CompressionParameters Intelligent compression configuration. this parameter is required when name is set to compression.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param HSTSParameters $HSTSParameters HSTS configuration parameter. this parameter is required when name is hsts.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param ClientIPHeaderParameters $ClientIPHeaderParameters Client ip header configuration for storing client request ip information. this parameter is required when name is clientipheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param OCSPStaplingParameters $OCSPStaplingParameters OCSP stapling configuration parameter. this parameter is required when the name is set to ocspstapling.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param HTTP2Parameters $HTTP2Parameters HTTP2 access configuration parameter. this parameter is required when name is http2.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param PostMaxSizeParameters $PostMaxSizeParameters Maximum size configuration for file streaming upload via a post request. this parameter is required when name is postmaxsize.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param ClientIPCountryParameters $ClientIPCountryParameters Configuration parameter for carrying the region information of the client ip during origin-pull. this parameter is required when the name is set to clientipcountry.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param UpstreamFollowRedirectParameters $UpstreamFollowRedirectParameters Configuration parameter for following redirects during origin-pull. this parameter is required when the name is set to upstreamfollowredirect.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param UpstreamRequestParameters $UpstreamRequestParameters Configuration parameter for origin-pull request. this parameter is required when the name is set to upstreamrequest.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param TLSConfigParameters $TLSConfigParameters SSL/TLS security configuration parameter. this parameter is required when the name is set to tlsconfig.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param ModifyOriginParameters $ModifyOriginParameters Configuration parameter for modifying the origin server. this parameter is required when the name is set to modifyorigin.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param HTTPUpstreamTimeoutParameters $HTTPUpstreamTimeoutParameters Configuration of layer 7 origin timeout. this parameter is required when name is httpupstreamtimeout.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param HTTPResponseParameters $HttpResponseParameters HTTP response configuration parameters. this parameter is required when name is httpresponse.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param ErrorPageParameters $ErrorPageParameters Custom error page configuration parameters. this parameter is required when name is errorpage.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param ModifyResponseHeaderParameters $ModifyResponseHeaderParameters Modify http node response header configuration parameters. this parameter is required when name is modifyresponseheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param ModifyRequestHeaderParameters $ModifyRequestHeaderParameters Modify http node request header configuration parameters. this parameter is required when name is modifyrequestheader.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param ResponseSpeedLimitParameters $ResponseSpeedLimitParameters Single connection download speed limit configuration parameter. this parameter is required when name is responsespeedlimit.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param SetContentIdentifierParameters $SetContentIdentifierParameters Specifies the content identification configuration parameter. this parameter is required when the Name value is SetContentIdentifier.
+     * @var ContentCompressionParameters <p>Content compression configuration parameter. When the value of Name is ContentCompression, this parameter is required. This parameter is an allowlist feature. If needed, contact Tencent Cloud Engineers.</p>
+     */
+    public $ContentCompressionParameters;
 
-Note: This field may return null, which indicates a failure to obtain a valid value.
-     * @param VaryParameters $VaryParameters Vary feature configuration parameter. when Name value is Vary, this parameter is required.
+    /**
+     * @var OriginAuthenticationParameters <p>Origin authentication configuration parameter. When the value of Name is OriginAuthentication, this parameter is required. This parameter is an allowlist feature. If needed, contact Tencent Cloud Engineers.</p>
+     */
+    public $OriginAuthenticationParameters;
+
+    /**
+     * @var CustomActionParameters <p>Custom configuration operation parameter. This parameter is required when the value of Name is CustomAction.</p><p>You can get the list of currently supported custom configuration items through the returned value CustomActionSet of the DescribeAvailableCustomActionsForRuleEngine API.</p>
+     */
+    public $CustomActionParameters;
+
+    /**
+     * @param string $Name <p>Operation Name. The Name must correspond to the parameter structure. For example, if Name=Cache, CacheParameters is required.<li>Cache: node Cache TTL;</li><li>CacheKey: custom Cache Key;</li><li>CachePrefresh: Cache pre-refresh;</li><li>AccessURLRedirect: access URL redirection;</li><li>UpstreamURLRewrite: origin-pull URL rewrite;</li><li>QUIC: QUIC;</li><li>WebSocket: WebSocket;</li><li>Authentication: Token Authentication;</li><li>MaxAge: browser Cache TTL;</li><li>StatusCodeCache: status code Cache TTL;</li><li>OfflineCache: offline Cache;</li><li>SmartRouting: smart acceleration;</li><li>AdvancedOriginRouting: advanced origin optimization;</li><li>RangeOriginPull: range-based origin pull;</li><li>UpstreamHTTP2: HTTP2 origin pull;</li><li>HostHeader: Host Header rewrite;</li><li>ForceRedirectHTTPS: forced HTTPS redirect configuration for access protocol;</li><li>OriginPullProtocol: origin-pull HTTPS;</li><li>Compression: intelligent Compression configuration;</li><li>HSTS: HSTS;</li><li>ClientIPHeader: Header information configuration for storing client request IP;</li><li>OCSPStapling: OCSP stapling;</li><li>HTTP2: HTTP2 integration;</li><li>PostMaxSize: maximum limit configuration for streaming transmission of POST request upload files;</li><li>ClientIPCountry: carry the regional information of the client IP during origin-pull;</li><li>UpstreamFollowRedirect: origin-pull follow redirect parameter configuration;</li><li>UpstreamRequest: origin-pull request parameters;</li><li>Shield: origin server uninstallation configuration;</li><li>TLSConfig: SSL/TLS security;</li><li>ModifyOrigin: modify origin server;</li><li>SiteFailover: origin server fault migration;</li><li>HTTPUpstreamTimeout: Layer 7 origin pull timeout configuration;</li><li>HttpResponse: HTTP response;</li><li>ErrorPage: custom error page;</li><li>ModifyResponseHeader: modify HTTP node response Header;</li><li>ModifyRequestHeader: modify HTTP node request Header;</li><li>ResponseSpeedLimit: single connection download speed limit;</li><li>SetContentIdentifier: set content identifier;</li><li>Vary: Vary feature configuration;</li><li>ContentCompression: content Compression configuration;</li><li>OriginAuthentication: origin-pull Authentication configuration;</li><li>CustomAction: custom configuration.</li></p>
+     * @param CacheParameters $CacheParameters <p>Node cache TTL configuration parameter. This parameter is required when Name is Cache.</p>
+     * @param CacheKeyParameters $CacheKeyParameters <p>Custom Cache Key configuration parameter. When Name is CacheKey, this parameter is required.</p>
+     * @param CachePrefreshParameters $CachePrefreshParameters <p>Cache pre-refresh configuration parameter. This parameter is required when Name value is CachePrefresh.</p>
+     * @param AccessURLRedirectParameters $AccessURLRedirectParameters <p>Access URL redirection configuration parameter. This parameter is required when Name is AccessURLRedirect.</p>
+     * @param UpstreamURLRewriteParameters $UpstreamURLRewriteParameters <p>Origin-pull URL rewrite configuration parameter. This parameter is required if Name is UpstreamURLRewrite.</p>
+     * @param QUICParameters $QUICParameters <p>QUIC configuration parameter. This parameter is required when the value of Name is QUIC.</p>
+     * @param WebSocketParameters $WebSocketParameters <p>WebSocket configuration parameter. This parameter is required when Name is WebSocket.</p>
+     * @param AuthenticationParameters $AuthenticationParameters <p>Token authentication configuration parameter. When the value of Name is Authentication, this parameter is required.</p>
+     * @param MaxAgeParameters $MaxAgeParameters <p>Browser cache TTL configuration parameter. This parameter is required when Name is MaxAge.</p>
+     * @param StatusCodeCacheParameters $StatusCodeCacheParameters <p>Status code cache TTL configuration parameter. This parameter is required when Name is StatusCodeCache.</p>
+     * @param OfflineCacheParameters $OfflineCacheParameters <p>Offline cache configuration parameter. This parameter is required when Name value is OfflineCache.</p>
+     * @param SmartRoutingParameters $SmartRoutingParameters <p>Smart acceleration configuration parameter. This parameter is required when the value of Name is SmartRouting.</p>
+     * @param AdvancedOriginRoutingParameters $AdvancedOriginRoutingParameters <p>Advanced origin-pull optimization configuration parameters. When the value of Name is AdvancedOriginRouting, this parameter is required.</p>
+     * @param RangeOriginPullParameters $RangeOriginPullParameters <p>Range-based origin pull configuration parameter. This parameter is required when Name is RangeOriginPull.</p>
+     * @param UpstreamHTTP2Parameters $UpstreamHTTP2Parameters <p>HTTP2 origin-pull configuration parameter. This parameter is required if Name is UpstreamHTTP2.</p>
+     * @param HostHeaderParameters $HostHeaderParameters <p>Host Header rewrite configuration parameters. When the value of Name is HostHeader, this parameter is required.</p>
+     * @param ForceRedirectHTTPSParameters $ForceRedirectHTTPSParameters <p>Access protocol forced HTTPS redirect configuration. This parameter is required when Name is ForceRedirectHTTPS.</p>
+     * @param OriginPullProtocolParameters $OriginPullProtocolParameters <p>Origin-pull HTTPS configuration parameter. This is required if Name is OriginPullProtocol.</p>
+     * @param CompressionParameters $CompressionParameters <p>Intelligent compression configuration. This parameter is required when the value of Name is Compression.</p>
+     * @param HSTSParameters $HSTSParameters <p>HSTS configuration parameter. This parameter is required when the value of Name is HSTS.</p>
+     * @param ClientIPHeaderParameters $ClientIPHeaderParameters <p>Header information configuration for storing client request IPs. This parameter is required when Name is ClientIPHeader.</p>
+     * @param OCSPStaplingParameters $OCSPStaplingParameters <p>OCSP stapling configuration parameter. This parameter is required when Name is OCSPStapling.</p>
+     * @param HTTP2Parameters $HTTP2Parameters <p>HTTP2 integration configuration parameter. This parameter is required when Name is HTTP2.</p>
+     * @param PostMaxSizeParameters $PostMaxSizeParameters <p>POST request upload file streaming transmission maximum limit configuration. When the value of Name is PostMaxSize, this parameter is required.</p>
+     * @param ClientIPCountryParameters $ClientIPCountryParameters <p>Configuration parameter for carrying the client IP region information during origin-pull. This parameter is required when the value of Name is ClientIPCountry.</p>
+     * @param UpstreamFollowRedirectParameters $UpstreamFollowRedirectParameters <p>Origin-pull follow redirect parameter configuration. When the value of Name is UpstreamFollowRedirect, this parameter is required.</p>
+     * @param UpstreamRequestParameters $UpstreamRequestParameters <p>Origin-pull request parameter configuration parameter. This parameter is required when Name is UpstreamRequest.</p>
+     * @param ShieldParameters $ShieldParameters <p>Origin server uninstallation configuration parameter. This parameter is required when the value of Name is Shield.</p>
+     * @param TLSConfigParameters $TLSConfigParameters <p>SSL/TLS security configuration parameter. This parameter is required when Name is TLSConfig.</p>
+     * @param ModifyOriginParameters $ModifyOriginParameters <p>Modify origin configuration parameters. When the value of Name is ModifyOrigin, this parameter is required.</p>
+     * @param SiteFailoverParameters $SiteFailoverParameters <p>Origin server failover configuration parameter. This parameter is required when Name is SiteFailover.</p>
+     * @param HTTPUpstreamTimeoutParameters $HTTPUpstreamTimeoutParameters <p>Layer 7 origin pull timeout configuration. This parameter is required when Name is HTTPUpstreamTimeout.</p>
+     * @param HTTPResponseParameters $HttpResponseParameters <p>HTTP response configuration parameter. This parameter is required when Name is HttpResponse.</p>
+     * @param ErrorPageParameters $ErrorPageParameters <p>Custom error page configuration parameter. This parameter is required when Name is ErrorPage.</p>
+     * @param ModifyResponseHeaderParameters $ModifyResponseHeaderParameters <p>Modify HTTP node response header configuration parameters. This parameter is required when Name is ModifyResponseHeader.</p>
+     * @param ModifyRequestHeaderParameters $ModifyRequestHeaderParameters <p>Modify the HTTP node request header configuration parameter. This parameter is required if Name is ModifyRequestHeader.</p>
+     * @param ResponseSpeedLimitParameters $ResponseSpeedLimitParameters <p>Single connection download speed limit configuration parameter. This parameter is required when Name is ResponseSpeedLimit.</p>
+     * @param SetContentIdentifierParameters $SetContentIdentifierParameters <p>Content identification configuration parameter. This parameter is required when the value of Name is SetContentIdentifier.</p>
+     * @param VaryParameters $VaryParameters <p>Vary feature configuration parameter. When the value of Name is Vary, this parameter is required.</p>
+     * @param ContentCompressionParameters $ContentCompressionParameters <p>Content compression configuration parameter. When the value of Name is ContentCompression, this parameter is required. This parameter is an allowlist feature. If needed, contact Tencent Cloud Engineers.</p>
+     * @param OriginAuthenticationParameters $OriginAuthenticationParameters <p>Origin authentication configuration parameter. When the value of Name is OriginAuthentication, this parameter is required. This parameter is an allowlist feature. If needed, contact Tencent Cloud Engineers.</p>
+     * @param CustomActionParameters $CustomActionParameters <p>Custom configuration operation parameter. This parameter is required when the value of Name is CustomAction.</p><p>You can get the list of currently supported custom configuration items through the returned value CustomActionSet of the DescribeAvailableCustomActionsForRuleEngine API.</p>
      */
     function __construct()
     {
@@ -682,6 +446,11 @@ Note: This field may return null, which indicates a failure to obtain a valid va
             $this->SmartRoutingParameters->deserialize($param["SmartRoutingParameters"]);
         }
 
+        if (array_key_exists("AdvancedOriginRoutingParameters",$param) and $param["AdvancedOriginRoutingParameters"] !== null) {
+            $this->AdvancedOriginRoutingParameters = new AdvancedOriginRoutingParameters();
+            $this->AdvancedOriginRoutingParameters->deserialize($param["AdvancedOriginRoutingParameters"]);
+        }
+
         if (array_key_exists("RangeOriginPullParameters",$param) and $param["RangeOriginPullParameters"] !== null) {
             $this->RangeOriginPullParameters = new RangeOriginPullParameters();
             $this->RangeOriginPullParameters->deserialize($param["RangeOriginPullParameters"]);
@@ -752,6 +521,11 @@ Note: This field may return null, which indicates a failure to obtain a valid va
             $this->UpstreamRequestParameters->deserialize($param["UpstreamRequestParameters"]);
         }
 
+        if (array_key_exists("ShieldParameters",$param) and $param["ShieldParameters"] !== null) {
+            $this->ShieldParameters = new ShieldParameters();
+            $this->ShieldParameters->deserialize($param["ShieldParameters"]);
+        }
+
         if (array_key_exists("TLSConfigParameters",$param) and $param["TLSConfigParameters"] !== null) {
             $this->TLSConfigParameters = new TLSConfigParameters();
             $this->TLSConfigParameters->deserialize($param["TLSConfigParameters"]);
@@ -760,6 +534,11 @@ Note: This field may return null, which indicates a failure to obtain a valid va
         if (array_key_exists("ModifyOriginParameters",$param) and $param["ModifyOriginParameters"] !== null) {
             $this->ModifyOriginParameters = new ModifyOriginParameters();
             $this->ModifyOriginParameters->deserialize($param["ModifyOriginParameters"]);
+        }
+
+        if (array_key_exists("SiteFailoverParameters",$param) and $param["SiteFailoverParameters"] !== null) {
+            $this->SiteFailoverParameters = new SiteFailoverParameters();
+            $this->SiteFailoverParameters->deserialize($param["SiteFailoverParameters"]);
         }
 
         if (array_key_exists("HTTPUpstreamTimeoutParameters",$param) and $param["HTTPUpstreamTimeoutParameters"] !== null) {
@@ -800,6 +579,21 @@ Note: This field may return null, which indicates a failure to obtain a valid va
         if (array_key_exists("VaryParameters",$param) and $param["VaryParameters"] !== null) {
             $this->VaryParameters = new VaryParameters();
             $this->VaryParameters->deserialize($param["VaryParameters"]);
+        }
+
+        if (array_key_exists("ContentCompressionParameters",$param) and $param["ContentCompressionParameters"] !== null) {
+            $this->ContentCompressionParameters = new ContentCompressionParameters();
+            $this->ContentCompressionParameters->deserialize($param["ContentCompressionParameters"]);
+        }
+
+        if (array_key_exists("OriginAuthenticationParameters",$param) and $param["OriginAuthenticationParameters"] !== null) {
+            $this->OriginAuthenticationParameters = new OriginAuthenticationParameters();
+            $this->OriginAuthenticationParameters->deserialize($param["OriginAuthenticationParameters"]);
+        }
+
+        if (array_key_exists("CustomActionParameters",$param) and $param["CustomActionParameters"] !== null) {
+            $this->CustomActionParameters = new CustomActionParameters();
+            $this->CustomActionParameters->deserialize($param["CustomActionParameters"]);
         }
     }
 }

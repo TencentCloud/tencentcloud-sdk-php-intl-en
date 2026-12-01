@@ -18,68 +18,68 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Split video segment.
+ * Video splitting clip.
  *
- * @method string getFileId() Obtain File ID, which is valid only when a VOD file is processed and the subsegments generated through segmentation are also VOD files.
- * @method void setFileId(string $FileId) Set File ID, which is valid only when a VOD file is processed and the subsegments generated through segmentation are also VOD files.
- * @method string getSegmentUrl() Obtain Split video segment URL.
- * @method void setSegmentUrl(string $SegmentUrl) Set Split video segment URL.
- * @method float getConfidence() Obtain Confidence of split segment. Value range: 0-100.
- * @method void setConfidence(float $Confidence) Set Confidence of split segment. Value range: 0-100.
- * @method float getStartTimeOffset() Obtain Start time offset of split segment in seconds.
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of split segment in seconds.
- * @method float getEndTimeOffset() Obtain End time offset of split segment in seconds.
- * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of split segment in seconds.
- * @method string getCovImgUrl() Obtain Split cover image URL.
- * @method void setCovImgUrl(string $CovImgUrl) Set Split cover image URL.
- * @method string getSpecialInfo() Obtain Special field, which should be ignored.
- * @method void setSpecialInfo(string $SpecialInfo) Set Special field, which should be ignored.
+ * @method string getFileId() Obtain File ID. Valid only when processing VOD files and the generated sub-segments are VOD files.
+ * @method void setFileId(string $FileId) Set File ID. Valid only when processing VOD files and the generated sub-segments are VOD files.
+ * @method string getSegmentUrl() Obtain Video splitting segment Url.
+ * @method void setSegmentUrl(string $SegmentUrl) Set Video splitting segment Url.
+ * @method float getConfidence() Obtain Confidence of a split segment. Value range: 0-100.
+ * @method void setConfidence(float $Confidence) Set Confidence of a split segment. Value range: 0-100.
+ * @method float getStartTimeOffset() Obtain Start time offset of a split segment, in seconds.
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of a split segment, in seconds.
+ * @method float getEndTimeOffset() Obtain End time offset of a split segment, in seconds.
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of a split segment, in seconds.
+ * @method string getCovImgUrl() Obtain Segment cover image Url.
+ * @method void setCovImgUrl(string $CovImgUrl) Set Segment cover image Url.
+ * @method string getSpecialInfo() Obtain Special field. Ignore it.
+ * @method void setSpecialInfo(string $SpecialInfo) Set Special field. Ignore it.
  */
 class AiRecognitionTaskSegmentSegmentItem extends AbstractModel
 {
     /**
-     * @var string File ID, which is valid only when a VOD file is processed and the subsegments generated through segmentation are also VOD files.
+     * @var string File ID. Valid only when processing VOD files and the generated sub-segments are VOD files.
      */
     public $FileId;
 
     /**
-     * @var string Split video segment URL.
+     * @var string Video splitting segment Url.
      */
     public $SegmentUrl;
 
     /**
-     * @var float Confidence of split segment. Value range: 0-100.
+     * @var float Confidence of a split segment. Value range: 0-100.
      */
     public $Confidence;
 
     /**
-     * @var float Start time offset of split segment in seconds.
+     * @var float Start time offset of a split segment, in seconds.
      */
     public $StartTimeOffset;
 
     /**
-     * @var float End time offset of split segment in seconds.
+     * @var float End time offset of a split segment, in seconds.
      */
     public $EndTimeOffset;
 
     /**
-     * @var string Split cover image URL.
+     * @var string Segment cover image Url.
      */
     public $CovImgUrl;
 
     /**
-     * @var string Special field, which should be ignored.
+     * @var string Special field. Ignore it.
      */
     public $SpecialInfo;
 
     /**
-     * @param string $FileId File ID, which is valid only when a VOD file is processed and the subsegments generated through segmentation are also VOD files.
-     * @param string $SegmentUrl Split video segment URL.
-     * @param float $Confidence Confidence of split segment. Value range: 0-100.
-     * @param float $StartTimeOffset Start time offset of split segment in seconds.
-     * @param float $EndTimeOffset End time offset of split segment in seconds.
-     * @param string $CovImgUrl Split cover image URL.
-     * @param string $SpecialInfo Special field, which should be ignored.
+     * @param string $FileId File ID. Valid only when processing VOD files and the generated sub-segments are VOD files.
+     * @param string $SegmentUrl Video splitting segment Url.
+     * @param float $Confidence Confidence of a split segment. Value range: 0-100.
+     * @param float $StartTimeOffset Start time offset of a split segment, in seconds.
+     * @param float $EndTimeOffset End time offset of a split segment, in seconds.
+     * @param string $CovImgUrl Segment cover image Url.
+     * @param string $SpecialInfo Special field. Ignore it.
      */
     function __construct()
     {

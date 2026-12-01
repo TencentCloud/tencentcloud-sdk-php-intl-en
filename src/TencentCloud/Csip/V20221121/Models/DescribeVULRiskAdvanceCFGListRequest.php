@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeVULRiskAdvanceCFGList request structure.
  *
- * @method string getTaskId() Obtain Task ID
- * @method void setTaskId(string $TaskId) Set Task ID
- * @method Filter getFilter() Obtain Filter conditions.
- * @method void setFilter(Filter $Filter) Set Filter conditions.
+ * @method array getMemberId() Obtain Group Account Member ID
+ * @method void setMemberId(array $MemberId) Set Group Account Member ID
+ * @method string getTaskId() Obtain Task ID.
+ * @method void setTaskId(string $TaskId) Set Task ID.
+ * @method Filter getFilter() Obtain Filter criteria.
+ * @method void setFilter(Filter $Filter) Set Filter criteria.
  */
 class DescribeVULRiskAdvanceCFGListRequest extends AbstractModel
 {
     /**
-     * @var string Task ID
+     * @var array Group Account Member ID
+     */
+    public $MemberId;
+
+    /**
+     * @var string Task ID.
      */
     public $TaskId;
 
     /**
-     * @var Filter Filter conditions.
+     * @var Filter Filter criteria.
      */
     public $Filter;
 
     /**
-     * @param string $TaskId Task ID
-     * @param Filter $Filter Filter conditions.
+     * @param array $MemberId Group Account Member ID
+     * @param string $TaskId Task ID.
+     * @param Filter $Filter Filter criteria.
      */
     function __construct()
     {
@@ -54,6 +62,10 @@ class DescribeVULRiskAdvanceCFGListRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
+        }
+
         if (array_key_exists("TaskId",$param) and $param["TaskId"] !== null) {
             $this->TaskId = $param["TaskId"];
         }

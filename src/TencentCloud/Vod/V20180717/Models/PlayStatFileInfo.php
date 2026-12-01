@@ -18,68 +18,68 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of a playback statistics file
+ * Playback statistics file information
  *
- * @method string getDate() Obtain Date of playback statistics in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?lang=en&pg=).
- * @method void setDate(string $Date) Set Date of playback statistics in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?lang=en&pg=).
- * @method string getUrl() Obtain URL of a playback statistics file, including the following contents:
-<li> date: playback date</li>
-<li> file_id: video file ID</li>
-<li> ip_count: number of client IPs after deduplication</li>
-<li> flux: playback traffic in bytes</li>
-<li> play_times: total playback times</li>
-<li> pc_play_times: playback times on PC clients</li>
-<li> mobile_play_times: playback times on mobile clients</li>
-<li> iphone_play_times: playback times on iPhone</li>
-<li> android_play_times: playback times on Android</li>
-<li> host_name: domain name</li>
- * @method void setUrl(string $Url) Set URL of a playback statistics file, including the following contents:
-<li> date: playback date</li>
-<li> file_id: video file ID</li>
-<li> ip_count: number of client IPs after deduplication</li>
-<li> flux: playback traffic in bytes</li>
-<li> play_times: total playback times</li>
-<li> pc_play_times: playback times on PC clients</li>
-<li> mobile_play_times: playback times on mobile clients</li>
-<li> iphone_play_times: playback times on iPhone</li>
-<li> android_play_times: playback times on Android</li>
-<li> host_name: domain name</li>
+ * @method string getDate() Obtain Date of the playback statistics in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setDate(string $Date) Set Date of the playback statistics in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getUrl() Obtain URL address of the playback statistics file. The playback statistics file contains:
+<li> date: Playback date.</li>
+<li> file_id: Video file ID.</li>
+<li> ip_count: Number of client IPs after deduplication.</li>
+<li> flux: playback traffic volume, unit: byte.</li>
+<li> play_times: total number of plays.</li>
+<li> pc_play_times: Number of plays on PC.</li>
+<li> mobile_play_times: Mobile playback count.</li>
+<li> iphone_play_times: Number of plays on iPhone.</li>
+<li> android_play_times: Number of plays on Android.</li>
+<li> host_name	Domain name.</li>
+ * @method void setUrl(string $Url) Set URL address of the playback statistics file. The playback statistics file contains:
+<li> date: Playback date.</li>
+<li> file_id: Video file ID.</li>
+<li> ip_count: Number of client IPs after deduplication.</li>
+<li> flux: playback traffic volume, unit: byte.</li>
+<li> play_times: total number of plays.</li>
+<li> pc_play_times: Number of plays on PC.</li>
+<li> mobile_play_times: Mobile playback count.</li>
+<li> iphone_play_times: Number of plays on iPhone.</li>
+<li> android_play_times: Number of plays on Android.</li>
+<li> host_name	Domain name.</li>
  */
 class PlayStatFileInfo extends AbstractModel
 {
     /**
-     * @var string Date of playback statistics in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?lang=en&pg=).
+     * @var string Date of the playback statistics in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $Date;
 
     /**
-     * @var string URL of a playback statistics file, including the following contents:
-<li> date: playback date</li>
-<li> file_id: video file ID</li>
-<li> ip_count: number of client IPs after deduplication</li>
-<li> flux: playback traffic in bytes</li>
-<li> play_times: total playback times</li>
-<li> pc_play_times: playback times on PC clients</li>
-<li> mobile_play_times: playback times on mobile clients</li>
-<li> iphone_play_times: playback times on iPhone</li>
-<li> android_play_times: playback times on Android</li>
-<li> host_name: domain name</li>
+     * @var string URL address of the playback statistics file. The playback statistics file contains:
+<li> date: Playback date.</li>
+<li> file_id: Video file ID.</li>
+<li> ip_count: Number of client IPs after deduplication.</li>
+<li> flux: playback traffic volume, unit: byte.</li>
+<li> play_times: total number of plays.</li>
+<li> pc_play_times: Number of plays on PC.</li>
+<li> mobile_play_times: Mobile playback count.</li>
+<li> iphone_play_times: Number of plays on iPhone.</li>
+<li> android_play_times: Number of plays on Android.</li>
+<li> host_name	Domain name.</li>
      */
     public $Url;
 
     /**
-     * @param string $Date Date of playback statistics in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?lang=en&pg=).
-     * @param string $Url URL of a playback statistics file, including the following contents:
-<li> date: playback date</li>
-<li> file_id: video file ID</li>
-<li> ip_count: number of client IPs after deduplication</li>
-<li> flux: playback traffic in bytes</li>
-<li> play_times: total playback times</li>
-<li> pc_play_times: playback times on PC clients</li>
-<li> mobile_play_times: playback times on mobile clients</li>
-<li> iphone_play_times: playback times on iPhone</li>
-<li> android_play_times: playback times on Android</li>
-<li> host_name: domain name</li>
+     * @param string $Date Date of the playback statistics in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $Url URL address of the playback statistics file. The playback statistics file contains:
+<li> date: Playback date.</li>
+<li> file_id: Video file ID.</li>
+<li> ip_count: Number of client IPs after deduplication.</li>
+<li> flux: playback traffic volume, unit: byte.</li>
+<li> play_times: total number of plays.</li>
+<li> pc_play_times: Number of plays on PC.</li>
+<li> mobile_play_times: Mobile playback count.</li>
+<li> iphone_play_times: Number of plays on iPhone.</li>
+<li> android_play_times: Number of plays on Android.</li>
+<li> host_name	Domain name.</li>
      */
     function __construct()
     {

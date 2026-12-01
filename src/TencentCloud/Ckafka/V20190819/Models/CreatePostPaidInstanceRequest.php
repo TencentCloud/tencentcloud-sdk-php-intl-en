@@ -20,154 +20,186 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreatePostPaidInstance request structure.
  *
- * @method string getInstanceName() Obtain Instance name, which is a string of up to 64 letters, digits, and hyphens (-). It must start with a letter.
- * @method void setInstanceName(string $InstanceName) Set Instance name, which is a string of up to 64 letters, digits, and hyphens (-). It must start with a letter.
- * @method string getVpcId() Obtain ID of the VPC where the default access point of the created instance resides.  This parameter is required as instances cannot be created in the classic network currently.
- * @method void setVpcId(string $VpcId) Set ID of the VPC where the default access point of the created instance resides.  This parameter is required as instances cannot be created in the classic network currently.
- * @method string getSubnetId() Obtain ID of the subnet  where the default access point of the created instance resides.
- * @method void setSubnetId(string $SubnetId) Set ID of the subnet  where the default access point of the created instance resides.
- * @method integer getInstanceType() Obtain Instance specification.  This parameter is required for a Standard Edition instance but not for a Pro Edition instance.  Valid values:  `1` (Small),  `2` (Standard),  `3` (Advanced),  `4` (Large),  `5` (Xlarge L1),  `6` (Xlarge L2),  `7` (Xlarge L3),  `8` (Xlarge L4),  
- * @method void setInstanceType(integer $InstanceType) Set Instance specification.  This parameter is required for a Standard Edition instance but not for a Pro Edition instance.  Valid values:  `1` (Small),  `2` (Standard),  `3` (Advanced),  `4` (Large),  `5` (Xlarge L1),  `6` (Xlarge L2),  `7` (Xlarge L3),  `8` (Xlarge L4),  
- * @method integer getMsgRetentionTime() Obtain The maximum instance log retention period in minutes by default.  If this parameter is left empty, the default retention period is 1,440 minutes (1 day) to 30 days.  If the message retention period of the topic is explicitly set, it will prevail.
- * @method void setMsgRetentionTime(integer $MsgRetentionTime) Set The maximum instance log retention period in minutes by default.  If this parameter is left empty, the default retention period is 1,440 minutes (1 day) to 30 days.  If the message retention period of the topic is explicitly set, it will prevail.
- * @method integer getClusterId() Obtain Cluster ID, which can be selected when you create an instance.  You don’t need to pass in this parameter if the cluster where the instance resides is not specified.
- * @method void setClusterId(integer $ClusterId) Set Cluster ID, which can be selected when you create an instance.  You don’t need to pass in this parameter if the cluster where the instance resides is not specified.
- * @method string getKafkaVersion() Obtain Instance version.  Valid values: `0.10.2`, `1.1.1`, `2.4.2`, and `2.8.1`.
- * @method void setKafkaVersion(string $KafkaVersion) Set Instance version.  Valid values: `0.10.2`, `1.1.1`, `2.4.2`, and `2.8.1`.
- * @method string getSpecificationsType() Obtain Instance type. `standard` (Standard Edition),  `profession`  (Pro Edition)
- * @method void setSpecificationsType(string $SpecificationsType) Set Instance type. `standard` (Standard Edition),  `profession`  (Pro Edition)
- * @method string getDiskType() Obtain Instance disk type.  `CLOUD_BASIC` (Premium Cloud Storage),  `CLOUD_SSD` (SSD).  If this parameter is left empty, the default value `CLOUD_BASIC` will be used.
- * @method void setDiskType(string $DiskType) Set Instance disk type.  `CLOUD_BASIC` (Premium Cloud Storage),  `CLOUD_SSD` (SSD).  If this parameter is left empty, the default value `CLOUD_BASIC` will be used.
- * @method integer getBandWidth() Obtain Private network peak bandwidth of an instance  in MB/sec.  If you create a Standard Edition instance, pass in the corresponding peak bandwidth for the current instance specification.  If you create a Pro Edition instance, configure the peak bandwidth, partition count, and other parameters as required by Pro Edition.
- * @method void setBandWidth(integer $BandWidth) Set Private network peak bandwidth of an instance  in MB/sec.  If you create a Standard Edition instance, pass in the corresponding peak bandwidth for the current instance specification.  If you create a Pro Edition instance, configure the peak bandwidth, partition count, and other parameters as required by Pro Edition.
- * @method integer getDiskSize() Obtain Instance disk size, which must meet the requirement of the instance’s specification.
- * @method void setDiskSize(integer $DiskSize) Set Instance disk size, which must meet the requirement of the instance’s specification.
- * @method integer getPartition() Obtain The maximum number of partitions of the instance, which must meet the requirement of the instance’s specification.
- * @method void setPartition(integer $Partition) Set The maximum number of partitions of the instance, which must meet the requirement of the instance’s specification.
- * @method integer getTopicNum() Obtain The maximum number of topics of the instance, which must meet the requirement of the instance’s specification.
- * @method void setTopicNum(integer $TopicNum) Set The maximum number of topics of the instance, which must meet the requirement of the instance’s specification.
- * @method integer getZoneId() Obtain AZ of the instance.  When a multi-AZ instance is created, the value of this parameter is the AZ ID of the subnet where the instance’s default access point resides.
- * @method void setZoneId(integer $ZoneId) Set AZ of the instance.  When a multi-AZ instance is created, the value of this parameter is the AZ ID of the subnet where the instance’s default access point resides.
- * @method boolean getMultiZoneFlag() Obtain Whether the current instance is a multi-AZ instance
- * @method void setMultiZoneFlag(boolean $MultiZoneFlag) Set Whether the current instance is a multi-AZ instance
- * @method array getZoneIds() Obtain This parameter indicates the list of AZ IDs when the instance is deployed in multiple AZs.  Note that `ZoneId` must be included in the array of this parameter.
- * @method void setZoneIds(array $ZoneIds) Set This parameter indicates the list of AZ IDs when the instance is deployed in multiple AZs.  Note that `ZoneId` must be included in the array of this parameter.
- * @method integer getInstanceNum() Obtain The number of purchased instances.  Default value: `1`. This parameter is optional.  If it is passed in, multiple instances will be created, with their names being `instanceName` plus different suffixes.
- * @method void setInstanceNum(integer $InstanceNum) Set The number of purchased instances.  Default value: `1`. This parameter is optional.  If it is passed in, multiple instances will be created, with their names being `instanceName` plus different suffixes.
- * @method integer getPublicNetworkMonthly() Obtain Public network bandwidth in Mbps.  The 3 Mbps of free bandwidth is not included here by default.  For example, if you need 3 Mbps of public network bandwidth, pass in `0`; if you need 6 Mbps, pass in `3`.  The value must be an integer multiple of 3.
- * @method void setPublicNetworkMonthly(integer $PublicNetworkMonthly) Set Public network bandwidth in Mbps.  The 3 Mbps of free bandwidth is not included here by default.  For example, if you need 3 Mbps of public network bandwidth, pass in `0`; if you need 6 Mbps, pass in `3`.  The value must be an integer multiple of 3.
+ * @method string getVpcId() Obtain <p>VPC Id, can be obtained through the <a href="https://www.tencentcloud.com/document/product/215/15778?from_cn_redirect=1">DescribeVpcs</a> api.</p>.
+ * @method void setVpcId(string $VpcId) Set <p>VPC Id, can be obtained through the <a href="https://www.tencentcloud.com/document/product/215/15778?from_cn_redirect=1">DescribeVpcs</a> api.</p>.
+ * @method string getSubnetId() Obtain <p>Subnet Id, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/215/15784?from_cn_redirect=1">DescribeSubnets</a> api.</p>.
+ * @method void setSubnetId(string $SubnetId) Set <p>Subnet Id, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/215/15784?from_cn_redirect=1">DescribeSubnets</a> api.</p>.
+ * @method string getInstanceName() Obtain <P>Specifies the cluster instance name of ckafka, with a length not exceeding 128 arbitrary characters.</p>.
+ * @method void setInstanceName(string $InstanceName) Set <P>Specifies the cluster instance name of ckafka, with a length not exceeding 128 arbitrary characters.</p>.
+ * @method integer getInstanceType() Obtain <P>Specifies the standard edition instance specification for the international site. currently only the standard edition on the international site uses the current field to distinguish specifications, while the domestic site standard edition uses peak bandwidth. fill in 1 for all instances except the international site standard edition. for international site standard edition instances: [entry-level (general)] fill 1; [standard type (standard)] fill 2; [advanced] fill 3; [capacity type (capacity)] fill 4; [advanced type 1 (specialized-1)] fill 5; [advanced type 2 (specialized-2)] fill 6; [advanced type 3 (specialized-3)] fill 7; [advanced type 4 (specialized-4)] fill 8.</p>.
+ * @method void setInstanceType(integer $InstanceType) Set <P>Specifies the standard edition instance specification for the international site. currently only the standard edition on the international site uses the current field to distinguish specifications, while the domestic site standard edition uses peak bandwidth. fill in 1 for all instances except the international site standard edition. for international site standard edition instances: [entry-level (general)] fill 1; [standard type (standard)] fill 2; [advanced] fill 3; [capacity type (capacity)] fill 4; [advanced type 1 (specialized-1)] fill 5; [advanced type 2 (specialized-2)] fill 6; [advanced type 3 (specialized-3)] fill 7; [advanced type 4 (specialized-4)] fill 8.</p>.
+ * @method integer getMsgRetentionTime() Obtain <P>The default maximum retention time for instance logs, in minutes. default value: 1440 minutes (1 day) when this parameter is not input. maximum: 30 days. if the message retention time is explicitly set for a topic, the topic retention time takes precedence.</p>.
+ * @method void setMsgRetentionTime(integer $MsgRetentionTime) Set <P>The default maximum retention time for instance logs, in minutes. default value: 1440 minutes (1 day) when this parameter is not input. maximum: 30 days. if the message retention time is explicitly set for a topic, the topic retention time takes precedence.</p>.
+ * @method integer getClusterId() Obtain <p>Specifies the cluster Id when creating an instance. input this parameter to indicate the cluster Id. leave it empty if no cluster is specified.</p>.
+ * @method void setClusterId(integer $ClusterId) Set <p>Specifies the cluster Id when creating an instance. input this parameter to indicate the cluster Id. leave it empty if no cluster is specified.</p>.
+ * @method string getKafkaVersion() Obtain <p>Instance version. Currently supports "2.4.1", "2.4.2", "2.8.1", "3.2.3". Default value is "2.4.1". "2.4.1" and "2.4.2" belong to the same version. You can pass any one of them.</p>
+ * @method void setKafkaVersion(string $KafkaVersion) Set <p>Instance version. Currently supports "2.4.1", "2.4.2", "2.8.1", "3.2.3". Default value is "2.4.1". "2.4.1" and "2.4.2" belong to the same version. You can pass any one of them.</p>
+ * @method string getSpecificationsType() Obtain <p>Instance type. "standard": standard version, "profession": professional version. (The standard version is only supported on the international site. The domestic site currently supports the professional version.)</p>
+ * @method void setSpecificationsType(string $SpecificationsType) Set <p>Instance type. "standard": standard version, "profession": professional version. (The standard version is only supported on the international site. The domestic site currently supports the professional version.)</p>
+ * @method string getDiskType() Obtain <p>Instance disk type for Pro Edition. You do not need to fill it in for standard edition instance. "CLOUD_SSD": SSD CLOUD disk; "CLOUD_BASIC": high-performance CLOUD block storage. Default value is "CLOUD_BASIC" if not specified.</p>
+ * @method void setDiskType(string $DiskType) Set <p>Instance disk type for Pro Edition. You do not need to fill it in for standard edition instance. "CLOUD_SSD": SSD CLOUD disk; "CLOUD_BASIC": high-performance CLOUD block storage. Default value is "CLOUD_BASIC" if not specified.</p>
+ * @method integer getBandWidth() Obtain <p>The peak bandwidth of the instance private network. the default value is 40 MB/s. for standard edition, input the peak bandwidth corresponding to the current instance specifications. note that if the instance created is a pro edition instance, parameter configurations such as peak bandwidth and number of partitions should meet the billing specification of the pro edition. you can view the billing specification through the following link: https://www.tencentcloud.com/document/product/597/11745.?from_cn_redirect=1</p>.
+ * @method void setBandWidth(integer $BandWidth) Set <p>The peak bandwidth of the instance private network. the default value is 40 MB/s. for standard edition, input the peak bandwidth corresponding to the current instance specifications. note that if the instance created is a pro edition instance, parameter configurations such as peak bandwidth and number of partitions should meet the billing specification of the pro edition. you can view the billing specification through the following link: https://www.tencentcloud.com/document/product/597/11745.?from_cn_redirect=1</p>.
+ * @method integer getDiskSize() Obtain <P>Instance disk size. default value is 500. step length is set to 100. should meet the billing specification of the current instance. can be accessed through the following link to view billing specifications: https://www.tencentcloud.com/document/product/597/122562.?from_cn_redirect=1</p>.
+ * @method void setDiskSize(integer $DiskSize) Set <P>Instance disk size. default value is 500. step length is set to 100. should meet the billing specification of the current instance. can be accessed through the following link to view billing specifications: https://www.tencentcloud.com/document/product/597/122562.?from_cn_redirect=1</p>.
+ * @method integer getPartition() Obtain <P>Specifies the maximum number of partitions for the instance, which should meet the billing specification of the current instance. default value is 800 with a step length of 100. the billing specification can be viewed through the following link: https://www.tencentcloud.com/document/product/597/122563.?from_cn_redirect=1</p>.
+ * @method void setPartition(integer $Partition) Set <P>Specifies the maximum number of partitions for the instance, which should meet the billing specification of the current instance. default value is 800 with a step length of 100. the billing specification can be viewed through the following link: https://www.tencentcloud.com/document/product/597/122563.?from_cn_redirect=1</p>.
+ * @method integer getTopicNum() Obtain <P>Specifies the maximum number of topics for the instance, which should meet the billing specification of the current instance. default value is 800. step length is set to 100.</p>.
+ * @method void setTopicNum(integer $TopicNum) Set <P>Specifies the maximum number of topics for the instance, which should meet the billing specification of the current instance. default value is 800. step length is set to 100.</p>.
+ * @method integer getZoneId() Obtain Specifies the availability zone where the instance is located. when creating a multi-az instance, this parameter indicates the availability zone id of the subnet where the default access point is created. ZoneId and ZoneIds cannot be empty at the same time. you can obtain this information through the API <a href="https://www.tencentcloud.com/document/product/597/55246?from_cn_redirect=1">DescribeCkafkaZone</a>.
+ * @method void setZoneId(integer $ZoneId) Set Specifies the availability zone where the instance is located. when creating a multi-az instance, this parameter indicates the availability zone id of the subnet where the default access point is created. ZoneId and ZoneIds cannot be empty at the same time. you can obtain this information through the API <a href="https://www.tencentcloud.com/document/product/597/55246?from_cn_redirect=1">DescribeCkafkaZone</a>.
+ * @method boolean getMultiZoneFlag() Obtain <P>Specifies whether the current instance is a multi-az instance.</p>.
+ * @method void setMultiZoneFlag(boolean $MultiZoneFlag) Set <P>Specifies whether the current instance is a multi-az instance.</p>.
+ * @method array getZoneIds() Obtain <p>Specifies the multi-availability zone id list when the instance is a multi-az instance. note the corresponding multi-availability zone for parameter ZoneId must be included in the parameter array. ZoneId and ZoneIds cannot be empty at the same time. obtain through the API <a href="https://www.tencentcloud.com/document/product/597/55246?from_cn_redirect=1">DescribeCkafkaZone</a>.</p>.
+ * @method void setZoneIds(array $ZoneIds) Set <p>Specifies the multi-availability zone id list when the instance is a multi-az instance. note the corresponding multi-availability zone for parameter ZoneId must be included in the parameter array. ZoneId and ZoneIds cannot be empty at the same time. obtain through the API <a href="https://www.tencentcloud.com/document/product/597/55246?from_cn_redirect=1">DescribeCkafkaZone</a>.</p>.
+ * @method integer getInstanceNum() Obtain <p>Specifies the number of instances to purchase. optional. default value is 1. when input this parameter, it will create multiple instances with case-sensitive suffixes added to instanceName.</p>.
+ * @method void setInstanceNum(integer $InstanceNum) Set <p>Specifies the number of instances to purchase. optional. default value is 1. when input this parameter, it will create multiple instances with case-sensitive suffixes added to instanceName.</p>.
+ * @method integer getPublicNetworkMonthly() Obtain <p>Public bandwidth size, measurement unit Mbps.</p><p>Unit: Mbps</p>
+ * @method void setPublicNetworkMonthly(integer $PublicNetworkMonthly) Set <p>Public bandwidth size, measurement unit Mbps.</p><p>Unit: Mbps</p>
+ * @method array getTags() Obtain <p>Tag.</p>.
+ * @method void setTags(array $Tags) Set <p>Tag.</p>.
+ * @method integer getElasticBandwidthSwitch() Obtain <P>Specifies the elastic bandwidth switch. 0: disable (default); 1: enable.</p>.
+ * @method void setElasticBandwidthSwitch(integer $ElasticBandwidthSwitch) Set <P>Specifies the elastic bandwidth switch. 0: disable (default); 1: enable.</p>.
+ * @method string getCustomSSLCertId() Obtain <p>Specifies the custom certificate Id. this parameter is valid only when SpecificationsType is profession. supports custom certificate capacity.</p><p>can be obtained through the <a href="https://www.tencentcloud.com/document/product/400/41673?from_cn_redirect=1">DescribeCertificateDetail</a> api.</p>.
+ * @method void setCustomSSLCertId(string $CustomSSLCertId) Set <p>Specifies the custom certificate Id. this parameter is valid only when SpecificationsType is profession. supports custom certificate capacity.</p><p>can be obtained through the <a href="https://www.tencentcloud.com/document/product/400/41673?from_cn_redirect=1">DescribeCertificateDetail</a> api.</p>.
+ * @method integer getStoreQuantityType() Obtain <p>Elastic storage switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Turn on</li></ul><p>Default value: 0</p>
+ * @method void setStoreQuantityType(integer $StoreQuantityType) Set <p>Elastic storage switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Turn on</li></ul><p>Default value: 0</p>
  */
 class CreatePostPaidInstanceRequest extends AbstractModel
 {
     /**
-     * @var string Instance name, which is a string of up to 64 letters, digits, and hyphens (-). It must start with a letter.
-     */
-    public $InstanceName;
-
-    /**
-     * @var string ID of the VPC where the default access point of the created instance resides.  This parameter is required as instances cannot be created in the classic network currently.
+     * @var string <p>VPC Id, can be obtained through the <a href="https://www.tencentcloud.com/document/product/215/15778?from_cn_redirect=1">DescribeVpcs</a> api.</p>.
      */
     public $VpcId;
 
     /**
-     * @var string ID of the subnet  where the default access point of the created instance resides.
+     * @var string <p>Subnet Id, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/215/15784?from_cn_redirect=1">DescribeSubnets</a> api.</p>.
      */
     public $SubnetId;
 
     /**
-     * @var integer Instance specification.  This parameter is required for a Standard Edition instance but not for a Pro Edition instance.  Valid values:  `1` (Small),  `2` (Standard),  `3` (Advanced),  `4` (Large),  `5` (Xlarge L1),  `6` (Xlarge L2),  `7` (Xlarge L3),  `8` (Xlarge L4),  
+     * @var string <P>Specifies the cluster instance name of ckafka, with a length not exceeding 128 arbitrary characters.</p>.
+     */
+    public $InstanceName;
+
+    /**
+     * @var integer <P>Specifies the standard edition instance specification for the international site. currently only the standard edition on the international site uses the current field to distinguish specifications, while the domestic site standard edition uses peak bandwidth. fill in 1 for all instances except the international site standard edition. for international site standard edition instances: [entry-level (general)] fill 1; [standard type (standard)] fill 2; [advanced] fill 3; [capacity type (capacity)] fill 4; [advanced type 1 (specialized-1)] fill 5; [advanced type 2 (specialized-2)] fill 6; [advanced type 3 (specialized-3)] fill 7; [advanced type 4 (specialized-4)] fill 8.</p>.
      */
     public $InstanceType;
 
     /**
-     * @var integer The maximum instance log retention period in minutes by default.  If this parameter is left empty, the default retention period is 1,440 minutes (1 day) to 30 days.  If the message retention period of the topic is explicitly set, it will prevail.
+     * @var integer <P>The default maximum retention time for instance logs, in minutes. default value: 1440 minutes (1 day) when this parameter is not input. maximum: 30 days. if the message retention time is explicitly set for a topic, the topic retention time takes precedence.</p>.
      */
     public $MsgRetentionTime;
 
     /**
-     * @var integer Cluster ID, which can be selected when you create an instance.  You don’t need to pass in this parameter if the cluster where the instance resides is not specified.
+     * @var integer <p>Specifies the cluster Id when creating an instance. input this parameter to indicate the cluster Id. leave it empty if no cluster is specified.</p>.
      */
     public $ClusterId;
 
     /**
-     * @var string Instance version.  Valid values: `0.10.2`, `1.1.1`, `2.4.2`, and `2.8.1`.
+     * @var string <p>Instance version. Currently supports "2.4.1", "2.4.2", "2.8.1", "3.2.3". Default value is "2.4.1". "2.4.1" and "2.4.2" belong to the same version. You can pass any one of them.</p>
      */
     public $KafkaVersion;
 
     /**
-     * @var string Instance type. `standard` (Standard Edition),  `profession`  (Pro Edition)
+     * @var string <p>Instance type. "standard": standard version, "profession": professional version. (The standard version is only supported on the international site. The domestic site currently supports the professional version.)</p>
      */
     public $SpecificationsType;
 
     /**
-     * @var string Instance disk type.  `CLOUD_BASIC` (Premium Cloud Storage),  `CLOUD_SSD` (SSD).  If this parameter is left empty, the default value `CLOUD_BASIC` will be used.
+     * @var string <p>Instance disk type for Pro Edition. You do not need to fill it in for standard edition instance. "CLOUD_SSD": SSD CLOUD disk; "CLOUD_BASIC": high-performance CLOUD block storage. Default value is "CLOUD_BASIC" if not specified.</p>
      */
     public $DiskType;
 
     /**
-     * @var integer Private network peak bandwidth of an instance  in MB/sec.  If you create a Standard Edition instance, pass in the corresponding peak bandwidth for the current instance specification.  If you create a Pro Edition instance, configure the peak bandwidth, partition count, and other parameters as required by Pro Edition.
+     * @var integer <p>The peak bandwidth of the instance private network. the default value is 40 MB/s. for standard edition, input the peak bandwidth corresponding to the current instance specifications. note that if the instance created is a pro edition instance, parameter configurations such as peak bandwidth and number of partitions should meet the billing specification of the pro edition. you can view the billing specification through the following link: https://www.tencentcloud.com/document/product/597/11745.?from_cn_redirect=1</p>.
      */
     public $BandWidth;
 
     /**
-     * @var integer Instance disk size, which must meet the requirement of the instance’s specification.
+     * @var integer <P>Instance disk size. default value is 500. step length is set to 100. should meet the billing specification of the current instance. can be accessed through the following link to view billing specifications: https://www.tencentcloud.com/document/product/597/122562.?from_cn_redirect=1</p>.
      */
     public $DiskSize;
 
     /**
-     * @var integer The maximum number of partitions of the instance, which must meet the requirement of the instance’s specification.
+     * @var integer <P>Specifies the maximum number of partitions for the instance, which should meet the billing specification of the current instance. default value is 800 with a step length of 100. the billing specification can be viewed through the following link: https://www.tencentcloud.com/document/product/597/122563.?from_cn_redirect=1</p>.
      */
     public $Partition;
 
     /**
-     * @var integer The maximum number of topics of the instance, which must meet the requirement of the instance’s specification.
+     * @var integer <P>Specifies the maximum number of topics for the instance, which should meet the billing specification of the current instance. default value is 800. step length is set to 100.</p>.
      */
     public $TopicNum;
 
     /**
-     * @var integer AZ of the instance.  When a multi-AZ instance is created, the value of this parameter is the AZ ID of the subnet where the instance’s default access point resides.
+     * @var integer Specifies the availability zone where the instance is located. when creating a multi-az instance, this parameter indicates the availability zone id of the subnet where the default access point is created. ZoneId and ZoneIds cannot be empty at the same time. you can obtain this information through the API <a href="https://www.tencentcloud.com/document/product/597/55246?from_cn_redirect=1">DescribeCkafkaZone</a>.
      */
     public $ZoneId;
 
     /**
-     * @var boolean Whether the current instance is a multi-AZ instance
+     * @var boolean <P>Specifies whether the current instance is a multi-az instance.</p>.
      */
     public $MultiZoneFlag;
 
     /**
-     * @var array This parameter indicates the list of AZ IDs when the instance is deployed in multiple AZs.  Note that `ZoneId` must be included in the array of this parameter.
+     * @var array <p>Specifies the multi-availability zone id list when the instance is a multi-az instance. note the corresponding multi-availability zone for parameter ZoneId must be included in the parameter array. ZoneId and ZoneIds cannot be empty at the same time. obtain through the API <a href="https://www.tencentcloud.com/document/product/597/55246?from_cn_redirect=1">DescribeCkafkaZone</a>.</p>.
      */
     public $ZoneIds;
 
     /**
-     * @var integer The number of purchased instances.  Default value: `1`. This parameter is optional.  If it is passed in, multiple instances will be created, with their names being `instanceName` plus different suffixes.
+     * @var integer <p>Specifies the number of instances to purchase. optional. default value is 1. when input this parameter, it will create multiple instances with case-sensitive suffixes added to instanceName.</p>.
      */
     public $InstanceNum;
 
     /**
-     * @var integer Public network bandwidth in Mbps.  The 3 Mbps of free bandwidth is not included here by default.  For example, if you need 3 Mbps of public network bandwidth, pass in `0`; if you need 6 Mbps, pass in `3`.  The value must be an integer multiple of 3.
+     * @var integer <p>Public bandwidth size, measurement unit Mbps.</p><p>Unit: Mbps</p>
      */
     public $PublicNetworkMonthly;
 
     /**
-     * @param string $InstanceName Instance name, which is a string of up to 64 letters, digits, and hyphens (-). It must start with a letter.
-     * @param string $VpcId ID of the VPC where the default access point of the created instance resides.  This parameter is required as instances cannot be created in the classic network currently.
-     * @param string $SubnetId ID of the subnet  where the default access point of the created instance resides.
-     * @param integer $InstanceType Instance specification.  This parameter is required for a Standard Edition instance but not for a Pro Edition instance.  Valid values:  `1` (Small),  `2` (Standard),  `3` (Advanced),  `4` (Large),  `5` (Xlarge L1),  `6` (Xlarge L2),  `7` (Xlarge L3),  `8` (Xlarge L4),  
-     * @param integer $MsgRetentionTime The maximum instance log retention period in minutes by default.  If this parameter is left empty, the default retention period is 1,440 minutes (1 day) to 30 days.  If the message retention period of the topic is explicitly set, it will prevail.
-     * @param integer $ClusterId Cluster ID, which can be selected when you create an instance.  You don’t need to pass in this parameter if the cluster where the instance resides is not specified.
-     * @param string $KafkaVersion Instance version.  Valid values: `0.10.2`, `1.1.1`, `2.4.2`, and `2.8.1`.
-     * @param string $SpecificationsType Instance type. `standard` (Standard Edition),  `profession`  (Pro Edition)
-     * @param string $DiskType Instance disk type.  `CLOUD_BASIC` (Premium Cloud Storage),  `CLOUD_SSD` (SSD).  If this parameter is left empty, the default value `CLOUD_BASIC` will be used.
-     * @param integer $BandWidth Private network peak bandwidth of an instance  in MB/sec.  If you create a Standard Edition instance, pass in the corresponding peak bandwidth for the current instance specification.  If you create a Pro Edition instance, configure the peak bandwidth, partition count, and other parameters as required by Pro Edition.
-     * @param integer $DiskSize Instance disk size, which must meet the requirement of the instance’s specification.
-     * @param integer $Partition The maximum number of partitions of the instance, which must meet the requirement of the instance’s specification.
-     * @param integer $TopicNum The maximum number of topics of the instance, which must meet the requirement of the instance’s specification.
-     * @param integer $ZoneId AZ of the instance.  When a multi-AZ instance is created, the value of this parameter is the AZ ID of the subnet where the instance’s default access point resides.
-     * @param boolean $MultiZoneFlag Whether the current instance is a multi-AZ instance
-     * @param array $ZoneIds This parameter indicates the list of AZ IDs when the instance is deployed in multiple AZs.  Note that `ZoneId` must be included in the array of this parameter.
-     * @param integer $InstanceNum The number of purchased instances.  Default value: `1`. This parameter is optional.  If it is passed in, multiple instances will be created, with their names being `instanceName` plus different suffixes.
-     * @param integer $PublicNetworkMonthly Public network bandwidth in Mbps.  The 3 Mbps of free bandwidth is not included here by default.  For example, if you need 3 Mbps of public network bandwidth, pass in `0`; if you need 6 Mbps, pass in `3`.  The value must be an integer multiple of 3.
+     * @var array <p>Tag.</p>.
+     */
+    public $Tags;
+
+    /**
+     * @var integer <P>Specifies the elastic bandwidth switch. 0: disable (default); 1: enable.</p>.
+     */
+    public $ElasticBandwidthSwitch;
+
+    /**
+     * @var string <p>Specifies the custom certificate Id. this parameter is valid only when SpecificationsType is profession. supports custom certificate capacity.</p><p>can be obtained through the <a href="https://www.tencentcloud.com/document/product/400/41673?from_cn_redirect=1">DescribeCertificateDetail</a> api.</p>.
+     */
+    public $CustomSSLCertId;
+
+    /**
+     * @var integer <p>Elastic storage switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Turn on</li></ul><p>Default value: 0</p>
+     */
+    public $StoreQuantityType;
+
+    /**
+     * @param string $VpcId <p>VPC Id, can be obtained through the <a href="https://www.tencentcloud.com/document/product/215/15778?from_cn_redirect=1">DescribeVpcs</a> api.</p>.
+     * @param string $SubnetId <p>Subnet Id, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/215/15784?from_cn_redirect=1">DescribeSubnets</a> api.</p>.
+     * @param string $InstanceName <P>Specifies the cluster instance name of ckafka, with a length not exceeding 128 arbitrary characters.</p>.
+     * @param integer $InstanceType <P>Specifies the standard edition instance specification for the international site. currently only the standard edition on the international site uses the current field to distinguish specifications, while the domestic site standard edition uses peak bandwidth. fill in 1 for all instances except the international site standard edition. for international site standard edition instances: [entry-level (general)] fill 1; [standard type (standard)] fill 2; [advanced] fill 3; [capacity type (capacity)] fill 4; [advanced type 1 (specialized-1)] fill 5; [advanced type 2 (specialized-2)] fill 6; [advanced type 3 (specialized-3)] fill 7; [advanced type 4 (specialized-4)] fill 8.</p>.
+     * @param integer $MsgRetentionTime <P>The default maximum retention time for instance logs, in minutes. default value: 1440 minutes (1 day) when this parameter is not input. maximum: 30 days. if the message retention time is explicitly set for a topic, the topic retention time takes precedence.</p>.
+     * @param integer $ClusterId <p>Specifies the cluster Id when creating an instance. input this parameter to indicate the cluster Id. leave it empty if no cluster is specified.</p>.
+     * @param string $KafkaVersion <p>Instance version. Currently supports "2.4.1", "2.4.2", "2.8.1", "3.2.3". Default value is "2.4.1". "2.4.1" and "2.4.2" belong to the same version. You can pass any one of them.</p>
+     * @param string $SpecificationsType <p>Instance type. "standard": standard version, "profession": professional version. (The standard version is only supported on the international site. The domestic site currently supports the professional version.)</p>
+     * @param string $DiskType <p>Instance disk type for Pro Edition. You do not need to fill it in for standard edition instance. "CLOUD_SSD": SSD CLOUD disk; "CLOUD_BASIC": high-performance CLOUD block storage. Default value is "CLOUD_BASIC" if not specified.</p>
+     * @param integer $BandWidth <p>The peak bandwidth of the instance private network. the default value is 40 MB/s. for standard edition, input the peak bandwidth corresponding to the current instance specifications. note that if the instance created is a pro edition instance, parameter configurations such as peak bandwidth and number of partitions should meet the billing specification of the pro edition. you can view the billing specification through the following link: https://www.tencentcloud.com/document/product/597/11745.?from_cn_redirect=1</p>.
+     * @param integer $DiskSize <P>Instance disk size. default value is 500. step length is set to 100. should meet the billing specification of the current instance. can be accessed through the following link to view billing specifications: https://www.tencentcloud.com/document/product/597/122562.?from_cn_redirect=1</p>.
+     * @param integer $Partition <P>Specifies the maximum number of partitions for the instance, which should meet the billing specification of the current instance. default value is 800 with a step length of 100. the billing specification can be viewed through the following link: https://www.tencentcloud.com/document/product/597/122563.?from_cn_redirect=1</p>.
+     * @param integer $TopicNum <P>Specifies the maximum number of topics for the instance, which should meet the billing specification of the current instance. default value is 800. step length is set to 100.</p>.
+     * @param integer $ZoneId Specifies the availability zone where the instance is located. when creating a multi-az instance, this parameter indicates the availability zone id of the subnet where the default access point is created. ZoneId and ZoneIds cannot be empty at the same time. you can obtain this information through the API <a href="https://www.tencentcloud.com/document/product/597/55246?from_cn_redirect=1">DescribeCkafkaZone</a>.
+     * @param boolean $MultiZoneFlag <P>Specifies whether the current instance is a multi-az instance.</p>.
+     * @param array $ZoneIds <p>Specifies the multi-availability zone id list when the instance is a multi-az instance. note the corresponding multi-availability zone for parameter ZoneId must be included in the parameter array. ZoneId and ZoneIds cannot be empty at the same time. obtain through the API <a href="https://www.tencentcloud.com/document/product/597/55246?from_cn_redirect=1">DescribeCkafkaZone</a>.</p>.
+     * @param integer $InstanceNum <p>Specifies the number of instances to purchase. optional. default value is 1. when input this parameter, it will create multiple instances with case-sensitive suffixes added to instanceName.</p>.
+     * @param integer $PublicNetworkMonthly <p>Public bandwidth size, measurement unit Mbps.</p><p>Unit: Mbps</p>
+     * @param array $Tags <p>Tag.</p>.
+     * @param integer $ElasticBandwidthSwitch <P>Specifies the elastic bandwidth switch. 0: disable (default); 1: enable.</p>.
+     * @param string $CustomSSLCertId <p>Specifies the custom certificate Id. this parameter is valid only when SpecificationsType is profession. supports custom certificate capacity.</p><p>can be obtained through the <a href="https://www.tencentcloud.com/document/product/400/41673?from_cn_redirect=1">DescribeCertificateDetail</a> api.</p>.
+     * @param integer $StoreQuantityType <p>Elastic storage switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Turn on</li></ul><p>Default value: 0</p>
      */
     function __construct()
     {
@@ -182,16 +214,16 @@ class CreatePostPaidInstanceRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("InstanceName",$param) and $param["InstanceName"] !== null) {
-            $this->InstanceName = $param["InstanceName"];
-        }
-
         if (array_key_exists("VpcId",$param) and $param["VpcId"] !== null) {
             $this->VpcId = $param["VpcId"];
         }
 
         if (array_key_exists("SubnetId",$param) and $param["SubnetId"] !== null) {
             $this->SubnetId = $param["SubnetId"];
+        }
+
+        if (array_key_exists("InstanceName",$param) and $param["InstanceName"] !== null) {
+            $this->InstanceName = $param["InstanceName"];
         }
 
         if (array_key_exists("InstanceType",$param) and $param["InstanceType"] !== null) {
@@ -252,6 +284,27 @@ class CreatePostPaidInstanceRequest extends AbstractModel
 
         if (array_key_exists("PublicNetworkMonthly",$param) and $param["PublicNetworkMonthly"] !== null) {
             $this->PublicNetworkMonthly = $param["PublicNetworkMonthly"];
+        }
+
+        if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {
+            $this->Tags = [];
+            foreach ($param["Tags"] as $key => $value){
+                $obj = new Tag();
+                $obj->deserialize($value);
+                array_push($this->Tags, $obj);
+            }
+        }
+
+        if (array_key_exists("ElasticBandwidthSwitch",$param) and $param["ElasticBandwidthSwitch"] !== null) {
+            $this->ElasticBandwidthSwitch = $param["ElasticBandwidthSwitch"];
+        }
+
+        if (array_key_exists("CustomSSLCertId",$param) and $param["CustomSSLCertId"] !== null) {
+            $this->CustomSSLCertId = $param["CustomSSLCertId"];
+        }
+
+        if (array_key_exists("StoreQuantityType",$param) and $param["StoreQuantityType"] !== null) {
+            $this->StoreQuantityType = $param["StoreQuantityType"];
         }
     }
 }

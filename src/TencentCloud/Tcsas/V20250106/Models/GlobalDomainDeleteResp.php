@@ -18,24 +18,20 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Response of deleting a global domain name
+ * Response for deleting a global domain.
  *
- * @method boolean getResult() Obtain Response result
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setResult(boolean $Result) Set Response result
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method boolean getResult() Obtain Operation result.
+ * @method void setResult(boolean $Result) Set Operation result.
  */
 class GlobalDomainDeleteResp extends AbstractModel
 {
     /**
-     * @var boolean Response result
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var boolean Operation result.
      */
     public $Result;
 
     /**
-     * @param boolean $Result Response result
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param boolean $Result Operation result.
      */
     function __construct()
     {

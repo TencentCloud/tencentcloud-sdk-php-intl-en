@@ -18,36 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Modification object of DRM-protected adaptive bitstream playback information
+ * DRM adaptive bitrate stream playback information modification object
  *
- * @method integer getSimpleAesDefinition() Obtain ID of the adaptive bitrate streaming template whose protection type is SimpleAES.
- * @method void setSimpleAesDefinition(integer $SimpleAesDefinition) Set ID of the adaptive bitrate streaming template whose protection type is SimpleAES.
- * @method integer getWidevineDefinition() Obtain The ID of the adaptive bitrate streaming template that encrypts the streams by Widewine.
- * @method void setWidevineDefinition(integer $WidevineDefinition) Set The ID of the adaptive bitrate streaming template that encrypts the streams by Widewine.
- * @method integer getFairPlayDefinition() Obtain The ID of the adaptive bitrate streaming template that encrypts the streams by FairPlay.
- * @method void setFairPlayDefinition(integer $FairPlayDefinition) Set The ID of the adaptive bitrate streaming template that encrypts the streams by FairPlay.
+ * @method integer getSimpleAesDefinition() Obtain Adaptive bitstreaming template ID with SimpleAES protection type.
+ * @method void setSimpleAesDefinition(integer $SimpleAesDefinition) Set Adaptive bitstreaming template ID with SimpleAES protection type.
+ * @method integer getWidevineDefinition() Obtain Adaptive bitrate streaming template ID with Widevine protection type.
+ * @method void setWidevineDefinition(integer $WidevineDefinition) Set Adaptive bitrate streaming template ID with Widevine protection type.
+ * @method integer getFairPlayDefinition() Obtain Adaptive bitrate streaming template ID with FairPlay protection type.
+ * @method void setFairPlayDefinition(integer $FairPlayDefinition) Set Adaptive bitrate streaming template ID with FairPlay protection type.
  */
 class DrmStreamingsInfoForUpdate extends AbstractModel
 {
     /**
-     * @var integer ID of the adaptive bitrate streaming template whose protection type is SimpleAES.
+     * @var integer Adaptive bitstreaming template ID with SimpleAES protection type.
      */
     public $SimpleAesDefinition;
 
     /**
-     * @var integer The ID of the adaptive bitrate streaming template that encrypts the streams by Widewine.
+     * @var integer Adaptive bitrate streaming template ID with Widevine protection type.
      */
     public $WidevineDefinition;
 
     /**
-     * @var integer The ID of the adaptive bitrate streaming template that encrypts the streams by FairPlay.
+     * @var integer Adaptive bitrate streaming template ID with FairPlay protection type.
      */
     public $FairPlayDefinition;
 
     /**
-     * @param integer $SimpleAesDefinition ID of the adaptive bitrate streaming template whose protection type is SimpleAES.
-     * @param integer $WidevineDefinition The ID of the adaptive bitrate streaming template that encrypts the streams by Widewine.
-     * @param integer $FairPlayDefinition The ID of the adaptive bitrate streaming template that encrypts the streams by FairPlay.
+     * @param integer $SimpleAesDefinition Adaptive bitstreaming template ID with SimpleAES protection type.
+     * @param integer $WidevineDefinition Adaptive bitrate streaming template ID with Widevine protection type.
+     * @param integer $FairPlayDefinition Adaptive bitrate streaming template ID with FairPlay protection type.
      */
     function __construct()
     {

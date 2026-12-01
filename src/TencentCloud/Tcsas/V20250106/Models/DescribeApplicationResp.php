@@ -18,204 +18,148 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Application details
+ * Superapp details.
  *
- * @method string getApplicationId() Obtain Application ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setApplicationId(string $ApplicationId) Set Application ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getAppIdentityId() Obtain Product ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAppIdentityId(integer $AppIdentityId) Set Product ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getApplicationName() Obtain Application name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setApplicationName(string $ApplicationName) Set Application name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getLogo() Obtain Application icon
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setLogo(string $Logo) Set Application icon
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getRemark() Obtain Remarks
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setRemark(string $Remark) Set Remarks
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getAndroidAppKey() Obtain Android package name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAndroidAppKey(string $AndroidAppKey) Set Android package name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getIosAppKey() Obtain iOS bundleId
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setIosAppKey(string $IosAppKey) Set iOS bundleId
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getCreateUser() Obtain Creator
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCreateUser(string $CreateUser) Set Creator
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getCreateTime() Obtain Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCreateTime(string $CreateTime) Set Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getUpdateUser() Obtain Updater
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUpdateUser(string $UpdateUser) Set Updater
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getUpdateTime() Obtain Update time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUpdateTime(string $UpdateTime) Set Update time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getIntro() Obtain Application description
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setIntro(string $Intro) Set Application description
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getTeamId() Obtain Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTeamId(string $TeamId) Set Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getTeamName() Obtain Team name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTeamName(string $TeamName) Set Team name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getSensitiveApiCount() Obtain Number of sensitive APIs
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSensitiveApiCount(integer $SensitiveApiCount) Set Number of sensitive APIs
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getApplicationType() Obtain Application type. 1: Test; 2: Formal
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setApplicationType(integer $ApplicationType) Set Application type. 1: Test; 2: Formal
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getApplicationId() Obtain Superapp ID.
+ * @method void setApplicationId(string $ApplicationId) Set Superapp ID.
+ * @method integer getAppIdentityId() Obtain Product ID.
+ * @method void setAppIdentityId(integer $AppIdentityId) Set Product ID.
+ * @method string getApplicationName() Obtain Superapp name.
+ * @method void setApplicationName(string $ApplicationName) Set Superapp name.
+ * @method string getLogo() Obtain Superapp icon.
+ * @method void setLogo(string $Logo) Set Superapp icon.
+ * @method string getRemark() Obtain Remarks.
+ * @method void setRemark(string $Remark) Set Remarks.
+ * @method string getAndroidAppKey() Obtain Android superapp package name.
+ * @method void setAndroidAppKey(string $AndroidAppKey) Set Android superapp package name.
+ * @method string getIosAppKey() Obtain iOS superapp bundle ID.
+ * @method void setIosAppKey(string $IosAppKey) Set iOS superapp bundle ID.
+ * @method string getCreateUser() Obtain Creator.
+ * @method void setCreateUser(string $CreateUser) Set Creator.
+ * @method string getCreateTime() Obtain Creation time.
+ * @method void setCreateTime(string $CreateTime) Set Creation time.
+ * @method string getUpdateUser() Obtain Last modifier.
+ * @method void setUpdateUser(string $UpdateUser) Set Last modifier.
+ * @method string getUpdateTime() Obtain Last modified time.
+ * @method void setUpdateTime(string $UpdateTime) Set Last modified time.
+ * @method string getIntro() Obtain Superapp introduction.
+ * @method void setIntro(string $Intro) Set Superapp introduction.
+ * @method string getTeamId() Obtain Team ID.
+ * @method void setTeamId(string $TeamId) Set Team ID.
+ * @method string getTeamName() Obtain Team name.
+ * @method void setTeamName(string $TeamName) Set Team name.
+ * @method integer getSensitiveApiCount() Obtain Number of sensitive APIs.
+ * @method void setSensitiveApiCount(integer $SensitiveApiCount) Set Number of sensitive APIs.
+ * @method integer getApplicationType() Obtain Superapp type. Valid values: 1: Test; 2: Production.
+ * @method void setApplicationType(integer $ApplicationType) Set Superapp type. Valid values: 1: Test; 2: Production.
+ * @method string getScheme() Obtain Superapp scheme.
+ * @method void setScheme(string $Scheme) Set Superapp scheme.
  */
 class DescribeApplicationResp extends AbstractModel
 {
     /**
-     * @var string Application ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Superapp ID.
      */
     public $ApplicationId;
 
     /**
-     * @var integer Product ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Product ID.
      */
     public $AppIdentityId;
 
     /**
-     * @var string Application name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Superapp name.
      */
     public $ApplicationName;
 
     /**
-     * @var string Application icon
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Superapp icon.
      */
     public $Logo;
 
     /**
-     * @var string Remarks
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Remarks.
      */
     public $Remark;
 
     /**
-     * @var string Android package name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Android superapp package name.
      */
     public $AndroidAppKey;
 
     /**
-     * @var string iOS bundleId
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string iOS superapp bundle ID.
      */
     public $IosAppKey;
 
     /**
-     * @var string Creator
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Creator.
      */
     public $CreateUser;
 
     /**
-     * @var string Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Creation time.
      */
     public $CreateTime;
 
     /**
-     * @var string Updater
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Last modifier.
      */
     public $UpdateUser;
 
     /**
-     * @var string Update time
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Last modified time.
      */
     public $UpdateTime;
 
     /**
-     * @var string Application description
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Superapp introduction.
      */
     public $Intro;
 
     /**
-     * @var string Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Team ID.
      */
     public $TeamId;
 
     /**
-     * @var string Team name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Team name.
      */
     public $TeamName;
 
     /**
-     * @var integer Number of sensitive APIs
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Number of sensitive APIs.
      */
     public $SensitiveApiCount;
 
     /**
-     * @var integer Application type. 1: Test; 2: Formal
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Superapp type. Valid values: 1: Test; 2: Production.
      */
     public $ApplicationType;
 
     /**
-     * @param string $ApplicationId Application ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $AppIdentityId Product ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $ApplicationName Application name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $Logo Application icon
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $Remark Remarks
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $AndroidAppKey Android package name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $IosAppKey iOS bundleId
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateUser Creator
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateTime Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $UpdateUser Updater
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $UpdateTime Update time
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $Intro Application description
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $TeamId Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $TeamName Team name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $SensitiveApiCount Number of sensitive APIs
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $ApplicationType Application type. 1: Test; 2: Formal
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Superapp scheme.
+     */
+    public $Scheme;
+
+    /**
+     * @param string $ApplicationId Superapp ID.
+     * @param integer $AppIdentityId Product ID.
+     * @param string $ApplicationName Superapp name.
+     * @param string $Logo Superapp icon.
+     * @param string $Remark Remarks.
+     * @param string $AndroidAppKey Android superapp package name.
+     * @param string $IosAppKey iOS superapp bundle ID.
+     * @param string $CreateUser Creator.
+     * @param string $CreateTime Creation time.
+     * @param string $UpdateUser Last modifier.
+     * @param string $UpdateTime Last modified time.
+     * @param string $Intro Superapp introduction.
+     * @param string $TeamId Team ID.
+     * @param string $TeamName Team name.
+     * @param integer $SensitiveApiCount Number of sensitive APIs.
+     * @param integer $ApplicationType Superapp type. Valid values: 1: Test; 2: Production.
+     * @param string $Scheme Superapp scheme.
      */
     function __construct()
     {
@@ -292,6 +236,10 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("ApplicationType",$param) and $param["ApplicationType"] !== null) {
             $this->ApplicationType = $param["ApplicationType"];
+        }
+
+        if (array_key_exists("Scheme",$param) and $param["Scheme"] !== null) {
+            $this->Scheme = $param["Scheme"];
         }
     }
 }

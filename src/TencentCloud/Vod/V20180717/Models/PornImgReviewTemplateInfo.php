@@ -18,68 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Parameters for recognition of pornographic content in images
+ * Task control parameter for image recognition involving offensive content
  *
- * @method string getSwitch() Obtain Whether to enable recognition of pornographic content in images. Valid values:
-<li>ON</li>
-<li>OFF</li>
- * @method void setSwitch(string $Switch) Set Whether to enable recognition of pornographic content in images. Valid values:
-<li>ON</li>
-<li>OFF</li>
- * @method array getLabelSet() Obtain Filter labels for recognition of pornographic content in images. Results containing the specified labels are returned. If no labels are specified, all results are returned. Valid values:
-<li>porn</li>
-<li>vulgar</li>
-<li>intimacy</li>
-<li>sexy</li>
- * @method void setLabelSet(array $LabelSet) Set Filter labels for recognition of pornographic content in images. Results containing the specified labels are returned. If no labels are specified, all results are returned. Valid values:
-<li>porn</li>
-<li>vulgar</li>
-<li>intimacy</li>
-<li>sexy</li>
- * @method integer getBlockConfidence() Obtain Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. If this parameter is left empty, `90` will be used by default. Value range: 0-100
- * @method void setBlockConfidence(integer $BlockConfidence) Set Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. If this parameter is left empty, `90` will be used by default. Value range: 0-100
- * @method integer getReviewConfidence() Obtain Confidence score threshold for human review. If this threshold is reached, human review is needed. If this parameter is left empty, `0` will be used by default. Value range: 0-100
- * @method void setReviewConfidence(integer $ReviewConfidence) Set Confidence score threshold for human review. If this threshold is reached, human review is needed. If this parameter is left empty, `0` will be used by default. Value range: 0-100
+ * @method string getSwitch() Obtain <p>Task switch for image recognition involving offensive content. Available values:</p><li>ON: Turn on the task for image recognition involving offensive content;</li><li>OFF: Turn off the task for image recognition involving offensive content.</li>
+ * @method void setSwitch(string $Switch) Set <p>Task switch for image recognition involving offensive content. Available values:</p><li>ON: Turn on the task for image recognition involving offensive content;</li><li>OFF: Turn off the task for image recognition involving offensive content.</li>
+ * @method array getLabelSet() Obtain <p>Filter tags for offensive content involved in image recognition. The review results including the selected tags are returned. If the filter tag is empty, all review results will be returned. Available values are:</p><li>porn: pornography;</li><li>vulgar: vulgarity;</li><li>intimacy: intimate behavior;</li><li>sexy: sexiness.</li>
+ * @method void setLabelSet(array $LabelSet) Set <p>Filter tags for offensive content involved in image recognition. The review results including the selected tags are returned. If the filter tag is empty, all review results will be returned. Available values are:</p><li>porn: pornography;</li><li>vulgar: vulgarity;</li><li>intimacy: intimate behavior;</li><li>sexy: sexiness.</li>
+ * @method integer getBlockConfidence() Obtain <p>Threshold score for determining suspected violations. When the review score reaches or exceeds this threshold, it is considered a suspected violation. If not specified, it defaults to 90 points. Value range: 0–100.</p>
+ * @method void setBlockConfidence(integer $BlockConfidence) Set <p>Threshold score for determining suspected violations. When the review score reaches or exceeds this threshold, it is considered a suspected violation. If not specified, it defaults to 90 points. Value range: 0–100.</p>
+ * @method integer getReviewConfidence() Obtain <p>Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is considered necessary. If not specified, it defaults to 0 points. Value range: 0–100.</p>
+ * @method void setReviewConfidence(integer $ReviewConfidence) Set <p>Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is considered necessary. If not specified, it defaults to 0 points. Value range: 0–100.</p>
  */
 class PornImgReviewTemplateInfo extends AbstractModel
 {
     /**
-     * @var string Whether to enable recognition of pornographic content in images. Valid values:
-<li>ON</li>
-<li>OFF</li>
+     * @var string <p>Task switch for image recognition involving offensive content. Available values:</p><li>ON: Turn on the task for image recognition involving offensive content;</li><li>OFF: Turn off the task for image recognition involving offensive content.</li>
      */
     public $Switch;
 
     /**
-     * @var array Filter labels for recognition of pornographic content in images. Results containing the specified labels are returned. If no labels are specified, all results are returned. Valid values:
-<li>porn</li>
-<li>vulgar</li>
-<li>intimacy</li>
-<li>sexy</li>
+     * @var array <p>Filter tags for offensive content involved in image recognition. The review results including the selected tags are returned. If the filter tag is empty, all review results will be returned. Available values are:</p><li>porn: pornography;</li><li>vulgar: vulgarity;</li><li>intimacy: intimate behavior;</li><li>sexy: sexiness.</li>
      */
     public $LabelSet;
 
     /**
-     * @var integer Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. If this parameter is left empty, `90` will be used by default. Value range: 0-100
+     * @var integer <p>Threshold score for determining suspected violations. When the review score reaches or exceeds this threshold, it is considered a suspected violation. If not specified, it defaults to 90 points. Value range: 0–100.</p>
      */
     public $BlockConfidence;
 
     /**
-     * @var integer Confidence score threshold for human review. If this threshold is reached, human review is needed. If this parameter is left empty, `0` will be used by default. Value range: 0-100
+     * @var integer <p>Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is considered necessary. If not specified, it defaults to 0 points. Value range: 0–100.</p>
      */
     public $ReviewConfidence;
 
     /**
-     * @param string $Switch Whether to enable recognition of pornographic content in images. Valid values:
-<li>ON</li>
-<li>OFF</li>
-     * @param array $LabelSet Filter labels for recognition of pornographic content in images. Results containing the specified labels are returned. If no labels are specified, all results are returned. Valid values:
-<li>porn</li>
-<li>vulgar</li>
-<li>intimacy</li>
-<li>sexy</li>
-     * @param integer $BlockConfidence Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. If this parameter is left empty, `90` will be used by default. Value range: 0-100
-     * @param integer $ReviewConfidence Confidence score threshold for human review. If this threshold is reached, human review is needed. If this parameter is left empty, `0` will be used by default. Value range: 0-100
+     * @param string $Switch <p>Task switch for image recognition involving offensive content. Available values:</p><li>ON: Turn on the task for image recognition involving offensive content;</li><li>OFF: Turn off the task for image recognition involving offensive content.</li>
+     * @param array $LabelSet <p>Filter tags for offensive content involved in image recognition. The review results including the selected tags are returned. If the filter tag is empty, all review results will be returned. Available values are:</p><li>porn: pornography;</li><li>vulgar: vulgarity;</li><li>intimacy: intimate behavior;</li><li>sexy: sexiness.</li>
+     * @param integer $BlockConfidence <p>Threshold score for determining suspected violations. When the review score reaches or exceeds this threshold, it is considered a suspected violation. If not specified, it defaults to 90 points. Value range: 0–100.</p>
+     * @param integer $ReviewConfidence <p>Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is considered necessary. If not specified, it defaults to 0 points. Value range: 0–100.</p>
      */
     function __construct()
     {

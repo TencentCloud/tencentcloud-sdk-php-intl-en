@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameters for intelligent recognition of pornographic content
+ * Task input parameter type for offensive content in audio/video moderation
  *
- * @method integer getDefinition() Obtain ID of the template for recognition of pornographic content
- * @method void setDefinition(integer $Definition) Set ID of the template for recognition of pornographic content
+ * @method integer getDefinition() Obtain Template ID for authenticating content that involves offensive information.
+ * @method void setDefinition(integer $Definition) Set Template ID for authenticating content that involves offensive information.
  */
 class AiReviewPornTaskInput extends AbstractModel
 {
     /**
-     * @var integer ID of the template for recognition of pornographic content
+     * @var integer Template ID for authenticating content that involves offensive information.
      */
     public $Definition;
 
     /**
-     * @param integer $Definition ID of the template for recognition of pornographic content
+     * @param integer $Definition Template ID for authenticating content that involves offensive information.
      */
     function __construct()
     {

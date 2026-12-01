@@ -20,134 +20,115 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Task flow template details
  *
- * @method string getName() Obtain Task flow name.
- * @method void setName(string $Name) Set Task flow name.
- * @method string getType() Obtain Type of a task flow template. Valid values:
-<li>Preset: preset task flow template;</li>
-<li>Custom: custom task flow template.</li>
- * @method void setType(string $Type) Set Type of a task flow template. Valid values:
-<li>Preset: preset task flow template;</li>
-<li>Custom: custom task flow template.</li>
- * @method string getComment() Obtain Template description. Length limit: 256 characters.
- * @method void setComment(string $Comment) Set Template description. Length limit: 256 characters.
- * @method MediaProcessTaskInput getMediaProcessTask() Obtain Parameter of video processing task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setMediaProcessTask(MediaProcessTaskInput $MediaProcessTask) Set Parameter of video processing task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AiContentReviewTaskInput getAiContentReviewTask() Obtain The information of the intelligent moderation task\*.
-<font color=red>\*: This parameter is used by our old moderation templates and is not recommended. Please use `ReviewAudioVideoTask` instead.</font> 
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAiContentReviewTask(AiContentReviewTaskInput $AiContentReviewTask) Set The information of the intelligent moderation task\*.
-<font color=red>\*: This parameter is used by our old moderation templates and is not recommended. Please use `ReviewAudioVideoTask` instead.</font> 
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method AiAnalysisTaskInput getAiAnalysisTask() Obtain Parameter of AI-based content analysis task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAiAnalysisTask(AiAnalysisTaskInput $AiAnalysisTask) Set Parameter of AI-based content analysis task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AiRecognitionTaskInput getAiRecognitionTask() Obtain Type parameter of AI-based content recognition task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAiRecognitionTask(AiRecognitionTaskInput $AiRecognitionTask) Set Type parameter of AI-based content recognition task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method WechatMiniProgramPublishTaskInput getMiniProgramPublishTask() Obtain Parameter of a release on WeChat Mini Program task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setMiniProgramPublishTask(WechatMiniProgramPublishTaskInput $MiniProgramPublishTask) Set Parameter of a release on WeChat Mini Program task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method ProcedureReviewAudioVideoTaskInput getReviewAudioVideoTask() Obtain The information of the moderation task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setReviewAudioVideoTask(ProcedureReviewAudioVideoTaskInput $ReviewAudioVideoTask) Set The information of the moderation task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getCreateTime() Obtain Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setCreateTime(string $CreateTime) Set Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method string getUpdateTime() Obtain Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setUpdateTime(string $UpdateTime) Set Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getName() Obtain <p>Task flow name.</p>
+ * @method void setName(string $Name) Set <p>Task flow name.</p>
+ * @method string getType() Obtain <p>Task flow template type. Valid values:</p><li>Preset: system preset task flow template.</li><li>Custom: user-defined task flow template.</li>
+ * @method void setType(string $Type) Set <p>Task flow template type. Valid values:</p><li>Preset: system preset task flow template.</li><li>Custom: user-defined task flow template.</li>
+ * @method string getComment() Obtain <p>Transcoding template description. Length limit: 256 characters.</p>
+ * @method void setComment(string $Comment) Set <p>Transcoding template description. Length limit: 256 characters.</p>
+ * @method MediaProcessTaskInput getMediaProcessTask() Obtain <p>Video processing type task parameters.</p>
+ * @method void setMediaProcessTask(MediaProcessTaskInput $MediaProcessTask) Set <p>Video processing type task parameters.</p>
+ * @method AiContentReviewTaskInput getAiContentReviewTask() Obtain <p>AI intelligent review type task parameter *.<br><font color="red">*: This parameter is used to initiate legacy review and is not recommended. It is recommended to use the ReviewAudioVideoTask parameter to initiate review.</font></p>
+ * @method void setAiContentReviewTask(AiContentReviewTaskInput $AiContentReviewTask) Set <p>AI intelligent review type task parameter *.<br><font color="red">*: This parameter is used to initiate legacy review and is not recommended. It is recommended to use the ReviewAudioVideoTask parameter to initiate review.</font></p>
+ * @method AiAnalysisTaskInput getAiAnalysisTask() Obtain <p>Parameters for the AI intelligent content analysis task.</p>
+ * @method void setAiAnalysisTask(AiAnalysisTaskInput $AiAnalysisTask) Set <p>Parameters for the AI intelligent content analysis task.</p>
+ * @method array getAiRecognitionTaskSet() Obtain <p>Parameters for the AI content recognition task.</p>
+ * @method void setAiRecognitionTaskSet(array $AiRecognitionTaskSet) Set <p>Parameters for the AI content recognition task.</p>
+ * @method AiRecognitionTaskInput getAiRecognitionTask() Obtain <p>This parameter is not recommended. Use AiRecognitionTaskSet instead.</p>
+ * @method void setAiRecognitionTask(AiRecognitionTaskInput $AiRecognitionTask) Set <p>This parameter is not recommended. Use AiRecognitionTaskSet instead.</p>
+ * @method WechatMiniProgramPublishTaskInput getMiniProgramPublishTask() Obtain <p>WeChat Mini Program publishing task parameter.</p>
+ * @method void setMiniProgramPublishTask(WechatMiniProgramPublishTaskInput $MiniProgramPublishTask) Set <p>WeChat Mini Program publishing task parameter.</p>
+ * @method ProcedureReviewAudioVideoTaskInput getReviewAudioVideoTask() Obtain <p>Parameters for the audio and video moderation task.</p>
+ * @method void setReviewAudioVideoTask(ProcedureReviewAudioVideoTaskInput $ReviewAudioVideoTask) Set <p>Parameters for the audio and video moderation task.</p>
+ * @method array getImportMediaKnowledgeTaskSet() Obtain <p>Parameters for importing the Intelligent Media Assets knowledge base task.</p>
+ * @method void setImportMediaKnowledgeTaskSet(array $ImportMediaKnowledgeTaskSet) Set <p>Parameters for importing the Intelligent Media Assets knowledge base task.</p>
+ * @method string getCreateTime() Obtain <p>Template creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+ * @method void setCreateTime(string $CreateTime) Set <p>Template creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+ * @method string getUpdateTime() Obtain <p>Template last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+ * @method void setUpdateTime(string $UpdateTime) Set <p>Template last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
  */
 class ProcedureTemplate extends AbstractModel
 {
     /**
-     * @var string Task flow name.
+     * @var string <p>Task flow name.</p>
      */
     public $Name;
 
     /**
-     * @var string Type of a task flow template. Valid values:
-<li>Preset: preset task flow template;</li>
-<li>Custom: custom task flow template.</li>
+     * @var string <p>Task flow template type. Valid values:</p><li>Preset: system preset task flow template.</li><li>Custom: user-defined task flow template.</li>
      */
     public $Type;
 
     /**
-     * @var string Template description. Length limit: 256 characters.
+     * @var string <p>Transcoding template description. Length limit: 256 characters.</p>
      */
     public $Comment;
 
     /**
-     * @var MediaProcessTaskInput Parameter of video processing task.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var MediaProcessTaskInput <p>Video processing type task parameters.</p>
      */
     public $MediaProcessTask;
 
     /**
-     * @var AiContentReviewTaskInput The information of the intelligent moderation task\*.
-<font color=red>\*: This parameter is used by our old moderation templates and is not recommended. Please use `ReviewAudioVideoTask` instead.</font> 
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var AiContentReviewTaskInput <p>AI intelligent review type task parameter *.<br><font color="red">*: This parameter is used to initiate legacy review and is not recommended. It is recommended to use the ReviewAudioVideoTask parameter to initiate review.</font></p>
      */
     public $AiContentReviewTask;
 
     /**
-     * @var AiAnalysisTaskInput Parameter of AI-based content analysis task.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AiAnalysisTaskInput <p>Parameters for the AI intelligent content analysis task.</p>
      */
     public $AiAnalysisTask;
 
     /**
-     * @var AiRecognitionTaskInput Type parameter of AI-based content recognition task.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array <p>Parameters for the AI content recognition task.</p>
+     */
+    public $AiRecognitionTaskSet;
+
+    /**
+     * @var AiRecognitionTaskInput <p>This parameter is not recommended. Use AiRecognitionTaskSet instead.</p>
+     * @deprecated
      */
     public $AiRecognitionTask;
 
     /**
-     * @var WechatMiniProgramPublishTaskInput Parameter of a release on WeChat Mini Program task.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var WechatMiniProgramPublishTaskInput <p>WeChat Mini Program publishing task parameter.</p>
      */
     public $MiniProgramPublishTask;
 
     /**
-     * @var ProcedureReviewAudioVideoTaskInput The information of the moderation task.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var ProcedureReviewAudioVideoTaskInput <p>Parameters for the audio and video moderation task.</p>
      */
     public $ReviewAudioVideoTask;
 
     /**
-     * @var string Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var array <p>Parameters for importing the Intelligent Media Assets knowledge base task.</p>
+     */
+    public $ImportMediaKnowledgeTaskSet;
+
+    /**
+     * @var string <p>Template creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     public $CreateTime;
 
     /**
-     * @var string Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string <p>Template last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     public $UpdateTime;
 
     /**
-     * @param string $Name Task flow name.
-     * @param string $Type Type of a task flow template. Valid values:
-<li>Preset: preset task flow template;</li>
-<li>Custom: custom task flow template.</li>
-     * @param string $Comment Template description. Length limit: 256 characters.
-     * @param MediaProcessTaskInput $MediaProcessTask Parameter of video processing task.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AiContentReviewTaskInput $AiContentReviewTask The information of the intelligent moderation task\*.
-<font color=red>\*: This parameter is used by our old moderation templates and is not recommended. Please use `ReviewAudioVideoTask` instead.</font> 
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param AiAnalysisTaskInput $AiAnalysisTask Parameter of AI-based content analysis task.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AiRecognitionTaskInput $AiRecognitionTask Type parameter of AI-based content recognition task.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param WechatMiniProgramPublishTaskInput $MiniProgramPublishTask Parameter of a release on WeChat Mini Program task.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param ProcedureReviewAudioVideoTaskInput $ReviewAudioVideoTask The information of the moderation task.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateTime Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param string $UpdateTime Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $Name <p>Task flow name.</p>
+     * @param string $Type <p>Task flow template type. Valid values:</p><li>Preset: system preset task flow template.</li><li>Custom: user-defined task flow template.</li>
+     * @param string $Comment <p>Transcoding template description. Length limit: 256 characters.</p>
+     * @param MediaProcessTaskInput $MediaProcessTask <p>Video processing type task parameters.</p>
+     * @param AiContentReviewTaskInput $AiContentReviewTask <p>AI intelligent review type task parameter *.<br><font color="red">*: This parameter is used to initiate legacy review and is not recommended. It is recommended to use the ReviewAudioVideoTask parameter to initiate review.</font></p>
+     * @param AiAnalysisTaskInput $AiAnalysisTask <p>Parameters for the AI intelligent content analysis task.</p>
+     * @param array $AiRecognitionTaskSet <p>Parameters for the AI content recognition task.</p>
+     * @param AiRecognitionTaskInput $AiRecognitionTask <p>This parameter is not recommended. Use AiRecognitionTaskSet instead.</p>
+     * @param WechatMiniProgramPublishTaskInput $MiniProgramPublishTask <p>WeChat Mini Program publishing task parameter.</p>
+     * @param ProcedureReviewAudioVideoTaskInput $ReviewAudioVideoTask <p>Parameters for the audio and video moderation task.</p>
+     * @param array $ImportMediaKnowledgeTaskSet <p>Parameters for importing the Intelligent Media Assets knowledge base task.</p>
+     * @param string $CreateTime <p>Template creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+     * @param string $UpdateTime <p>Template last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     function __construct()
     {
@@ -189,6 +170,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
             $this->AiAnalysisTask->deserialize($param["AiAnalysisTask"]);
         }
 
+        if (array_key_exists("AiRecognitionTaskSet",$param) and $param["AiRecognitionTaskSet"] !== null) {
+            $this->AiRecognitionTaskSet = [];
+            foreach ($param["AiRecognitionTaskSet"] as $key => $value){
+                $obj = new AiRecognitionTaskInput();
+                $obj->deserialize($value);
+                array_push($this->AiRecognitionTaskSet, $obj);
+            }
+        }
+
         if (array_key_exists("AiRecognitionTask",$param) and $param["AiRecognitionTask"] !== null) {
             $this->AiRecognitionTask = new AiRecognitionTaskInput();
             $this->AiRecognitionTask->deserialize($param["AiRecognitionTask"]);
@@ -202,6 +192,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
         if (array_key_exists("ReviewAudioVideoTask",$param) and $param["ReviewAudioVideoTask"] !== null) {
             $this->ReviewAudioVideoTask = new ProcedureReviewAudioVideoTaskInput();
             $this->ReviewAudioVideoTask->deserialize($param["ReviewAudioVideoTask"]);
+        }
+
+        if (array_key_exists("ImportMediaKnowledgeTaskSet",$param) and $param["ImportMediaKnowledgeTaskSet"] !== null) {
+            $this->ImportMediaKnowledgeTaskSet = [];
+            foreach ($param["ImportMediaKnowledgeTaskSet"] as $key => $value){
+                $obj = new ImportMediaKnowledgeTaskInput();
+                $obj->deserialize($value);
+                array_push($this->ImportMediaKnowledgeTaskSet, $obj);
+            }
         }
 
         if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {

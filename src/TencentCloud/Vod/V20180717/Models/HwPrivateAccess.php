@@ -18,44 +18,52 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Access authentication for Huawei Cloud OBS origin
+ * Huawei Cloud object storage origin-pull authentication
  *
- * @method string getSwitch() Obtain Huawei Cloud Object Storage back-to-origin authentication configuration switch, the value is: <li>on: on; </li> <li>off: off. </li>
- * @method void setSwitch(string $Switch) Set Huawei Cloud Object Storage back-to-origin authentication configuration switch, the value is: <li>on: on; </li> <li>off: off. </li>
- * @method string getAccessKey() Obtain Access ID
- * @method void setAccessKey(string $AccessKey) Set Access ID
- * @method string getSecretKey() Obtain Key
- * @method void setSecretKey(string $SecretKey) Set Key
- * @method string getBucket() Obtain BucketName
- * @method void setBucket(string $Bucket) Set BucketName
+ * @method string getSwitch() Obtain Huawei Cloud object storage origin-pull authentication configuration switch. Valid values:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+ * @method void setSwitch(string $Switch) Set Huawei Cloud object storage origin-pull authentication configuration switch. Valid values:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+ * @method string getAccessKey() Obtain Access ID.
+ * @method void setAccessKey(string $AccessKey) Set Access ID.
+ * @method string getSecretKey() Obtain Key.
+ * @method void setSecretKey(string $SecretKey) Set Key.
+ * @method string getBucket() Obtain Bucket Name.
+ * @method void setBucket(string $Bucket) Set Bucket Name.
  */
 class HwPrivateAccess extends AbstractModel
 {
     /**
-     * @var string Huawei Cloud Object Storage back-to-origin authentication configuration switch, the value is: <li>on: on; </li> <li>off: off. </li>
+     * @var string Huawei Cloud object storage origin-pull authentication configuration switch. Valid values:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
      */
     public $Switch;
 
     /**
-     * @var string Access ID
+     * @var string Access ID.
      */
     public $AccessKey;
 
     /**
-     * @var string Key
+     * @var string Key.
      */
     public $SecretKey;
 
     /**
-     * @var string BucketName
+     * @var string Bucket Name.
      */
     public $Bucket;
 
     /**
-     * @param string $Switch Huawei Cloud Object Storage back-to-origin authentication configuration switch, the value is: <li>on: on; </li> <li>off: off. </li>
-     * @param string $AccessKey Access ID
-     * @param string $SecretKey Key
-     * @param string $Bucket BucketName
+     * @param string $Switch Huawei Cloud object storage origin-pull authentication configuration switch. Valid values:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+     * @param string $AccessKey Access ID.
+     * @param string $SecretKey Key.
+     * @param string $Bucket Bucket Name.
      */
     function __construct()
     {

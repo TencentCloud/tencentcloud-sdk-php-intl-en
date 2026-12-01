@@ -18,44 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Low-light enhancement configuration.
+ * Low-light enhancement control
  *
- * @method string getSwitch() Obtain Whether to enable low-light enhancement. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
- * @method void setSwitch(string $Switch) Set Whether to enable low-light enhancement. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
- * @method string getType() Obtain The low-light enhancement type. This parameter is valid only if `Switch` is `ON`.
-<li>`normal`</li>
-Default value: `normal`.
- * @method void setType(string $Type) Set The low-light enhancement type. This parameter is valid only if `Switch` is `ON`.
-<li>`normal`</li>
-Default value: `normal`.
+ * @method string getSwitch() Obtain Low-light enhancement control switch. Available values:
+<li>ON: turn on low-light enhancement;</li>
+<li>OFF: low-light enhancement disabled.</li>
+ * @method void setSwitch(string $Switch) Set Low-light enhancement control switch. Available values:
+<li>ON: turn on low-light enhancement;</li>
+<li>OFF: low-light enhancement disabled.</li>
+ * @method string getType() Obtain Low-light enhancement type. It is valid only when the low-light enhancement control switch is ON. Available values:
+<li>normal: Normal low-light enhancement;</li>
+Default value: normal.
+ * @method void setType(string $Type) Set Low-light enhancement type. It is valid only when the low-light enhancement control switch is ON. Available values:
+<li>normal: Normal low-light enhancement;</li>
+Default value: normal.
  */
 class LowLightEnhanceInfo extends AbstractModel
 {
     /**
-     * @var string Whether to enable low-light enhancement. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
+     * @var string Low-light enhancement control switch. Available values:
+<li>ON: turn on low-light enhancement;</li>
+<li>OFF: low-light enhancement disabled.</li>
      */
     public $Switch;
 
     /**
-     * @var string The low-light enhancement type. This parameter is valid only if `Switch` is `ON`.
-<li>`normal`</li>
-Default value: `normal`.
+     * @var string Low-light enhancement type. It is valid only when the low-light enhancement control switch is ON. Available values:
+<li>normal: Normal low-light enhancement;</li>
+Default value: normal.
      */
     public $Type;
 
     /**
-     * @param string $Switch Whether to enable low-light enhancement. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
-     * @param string $Type The low-light enhancement type. This parameter is valid only if `Switch` is `ON`.
-<li>`normal`</li>
-Default value: `normal`.
+     * @param string $Switch Low-light enhancement control switch. Available values:
+<li>ON: turn on low-light enhancement;</li>
+<li>OFF: low-light enhancement disabled.</li>
+     * @param string $Type Low-light enhancement type. It is valid only when the low-light enhancement control switch is ON. Available values:
+<li>normal: Normal low-light enhancement;</li>
+Default value: normal.
      */
     function __construct()
     {

@@ -20,34 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ParseStreamingManifest request structure.
  *
- * @method string getMediaManifestContent() Obtain Index file content to be parsed.
- * @method void setMediaManifestContent(string $MediaManifestContent) Set Index file content to be parsed.
- * @method string getManifestType() Obtain Video index file format, which is `m3u8` by default.
-<li>m3u8</li>
-<li>mpd</li>
- * @method void setManifestType(string $ManifestType) Set Video index file format, which is `m3u8` by default.
-<li>m3u8</li>
-<li>mpd</li>
+ * @method string getMediaManifestContent() Obtain <p>Index file content to be parsed.</p>
+ * @method void setMediaManifestContent(string $MediaManifestContent) Set <p>Index file content to be parsed.</p>
+ * @method string getManifestType() Obtain <p>Video index file format. Default format: m3u8.</p><li>m3u8</li><li>mpd</li>
+ * @method void setManifestType(string $ManifestType) Set <p>Video index file format. Default format: m3u8.</p><li>m3u8</li><li>mpd</li>
  */
 class ParseStreamingManifestRequest extends AbstractModel
 {
     /**
-     * @var string Index file content to be parsed.
+     * @var string <p>Index file content to be parsed.</p>
      */
     public $MediaManifestContent;
 
     /**
-     * @var string Video index file format, which is `m3u8` by default.
-<li>m3u8</li>
-<li>mpd</li>
+     * @var string <p>Video index file format. Default format: m3u8.</p><li>m3u8</li><li>mpd</li>
      */
     public $ManifestType;
 
     /**
-     * @param string $MediaManifestContent Index file content to be parsed.
-     * @param string $ManifestType Video index file format, which is `m3u8` by default.
-<li>m3u8</li>
-<li>mpd</li>
+     * @param string $MediaManifestContent <p>Index file content to be parsed.</p>
+     * @param string $ManifestType <p>Video index file format. Default format: m3u8.</p><li>m3u8</li><li>mpd</li>
      */
     function __construct()
     {

@@ -20,106 +20,106 @@ use TencentCloud\Common\AbstractModel;
 /**
  * EditMedia request structure.
  *
- * @method string getInputType() Obtain Input the type of video. The possible values u200bu200bare File and Stream.
- * @method void setInputType(string $InputType) Set Input the type of video. The possible values u200bu200bare File and Stream.
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method array getFileInfos() Obtain Input video file information, required when InputType is File.
- * @method void setFileInfos(array $FileInfos) Set Input video file information, required when InputType is File.
- * @method array getStreamInfos() Obtain nput stream information, required when InputType is Stream.
- * @method void setStreamInfos(array $StreamInfos) Set nput stream information, required when InputType is Stream.
- * @method integer getDefinition() Obtain EditMedia template ID. The values u200bu200bare 10 and 20. If left blank, the 10 template is used. 
-<li>10: When splicing, the input with the highest resolution is used as the benchmark;</li>
-<li>20: When splicing, the input with the highest code rate is used as the benchmark. </li>
- * @method void setDefinition(integer $Definition) Set EditMedia template ID. The values u200bu200bare 10 and 20. If left blank, the 10 template is used. 
-<li>10: When splicing, the input with the highest resolution is used as the benchmark;</li>
-<li>20: When splicing, the input with the highest code rate is used as the benchmark. </li>
- * @method string getProcedureName() Obtain Task flow template name, if you want Fill in when executing the task flow on the generated new video.
- * @method void setProcedureName(string $ProcedureName) Set Task flow template name, if you want Fill in when executing the task flow on the generated new video.
- * @method EditMediaOutputConfig getOutputConfig() Obtain The file configuration generated after editing.
- * @method void setOutputConfig(EditMediaOutputConfig $OutputConfig) Set The file configuration generated after editing.
- * @method string getSessionContext() Obtain Identifies the source context, which is used to transparently transmit user request information. This field value will be returned in the EditMediaComplete callback and task flow status change callback, with a maximum length of 1000 characters.
- * @method void setSessionContext(string $SessionContext) Set Identifies the source context, which is used to transparently transmit user request information. This field value will be returned in the EditMediaComplete callback and task flow status change callback, with a maximum length of 1000 characters.
- * @method integer getTasksPriority() Obtain The priority of the task. The larger the value, the higher the priority. The value range is -10 to 10. If left blank, it means 0.
- * @method void setTasksPriority(integer $TasksPriority) Set The priority of the task. The larger the value, the higher the priority. The value range is -10 to 10. If left blank, it means 0.
- * @method string getSessionId() Obtain The identification code used for task deduplication. If there is a request with the same identification code within three days, this request will return an error. The maximum length is 50 characters, without or with an empty string to indicate no deduplication.
- * @method void setSessionId(string $SessionId) Set The identification code used for task deduplication. If there is a request with the same identification code within three days, this request will return an error. The maximum length is 50 characters, without or with an empty string to indicate no deduplication.
- * @method string getExtInfo() Obtain Reserved fields, used for special purposes.
- * @method void setExtInfo(string $ExtInfo) Set Reserved fields, used for special purposes.
+ * @method string getInputType() Obtain Type of input video. Valid values: `File` and `Stream`.
+ * @method void setInputType(string $InputType) Set Type of input video. Valid values: `File` and `Stream`.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method array getFileInfos() Obtain Input video file information. Required when InputType is File.
+ * @method void setFileInfos(array $FileInfos) Set Input video file information. Required when InputType is File.
+ * @method array getStreamInfos() Obtain Input stream information. Required when `InputType` is `Stream`.
+ * @method void setStreamInfos(array $StreamInfos) Set Input stream information. Required when `InputType` is `Stream`.
+ * @method integer getDefinition() Obtain Edit template ID. Valid values: 10 and 20. Default value: 10.
+<li>10: During splicing, use the input with the highest resolution as the base;</li>
+<li>20: During splicing, use the input with the highest bitrate as the base.</li>
+ * @method void setDefinition(integer $Definition) Set Edit template ID. Valid values: 10 and 20. Default value: 10.
+<li>10: During splicing, use the input with the highest resolution as the base;</li>
+<li>20: During splicing, use the input with the highest bitrate as the base.</li>
+ * @method string getProcedureName() Obtain [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
+ * @method void setProcedureName(string $ProcedureName) Set [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
+ * @method EditMediaOutputConfig getOutputConfig() Obtain File configuration generated after editing.
+ * @method void setOutputConfig(EditMediaOutputConfig $OutputConfig) Set File configuration generated after editing.
+ * @method string getSessionContext() Obtain Identify source context, used to pass through user request information. This field value will be returned in the EditMediaComplete callback and task flow status change callback. Maximum length: 1000 characters.
+ * @method void setSessionContext(string $SessionContext) Set Identify source context, used to pass through user request information. This field value will be returned in the EditMediaComplete callback and task flow status change callback. Maximum length: 1000 characters.
+ * @method integer getTasksPriority() Obtain Task Priority. The higher the value, the higher the priority. The value range is from -10 to 10. If left blank, the default value is 0.
+ * @method void setTasksPriority(integer $TasksPriority) Set Task Priority. The higher the value, the higher the priority. The value range is from -10 to 10. If left blank, the default value is 0.
+ * @method string getSessionId() Obtain Identification Code for Task Deduplication. If there has been a request with the same identification code within the past 3 days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using an empty string indicates no deduplication.
+ * @method void setSessionId(string $SessionId) Set Identification Code for Task Deduplication. If there has been a request with the same identification code within the past 3 days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using an empty string indicates no deduplication.
+ * @method string getExtInfo() Obtain Reserved field, used for special purposes.
+ * @method void setExtInfo(string $ExtInfo) Set Reserved field, used for special purposes.
  */
 class EditMediaRequest extends AbstractModel
 {
     /**
-     * @var string Input the type of video. The possible values u200bu200bare File and Stream.
+     * @var string Type of input video. Valid values: `File` and `Stream`.
      */
     public $InputType;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
      */
     public $SubAppId;
 
     /**
-     * @var array Input video file information, required when InputType is File.
+     * @var array Input video file information. Required when InputType is File.
      */
     public $FileInfos;
 
     /**
-     * @var array nput stream information, required when InputType is Stream.
+     * @var array Input stream information. Required when `InputType` is `Stream`.
      */
     public $StreamInfos;
 
     /**
-     * @var integer EditMedia template ID. The values u200bu200bare 10 and 20. If left blank, the 10 template is used. 
-<li>10: When splicing, the input with the highest resolution is used as the benchmark;</li>
-<li>20: When splicing, the input with the highest code rate is used as the benchmark. </li>
+     * @var integer Edit template ID. Valid values: 10 and 20. Default value: 10.
+<li>10: During splicing, use the input with the highest resolution as the base;</li>
+<li>20: During splicing, use the input with the highest bitrate as the base.</li>
      */
     public $Definition;
 
     /**
-     * @var string Task flow template name, if you want Fill in when executing the task flow on the generated new video.
+     * @var string [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
      */
     public $ProcedureName;
 
     /**
-     * @var EditMediaOutputConfig The file configuration generated after editing.
+     * @var EditMediaOutputConfig File configuration generated after editing.
      */
     public $OutputConfig;
 
     /**
-     * @var string Identifies the source context, which is used to transparently transmit user request information. This field value will be returned in the EditMediaComplete callback and task flow status change callback, with a maximum length of 1000 characters.
+     * @var string Identify source context, used to pass through user request information. This field value will be returned in the EditMediaComplete callback and task flow status change callback. Maximum length: 1000 characters.
      */
     public $SessionContext;
 
     /**
-     * @var integer The priority of the task. The larger the value, the higher the priority. The value range is -10 to 10. If left blank, it means 0.
+     * @var integer Task Priority. The higher the value, the higher the priority. The value range is from -10 to 10. If left blank, the default value is 0.
      */
     public $TasksPriority;
 
     /**
-     * @var string The identification code used for task deduplication. If there is a request with the same identification code within three days, this request will return an error. The maximum length is 50 characters, without or with an empty string to indicate no deduplication.
+     * @var string Identification Code for Task Deduplication. If there has been a request with the same identification code within the past 3 days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using an empty string indicates no deduplication.
      */
     public $SessionId;
 
     /**
-     * @var string Reserved fields, used for special purposes.
+     * @var string Reserved field, used for special purposes.
      */
     public $ExtInfo;
 
     /**
-     * @param string $InputType Input the type of video. The possible values u200bu200bare File and Stream.
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param array $FileInfos Input video file information, required when InputType is File.
-     * @param array $StreamInfos nput stream information, required when InputType is Stream.
-     * @param integer $Definition EditMedia template ID. The values u200bu200bare 10 and 20. If left blank, the 10 template is used. 
-<li>10: When splicing, the input with the highest resolution is used as the benchmark;</li>
-<li>20: When splicing, the input with the highest code rate is used as the benchmark. </li>
-     * @param string $ProcedureName Task flow template name, if you want Fill in when executing the task flow on the generated new video.
-     * @param EditMediaOutputConfig $OutputConfig The file configuration generated after editing.
-     * @param string $SessionContext Identifies the source context, which is used to transparently transmit user request information. This field value will be returned in the EditMediaComplete callback and task flow status change callback, with a maximum length of 1000 characters.
-     * @param integer $TasksPriority The priority of the task. The larger the value, the higher the priority. The value range is -10 to 10. If left blank, it means 0.
-     * @param string $SessionId The identification code used for task deduplication. If there is a request with the same identification code within three days, this request will return an error. The maximum length is 50 characters, without or with an empty string to indicate no deduplication.
-     * @param string $ExtInfo Reserved fields, used for special purposes.
+     * @param string $InputType Type of input video. Valid values: `File` and `Stream`.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+     * @param array $FileInfos Input video file information. Required when InputType is File.
+     * @param array $StreamInfos Input stream information. Required when `InputType` is `Stream`.
+     * @param integer $Definition Edit template ID. Valid values: 10 and 20. Default value: 10.
+<li>10: During splicing, use the input with the highest resolution as the base;</li>
+<li>20: During splicing, use the input with the highest bitrate as the base.</li>
+     * @param string $ProcedureName [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
+     * @param EditMediaOutputConfig $OutputConfig File configuration generated after editing.
+     * @param string $SessionContext Identify source context, used to pass through user request information. This field value will be returned in the EditMediaComplete callback and task flow status change callback. Maximum length: 1000 characters.
+     * @param integer $TasksPriority Task Priority. The higher the value, the higher the priority. The value range is from -10 to 10. If left blank, the default value is 0.
+     * @param string $SessionId Identification Code for Task Deduplication. If there has been a request with the same identification code within the past 3 days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using an empty string indicates no deduplication.
+     * @param string $ExtInfo Reserved field, used for special purposes.
      */
     function __construct()
     {

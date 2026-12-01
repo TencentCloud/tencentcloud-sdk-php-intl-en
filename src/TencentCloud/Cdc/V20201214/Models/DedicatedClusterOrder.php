@@ -102,21 +102,25 @@ class DedicatedClusterOrder extends AbstractModel
 
     /**
      * @var string CDC type id (moved to the next level, obsolete and will be deleted later)
+     * @deprecated
      */
     public $DedicatedClusterTypeId;
 
     /**
      * @var array List of supported storage types (moved to the next level, obsolete and will be deleted later)
+     * @deprecated
      */
     public $SupportedStorageType;
 
     /**
      * @var array Supported uplink switch transmission rate (GiB) (moved to the next level, obsolete and will be deleted later)
+     * @deprecated
      */
     public $SupportedUplinkSpeed;
 
     /**
      * @var array List of supported instance families (moved to the next level, obsolete and will be deleted later)
+     * @deprecated
      */
     public $SupportedInstanceFamily;
 

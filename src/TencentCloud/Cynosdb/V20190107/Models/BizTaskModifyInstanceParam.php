@@ -18,28 +18,28 @@ namespace TencentCloud\Cynosdb\V20190107\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Parameter modification task details of an instance
  *
- * @method string getInstanceId() Obtain 
- * @method void setInstanceId(string $InstanceId) Set 
- * @method array getModifyInstanceParamList() Obtain Details of instance parameter modification task.
- * @method void setModifyInstanceParamList(array $ModifyInstanceParamList) Set Details of instance parameter modification task.
+ * @method string getInstanceId() Obtain Instance ID.
+ * @method void setInstanceId(string $InstanceId) Set Instance ID.
+ * @method array getModifyInstanceParamList() Obtain Instance parameter modification task details
+ * @method void setModifyInstanceParamList(array $ModifyInstanceParamList) Set Instance parameter modification task details
  */
 class BizTaskModifyInstanceParam extends AbstractModel
 {
     /**
-     * @var string 
+     * @var string Instance ID.
      */
     public $InstanceId;
 
     /**
-     * @var array Details of instance parameter modification task.
+     * @var array Instance parameter modification task details
      */
     public $ModifyInstanceParamList;
 
     /**
-     * @param string $InstanceId 
-     * @param array $ModifyInstanceParamList Details of instance parameter modification task.
+     * @param string $InstanceId Instance ID.
+     * @param array $ModifyInstanceParamList Instance parameter modification task details
      */
     function __construct()
     {

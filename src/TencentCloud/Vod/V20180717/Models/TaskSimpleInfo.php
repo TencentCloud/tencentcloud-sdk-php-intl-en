@@ -18,48 +18,52 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Task overview information
+ * Task summary information.
  *
  * @method string getTaskId() Obtain Task ID.
  * @method void setTaskId(string $TaskId) Set Task ID.
- * @method string getStatus() Obtain Task status. Valid values: `WAITING` (waiting), `PROCESSING` (processing), `FINISH` (completed)
- * @method void setStatus(string $Status) Set Task status. Valid values: `WAITING` (waiting), `PROCESSING` (processing), `FINISH` (completed)
- * @method string getFileId() Obtain Video ID
- * @method void setFileId(string $FileId) Set Video ID
- * @method string getTaskType() Obtain The task type. Valid values:
-<li>`Procedure`: Video processing</li>
-<li>`EditMedia`: Video editing</li>
-<li>`ReduceMediaBitrate`: Bitrate reduction</li>
-<li>`WechatDistribute`: Publishing to Weixin</li>
-<li> `ReviewAudioVideo`: Moderation</li>
-Task types for v2017:
-<li>`Transcode`: Transcoding</li>
-<li>`SnapshotByTimeOffset`: Screencapturing</li>
-<li>`Concat`: Video splicing</li>
-<li>`Clip`: Video clipping</li>
-<li>`ImageSprites`: Image sprite generating</li>
- * @method void setTaskType(string $TaskType) Set The task type. Valid values:
-<li>`Procedure`: Video processing</li>
-<li>`EditMedia`: Video editing</li>
-<li>`ReduceMediaBitrate`: Bitrate reduction</li>
-<li>`WechatDistribute`: Publishing to Weixin</li>
-<li> `ReviewAudioVideo`: Moderation</li>
-Task types for v2017:
-<li>`Transcode`: Transcoding</li>
-<li>`SnapshotByTimeOffset`: Screencapturing</li>
-<li>`Concat`: Video splicing</li>
-<li>`Clip`: Video clipping</li>
-<li>`ImageSprites`: Image sprite generating</li>
- * @method string getCreateTime() Obtain Creation time of task in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setCreateTime(string $CreateTime) Set Creation time of task in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method string getBeginProcessTime() Obtain Start time of task execution in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). If the task has not been started yet, this field will be empty.
- * @method void setBeginProcessTime(string $BeginProcessTime) Set Start time of task execution in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). If the task has not been started yet, this field will be empty.
- * @method string getFinishTime() Obtain End time of task in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). If the task has not been completed yet, this field will be empty.
- * @method void setFinishTime(string $FinishTime) Set End time of task in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). If the task has not been completed yet, this field will be empty.
- * @method string getSessionId() Obtain ID used for deduplication if there was a request with the same ID in the last seven days.
- * @method void setSessionId(string $SessionId) Set ID used for deduplication if there was a request with the same ID in the last seven days.
- * @method string getSessionContext() Obtain Source context, which is used to pass through the user request information.
- * @method void setSessionContext(string $SessionContext) Set Source context, which is used to pass through the user request information.
+ * @method string getStatus() Obtain Task status. Valid values: WAITING (Waiting), PROCESSING (Processing), FINISH (Completed), ABORTED (Terminated).
+ * @method void setStatus(string $Status) Set Task status. Valid values: WAITING (Waiting), PROCESSING (Processing), FINISH (Completed), ABORTED (Terminated).
+ * @method string getFileId() Obtain Video ID.
+ * @method void setFileId(string $FileId) Set Video ID.
+ * @method string getTaskType() Obtain Task type. Value:
+<li>Procedure: video processing task;</li>
+<li>EditMedia: video editing task;</li>
+<li>ReduceMediaBitrate: bitrate reduction task;</li>
+<li>WechatDistribute: publishing on WeChat task;</li>
+<li>ReviewAudioVideo: audio/video moderation task;</li>
+<li>MPSWorkflowTask: MPS video processing task.</li>
+Task types compatible with the 2017 version:
+<li>Transcode: video transcoding task;</li>
+<li>SnapshotByTimeOffset: video screencapturing task;</li>
+<li>Concat: video splicing job;</li>
+<li>Clip: video clipping task;</li>
+<li>ImageSprites: capture CSS sprites task.</li>
+
+ * @method void setTaskType(string $TaskType) Set Task type. Value:
+<li>Procedure: video processing task;</li>
+<li>EditMedia: video editing task;</li>
+<li>ReduceMediaBitrate: bitrate reduction task;</li>
+<li>WechatDistribute: publishing on WeChat task;</li>
+<li>ReviewAudioVideo: audio/video moderation task;</li>
+<li>MPSWorkflowTask: MPS video processing task.</li>
+Task types compatible with the 2017 version:
+<li>Transcode: video transcoding task;</li>
+<li>SnapshotByTimeOffset: video screencapturing task;</li>
+<li>Concat: video splicing job;</li>
+<li>Clip: video clipping task;</li>
+<li>ImageSprites: capture CSS sprites task.</li>
+
+ * @method string getCreateTime() Obtain Task creation time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setCreateTime(string $CreateTime) Set Task creation time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getBeginProcessTime() Obtain Task execution start time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). If the task has not started, this field is empty.
+ * @method void setBeginProcessTime(string $BeginProcessTime) Set Task execution start time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). If the task has not started, this field is empty.
+ * @method string getFinishTime() Obtain Task end time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). If the task is not completed yet, this field is empty.
+ * @method void setFinishTime(string $FinishTime) Set Task end time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). If the task is not completed yet, this field is empty.
+ * @method string getSessionId() Obtain Identification code for deduplication, if there has been a request with the same identifier within the past seven days.
+ * @method void setSessionId(string $SessionId) Set Identification code for deduplication, if there has been a request with the same identifier within the past seven days.
+ * @method string getSessionContext() Obtain Source context, used to pass through user request information.
+ * @method void setSessionContext(string $SessionContext) Set Source context, used to pass through user request information.
  */
 class TaskSimpleInfo extends AbstractModel
 {
@@ -69,77 +73,81 @@ class TaskSimpleInfo extends AbstractModel
     public $TaskId;
 
     /**
-     * @var string Task status. Valid values: `WAITING` (waiting), `PROCESSING` (processing), `FINISH` (completed)
+     * @var string Task status. Valid values: WAITING (Waiting), PROCESSING (Processing), FINISH (Completed), ABORTED (Terminated).
      */
     public $Status;
 
     /**
-     * @var string Video ID
+     * @var string Video ID.
      */
     public $FileId;
 
     /**
-     * @var string The task type. Valid values:
-<li>`Procedure`: Video processing</li>
-<li>`EditMedia`: Video editing</li>
-<li>`ReduceMediaBitrate`: Bitrate reduction</li>
-<li>`WechatDistribute`: Publishing to Weixin</li>
-<li> `ReviewAudioVideo`: Moderation</li>
-Task types for v2017:
-<li>`Transcode`: Transcoding</li>
-<li>`SnapshotByTimeOffset`: Screencapturing</li>
-<li>`Concat`: Video splicing</li>
-<li>`Clip`: Video clipping</li>
-<li>`ImageSprites`: Image sprite generating</li>
+     * @var string Task type. Value:
+<li>Procedure: video processing task;</li>
+<li>EditMedia: video editing task;</li>
+<li>ReduceMediaBitrate: bitrate reduction task;</li>
+<li>WechatDistribute: publishing on WeChat task;</li>
+<li>ReviewAudioVideo: audio/video moderation task;</li>
+<li>MPSWorkflowTask: MPS video processing task.</li>
+Task types compatible with the 2017 version:
+<li>Transcode: video transcoding task;</li>
+<li>SnapshotByTimeOffset: video screencapturing task;</li>
+<li>Concat: video splicing job;</li>
+<li>Clip: video clipping task;</li>
+<li>ImageSprites: capture CSS sprites task.</li>
+
      */
     public $TaskType;
 
     /**
-     * @var string Creation time of task in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Task creation time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $CreateTime;
 
     /**
-     * @var string Start time of task execution in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). If the task has not been started yet, this field will be empty.
+     * @var string Task execution start time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). If the task has not started, this field is empty.
      */
     public $BeginProcessTime;
 
     /**
-     * @var string End time of task in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). If the task has not been completed yet, this field will be empty.
+     * @var string Task end time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). If the task is not completed yet, this field is empty.
      */
     public $FinishTime;
 
     /**
-     * @var string ID used for deduplication if there was a request with the same ID in the last seven days.
+     * @var string Identification code for deduplication, if there has been a request with the same identifier within the past seven days.
      */
     public $SessionId;
 
     /**
-     * @var string Source context, which is used to pass through the user request information.
+     * @var string Source context, used to pass through user request information.
      */
     public $SessionContext;
 
     /**
      * @param string $TaskId Task ID.
-     * @param string $Status Task status. Valid values: `WAITING` (waiting), `PROCESSING` (processing), `FINISH` (completed)
-     * @param string $FileId Video ID
-     * @param string $TaskType The task type. Valid values:
-<li>`Procedure`: Video processing</li>
-<li>`EditMedia`: Video editing</li>
-<li>`ReduceMediaBitrate`: Bitrate reduction</li>
-<li>`WechatDistribute`: Publishing to Weixin</li>
-<li> `ReviewAudioVideo`: Moderation</li>
-Task types for v2017:
-<li>`Transcode`: Transcoding</li>
-<li>`SnapshotByTimeOffset`: Screencapturing</li>
-<li>`Concat`: Video splicing</li>
-<li>`Clip`: Video clipping</li>
-<li>`ImageSprites`: Image sprite generating</li>
-     * @param string $CreateTime Creation time of task in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param string $BeginProcessTime Start time of task execution in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). If the task has not been started yet, this field will be empty.
-     * @param string $FinishTime End time of task in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). If the task has not been completed yet, this field will be empty.
-     * @param string $SessionId ID used for deduplication if there was a request with the same ID in the last seven days.
-     * @param string $SessionContext Source context, which is used to pass through the user request information.
+     * @param string $Status Task status. Valid values: WAITING (Waiting), PROCESSING (Processing), FINISH (Completed), ABORTED (Terminated).
+     * @param string $FileId Video ID.
+     * @param string $TaskType Task type. Value:
+<li>Procedure: video processing task;</li>
+<li>EditMedia: video editing task;</li>
+<li>ReduceMediaBitrate: bitrate reduction task;</li>
+<li>WechatDistribute: publishing on WeChat task;</li>
+<li>ReviewAudioVideo: audio/video moderation task;</li>
+<li>MPSWorkflowTask: MPS video processing task.</li>
+Task types compatible with the 2017 version:
+<li>Transcode: video transcoding task;</li>
+<li>SnapshotByTimeOffset: video screencapturing task;</li>
+<li>Concat: video splicing job;</li>
+<li>Clip: video clipping task;</li>
+<li>ImageSprites: capture CSS sprites task.</li>
+
+     * @param string $CreateTime Task creation time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $BeginProcessTime Task execution start time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). If the task has not started, this field is empty.
+     * @param string $FinishTime Task end time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). If the task is not completed yet, this field is empty.
+     * @param string $SessionId Identification code for deduplication, if there has been a request with the same identifier within the past seven days.
+     * @param string $SessionContext Source context, used to pass through user request information.
      */
     function __construct()
     {

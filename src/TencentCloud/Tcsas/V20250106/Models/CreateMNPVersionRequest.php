@@ -20,50 +20,90 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateMNPVersion request structure.
  *
- * @method string getMNPId() Obtain Mini program ID
- * @method void setMNPId(string $MNPId) Set Mini program ID
- * @method string getMNPVersion() Obtain Version number
- * @method void setMNPVersion(string $MNPVersion) Set Version number
- * @method string getFileUrl() Obtain Address of the mini program package. You can export the package from IDE and upload it to a file server.
- * @method void setFileUrl(string $FileUrl) Set Address of the mini program package. You can export the package from IDE and upload it to a file server.
- * @method string getPlatformId() Obtain Platform ID
- * @method void setPlatformId(string $PlatformId) Set Platform ID
- * @method string getMNPVersionIntro() Obtain Version introduction
- * @method void setMNPVersionIntro(string $MNPVersionIntro) Set Version introduction
+ * @method string getMNPId() Obtain <p>Mini-program appid.</p>
+ * @method void setMNPId(string $MNPId) Set <p>Mini-program appid.</p>
+ * @method string getMNPVersion() Obtain <p>Version number.</p>
+ * @method void setMNPVersion(string $MNPVersion) Set <p>Version number.</p>
+ * @method string getFileUrl() Obtain <p>URL of the mini program file exported from the IDE and uploaded to the file server.<p>
+ * @method void setFileUrl(string $FileUrl) Set <p>URL of the mini program file exported from the IDE and uploaded to the file server.<p>
+ * @method string getPlatformId() Obtain <p>Platform ID.</p>
+ * @method void setPlatformId(string $PlatformId) Set <p>Platform ID.</p>
+ * @method string getMNPVersionIntro() Obtain <p>Version description.</p>
+ * @method void setMNPVersionIntro(string $MNPVersionIntro) Set <p>Version description.</p>
+ * @method integer getVersionType() Obtain <p>Version type. Valid values: 1: Debug version; 2: Development version. Default value: 2.</p>
+ * @method void setVersionType(integer $VersionType) Set <p>Version type. Valid values: 1: Debug version; 2: Development version. Default value: 2.</p>
+ * @method string getCompileCondition() Obtain <p>Compilation conditions.</p>
+ * @method void setCompileCondition(string $CompileCondition) Set <p>Compilation conditions.</p>
+ * @method string getCompileConfig() Obtain <p>Compilation configuration.</p>
+ * @method void setCompileConfig(string $CompileConfig) Set <p>Compilation configuration.</p>
+ * @method string getPipelineId() Obtain <p>CICD ID</p>
+ * @method void setPipelineId(string $PipelineId) Set <p>CICD ID</p>
+ * @method string getFileInnerUrl() Obtain <p>Internal file URL.</p>
+ * @method void setFileInnerUrl(string $FileInnerUrl) Set <p>Internal file URL.</p>
  */
 class CreateMNPVersionRequest extends AbstractModel
 {
     /**
-     * @var string Mini program ID
+     * @var string <p>Mini-program appid.</p>
      */
     public $MNPId;
 
     /**
-     * @var string Version number
+     * @var string <p>Version number.</p>
      */
     public $MNPVersion;
 
     /**
-     * @var string Address of the mini program package. You can export the package from IDE and upload it to a file server.
+     * @var string <p>URL of the mini program file exported from the IDE and uploaded to the file server.<p>
      */
     public $FileUrl;
 
     /**
-     * @var string Platform ID
+     * @var string <p>Platform ID.</p>
      */
     public $PlatformId;
 
     /**
-     * @var string Version introduction
+     * @var string <p>Version description.</p>
      */
     public $MNPVersionIntro;
 
     /**
-     * @param string $MNPId Mini program ID
-     * @param string $MNPVersion Version number
-     * @param string $FileUrl Address of the mini program package. You can export the package from IDE and upload it to a file server.
-     * @param string $PlatformId Platform ID
-     * @param string $MNPVersionIntro Version introduction
+     * @var integer <p>Version type. Valid values: 1: Debug version; 2: Development version. Default value: 2.</p>
+     */
+    public $VersionType;
+
+    /**
+     * @var string <p>Compilation conditions.</p>
+     */
+    public $CompileCondition;
+
+    /**
+     * @var string <p>Compilation configuration.</p>
+     */
+    public $CompileConfig;
+
+    /**
+     * @var string <p>CICD ID</p>
+     */
+    public $PipelineId;
+
+    /**
+     * @var string <p>Internal file URL.</p>
+     */
+    public $FileInnerUrl;
+
+    /**
+     * @param string $MNPId <p>Mini-program appid.</p>
+     * @param string $MNPVersion <p>Version number.</p>
+     * @param string $FileUrl <p>URL of the mini program file exported from the IDE and uploaded to the file server.<p>
+     * @param string $PlatformId <p>Platform ID.</p>
+     * @param string $MNPVersionIntro <p>Version description.</p>
+     * @param integer $VersionType <p>Version type. Valid values: 1: Debug version; 2: Development version. Default value: 2.</p>
+     * @param string $CompileCondition <p>Compilation conditions.</p>
+     * @param string $CompileConfig <p>Compilation configuration.</p>
+     * @param string $PipelineId <p>CICD ID</p>
+     * @param string $FileInnerUrl <p>Internal file URL.</p>
      */
     function __construct()
     {
@@ -96,6 +136,26 @@ class CreateMNPVersionRequest extends AbstractModel
 
         if (array_key_exists("MNPVersionIntro",$param) and $param["MNPVersionIntro"] !== null) {
             $this->MNPVersionIntro = $param["MNPVersionIntro"];
+        }
+
+        if (array_key_exists("VersionType",$param) and $param["VersionType"] !== null) {
+            $this->VersionType = $param["VersionType"];
+        }
+
+        if (array_key_exists("CompileCondition",$param) and $param["CompileCondition"] !== null) {
+            $this->CompileCondition = $param["CompileCondition"];
+        }
+
+        if (array_key_exists("CompileConfig",$param) and $param["CompileConfig"] !== null) {
+            $this->CompileConfig = $param["CompileConfig"];
+        }
+
+        if (array_key_exists("PipelineId",$param) and $param["PipelineId"] !== null) {
+            $this->PipelineId = $param["PipelineId"];
+        }
+
+        if (array_key_exists("FileInnerUrl",$param) and $param["FileInnerUrl"] !== null) {
+            $this->FileInnerUrl = $param["FileInnerUrl"];
         }
     }
 }

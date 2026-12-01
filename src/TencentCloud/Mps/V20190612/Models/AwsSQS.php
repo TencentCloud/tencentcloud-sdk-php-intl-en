@@ -18,60 +18,44 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of an AWS SQS queue.
+ * Aws SQS queue information
  *
- * @method string getSQSRegion() Obtain The region of the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSQSRegion(string $SQSRegion) Set The region of the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getSQSQueueName() Obtain The name of the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSQSQueueName(string $SQSQueueName) Set The name of the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getS3SecretId() Obtain The key ID required to read from/write to the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setS3SecretId(string $S3SecretId) Set The key ID required to read from/write to the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getS3SecretKey() Obtain The key required to read from/write to the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setS3SecretKey(string $S3SecretKey) Set The key required to read from/write to the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getSQSRegion() Obtain SQS queue area.
+ * @method void setSQSRegion(string $SQSRegion) Set SQS queue area.
+ * @method string getSQSQueueName() Obtain SQS queue name.
+ * @method void setSQSQueueName(string $SQSQueueName) Set SQS queue name.
+ * @method string getS3SecretId() Obtain id for read-write access to SQS.
+ * @method void setS3SecretId(string $S3SecretId) Set id for read-write access to SQS.
+ * @method string getS3SecretKey() Obtain key for read-write access to SQS.
+ * @method void setS3SecretKey(string $S3SecretKey) Set key for read-write access to SQS.
  */
 class AwsSQS extends AbstractModel
 {
     /**
-     * @var string The region of the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string SQS queue area.
      */
     public $SQSRegion;
 
     /**
-     * @var string The name of the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string SQS queue name.
      */
     public $SQSQueueName;
 
     /**
-     * @var string The key ID required to read from/write to the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string id for read-write access to SQS.
      */
     public $S3SecretId;
 
     /**
-     * @var string The key required to read from/write to the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string key for read-write access to SQS.
      */
     public $S3SecretKey;
 
     /**
-     * @param string $SQSRegion The region of the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $SQSQueueName The name of the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $S3SecretId The key ID required to read from/write to the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $S3SecretKey The key required to read from/write to the SQS queue.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $SQSRegion SQS queue area.
+     * @param string $SQSQueueName SQS queue name.
+     * @param string $S3SecretId id for read-write access to SQS.
+     * @param string $S3SecretKey key for read-write access to SQS.
      */
     function __construct()
     {

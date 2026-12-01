@@ -18,14 +18,16 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Result information of intelligent frame-specific tagging
+ * Intelligent frame tagging result information.
  *
  * @method string getTag() Obtain Frame-specific tag name.
  * @method void setTag(string $Tag) Set Frame-specific tag name.
- * @method array getCategorySet() Obtain 
- * @method void setCategorySet(array $CategorySet) Set 
- * @method float getConfidence() Obtain Confidence of intelligently generated frame-specific tag between 0 and 100.
- * @method void setConfidence(float $Confidence) Set Confidence of intelligently generated frame-specific tag between 0 and 100.
+ * @method array getCategorySet() Obtain Classification list by frame tag name. CategorySet.N refers to the (N+1)-level category.
+For example, when Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", which means the frame tag is "tower", the level-1 category is "scenario", and the level-2 category is "building".
+ * @method void setCategorySet(array $CategorySet) Set Classification list by frame tag name. CategorySet.N refers to the (N+1)-level category.
+For example, when Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", which means the frame tag is "tower", the level-1 category is "scenario", and the level-2 category is "building".
+ * @method float getConfidence() Obtain Confidence of frame tagging, with a value range from 0 to 100.
+ * @method void setConfidence(float $Confidence) Set Confidence of frame tagging, with a value range from 0 to 100.
  */
 class MediaAiAnalysisFrameTagItem extends AbstractModel
 {
@@ -35,19 +37,21 @@ class MediaAiAnalysisFrameTagItem extends AbstractModel
     public $Tag;
 
     /**
-     * @var array 
+     * @var array Classification list by frame tag name. CategorySet.N refers to the (N+1)-level category.
+For example, when Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", which means the frame tag is "tower", the level-1 category is "scenario", and the level-2 category is "building".
      */
     public $CategorySet;
 
     /**
-     * @var float Confidence of intelligently generated frame-specific tag between 0 and 100.
+     * @var float Confidence of frame tagging, with a value range from 0 to 100.
      */
     public $Confidence;
 
     /**
      * @param string $Tag Frame-specific tag name.
-     * @param array $CategorySet 
-     * @param float $Confidence Confidence of intelligently generated frame-specific tag between 0 and 100.
+     * @param array $CategorySet Classification list by frame tag name. CategorySet.N refers to the (N+1)-level category.
+For example, when Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", which means the frame tag is "tower", the level-1 category is "scenario", and the level-2 category is "building".
+     * @param float $Confidence Confidence of frame tagging, with a value range from 0 to 100.
      */
     function __construct()
     {

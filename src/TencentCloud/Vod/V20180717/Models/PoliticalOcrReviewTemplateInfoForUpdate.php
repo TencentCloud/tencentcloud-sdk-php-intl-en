@@ -18,44 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Parameters for OCR-based recognition of politically sensitive content
+ * Task control parameter for text recognition involving inappropriate content.
  *
- * @method string getSwitch() Obtain Whether to enable OCR-based recognition of politically sensitive content. Valid values:
-<li>ON</li>
-<li>OFF</li>
- * @method void setSwitch(string $Switch) Set Whether to enable OCR-based recognition of politically sensitive content. Valid values:
-<li>ON</li>
-<li>OFF</li>
- * @method integer getBlockConfidence() Obtain Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. Value range: 0-100
- * @method void setBlockConfidence(integer $BlockConfidence) Set Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. Value range: 0-100
- * @method integer getReviewConfidence() Obtain Confidence score threshold for human review. If this threshold is reached, human review is needed. Value range: 0-100
- * @method void setReviewConfidence(integer $ReviewConfidence) Set Confidence score threshold for human review. If this threshold is reached, human review is needed. Value range: 0-100
+ * @method string getSwitch() Obtain Task switch for text recognition involving inappropriate information. Available values:
+<li>ON: enable the task involving text recognition of inappropriate information;</li>
+<li>OFF: disables the task involving inappropriate content in text recognition.</li>
+ * @method void setSwitch(string $Switch) Set Task switch for text recognition involving inappropriate information. Available values:
+<li>ON: enable the task involving text recognition of inappropriate information;</li>
+<li>OFF: disables the task involving inappropriate content in text recognition.</li>
+ * @method integer getBlockConfidence() Obtain Threshold score for suspected violations. If the review score reaches or exceeds this value, the content is deemed as suspected violation. Value range: 0–100.
+ * @method void setBlockConfidence(integer $BlockConfidence) Set Threshold score for suspected violations. If the review score reaches or exceeds this value, the content is deemed as suspected violation. Value range: 0–100.
+ * @method integer getReviewConfidence() Obtain Threshold score for determining whether manual review is required for violations. When the moderation score reaches or exceeds this threshold, manual review is considered necessary. Value range: 0–100.
+ * @method void setReviewConfidence(integer $ReviewConfidence) Set Threshold score for determining whether manual review is required for violations. When the moderation score reaches or exceeds this threshold, manual review is considered necessary. Value range: 0–100.
  */
 class PoliticalOcrReviewTemplateInfoForUpdate extends AbstractModel
 {
     /**
-     * @var string Whether to enable OCR-based recognition of politically sensitive content. Valid values:
-<li>ON</li>
-<li>OFF</li>
+     * @var string Task switch for text recognition involving inappropriate information. Available values:
+<li>ON: enable the task involving text recognition of inappropriate information;</li>
+<li>OFF: disables the task involving inappropriate content in text recognition.</li>
      */
     public $Switch;
 
     /**
-     * @var integer Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. Value range: 0-100
+     * @var integer Threshold score for suspected violations. If the review score reaches or exceeds this value, the content is deemed as suspected violation. Value range: 0–100.
      */
     public $BlockConfidence;
 
     /**
-     * @var integer Confidence score threshold for human review. If this threshold is reached, human review is needed. Value range: 0-100
+     * @var integer Threshold score for determining whether manual review is required for violations. When the moderation score reaches or exceeds this threshold, manual review is considered necessary. Value range: 0–100.
      */
     public $ReviewConfidence;
 
     /**
-     * @param string $Switch Whether to enable OCR-based recognition of politically sensitive content. Valid values:
-<li>ON</li>
-<li>OFF</li>
-     * @param integer $BlockConfidence Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. Value range: 0-100
-     * @param integer $ReviewConfidence Confidence score threshold for human review. If this threshold is reached, human review is needed. Value range: 0-100
+     * @param string $Switch Task switch for text recognition involving inappropriate information. Available values:
+<li>ON: enable the task involving text recognition of inappropriate information;</li>
+<li>OFF: disables the task involving inappropriate content in text recognition.</li>
+     * @param integer $BlockConfidence Threshold score for suspected violations. If the review score reaches or exceeds this value, the content is deemed as suspected violation. Value range: 0–100.
+     * @param integer $ReviewConfidence Threshold score for determining whether manual review is required for violations. When the moderation score reaches or exceeds this threshold, manual review is considered necessary. Value range: 0–100.
      */
     function __construct()
     {

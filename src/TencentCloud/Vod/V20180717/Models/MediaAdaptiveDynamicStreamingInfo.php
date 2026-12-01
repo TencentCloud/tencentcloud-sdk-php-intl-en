@@ -18,24 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Adaptive bitrate streaming information
+ * Adaptive bitrate information.
  *
  * @method array getAdaptiveDynamicStreamingSet() Obtain Information array of adaptive bitrate streaming.
-Note: this field may return null, indicating that no valid values can be obtained.
  * @method void setAdaptiveDynamicStreamingSet(array $AdaptiveDynamicStreamingSet) Set Information array of adaptive bitrate streaming.
-Note: this field may return null, indicating that no valid values can be obtained.
  */
 class MediaAdaptiveDynamicStreamingInfo extends AbstractModel
 {
     /**
      * @var array Information array of adaptive bitrate streaming.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     public $AdaptiveDynamicStreamingSet;
 
     /**
      * @param array $AdaptiveDynamicStreamingSet Information array of adaptive bitrate streaming.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     function __construct()
     {

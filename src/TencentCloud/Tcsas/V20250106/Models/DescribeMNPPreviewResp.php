@@ -18,108 +18,76 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Response of querying the preview
+ * Response for querying the preview.
  *
- * @method string getMNPId() Obtain Mini program ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMNPId(string $MNPId) Set Mini program ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getMNPName() Obtain Mini program name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMNPName(string $MNPName) Set Mini program name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getMNPDesc() Obtain Mini program description
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMNPDesc(string $MNPDesc) Set Mini program description
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getMNPVersion() Obtain Mini program version
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMNPVersion(string $MNPVersion) Set Mini program version
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getMNPVersionIntro() Obtain Mini program introduction
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMNPVersionIntro(string $MNPVersionIntro) Set Mini program introduction
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getQRCodeUrl() Obtain Mini program QR code
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setQRCodeUrl(string $QRCodeUrl) Set Mini program QR code
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getPreviewEntrancePath() Obtain Path to the preview
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setPreviewEntrancePath(string $PreviewEntrancePath) Set Path to the preview
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getQRCodeContent() Obtain QR code content
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setQRCodeContent(string $QRCodeContent) Set QR code content
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getMNPId() Obtain Mini program appid. 
+ * @method void setMNPId(string $MNPId) Set Mini program appid. 
+ * @method string getMNPName() Obtain Mini program name.
+ * @method void setMNPName(string $MNPName) Set Mini program name.
+ * @method string getMNPDesc() Obtain Mini program description.
+ * @method void setMNPDesc(string $MNPDesc) Set Mini program description.
+ * @method string getMNPVersion() Obtain Mini program version.
+ * @method void setMNPVersion(string $MNPVersion) Set Mini program version.
+ * @method string getMNPVersionIntro() Obtain Mini program version introduction.
+ * @method void setMNPVersionIntro(string $MNPVersionIntro) Set Mini program version introduction.
+ * @method string getQRCodeUrl() Obtain Mini program QR code URL.
+ * @method void setQRCodeUrl(string $QRCodeUrl) Set Mini program QR code URL.
+ * @method string getPreviewEntrancePath() Obtain Preview path.
+ * @method void setPreviewEntrancePath(string $PreviewEntrancePath) Set Preview path.
+ * @method string getQRCodeContent() Obtain Information encoded in the QR code.
+ * @method void setQRCodeContent(string $QRCodeContent) Set Information encoded in the QR code.
  */
 class DescribeMNPPreviewResp extends AbstractModel
 {
     /**
-     * @var string Mini program ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Mini program appid. 
      */
     public $MNPId;
 
     /**
-     * @var string Mini program name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Mini program name.
      */
     public $MNPName;
 
     /**
-     * @var string Mini program description
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Mini program description.
      */
     public $MNPDesc;
 
     /**
-     * @var string Mini program version
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Mini program version.
      */
     public $MNPVersion;
 
     /**
-     * @var string Mini program introduction
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Mini program version introduction.
      */
     public $MNPVersionIntro;
 
     /**
-     * @var string Mini program QR code
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Mini program QR code URL.
      */
     public $QRCodeUrl;
 
     /**
-     * @var string Path to the preview
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Preview path.
      */
     public $PreviewEntrancePath;
 
     /**
-     * @var string QR code content
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Information encoded in the QR code.
      */
     public $QRCodeContent;
 
     /**
-     * @param string $MNPId Mini program ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $MNPName Mini program name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $MNPDesc Mini program description
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $MNPVersion Mini program version
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $MNPVersionIntro Mini program introduction
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $QRCodeUrl Mini program QR code
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $PreviewEntrancePath Path to the preview
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $QRCodeContent QR code content
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $MNPId Mini program appid. 
+     * @param string $MNPName Mini program name.
+     * @param string $MNPDesc Mini program description.
+     * @param string $MNPVersion Mini program version.
+     * @param string $MNPVersionIntro Mini program version introduction.
+     * @param string $QRCodeUrl Mini program QR code URL.
+     * @param string $PreviewEntrancePath Preview path.
+     * @param string $QRCodeContent Information encoded in the QR code.
      */
     function __construct()
     {

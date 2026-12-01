@@ -22,8 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getContent() Obtain Public IP/domain name
  * @method void setContent(array $Content) Set Public IP/domain name
- * @method array getTags() Obtain Asset tags
- * @method void setTags(array $Tags) Set Asset tags
+ * @method array getMemberId() Obtain Group Account Member ID
+ * @method void setMemberId(array $MemberId) Set Group Account Member ID
+ * @method array getTags() Obtain Asset tag
+ * @method void setTags(array $Tags) Set Asset tag
  */
 class CreateDomainAndIpRequest extends AbstractModel
 {
@@ -33,13 +35,19 @@ class CreateDomainAndIpRequest extends AbstractModel
     public $Content;
 
     /**
-     * @var array Asset tags
+     * @var array Group Account Member ID
+     */
+    public $MemberId;
+
+    /**
+     * @var array Asset tag
      */
     public $Tags;
 
     /**
      * @param array $Content Public IP/domain name
-     * @param array $Tags Asset tags
+     * @param array $MemberId Group Account Member ID
+     * @param array $Tags Asset tag
      */
     function __construct()
     {
@@ -56,6 +64,10 @@ class CreateDomainAndIpRequest extends AbstractModel
         }
         if (array_key_exists("Content",$param) and $param["Content"] !== null) {
             $this->Content = $param["Content"];
+        }
+
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
         }
 
         if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {

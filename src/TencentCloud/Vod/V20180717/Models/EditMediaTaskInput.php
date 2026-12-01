@@ -18,44 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input of video editing task.
+ * Input of the video editing task.
  *
- * @method string getInputType() Obtain Input video source type. Valid values: File, Stream.
- * @method void setInputType(string $InputType) Set Input video source type. Valid values: File, Stream.
- * @method array getFileInfoSet() Obtain Information of input video file. This field has a value only when `InputType` is `File`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setFileInfoSet(array $FileInfoSet) Set Information of input video file. This field has a value only when `InputType` is `File`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method array getStreamInfoSet() Obtain Input stream information. This field has a value only when `InputType` is `Stream`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setStreamInfoSet(array $StreamInfoSet) Set Input stream information. This field has a value only when `InputType` is `Stream`.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method string getInputType() Obtain Source type of the input video. Valid values: `File` and `Stream`.
+ * @method void setInputType(string $InputType) Set Source type of the input video. Valid values: `File` and `Stream`.
+ * @method array getFileInfoSet() Obtain Input video file information. This field has a value when InputType is File.
+ * @method void setFileInfoSet(array $FileInfoSet) Set Input video file information. This field has a value when InputType is File.
+ * @method array getStreamInfoSet() Obtain Input stream information. This field has a value when `InputType` is `Stream`.
+ * @method void setStreamInfoSet(array $StreamInfoSet) Set Input stream information. This field has a value when `InputType` is `Stream`.
  */
 class EditMediaTaskInput extends AbstractModel
 {
     /**
-     * @var string Input video source type. Valid values: File, Stream.
+     * @var string Source type of the input video. Valid values: `File` and `Stream`.
      */
     public $InputType;
 
     /**
-     * @var array Information of input video file. This field has a value only when `InputType` is `File`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array Input video file information. This field has a value when InputType is File.
      */
     public $FileInfoSet;
 
     /**
-     * @var array Input stream information. This field has a value only when `InputType` is `Stream`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array Input stream information. This field has a value when `InputType` is `Stream`.
      */
     public $StreamInfoSet;
 
     /**
-     * @param string $InputType Input video source type. Valid values: File, Stream.
-     * @param array $FileInfoSet Information of input video file. This field has a value only when `InputType` is `File`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param array $StreamInfoSet Input stream information. This field has a value only when `InputType` is `Stream`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param string $InputType Source type of the input video. Valid values: `File` and `Stream`.
+     * @param array $FileInfoSet Input video file information. This field has a value when InputType is File.
+     * @param array $StreamInfoSet Input stream information. This field has a value when `InputType` is `Stream`.
      */
     function __construct()
     {

@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteStreamPackageSource request structure.
  *
- * @method string getId() Obtain SourceLocation Id.
- * @method void setId(string $Id) Set SourceLocation Id.
+ * @method string getId() Obtain Source Id.
+ * @method void setId(string $Id) Set Source Id.
  */
 class DeleteStreamPackageSourceRequest extends AbstractModel
 {
     /**
-     * @var string SourceLocation Id.
+     * @var string Source Id.
      */
     public $Id;
 
     /**
-     * @param string $Id SourceLocation Id.
+     * @param string $Id Source Id.
      */
     function __construct()
     {

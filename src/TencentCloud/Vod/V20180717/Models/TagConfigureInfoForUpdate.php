@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameter of intelligent tagging task
+ * Control parameters of intelligent tag tasks
  *
- * @method string getSwitch() Obtain Switch of intelligent tagging task. Valid values:
-<li>ON: enables intelligent tagging task;</li>
-<li>OFF: disables intelligent tagging task.</li>
- * @method void setSwitch(string $Switch) Set Switch of intelligent tagging task. Valid values:
-<li>ON: enables intelligent tagging task;</li>
-<li>OFF: disables intelligent tagging task.</li>
+ * @method string getSwitch() Obtain Intelligent tag task switch. Available values:
+<li>ON: enable the intelligent tag task;</li>
+<li>OFF: Disable the intelligent tag task.</li>
+ * @method void setSwitch(string $Switch) Set Intelligent tag task switch. Available values:
+<li>ON: enable the intelligent tag task;</li>
+<li>OFF: Disable the intelligent tag task.</li>
  */
 class TagConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var string Switch of intelligent tagging task. Valid values:
-<li>ON: enables intelligent tagging task;</li>
-<li>OFF: disables intelligent tagging task.</li>
+     * @var string Intelligent tag task switch. Available values:
+<li>ON: enable the intelligent tag task;</li>
+<li>OFF: Disable the intelligent tag task.</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Switch of intelligent tagging task. Valid values:
-<li>ON: enables intelligent tagging task;</li>
-<li>OFF: disables intelligent tagging task.</li>
+     * @param string $Switch Intelligent tag task switch. Available values:
+<li>ON: enable the intelligent tag task;</li>
+<li>OFF: Disable the intelligent tag task.</li>
      */
     function __construct()
     {

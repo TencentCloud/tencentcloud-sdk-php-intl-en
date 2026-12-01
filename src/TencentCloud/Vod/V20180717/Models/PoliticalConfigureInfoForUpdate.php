@@ -18,36 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Parameters for recognition of politically sensitive content
+ * Control parameters for authentication involving inappropriate information.
  *
- * @method PoliticalImgReviewTemplateInfoForUpdate getImgReviewInfo() Obtain Parameters for recognition of politically sensitive content in images
- * @method void setImgReviewInfo(PoliticalImgReviewTemplateInfoForUpdate $ImgReviewInfo) Set Parameters for recognition of politically sensitive content in images
- * @method PoliticalAsrReviewTemplateInfoForUpdate getAsrReviewInfo() Obtain Parameters for ASR-based recognition of politically sensitive content
- * @method void setAsrReviewInfo(PoliticalAsrReviewTemplateInfoForUpdate $AsrReviewInfo) Set Parameters for ASR-based recognition of politically sensitive content
- * @method PoliticalOcrReviewTemplateInfoForUpdate getOcrReviewInfo() Obtain Parameters for OCR-based recognition of politically sensitive content
- * @method void setOcrReviewInfo(PoliticalOcrReviewTemplateInfoForUpdate $OcrReviewInfo) Set Parameters for OCR-based recognition of politically sensitive content
+ * @method PoliticalImgReviewTemplateInfoForUpdate getImgReviewInfo() Obtain Image recognition involves control parameters for inappropriate information.
+ * @method void setImgReviewInfo(PoliticalImgReviewTemplateInfoForUpdate $ImgReviewInfo) Set Image recognition involves control parameters for inappropriate information.
+ * @method PoliticalAsrReviewTemplateInfoForUpdate getAsrReviewInfo() Obtain Control parameters for inappropriate information involved in ASR-based recognition.
+ * @method void setAsrReviewInfo(PoliticalAsrReviewTemplateInfoForUpdate $AsrReviewInfo) Set Control parameters for inappropriate information involved in ASR-based recognition.
+ * @method PoliticalOcrReviewTemplateInfoForUpdate getOcrReviewInfo() Obtain Control parameters for text recognition involving inappropriate information.
+ * @method void setOcrReviewInfo(PoliticalOcrReviewTemplateInfoForUpdate $OcrReviewInfo) Set Control parameters for text recognition involving inappropriate information.
  */
 class PoliticalConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var PoliticalImgReviewTemplateInfoForUpdate Parameters for recognition of politically sensitive content in images
+     * @var PoliticalImgReviewTemplateInfoForUpdate Image recognition involves control parameters for inappropriate information.
      */
     public $ImgReviewInfo;
 
     /**
-     * @var PoliticalAsrReviewTemplateInfoForUpdate Parameters for ASR-based recognition of politically sensitive content
+     * @var PoliticalAsrReviewTemplateInfoForUpdate Control parameters for inappropriate information involved in ASR-based recognition.
      */
     public $AsrReviewInfo;
 
     /**
-     * @var PoliticalOcrReviewTemplateInfoForUpdate Parameters for OCR-based recognition of politically sensitive content
+     * @var PoliticalOcrReviewTemplateInfoForUpdate Control parameters for text recognition involving inappropriate information.
      */
     public $OcrReviewInfo;
 
     /**
-     * @param PoliticalImgReviewTemplateInfoForUpdate $ImgReviewInfo Parameters for recognition of politically sensitive content in images
-     * @param PoliticalAsrReviewTemplateInfoForUpdate $AsrReviewInfo Parameters for ASR-based recognition of politically sensitive content
-     * @param PoliticalOcrReviewTemplateInfoForUpdate $OcrReviewInfo Parameters for OCR-based recognition of politically sensitive content
+     * @param PoliticalImgReviewTemplateInfoForUpdate $ImgReviewInfo Image recognition involves control parameters for inappropriate information.
+     * @param PoliticalAsrReviewTemplateInfoForUpdate $AsrReviewInfo Control parameters for inappropriate information involved in ASR-based recognition.
+     * @param PoliticalOcrReviewTemplateInfoForUpdate $OcrReviewInfo Control parameters for text recognition involving inappropriate information.
      */
     function __construct()
     {

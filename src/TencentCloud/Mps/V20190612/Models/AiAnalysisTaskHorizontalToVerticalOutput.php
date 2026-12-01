@@ -21,49 +21,33 @@ use TencentCloud\Common\AbstractModel;
  * Intelligent landscape-to-portrait result.
  *
  * @method string getPath() Obtain Intelligent landscape-to-portrait video list.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setPath(string $Path) Set Intelligent landscape-to-portrait video list.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method TaskOutputStorage getOutputStorage() Obtain Storage location of intelligent landscape-to-portrait videos.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setOutputStorage(TaskOutputStorage $OutputStorage) Set Storage location of intelligent landscape-to-portrait videos.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method float getConfidence() Obtain Confidence.	
-	
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setConfidence(float $Confidence) Set Confidence.	
-	
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method float getConfidence() Obtain Confidence degree.	
+ * @method void setConfidence(float $Confidence) Set Confidence degree.	
  */
 class AiAnalysisTaskHorizontalToVerticalOutput extends AbstractModel
 {
     /**
      * @var string Intelligent landscape-to-portrait video list.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $Path;
 
     /**
      * @var TaskOutputStorage Storage location of intelligent landscape-to-portrait videos.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $OutputStorage;
 
     /**
-     * @var float Confidence.	
-	
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var float Confidence degree.	
      */
     public $Confidence;
 
     /**
      * @param string $Path Intelligent landscape-to-portrait video list.
-Note: This field may return null, indicating that no valid values can be obtained.
      * @param TaskOutputStorage $OutputStorage Storage location of intelligent landscape-to-portrait videos.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param float $Confidence Confidence.	
-	
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param float $Confidence Confidence degree.	
      */
     function __construct()
     {

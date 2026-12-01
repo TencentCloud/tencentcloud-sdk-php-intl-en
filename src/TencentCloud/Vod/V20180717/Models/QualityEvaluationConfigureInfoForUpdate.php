@@ -18,36 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameters for video quality evaluation.
+ * Control parameters for video frame quality evaluation.
  *
- * @method string getSwitch() Obtain Video quality evaluation switch, optional values:
+ * @method string getSwitch() Obtain Video quality evaluation switch. Available values:
 <li>ON: enabled;</li>
-<li>OFF: disabled.</li>
- * @method void setSwitch(string $Switch) Set Video quality evaluation switch, optional values:
+<li>OFF: disabled</li>
+ * @method void setSwitch(string $Switch) Set Video quality evaluation switch. Available values:
 <li>ON: enabled;</li>
-<li>OFF: disabled.</li>
- * @method integer getScore() Obtain Video quality evaluation filter threshold, the result only returns the time periods lower than this value, the default value is 60.
- * @method void setScore(integer $Score) Set Video quality evaluation filter threshold, the result only returns the time periods lower than this value, the default value is 60.
+<li>OFF: disabled</li>
+ * @method integer getScore() Obtain Video quality rating filter threshold. Only time periods with values below this threshold are returned.
+ * @method void setScore(integer $Score) Set Video quality rating filter threshold. Only time periods with values below this threshold are returned.
  */
 class QualityEvaluationConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var string Video quality evaluation switch, optional values:
+     * @var string Video quality evaluation switch. Available values:
 <li>ON: enabled;</li>
-<li>OFF: disabled.</li>
+<li>OFF: disabled</li>
      */
     public $Switch;
 
     /**
-     * @var integer Video quality evaluation filter threshold, the result only returns the time periods lower than this value, the default value is 60.
+     * @var integer Video quality rating filter threshold. Only time periods with values below this threshold are returned.
      */
     public $Score;
 
     /**
-     * @param string $Switch Video quality evaluation switch, optional values:
+     * @param string $Switch Video quality evaluation switch. Available values:
 <li>ON: enabled;</li>
-<li>OFF: disabled.</li>
-     * @param integer $Score Video quality evaluation filter threshold, the result only returns the time periods lower than this value, the default value is 60.
+<li>OFF: disabled</li>
+     * @param integer $Score Video quality rating filter threshold. Only time periods with values below this threshold are returned.
      */
     function __construct()
     {

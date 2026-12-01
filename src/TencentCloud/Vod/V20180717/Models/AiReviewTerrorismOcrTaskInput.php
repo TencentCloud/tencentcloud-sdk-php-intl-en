@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameters for OCR-based recognition of terrorism content
+ * Task input parameter type for Ocr text involving unsafe information in audio/video moderation
  *
- * @method integer getDefinition() Obtain ID of the template for recognition of terrorism content
- * @method void setDefinition(integer $Definition) Set ID of the template for recognition of terrorism content
+ * @method integer getDefinition() Obtain Template ID for authenticating content that involves unsafe information.
+ * @method void setDefinition(integer $Definition) Set Template ID for authenticating content that involves unsafe information.
  */
 class AiReviewTerrorismOcrTaskInput extends AbstractModel
 {
     /**
-     * @var integer ID of the template for recognition of terrorism content
+     * @var integer Template ID for authenticating content that involves unsafe information.
      */
     public $Definition;
 
     /**
-     * @param integer $Definition ID of the template for recognition of terrorism content
+     * @param integer $Definition Template ID for authenticating content that involves unsafe information.
      */
     function __construct()
     {

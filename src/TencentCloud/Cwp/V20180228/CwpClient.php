@@ -24,7 +24,7 @@ use TencentCloud\Cwp\V20180228\Models as Models;
 
 /**
  * @method Models\AddLoginWhiteListsResponse AddLoginWhiteLists(Models\AddLoginWhiteListsRequest $req) This API is used to add cross-region log-in allowlists in batches.
- * @method Models\CancelIgnoreVulResponse CancelIgnoreVul(Models\CancelIgnoreVulRequest $req) This API is used to unignore the vulnerabilities.
+ * @method Models\AddVulIgnoreRuleResponse AddVulIgnoreRule(Models\AddVulIgnoreRuleRequest $req) This API is used to add vulnerability ignore rules.
  * @method Models\ChangeRuleEventsIgnoreStatusResponse ChangeRuleEventsIgnoreStatus(Models\ChangeRuleEventsIgnoreStatusRequest $req) This API is used to ignore events or cancel ignoring in batches based on check item ID or event ID.
  * @method Models\ChangeStrategyEnableStatusResponse ChangeStrategyEnableStatus(Models\ChangeStrategyEnableStatusRequest $req) This API is used to change the policy availability status by policy ID.
  * @method Models\CheckBashPolicyParamsResponse CheckBashPolicyParams(Models\CheckBashPolicyParamsRequest $req) This API is used to verify parameters entered for adding and editing high-risk command user rules.
@@ -45,7 +45,8 @@ This API is used to call the billing payment API for payment since prepaid order
  * @method Models\CreateLogExportResponse CreateLogExport(Models\CreateLogExportRequest $req) This API is used to create log download tasks.
  * @method Models\CreateMaliciousRequestWhiteListResponse CreateMaliciousRequestWhiteList(Models\CreateMaliciousRequestWhiteListRequest $req) This API is used to add malicious request allowlists.
  * @method Models\CreateMalwareWhiteListResponse CreateMalwareWhiteList(Models\CreateMalwareWhiteListRequest $req) This API is used to create the Trojan allowlist.
- * @method Models\CreateNetAttackWhiteListResponse CreateNetAttackWhiteList(Models\CreateNetAttackWhiteListRequest $req) This API is used to create a network attack allowlist.
+ * @method Models\CreateNetAttackWhiteListResponse CreateNetAttackWhiteList(Models\CreateNetAttackWhiteListRequest $req) This API is used to create a network attack allowlist.
+ * @method Models\CreateProtectServerResponse CreateProtectServer(Models\CreateProtectServerRequest $req) Adding a Website Protection Server
  * @method Models\CreateRansomDefenseStrategyResponse CreateRansomDefenseStrategy(Models\CreateRansomDefenseStrategyRequest $req) This API is used to create or modify anti-ransomware policies.
  * @method Models\CreateScanMalwareSettingResponse CreateScanMalwareSetting(Models\CreateScanMalwareSettingRequest $req) This API is used to detect the intrusion and virus scanning.
  * @method Models\CreateSearchLogResponse CreateSearchLog(Models\CreateSearchLogRequest $req) This API is used to add history search records.
@@ -55,7 +56,10 @@ This API is used to call the billing payment API for payment since prepaid order
  * @method Models\DeleteAllJavaMemShellsResponse DeleteAllJavaMemShells(Models\DeleteAllJavaMemShellsRequest $req) This API is used to delete all Java webshell events.
  * @method Models\DeleteBanWhiteListResponse DeleteBanWhiteList(Models\DeleteBanWhiteListRequest $req) This API is used to delete the list of blocking allowlists.
  * @method Models\DeleteBaselinePolicyResponse DeleteBaselinePolicy(Models\DeleteBaselinePolicyRequest $req) This API is used to delete the baseline policy configuration.
+ * @method Models\DeleteBaselineRuleResponse DeleteBaselineRule(Models\DeleteBaselineRuleRequest $req) Delete a baseline rule
+ * @method Models\DeleteBaselineRuleIgnoreResponse DeleteBaselineRuleIgnore(Models\DeleteBaselineRuleIgnoreRequest $req) Delete baseline ignore rule.
  * @method Models\DeleteBaselineStrategyResponse DeleteBaselineStrategy(Models\DeleteBaselineStrategyRequest $req) This API is used to delete the policy by baseline policy ID.
+ * @method Models\DeleteBaselineWeakPasswordResponse DeleteBaselineWeakPassword(Models\DeleteBaselineWeakPasswordRequest $req) Delete baseline weak passwords
  * @method Models\DeleteBashEventsResponse DeleteBashEvents(Models\DeleteBashEventsRequest $req) This API is used to delete high-risk command events based on IDs.
  * @method Models\DeleteBashPoliciesResponse DeleteBashPolicies(Models\DeleteBashPoliciesRequest $req) This API is used to delete high-risk command policies.
  * @method Models\DeleteBashRulesResponse DeleteBashRules(Models\DeleteBashRulesRequest $req) This API is used to delete high-risk command rules.
@@ -76,6 +80,8 @@ This API is used to call the billing payment API for payment since prepaid order
  * @method Models\DeleteNonlocalLoginPlacesResponse DeleteNonlocalLoginPlaces(Models\DeleteNonlocalLoginPlacesRequest $req) This API is used to delete cross-region log-in records.
  * @method Models\DeletePrivilegeEventsResponse DeletePrivilegeEvents(Models\DeletePrivilegeEventsRequest $req) This API is used to delete local privilege escalation based on IDs.
  * @method Models\DeletePrivilegeRulesResponse DeletePrivilegeRules(Models\DeletePrivilegeRulesRequest $req) This API is used to delete local privilege elevation rules.
+ * @method Models\DeleteProtectDirResponse DeleteProtectDir(Models\DeleteProtectDirRequest $req) Delete a website protection
+ * @method Models\DeleteRaspRulesResponse DeleteRaspRules(Models\DeleteRaspRulesRequest $req) Deleting Entries from the Vulnerability Defense Allowlist
  * @method Models\DeleteReverseShellEventsResponse DeleteReverseShellEvents(Models\DeleteReverseShellEventsRequest $req) This API is used to delete Reverse Shell events based on IDs.
  * @method Models\DeleteReverseShellRulesResponse DeleteReverseShellRules(Models\DeleteReverseShellRulesRequest $req) This API is used to delete Reverse Shell rules.
  * @method Models\DeleteRiskDnsEventResponse DeleteRiskDnsEvent(Models\DeleteRiskDnsEventRequest $req) This API is used to delete malicious request events.
@@ -86,9 +92,10 @@ This API is used to call the billing payment API for payment since prepaid order
  * @method Models\DeleteWebHookPolicyResponse DeleteWebHookPolicy(Models\DeleteWebHookPolicyRequest $req) This API is used to delete alarm policies.
  * @method Models\DeleteWebHookReceiverResponse DeleteWebHookReceiver(Models\DeleteWebHookReceiverRequest $req) This API is used to delete the alert recipient.
  * @method Models\DeleteWebHookRuleResponse DeleteWebHookRule(Models\DeleteWebHookRuleRequest $req) This API is used to delete the rules of WeCom chatbots.
+ * @method Models\DeleteWebPageEventLogResponse DeleteWebPageEventLog(Models\DeleteWebPageEventLogRequest $req) Delete website tamper-proof event records
  * @method Models\DescribeABTestConfigResponse DescribeABTestConfig(Models\DescribeABTestConfigRequest $req) This API is used to obtain the current grayscale configuration of the user.
  * @method Models\DescribeAESKeyResponse DescribeAESKey(Models\DescribeAESKeyRequest $req) This API is used to obtain the configured aeskey and aesiv.
- * @method Models\DescribeAccountStatisticsResponse DescribeAccountStatistics(Models\DescribeAccountStatisticsRequest $req) This API is used to obtain the account statistics data.
+ * @method Models\DescribeAccountStatisticsResponse DescribeAccountStatistics(Models\DescribeAccountStatisticsRequest $req) This API is used to obtain account statistics list data.
  * @method Models\DescribeAgentInstallCommandResponse DescribeAgentInstallCommand(Models\DescribeAgentInstallCommandRequest $req) This API is used to obtain the agent installation command.
  * @method Models\DescribeAgentInstallationTokenResponse DescribeAgentInstallationToken(Models\DescribeAgentInstallationTokenRequest $req) This API is used to obtain the token for installing the agent in a hybrid cloud environment.
  * @method Models\DescribeAlarmIncidentNodesResponse DescribeAlarmIncidentNodes(Models\DescribeAlarmIncidentNodesRequest $req) This API is used to obtain all node information on the event corresponding to an alarm.
@@ -140,35 +147,40 @@ This API is used to call the billing payment API for payment since prepaid order
  * @method Models\DescribeAssetWebServiceProcessListResponse DescribeAssetWebServiceProcessList(Models\DescribeAssetWebServiceProcessListRequest $req) This API is used to obtain the list of processes associated with Web services.
  * @method Models\DescribeAttackEventInfoResponse DescribeAttackEventInfo(Models\DescribeAttackEventInfoRequest $req) This API is used to obtain network attack details.
  * @method Models\DescribeAttackEventsResponse DescribeAttackEvents(Models\DescribeAttackEventsRequest $req) This API is used to display the list of network attack detection events in pagination.
- * @method Models\DescribeAttackLogsResponse DescribeAttackLogs(Models\DescribeAttackLogsRequest $req) DescribeAttackEvents 代替
-
-This API is used to display the list of network attack logs in pagination.
- * @method Models\DescribeAttackSourceResponse DescribeAttackSource(Models\DescribeAttackSourceRequest $req) 已废弃
-
-This API is used to backtrack attacks.
- * @method Models\DescribeAttackSourceEventsResponse DescribeAttackSourceEvents(Models\DescribeAttackSourceEventsRequest $req) 已废弃
-
-This API is used to query attack backtracking events.
  * @method Models\DescribeAttackStatisticsResponse DescribeAttackStatistics(Models\DescribeAttackStatisticsRequest $req) This API is used to obtain the statistics of network attack data.
  * @method Models\DescribeAttackTopResponse DescribeAttackTop(Models\DescribeAttackTopRequest $req) This API is used to obtain the list of Top 5 network attacks.
  * @method Models\DescribeAttackTrendsResponse DescribeAttackTrends(Models\DescribeAttackTrendsRequest $req) This API is used to obtain the network attack trend data.
+ * @method Models\DescribeAttackTypeResponse DescribeAttackType(Models\DescribeAttackTypeRequest $req) This API is used to query the application protection allowlist attack type list.
  * @method Models\DescribeAttackVulTypeListResponse DescribeAttackVulTypeList(Models\DescribeAttackVulTypeListRequest $req) This API is used to obtain the list of network attack threat types.
- * @method Models\DescribeAvailableExpertServiceDetailResponse DescribeAvailableExpertServiceDetail(Models\DescribeAvailableExpertServiceDetailRequest $req) This API is used to obtain available order details.
  * @method Models\DescribeBanModeResponse DescribeBanMode(Models\DescribeBanModeRequest $req) This API is used to obtain the brute-force blocking mode.
  * @method Models\DescribeBanRegionsResponse DescribeBanRegions(Models\DescribeBanRegionsRequest $req) This API is used to obtain the block region.
  * @method Models\DescribeBanStatusResponse DescribeBanStatus(Models\DescribeBanStatusRequest $req) This API is used to obtain the block button status.
  * @method Models\DescribeBanWhiteListResponse DescribeBanWhiteList(Models\DescribeBanWhiteListRequest $req) This API is used to obtain the blocking allowlist list.
+ * @method Models\DescribeBaselineAnalysisDataResponse DescribeBaselineAnalysisData(Models\DescribeBaselineAnalysisDataRequest $req) This example shows you how to query the baseline policy overview statistics based on baseline policy IDs.
  * @method Models\DescribeBaselineBasicInfoResponse DescribeBaselineBasicInfo(Models\DescribeBaselineBasicInfoRequest $req) This API is used to query the list of baseline basic information.
  * @method Models\DescribeBaselineDefaultStrategyListResponse DescribeBaselineDefaultStrategyList(Models\DescribeBaselineDefaultStrategyListRequest $req) This API is used to query the list information of default policies of the baseline.
  * @method Models\DescribeBaselineDetailResponse DescribeBaselineDetail(Models\DescribeBaselineDetailRequest $req) This API is used to query baseline details by baseline ID.
+ * @method Models\DescribeBaselineDetectListResponse DescribeBaselineDetectList(Models\DescribeBaselineDetectListRequest $req) Retrieve baseline detection detail records
+ * @method Models\DescribeBaselineDetectOverviewResponse DescribeBaselineDetectOverview(Models\DescribeBaselineDetectOverviewRequest $req) Obtain baseline detection overview
+ * @method Models\DescribeBaselineDownloadListResponse DescribeBaselineDownloadList(Models\DescribeBaselineDownloadListRequest $req) This API is used to obtain the baseline download list.
  * @method Models\DescribeBaselineEffectHostListResponse DescribeBaselineEffectHostList(Models\DescribeBaselineEffectHostListRequest $req) This API is used to query the list of hosts affected by a baseline based on baseline ID.
+ * @method Models\DescribeBaselineFixListResponse DescribeBaselineFixList(Models\DescribeBaselineFixListRequest $req) Query the baseline fix list.
  * @method Models\DescribeBaselineHostDetectListResponse DescribeBaselineHostDetectList(Models\DescribeBaselineHostDetectListRequest $req) This API is used to obtain the list of hosts for baseline detection.
+ * @method Models\DescribeBaselineHostIgnoreListResponse DescribeBaselineHostIgnoreList(Models\DescribeBaselineHostIgnoreListRequest $req) Retrieve the host list of ignore rules.
+ * @method Models\DescribeBaselineHostRiskTopResponse DescribeBaselineHostRiskTop(Models\DescribeBaselineHostRiskTopRequest $req) This API is used to obtain the TOP 5 server risks in the baseline.
  * @method Models\DescribeBaselineHostTopResponse DescribeBaselineHostTop(Models\DescribeBaselineHostTopRequest $req) This API is used to return Top N risky servers.
  * @method Models\DescribeBaselineItemDetectListResponse DescribeBaselineItemDetectList(Models\DescribeBaselineItemDetectListRequest $req) This API is used to obtain the list of baseline detection items.
+ * @method Models\DescribeBaselineItemIgnoreListResponse DescribeBaselineItemIgnoreList(Models\DescribeBaselineItemIgnoreListRequest $req) This API is used to search the ignorable rule item list.
+ * @method Models\DescribeBaselineItemInfoResponse DescribeBaselineItemInfo(Models\DescribeBaselineItemInfoRequest $req) Obtain Baseline Detection Item Information
  * @method Models\DescribeBaselineItemListResponse DescribeBaselineItemList(Models\DescribeBaselineItemListRequest $req) This API is used to obtain the list of check results on baseline check items.
+ * @method Models\DescribeBaselineItemRiskTopResponse DescribeBaselineItemRiskTop(Models\DescribeBaselineItemRiskTopRequest $req) Query the TOP 5 baseline detection items.
  * @method Models\DescribeBaselineListResponse DescribeBaselineList(Models\DescribeBaselineListRequest $req) This API is used to query the information of the baseline list.
  * @method Models\DescribeBaselinePolicyListResponse DescribeBaselinePolicyList(Models\DescribeBaselinePolicyListRequest $req) This API is used to obtain the list of baseline policies.
  * @method Models\DescribeBaselineRuleResponse DescribeBaselineRule(Models\DescribeBaselineRuleRequest $req) This API is used to query the information on corresponding check items based on baseline ID.
+ * @method Models\DescribeBaselineRuleCategoryListResponse DescribeBaselineRuleCategoryList(Models\DescribeBaselineRuleCategoryListRequest $req) Obtain Baseline Classification List
+ * @method Models\DescribeBaselineRuleDetectListResponse DescribeBaselineRuleDetectList(Models\DescribeBaselineRuleDetectListRequest $req) This API is used to obtain the baseline rule detection list.
+ * @method Models\DescribeBaselineRuleIgnoreListResponse DescribeBaselineRuleIgnoreList(Models\DescribeBaselineRuleIgnoreListRequest $req) Get the baseline ignore rule list.
+ * @method Models\DescribeBaselineRuleListResponse DescribeBaselineRuleList(Models\DescribeBaselineRuleListRequest $req) Obtain Baseline Rule List
  * @method Models\DescribeBaselineScanScheduleResponse DescribeBaselineScanSchedule(Models\DescribeBaselineScanScheduleRequest $req) This API is used to query the baseline detection progress by task ID.
  * @method Models\DescribeBaselineStrategyDetailResponse DescribeBaselineStrategyDetail(Models\DescribeBaselineStrategyDetailRequest $req) This API is used to query policy details by baseline policy ID.
  * @method Models\DescribeBaselineStrategyListResponse DescribeBaselineStrategyList(Models\DescribeBaselineStrategyListRequest $req) This API is used to query the information of baseline policies under the same user.
@@ -185,17 +197,11 @@ This API is used to query attack backtracking events.
  * @method Models\DescribeCanFixVulMachineResponse DescribeCanFixVulMachine(Models\DescribeCanFixVulMachineRequest $req) This API is used to query the fixable host information.
  * @method Models\DescribeCanNotSeparateMachineResponse DescribeCanNotSeparateMachine(Models\DescribeCanNotSeparateMachineRequest $req) This API is used to obtain hosts where Trojans cannot be isolated.
  * @method Models\DescribeClientExceptionResponse DescribeClientException(Models\DescribeClientExceptionRequest $req) This API is used to obtain client exception events.
- * @method Models\DescribeComponentStatisticsResponse DescribeComponentStatistics(Models\DescribeComponentStatisticsRequest $req) 接口已无效
-
-This API is used to obtain the data of the component statistics list.
  * @method Models\DescribeDefenceEventDetailResponse DescribeDefenceEventDetail(Models\DescribeDefenceEventDetailRequest $req) This API is used to obtain vulnerability defense event details.
  * @method Models\DescribeDirectConnectInstallCommandResponse DescribeDirectConnectInstallCommand(Models\DescribeDirectConnectInstallCommandRequest $req) This API is used to obtain DC agent installation command, including the token.
  * @method Models\DescribeESAggregationsResponse DescribeESAggregations(Models\DescribeESAggregationsRequest $req) This API is used to obtain the aggregation result of the ES field.
- * @method Models\DescribeEmergencyResponseListResponse DescribeEmergencyResponseList(Models\DescribeEmergencyResponseListRequest $req) This API is used to obtain the emergency response list.
  * @method Models\DescribeEmergencyVulListResponse DescribeEmergencyVulList(Models\DescribeEmergencyVulListRequest $req) This API is used to obtain the list of emergency vulnerabilities.
  * @method Models\DescribeEventByTableResponse DescribeEventByTable(Models\DescribeEventByTableRequest $req) This API is used to query alarm event details based on event table names and IDs.
- * @method Models\DescribeExpertServiceListResponse DescribeExpertServiceList(Models\DescribeExpertServiceListRequest $req) This API is used to obtain the security manager list.
- * @method Models\DescribeExpertServiceOrderListResponse DescribeExpertServiceOrderList(Models\DescribeExpertServiceOrderListRequest $req) This API is used to obtain the expert service order list.
  * @method Models\DescribeExportMachinesResponse DescribeExportMachines(Models\DescribeExportMachinesRequest $req) This API is used to export the list of hosts in a specific region.
  * @method Models\DescribeFastAnalysisResponse DescribeFastAnalysis(Models\DescribeFastAnalysisRequest $req) This API is used to quickly analyze and count logs.
  * @method Models\DescribeFileTamperEventRuleInfoResponse DescribeFileTamperEventRuleInfo(Models\DescribeFileTamperEventRuleInfoRequest $req) This API is used to view the rule details API when an event occurs.
@@ -204,17 +210,16 @@ This API is used to obtain the data of the component statistics list.
  * @method Models\DescribeFileTamperRuleInfoResponse DescribeFileTamperRuleInfo(Models\DescribeFileTamperRuleInfoRequest $req) This API is used to query details of a monitoring rule.
  * @method Models\DescribeFileTamperRulesResponse DescribeFileTamperRules(Models\DescribeFileTamperRulesRequest $req) This API is used to obtain the list of core file monitoring rules.
  * @method Models\DescribeGeneralStatResponse DescribeGeneralStat(Models\DescribeGeneralStatRequest $req) This API is used to obtain the statistics data of hosts.
- * @method Models\DescribeHistoryAccountsResponse DescribeHistoryAccounts(Models\DescribeHistoryAccountsRequest $req) This API is used to obtain the data of the account change history list.
+ * @method Models\DescribeHistoryAccountsResponse DescribeHistoryAccounts(Models\DescribeHistoryAccountsRequest $req) This API is used to obtain the account change history list data.
  * @method Models\DescribeHistoryServiceResponse DescribeHistoryService(Models\DescribeHistoryServiceRequest $req) This API is used to query the log retrieval service information.
  * @method Models\DescribeHostInfoResponse DescribeHostInfo(Models\DescribeHostInfoRequest $req) This API is used to query the host and tag information.
- * @method Models\DescribeHostLoginListResponse DescribeHostLoginList(Models\DescribeHostLoginListRequest $req) This API is used to retrieve the log-in audit list.
+ * @method Models\DescribeHostLoginListResponse DescribeHostLoginList(Models\DescribeHostLoginListRequest $req) Retrieve the abnormal login list
  * @method Models\DescribeHotVulTopResponse DescribeHotVulTop(Models\DescribeHotVulTopRequest $req) This API is used to obtain hot spot vulnerabilities across the entire network.
  * @method Models\DescribeIgnoreBaselineRuleResponse DescribeIgnoreBaselineRule(Models\DescribeIgnoreBaselineRuleRequest $req) This API is used to query the information of ignored inspection items.
  * @method Models\DescribeIgnoreHostAndItemConfigResponse DescribeIgnoreHostAndItemConfig(Models\DescribeIgnoreHostAndItemConfigRequest $req) This API is used to obtain the information of affected inspection items and hosts ignored with one click.
  * @method Models\DescribeIgnoreRuleEffectHostListResponse DescribeIgnoreRuleEffectHostList(Models\DescribeIgnoreRuleEffectHostListRequest $req) This API is used to query the information on the list of hosts affected by ignored detection items based on detection item IDs and filter criteria.
- * @method Models\DescribeIndexListResponse DescribeIndexList(Models\DescribeIndexListRequest $req) 接口已废弃
-
-This API is used to obtain the index list.
+ * @method Models\DescribeImportMachineInfoResponse DescribeImportMachineInfo(Models\DescribeImportMachineInfoRequest $req) Querying the Machine Information Imported in Batches
+ * @method Models\DescribeInjectRiskyServiceSwitchResponse DescribeInjectRiskyServiceSwitch(Models\DescribeInjectRiskyServiceSwitchRequest $req) Query java memory horse and rasp whether inject risk service configuration
  * @method Models\DescribeJavaMemShellInfoResponse DescribeJavaMemShellInfo(Models\DescribeJavaMemShellInfoRequest $req) This API is used to query Java webshell event details.
  * @method Models\DescribeJavaMemShellListResponse DescribeJavaMemShellList(Models\DescribeJavaMemShellListRequest $req) This API is used to query the list of Java webshell events.
  * @method Models\DescribeJavaMemShellPluginInfoResponse DescribeJavaMemShellPluginInfo(Models\DescribeJavaMemShellPluginInfoRequest $req) This API is used to query the Java webshell plugin information of the given host.
@@ -234,6 +239,8 @@ This API is used to obtain the index list.
  * @method Models\DescribeLogStorageRecordResponse DescribeLogStorageRecord(Models\DescribeLogStorageRecordRequest $req) This API is used to obtain the record of stored log size.
  * @method Models\DescribeLogStorageStatisticResponse DescribeLogStorageStatistic(Models\DescribeLogStorageStatisticRequest $req) This API is used to obtain the statistics of the used log retrieval capacity.
  * @method Models\DescribeLogTypeResponse DescribeLogType(Models\DescribeLogTypeRequest $req) This API is used to obtain log types, and the returned result of this API indicates temporarily filterable log types.
+ * @method Models\DescribeLoginTypeGlobalConfResponse DescribeLoginTypeGlobalConf(Models\DescribeLoginTypeGlobalConfRequest $req) This API is used to obtain the global configuration for QR code login.
+ * @method Models\DescribeLoginTypeHostResponse DescribeLoginTypeHost(Models\DescribeLoginTypeHostRequest $req) Retrieve the host list via QR code log-in
  * @method Models\DescribeLoginWhiteCombinedListResponse DescribeLoginWhiteCombinedList(Models\DescribeLoginWhiteCombinedListRequest $req) This API is used to obtain the list of cross-region log-in allowlists after merge.
  * @method Models\DescribeLoginWhiteHostListResponse DescribeLoginWhiteHostList(Models\DescribeLoginWhiteHostListRequest $req) This API is used to query the list of allowlisted machines after merge.
  * @method Models\DescribeLoginWhiteListResponse DescribeLoginWhiteList(Models\DescribeLoginWhiteListRequest $req) This API is used to obtain the cross-region log-in allowlist list.
@@ -241,7 +248,9 @@ This API is used to obtain the index list.
  * @method Models\DescribeMachineDefenseCntResponse DescribeMachineDefenseCnt(Models\DescribeMachineDefenseCntRequest $req) This API is used to query the statistics of advanced defense events for hosts.
  * @method Models\DescribeMachineFileTamperRulesResponse DescribeMachineFileTamperRules(Models\DescribeMachineFileTamperRulesRequest $req) This API is used to query the list of host-related core file monitoring rules.
  * @method Models\DescribeMachineGeneralResponse DescribeMachineGeneral(Models\DescribeMachineGeneralRequest $req) This API is used to query the information of the host overview.
+ * @method Models\DescribeMachineInfoResponse DescribeMachineInfo(Models\DescribeMachineInfoRequest $req) This API is used to get server details.
  * @method Models\DescribeMachineLicenseDetailResponse DescribeMachineLicenseDetail(Models\DescribeMachineLicenseDetailRequest $req) This API is used to query the machine authorization information.
+ * @method Models\DescribeMachineListResponse DescribeMachineList(Models\DescribeMachineListRequest $req) This API is used to get the regional host list for web tamper protection.
  * @method Models\DescribeMachineOsListResponse DescribeMachineOsList(Models\DescribeMachineOsListRequest $req) This API is used to query the machine operating system list.
  * @method Models\DescribeMachineRegionListResponse DescribeMachineRegionList(Models\DescribeMachineRegionListRequest $req) This API is used to query the list of host regions.
  * @method Models\DescribeMachineRegionsResponse DescribeMachineRegions(Models\DescribeMachineRegionsRequest $req) This API is used to obtain the list of machine regions.
@@ -258,17 +267,22 @@ This API is used to obtain the index list.
  * @method Models\DescribeMalwareTimingScanSettingResponse DescribeMalwareTimingScanSetting(Models\DescribeMalwareTimingScanSettingRequest $req) This API is used to query the scheduled scan configuration.
  * @method Models\DescribeMalwareWhiteListResponse DescribeMalwareWhiteList(Models\DescribeMalwareWhiteListRequest $req) This API is used to obtain the list of Trojan allowlists.
  * @method Models\DescribeMalwareWhiteListAffectListResponse DescribeMalwareWhiteListAffectList(Models\DescribeMalwareWhiteListAffectListRequest $req) This API is used to obtain the list of affected Trojan allowlists.
- * @method Models\DescribeMonthInspectionReportResponse DescribeMonthInspectionReport(Models\DescribeMonthInspectionReportRequest $req) This API is used to download the monthly inspection report of the security manager.
+ * @method Models\DescribeMemShellRulesResponse DescribeMemShellRules(Models\DescribeMemShellRulesRequest $req) This API is used to obtain the list of Reverse Shell rules.
  * @method Models\DescribeNetAttackSettingResponse DescribeNetAttackSetting(Models\DescribeNetAttackSettingRequest $req) This API is used to query network attack settings.
  * @method Models\DescribeNetAttackWhiteListResponse DescribeNetAttackWhiteList(Models\DescribeNetAttackWhiteListRequest $req) This API is used to obtain the network attack allowlist list.
  * @method Models\DescribeOpenPortStatisticsResponse DescribeOpenPortStatistics(Models\DescribeOpenPortStatisticsRequest $req) This API is used to obtain the list of port statistics.
  * @method Models\DescribeOverviewStatisticsResponse DescribeOverviewStatistics(Models\DescribeOverviewStatisticsRequest $req) This API is used to obtain the overview statistics.
+ * @method Models\DescribePatchEffectHostListResponse DescribePatchEffectHostList(Models\DescribePatchEffectHostListRequest $req) Query the information list of affected hosts by a patch
+ * @method Models\DescribePatchInfoResponse DescribePatchInfo(Models\DescribePatchInfoRequest $req) Patch details
  * @method Models\DescribePrivilegeEventInfoResponse DescribePrivilegeEventInfo(Models\DescribePrivilegeEventInfoRequest $req) This API is used to obtain local privilege escalation information details.
+ * @method Models\DescribePrivilegeEventsResponse DescribePrivilegeEvents(Models\DescribePrivilegeEventsRequest $req) This example shows you how to obtain the list of local privilege escalation events.
  * @method Models\DescribePrivilegeRulesResponse DescribePrivilegeRules(Models\DescribePrivilegeRulesRequest $req) This API is used to obtain the list of local privilege escalation rules.
  * @method Models\DescribeProVersionInfoResponse DescribeProVersionInfo(Models\DescribeProVersionInfoRequest $req) This API is used to obtain the overview information of the Professional edition.
  * @method Models\DescribeProVersionStatusResponse DescribeProVersionStatus(Models\DescribeProVersionStatusRequest $req) This API is used to check whether a single host or all hosts enable the professional version.
  * @method Models\DescribeProcessStatisticsResponse DescribeProcessStatistics(Models\DescribeProcessStatisticsRequest $req) This API is used to obtain the process statistics data.
  * @method Models\DescribeProductStatusResponse DescribeProductStatus(Models\DescribeProductStatusRequest $req) This API is used to query the product trial status.
+ * @method Models\DescribeProtectDirListResponse DescribeProtectDirList(Models\DescribeProtectDirListRequest $req) Web tamper-proof protection directory listing
+ * @method Models\DescribeProtectDirRelatedServerResponse DescribeProtectDirRelatedServer(Models\DescribeProtectDirRelatedServerRequest $req) Query the server list information associated with the protection directory.
  * @method Models\DescribePublicProxyInstallCommandResponse DescribePublicProxyInstallCommand(Models\DescribePublicProxyInstallCommandRequest $req) This API is used to obtain the installation command of the public network access proxy.
  * @method Models\DescribeRansomDefenseBackupListResponse DescribeRansomDefenseBackupList(Models\DescribeRansomDefenseBackupListRequest $req) This API is used to query the list of host snapshot backups.
  * @method Models\DescribeRansomDefenseEventsListResponse DescribeRansomDefenseEventsList(Models\DescribeRansomDefenseEventsListRequest $req) This API is used to query the anti-ransomware event list.
@@ -280,10 +294,23 @@ This API is used to obtain the index list.
  * @method Models\DescribeRansomDefenseStrategyListResponse DescribeRansomDefenseStrategyList(Models\DescribeRansomDefenseStrategyListRequest $req) This API is used to query the list of anti-ransomware policies.
  * @method Models\DescribeRansomDefenseStrategyMachinesResponse DescribeRansomDefenseStrategyMachines(Models\DescribeRansomDefenseStrategyMachinesRequest $req) This API is used to query the list of machines bound to an anti-ransomware policy.
  * @method Models\DescribeRansomDefenseTrendResponse DescribeRansomDefenseTrend(Models\DescribeRansomDefenseTrendRequest $req) This API is used to obtain the ransomware situation across the entire network.
+ * @method Models\DescribeRaspEventCWPResponse DescribeRaspEventCWP(Models\DescribeRaspEventCWPRequest $req) This API is used to query application protection event lists
+ * @method Models\DescribeRaspEventDetailCWPResponse DescribeRaspEventDetailCWP(Models\DescribeRaspEventDetailCWPRequest $req) Application defense event details
+ * @method Models\DescribeRaspEventDetailTCSSResponse DescribeRaspEventDetailTCSS(Models\DescribeRaspEventDetailTCSSRequest $req) Application defense event details
+ * @method Models\DescribeRaspEventTCSSResponse DescribeRaspEventTCSS(Models\DescribeRaspEventTCSSRequest $req) This API is used to query application protection event lists
+ * @method Models\DescribeRaspLicenseListResponse DescribeRaspLicenseList(Models\DescribeRaspLicenseListRequest $req) Query the application protection license list
+ * @method Models\DescribeRaspMaxCpuResponse DescribeRaspMaxCpu(Models\DescribeRaspMaxCpuRequest $req) View the maximum cpu limitation for vulnerability defense
+ * @method Models\DescribeRaspMemShellDetailTCSSResponse DescribeRaspMemShellDetailTCSS(Models\DescribeRaspMemShellDetailTCSSRequest $req) Retrieve application protection Java Webshell scan event details from container perspective
+ * @method Models\DescribeRaspMemShellListTCSSResponse DescribeRaspMemShellListTCSS(Models\DescribeRaspMemShellListTCSSRequest $req) Retrieve Java Webshell scan event list from container perspective
+ * @method Models\DescribeRaspPluginListResponse DescribeRaspPluginList(Models\DescribeRaspPluginListRequest $req) Important Period Guarantee Protection License Plugin Detail List
+ * @method Models\DescribeRaspRuleVulsResponse DescribeRaspRuleVuls(Models\DescribeRaspRuleVulsRequest $req) Retrieve the vulnerability list of the vulnerability defense allowlist
+ * @method Models\DescribeRaspRulesResponse DescribeRaspRules(Models\DescribeRaspRulesRequest $req) This example shows you how to query the vulnerability defense allowlist.
  * @method Models\DescribeRecommendedProtectCpuResponse DescribeRecommendedProtectCpu(Models\DescribeRecommendedProtectCpuRequest $req) This API is used to query the recommended number of protection cores for purchase.
  * @method Models\DescribeReverseShellEventInfoResponse DescribeReverseShellEventInfo(Models\DescribeReverseShellEventInfoRequest $req) This API is used to query reverse shell details.
  * @method Models\DescribeReverseShellEventsResponse DescribeReverseShellEvents(Models\DescribeReverseShellEventsRequest $req) This API is used to obtain the list of Reverse Shell.
  * @method Models\DescribeReverseShellRulesResponse DescribeReverseShellRules(Models\DescribeReverseShellRulesRequest $req) This API is used to obtain the list of Reverse Shell rules.
+ * @method Models\DescribeReverseShellRulesAggregationResponse DescribeReverseShellRulesAggregation(Models\DescribeReverseShellRulesAggregationRequest $req) This API is used to obtain the list of Reverse Shell rules.
+ * @method Models\DescribeReverseShellSystemPolicyConfigResponse DescribeReverseShellSystemPolicyConfig(Models\DescribeReverseShellSystemPolicyConfigRequest $req) Query the configuration of the reverse shell system policy.
  * @method Models\DescribeRiskBatchStatusResponse DescribeRiskBatchStatus(Models\DescribeRiskBatchStatusRequest $req) This API is used to query if the intrusion detection event update task is completed.
  * @method Models\DescribeRiskDnsEventInfoResponse DescribeRiskDnsEventInfo(Models\DescribeRiskDnsEventInfoRequest $req) This API is used to query malicious request event details.
  * @method Models\DescribeRiskDnsEventListResponse DescribeRiskDnsEventList(Models\DescribeRiskDnsEventListRequest $req) This API is used to obtain the list of malicious request events.
@@ -317,11 +344,11 @@ This API is used to obtain the index list.
  * @method Models\DescribeSecurityDynamicsResponse DescribeSecurityDynamics(Models\DescribeSecurityDynamicsRequest $req) This API is used to obtain the dynamic message data of security events.
  * @method Models\DescribeSecurityEventStatResponse DescribeSecurityEventStat(Models\DescribeSecurityEventStatRequest $req) This API is used to obtain the statistics of security events.
  * @method Models\DescribeSecurityEventsCntResponse DescribeSecurityEventsCnt(Models\DescribeSecurityEventsCntRequest $req) This API is used to obtain the statistics data of security overview-related events.
- * @method Models\DescribeSecurityProtectionStatResponse DescribeSecurityProtectionStat(Models\DescribeSecurityProtectionStatRequest $req) 接口已无效
-
-This API is used to obtain the summary of security protection statuses.
  * @method Models\DescribeSecurityTrendsResponse DescribeSecurityTrends(Models\DescribeSecurityTrendsRequest $req) This API is used to obtain the security event statistics data.
+ * @method Models\DescribeServerRelatedDirInfoResponse DescribeServerRelatedDirInfo(Models\DescribeServerRelatedDirInfoRequest $req) Querying the Details of a Directory Associated with a Service Zone
  * @method Models\DescribeServersAndRiskAndFirstInfoResponse DescribeServersAndRiskAndFirstInfo(Models\DescribeServersAndRiskAndFirstInfoRequest $req) This API is used to obtain the number of risky files pending to be processed + the number of affected servers + whether to try to detect + last detection time.
+ * @method Models\DescribeShellPolicyListResponse DescribeShellPolicyList(Models\DescribeShellPolicyListRequest $req) This API is used to query the list of reverse shell policies.
+ * @method Models\DescribeSkillInfoResponse DescribeSkillInfo(Models\DescribeSkillInfoRequest $req) Patch details
  * @method Models\DescribeStrategyExistResponse DescribeStrategyExist(Models\DescribeStrategyExistRequest $req) This API is used to query whether a policy exists by policy name.
  * @method Models\DescribeTagMachinesResponse DescribeTagMachines(Models\DescribeTagMachinesRequest $req) This API is used to obtain the server information associated with the specified tag.
  * @method Models\DescribeTagsResponse DescribeTags(Models\DescribeTagsRequest $req) This API is used to obtain all host tags.
@@ -338,10 +365,12 @@ This API is used to obtain the summary of security protection statuses.
  * @method Models\DescribeVulDefenceEventResponse DescribeVulDefenceEvent(Models\DescribeVulDefenceEventRequest $req) This API is used to obtain the list of vulnerability defense events.
  * @method Models\DescribeVulDefenceListResponse DescribeVulDefenceList(Models\DescribeVulDefenceListRequest $req) This API is used to query the vulnerability defense list.
  * @method Models\DescribeVulDefenceOverviewResponse DescribeVulDefenceOverview(Models\DescribeVulDefenceOverviewRequest $req) This API is used to obtain the vulnerability defense overview information, including event trend and plugin enabling status.
+ * @method Models\DescribeVulDefenceOverviewCountResponse DescribeVulDefenceOverviewCount(Models\DescribeVulDefenceOverviewCountRequest $req) This API is used to obtain vulnerability defense policies and event statistics.
  * @method Models\DescribeVulDefencePluginDetailResponse DescribeVulDefencePluginDetail(Models\DescribeVulDefencePluginDetailRequest $req) This API is used to obtain the vulnerability defense plugin information on a single host.
  * @method Models\DescribeVulDefencePluginExceptionCountResponse DescribeVulDefencePluginExceptionCount(Models\DescribeVulDefencePluginExceptionCountRequest $req) This API is used to obtain the current number of abnormal plugins.
  * @method Models\DescribeVulDefencePluginStatusResponse DescribeVulDefencePluginStatus(Models\DescribeVulDefencePluginStatusRequest $req) This API is used to obtain the vulnerability defense plugin status of each host.
  * @method Models\DescribeVulDefenceSettingResponse DescribeVulDefenceSetting(Models\DescribeVulDefenceSettingRequest $req) This API is used to obtain the current vulnerability defense plugin settings.
+ * @method Models\DescribeVulDefenceSettingListResponse DescribeVulDefenceSettingList(Models\DescribeVulDefenceSettingListRequest $req) This API is used to query the list of vulnerability defense settings.
  * @method Models\DescribeVulEffectHostListResponse DescribeVulEffectHostList(Models\DescribeVulEffectHostListRequest $req) This API is used to obtain the list of hosts affected by vulnerabilities.
  * @method Models\DescribeVulEffectModulesResponse DescribeVulEffectModules(Models\DescribeVulEffectModulesRequest $req) This API is used to obtain the list of components affected by vulnerabilities.
  * @method Models\DescribeVulEmergentMsgResponse DescribeVulEmergentMsg(Models\DescribeVulEmergentMsgRequest $req) This API is used to obtain vulnerability emergency notifications.
@@ -363,11 +392,16 @@ This API is used to obtain the summary of security protection statuses.
  * @method Models\DescribeWebHookReceiverUsageResponse DescribeWebHookReceiverUsage(Models\DescribeWebHookReceiverUsageRequest $req) This API is used to query the usage of policies associated with the specified alarm recipient.
  * @method Models\DescribeWebHookRuleResponse DescribeWebHookRule(Models\DescribeWebHookRuleRequest $req) This API is used to obtain the details of the WeCom chatbot rules.
  * @method Models\DescribeWebHookRulesResponse DescribeWebHookRules(Models\DescribeWebHookRulesRequest $req) This API is used to obtain the list of WeCom chatbot rules.
+ * @method Models\DescribeWebPageEventListResponse DescribeWebPageEventList(Models\DescribeWebPageEventListRequest $req) Querying the List of Tampering Events
+ * @method Models\DescribeWebPageGeneralizeResponse DescribeWebPageGeneralize(Models\DescribeWebPageGeneralizeRequest $req) Query website tamper-proof overview information
+ * @method Models\DescribeWebPageProtectStatResponse DescribeWebPageProtectStat(Models\DescribeWebPageProtectStatRequest $req) Querying real-time protection information for website anti-tampering
+ * @method Models\DescribeWebPageServiceInfoResponse DescribeWebPageServiceInfo(Models\DescribeWebPageServiceInfoRequest $req) Website Tamper Protection - Query webpage tamper protection server purchase information and server information
+ * @method Models\DescribeWindowsPatchListResponse DescribeWindowsPatchList(Models\DescribeWindowsPatchListRequest $req) Search patch information list
+ * @method Models\DescribeYDRaspBlackWhiteResponse DescribeYDRaspBlackWhite(Models\DescribeYDRaspBlackWhiteRequest $req) Query application protection allowlist rules
  * @method Models\DestroyOrderResponse DestroyOrder(Models\DestroyOrderRequest $req) This API is used to terminate resources.
  * @method Models\EditBashRulesResponse EditBashRules(Models\EditBashRulesRequest $req) This API is used to add or modify high-risk command rules.
  * @method Models\EditPrivilegeRulesResponse EditPrivilegeRules(Models\EditPrivilegeRulesRequest $req) This API is used to add or modify local privilege escalation rules (multiple servers supported).
- * @method Models\EditReverseShellRulesResponse EditReverseShellRules(Models\EditReverseShellRulesRequest $req) This API is used to edit reverse shell rules (multiple servers supported).
-
+ * @method Models\EditReverseShellRulesResponse EditReverseShellRules(Models\EditReverseShellRulesRequest $req) Editing Reverse Shell Rules. (Supporting Selecting Multiple Servers)
  * @method Models\EditTagsResponse EditTags(Models\EditTagsRequest $req) This API is used to add or edit tags.
  * @method Models\ExportAssetAppListResponse ExportAssetAppList(Models\ExportAssetAppListRequest $req) This API is used to export the list of asset management applications.
  * @method Models\ExportAssetCoreModuleListResponse ExportAssetCoreModuleList(Models\ExportAssetCoreModuleListRequest $req) This API is used to export the list of asset management kernel modules.
@@ -392,7 +426,10 @@ This API is used to obtain the summary of security protection statuses.
  * @method Models\ExportBaselineFixListResponse ExportBaselineFixList(Models\ExportBaselineFixListRequest $req) This API is used to export the list of fixing baselines.
  * @method Models\ExportBaselineHostDetectListResponse ExportBaselineHostDetectList(Models\ExportBaselineHostDetectListRequest $req) This API is used to export the baseline for host detection.
  * @method Models\ExportBaselineItemDetectListResponse ExportBaselineItemDetectList(Models\ExportBaselineItemDetectListRequest $req) This API is used to export baseline check items.
+ * @method Models\ExportBaselineItemListResponse ExportBaselineItemList(Models\ExportBaselineItemListRequest $req) Export Detection Item Result List
  * @method Models\ExportBaselineListResponse ExportBaselineList(Models\ExportBaselineListRequest $req) This API is used to export the list of baselines.
+ * @method Models\ExportBaselineRuleDetectListResponse ExportBaselineRuleDetectList(Models\ExportBaselineRuleDetectListRequest $req) This API is used to export baseline detection rules.
+ * @method Models\ExportBaselineWeakPasswordListResponse ExportBaselineWeakPasswordList(Models\ExportBaselineWeakPasswordListRequest $req) Export the list of weak password configurations.
  * @method Models\ExportBashEventsResponse ExportBashEvents(Models\ExportBashEventsRequest $req) This API is used to export high-risk command events.
  * @method Models\ExportBashEventsNewResponse ExportBashEventsNew(Models\ExportBashEventsNewRequest $req) This API is used to export high-risk command events (new).
  * @method Models\ExportBashPoliciesResponse ExportBashPolicies(Models\ExportBashPoliciesRequest $req) This API is used to export the high-risk command policy.
@@ -407,7 +444,9 @@ This API is used to obtain the summary of security protection statuses.
  * @method Models\ExportMaliciousRequestsResponse ExportMaliciousRequests(Models\ExportMaliciousRequestsRequest $req) This API is used to export the downloaded malicious request files.
  * @method Models\ExportMalwaresResponse ExportMalwares(Models\ExportMalwaresRequest $req) This API is used to export Trojan records to a CSV file.
  * @method Models\ExportNonlocalLoginPlacesResponse ExportNonlocalLoginPlaces(Models\ExportNonlocalLoginPlacesRequest $req) This API is used to export cross-region log-in event records in CSV format.
+ * @method Models\ExportPatchEffectHostListResponse ExportPatchEffectHostList(Models\ExportPatchEffectHostListRequest $req) Export the affected host list of a patch
  * @method Models\ExportPrivilegeEventsResponse ExportPrivilegeEvents(Models\ExportPrivilegeEventsRequest $req) This API is used to export local privilege escalation events.
+ * @method Models\ExportProtectDirListResponse ExportProtectDirList(Models\ExportProtectDirListRequest $req) Export the web tamper-proof protection directory list.
  * @method Models\ExportRansomDefenseBackupListResponse ExportRansomDefenseBackupList(Models\ExportRansomDefenseBackupListRequest $req) This API is used to export the list of host snapshot backups.
  * @method Models\ExportRansomDefenseEventsListResponse ExportRansomDefenseEventsList(Models\ExportRansomDefenseEventsListRequest $req) This API is used to export the list of anti-ransomware events.
  * @method Models\ExportRansomDefenseMachineListResponse ExportRansomDefenseMachineList(Models\ExportRansomDefenseMachineListRequest $req) This API is used to export the backup details list.
@@ -428,14 +467,20 @@ This API is used to obtain the summary of security protection statuses.
  * @method Models\ExportVulEffectHostListResponse ExportVulEffectHostList(Models\ExportVulEffectHostListRequest $req) This API is used to export the list of hosts affected by vulnerabilities.
  * @method Models\ExportVulInfoResponse ExportVulInfo(Models\ExportVulInfoRequest $req) This API is used to export the vulnerability information, including the list of affected hosts and component information.
  * @method Models\ExportVulListResponse ExportVulList(Models\ExportVulListRequest $req) This API is used to export the vulnerability list.
+ * @method Models\ExportWebPageEventListResponse ExportWebPageEventList(Models\ExportWebPageEventListRequest $req) This API is used to export the tamper event list.
+ * @method Models\ExportWindowsPatchListResponse ExportWindowsPatchList(Models\ExportWindowsPatchListRequest $req) Export Windows patch list
+ * @method Models\FixBaselineDetectResponse FixBaselineDetect(Models\FixBaselineDetectRequest $req) This API is used to fix baseline detection.
  * @method Models\GetLocalStorageItemResponse GetLocalStorageItem(Models\GetLocalStorageItemRequest $req) This API is used to obtain the locally stored data.
- * @method Models\IgnoreImpactedHostsResponse IgnoreImpactedHosts(Models\IgnoreImpactedHostsRequest $req) This API is used to ignore vulnerabilities.
  * @method Models\KeysLocalStorageResponse KeysLocalStorage(Models\KeysLocalStorageRequest $req) This API is used to obtain the list of locally stored key values.
  * @method Models\ModifyAutoOpenProVersionConfigResponse ModifyAutoOpenProVersionConfig(Models\ModifyAutoOpenProVersionConfigRequest $req) This API is used to enable the configuration of automatically enabling the professional protection configuration for newly added hosts.
  * @method Models\ModifyBanModeResponse ModifyBanMode(Models\ModifyBanModeRequest $req) This API is used to modify the brute-force blocking mode.
  * @method Models\ModifyBanStatusResponse ModifyBanStatus(Models\ModifyBanStatusRequest $req) This API is used to set the block switch status.
  * @method Models\ModifyBanWhiteListResponse ModifyBanWhiteList(Models\ModifyBanWhiteListRequest $req) This API is used to modify the blocking allowlist.
  * @method Models\ModifyBaselinePolicyResponse ModifyBaselinePolicy(Models\ModifyBaselinePolicyRequest $req) This API is used to change the baseline policy settings.
+ * @method Models\ModifyBaselinePolicyStateResponse ModifyBaselinePolicyState(Models\ModifyBaselinePolicyStateRequest $req) This API is used to change the baseline policy status.
+ * @method Models\ModifyBaselineRuleResponse ModifyBaselineRule(Models\ModifyBaselineRuleRequest $req) Make a change to a baseline detection rule
+ * @method Models\ModifyBaselineRuleIgnoreResponse ModifyBaselineRuleIgnore(Models\ModifyBaselineRuleIgnoreRequest $req) Make a change to the baseline ignore rule.
+ * @method Models\ModifyBaselineWeakPasswordResponse ModifyBaselineWeakPassword(Models\ModifyBaselineWeakPasswordRequest $req) Change or add a weak password
  * @method Models\ModifyBashPolicyResponse ModifyBashPolicy(Models\ModifyBashPolicyRequest $req) This API is used to add or modify high-risk command policies.
  * @method Models\ModifyBashPolicyStatusResponse ModifyBashPolicyStatus(Models\ModifyBashPolicyStatusRequest $req) This API is used to switch the statuses of high-risk command policies.
  * @method Models\ModifyBruteAttackRulesResponse ModifyBruteAttackRules(Models\ModifyBruteAttackRulesRequest $req) This API is used to modify brute force cracking rules.
@@ -447,6 +492,7 @@ This API is used to obtain the summary of security protection statuses.
  * @method Models\ModifyJavaMemShellsStatusResponse ModifyJavaMemShellsStatus(Models\ModifyJavaMemShellsStatusRequest $req) This API is used to modify the Java webshell event status.
  * @method Models\ModifyLicenseBindsResponse ModifyLicenseBinds(Models\ModifyLicenseBindsRequest $req) This API is used to bind machines to an authorization in batches.
  * @method Models\ModifyLicenseOrderResponse ModifyLicenseOrder(Models\ModifyLicenseOrderRequest $req) This API is used to edit CWPP - pay-as-you-go authorization orders.
+ * @method Models\ModifyLicenseUnBindsResponse ModifyLicenseUnBinds(Models\ModifyLicenseUnBindsRequest $req) This API is used to unbind machines from an authorization in batches.
  * @method Models\ModifyLogKafkaAccessResponse ModifyLogKafkaAccess(Models\ModifyLogKafkaAccessRequest $req) This API is used to add or modify the access configuration of logs shipped to Kafka.
  * @method Models\ModifyLogKafkaDeliverTypeResponse ModifyLogKafkaDeliverType(Models\ModifyLogKafkaDeliverTypeRequest $req) This API is used to modify the shipping configuration and switch of the specified log category.
  * @method Models\ModifyLogKafkaStateResponse ModifyLogKafkaState(Models\ModifyLogKafkaStateRequest $req) This API is used to modify the information of log shipping statuses.
@@ -454,13 +500,18 @@ This API is used to obtain the summary of security protection statuses.
  * @method Models\ModifyLoginWhiteInfoResponse ModifyLoginWhiteInfo(Models\ModifyLoginWhiteInfoRequest $req) This API is used to update the log-in audit allowlist information.
  * @method Models\ModifyLoginWhiteRecordResponse ModifyLoginWhiteRecord(Models\ModifyLoginWhiteRecordRequest $req) This API is used to update the log-in audit allowlist information. (The number of server lists needs to be less than 1,000.)
  * @method Models\ModifyMachineAutoClearConfigResponse ModifyMachineAutoClearConfig(Models\ModifyMachineAutoClearConfigRequest $req) This API is used to modify the cleanup configuration of the machine.
+ * @method Models\ModifyMachineRemarkResponse ModifyMachineRemark(Models\ModifyMachineRemarkRequest $req) Modify Host Remark Information
  * @method Models\ModifyMaliciousRequestWhiteListResponse ModifyMaliciousRequestWhiteList(Models\ModifyMaliciousRequestWhiteListRequest $req) This API is used to update the malicious request allowlist.
  * @method Models\ModifyMalwareTimingScanSettingsResponse ModifyMalwareTimingScanSettings(Models\ModifyMalwareTimingScanSettingsRequest $req) This API is used to set scheduled scan.
  * @method Models\ModifyMalwareWhiteListResponse ModifyMalwareWhiteList(Models\ModifyMalwareWhiteListRequest $req) This API is used to edit the Trojan allowlist.
  * @method Models\ModifyNetAttackSettingResponse ModifyNetAttackSetting(Models\ModifyNetAttackSettingRequest $req) This API is used to modify network attack settings.
  * @method Models\ModifyNetAttackWhiteListResponse ModifyNetAttackWhiteList(Models\ModifyNetAttackWhiteListRequest $req) This API is used to edit the network attack whitelist.
+ * @method Models\ModifyOrderAttributeResponse ModifyOrderAttribute(Models\ModifyOrderAttributeRequest $req) Edit order attributes
  * @method Models\ModifyRansomDefenseEventsStatusResponse ModifyRansomDefenseEventsStatus(Models\ModifyRansomDefenseEventsStatusRequest $req) This API is used to modify the status of anti-ransomware events.
  * @method Models\ModifyRansomDefenseStrategyStatusResponse ModifyRansomDefenseStrategyStatus(Models\ModifyRansomDefenseStrategyStatusRequest $req) This API is used to modify the anti-ransomware policy status in batches.
+ * @method Models\ModifyRaspMaxCpuResponse ModifyRaspMaxCpu(Models\ModifyRaspMaxCpuRequest $req) Edit the maximum cpu configuration for vulnerability defense
+ * @method Models\ModifyRaspRulesResponse ModifyRaspRules(Models\ModifyRaspRulesRequest $req) This example shows you how to add entries to the vulnerability defense allowlist.
+ * @method Models\ModifyReverseShellRulesAggregationResponse ModifyReverseShellRulesAggregation(Models\ModifyReverseShellRulesAggregationRequest $req) Editing Reverse Shell Rules. (Supporting Selecting Multiple Servers)
  * @method Models\ModifyRiskDnsPolicyResponse ModifyRiskDnsPolicy(Models\ModifyRiskDnsPolicyRequest $req) This API is used to modify malicious request policies.
  * @method Models\ModifyRiskDnsPolicyStatusResponse ModifyRiskDnsPolicyStatus(Models\ModifyRiskDnsPolicyStatusRequest $req) This API is used to modify the status of malicious request policies.
  * @method Models\ModifyRiskEventsStatusResponse ModifyRiskEventsStatus(Models\ModifyRiskEventsStatusRequest $req) This API is used to change the status of intrusion detection events, including virus scanning, abnormal log-ins, password cracking, high-risk commands, reverse shells, and local privilege escalations.
@@ -477,13 +528,17 @@ This API is used to obtain the summary of security protection statuses.
  * @method Models\ModifyWebHookReceiverResponse ModifyWebHookReceiver(Models\ModifyWebHookReceiverRequest $req) This API is used to add or update the alarm recipient.
  * @method Models\ModifyWebHookRuleResponse ModifyWebHookRule(Models\ModifyWebHookRuleRequest $req) This API is used to add or modify the rules of WeCom chatbots.
  * @method Models\ModifyWebHookRuleStatusResponse ModifyWebHookRuleStatus(Models\ModifyWebHookRuleStatusRequest $req) This API is used to modify the rules of WeCom chatbots.
+ * @method Models\ModifyWebPageProtectDirResponse ModifyWebPageProtectDir(Models\ModifyWebPageProtectDirRequest $req) Creating or Modifying a Website Protection Directory
+ * @method Models\ModifyWebPageProtectSettingResponse ModifyWebPageProtectSetting(Models\ModifyWebPageProtectSettingRequest $req) Modifying Website Protection Settings
  * @method Models\ModifyWebPageProtectSwitchResponse ModifyWebPageProtectSwitch(Models\ModifyWebPageProtectSwitchRequest $req) This API is used to enable or disable website anti-tampering protection.
  * @method Models\RansomDefenseRollbackResponse RansomDefenseRollback(Models\RansomDefenseRollbackRequest $req) This API is used to roll back anti-ransomware snapshots.
+ * @method Models\RaspEventOverviewResponse RaspEventOverview(Models\RaspEventOverviewRequest $req) This API is used to obtain the vulnerability defense overview information, including event trend and plugin enabling status.
  * @method Models\RecoverMalwaresResponse RecoverMalwares(Models\RecoverMalwaresRequest $req) This API is used to batch recover quarantined Trojan files.
  * @method Models\RemoveLocalStorageItemResponse RemoveLocalStorageItem(Models\RemoveLocalStorageItemRequest $req) This API is used to delete the locally stored data.
  * @method Models\RemoveMachineResponse RemoveMachine(Models\RemoveMachineRequest $req) This API is used to delete all records of the host. Currently, it only supports non-Tencent Cloud hosts, and the host needs to be offline.
  * @method Models\RetryCreateSnapshotResponse RetryCreateSnapshot(Models\RetryCreateSnapshotRequest $req) This API is used to retry to create snapshots and automatically fix vulnerabilities when the creation fails.
  * @method Models\RetryVulFixResponse RetryVulFix(Models\RetryVulFixRequest $req) This API is used to fix vulnerabilities on a single host when the fix fails.
+ * @method Models\ScanAssetResponse ScanAsset(Models\ScanAssetRequest $req) Initiate asset fingerprinting scan
  * @method Models\ScanBaselineResponse ScanBaseline(Models\ScanBaselineRequest $req) This API is used to obtain baseline detection and re-detection APIs.
  * @method Models\ScanTaskAgainResponse ScanTaskAgain(Models\ScanTaskAgainRequest $req) This API is used to restart the scan task. Specifying the machine is supported.
  * @method Models\ScanVulResponse ScanVul(Models\ScanVulRequest $req) This API is used to perform one-click vulnerability scans.

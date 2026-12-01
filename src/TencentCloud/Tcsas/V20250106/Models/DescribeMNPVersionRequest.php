@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeMNPVersion request structure.
  *
- * @method string getBusinessId() Obtain ID of the task to create a mini program version
- * @method void setBusinessId(string $BusinessId) Set ID of the task to create a mini program version
- * @method string getPlatformId() Obtain Platform ID
- * @method void setPlatformId(string $PlatformId) Set Platform ID
+ * @method string getBusinessId() Obtain <p>Task ID returned by the CreateMNPVersion API.</p>
+ * @method void setBusinessId(string $BusinessId) Set <p>Task ID returned by the CreateMNPVersion API.</p>
+ * @method string getPlatformId() Obtain <p>Platform ID.</p>
+ * @method void setPlatformId(string $PlatformId) Set <p>Platform ID.</p>
+ * @method string getPipelineId() Obtain <p>CI/CD key ID.</p>
+ * @method void setPipelineId(string $PipelineId) Set <p>CI/CD key ID.</p>
  */
 class DescribeMNPVersionRequest extends AbstractModel
 {
     /**
-     * @var string ID of the task to create a mini program version
+     * @var string <p>Task ID returned by the CreateMNPVersion API.</p>
      */
     public $BusinessId;
 
     /**
-     * @var string Platform ID
+     * @var string <p>Platform ID.</p>
      */
     public $PlatformId;
 
     /**
-     * @param string $BusinessId ID of the task to create a mini program version
-     * @param string $PlatformId Platform ID
+     * @var string <p>CI/CD key ID.</p>
+     */
+    public $PipelineId;
+
+    /**
+     * @param string $BusinessId <p>Task ID returned by the CreateMNPVersion API.</p>
+     * @param string $PlatformId <p>Platform ID.</p>
+     * @param string $PipelineId <p>CI/CD key ID.</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class DescribeMNPVersionRequest extends AbstractModel
 
         if (array_key_exists("PlatformId",$param) and $param["PlatformId"] !== null) {
             $this->PlatformId = $param["PlatformId"];
+        }
+
+        if (array_key_exists("PipelineId",$param) and $param["PipelineId"] !== null) {
+            $this->PipelineId = $param["PipelineId"];
         }
     }
 }

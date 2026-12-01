@@ -18,80 +18,64 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Video segment containing ASR-detected suspicious content
+ * Suspected segment of Asr text in audio/video moderation
  *
- * @method float getStartTimeOffset() Obtain Start time offset of suspected segment in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of suspected segment in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method float getEndTimeOffset() Obtain End time offset of suspected segment in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of suspected segment in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method float getConfidence() Obtain Confidence of suspected segment.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setConfidence(float $Confidence) Set Confidence of suspected segment.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getSuggestion() Obtain Processing suggestion for the detected suspicious content. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
- * @method void setSuggestion(string $Suggestion) Set Processing suggestion for the detected suspicious content. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
- * @method array getKeywordSet() Obtain List of suspected keywords.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setKeywordSet(array $KeywordSet) Set List of suspected keywords.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method float getStartTimeOffset() Obtain Start time offset of a suspected segment, in seconds.
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of a suspected segment, in seconds.
+ * @method float getEndTimeOffset() Obtain End time offset of a suspected segment, in seconds.
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of a suspected segment, in seconds.
+ * @method float getConfidence() Obtain Confidence degree of the suspected segment.
+ * @method void setConfidence(float $Confidence) Set Confidence degree of the suspected segment.
+ * @method string getSuggestion() Obtain Result suggestion for moderation of suspected audio and video segments. Permissible range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+ * @method void setSuggestion(string $Suggestion) Set Result suggestion for moderation of suspected audio and video segments. Permissible range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+ * @method array getKeywordSet() Obtain List of suspicious keywords.
+ * @method void setKeywordSet(array $KeywordSet) Set List of suspicious keywords.
  */
 class MediaContentReviewAsrTextSegmentItem extends AbstractModel
 {
     /**
-     * @var float Start time offset of suspected segment in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var float Start time offset of a suspected segment, in seconds.
      */
     public $StartTimeOffset;
 
     /**
-     * @var float End time offset of suspected segment in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var float End time offset of a suspected segment, in seconds.
      */
     public $EndTimeOffset;
 
     /**
-     * @var float Confidence of suspected segment.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var float Confidence degree of the suspected segment.
      */
     public $Confidence;
 
     /**
-     * @var string Processing suggestion for the detected suspicious content. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
+     * @var string Result suggestion for moderation of suspected audio and video segments. Permissible range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
      */
     public $Suggestion;
 
     /**
-     * @var array List of suspected keywords.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array List of suspicious keywords.
      */
     public $KeywordSet;
 
     /**
-     * @param float $StartTimeOffset Start time offset of suspected segment in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param float $EndTimeOffset End time offset of suspected segment in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param float $Confidence Confidence of suspected segment.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $Suggestion Processing suggestion for the detected suspicious content. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
-     * @param array $KeywordSet List of suspected keywords.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param float $StartTimeOffset Start time offset of a suspected segment, in seconds.
+     * @param float $EndTimeOffset End time offset of a suspected segment, in seconds.
+     * @param float $Confidence Confidence degree of the suspected segment.
+     * @param string $Suggestion Result suggestion for moderation of suspected audio and video segments. Permissible range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+     * @param array $KeywordSet List of suspicious keywords.
      */
     function __construct()
     {

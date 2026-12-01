@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyAclRule request structure.
  *
- * @method string getInstanceId() Obtain Instance ID
- * @method void setInstanceId(string $InstanceId) Set Instance ID
- * @method string getRuleName() Obtain ACL policy name
- * @method void setRuleName(string $RuleName) Set ACL policy name
- * @method integer getIsApplied() Obtain Whether to be applied to new topics
- * @method void setIsApplied(integer $IsApplied) Set Whether to be applied to new topics
+ * @method string getInstanceId() Obtain <p>ckafka cluster instance Id</p><p>For reference: <a href="https://www.tencentcloud.com/document/api/597/40835?from_cn_redirect=1">DescribeInstances</a></p>
+ * @method void setInstanceId(string $InstanceId) Set <p>ckafka cluster instance Id</p><p>For reference: <a href="https://www.tencentcloud.com/document/api/597/40835?from_cn_redirect=1">DescribeInstances</a></p>
+ * @method string getRuleName() Obtain <p>ACL rule name</p>
+ * @method void setRuleName(string $RuleName) Set <p>ACL rule name</p>
+ * @method integer getIsApplied() Obtain <p>Input when modifying the preset rule, whether to apply to newly-added topics</p><p>Enumeration value:</p><ul><li>0: Not allowed to apply to newly-added topics</li><li>1: Allowed to apply to newly-added topics</li></ul><p>Default value: 0</p>
+ * @method void setIsApplied(integer $IsApplied) Set <p>Input when modifying the preset rule, whether to apply to newly-added topics</p><p>Enumeration value:</p><ul><li>0: Not allowed to apply to newly-added topics</li><li>1: Allowed to apply to newly-added topics</li></ul><p>Default value: 0</p>
  */
 class ModifyAclRuleRequest extends AbstractModel
 {
     /**
-     * @var string Instance ID
+     * @var string <p>ckafka cluster instance Id</p><p>For reference: <a href="https://www.tencentcloud.com/document/api/597/40835?from_cn_redirect=1">DescribeInstances</a></p>
      */
     public $InstanceId;
 
     /**
-     * @var string ACL policy name
+     * @var string <p>ACL rule name</p>
      */
     public $RuleName;
 
     /**
-     * @var integer Whether to be applied to new topics
+     * @var integer <p>Input when modifying the preset rule, whether to apply to newly-added topics</p><p>Enumeration value:</p><ul><li>0: Not allowed to apply to newly-added topics</li><li>1: Allowed to apply to newly-added topics</li></ul><p>Default value: 0</p>
      */
     public $IsApplied;
 
     /**
-     * @param string $InstanceId Instance ID
-     * @param string $RuleName ACL policy name
-     * @param integer $IsApplied Whether to be applied to new topics
+     * @param string $InstanceId <p>ckafka cluster instance Id</p><p>For reference: <a href="https://www.tencentcloud.com/document/api/597/40835?from_cn_redirect=1">DescribeInstances</a></p>
+     * @param string $RuleName <p>ACL rule name</p>
+     * @param integer $IsApplied <p>Input when modifying the preset rule, whether to apply to newly-added topics</p><p>Enumeration value:</p><ul><li>0: Not allowed to apply to newly-added topics</li><li>1: Allowed to apply to newly-added topics</li></ul><p>Default value: 0</p>
      */
     function __construct()
     {

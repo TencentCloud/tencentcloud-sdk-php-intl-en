@@ -20,130 +20,138 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Video stream configuration information
  *
- * @method string getCodec() Obtain The encoding format of the video stream, optional values:
+ * @method string getCodec() Obtain Encoding format for video streams. Optional values:
 <li>libx264: H.264 encoding;</li>
 <li>libx265: H.265 encoding;</li>
 <li>av1: AOMedia Video 1 encoding;</li>
-<li>H.266: H.266 encoding. </li>
- * @method void setCodec(string $Codec) Set The encoding format of the video stream, optional values:
+<li>H.266: H.266 encoding.</li>
+ * @method void setCodec(string $Codec) Set Encoding format for video streams. Optional values:
 <li>libx264: H.264 encoding;</li>
 <li>libx265: H.265 encoding;</li>
 <li>av1: AOMedia Video 1 encoding;</li>
-<li>H.266: H.266 encoding. </li>
- * @method integer getBitrate() Obtain The bit rate of the video stream, value range: 0 and [128, 35000], unit: kbps. 
-When the value is 0 or left blank, it means automatically selecting the best video bit rate.
- * @method void setBitrate(integer $Bitrate) Set The bit rate of the video stream, value range: 0 and [128, 35000], unit: kbps. 
-When the value is 0 or left blank, it means automatically selecting the best video bit rate.
- * @method string getResolutionAdaptive() Obtain Resolution adaptive, optional values:
-<li>open: open, at this time, Width represents the long side of the video, and Height represents the short side of the video;</li>
-<li>close: closed, at this time , Width represents the width of the video, and Height represents the height of the video. </li>
+<li>H.266: H.266 encoding.</li>
+ * @method integer getBitrate() Obtain Bitrate of video stream. Value range: 0 and [128, 100000]. Unit: kbps.
+When the value is 0 or not specified, VOD automatically sets the bitrate.
+ * @method void setBitrate(integer $Bitrate) Set Bitrate of video stream. Value range: 0 and [128, 100000]. Unit: kbps.
+When the value is 0 or not specified, VOD automatically sets the bitrate.
+ * @method string getResolutionAdaptive() Obtain Resolution adaptation. Available values:
+<li>open: enabled. At this point, Width represents the long side of the video, and Height represents the short side of the video;</li>
+<li>close: closed. At this point, Width represents the video width, and Height indicates the video height.</li>
 Default value: open.
- * @method void setResolutionAdaptive(string $ResolutionAdaptive) Set Resolution adaptive, optional values:
-<li>open: open, at this time, Width represents the long side of the video, and Height represents the short side of the video;</li>
-<li>close: closed, at this time , Width represents the width of the video, and Height represents the height of the video. </li>
+ * @method void setResolutionAdaptive(string $ResolutionAdaptive) Set Resolution adaptation. Available values:
+<li>open: enabled. At this point, Width represents the long side of the video, and Height represents the short side of the video;</li>
+<li>close: closed. At this point, Width represents the video width, and Height indicates the video height.</li>
 Default value: open.
- * @method integer getWidth() Obtain Resolution adaptive, optional values:
-<li>open: open, at this time, Width represents the long side of the video, and Height represents the short side of the video;</li>
-<li>close: closed, at this time , Width represents the width of the video, and Height represents the height of the video. </li>
-Default value: open.
- * @method void setWidth(integer $Width) Set Resolution adaptive, optional values:
-<li>open: open, at this time, Width represents the long side of the video, and Height represents the short side of the video;</li>
-<li>close: closed, at this time , Width represents the width of the video, and Height represents the height of the video. </li>
-Default value: open.
- * @method integer getHeight() Obtain The maximum value of the video stream height (or short side), value range: 0 and [128, 4096], unit: px. 
-<li>When Width and Height are both 0, the resolution is based on the base resolution;</li>
-<li>When Width is 0 and Height is non-0, Width is scaled according to the base resolution;</li> li>
-<li>When Width is non-0 and Height is 0, the Height is scaled according to the base resolution; </li>
-<li>When both Width and Height are non-0, the resolution is specified by the user. </li>
+ * @method integer getWidth() Obtain Maximum value of the video stream width (or long edge) in px. Value range: 0 and [128, 4096].
+<li>If both Width and Height are 0, the base resolution is used.</li>
+<li>If Width is 0 but Height is not 0, the width will be scaled based on the benchmark resolution ratio.</li>
+<li>If Width is not 0 but Height is 0, the height will be scaled based on the benchmark resolution ratio.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
 Default value: 0.
- * @method void setHeight(integer $Height) Set The maximum value of the video stream height (or short side), value range: 0 and [128, 4096], unit: px. 
-<li>When Width and Height are both 0, the resolution is based on the base resolution;</li>
-<li>When Width is 0 and Height is non-0, Width is scaled according to the base resolution;</li> li>
-<li>When Width is non-0 and Height is 0, the Height is scaled according to the base resolution; </li>
-<li>When both Width and Height are non-0, the resolution is specified by the user. </li>
+ * @method void setWidth(integer $Width) Set Maximum value of the video stream width (or long edge) in px. Value range: 0 and [128, 4096].
+<li>If both Width and Height are 0, the base resolution is used.</li>
+<li>If Width is 0 but Height is not 0, the width will be scaled based on the benchmark resolution ratio.</li>
+<li>If Width is not 0 but Height is 0, the height will be scaled based on the benchmark resolution ratio.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
 Default value: 0.
- * @method integer getFps() Obtain Video frame rate, value range: [0, 100], unit: Hz. 
-When the value is 0, the frame rate will be automatically set for the video. 
-The default value is 0.
- * @method void setFps(integer $Fps) Set Video frame rate, value range: [0, 100], unit: Hz. 
-When the value is 0, the frame rate will be automatically set for the video. 
-The default value is 0.
+ * @method integer getHeight() Obtain Maximum height (or short side) of the video stream. Value range: 0 and [128, 4096]. Unit: px.
+<li>If both Width and Height are 0, the base resolution is used.</li>
+<li>If Width is 0 but Height is not 0, the width will be scaled based on the benchmark resolution ratio.</li>
+<li>If Width is not 0 but Height is 0, the height will be scaled based on the benchmark resolution ratio.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
+Default value: 0.
+ * @method void setHeight(integer $Height) Set Maximum height (or short side) of the video stream. Value range: 0 and [128, 4096]. Unit: px.
+<li>If both Width and Height are 0, the base resolution is used.</li>
+<li>If Width is 0 but Height is not 0, the width will be scaled based on the benchmark resolution ratio.</li>
+<li>If Width is not 0 but Height is 0, the height will be scaled based on the benchmark resolution ratio.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
+Default value: 0.
+ * @method integer getFps() Obtain Video frame rate. Value range: [0, 100]. Unit: Hz.
+When the value is 0, the frame rate is automatically set for the video.
+Default value: 0.
+ * @method void setFps(integer $Fps) Set Video frame rate. Value range: [0, 100]. Unit: Hz.
+When the value is 0, the frame rate is automatically set for the video.
+Default value: 0.
  */
 class EditMediaVideoStream extends AbstractModel
 {
     /**
-     * @var string The encoding format of the video stream, optional values:
+     * @var string Encoding format for video streams. Optional values:
 <li>libx264: H.264 encoding;</li>
 <li>libx265: H.265 encoding;</li>
 <li>av1: AOMedia Video 1 encoding;</li>
-<li>H.266: H.266 encoding. </li>
+<li>H.266: H.266 encoding.</li>
      */
     public $Codec;
 
     /**
-     * @var integer The bit rate of the video stream, value range: 0 and [128, 35000], unit: kbps. 
-When the value is 0 or left blank, it means automatically selecting the best video bit rate.
+     * @var integer Bitrate of video stream. Value range: 0 and [128, 100000]. Unit: kbps.
+When the value is 0 or not specified, VOD automatically sets the bitrate.
      */
     public $Bitrate;
 
     /**
-     * @var string Resolution adaptive, optional values:
-<li>open: open, at this time, Width represents the long side of the video, and Height represents the short side of the video;</li>
-<li>close: closed, at this time , Width represents the width of the video, and Height represents the height of the video. </li>
+     * @var string Resolution adaptation. Available values:
+<li>open: enabled. At this point, Width represents the long side of the video, and Height represents the short side of the video;</li>
+<li>close: closed. At this point, Width represents the video width, and Height indicates the video height.</li>
 Default value: open.
      */
     public $ResolutionAdaptive;
 
     /**
-     * @var integer Resolution adaptive, optional values:
-<li>open: open, at this time, Width represents the long side of the video, and Height represents the short side of the video;</li>
-<li>close: closed, at this time , Width represents the width of the video, and Height represents the height of the video. </li>
-Default value: open.
+     * @var integer Maximum value of the video stream width (or long edge) in px. Value range: 0 and [128, 4096].
+<li>If both Width and Height are 0, the base resolution is used.</li>
+<li>If Width is 0 but Height is not 0, the width will be scaled based on the benchmark resolution ratio.</li>
+<li>If Width is not 0 but Height is 0, the height will be scaled based on the benchmark resolution ratio.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
+Default value: 0.
      */
     public $Width;
 
     /**
-     * @var integer The maximum value of the video stream height (or short side), value range: 0 and [128, 4096], unit: px. 
-<li>When Width and Height are both 0, the resolution is based on the base resolution;</li>
-<li>When Width is 0 and Height is non-0, Width is scaled according to the base resolution;</li> li>
-<li>When Width is non-0 and Height is 0, the Height is scaled according to the base resolution; </li>
-<li>When both Width and Height are non-0, the resolution is specified by the user. </li>
+     * @var integer Maximum height (or short side) of the video stream. Value range: 0 and [128, 4096]. Unit: px.
+<li>If both Width and Height are 0, the base resolution is used.</li>
+<li>If Width is 0 but Height is not 0, the width will be scaled based on the benchmark resolution ratio.</li>
+<li>If Width is not 0 but Height is 0, the height will be scaled based on the benchmark resolution ratio.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
 Default value: 0.
      */
     public $Height;
 
     /**
-     * @var integer Video frame rate, value range: [0, 100], unit: Hz. 
-When the value is 0, the frame rate will be automatically set for the video. 
-The default value is 0.
+     * @var integer Video frame rate. Value range: [0, 100]. Unit: Hz.
+When the value is 0, the frame rate is automatically set for the video.
+Default value: 0.
      */
     public $Fps;
 
     /**
-     * @param string $Codec The encoding format of the video stream, optional values:
+     * @param string $Codec Encoding format for video streams. Optional values:
 <li>libx264: H.264 encoding;</li>
 <li>libx265: H.265 encoding;</li>
 <li>av1: AOMedia Video 1 encoding;</li>
-<li>H.266: H.266 encoding. </li>
-     * @param integer $Bitrate The bit rate of the video stream, value range: 0 and [128, 35000], unit: kbps. 
-When the value is 0 or left blank, it means automatically selecting the best video bit rate.
-     * @param string $ResolutionAdaptive Resolution adaptive, optional values:
-<li>open: open, at this time, Width represents the long side of the video, and Height represents the short side of the video;</li>
-<li>close: closed, at this time , Width represents the width of the video, and Height represents the height of the video. </li>
+<li>H.266: H.266 encoding.</li>
+     * @param integer $Bitrate Bitrate of video stream. Value range: 0 and [128, 100000]. Unit: kbps.
+When the value is 0 or not specified, VOD automatically sets the bitrate.
+     * @param string $ResolutionAdaptive Resolution adaptation. Available values:
+<li>open: enabled. At this point, Width represents the long side of the video, and Height represents the short side of the video;</li>
+<li>close: closed. At this point, Width represents the video width, and Height indicates the video height.</li>
 Default value: open.
-     * @param integer $Width Resolution adaptive, optional values:
-<li>open: open, at this time, Width represents the long side of the video, and Height represents the short side of the video;</li>
-<li>close: closed, at this time , Width represents the width of the video, and Height represents the height of the video. </li>
-Default value: open.
-     * @param integer $Height The maximum value of the video stream height (or short side), value range: 0 and [128, 4096], unit: px. 
-<li>When Width and Height are both 0, the resolution is based on the base resolution;</li>
-<li>When Width is 0 and Height is non-0, Width is scaled according to the base resolution;</li> li>
-<li>When Width is non-0 and Height is 0, the Height is scaled according to the base resolution; </li>
-<li>When both Width and Height are non-0, the resolution is specified by the user. </li>
+     * @param integer $Width Maximum value of the video stream width (or long edge) in px. Value range: 0 and [128, 4096].
+<li>If both Width and Height are 0, the base resolution is used.</li>
+<li>If Width is 0 but Height is not 0, the width will be scaled based on the benchmark resolution ratio.</li>
+<li>If Width is not 0 but Height is 0, the height will be scaled based on the benchmark resolution ratio.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
 Default value: 0.
-     * @param integer $Fps Video frame rate, value range: [0, 100], unit: Hz. 
-When the value is 0, the frame rate will be automatically set for the video. 
-The default value is 0.
+     * @param integer $Height Maximum height (or short side) of the video stream. Value range: 0 and [128, 4096]. Unit: px.
+<li>If both Width and Height are 0, the base resolution is used.</li>
+<li>If Width is 0 but Height is not 0, the width will be scaled based on the benchmark resolution ratio.</li>
+<li>If Width is not 0 but Height is 0, the height will be scaled based on the benchmark resolution ratio.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
+Default value: 0.
+     * @param integer $Fps Video frame rate. Value range: [0, 100]. Unit: Hz.
+When the value is 0, the frame rate is automatically set for the video.
+Default value: 0.
      */
     function __construct()
     {

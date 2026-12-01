@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCnName(string $CnName) Set Name in Chinese
  * @method string getEnName() Obtain Name in English
  * @method void setEnName(string $EnName) Set Name in English
- * @method string getTelexCode() Obtain Telecode for the name in Chinese
- * @method void setTelexCode(string $TelexCode) Set Telecode for the name in Chinese
+ * @method string getTelexCode() Obtain Telecode of the name in Chinese
+ * @method void setTelexCode(string $TelexCode) Set Telecode of the name in Chinese
  * @method string getSex() Obtain Gender. Valid values: Male, Female
  * @method void setSex(string $Sex) Set Gender. Valid values: Male, Female
  * @method string getBirthday() Obtain Date of birth
@@ -42,10 +42,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIdNum(string $IdNum) Set Identity card number
  * @method string getSymbol() Obtain Document symbol, i.e., the symbol under the date of birth, such as "***AZ"
  * @method void setSymbol(string $Symbol) Set Document symbol, i.e., the symbol under the date of birth, such as "***AZ"
- * @method string getFirstIssueDate() Obtain First issue date
- * @method void setFirstIssueDate(string $FirstIssueDate) Set First issue date
- * @method string getCurrentIssueDate() Obtain Last receipt date
- * @method void setCurrentIssueDate(string $CurrentIssueDate) Set Last receipt date
+ * @method string getFirstIssueDate() Obtain Date of first issue
+ * @method void setFirstIssueDate(string $FirstIssueDate) Set Date of first issue
+ * @method string getCurrentIssueDate() Obtain Date of last receipt
+ * @method void setCurrentIssueDate(string $CurrentIssueDate) Set Date of last receipt
  * @method integer getFakeDetectResult() Obtain Authenticity check.
 0: unable to judge (because the image is blurred, incomplete, reflective, too dark, etc.);
 1: forged;
@@ -56,34 +56,38 @@ Note: this field may return null, indicating that no valid values can be obtaine
 1: forged;
 2: authentic.
 Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getHeadImage() Obtain Base64-encoded identity photo
+ * @method string getHeadImage() Obtain Base64-encoded large primary portrait photo from the left side of the new-generation Hong Kong Identity Card.
 Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setHeadImage(string $HeadImage) Set Base64-encoded identity photo
+ * @method void setHeadImage(string $HeadImage) Set Base64-encoded large primary portrait photo from the left side of the new-generation Hong Kong Identity Card.
 Note: this field may return null, indicating that no valid values can be obtained.
- * @method array getWarningCode() Obtain Multiple alarm codes. If the ID card is spoofed, photocopied, or photoshopped, the corresponding alarm code will be returned.
--9102: Alarm for photocopied document
--9103: Alarm for spoofed document
- * @method void setWarningCode(array $WarningCode) Set Multiple alarm codes. If the ID card is spoofed, photocopied, or photoshopped, the corresponding alarm code will be returned.
--9102: Alarm for photocopied document
--9103: Alarm for spoofed document
+ * @method string getSmallHeadImage() Obtain Base64-encoded small secondary portrait photo from the right side of the new-generation Hong Kong Identity Card.
+Note: this field may return null, indicating that no valid values can be obtained.
+ * @method void setSmallHeadImage(string $SmallHeadImage) Set Base64-encoded small secondary portrait photo from the right side of the new-generation Hong Kong Identity Card.
+Note: this field may return null, indicating that no valid values can be obtained.
+ * @method array getWarningCode() Obtain This field is deprecated and will always return an empty array. Usage is not recommended.
+ * @method void setWarningCode(array $WarningCode) Set This field is deprecated and will always return an empty array. Usage is not recommended.
  * @method array getWarnCardInfos() Obtain Card Warning Information
 
--9101 Alarm for covered certificate,
--9102 Alarm for photocopied certificate,
--9103 Alarm for photographed certificate,
--9104 Alarm for PS certificate,
--9107 Alarm for reflective certificate,
--9108 Alarm for blurry image,
--9109 This capability is not enabled.
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate 
+-9109 This capability is not enabled. Please contact customer support to activate the alert service.
  * @method void setWarnCardInfos(array $WarnCardInfos) Set Card Warning Information
 
--9101 Alarm for covered certificate,
--9102 Alarm for photocopied certificate,
--9103 Alarm for photographed certificate,
--9104 Alarm for PS certificate,
--9107 Alarm for reflective certificate,
--9108 Alarm for blurry image,
--9109 This capability is not enabled.
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate 
+-9109 This capability is not enabled. Please contact customer support to activate the alert service.
+ * @method string getWindowEmbeddedText() Obtain Text information incorporated within the laser-perforated see-through window on the new-generation Hong Kong Identity Card.
+ * @method void setWindowEmbeddedText(string $WindowEmbeddedText) Set Text information incorporated within the laser-perforated see-through window on the new-generation Hong Kong Identity Card.
+ * @method string getHKIDVersion() Obtain Versions of the Hong Kong Identity Card: HKID-2018, HKID-2003.
+ * @method void setHKIDVersion(string $HKIDVersion) Set Versions of the Hong Kong Identity Card: HKID-2018, HKID-2003.
  * @method string getRequestId() Obtain The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  * @method void setRequestId(string $RequestId) Set The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  */
@@ -100,7 +104,7 @@ class HKIDCardOCRResponse extends AbstractModel
     public $EnName;
 
     /**
-     * @var string Telecode for the name in Chinese
+     * @var string Telecode of the name in Chinese
      */
     public $TelexCode;
 
@@ -133,12 +137,12 @@ class HKIDCardOCRResponse extends AbstractModel
     public $Symbol;
 
     /**
-     * @var string First issue date
+     * @var string Date of first issue
      */
     public $FirstIssueDate;
 
     /**
-     * @var string Last receipt date
+     * @var string Date of last receipt
      */
     public $CurrentIssueDate;
 
@@ -153,15 +157,19 @@ Note: this field may return null, indicating that no valid values can be obtaine
     public $FakeDetectResult;
 
     /**
-     * @var string Base64-encoded identity photo
+     * @var string Base64-encoded large primary portrait photo from the left side of the new-generation Hong Kong Identity Card.
 Note: this field may return null, indicating that no valid values can be obtained.
      */
     public $HeadImage;
 
     /**
-     * @var array Multiple alarm codes. If the ID card is spoofed, photocopied, or photoshopped, the corresponding alarm code will be returned.
--9102: Alarm for photocopied document
--9103: Alarm for spoofed document
+     * @var string Base64-encoded small secondary portrait photo from the right side of the new-generation Hong Kong Identity Card.
+Note: this field may return null, indicating that no valid values can be obtained.
+     */
+    public $SmallHeadImage;
+
+    /**
+     * @var array This field is deprecated and will always return an empty array. Usage is not recommended.
      * @deprecated
      */
     public $WarningCode;
@@ -169,15 +177,25 @@ Note: this field may return null, indicating that no valid values can be obtaine
     /**
      * @var array Card Warning Information
 
--9101 Alarm for covered certificate,
--9102 Alarm for photocopied certificate,
--9103 Alarm for photographed certificate,
--9104 Alarm for PS certificate,
--9107 Alarm for reflective certificate,
--9108 Alarm for blurry image,
--9109 This capability is not enabled.
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate 
+-9109 This capability is not enabled. Please contact customer support to activate the alert service.
      */
     public $WarnCardInfos;
+
+    /**
+     * @var string Text information incorporated within the laser-perforated see-through window on the new-generation Hong Kong Identity Card.
+     */
+    public $WindowEmbeddedText;
+
+    /**
+     * @var string Versions of the Hong Kong Identity Card: HKID-2018, HKID-2003.
+     */
+    public $HKIDVersion;
 
     /**
      * @var string The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
@@ -187,7 +205,7 @@ Note: this field may return null, indicating that no valid values can be obtaine
     /**
      * @param string $CnName Name in Chinese
      * @param string $EnName Name in English
-     * @param string $TelexCode Telecode for the name in Chinese
+     * @param string $TelexCode Telecode of the name in Chinese
      * @param string $Sex Gender. Valid values: Male, Female
      * @param string $Birthday Date of birth
      * @param integer $Permanent Permanent identity card.
@@ -196,27 +214,29 @@ Note: this field may return null, indicating that no valid values can be obtaine
 -1: unknown.
      * @param string $IdNum Identity card number
      * @param string $Symbol Document symbol, i.e., the symbol under the date of birth, such as "***AZ"
-     * @param string $FirstIssueDate First issue date
-     * @param string $CurrentIssueDate Last receipt date
+     * @param string $FirstIssueDate Date of first issue
+     * @param string $CurrentIssueDate Date of last receipt
      * @param integer $FakeDetectResult Authenticity check.
 0: unable to judge (because the image is blurred, incomplete, reflective, too dark, etc.);
 1: forged;
 2: authentic.
 Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $HeadImage Base64-encoded identity photo
+     * @param string $HeadImage Base64-encoded large primary portrait photo from the left side of the new-generation Hong Kong Identity Card.
 Note: this field may return null, indicating that no valid values can be obtained.
-     * @param array $WarningCode Multiple alarm codes. If the ID card is spoofed, photocopied, or photoshopped, the corresponding alarm code will be returned.
--9102: Alarm for photocopied document
--9103: Alarm for spoofed document
+     * @param string $SmallHeadImage Base64-encoded small secondary portrait photo from the right side of the new-generation Hong Kong Identity Card.
+Note: this field may return null, indicating that no valid values can be obtained.
+     * @param array $WarningCode This field is deprecated and will always return an empty array. Usage is not recommended.
      * @param array $WarnCardInfos Card Warning Information
 
--9101 Alarm for covered certificate,
--9102 Alarm for photocopied certificate,
--9103 Alarm for photographed certificate,
--9104 Alarm for PS certificate,
--9107 Alarm for reflective certificate,
--9108 Alarm for blurry image,
--9109 This capability is not enabled.
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate 
+-9109 This capability is not enabled. Please contact customer support to activate the alert service.
+     * @param string $WindowEmbeddedText Text information incorporated within the laser-perforated see-through window on the new-generation Hong Kong Identity Card.
+     * @param string $HKIDVersion Versions of the Hong Kong Identity Card: HKID-2018, HKID-2003.
      * @param string $RequestId The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
      */
     function __construct()
@@ -280,12 +300,24 @@ Note: this field may return null, indicating that no valid values can be obtaine
             $this->HeadImage = $param["HeadImage"];
         }
 
+        if (array_key_exists("SmallHeadImage",$param) and $param["SmallHeadImage"] !== null) {
+            $this->SmallHeadImage = $param["SmallHeadImage"];
+        }
+
         if (array_key_exists("WarningCode",$param) and $param["WarningCode"] !== null) {
             $this->WarningCode = $param["WarningCode"];
         }
 
         if (array_key_exists("WarnCardInfos",$param) and $param["WarnCardInfos"] !== null) {
             $this->WarnCardInfos = $param["WarnCardInfos"];
+        }
+
+        if (array_key_exists("WindowEmbeddedText",$param) and $param["WindowEmbeddedText"] !== null) {
+            $this->WindowEmbeddedText = $param["WindowEmbeddedText"];
+        }
+
+        if (array_key_exists("HKIDVersion",$param) and $param["HKIDVersion"] !== null) {
+            $this->HKIDVersion = $param["HKIDVersion"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

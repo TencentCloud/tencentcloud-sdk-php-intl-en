@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameters for detecting video mosaic.
+ * Control parameters for video frame mosaic detection.
  *
- * @method string getSwitch() Obtain Video mosaic inspection switch, optional values:
+ * @method string getSwitch() Obtain Video frame mosaic detection switch. Available values:
 <li>ON: enabled;</li>
-<li>OFF: disabled.</li>
- * @method void setSwitch(string $Switch) Set Video mosaic inspection switch, optional values:
+<li>OFF: disabled</li>
+ * @method void setSwitch(string $Switch) Set Video frame mosaic detection switch. Available values:
 <li>ON: enabled;</li>
-<li>OFF: disabled.</li>
+<li>OFF: disabled</li>
  */
 class MosaicConfigureInfo extends AbstractModel
 {
     /**
-     * @var string Video mosaic inspection switch, optional values:
+     * @var string Video frame mosaic detection switch. Available values:
 <li>ON: enabled;</li>
-<li>OFF: disabled.</li>
+<li>OFF: disabled</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Video mosaic inspection switch, optional values:
+     * @param string $Switch Video frame mosaic detection switch. Available values:
 <li>ON: enabled;</li>
-<li>OFF: disabled.</li>
+<li>OFF: disabled</li>
      */
     function __construct()
     {

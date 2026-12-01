@@ -18,36 +18,28 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Origin-pull request parameters configuration.
+ * Origin-pull request configuration parameters.
  *
- * @method UpstreamRequestQueryString getQueryString() Obtain Query string configuration. optional. if not provided, it will not be configured.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setQueryString(UpstreamRequestQueryString $QueryString) Set Query string configuration. optional. if not provided, it will not be configured.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method UpstreamRequestCookie getCookie() Obtain Cookie configuration. optional. if not provided, it will not be configured.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setCookie(UpstreamRequestCookie $Cookie) Set Cookie configuration. optional. if not provided, it will not be configured.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+ * @method UpstreamRequestQueryString getQueryString() Obtain String configuration query. This is an optional configuration. No configuration is applied if this parameter is left empty.
+ * @method void setQueryString(UpstreamRequestQueryString $QueryString) Set String configuration query. This is an optional configuration. No configuration is applied if this parameter is left empty.
+ * @method UpstreamRequestCookie getCookie() Obtain Cookie configuration. This is an optional configuration item. Leaving it blank means no configuration.
+ * @method void setCookie(UpstreamRequestCookie $Cookie) Set Cookie configuration. This is an optional configuration item. Leaving it blank means no configuration.
  */
 class UpstreamRequestParameters extends AbstractModel
 {
     /**
-     * @var UpstreamRequestQueryString Query string configuration. optional. if not provided, it will not be configured.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var UpstreamRequestQueryString String configuration query. This is an optional configuration. No configuration is applied if this parameter is left empty.
      */
     public $QueryString;
 
     /**
-     * @var UpstreamRequestCookie Cookie configuration. optional. if not provided, it will not be configured.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var UpstreamRequestCookie Cookie configuration. This is an optional configuration item. Leaving it blank means no configuration.
      */
     public $Cookie;
 
     /**
-     * @param UpstreamRequestQueryString $QueryString Query string configuration. optional. if not provided, it will not be configured.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param UpstreamRequestCookie $Cookie Cookie configuration. optional. if not provided, it will not be configured.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @param UpstreamRequestQueryString $QueryString String configuration query. This is an optional configuration. No configuration is applied if this parameter is left empty.
+     * @param UpstreamRequestCookie $Cookie Cookie configuration. This is an optional configuration item. Leaving it blank means no configuration.
      */
     function __construct()
     {

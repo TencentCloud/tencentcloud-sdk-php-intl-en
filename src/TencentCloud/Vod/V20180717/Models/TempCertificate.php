@@ -18,26 +18,26 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Temporary credential
+ * Temporary credentials
  *
- * @method string getSecretId() Obtain Temporary security certificate ID.
- * @method void setSecretId(string $SecretId) Set Temporary security certificate ID.
- * @method string getSecretKey() Obtain Temporary security certificate `Key`.
- * @method void setSecretKey(string $SecretKey) Set Temporary security certificate `Key`.
+ * @method string getSecretId() Obtain Temporary security credential Id.
+ * @method void setSecretId(string $SecretId) Set Temporary security credential Id.
+ * @method string getSecretKey() Obtain Temporary security credential Key.
+ * @method void setSecretKey(string $SecretKey) Set Temporary security credential Key.
  * @method string getToken() Obtain Token value.
  * @method void setToken(string $Token) Set Token value.
- * @method integer getExpiredTime() Obtain Certificate expiration time. A Unix timestamp will be returned which is accurate down to the second.
- * @method void setExpiredTime(integer $ExpiredTime) Set Certificate expiration time. A Unix timestamp will be returned which is accurate down to the second.
+ * @method integer getExpiredTime() Obtain The time when the certificate is invalid. Return a Unix timestamp accurate to the second.
+ * @method void setExpiredTime(integer $ExpiredTime) Set The time when the certificate is invalid. Return a Unix timestamp accurate to the second.
  */
 class TempCertificate extends AbstractModel
 {
     /**
-     * @var string Temporary security certificate ID.
+     * @var string Temporary security credential Id.
      */
     public $SecretId;
 
     /**
-     * @var string Temporary security certificate `Key`.
+     * @var string Temporary security credential Key.
      */
     public $SecretKey;
 
@@ -47,15 +47,15 @@ class TempCertificate extends AbstractModel
     public $Token;
 
     /**
-     * @var integer Certificate expiration time. A Unix timestamp will be returned which is accurate down to the second.
+     * @var integer The time when the certificate is invalid. Return a Unix timestamp accurate to the second.
      */
     public $ExpiredTime;
 
     /**
-     * @param string $SecretId Temporary security certificate ID.
-     * @param string $SecretKey Temporary security certificate `Key`.
+     * @param string $SecretId Temporary security credential Id.
+     * @param string $SecretKey Temporary security credential Key.
      * @param string $Token Token value.
-     * @param integer $ExpiredTime Certificate expiration time. A Unix timestamp will be returned which is accurate down to the second.
+     * @param integer $ExpiredTime The time when the certificate is invalid. Return a Unix timestamp accurate to the second.
      */
     function __construct()
     {

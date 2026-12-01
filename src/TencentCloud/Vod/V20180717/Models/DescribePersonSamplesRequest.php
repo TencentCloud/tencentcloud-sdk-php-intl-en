@@ -20,86 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribePersonSamples request structure.
  *
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getType() Obtain Type of samples to pull. Valid values:
-<li>UserDefine: custom sample library</li>
-<li>Default: default sample library</li>
-
-Default value: UserDefine. Samples in the custom sample library will be pulled.
-Note: samples from the default library can only be pulled by providing the name or both the ID and name of a sample. Only one face image will be returned.
- * @method void setType(string $Type) Set Type of samples to pull. Valid values:
-<li>UserDefine: custom sample library</li>
-<li>Default: default sample library</li>
-
-Default value: UserDefine. Samples in the custom sample library will be pulled.
-Note: samples from the default library can only be pulled by providing the name or both the ID and name of a sample. Only one face image will be returned.
- * @method array getPersonIds() Obtain IDs of samples. Array length limit: 100.
- * @method void setPersonIds(array $PersonIds) Set IDs of samples. Array length limit: 100.
- * @method array getNames() Obtain Names of samples. Array length limit: 20.
- * @method void setNames(array $Names) Set Names of samples. Array length limit: 20.
- * @method array getTags() Obtain Tags of a sample. Array length limit: 20.
- * @method void setTags(array $Tags) Set Tags of a sample. Array length limit: 20.
- * @method integer getOffset() Obtain Pagination offset. Default value: 0.
- * @method void setOffset(integer $Offset) Set Pagination offset. Default value: 0.
- * @method integer getLimit() Obtain Number of entries to be returned. Default value: 100. Maximum value: 100.
- * @method void setLimit(integer $Limit) Set Number of entries to be returned. Default value: 100. Maximum value: 100.
+ * @method integer getSubAppId() Obtain <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate VOD services from December 25, 2023, if they access resources in VOD applications (whether the default application or a newly created application), this field must be filled in as the application ID.</b></p>
+ * @method void setSubAppId(integer $SubAppId) Set <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate VOD services from December 25, 2023, if they access resources in VOD applications (whether the default application or a newly created application), this field must be filled in as the application ID.</b></p>
+ * @method string getType() Obtain <p>Pulled material type. Available values:</p><li>UserDefine: user-customized material library;</li><li>Default: default sample library.</li><p>Default value: UserDefine, which pulls materials from the user-customized material library.<br>Description: If pulling from the default sample library, you can only pull by material name or material ID + material name, and only one facial features image is returned.</p>
+ * @method void setType(string $Type) Set <p>Pulled material type. Available values:</p><li>UserDefine: user-customized material library;</li><li>Default: default sample library.</li><p>Default value: UserDefine, which pulls materials from the user-customized material library.<br>Description: If pulling from the default sample library, you can only pull by material name or material ID + material name, and only one facial features image is returned.</p>
+ * @method array getPersonIds() Obtain <p>Material ID. Array length limit: 100.</p>
+ * @method void setPersonIds(array $PersonIds) Set <p>Material ID. Array length limit: 100.</p>
+ * @method array getNames() Obtain <p>Material name. Array length limit: 20.</p>
+ * @method void setNames(array $Names) Set <p>Material name. Array length limit: 20.</p>
+ * @method array getTags() Obtain <p>Material tag. Array length limit: 20.</p>
+ * @method void setTags(array $Tags) Set <p>Material tag. Array length limit: 20.</p>
+ * @method integer getOffset() Obtain <p>Paging offset. Default value: 0.</p>
+ * @method void setOffset(integer $Offset) Set <p>Paging offset. Default value: 0.</p>
+ * @method integer getLimit() Obtain <p>Number of returned entries. Default value: 100. Maximum value: 100.</p>
+ * @method void setLimit(integer $Limit) Set <p>Number of returned entries. Default value: 100. Maximum value: 100.</p>
  */
 class DescribePersonSamplesRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate VOD services from December 25, 2023, if they access resources in VOD applications (whether the default application or a newly created application), this field must be filled in as the application ID.</b></p>
      */
     public $SubAppId;
 
     /**
-     * @var string Type of samples to pull. Valid values:
-<li>UserDefine: custom sample library</li>
-<li>Default: default sample library</li>
-
-Default value: UserDefine. Samples in the custom sample library will be pulled.
-Note: samples from the default library can only be pulled by providing the name or both the ID and name of a sample. Only one face image will be returned.
+     * @var string <p>Pulled material type. Available values:</p><li>UserDefine: user-customized material library;</li><li>Default: default sample library.</li><p>Default value: UserDefine, which pulls materials from the user-customized material library.<br>Description: If pulling from the default sample library, you can only pull by material name or material ID + material name, and only one facial features image is returned.</p>
      */
     public $Type;
 
     /**
-     * @var array IDs of samples. Array length limit: 100.
+     * @var array <p>Material ID. Array length limit: 100.</p>
      */
     public $PersonIds;
 
     /**
-     * @var array Names of samples. Array length limit: 20.
+     * @var array <p>Material name. Array length limit: 20.</p>
      */
     public $Names;
 
     /**
-     * @var array Tags of a sample. Array length limit: 20.
+     * @var array <p>Material tag. Array length limit: 20.</p>
      */
     public $Tags;
 
     /**
-     * @var integer Pagination offset. Default value: 0.
+     * @var integer <p>Paging offset. Default value: 0.</p>
      */
     public $Offset;
 
     /**
-     * @var integer Number of entries to be returned. Default value: 100. Maximum value: 100.
+     * @var integer <p>Number of returned entries. Default value: 100. Maximum value: 100.</p>
      */
     public $Limit;
 
     /**
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $Type Type of samples to pull. Valid values:
-<li>UserDefine: custom sample library</li>
-<li>Default: default sample library</li>
-
-Default value: UserDefine. Samples in the custom sample library will be pulled.
-Note: samples from the default library can only be pulled by providing the name or both the ID and name of a sample. Only one face image will be returned.
-     * @param array $PersonIds IDs of samples. Array length limit: 100.
-     * @param array $Names Names of samples. Array length limit: 20.
-     * @param array $Tags Tags of a sample. Array length limit: 20.
-     * @param integer $Offset Pagination offset. Default value: 0.
-     * @param integer $Limit Number of entries to be returned. Default value: 100. Maximum value: 100.
+     * @param integer $SubAppId <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate VOD services from December 25, 2023, if they access resources in VOD applications (whether the default application or a newly created application), this field must be filled in as the application ID.</b></p>
+     * @param string $Type <p>Pulled material type. Available values:</p><li>UserDefine: user-customized material library;</li><li>Default: default sample library.</li><p>Default value: UserDefine, which pulls materials from the user-customized material library.<br>Description: If pulling from the default sample library, you can only pull by material name or material ID + material name, and only one facial features image is returned.</p>
+     * @param array $PersonIds <p>Material ID. Array length limit: 100.</p>
+     * @param array $Names <p>Material name. Array length limit: 20.</p>
+     * @param array $Tags <p>Material tag. Array length limit: 20.</p>
+     * @param integer $Offset <p>Paging offset. Default value: 0.</p>
+     * @param integer $Limit <p>Number of returned entries. Default value: 100. Maximum value: 100.</p>
      */
     function __construct()
     {

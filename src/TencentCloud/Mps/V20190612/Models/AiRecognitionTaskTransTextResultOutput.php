@@ -18,28 +18,28 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The translation result.
+ * Translation result.
  *
- * @method array getSegmentSet() Obtain The translated segments.
- * @method void setSegmentSet(array $SegmentSet) Set The translated segments.
- * @method string getSubtitlePath() Obtain The subtitle URL.
- * @method void setSubtitlePath(string $SubtitlePath) Set The subtitle URL.
+ * @method array getSegmentSet() Obtain <p>List of segments for translation.</p>
+ * @method void setSegmentSet(array $SegmentSet) Set <p>List of segments for translation.</p>
+ * @method string getSubtitlePath() Obtain <p>Subtitle file URL.</p>
+ * @method void setSubtitlePath(string $SubtitlePath) Set <p>Subtitle file URL.</p>
  */
 class AiRecognitionTaskTransTextResultOutput extends AbstractModel
 {
     /**
-     * @var array The translated segments.
+     * @var array <p>List of segments for translation.</p>
      */
     public $SegmentSet;
 
     /**
-     * @var string The subtitle URL.
+     * @var string <p>Subtitle file URL.</p>
      */
     public $SubtitlePath;
 
     /**
-     * @param array $SegmentSet The translated segments.
-     * @param string $SubtitlePath The subtitle URL.
+     * @param array $SegmentSet <p>List of segments for translation.</p>
+     * @param string $SubtitlePath <p>Subtitle file URL.</p>
      */
     function __construct()
     {

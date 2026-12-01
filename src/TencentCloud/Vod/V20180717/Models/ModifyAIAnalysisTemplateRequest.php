@@ -20,82 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyAIAnalysisTemplate request structure.
  *
- * @method integer getDefinition() Obtain Unique ID of video content analysis template.
- * @method void setDefinition(integer $Definition) Set Unique ID of video content analysis template.
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getName() Obtain Video content analysis template name. Length limit: 64 characters.
- * @method void setName(string $Name) Set Video content analysis template name. Length limit: 64 characters.
- * @method string getComment() Obtain Video content analysis template description. Length limit: 256 characters.
- * @method void setComment(string $Comment) Set Video content analysis template description. Length limit: 256 characters.
- * @method ClassificationConfigureInfoForUpdate getClassificationConfigure() Obtain Control parameter of intelligent categorization task.
- * @method void setClassificationConfigure(ClassificationConfigureInfoForUpdate $ClassificationConfigure) Set Control parameter of intelligent categorization task.
- * @method TagConfigureInfoForUpdate getTagConfigure() Obtain Control parameter of intelligent tagging task.
- * @method void setTagConfigure(TagConfigureInfoForUpdate $TagConfigure) Set Control parameter of intelligent tagging task.
- * @method CoverConfigureInfoForUpdate getCoverConfigure() Obtain Control parameter of intelligent cover generating task.
- * @method void setCoverConfigure(CoverConfigureInfoForUpdate $CoverConfigure) Set Control parameter of intelligent cover generating task.
- * @method FrameTagConfigureInfoForUpdate getFrameTagConfigure() Obtain Control parameter of intelligent frame-specific tagging task.
- * @method void setFrameTagConfigure(FrameTagConfigureInfoForUpdate $FrameTagConfigure) Set Control parameter of intelligent frame-specific tagging task.
- * @method HighlightsConfigureInfoForUpdate getHighlightConfigure() Obtain Control parameter of an intelligent highlight generating task.
- * @method void setHighlightConfigure(HighlightsConfigureInfoForUpdate $HighlightConfigure) Set Control parameter of an intelligent highlight generating task.
+ * @method integer getDefinition() Obtain Audio and video content analysis template unique identifier.
+ * @method void setDefinition(integer $Definition) Set Audio and video content analysis template unique identifier.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services from December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services from December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method string getName() Obtain Audio and video content analysis template name, with a length limit of 64 characters.
+ * @method void setName(string $Name) Set Audio and video content analysis template name, with a length limit of 64 characters.
+ * @method string getComment() Obtain Audio and video content analysis template description, with a length limit of 256 characters.
+ * @method void setComment(string $Comment) Set Audio and video content analysis template description, with a length limit of 256 characters.
+ * @method ClassificationConfigureInfoForUpdate getClassificationConfigure() Obtain Intelligent classification task control parameters.
+ * @method void setClassificationConfigure(ClassificationConfigureInfoForUpdate $ClassificationConfigure) Set Intelligent classification task control parameters.
+ * @method TagConfigureInfoForUpdate getTagConfigure() Obtain Control parameter of an intelligent tag task.
+ * @method void setTagConfigure(TagConfigureInfoForUpdate $TagConfigure) Set Control parameter of an intelligent tag task.
+ * @method CoverConfigureInfoForUpdate getCoverConfigure() Obtain Intelligent cover task control parameters.
+ * @method void setCoverConfigure(CoverConfigureInfoForUpdate $CoverConfigure) Set Intelligent cover task control parameters.
+ * @method FrameTagConfigureInfoForUpdate getFrameTagConfigure() Obtain Task control parameter for intelligent frame tagging.
+ * @method void setFrameTagConfigure(FrameTagConfigureInfoForUpdate $FrameTagConfigure) Set Task control parameter for intelligent frame tagging.
+ * @method HighlightsConfigureInfoForUpdate getHighlightConfigure() Obtain Control parameters for the intelligent highlights compilation task.
+ * @method void setHighlightConfigure(HighlightsConfigureInfoForUpdate $HighlightConfigure) Set Control parameters for the intelligent highlights compilation task.
  */
 class ModifyAIAnalysisTemplateRequest extends AbstractModel
 {
     /**
-     * @var integer Unique ID of video content analysis template.
+     * @var integer Audio and video content analysis template unique identifier.
      */
     public $Definition;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services from December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
      */
     public $SubAppId;
 
     /**
-     * @var string Video content analysis template name. Length limit: 64 characters.
+     * @var string Audio and video content analysis template name, with a length limit of 64 characters.
      */
     public $Name;
 
     /**
-     * @var string Video content analysis template description. Length limit: 256 characters.
+     * @var string Audio and video content analysis template description, with a length limit of 256 characters.
      */
     public $Comment;
 
     /**
-     * @var ClassificationConfigureInfoForUpdate Control parameter of intelligent categorization task.
+     * @var ClassificationConfigureInfoForUpdate Intelligent classification task control parameters.
      */
     public $ClassificationConfigure;
 
     /**
-     * @var TagConfigureInfoForUpdate Control parameter of intelligent tagging task.
+     * @var TagConfigureInfoForUpdate Control parameter of an intelligent tag task.
      */
     public $TagConfigure;
 
     /**
-     * @var CoverConfigureInfoForUpdate Control parameter of intelligent cover generating task.
+     * @var CoverConfigureInfoForUpdate Intelligent cover task control parameters.
      */
     public $CoverConfigure;
 
     /**
-     * @var FrameTagConfigureInfoForUpdate Control parameter of intelligent frame-specific tagging task.
+     * @var FrameTagConfigureInfoForUpdate Task control parameter for intelligent frame tagging.
      */
     public $FrameTagConfigure;
 
     /**
-     * @var HighlightsConfigureInfoForUpdate Control parameter of an intelligent highlight generating task.
+     * @var HighlightsConfigureInfoForUpdate Control parameters for the intelligent highlights compilation task.
      */
     public $HighlightConfigure;
 
     /**
-     * @param integer $Definition Unique ID of video content analysis template.
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $Name Video content analysis template name. Length limit: 64 characters.
-     * @param string $Comment Video content analysis template description. Length limit: 256 characters.
-     * @param ClassificationConfigureInfoForUpdate $ClassificationConfigure Control parameter of intelligent categorization task.
-     * @param TagConfigureInfoForUpdate $TagConfigure Control parameter of intelligent tagging task.
-     * @param CoverConfigureInfoForUpdate $CoverConfigure Control parameter of intelligent cover generating task.
-     * @param FrameTagConfigureInfoForUpdate $FrameTagConfigure Control parameter of intelligent frame-specific tagging task.
-     * @param HighlightsConfigureInfoForUpdate $HighlightConfigure Control parameter of an intelligent highlight generating task.
+     * @param integer $Definition Audio and video content analysis template unique identifier.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services from December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+     * @param string $Name Audio and video content analysis template name, with a length limit of 64 characters.
+     * @param string $Comment Audio and video content analysis template description, with a length limit of 256 characters.
+     * @param ClassificationConfigureInfoForUpdate $ClassificationConfigure Intelligent classification task control parameters.
+     * @param TagConfigureInfoForUpdate $TagConfigure Control parameter of an intelligent tag task.
+     * @param CoverConfigureInfoForUpdate $CoverConfigure Intelligent cover task control parameters.
+     * @param FrameTagConfigureInfoForUpdate $FrameTagConfigure Task control parameter for intelligent frame tagging.
+     * @param HighlightsConfigureInfoForUpdate $HighlightConfigure Control parameters for the intelligent highlights compilation task.
      */
     function __construct()
     {

@@ -18,56 +18,56 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The stream information of adaptive bitrate streaming.
+ * Substream info of transcoding to adaptive bitstream.
  *
- * @method string getType() Obtain The stream type. Valid values:
-<li>`audio`: Audio only</li>
-<li>`video`: Video (may include audio)</li>
- * @method void setType(string $Type) Set The stream type. Valid values:
-<li>`audio`: Audio only</li>
-<li>`video`: Video (may include audio)</li>
- * @method integer getWidth() Obtain The video width (px) if `Type` is `video`.
- * @method void setWidth(integer $Width) Set The video width (px) if `Type` is `video`.
- * @method integer getHeight() Obtain The video height (px) if `Type` is `video`.
- * @method void setHeight(integer $Height) Set The video height (px) if `Type` is `video`.
- * @method integer getSize() Obtain The file size (bytes).
-<font color=red>Note:</font>For adaptive bitrate streaming files generated before 2023-02-09T16:00:00Z, the value of this parameter is `0`.
- * @method void setSize(integer $Size) Set The file size (bytes).
-<font color=red>Note:</font>For adaptive bitrate streaming files generated before 2023-02-09T16:00:00Z, the value of this parameter is `0`.
+ * @method string getType() Obtain Sub-stream type. Valid values:
+<li>audio: audio-only;</li>
+<li>video: video (may contain audio stream).</li>
+ * @method void setType(string $Type) Set Sub-stream type. Valid values:
+<li>audio: audio-only;</li>
+<li>video: video (may contain audio stream).</li>
+ * @method integer getWidth() Obtain Video image width when the substream is a video stream. Unit: px.
+ * @method void setWidth(integer $Width) Set Video image width when the substream is a video stream. Unit: px.
+ * @method integer getHeight() Obtain Video image height when the substream is a video stream. Measurement unit: px.
+ * @method void setHeight(integer $Height) Set Video image height when the substream is a video stream. Measurement unit: px.
+ * @method integer getSize() Obtain Substream media file size. Measurement unit: Byte.
+<font color=red>Note:</font> This field is 0 for adaptive bitrate stream files generated before 2023-02-09T16:00:00Z.
+ * @method void setSize(integer $Size) Set Substream media file size. Measurement unit: Byte.
+<font color=red>Note:</font> This field is 0 for adaptive bitrate stream files generated before 2023-02-09T16:00:00Z.
  */
 class MediaSubStreamInfoItem extends AbstractModel
 {
     /**
-     * @var string The stream type. Valid values:
-<li>`audio`: Audio only</li>
-<li>`video`: Video (may include audio)</li>
+     * @var string Sub-stream type. Valid values:
+<li>audio: audio-only;</li>
+<li>video: video (may contain audio stream).</li>
      */
     public $Type;
 
     /**
-     * @var integer The video width (px) if `Type` is `video`.
+     * @var integer Video image width when the substream is a video stream. Unit: px.
      */
     public $Width;
 
     /**
-     * @var integer The video height (px) if `Type` is `video`.
+     * @var integer Video image height when the substream is a video stream. Measurement unit: px.
      */
     public $Height;
 
     /**
-     * @var integer The file size (bytes).
-<font color=red>Note:</font>For adaptive bitrate streaming files generated before 2023-02-09T16:00:00Z, the value of this parameter is `0`.
+     * @var integer Substream media file size. Measurement unit: Byte.
+<font color=red>Note:</font> This field is 0 for adaptive bitrate stream files generated before 2023-02-09T16:00:00Z.
      */
     public $Size;
 
     /**
-     * @param string $Type The stream type. Valid values:
-<li>`audio`: Audio only</li>
-<li>`video`: Video (may include audio)</li>
-     * @param integer $Width The video width (px) if `Type` is `video`.
-     * @param integer $Height The video height (px) if `Type` is `video`.
-     * @param integer $Size The file size (bytes).
-<font color=red>Note:</font>For adaptive bitrate streaming files generated before 2023-02-09T16:00:00Z, the value of this parameter is `0`.
+     * @param string $Type Sub-stream type. Valid values:
+<li>audio: audio-only;</li>
+<li>video: video (may contain audio stream).</li>
+     * @param integer $Width Video image width when the substream is a video stream. Unit: px.
+     * @param integer $Height Video image height when the substream is a video stream. Measurement unit: px.
+     * @param integer $Size Substream media file size. Measurement unit: Byte.
+<font color=red>Note:</font> This field is 0 for adaptive bitrate stream files generated before 2023-02-09T16:00:00Z.
      */
     function __construct()
     {

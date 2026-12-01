@@ -18,144 +18,124 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of the media processing task.
+ * Media processing task information
  *
- * @method string getTaskId() Obtain The media processing task ID.
- * @method void setTaskId(string $TaskId) Set The media processing task ID.
- * @method string getStatus() Obtain Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
-<li>FINISH: Completed.</li>
- * @method void setStatus(string $Status) Set Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
-<li>FINISH: Completed.</li>
- * @method integer getErrCode() Obtain If the value returned is not 0, there was a source error. If 0 is returned, refer to the error codes of the corresponding task type.
- * @method void setErrCode(integer $ErrCode) Set If the value returned is not 0, there was a source error. If 0 is returned, refer to the error codes of the corresponding task type.
- * @method string getMessage() Obtain Except those for source errors, error messages vary with task type.
- * @method void setMessage(string $Message) Set Except those for source errors, error messages vary with task type.
- * @method MediaInputInfo getInputInfo() Obtain The information of the file processed.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setInputInfo(MediaInputInfo $InputInfo) Set The information of the file processed.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method MediaMetaData getMetaData() Obtain Metadata of a source video.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMetaData(MediaMetaData $MetaData) Set Metadata of a source video.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getMediaProcessResultSet() Obtain The execution status and result of the media processing task.
- * @method void setMediaProcessResultSet(array $MediaProcessResultSet) Set The execution status and result of the media processing task.
- * @method array getAiContentReviewResultSet() Obtain Execution status and result of a video content audit task.
- * @method void setAiContentReviewResultSet(array $AiContentReviewResultSet) Set Execution status and result of a video content audit task.
- * @method array getAiAnalysisResultSet() Obtain Execution status and result of video content analysis task.
- * @method void setAiAnalysisResultSet(array $AiAnalysisResultSet) Set Execution status and result of video content analysis task.
- * @method array getAiRecognitionResultSet() Obtain Execution status and result of a video content recognition task.
- * @method void setAiRecognitionResultSet(array $AiRecognitionResultSet) Set Execution status and result of a video content recognition task.
- * @method ScheduleQualityControlTaskResult getAiQualityControlTaskResult() Obtain Execution status and results of a media quality inspection task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAiQualityControlTaskResult(ScheduleQualityControlTaskResult $AiQualityControlTaskResult) Set Execution status and results of a media quality inspection task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getSmartSubtitlesTaskResult() Obtain Execution result of the smart subtitle task.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setSmartSubtitlesTaskResult(array $SmartSubtitlesTaskResult) Set Execution result of the smart subtitle task.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method SmartEraseTaskResult getSmartEraseTaskResult() Obtain Execution result of the smart erasure task.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setSmartEraseTaskResult(SmartEraseTaskResult $SmartEraseTaskResult) Set Execution result of the smart erasure task.
-Note: This field may return null, indicating that no valid value can be obtained.
+ * @method string getTaskId() Obtain <p>Media processing task ID.</p>
+ * @method void setTaskId(string $TaskId) Set <p>Media processing task ID.</p>
+ * @method string getStatus() Obtain <p>Task flow status. Valid values: </p><li>PROCESSING: Processing; </li><li>FINISH: Completed.</li>
+ * @method void setStatus(string $Status) Set <p>Task flow status. Valid values: </p><li>PROCESSING: Processing; </li><li>FINISH: Completed.</li>
+ * @method integer getErrCode() Obtain <p>Returns a non-zero error code when a source error occurs. If 0 is returned, use the ErrCode of each specific task.</p>
+ * @method void setErrCode(integer $ErrCode) Set <p>Returns a non-zero error code when a source error occurs. If 0 is returned, use the ErrCode of each specific task.</p>
+ * @method string getMessage() Obtain <p>Returns the corresponding error Message when a source error occurs. Otherwise, use the Message of each specific task.</p>
+ * @method void setMessage(string $Message) Set <p>Returns the corresponding error Message when a source error occurs. Otherwise, use the Message of each specific task.</p>
+ * @method MediaInputInfo getInputInfo() Obtain <p>Target file information of media processing.</p>
+ * @method void setInputInfo(MediaInputInfo $InputInfo) Set <p>Target file information of media processing.</p>
+ * @method MediaMetaData getMetaData() Obtain <p>Metadata of the original video.</p>
+ * @method void setMetaData(MediaMetaData $MetaData) Set <p>Metadata of the original video.</p>
+ * @method array getMediaProcessResultSet() Obtain <p>Execution status and result of the media processing task.</p>
+ * @method void setMediaProcessResultSet(array $MediaProcessResultSet) Set <p>Execution status and result of the media processing task.</p>
+ * @method array getAiContentReviewResultSet() Obtain <p>Execution status and results of the video content review task.</p>
+ * @method void setAiContentReviewResultSet(array $AiContentReviewResultSet) Set <p>Execution status and results of the video content review task.</p>
+ * @method array getAiAnalysisResultSet() Obtain <p>Execution status and results of the video content analysis task.</p>
+ * @method void setAiAnalysisResultSet(array $AiAnalysisResultSet) Set <p>Execution status and results of the video content analysis task.</p>
+ * @method array getAiRecognitionResultSet() Obtain <p>Execution status and results of the video content recognition task.</p>
+ * @method void setAiRecognitionResultSet(array $AiRecognitionResultSet) Set <p>Execution status and results of the video content recognition task.</p>
+ * @method ScheduleQualityControlTaskResult getAiQualityControlTaskResult() Obtain <p>Execution status and results of a media quality inspection task.</p>
+ * @method void setAiQualityControlTaskResult(ScheduleQualityControlTaskResult $AiQualityControlTaskResult) Set <p>Execution status and results of a media quality inspection task.</p>
+ * @method array getSmartSubtitlesTaskResult() Obtain <p>Execution result of the smart subtitle task</p>
+ * @method void setSmartSubtitlesTaskResult(array $SmartSubtitlesTaskResult) Set <p>Execution result of the smart subtitle task</p>
+ * @method SmartEraseTaskResult getSmartEraseTaskResult() Obtain <p>Outcome of the intelligent erasure task</p>
+ * @method void setSmartEraseTaskResult(SmartEraseTaskResult $SmartEraseTaskResult) Set <p>Outcome of the intelligent erasure task</p>
+ * @method AIDubbingTaskResult getAiDubbingTaskResult() Obtain <p>Outcome of the AI dubbing task.</p>
+ * @method void setAiDubbingTaskResult(AIDubbingTaskResult $AiDubbingTaskResult) Set <p>Outcome of the AI dubbing task.</p>
  */
 class WorkflowTask extends AbstractModel
 {
     /**
-     * @var string The media processing task ID.
+     * @var string <p>Media processing task ID.</p>
      */
     public $TaskId;
 
     /**
-     * @var string Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
-<li>FINISH: Completed.</li>
+     * @var string <p>Task flow status. Valid values: </p><li>PROCESSING: Processing; </li><li>FINISH: Completed.</li>
      */
     public $Status;
 
     /**
-     * @var integer If the value returned is not 0, there was a source error. If 0 is returned, refer to the error codes of the corresponding task type.
+     * @var integer <p>Returns a non-zero error code when a source error occurs. If 0 is returned, use the ErrCode of each specific task.</p>
      */
     public $ErrCode;
 
     /**
-     * @var string Except those for source errors, error messages vary with task type.
+     * @var string <p>Returns the corresponding error Message when a source error occurs. Otherwise, use the Message of each specific task.</p>
      */
     public $Message;
 
     /**
-     * @var MediaInputInfo The information of the file processed.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var MediaInputInfo <p>Target file information of media processing.</p>
      */
     public $InputInfo;
 
     /**
-     * @var MediaMetaData Metadata of a source video.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var MediaMetaData <p>Metadata of the original video.</p>
      */
     public $MetaData;
 
     /**
-     * @var array The execution status and result of the media processing task.
+     * @var array <p>Execution status and result of the media processing task.</p>
      */
     public $MediaProcessResultSet;
 
     /**
-     * @var array Execution status and result of a video content audit task.
+     * @var array <p>Execution status and results of the video content review task.</p>
      */
     public $AiContentReviewResultSet;
 
     /**
-     * @var array Execution status and result of video content analysis task.
+     * @var array <p>Execution status and results of the video content analysis task.</p>
      */
     public $AiAnalysisResultSet;
 
     /**
-     * @var array Execution status and result of a video content recognition task.
+     * @var array <p>Execution status and results of the video content recognition task.</p>
      */
     public $AiRecognitionResultSet;
 
     /**
-     * @var ScheduleQualityControlTaskResult Execution status and results of a media quality inspection task.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var ScheduleQualityControlTaskResult <p>Execution status and results of a media quality inspection task.</p>
      */
     public $AiQualityControlTaskResult;
 
     /**
-     * @var array Execution result of the smart subtitle task.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var array <p>Execution result of the smart subtitle task</p>
      */
     public $SmartSubtitlesTaskResult;
 
     /**
-     * @var SmartEraseTaskResult Execution result of the smart erasure task.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var SmartEraseTaskResult <p>Outcome of the intelligent erasure task</p>
      */
     public $SmartEraseTaskResult;
 
     /**
-     * @param string $TaskId The media processing task ID.
-     * @param string $Status Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
-<li>FINISH: Completed.</li>
-     * @param integer $ErrCode If the value returned is not 0, there was a source error. If 0 is returned, refer to the error codes of the corresponding task type.
-     * @param string $Message Except those for source errors, error messages vary with task type.
-     * @param MediaInputInfo $InputInfo The information of the file processed.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param MediaMetaData $MetaData Metadata of a source video.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $MediaProcessResultSet The execution status and result of the media processing task.
-     * @param array $AiContentReviewResultSet Execution status and result of a video content audit task.
-     * @param array $AiAnalysisResultSet Execution status and result of video content analysis task.
-     * @param array $AiRecognitionResultSet Execution status and result of a video content recognition task.
-     * @param ScheduleQualityControlTaskResult $AiQualityControlTaskResult Execution status and results of a media quality inspection task.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $SmartSubtitlesTaskResult Execution result of the smart subtitle task.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param SmartEraseTaskResult $SmartEraseTaskResult Execution result of the smart erasure task.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var AIDubbingTaskResult <p>Outcome of the AI dubbing task.</p>
+     */
+    public $AiDubbingTaskResult;
+
+    /**
+     * @param string $TaskId <p>Media processing task ID.</p>
+     * @param string $Status <p>Task flow status. Valid values: </p><li>PROCESSING: Processing; </li><li>FINISH: Completed.</li>
+     * @param integer $ErrCode <p>Returns a non-zero error code when a source error occurs. If 0 is returned, use the ErrCode of each specific task.</p>
+     * @param string $Message <p>Returns the corresponding error Message when a source error occurs. Otherwise, use the Message of each specific task.</p>
+     * @param MediaInputInfo $InputInfo <p>Target file information of media processing.</p>
+     * @param MediaMetaData $MetaData <p>Metadata of the original video.</p>
+     * @param array $MediaProcessResultSet <p>Execution status and result of the media processing task.</p>
+     * @param array $AiContentReviewResultSet <p>Execution status and results of the video content review task.</p>
+     * @param array $AiAnalysisResultSet <p>Execution status and results of the video content analysis task.</p>
+     * @param array $AiRecognitionResultSet <p>Execution status and results of the video content recognition task.</p>
+     * @param ScheduleQualityControlTaskResult $AiQualityControlTaskResult <p>Execution status and results of a media quality inspection task.</p>
+     * @param array $SmartSubtitlesTaskResult <p>Execution result of the smart subtitle task</p>
+     * @param SmartEraseTaskResult $SmartEraseTaskResult <p>Outcome of the intelligent erasure task</p>
+     * @param AIDubbingTaskResult $AiDubbingTaskResult <p>Outcome of the AI dubbing task.</p>
      */
     function __construct()
     {
@@ -249,6 +229,11 @@ Note: This field may return null, indicating that no valid value can be obtained
         if (array_key_exists("SmartEraseTaskResult",$param) and $param["SmartEraseTaskResult"] !== null) {
             $this->SmartEraseTaskResult = new SmartEraseTaskResult();
             $this->SmartEraseTaskResult->deserialize($param["SmartEraseTaskResult"]);
+        }
+
+        if (array_key_exists("AiDubbingTaskResult",$param) and $param["AiDubbingTaskResult"] !== null) {
+            $this->AiDubbingTaskResult = new AIDubbingTaskResult();
+            $this->AiDubbingTaskResult->deserialize($param["AiDubbingTaskResult"]);
         }
     }
 }

@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeImageTaskDetail request structure.
  *
- * @method string getTaskId() Obtain Image processing task ID.
- * @method void setTaskId(string $TaskId) Set Image processing task ID.
+ * @method string getTaskId() Obtain <p>ID of the image processing task.</p>
+ * @method void setTaskId(string $TaskId) Set <p>ID of the image processing task.</p>
  */
 class DescribeImageTaskDetailRequest extends AbstractModel
 {
     /**
-     * @var string Image processing task ID.
+     * @var string <p>ID of the image processing task.</p>
      */
     public $TaskId;
 
     /**
-     * @param string $TaskId Image processing task ID.
+     * @param string $TaskId <p>ID of the image processing task.</p>
      */
     function __construct()
     {

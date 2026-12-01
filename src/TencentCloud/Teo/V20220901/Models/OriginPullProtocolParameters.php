@@ -18,20 +18,32 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Back-to-origin HTTPS configuration parameter.
  *
- * @method string getProtocol() Obtain 
- * @method void setProtocol(string $Protocol) Set 
+ * @method string getProtocol() Obtain Origin-pull protocol configuration, with values:
+<li>http: Use HTTP protocol for origin-pull;</li>
+<li>https: Use the HTTPS protocol for origin-pull;</li>
+<li>follow: follow protocol.</li>
+ * @method void setProtocol(string $Protocol) Set Origin-pull protocol configuration, with values:
+<li>http: Use HTTP protocol for origin-pull;</li>
+<li>https: Use the HTTPS protocol for origin-pull;</li>
+<li>follow: follow protocol.</li>
  */
 class OriginPullProtocolParameters extends AbstractModel
 {
     /**
-     * @var string 
+     * @var string Origin-pull protocol configuration, with values:
+<li>http: Use HTTP protocol for origin-pull;</li>
+<li>https: Use the HTTPS protocol for origin-pull;</li>
+<li>follow: follow protocol.</li>
      */
     public $Protocol;
 
     /**
-     * @param string $Protocol 
+     * @param string $Protocol Origin-pull protocol configuration, with values:
+<li>http: Use HTTP protocol for origin-pull;</li>
+<li>https: Use the HTTPS protocol for origin-pull;</li>
+<li>follow: follow protocol.</li>
      */
     function __construct()
     {

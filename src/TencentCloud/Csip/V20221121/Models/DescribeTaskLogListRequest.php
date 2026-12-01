@@ -20,18 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeTaskLogList request structure.
  *
- * @method Filter getFilter() Obtain Filter conditions
- * @method void setFilter(Filter $Filter) Set Filter conditions
+ * @method array getMemberId() Obtain Group Account Member ID
+ * @method void setMemberId(array $MemberId) Set Group Account Member ID
+ * @method Filter getFilter() Obtain Filtered Content
+ * @method void setFilter(Filter $Filter) Set Filtered Content
  */
 class DescribeTaskLogListRequest extends AbstractModel
 {
     /**
-     * @var Filter Filter conditions
+     * @var array Group Account Member ID
+     */
+    public $MemberId;
+
+    /**
+     * @var Filter Filtered Content
      */
     public $Filter;
 
     /**
-     * @param Filter $Filter Filter conditions
+     * @param array $MemberId Group Account Member ID
+     * @param Filter $Filter Filtered Content
      */
     function __construct()
     {
@@ -46,6 +54,10 @@ class DescribeTaskLogListRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
+        }
+
         if (array_key_exists("Filter",$param) and $param["Filter"] !== null) {
             $this->Filter = new Filter();
             $this->Filter->deserialize($param["Filter"]);

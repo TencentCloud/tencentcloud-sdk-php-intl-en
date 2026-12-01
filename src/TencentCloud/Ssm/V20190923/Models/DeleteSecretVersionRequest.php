@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteSecretVersion request structure.
  *
- * @method string getSecretName() Obtain Name of the Secret.
- * @method void setSecretName(string $SecretName) Set Name of the Secret.
- * @method string getVersionId() Obtain ID of the Secret version to be deleted.
- * @method void setVersionId(string $VersionId) Set ID of the Secret version to be deleted.
+ * @method string getSecretName() Obtain <p>Specifies the credential name.</p>
+ * @method void setSecretName(string $SecretName) Set <p>Specifies the credential name.</p>
+ * @method string getVersionId() Obtain <p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
+ * @method void setVersionId(string $VersionId) Set <p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
  */
 class DeleteSecretVersionRequest extends AbstractModel
 {
     /**
-     * @var string Name of the Secret.
+     * @var string <p>Specifies the credential name.</p>
      */
     public $SecretName;
 
     /**
-     * @var string ID of the Secret version to be deleted.
+     * @var string <p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
      */
     public $VersionId;
 
     /**
-     * @param string $SecretName Name of the Secret.
-     * @param string $VersionId ID of the Secret version to be deleted.
+     * @param string $SecretName <p>Specifies the credential name.</p>
+     * @param string $VersionId <p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
      */
     function __construct()
     {

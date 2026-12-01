@@ -18,164 +18,140 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * List of sensitive APIs of an application
+ * Superapp sensitive API list data.
  *
- * @method string getAPIId() Obtain APIID
- * @method void setAPIId(string $APIId) Set APIID
- * @method string getAPIName() Obtain API name
- * @method void setAPIName(string $APIName) Set API name
- * @method string getAPIMethod() Obtain API request method
- * @method void setAPIMethod(string $APIMethod) Set API request method
- * @method string getAPIDesc() Obtain API description
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAPIDesc(string $APIDesc) Set API description
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getCreateUser() Obtain Creator
- * @method void setCreateUser(string $CreateUser) Set Creator
- * @method string getCreateTime() Obtain Creation time
- * @method void setCreateTime(string $CreateTime) Set Creation time
- * @method string getUpdateUser() Obtain Updater
- * @method void setUpdateUser(string $UpdateUser) Set Updater
- * @method string getUpdateTime() Obtain Update time
- * @method void setUpdateTime(string $UpdateTime) Set Update time
- * @method string getApplicationId() Obtain Application ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setApplicationId(string $ApplicationId) Set Application ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getApplicationName() Obtain Application name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setApplicationName(string $ApplicationName) Set Application name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getTeamId() Obtain Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTeamId(string $TeamId) Set Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getTeamName() Obtain Team name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTeamName(string $TeamName) Set Team name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getApplicationLogo() Obtain Application icon
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setApplicationLogo(string $ApplicationLogo) Set Application icon
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getAPIType() Obtain API type. 1: System; 2: Custom
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAPIType(integer $APIType) Set API type. 1: System; 2: Custom
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getStatus() Obtain API status. 0: Public; 1: Restricted
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setStatus(integer $Status) Set API status. 0: Public; 1: Restricted
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getAPIId() Obtain <p>APIID</p>
+ * @method void setAPIId(string $APIId) Set <p>APIID</p>
+ * @method string getAPIName() Obtain <p>API name.</p>
+ * @method void setAPIName(string $APIName) Set <p>API name.</p>
+ * @method string getAPIMethod() Obtain <p>API method.</p>
+ * @method void setAPIMethod(string $APIMethod) Set <p>API method.</p>
+ * @method string getAPIDesc() Obtain <p>API description.</p>
+ * @method void setAPIDesc(string $APIDesc) Set <p>API description.</p>
+ * @method string getCreateUser() Obtain <p>Creator.</p>
+ * @method void setCreateUser(string $CreateUser) Set <p>Creator.</p>
+ * @method string getCreateTime() Obtain <p>Creation time.</p>
+ * @method void setCreateTime(string $CreateTime) Set <p>Creation time.</p>
+ * @method string getUpdateUser() Obtain <p>Last modifier.</p>
+ * @method void setUpdateUser(string $UpdateUser) Set <p>Last modifier.</p>
+ * @method string getUpdateTime() Obtain <p>Last modified time.</p>
+ * @method void setUpdateTime(string $UpdateTime) Set <p>Last modified time.</p>
+ * @method string getApplicationId() Obtain <p>Superapp ID.</p>
+ * @method void setApplicationId(string $ApplicationId) Set <p>Superapp ID.</p>
+ * @method string getApplicationName() Obtain <p>Superapp name.</p>
+ * @method void setApplicationName(string $ApplicationName) Set <p>Superapp name.</p>
+ * @method string getTeamId() Obtain <p>Team ID.</p>
+ * @method void setTeamId(string $TeamId) Set <p>Team ID.</p>
+ * @method string getTeamName() Obtain <p>Team name.</p>
+ * @method void setTeamName(string $TeamName) Set <p>Team name.</p>
+ * @method string getApplicationLogo() Obtain <p>Superapp icon.</p>
+ * @method void setApplicationLogo(string $ApplicationLogo) Set <p>Superapp icon.</p>
+ * @method integer getAPIType() Obtain <p>API type. Valid values: 1: System; 2: Custom.</p>
+ * @method void setAPIType(integer $APIType) Set <p>API type. Valid values: 1: System; 2: Custom.</p>
+ * @method integer getStatus() Obtain <p>API status. Valid values: 0: Public; 1: Restricted.</p>
+ * @method void setStatus(integer $Status) Set <p>API status. Valid values: 0: Public; 1: Restricted.</p>
+ * @method integer getUseScope() Obtain <p>Applicable scope: Valid values: 0: Mini program; 1: Mini game; 100: Both.</p>
+ * @method void setUseScope(integer $UseScope) Set <p>Applicable scope: Valid values: 0: Mini program; 1: Mini game; 100: Both.</p>
  */
 class DescribeApplicationSensitiveAPIListData extends AbstractModel
 {
     /**
-     * @var string APIID
+     * @var string <p>APIID</p>
      */
     public $APIId;
 
     /**
-     * @var string API name
+     * @var string <p>API name.</p>
      */
     public $APIName;
 
     /**
-     * @var string API request method
+     * @var string <p>API method.</p>
      */
     public $APIMethod;
 
     /**
-     * @var string API description
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>API description.</p>
      */
     public $APIDesc;
 
     /**
-     * @var string Creator
+     * @var string <p>Creator.</p>
      */
     public $CreateUser;
 
     /**
-     * @var string Creation time
+     * @var string <p>Creation time.</p>
      */
     public $CreateTime;
 
     /**
-     * @var string Updater
+     * @var string <p>Last modifier.</p>
      */
     public $UpdateUser;
 
     /**
-     * @var string Update time
+     * @var string <p>Last modified time.</p>
      */
     public $UpdateTime;
 
     /**
-     * @var string Application ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Superapp ID.</p>
      */
     public $ApplicationId;
 
     /**
-     * @var string Application name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Superapp name.</p>
      */
     public $ApplicationName;
 
     /**
-     * @var string Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Team ID.</p>
      */
     public $TeamId;
 
     /**
-     * @var string Team name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Team name.</p>
      */
     public $TeamName;
 
     /**
-     * @var string Application icon
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Superapp icon.</p>
      */
     public $ApplicationLogo;
 
     /**
-     * @var integer API type. 1: System; 2: Custom
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>API type. Valid values: 1: System; 2: Custom.</p>
      */
     public $APIType;
 
     /**
-     * @var integer API status. 0: Public; 1: Restricted
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>API status. Valid values: 0: Public; 1: Restricted.</p>
      */
     public $Status;
 
     /**
-     * @param string $APIId APIID
-     * @param string $APIName API name
-     * @param string $APIMethod API request method
-     * @param string $APIDesc API description
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateUser Creator
-     * @param string $CreateTime Creation time
-     * @param string $UpdateUser Updater
-     * @param string $UpdateTime Update time
-     * @param string $ApplicationId Application ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $ApplicationName Application name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $TeamId Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $TeamName Team name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $ApplicationLogo Application icon
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $APIType API type. 1: System; 2: Custom
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $Status API status. 0: Public; 1: Restricted
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Applicable scope: Valid values: 0: Mini program; 1: Mini game; 100: Both.</p>
+     */
+    public $UseScope;
+
+    /**
+     * @param string $APIId <p>APIID</p>
+     * @param string $APIName <p>API name.</p>
+     * @param string $APIMethod <p>API method.</p>
+     * @param string $APIDesc <p>API description.</p>
+     * @param string $CreateUser <p>Creator.</p>
+     * @param string $CreateTime <p>Creation time.</p>
+     * @param string $UpdateUser <p>Last modifier.</p>
+     * @param string $UpdateTime <p>Last modified time.</p>
+     * @param string $ApplicationId <p>Superapp ID.</p>
+     * @param string $ApplicationName <p>Superapp name.</p>
+     * @param string $TeamId <p>Team ID.</p>
+     * @param string $TeamName <p>Team name.</p>
+     * @param string $ApplicationLogo <p>Superapp icon.</p>
+     * @param integer $APIType <p>API type. Valid values: 1: System; 2: Custom.</p>
+     * @param integer $Status <p>API status. Valid values: 0: Public; 1: Restricted.</p>
+     * @param integer $UseScope <p>Applicable scope: Valid values: 0: Mini program; 1: Mini game; 100: Both.</p>
      */
     function __construct()
     {
@@ -248,6 +224,10 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("Status",$param) and $param["Status"] !== null) {
             $this->Status = $param["Status"];
+        }
+
+        if (array_key_exists("UseScope",$param) and $param["UseScope"] !== null) {
+            $this->UseScope = $param["UseScope"];
         }
     }
 }

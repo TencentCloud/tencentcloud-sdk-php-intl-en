@@ -18,36 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * List of frame-specific tag segments
+ * Segments by frame tag
  *
- * @method float getStartTimeOffset() Obtain Start time offset of frame-specific tag.
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of frame-specific tag.
- * @method float getEndTimeOffset() Obtain End time offset of frame-specific tag.
- * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of frame-specific tag.
- * @method array getTagSet() Obtain List of tags in time period.
- * @method void setTagSet(array $TagSet) Set List of tags in time period.
+ * @method float getStartTimeOffset() Obtain <p>Time offset of frame tagging start.</p><p>Unit: seconds</p>
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set <p>Time offset of frame tagging start.</p><p>Unit: seconds</p>
+ * @method float getEndTimeOffset() Obtain <p>Offset time when frame tagging ends.</p><p>Unit: seconds</p>
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set <p>Offset time when frame tagging ends.</p><p>Unit: seconds</p>
+ * @method array getTagSet() Obtain <p>Tag list in the time segment.</p>
+ * @method void setTagSet(array $TagSet) Set <p>Tag list in the time segment.</p>
  */
 class MediaAiAnalysisFrameTagSegmentItem extends AbstractModel
 {
     /**
-     * @var float Start time offset of frame-specific tag.
+     * @var float <p>Time offset of frame tagging start.</p><p>Unit: seconds</p>
      */
     public $StartTimeOffset;
 
     /**
-     * @var float End time offset of frame-specific tag.
+     * @var float <p>Offset time when frame tagging ends.</p><p>Unit: seconds</p>
      */
     public $EndTimeOffset;
 
     /**
-     * @var array List of tags in time period.
+     * @var array <p>Tag list in the time segment.</p>
      */
     public $TagSet;
 
     /**
-     * @param float $StartTimeOffset Start time offset of frame-specific tag.
-     * @param float $EndTimeOffset End time offset of frame-specific tag.
-     * @param array $TagSet List of tags in time period.
+     * @param float $StartTimeOffset <p>Time offset of frame tagging start.</p><p>Unit: seconds</p>
+     * @param float $EndTimeOffset <p>Offset time when frame tagging ends.</p><p>Unit: seconds</p>
+     * @param array $TagSet <p>Tag list in the time segment.</p>
      */
     function __construct()
     {

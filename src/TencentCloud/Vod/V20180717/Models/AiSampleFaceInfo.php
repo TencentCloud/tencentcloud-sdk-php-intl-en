@@ -18,7 +18,7 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * AI-based sample management - face information.
+ * AI sample management, face information.
  *
  * @method string getFaceId() Obtain Face image ID.
  * @method void setFaceId(string $FaceId) Set Face image ID.

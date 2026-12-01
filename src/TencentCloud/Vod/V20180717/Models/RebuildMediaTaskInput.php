@@ -18,148 +18,148 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The input parameters of an audio/video remastering task.
+ * Input of the audio and video quality regeneration task.
  *
- * @method string getFileId() Obtain The file ID.
- * @method void setFileId(string $FileId) Set The file ID.
- * @method float getStartTimeOffset() Obtain The start offset (seconds). If you do not specify this, the segment will start from the beginning of the video.
- * @method void setStartTimeOffset(float $StartTimeOffset) Set The start offset (seconds). If you do not specify this, the segment will start from the beginning of the video.
- * @method float getEndTimeOffset() Obtain The end offset (seconds). If you do not specify this, the segment will end at the end of the video.
- * @method void setEndTimeOffset(float $EndTimeOffset) Set The end offset (seconds). If you do not specify this, the segment will end at the end of the video.
- * @method integer getDefinition() Obtain The ID of the remaster template.
- * @method void setDefinition(integer $Definition) Set The ID of the remaster template.
- * @method RepairInfo getRepairInfo() Obtain The video quality remastering parameters.
- * @method void setRepairInfo(RepairInfo $RepairInfo) Set The video quality remastering parameters.
- * @method VideoFrameInterpolationInfo getVideoFrameInterpolationInfo() Obtain The smart frame interpolation parameters.
- * @method void setVideoFrameInterpolationInfo(VideoFrameInterpolationInfo $VideoFrameInterpolationInfo) Set The smart frame interpolation parameters.
- * @method SuperResolutionInfo getSuperResolutionInfo() Obtain The super resolution parameters.
- * @method void setSuperResolutionInfo(SuperResolutionInfo $SuperResolutionInfo) Set The super resolution parameters.
- * @method HDRInfo getHDRInfo() Obtain The high dynamic range (HDR) parameters.
- * @method void setHDRInfo(HDRInfo $HDRInfo) Set The high dynamic range (HDR) parameters.
- * @method VideoDenoiseInfo getVideoDenoiseInfo() Obtain The image noise removal parameters.
- * @method void setVideoDenoiseInfo(VideoDenoiseInfo $VideoDenoiseInfo) Set The image noise removal parameters.
- * @method AudioDenoiseInfo getAudioDenoiseInfo() Obtain The noise removal parameters.
- * @method void setAudioDenoiseInfo(AudioDenoiseInfo $AudioDenoiseInfo) Set The noise removal parameters.
- * @method ColorEnhanceInfo getColorInfo() Obtain The color enhancement parameters.
- * @method void setColorInfo(ColorEnhanceInfo $ColorInfo) Set The color enhancement parameters.
- * @method SharpEnhanceInfo getSharpInfo() Obtain The detail enhancement parameters.
- * @method void setSharpInfo(SharpEnhanceInfo $SharpInfo) Set The detail enhancement parameters.
- * @method FaceEnhanceInfo getFaceInfo() Obtain The face enhancement parameters.
- * @method void setFaceInfo(FaceEnhanceInfo $FaceInfo) Set The face enhancement parameters.
- * @method LowLightEnhanceInfo getLowLightInfo() Obtain The low-light enhancement parameters.
- * @method void setLowLightInfo(LowLightEnhanceInfo $LowLightInfo) Set The low-light enhancement parameters.
- * @method ScratchRepairInfo getScratchRepairInfo() Obtain The banding removal parameters.
- * @method void setScratchRepairInfo(ScratchRepairInfo $ScratchRepairInfo) Set The banding removal parameters.
- * @method ArtifactRepairInfo getArtifactRepairInfo() Obtain The artifact removal (smoothing) parameters.
- * @method void setArtifactRepairInfo(ArtifactRepairInfo $ArtifactRepairInfo) Set The artifact removal (smoothing) parameters.
- * @method RebuildMediaTargetInfo getTargetInfo() Obtain The output parameters of the file.
- * @method void setTargetInfo(RebuildMediaTargetInfo $TargetInfo) Set The output parameters of the file.
+ * @method string getFileId() Obtain Media file ID.
+ * @method void setFileId(string $FileId) Set Media file ID.
+ * @method float getStartTimeOffset() Obtain Start offset time, in seconds. If not filled, it indicates cutting from the beginning of the video.
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Start offset time, in seconds. If not filled, it indicates cutting from the beginning of the video.
+ * @method float getEndTimeOffset() Obtain End offset time, in seconds. Not filled indicates cutting to the end of the video.
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set End offset time, in seconds. Not filled indicates cutting to the end of the video.
+ * @method integer getDefinition() Obtain Audio and video quality rebirth template number.
+ * @method void setDefinition(integer $Definition) Set Audio and video quality rebirth template number.
+ * @method RepairInfo getRepairInfo() Obtain Image quality restoration control parameters.
+ * @method void setRepairInfo(RepairInfo $RepairInfo) Set Image quality restoration control parameters.
+ * @method VideoFrameInterpolationInfo getVideoFrameInterpolationInfo() Obtain Intelligent frame interpolation control parameters.
+ * @method void setVideoFrameInterpolationInfo(VideoFrameInterpolationInfo $VideoFrameInterpolationInfo) Set Intelligent frame interpolation control parameters.
+ * @method SuperResolutionInfo getSuperResolutionInfo() Obtain Image super-resolution control parameters.
+ * @method void setSuperResolutionInfo(SuperResolutionInfo $SuperResolutionInfo) Set Image super-resolution control parameters.
+ * @method HDRInfo getHDRInfo() Obtain High dynamic range type control parameter.
+ * @method void setHDRInfo(HDRInfo $HDRInfo) Set High dynamic range type control parameter.
+ * @method VideoDenoiseInfo getVideoDenoiseInfo() Obtain Video noise reduction control parameters.
+ * @method void setVideoDenoiseInfo(VideoDenoiseInfo $VideoDenoiseInfo) Set Video noise reduction control parameters.
+ * @method AudioDenoiseInfo getAudioDenoiseInfo() Obtain Audio noise reduction control parameters.
+ * @method void setAudioDenoiseInfo(AudioDenoiseInfo $AudioDenoiseInfo) Set Audio noise reduction control parameters.
+ * @method ColorEnhanceInfo getColorInfo() Obtain Color enhancement control parameters.
+ * @method void setColorInfo(ColorEnhanceInfo $ColorInfo) Set Color enhancement control parameters.
+ * @method SharpEnhanceInfo getSharpInfo() Obtain Detail enhancement control parameters.
+ * @method void setSharpInfo(SharpEnhanceInfo $SharpInfo) Set Detail enhancement control parameters.
+ * @method FaceEnhanceInfo getFaceInfo() Obtain Face enhancement control parameters.
+ * @method void setFaceInfo(FaceEnhanceInfo $FaceInfo) Set Face enhancement control parameters.
+ * @method LowLightEnhanceInfo getLowLightInfo() Obtain Low-light control parameters.
+ * @method void setLowLightInfo(LowLightEnhanceInfo $LowLightInfo) Set Low-light control parameters.
+ * @method ScratchRepairInfo getScratchRepairInfo() Obtain Scratch removal control parameter.
+ * @method void setScratchRepairInfo(ScratchRepairInfo $ScratchRepairInfo) Set Scratch removal control parameter.
+ * @method ArtifactRepairInfo getArtifactRepairInfo() Obtain Artifact (burr) removal control parameter.
+ * @method void setArtifactRepairInfo(ArtifactRepairInfo $ArtifactRepairInfo) Set Artifact (burr) removal control parameter.
+ * @method RebuildMediaTargetInfo getTargetInfo() Obtain Output target parameters for audio-visual quality rebirth.
+ * @method void setTargetInfo(RebuildMediaTargetInfo $TargetInfo) Set Output target parameters for audio-visual quality rebirth.
  */
 class RebuildMediaTaskInput extends AbstractModel
 {
     /**
-     * @var string The file ID.
+     * @var string Media file ID.
      */
     public $FileId;
 
     /**
-     * @var float The start offset (seconds). If you do not specify this, the segment will start from the beginning of the video.
+     * @var float Start offset time, in seconds. If not filled, it indicates cutting from the beginning of the video.
      */
     public $StartTimeOffset;
 
     /**
-     * @var float The end offset (seconds). If you do not specify this, the segment will end at the end of the video.
+     * @var float End offset time, in seconds. Not filled indicates cutting to the end of the video.
      */
     public $EndTimeOffset;
 
     /**
-     * @var integer The ID of the remaster template.
+     * @var integer Audio and video quality rebirth template number.
      */
     public $Definition;
 
     /**
-     * @var RepairInfo The video quality remastering parameters.
+     * @var RepairInfo Image quality restoration control parameters.
      */
     public $RepairInfo;
 
     /**
-     * @var VideoFrameInterpolationInfo The smart frame interpolation parameters.
+     * @var VideoFrameInterpolationInfo Intelligent frame interpolation control parameters.
      */
     public $VideoFrameInterpolationInfo;
 
     /**
-     * @var SuperResolutionInfo The super resolution parameters.
+     * @var SuperResolutionInfo Image super-resolution control parameters.
      */
     public $SuperResolutionInfo;
 
     /**
-     * @var HDRInfo The high dynamic range (HDR) parameters.
+     * @var HDRInfo High dynamic range type control parameter.
      */
     public $HDRInfo;
 
     /**
-     * @var VideoDenoiseInfo The image noise removal parameters.
+     * @var VideoDenoiseInfo Video noise reduction control parameters.
      */
     public $VideoDenoiseInfo;
 
     /**
-     * @var AudioDenoiseInfo The noise removal parameters.
+     * @var AudioDenoiseInfo Audio noise reduction control parameters.
      */
     public $AudioDenoiseInfo;
 
     /**
-     * @var ColorEnhanceInfo The color enhancement parameters.
+     * @var ColorEnhanceInfo Color enhancement control parameters.
      */
     public $ColorInfo;
 
     /**
-     * @var SharpEnhanceInfo The detail enhancement parameters.
+     * @var SharpEnhanceInfo Detail enhancement control parameters.
      */
     public $SharpInfo;
 
     /**
-     * @var FaceEnhanceInfo The face enhancement parameters.
+     * @var FaceEnhanceInfo Face enhancement control parameters.
      */
     public $FaceInfo;
 
     /**
-     * @var LowLightEnhanceInfo The low-light enhancement parameters.
+     * @var LowLightEnhanceInfo Low-light control parameters.
      */
     public $LowLightInfo;
 
     /**
-     * @var ScratchRepairInfo The banding removal parameters.
+     * @var ScratchRepairInfo Scratch removal control parameter.
      */
     public $ScratchRepairInfo;
 
     /**
-     * @var ArtifactRepairInfo The artifact removal (smoothing) parameters.
+     * @var ArtifactRepairInfo Artifact (burr) removal control parameter.
      */
     public $ArtifactRepairInfo;
 
     /**
-     * @var RebuildMediaTargetInfo The output parameters of the file.
+     * @var RebuildMediaTargetInfo Output target parameters for audio-visual quality rebirth.
      */
     public $TargetInfo;
 
     /**
-     * @param string $FileId The file ID.
-     * @param float $StartTimeOffset The start offset (seconds). If you do not specify this, the segment will start from the beginning of the video.
-     * @param float $EndTimeOffset The end offset (seconds). If you do not specify this, the segment will end at the end of the video.
-     * @param integer $Definition The ID of the remaster template.
-     * @param RepairInfo $RepairInfo The video quality remastering parameters.
-     * @param VideoFrameInterpolationInfo $VideoFrameInterpolationInfo The smart frame interpolation parameters.
-     * @param SuperResolutionInfo $SuperResolutionInfo The super resolution parameters.
-     * @param HDRInfo $HDRInfo The high dynamic range (HDR) parameters.
-     * @param VideoDenoiseInfo $VideoDenoiseInfo The image noise removal parameters.
-     * @param AudioDenoiseInfo $AudioDenoiseInfo The noise removal parameters.
-     * @param ColorEnhanceInfo $ColorInfo The color enhancement parameters.
-     * @param SharpEnhanceInfo $SharpInfo The detail enhancement parameters.
-     * @param FaceEnhanceInfo $FaceInfo The face enhancement parameters.
-     * @param LowLightEnhanceInfo $LowLightInfo The low-light enhancement parameters.
-     * @param ScratchRepairInfo $ScratchRepairInfo The banding removal parameters.
-     * @param ArtifactRepairInfo $ArtifactRepairInfo The artifact removal (smoothing) parameters.
-     * @param RebuildMediaTargetInfo $TargetInfo The output parameters of the file.
+     * @param string $FileId Media file ID.
+     * @param float $StartTimeOffset Start offset time, in seconds. If not filled, it indicates cutting from the beginning of the video.
+     * @param float $EndTimeOffset End offset time, in seconds. Not filled indicates cutting to the end of the video.
+     * @param integer $Definition Audio and video quality rebirth template number.
+     * @param RepairInfo $RepairInfo Image quality restoration control parameters.
+     * @param VideoFrameInterpolationInfo $VideoFrameInterpolationInfo Intelligent frame interpolation control parameters.
+     * @param SuperResolutionInfo $SuperResolutionInfo Image super-resolution control parameters.
+     * @param HDRInfo $HDRInfo High dynamic range type control parameter.
+     * @param VideoDenoiseInfo $VideoDenoiseInfo Video noise reduction control parameters.
+     * @param AudioDenoiseInfo $AudioDenoiseInfo Audio noise reduction control parameters.
+     * @param ColorEnhanceInfo $ColorInfo Color enhancement control parameters.
+     * @param SharpEnhanceInfo $SharpInfo Detail enhancement control parameters.
+     * @param FaceEnhanceInfo $FaceInfo Face enhancement control parameters.
+     * @param LowLightEnhanceInfo $LowLightInfo Low-light control parameters.
+     * @param ScratchRepairInfo $ScratchRepairInfo Scratch removal control parameter.
+     * @param ArtifactRepairInfo $ArtifactRepairInfo Artifact (burr) removal control parameter.
+     * @param RebuildMediaTargetInfo $TargetInfo Output target parameters for audio-visual quality rebirth.
      */
     function __construct()
     {

@@ -65,30 +65,28 @@ use TencentCloud\Common\AbstractModel;
  * @method string getPayMode() Obtain Billing mode: `prePay` (prepaid), `postPay` (pay-as-you-go), `riPay` (reserved instance)
  * @method void setPayMode(string $PayMode) Set Billing mode: `prePay` (prepaid), `postPay` (pay-as-you-go), `riPay` (reserved instance)
  * @method string getAction() Obtain Transaction type
-
 Modify network mode adjust bandwidth mode.
 Adjust bandwidth size.
-`Refund`: refund.
+Refund: refund.
 downgrade.
 upgrade configuration.
 renew.
 purchase.
-preMoveOut monthly subscription resource migration out.
-preMoveIn specifies the monthly subscription resources to migrate.
+preMoveOut yearly/monthly subscription resource migration out.
+preMoveIn specifies the yearly/monthly subscription resources to migrate.
 preToPost specifies the prepaid to postpaid conversion.
 postMoveOut specifies the pay-as-you-go resources to be migrated out.
 postMoveIn specifies the pay-as-you-go resources for inbound migration.
  * @method void setAction(string $Action) Set Transaction type
-
 Modify network mode adjust bandwidth mode.
 Adjust bandwidth size.
-`Refund`: refund.
+Refund: refund.
 downgrade.
 upgrade configuration.
 renew.
 purchase.
-preMoveOut monthly subscription resource migration out.
-preMoveIn specifies the monthly subscription resources to migrate.
+preMoveOut yearly/monthly subscription resource migration out.
+preMoveIn specifies the yearly/monthly subscription resources to migrate.
 preToPost specifies the prepaid to postpaid conversion.
 postMoveOut specifies the pay-as-you-go resources to be migrated out.
 postMoveIn specifies the pay-as-you-go resources for inbound migration.
@@ -100,6 +98,8 @@ postMoveIn specifies the pay-as-you-go resources for inbound migration.
 Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setResourceId(array $ResourceId) Set The resource ID corresponding to the order. If the query parameter `Limit` exceeds 200, null will be returned.
 Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getZoneCode() Obtain Availability zone Id corresponding to the order
+ * @method void setZoneCode(string $ZoneCode) Set Availability zone Id corresponding to the order
  */
 class Deal extends AbstractModel
 {
@@ -215,16 +215,15 @@ class Deal extends AbstractModel
 
     /**
      * @var string Transaction type
-
 Modify network mode adjust bandwidth mode.
 Adjust bandwidth size.
-`Refund`: refund.
+Refund: refund.
 downgrade.
 upgrade configuration.
 renew.
 purchase.
-preMoveOut monthly subscription resource migration out.
-preMoveIn specifies the monthly subscription resources to migrate.
+preMoveOut yearly/monthly subscription resource migration out.
+preMoveIn specifies the yearly/monthly subscription resources to migrate.
 preToPost specifies the prepaid to postpaid conversion.
 postMoveOut specifies the pay-as-you-go resources to be migrated out.
 postMoveIn specifies the pay-as-you-go resources for inbound migration.
@@ -246,6 +245,11 @@ postMoveIn specifies the pay-as-you-go resources for inbound migration.
 Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $ResourceId;
+
+    /**
+     * @var string Availability zone Id corresponding to the order
+     */
+    public $ZoneCode;
 
     /**
      * @param string $OrderId Order ID.
@@ -271,16 +275,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
      * @param string $RefReturnDeals Refund involves order information.
      * @param string $PayMode Billing mode: `prePay` (prepaid), `postPay` (pay-as-you-go), `riPay` (reserved instance)
      * @param string $Action Transaction type
-
 Modify network mode adjust bandwidth mode.
 Adjust bandwidth size.
-`Refund`: refund.
+Refund: refund.
 downgrade.
 upgrade configuration.
 renew.
 purchase.
-preMoveOut monthly subscription resource migration out.
-preMoveIn specifies the monthly subscription resources to migrate.
+preMoveOut yearly/monthly subscription resource migration out.
+preMoveIn specifies the yearly/monthly subscription resources to migrate.
 preToPost specifies the prepaid to postpaid conversion.
 postMoveOut specifies the pay-as-you-go resources to be migrated out.
 postMoveIn specifies the pay-as-you-go resources for inbound migration.
@@ -288,6 +291,7 @@ postMoveIn specifies the pay-as-you-go resources for inbound migration.
      * @param string $SubProductName Sub-Product code chinese name.
      * @param array $ResourceId The resource ID corresponding to the order. If the query parameter `Limit` exceeds 200, null will be returned.
 Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $ZoneCode Availability zone Id corresponding to the order
      */
     function __construct()
     {
@@ -409,6 +413,10 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("ResourceId",$param) and $param["ResourceId"] !== null) {
             $this->ResourceId = $param["ResourceId"];
+        }
+
+        if (array_key_exists("ZoneCode",$param) and $param["ZoneCode"] !== null) {
+            $this->ZoneCode = $param["ZoneCode"];
         }
     }
 }

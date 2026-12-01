@@ -18,116 +18,92 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The result for intelligent image moderation.
+ * Result of the image intelligent content recognition task.
  *
- * @method string getType() Obtain The result type. Valid values:
-<li>Porn.Image: Pornographic content in the image</li>
-<li>Terrorism.Image: Terrorist content in the image</li>
-<li>Political.Image: Politically sensitive content in the image</li>
-<li>Porn.Ocr: Pornographic content in the image based on OCR</li>
-<li>Terrorism.Ocr: Terrorist content in the image based on OCR</li>
-<li>Political.Ocr: Politically sensitive content in the image based on OCR</li>
- * @method void setType(string $Type) Set The result type. Valid values:
-<li>Porn.Image: Pornographic content in the image</li>
-<li>Terrorism.Image: Terrorist content in the image</li>
-<li>Political.Image: Politically sensitive content in the image</li>
-<li>Porn.Ocr: Pornographic content in the image based on OCR</li>
-<li>Terrorism.Ocr: Terrorist content in the image based on OCR</li>
-<li>Political.Ocr: Politically sensitive content in the image based on OCR</li>
- * @method PornImageResult getPornImageResult() Obtain The pornographic content detected in the image. This parameter is valid if `Type` is `Porn.Image`.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method void setPornImageResult(PornImageResult $PornImageResult) Set The pornographic content detected in the image. This parameter is valid if `Type` is `Porn.Image`.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method TerrorismImageResult getTerrorismImageResult() Obtain The terrorist content detected in the image. This parameter is valid if `Type` is `Terrorism.Image`.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method void setTerrorismImageResult(TerrorismImageResult $TerrorismImageResult) Set The terrorist content detected in the image. This parameter is valid if `Type` is `Terrorism.Image`.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method PoliticalImageResult getPoliticalImageResult() Obtain The politically sensitive content detected in the image. This parameter is valid if `Type` is `Political.Image`.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method void setPoliticalImageResult(PoliticalImageResult $PoliticalImageResult) Set The politically sensitive content detected in the image. This parameter is valid if `Type` is `Political.Image`.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method ContentReviewOcrResult getPornOcrResult() Obtain The pornographic content detected in the image based on OCR. This parameter is valid if `Type` is `Porn.Ocr`.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method void setPornOcrResult(ContentReviewOcrResult $PornOcrResult) Set The pornographic content detected in the image based on OCR. This parameter is valid if `Type` is `Porn.Ocr`.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method ContentReviewOcrResult getTerrorismOcrResult() Obtain The terrorist content detected in the image based on OCR. This parameter is valid if `Type` is `Terrorism.Ocr`.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method void setTerrorismOcrResult(ContentReviewOcrResult $TerrorismOcrResult) Set The terrorist content detected in the image based on OCR. This parameter is valid if `Type` is `Terrorism.Ocr`.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method ContentReviewOcrResult getPoliticalOcrResult() Obtain The politically sensitive content detected in the image based on OCR. This parameter is valid if `Type` is `Political.Ocr`.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method void setPoliticalOcrResult(ContentReviewOcrResult $PoliticalOcrResult) Set The politically sensitive content detected in the image based on OCR. This parameter is valid if `Type` is `Political.Ocr`.
-Note: This field may return `null`, indicating that no valid value was found.
+ * @method string getType() Obtain Result type. Valid values:
+<li>Porn.Image: Authentication result for offensive content in the image;</li>
+<li>Terrorism.Image: authentication result of unsafe information in the image;</li>
+<li>Political.Image: authentication of inappropriate information results in images;</li>
+<li>Porn.Ocr: Authentication result for offensive content in image OCR text;</li>
+<li>Terrorism.Ocr: Authentication result of unsafe information in image OCR text;</li>
+<li>Political.Ocr: Authentication result of inappropriate information in image OCR text.</li>
+ * @method void setType(string $Type) Set Result type. Valid values:
+<li>Porn.Image: Authentication result for offensive content in the image;</li>
+<li>Terrorism.Image: authentication result of unsafe information in the image;</li>
+<li>Political.Image: authentication of inappropriate information results in images;</li>
+<li>Porn.Ocr: Authentication result for offensive content in image OCR text;</li>
+<li>Terrorism.Ocr: Authentication result of unsafe information in image OCR text;</li>
+<li>Political.Ocr: Authentication result of inappropriate information in image OCR text.</li>
+ * @method PornImageResult getPornImageResult() Obtain Authentication result for offensive content in the image. Valid when Type is Porn.Image.
+ * @method void setPornImageResult(PornImageResult $PornImageResult) Set Authentication result for offensive content in the image. Valid when Type is Porn.Image.
+ * @method TerrorismImageResult getTerrorismImageResult() Obtain Authentication result of unsafe information in the image. Valid when Type is Terrorism.Image.
+ * @method void setTerrorismImageResult(TerrorismImageResult $TerrorismImageResult) Set Authentication result of unsafe information in the image. Valid when Type is Terrorism.Image.
+ * @method PoliticalImageResult getPoliticalImageResult() Obtain Authentication result for inappropriate information in the image. Valid when Type is Political.Image.
+ * @method void setPoliticalImageResult(PoliticalImageResult $PoliticalImageResult) Set Authentication result for inappropriate information in the image. Valid when Type is Political.Image.
+ * @method ContentReviewOcrResult getPornOcrResult() Obtain Authentication result for offensive content in image OCR text. Valid when Type is Porn.Ocr.
+ * @method void setPornOcrResult(ContentReviewOcrResult $PornOcrResult) Set Authentication result for offensive content in image OCR text. Valid when Type is Porn.Ocr.
+ * @method ContentReviewOcrResult getTerrorismOcrResult() Obtain Authentication result of unsafe information in image OCR. Valid when Type is Terrorism.Ocr.
+ * @method void setTerrorismOcrResult(ContentReviewOcrResult $TerrorismOcrResult) Set Authentication result of unsafe information in image OCR. Valid when Type is Terrorism.Ocr.
+ * @method ContentReviewOcrResult getPoliticalOcrResult() Obtain Authentication result of inappropriate information in image OCR text. Valid when Type is Political.Ocr.
+ * @method void setPoliticalOcrResult(ContentReviewOcrResult $PoliticalOcrResult) Set Authentication result of inappropriate information in image OCR text. Valid when Type is Political.Ocr.
  */
 class ContentReviewResult extends AbstractModel
 {
     /**
-     * @var string The result type. Valid values:
-<li>Porn.Image: Pornographic content in the image</li>
-<li>Terrorism.Image: Terrorist content in the image</li>
-<li>Political.Image: Politically sensitive content in the image</li>
-<li>Porn.Ocr: Pornographic content in the image based on OCR</li>
-<li>Terrorism.Ocr: Terrorist content in the image based on OCR</li>
-<li>Political.Ocr: Politically sensitive content in the image based on OCR</li>
+     * @var string Result type. Valid values:
+<li>Porn.Image: Authentication result for offensive content in the image;</li>
+<li>Terrorism.Image: authentication result of unsafe information in the image;</li>
+<li>Political.Image: authentication of inappropriate information results in images;</li>
+<li>Porn.Ocr: Authentication result for offensive content in image OCR text;</li>
+<li>Terrorism.Ocr: Authentication result of unsafe information in image OCR text;</li>
+<li>Political.Ocr: Authentication result of inappropriate information in image OCR text.</li>
      */
     public $Type;
 
     /**
-     * @var PornImageResult The pornographic content detected in the image. This parameter is valid if `Type` is `Porn.Image`.
-Note: This field may return `null`, indicating that no valid value was found.
+     * @var PornImageResult Authentication result for offensive content in the image. Valid when Type is Porn.Image.
      */
     public $PornImageResult;
 
     /**
-     * @var TerrorismImageResult The terrorist content detected in the image. This parameter is valid if `Type` is `Terrorism.Image`.
-Note: This field may return `null`, indicating that no valid value was found.
+     * @var TerrorismImageResult Authentication result of unsafe information in the image. Valid when Type is Terrorism.Image.
      */
     public $TerrorismImageResult;
 
     /**
-     * @var PoliticalImageResult The politically sensitive content detected in the image. This parameter is valid if `Type` is `Political.Image`.
-Note: This field may return `null`, indicating that no valid value was found.
+     * @var PoliticalImageResult Authentication result for inappropriate information in the image. Valid when Type is Political.Image.
      */
     public $PoliticalImageResult;
 
     /**
-     * @var ContentReviewOcrResult The pornographic content detected in the image based on OCR. This parameter is valid if `Type` is `Porn.Ocr`.
-Note: This field may return `null`, indicating that no valid value was found.
+     * @var ContentReviewOcrResult Authentication result for offensive content in image OCR text. Valid when Type is Porn.Ocr.
      */
     public $PornOcrResult;
 
     /**
-     * @var ContentReviewOcrResult The terrorist content detected in the image based on OCR. This parameter is valid if `Type` is `Terrorism.Ocr`.
-Note: This field may return `null`, indicating that no valid value was found.
+     * @var ContentReviewOcrResult Authentication result of unsafe information in image OCR. Valid when Type is Terrorism.Ocr.
      */
     public $TerrorismOcrResult;
 
     /**
-     * @var ContentReviewOcrResult The politically sensitive content detected in the image based on OCR. This parameter is valid if `Type` is `Political.Ocr`.
-Note: This field may return `null`, indicating that no valid value was found.
+     * @var ContentReviewOcrResult Authentication result of inappropriate information in image OCR text. Valid when Type is Political.Ocr.
      */
     public $PoliticalOcrResult;
 
     /**
-     * @param string $Type The result type. Valid values:
-<li>Porn.Image: Pornographic content in the image</li>
-<li>Terrorism.Image: Terrorist content in the image</li>
-<li>Political.Image: Politically sensitive content in the image</li>
-<li>Porn.Ocr: Pornographic content in the image based on OCR</li>
-<li>Terrorism.Ocr: Terrorist content in the image based on OCR</li>
-<li>Political.Ocr: Politically sensitive content in the image based on OCR</li>
-     * @param PornImageResult $PornImageResult The pornographic content detected in the image. This parameter is valid if `Type` is `Porn.Image`.
-Note: This field may return `null`, indicating that no valid value was found.
-     * @param TerrorismImageResult $TerrorismImageResult The terrorist content detected in the image. This parameter is valid if `Type` is `Terrorism.Image`.
-Note: This field may return `null`, indicating that no valid value was found.
-     * @param PoliticalImageResult $PoliticalImageResult The politically sensitive content detected in the image. This parameter is valid if `Type` is `Political.Image`.
-Note: This field may return `null`, indicating that no valid value was found.
-     * @param ContentReviewOcrResult $PornOcrResult The pornographic content detected in the image based on OCR. This parameter is valid if `Type` is `Porn.Ocr`.
-Note: This field may return `null`, indicating that no valid value was found.
-     * @param ContentReviewOcrResult $TerrorismOcrResult The terrorist content detected in the image based on OCR. This parameter is valid if `Type` is `Terrorism.Ocr`.
-Note: This field may return `null`, indicating that no valid value was found.
-     * @param ContentReviewOcrResult $PoliticalOcrResult The politically sensitive content detected in the image based on OCR. This parameter is valid if `Type` is `Political.Ocr`.
-Note: This field may return `null`, indicating that no valid value was found.
+     * @param string $Type Result type. Valid values:
+<li>Porn.Image: Authentication result for offensive content in the image;</li>
+<li>Terrorism.Image: authentication result of unsafe information in the image;</li>
+<li>Political.Image: authentication of inappropriate information results in images;</li>
+<li>Porn.Ocr: Authentication result for offensive content in image OCR text;</li>
+<li>Terrorism.Ocr: Authentication result of unsafe information in image OCR text;</li>
+<li>Political.Ocr: Authentication result of inappropriate information in image OCR text.</li>
+     * @param PornImageResult $PornImageResult Authentication result for offensive content in the image. Valid when Type is Porn.Image.
+     * @param TerrorismImageResult $TerrorismImageResult Authentication result of unsafe information in the image. Valid when Type is Terrorism.Image.
+     * @param PoliticalImageResult $PoliticalImageResult Authentication result for inappropriate information in the image. Valid when Type is Political.Image.
+     * @param ContentReviewOcrResult $PornOcrResult Authentication result for offensive content in image OCR text. Valid when Type is Porn.Ocr.
+     * @param ContentReviewOcrResult $TerrorismOcrResult Authentication result of unsafe information in image OCR. Valid when Type is Terrorism.Ocr.
+     * @param ContentReviewOcrResult $PoliticalOcrResult Authentication result of inappropriate information in image OCR text. Valid when Type is Political.Ocr.
      */
     function __construct()
     {

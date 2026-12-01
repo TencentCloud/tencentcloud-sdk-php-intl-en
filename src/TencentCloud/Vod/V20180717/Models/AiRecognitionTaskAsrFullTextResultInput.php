@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input of full speech recognition.
+ * Input for full speech recognition.
  *
- * @method integer getDefinition() Obtain Full speech recognition template ID.
- * @method void setDefinition(integer $Definition) Set Full speech recognition template ID.
+ * @method integer getDefinition() Obtain ID of the full speech identification template.
+ * @method void setDefinition(integer $Definition) Set ID of the full speech identification template.
  */
 class AiRecognitionTaskAsrFullTextResultInput extends AbstractModel
 {
     /**
-     * @var integer Full speech recognition template ID.
+     * @var integer ID of the full speech identification template.
      */
     public $Definition;
 
     /**
-     * @param integer $Definition Full speech recognition template ID.
+     * @param integer $Definition ID of the full speech identification template.
      */
     function __construct()
     {

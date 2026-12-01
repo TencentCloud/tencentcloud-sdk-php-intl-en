@@ -20,66 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * IP range group
  *
- * @method integer getGroupId() Obtain Group ID. Enter `0`.
- * @method void setGroupId(integer $GroupId) Set Group ID. Enter `0`.
- * @method string getName() Obtain Group name.
- * @method void setName(string $Name) Set Group name.
- * @method array getContent() Obtain IP group content, supports ip and ip range.
- * @method void setContent(array $Content) Set IP group content, supports ip and ip range.
- * @method integer getIPTotalCount() Obtain Number of ips or ranges in effect in the IP group. valid as an output parameter, no need to specify this field as an input parameter.
- * @method void setIPTotalCount(integer $IPTotalCount) Set Number of ips or ranges in effect in the IP group. valid as an output parameter, no need to specify this field as an input parameter.
- * @method array getIPExpireInfo() Obtain Specifies the scheduled expiration information of the IP.
-Specifies the IP address or IP range configuration with scheduled expiration time as an input parameter.
-As an output parameter, contains the following two categories of information.
-<Li>Currently not expired scheduled expiration information: expiration configuration not triggered.</li>.
-<Li>Scheduled expiration information expired within a week: cache expiration configuration has been triggered.</li>.
- * @method void setIPExpireInfo(array $IPExpireInfo) Set Specifies the scheduled expiration information of the IP.
-Specifies the IP address or IP range configuration with scheduled expiration time as an input parameter.
-As an output parameter, contains the following two categories of information.
-<Li>Currently not expired scheduled expiration information: expiration configuration not triggered.</li>.
-<Li>Scheduled expiration information expired within a week: cache expiration configuration has been triggered.</li>.
+ * @method integer getGroupId() Obtain <p>IP group Id. Enter 0 upon creation.</p>
+ * @method void setGroupId(integer $GroupId) Set <p>IP group Id. Enter 0 upon creation.</p>
+ * @method string getName() Obtain <p>IP group name.</p>
+ * @method void setName(string $Name) Set <p>IP group name.</p>
+ * @method array getContent() Obtain <p>IP group content. Only IP and IP range are supported.</p>
+ * @method void setContent(array $Content) Set <p>IP group content. Only IP and IP range are supported.</p>
+ * @method integer getIPTotalCount() Obtain <p>Number of IPs or IP ranges currently effective in the IP group. Valid as an output parameter. As an input parameter, no need to specify this field.</p>
+ * @method void setIPTotalCount(integer $IPTotalCount) Set <p>Number of IPs or IP ranges currently effective in the IP group. Valid as an output parameter. As an input parameter, no need to specify this field.</p>
+ * @method array getIPExpireInfo() Obtain <p>IP scheduled expiration info.<br>As an input parameter, it is used to specify a scheduled expiration time for an IP address or IP range.<br>As an output parameter, it includes the following two categories of info:</p><li>Current scheduled expiration info that has not expired: expiration configuration that has not been triggered.</li><li>Scheduled expiration info that has expired within a week: expiration configuration that has been triggered.</li>
+ * @method void setIPExpireInfo(array $IPExpireInfo) Set <p>IP scheduled expiration info.<br>As an input parameter, it is used to specify a scheduled expiration time for an IP address or IP range.<br>As an output parameter, it includes the following two categories of info:</p><li>Current scheduled expiration info that has not expired: expiration configuration that has not been triggered.</li><li>Scheduled expiration info that has expired within a week: expiration configuration that has been triggered.</li>
+ * @method integer getRefCount() Obtain <p>The number of times the IP group is referenced.</p>
+ * @method void setRefCount(integer $RefCount) Set <p>The number of times the IP group is referenced.</p>
  */
 class IPGroup extends AbstractModel
 {
     /**
-     * @var integer Group ID. Enter `0`.
+     * @var integer <p>IP group Id. Enter 0 upon creation.</p>
      */
     public $GroupId;
 
     /**
-     * @var string Group name.
+     * @var string <p>IP group name.</p>
      */
     public $Name;
 
     /**
-     * @var array IP group content, supports ip and ip range.
+     * @var array <p>IP group content. Only IP and IP range are supported.</p>
      */
     public $Content;
 
     /**
-     * @var integer Number of ips or ranges in effect in the IP group. valid as an output parameter, no need to specify this field as an input parameter.
+     * @var integer <p>Number of IPs or IP ranges currently effective in the IP group. Valid as an output parameter. As an input parameter, no need to specify this field.</p>
      */
     public $IPTotalCount;
 
     /**
-     * @var array Specifies the scheduled expiration information of the IP.
-Specifies the IP address or IP range configuration with scheduled expiration time as an input parameter.
-As an output parameter, contains the following two categories of information.
-<Li>Currently not expired scheduled expiration information: expiration configuration not triggered.</li>.
-<Li>Scheduled expiration information expired within a week: cache expiration configuration has been triggered.</li>.
+     * @var array <p>IP scheduled expiration info.<br>As an input parameter, it is used to specify a scheduled expiration time for an IP address or IP range.<br>As an output parameter, it includes the following two categories of info:</p><li>Current scheduled expiration info that has not expired: expiration configuration that has not been triggered.</li><li>Scheduled expiration info that has expired within a week: expiration configuration that has been triggered.</li>
      */
     public $IPExpireInfo;
 
     /**
-     * @param integer $GroupId Group ID. Enter `0`.
-     * @param string $Name Group name.
-     * @param array $Content IP group content, supports ip and ip range.
-     * @param integer $IPTotalCount Number of ips or ranges in effect in the IP group. valid as an output parameter, no need to specify this field as an input parameter.
-     * @param array $IPExpireInfo Specifies the scheduled expiration information of the IP.
-Specifies the IP address or IP range configuration with scheduled expiration time as an input parameter.
-As an output parameter, contains the following two categories of information.
-<Li>Currently not expired scheduled expiration information: expiration configuration not triggered.</li>.
-<Li>Scheduled expiration information expired within a week: cache expiration configuration has been triggered.</li>.
+     * @var integer <p>The number of times the IP group is referenced.</p>
+     */
+    public $RefCount;
+
+    /**
+     * @param integer $GroupId <p>IP group Id. Enter 0 upon creation.</p>
+     * @param string $Name <p>IP group name.</p>
+     * @param array $Content <p>IP group content. Only IP and IP range are supported.</p>
+     * @param integer $IPTotalCount <p>Number of IPs or IP ranges currently effective in the IP group. Valid as an output parameter. As an input parameter, no need to specify this field.</p>
+     * @param array $IPExpireInfo <p>IP scheduled expiration info.<br>As an input parameter, it is used to specify a scheduled expiration time for an IP address or IP range.<br>As an output parameter, it includes the following two categories of info:</p><li>Current scheduled expiration info that has not expired: expiration configuration that has not been triggered.</li><li>Scheduled expiration info that has expired within a week: expiration configuration that has been triggered.</li>
+     * @param integer $RefCount <p>The number of times the IP group is referenced.</p>
      */
     function __construct()
     {
@@ -117,6 +109,10 @@ As an output parameter, contains the following two categories of information.
                 $obj->deserialize($value);
                 array_push($this->IPExpireInfo, $obj);
             }
+        }
+
+        if (array_key_exists("RefCount",$param) and $param["RefCount"] !== null) {
+            $this->RefCount = $param["RefCount"];
         }
     }
 }

@@ -18,96 +18,68 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * User list data
+ * User list data.
  *
- * @method string getUserId() Obtain User ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUserId(string $UserId) Set User ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getUserAccount() Obtain User account
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUserAccount(string $UserAccount) Set User account
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getAccountType() Obtain Account type. 1: Super admin; 2: Platform admin; 3: Member
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAccountType(integer $AccountType) Set Account type. 1: Super admin; 2: Platform admin; 3: Member
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getUserName() Obtain User name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUserName(string $UserName) Set User name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getCreateTime() Obtain Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCreateTime(string $CreateTime) Set Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getStatus() Obtain Status. 1: Normal; 2: Disabled
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setStatus(integer $Status) Set Status. 1: Normal; 2: Disabled
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getTeamName() Obtain Team name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTeamName(string $TeamName) Set Team name
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getUserId() Obtain <p>User ID.</p>
+ * @method void setUserId(string $UserId) Set <p>User ID.</p>
+ * @method string getUserAccount() Obtain <p>User account.</p>
+ * @method void setUserAccount(string $UserAccount) Set <p>User account.</p>
+ * @method integer getAccountType() Obtain User account type. Valid values: 1: Super admin; 2: Platform admin; 3: Regular member.
+ * @method void setAccountType(integer $AccountType) Set User account type. Valid values: 1: Super admin; 2: Platform admin; 3: Regular member.
+ * @method string getUserName() Obtain <p>User name.</p>
+ * @method void setUserName(string $UserName) Set <p>User name.</p>
+ * @method string getCreateTime() Obtain <p>Creation time.</p>
+ * @method void setCreateTime(string $CreateTime) Set <p>Creation time.</p>
+ * @method integer getStatus() Obtain Status. Valid values: 1: Active; 2: Disabled.
+ * @method void setStatus(integer $Status) Set Status. Valid values: 1: Active; 2: Disabled.
+ * @method string getTeamName() Obtain <p>Team name.</p>
+ * @method void setTeamName(string $TeamName) Set <p>Team name.</p>
  */
 class DescribeUserListData extends AbstractModel
 {
     /**
-     * @var string User ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>User ID.</p>
      */
     public $UserId;
 
     /**
-     * @var string User account
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>User account.</p>
      */
     public $UserAccount;
 
     /**
-     * @var integer Account type. 1: Super admin; 2: Platform admin; 3: Member
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer User account type. Valid values: 1: Super admin; 2: Platform admin; 3: Regular member.
      */
     public $AccountType;
 
     /**
-     * @var string User name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>User name.</p>
      */
     public $UserName;
 
     /**
-     * @var string Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Creation time.</p>
      */
     public $CreateTime;
 
     /**
-     * @var integer Status. 1: Normal; 2: Disabled
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Status. Valid values: 1: Active; 2: Disabled.
      */
     public $Status;
 
     /**
-     * @var string Team name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Team name.</p>
      */
     public $TeamName;
 
     /**
-     * @param string $UserId User ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $UserAccount User account
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $AccountType Account type. 1: Super admin; 2: Platform admin; 3: Member
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $UserName User name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateTime Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $Status Status. 1: Normal; 2: Disabled
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $TeamName Team name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $UserId <p>User ID.</p>
+     * @param string $UserAccount <p>User account.</p>
+     * @param integer $AccountType User account type. Valid values: 1: Super admin; 2: Platform admin; 3: Regular member.
+     * @param string $UserName <p>User name.</p>
+     * @param string $CreateTime <p>Creation time.</p>
+     * @param integer $Status Status. Valid values: 1: Active; 2: Disabled.
+     * @param string $TeamName <p>Team name.</p>
      */
     function __construct()
     {

@@ -18,36 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Parameters for recognition of terrorism content
+ * Task control parameters for authentication that involve unsafe information
  *
- * @method TerrorismImgReviewTemplateInfo getImgReviewInfo() Obtain Parameters for recognition of terrorism content in images
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setImgReviewInfo(TerrorismImgReviewTemplateInfo $ImgReviewInfo) Set Parameters for recognition of terrorism content in images
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method TerrorismOcrReviewTemplateInfo getOcrReviewInfo() Obtain Parameters for OCR-based recognition of terrorism content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setOcrReviewInfo(TerrorismOcrReviewTemplateInfo $OcrReviewInfo) Set Parameters for OCR-based recognition of terrorism content
-Note: This field may return `null`, indicating that no valid value can be found.
+ * @method TerrorismImgReviewTemplateInfo getImgReviewInfo() Obtain Task control parameter for image recognition involving unsafe information.
+ * @method void setImgReviewInfo(TerrorismImgReviewTemplateInfo $ImgReviewInfo) Set Task control parameter for image recognition involving unsafe information.
+ * @method TerrorismOcrReviewTemplateInfo getOcrReviewInfo() Obtain Task control parameter for text identification involving unsafe information.
+ * @method void setOcrReviewInfo(TerrorismOcrReviewTemplateInfo $OcrReviewInfo) Set Task control parameter for text identification involving unsafe information.
  */
 class TerrorismConfigureInfo extends AbstractModel
 {
     /**
-     * @var TerrorismImgReviewTemplateInfo Parameters for recognition of terrorism content in images
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var TerrorismImgReviewTemplateInfo Task control parameter for image recognition involving unsafe information.
      */
     public $ImgReviewInfo;
 
     /**
-     * @var TerrorismOcrReviewTemplateInfo Parameters for OCR-based recognition of terrorism content
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var TerrorismOcrReviewTemplateInfo Task control parameter for text identification involving unsafe information.
      */
     public $OcrReviewInfo;
 
     /**
-     * @param TerrorismImgReviewTemplateInfo $ImgReviewInfo Parameters for recognition of terrorism content in images
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param TerrorismOcrReviewTemplateInfo $OcrReviewInfo Parameters for OCR-based recognition of terrorism content
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @param TerrorismImgReviewTemplateInfo $ImgReviewInfo Task control parameter for image recognition involving unsafe information.
+     * @param TerrorismOcrReviewTemplateInfo $OcrReviewInfo Task control parameter for text identification involving unsafe information.
      */
     function __construct()
     {

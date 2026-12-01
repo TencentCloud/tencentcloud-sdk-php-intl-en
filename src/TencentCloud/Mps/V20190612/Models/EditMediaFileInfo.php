@@ -18,22 +18,20 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * VOD video file editing information
+ * Edit video-on-demand file information.
  *
  * @method MediaInputInfo getInputInfo() Obtain Video input information.
  * @method void setInputInfo(MediaInputInfo $InputInfo) Set Video input information.
- * @method float getStartTimeOffset() Obtain The start offset (seconds) for video clipping. This parameter is valid for video clipping tasks.
- * @method void setStartTimeOffset(float $StartTimeOffset) Set The start offset (seconds) for video clipping. This parameter is valid for video clipping tasks.
- * @method float getEndTimeOffset() Obtain The end offset (seconds) for video clipping. This parameter is valid for video clipping tasks.
- * @method void setEndTimeOffset(float $EndTimeOffset) Set The end offset (seconds) for video clipping. This parameter is valid for video clipping tasks.
- * @method string getId() Obtain The ID of the material associated with an element. This parameter is required for video compositing tasks.
+ * @method float getStartTimeOffset() Obtain [Edit] task takes effect. Start time offset for video editing, in seconds.
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set [Edit] task takes effect. Start time offset for video editing, in seconds.
+ * @method float getEndTimeOffset() Obtain [Edit] task takes effect. End time offset of video editing. Measurement unit: second.
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set [Edit] task takes effect. End time offset of video editing. Measurement unit: second.
+ * @method string getId() Obtain [Compose] task required, used for media in track elements to associate source material ID.
 
-Note: The ID can be up to 32 characters long and can contain letters, digits, and special characters -_
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setId(string $Id) Set The ID of the material associated with an element. This parameter is required for video compositing tasks.
+Note: It can include letters (case insensitive), digits, -, and _, up to 32 characters.
+ * @method void setId(string $Id) Set [Compose] task required, used for media in track elements to associate source material ID.
 
-Note: The ID can be up to 32 characters long and can contain letters, digits, and special characters -_
-Note: This field may return null, indicating that no valid values can be obtained.
+Note: It can include letters (case insensitive), digits, -, and _, up to 32 characters.
  */
 class EditMediaFileInfo extends AbstractModel
 {
@@ -43,31 +41,29 @@ class EditMediaFileInfo extends AbstractModel
     public $InputInfo;
 
     /**
-     * @var float The start offset (seconds) for video clipping. This parameter is valid for video clipping tasks.
+     * @var float [Edit] task takes effect. Start time offset for video editing, in seconds.
      */
     public $StartTimeOffset;
 
     /**
-     * @var float The end offset (seconds) for video clipping. This parameter is valid for video clipping tasks.
+     * @var float [Edit] task takes effect. End time offset of video editing. Measurement unit: second.
      */
     public $EndTimeOffset;
 
     /**
-     * @var string The ID of the material associated with an element. This parameter is required for video compositing tasks.
+     * @var string [Compose] task required, used for media in track elements to associate source material ID.
 
-Note: The ID can be up to 32 characters long and can contain letters, digits, and special characters -_
-Note: This field may return null, indicating that no valid values can be obtained.
+Note: It can include letters (case insensitive), digits, -, and _, up to 32 characters.
      */
     public $Id;
 
     /**
      * @param MediaInputInfo $InputInfo Video input information.
-     * @param float $StartTimeOffset The start offset (seconds) for video clipping. This parameter is valid for video clipping tasks.
-     * @param float $EndTimeOffset The end offset (seconds) for video clipping. This parameter is valid for video clipping tasks.
-     * @param string $Id The ID of the material associated with an element. This parameter is required for video compositing tasks.
+     * @param float $StartTimeOffset [Edit] task takes effect. Start time offset for video editing, in seconds.
+     * @param float $EndTimeOffset [Edit] task takes effect. End time offset of video editing. Measurement unit: second.
+     * @param string $Id [Compose] task required, used for media in track elements to associate source material ID.
 
-Note: The ID can be up to 32 characters long and can contain letters, digits, and special characters -_
-Note: This field may return null, indicating that no valid values can be obtained.
+Note: It can include letters (case insensitive), digits, -, and _, up to 32 characters.
      */
     function __construct()
     {

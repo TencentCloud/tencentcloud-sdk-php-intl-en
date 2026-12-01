@@ -18,60 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameter type of time point screencapturing task
+ * Task input parameter type for screenshot taking at specified time points in a video
  *
- * @method integer getDefinition() Obtain Time point screencapturing template ID.
- * @method void setDefinition(integer $Definition) Set Time point screencapturing template ID.
- * @method array getExtTimeOffsetSet() Obtain The list of screenshot time points. “s” and “%” formats are supported:
-<li>When a time point string ends with “s”, its unit is second. For example, “3.5s” means the 3.5th second of the video.</li>
-<li>When a time point string ends with “%”, it represents the percentage of the video’s duration. For example, “10%” means that the time point is at the 10% of the video’s entire duration.</li>
- * @method void setExtTimeOffsetSet(array $ExtTimeOffsetSet) Set The list of screenshot time points. “s” and “%” formats are supported:
-<li>When a time point string ends with “s”, its unit is second. For example, “3.5s” means the 3.5th second of the video.</li>
-<li>When a time point string ends with “%”, it represents the percentage of the video’s duration. For example, “10%” means that the time point is at the 10% of the video’s entire duration.</li>
- * @method array getTimeOffsetSet() Obtain List of time points for screencapturing in <font color=red>milliseconds</font>.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setTimeOffsetSet(array $TimeOffsetSet) Set List of time points for screencapturing in <font color=red>milliseconds</font>.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method array getWatermarkSet() Obtain List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setWatermarkSet(array $WatermarkSet) Set List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method integer getDefinition() Obtain <p>Time point screenshot template ID.</p>
+ * @method void setDefinition(integer $Definition) Set <p>Time point screenshot template ID.</p>
+ * @method array getExtTimeOffsetSet() Obtain <p>List of screenshot time points. Time points support two formats: s and %.</p><li>The unit for a string that ends with s is second. For example, 3.5s means the time point is at 3.5 seconds.</li><li>The unit for a string that ends with % is a percentage of the video duration. For example, 10% means the time point is at 10% of the video's total duration.</li>
+ * @method void setExtTimeOffsetSet(array $ExtTimeOffsetSet) Set <p>List of screenshot time points. Time points support two formats: s and %.</p><li>The unit for a string that ends with s is second. For example, 3.5s means the time point is at 3.5 seconds.</li><li>The unit for a string that ends with % is a percentage of the video duration. For example, 10% means the time point is at 10% of the video's total duration.</li>
+ * @method array getTimeOffsetSet() Obtain <p>List of screencapturing time points, unit: <font color="red">ms</font>. This parameter is no longer recommended. We recommend that you use the ExtTimeOffsetSet parameter.</p>
+ * @method void setTimeOffsetSet(array $TimeOffsetSet) Set <p>List of screencapturing time points, unit: <font color="red">ms</font>. This parameter is no longer recommended. We recommend that you use the ExtTimeOffsetSet parameter.</p>
+ * @method array getWatermarkSet() Obtain <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
+ * @method void setWatermarkSet(array $WatermarkSet) Set <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
  */
 class SnapshotByTimeOffsetTaskInput extends AbstractModel
 {
     /**
-     * @var integer Time point screencapturing template ID.
+     * @var integer <p>Time point screenshot template ID.</p>
      */
     public $Definition;
 
     /**
-     * @var array The list of screenshot time points. “s” and “%” formats are supported:
-<li>When a time point string ends with “s”, its unit is second. For example, “3.5s” means the 3.5th second of the video.</li>
-<li>When a time point string ends with “%”, it represents the percentage of the video’s duration. For example, “10%” means that the time point is at the 10% of the video’s entire duration.</li>
+     * @var array <p>List of screenshot time points. Time points support two formats: s and %.</p><li>The unit for a string that ends with s is second. For example, 3.5s means the time point is at 3.5 seconds.</li><li>The unit for a string that ends with % is a percentage of the video duration. For example, 10% means the time point is at 10% of the video's total duration.</li>
      */
     public $ExtTimeOffsetSet;
 
     /**
-     * @var array List of time points for screencapturing in <font color=red>milliseconds</font>.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array <p>List of screencapturing time points, unit: <font color="red">ms</font>. This parameter is no longer recommended. We recommend that you use the ExtTimeOffsetSet parameter.</p>
      */
     public $TimeOffsetSet;
 
     /**
-     * @var array List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
      */
     public $WatermarkSet;
 
     /**
-     * @param integer $Definition Time point screencapturing template ID.
-     * @param array $ExtTimeOffsetSet The list of screenshot time points. “s” and “%” formats are supported:
-<li>When a time point string ends with “s”, its unit is second. For example, “3.5s” means the 3.5th second of the video.</li>
-<li>When a time point string ends with “%”, it represents the percentage of the video’s duration. For example, “10%” means that the time point is at the 10% of the video’s entire duration.</li>
-     * @param array $TimeOffsetSet List of time points for screencapturing in <font color=red>milliseconds</font>.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param array $WatermarkSet List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param integer $Definition <p>Time point screenshot template ID.</p>
+     * @param array $ExtTimeOffsetSet <p>List of screenshot time points. Time points support two formats: s and %.</p><li>The unit for a string that ends with s is second. For example, 3.5s means the time point is at 3.5 seconds.</li><li>The unit for a string that ends with % is a percentage of the video duration. For example, 10% means the time point is at 10% of the video's total duration.</li>
+     * @param array $TimeOffsetSet <p>List of screencapturing time points, unit: <font color="red">ms</font>. This parameter is no longer recommended. We recommend that you use the ExtTimeOffsetSet parameter.</p>
+     * @param array $WatermarkSet <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
      */
     function __construct()
     {

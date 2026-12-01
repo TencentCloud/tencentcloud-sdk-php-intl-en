@@ -20,42 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Log shipping information.
  *
- * @method string getDeliverType() Obtain Select the delivery type, storage class, message channel.
- * @method void setDeliverType(string $DeliverType) Set Select the delivery type, storage class, message channel.
- * @method string getDeliverSubType() Obtain Specifies the delivery subtype: cls, ckafka.
- * @method void setDeliverSubType(string $DeliverSubType) Set Specifies the delivery subtype: cls, ckafka.
- * @method string getDeliverConsumer() Obtain Sender.
- * @method void setDeliverConsumer(string $DeliverConsumer) Set Sender.
- * @method string getDeliverConsumerName() Obtain Specifies the name of the sender.
- * @method void setDeliverConsumerName(string $DeliverConsumerName) Set Specifies the name of the sender.
+ * @method string getDeliverType() Obtain Delivery type. Valid values: `store` (storage class), `mq` (message channel).
+ * @method void setDeliverType(string $DeliverType) Set Delivery type. Valid values: `store` (storage class), `mq` (message channel).
+ * @method string getDeliverSubType() Obtain Delivery subtype: cls, ckafka.
+ * @method void setDeliverSubType(string $DeliverSubType) Set Delivery subtype: cls, ckafka.
+ * @method string getDeliverConsumer() Obtain Submitter
+ * @method void setDeliverConsumer(string $DeliverConsumer) Set Submitter
+ * @method string getDeliverConsumerName() Obtain Submitter name
+ * @method void setDeliverConsumerName(string $DeliverConsumerName) Set Submitter name
+ * @method string getDeliverError() Obtain Submission exception error
+ * @method void setDeliverError(string $DeliverError) Set Submission exception error
  */
 class DeliverSummary extends AbstractModel
 {
     /**
-     * @var string Select the delivery type, storage class, message channel.
+     * @var string Delivery type. Valid values: `store` (storage class), `mq` (message channel).
      */
     public $DeliverType;
 
     /**
-     * @var string Specifies the delivery subtype: cls, ckafka.
+     * @var string Delivery subtype: cls, ckafka.
      */
     public $DeliverSubType;
 
     /**
-     * @var string Sender.
+     * @var string Submitter
      */
     public $DeliverConsumer;
 
     /**
-     * @var string Specifies the name of the sender.
+     * @var string Submitter name
      */
     public $DeliverConsumerName;
 
     /**
-     * @param string $DeliverType Select the delivery type, storage class, message channel.
-     * @param string $DeliverSubType Specifies the delivery subtype: cls, ckafka.
-     * @param string $DeliverConsumer Sender.
-     * @param string $DeliverConsumerName Specifies the name of the sender.
+     * @var string Submission exception error
+     */
+    public $DeliverError;
+
+    /**
+     * @param string $DeliverType Delivery type. Valid values: `store` (storage class), `mq` (message channel).
+     * @param string $DeliverSubType Delivery subtype: cls, ckafka.
+     * @param string $DeliverConsumer Submitter
+     * @param string $DeliverConsumerName Submitter name
+     * @param string $DeliverError Submission exception error
      */
     function __construct()
     {
@@ -84,6 +92,10 @@ class DeliverSummary extends AbstractModel
 
         if (array_key_exists("DeliverConsumerName",$param) and $param["DeliverConsumerName"] !== null) {
             $this->DeliverConsumerName = $param["DeliverConsumerName"];
+        }
+
+        if (array_key_exists("DeliverError",$param) and $param["DeliverError"] !== null) {
+            $this->DeliverError = $param["DeliverError"];
         }
     }
 }

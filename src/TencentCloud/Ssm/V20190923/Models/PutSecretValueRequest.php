@@ -20,46 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * PutSecretValue request structure.
  *
- * @method string getSecretName() Obtain Name of a Secret where the version is added to.
- * @method void setSecretName(string $SecretName) Set Name of a Secret where the version is added to.
- * @method string getVersionId() Obtain ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
- * @method void setVersionId(string $VersionId) Set ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
- * @method string getSecretBinary() Obtain Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
- * @method void setSecretBinary(string $SecretBinary) Set Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
- * @method string getSecretString() Obtain Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
- * @method void setSecretString(string $SecretString) Set Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
+ * @method string getSecretName() Obtain <p>Specifies the name of the secret to which a version is to be added.</p>
+ * @method void setSecretName(string $SecretName) Set <p>Specifies the name of the secret to which a version is to be added.</p>
+ * @method string getVersionId() Obtain <p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
+ * @method void setVersionId(string $VersionId) Set <p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
+ * @method string getSecretBinary() Obtain <p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
+ * @method void setSecretBinary(string $SecretBinary) Set <p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
+ * @method string getSecretString() Obtain <p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
+ * @method void setSecretString(string $SecretString) Set <p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
+ * @method string getVersionStage() Obtain <p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
+ * @method void setVersionStage(string $VersionStage) Set <p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
  */
 class PutSecretValueRequest extends AbstractModel
 {
     /**
-     * @var string Name of a Secret where the version is added to.
+     * @var string <p>Specifies the name of the secret to which a version is to be added.</p>
      */
     public $SecretName;
 
     /**
-     * @var string ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
+     * @var string <p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
      */
     public $VersionId;
 
     /**
-     * @var string Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
+     * @var string <p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
      */
     public $SecretBinary;
 
     /**
-     * @var string Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
+     * @var string <p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
      */
     public $SecretString;
 
     /**
-     * @param string $SecretName Name of a Secret where the version is added to.
-     * @param string $VersionId ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
-     * @param string $SecretBinary Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
-     * @param string $SecretString Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
+     * @var string <p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
+     */
+    public $VersionStage;
+
+    /**
+     * @param string $SecretName <p>Specifies the name of the secret to which a version is to be added.</p>
+     * @param string $VersionId <p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
+     * @param string $SecretBinary <p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
+     * @param string $SecretString <p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
+     * @param string $VersionStage <p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
      */
     function __construct()
     {
@@ -88,6 +92,10 @@ Either `SecretBinary` or `SecretString` must be set.
 
         if (array_key_exists("SecretString",$param) and $param["SecretString"] !== null) {
             $this->SecretString = $param["SecretString"];
+        }
+
+        if (array_key_exists("VersionStage",$param) and $param["VersionStage"] !== null) {
+            $this->VersionStage = $param["VersionStage"];
         }
     }
 }

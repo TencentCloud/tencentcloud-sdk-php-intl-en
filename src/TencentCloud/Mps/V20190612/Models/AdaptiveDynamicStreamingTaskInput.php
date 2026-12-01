@@ -18,152 +18,132 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameter type of adaptive bitrate streaming
+ * Input parameter type for video to adaptive bitrate stream
  *
- * @method integer getDefinition() Obtain Adaptive dynamic streaming template ID.
- * @method void setDefinition(integer $Definition) Set Adaptive dynamic streaming template ID.
- * @method array getWatermarkSet() Obtain Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
- * @method void setWatermarkSet(array $WatermarkSet) Set Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
- * @method TaskOutputStorage getOutputStorage() Obtain Target storage for files after adaptive dynamic streaming. If left blank, it inherits the upper-level OutputStorage value.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setOutputStorage(TaskOutputStorage $OutputStorage) Set Target storage for files after adaptive dynamic streaming. If left blank, it inherits the upper-level OutputStorage value.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method string getOutputObjectPath() Obtain Output path for the manifest file after adaptive dynamic streaming. It can be either a relative path or an absolute path.
-If you need to define an output path, the path must end with `.{format}`. Refer to [Filename Variable Description](https://intl.cloud.tencent.com/document/product/862/37039?from_cn_redirect=1) for variable names.
-Example of relative path:
-<li>filename_{variable name}.{format}</li>
-<li>filename.{format}</li>
-Example of absolute path:
-<li>/custom path/filename_{variable name}.{format}</li>
-If not filled in, it is a relative path by default: {inputName}_adaptiveDynamicStreaming_{definition}.{format}.
- * @method void setOutputObjectPath(string $OutputObjectPath) Set Output path for the manifest file after adaptive dynamic streaming. It can be either a relative path or an absolute path.
-If you need to define an output path, the path must end with `.{format}`. Refer to [Filename Variable Description](https://intl.cloud.tencent.com/document/product/862/37039?from_cn_redirect=1) for variable names.
-Example of relative path:
-<li>filename_{variable name}.{format}</li>
-<li>filename.{format}</li>
-Example of absolute path:
-<li>/custom path/filename_{variable name}.{format}</li>
-If not filled in, it is a relative path by default: {inputName}_adaptiveDynamicStreaming_{definition}.{format}.
- * @method string getSubStreamObjectName() Obtain After adaptive dynamic streaming, the output path of substream files can only be a relative path. If not filled in, it is a relative path by default: `{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}.{format}`.
- * @method void setSubStreamObjectName(string $SubStreamObjectName) Set After adaptive dynamic streaming, the output path of substream files can only be a relative path. If not filled in, it is a relative path by default: `{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}.{format}`.
- * @method string getSegmentObjectName() Obtain After adaptive dynamic streaming (for HLS only), the output path of segment files can only be a relative path. If not filled in, it is a relative path by default: `{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}_{segmentNumber}.{format}`.
- * @method void setSegmentObjectName(string $SegmentObjectName) Set After adaptive dynamic streaming (for HLS only), the output path of segment files can only be a relative path. If not filled in, it is a relative path by default: `{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}_{segmentNumber}.{format}`.
- * @method array getAddOnSubtitles() Obtain External subtitle feature specifies the subtitle file to be inserted.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setAddOnSubtitles(array $AddOnSubtitles) Set External subtitle feature specifies the subtitle file to be inserted.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method DrmInfo getDrmInfo() Obtain Specifies the Drm information.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setDrmInfo(DrmInfo $DrmInfo) Set Specifies the Drm information.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method string getDefinitionType() Obtain Adaptive transcoding template type.
-Common: audio/video type.
-PureAudio: audio-only.
- * @method void setDefinitionType(string $DefinitionType) Set Adaptive transcoding template type.
-Common: audio/video type.
-PureAudio: audio-only.
- * @method SubtitleTemplate getSubtitleTemplate() Obtain Hard subtitle (suppression subtitle) feature, specify subtitles source, font size, position and other subtitle parameters.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setSubtitleTemplate(SubtitleTemplate $SubtitleTemplate) Set Hard subtitle (suppression subtitle) feature, specify subtitles source, font size, position and other subtitle parameters.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method string getStdExtInfo() Obtain Transcoding parameter extension field.
- * @method void setStdExtInfo(string $StdExtInfo) Set Transcoding parameter extension field.
+ * @method integer getDefinition() Obtain <p>Adaptive bitrate streaming template ID.</p>
+ * @method void setDefinition(integer $Definition) Set <p>Adaptive bitrate streaming template ID.</p>
+ * @method array getWatermarkSet() Obtain <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
+ * @method void setWatermarkSet(array $WatermarkSet) Set <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
+ * @method BlindWatermarkInput getBlindWatermark() Obtain <p>Digital watermark parameter.</p>
+ * @method void setBlindWatermark(BlindWatermarkInput $BlindWatermark) Set <p>Digital watermark parameter.</p>
+ * @method TaskOutputStorage getOutputStorage() Obtain <p>Target storage for files after adaptive bitrate streaming. If this is not specified, the upper-level OutputStorage value is used.</p>
+ * @method void setOutputStorage(TaskOutputStorage $OutputStorage) Set <p>Target storage for files after adaptive bitrate streaming. If this is not specified, the upper-level OutputStorage value is used.</p>
+ * @method string getOutputObjectPath() Obtain <p>Output path for the manifest file after adaptive bitrate streaming, which can be a relative or absolute path.<br>To define the output path, the path must end with <code>.{format}</code>. For variable names, see <a href="https://www.tencentcloud.com/document/product/862/37039?from_cn_redirect=1">Filename Variables</a>.<br>Relative path example:</p><li>Filename_{variable name}.{format}</li><li>Filename.{format}</li>Absolute path example:<li>/custom path/Filename_{variable name}.{format}</li>If this is not specified, the default relative path is {inputName}_adaptiveDynamicStreaming_{definition}.{format}.
+ * @method void setOutputObjectPath(string $OutputObjectPath) Set <p>Output path for the manifest file after adaptive bitrate streaming, which can be a relative or absolute path.<br>To define the output path, the path must end with <code>.{format}</code>. For variable names, see <a href="https://www.tencentcloud.com/document/product/862/37039?from_cn_redirect=1">Filename Variables</a>.<br>Relative path example:</p><li>Filename_{variable name}.{format}</li><li>Filename.{format}</li>Absolute path example:<li>/custom path/Filename_{variable name}.{format}</li>If this is not specified, the default relative path is {inputName}_adaptiveDynamicStreaming_{definition}.{format}.
+ * @method string getSubStreamObjectName() Obtain <p>Output path for substream files after adaptive bitrate streaming, which can only be a relative path. If this is not specified, the default relative path is <code>{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}.{format}</code>.</p>
+ * @method void setSubStreamObjectName(string $SubStreamObjectName) Set <p>Output path for substream files after adaptive bitrate streaming, which can only be a relative path. If this is not specified, the default relative path is <code>{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}.{format}</code>.</p>
+ * @method string getSegmentObjectName() Obtain <p>Output path for segment files after adaptive bitrate streaming (HLS only), which can only be a relative path. If this is not specified, the default relative path is <code>{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}_{segmentNumber}.{format}</code>.</p>
+ * @method void setSegmentObjectName(string $SegmentObjectName) Set <p>Output path for segment files after adaptive bitrate streaming (HLS only), which can only be a relative path. If this is not specified, the default relative path is <code>{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}_{segmentNumber}.{format}</code>.</p>
+ * @method array getAddOnSubtitles() Obtain <p>External subtitle feature. Specifies the subtitle file to be inserted.</p>
+ * @method void setAddOnSubtitles(array $AddOnSubtitles) Set <p>External subtitle feature. Specifies the subtitle file to be inserted.</p>
+ * @method DrmInfo getDrmInfo() Obtain <p>Drm information.</p>
+ * @method void setDrmInfo(DrmInfo $DrmInfo) Set <p>Drm information.</p>
+ * @method string getDefinitionType() Obtain <p>Adaptive bitrate streaming template type. Valid values:<br>Common: audio and video.<br>PureAudio: audio only.</p>
+ * @method void setDefinitionType(string $DefinitionType) Set <p>Adaptive bitrate streaming template type. Valid values:<br>Common: audio and video.<br>PureAudio: audio only.</p>
+ * @method SubtitleTemplate getSubtitleTemplate() Obtain <p>Hard subtitle (burned-in subtitle) feature. Specifies the subtitle source, font size, location, and other subtitle parameters.</p>
+ * @method void setSubtitleTemplate(SubtitleTemplate $SubtitleTemplate) Set <p>Hard subtitle (burned-in subtitle) feature. Specifies the subtitle source, font size, location, and other subtitle parameters.</p>
+ * @method string getStdExtInfo() Obtain <p>Extended transcoding parameter field.</p>
+ * @method void setStdExtInfo(string $StdExtInfo) Set <p>Extended transcoding parameter field.</p>
+ * @method array getKeyPTSList() Obtain <p>Set the frame at the specified pts time as a key frame and segment it. Unit: milliseconds (a relative deviation of &lt;=1ms is allowed). When gop and segment duration are specified simultaneously, they will work together. Note that RawPts needs to be enabled, keep the frame rate following the source, and ensure the passed-in pts time has a corresponding frame in the source.</p>
+ * @method void setKeyPTSList(array $KeyPTSList) Set <p>Set the frame at the specified pts time as a key frame and segment it. Unit: milliseconds (a relative deviation of &lt;=1ms is allowed). When gop and segment duration are specified simultaneously, they will work together. Note that RawPts needs to be enabled, keep the frame rate following the source, and ensure the passed-in pts time has a corresponding frame in the source.</p>
+ * @method array getAddOnAudios() Obtain <p>External audio feature. Specifies the audio files to be inserted.</p>
+ * @method void setAddOnAudios(array $AddOnAudios) Set <p>External audio feature. Specifies the audio files to be inserted.</p>
+ * @method array getStdExtStreamInfos() Obtain <p>When not empty, directly replace the StreamInfos field of the template. The field format is the same as the StreamInfos when creating an adaptive template.</p>
+ * @method void setStdExtStreamInfos(array $StdExtStreamInfos) Set <p>When not empty, directly replace the StreamInfos field of the template. The field format is the same as the StreamInfos when creating an adaptive template.</p>
  */
 class AdaptiveDynamicStreamingTaskInput extends AbstractModel
 {
     /**
-     * @var integer Adaptive dynamic streaming template ID.
+     * @var integer <p>Adaptive bitrate streaming template ID.</p>
      */
     public $Definition;
 
     /**
-     * @var array Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
+     * @var array <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
      */
     public $WatermarkSet;
 
     /**
-     * @var TaskOutputStorage Target storage for files after adaptive dynamic streaming. If left blank, it inherits the upper-level OutputStorage value.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var BlindWatermarkInput <p>Digital watermark parameter.</p>
+     */
+    public $BlindWatermark;
+
+    /**
+     * @var TaskOutputStorage <p>Target storage for files after adaptive bitrate streaming. If this is not specified, the upper-level OutputStorage value is used.</p>
      */
     public $OutputStorage;
 
     /**
-     * @var string Output path for the manifest file after adaptive dynamic streaming. It can be either a relative path or an absolute path.
-If you need to define an output path, the path must end with `.{format}`. Refer to [Filename Variable Description](https://intl.cloud.tencent.com/document/product/862/37039?from_cn_redirect=1) for variable names.
-Example of relative path:
-<li>filename_{variable name}.{format}</li>
-<li>filename.{format}</li>
-Example of absolute path:
-<li>/custom path/filename_{variable name}.{format}</li>
-If not filled in, it is a relative path by default: {inputName}_adaptiveDynamicStreaming_{definition}.{format}.
+     * @var string <p>Output path for the manifest file after adaptive bitrate streaming, which can be a relative or absolute path.<br>To define the output path, the path must end with <code>.{format}</code>. For variable names, see <a href="https://www.tencentcloud.com/document/product/862/37039?from_cn_redirect=1">Filename Variables</a>.<br>Relative path example:</p><li>Filename_{variable name}.{format}</li><li>Filename.{format}</li>Absolute path example:<li>/custom path/Filename_{variable name}.{format}</li>If this is not specified, the default relative path is {inputName}_adaptiveDynamicStreaming_{definition}.{format}.
      */
     public $OutputObjectPath;
 
     /**
-     * @var string After adaptive dynamic streaming, the output path of substream files can only be a relative path. If not filled in, it is a relative path by default: `{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}.{format}`.
+     * @var string <p>Output path for substream files after adaptive bitrate streaming, which can only be a relative path. If this is not specified, the default relative path is <code>{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}.{format}</code>.</p>
      */
     public $SubStreamObjectName;
 
     /**
-     * @var string After adaptive dynamic streaming (for HLS only), the output path of segment files can only be a relative path. If not filled in, it is a relative path by default: `{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}_{segmentNumber}.{format}`.
+     * @var string <p>Output path for segment files after adaptive bitrate streaming (HLS only), which can only be a relative path. If this is not specified, the default relative path is <code>{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}_{segmentNumber}.{format}</code>.</p>
      */
     public $SegmentObjectName;
 
     /**
-     * @var array External subtitle feature specifies the subtitle file to be inserted.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var array <p>External subtitle feature. Specifies the subtitle file to be inserted.</p>
      */
     public $AddOnSubtitles;
 
     /**
-     * @var DrmInfo Specifies the Drm information.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var DrmInfo <p>Drm information.</p>
      */
     public $DrmInfo;
 
     /**
-     * @var string Adaptive transcoding template type.
-Common: audio/video type.
-PureAudio: audio-only.
+     * @var string <p>Adaptive bitrate streaming template type. Valid values:<br>Common: audio and video.<br>PureAudio: audio only.</p>
      */
     public $DefinitionType;
 
     /**
-     * @var SubtitleTemplate Hard subtitle (suppression subtitle) feature, specify subtitles source, font size, position and other subtitle parameters.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var SubtitleTemplate <p>Hard subtitle (burned-in subtitle) feature. Specifies the subtitle source, font size, location, and other subtitle parameters.</p>
      */
     public $SubtitleTemplate;
 
     /**
-     * @var string Transcoding parameter extension field.
+     * @var string <p>Extended transcoding parameter field.</p>
      */
     public $StdExtInfo;
 
     /**
-     * @param integer $Definition Adaptive dynamic streaming template ID.
-     * @param array $WatermarkSet Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
-     * @param TaskOutputStorage $OutputStorage Target storage for files after adaptive dynamic streaming. If left blank, it inherits the upper-level OutputStorage value.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param string $OutputObjectPath Output path for the manifest file after adaptive dynamic streaming. It can be either a relative path or an absolute path.
-If you need to define an output path, the path must end with `.{format}`. Refer to [Filename Variable Description](https://intl.cloud.tencent.com/document/product/862/37039?from_cn_redirect=1) for variable names.
-Example of relative path:
-<li>filename_{variable name}.{format}</li>
-<li>filename.{format}</li>
-Example of absolute path:
-<li>/custom path/filename_{variable name}.{format}</li>
-If not filled in, it is a relative path by default: {inputName}_adaptiveDynamicStreaming_{definition}.{format}.
-     * @param string $SubStreamObjectName After adaptive dynamic streaming, the output path of substream files can only be a relative path. If not filled in, it is a relative path by default: `{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}.{format}`.
-     * @param string $SegmentObjectName After adaptive dynamic streaming (for HLS only), the output path of segment files can only be a relative path. If not filled in, it is a relative path by default: `{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}_{segmentNumber}.{format}`.
-     * @param array $AddOnSubtitles External subtitle feature specifies the subtitle file to be inserted.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param DrmInfo $DrmInfo Specifies the Drm information.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param string $DefinitionType Adaptive transcoding template type.
-Common: audio/video type.
-PureAudio: audio-only.
-     * @param SubtitleTemplate $SubtitleTemplate Hard subtitle (suppression subtitle) feature, specify subtitles source, font size, position and other subtitle parameters.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param string $StdExtInfo Transcoding parameter extension field.
+     * @var array <p>Set the frame at the specified pts time as a key frame and segment it. Unit: milliseconds (a relative deviation of &lt;=1ms is allowed). When gop and segment duration are specified simultaneously, they will work together. Note that RawPts needs to be enabled, keep the frame rate following the source, and ensure the passed-in pts time has a corresponding frame in the source.</p>
+     */
+    public $KeyPTSList;
+
+    /**
+     * @var array <p>External audio feature. Specifies the audio files to be inserted.</p>
+     */
+    public $AddOnAudios;
+
+    /**
+     * @var array <p>When not empty, directly replace the StreamInfos field of the template. The field format is the same as the StreamInfos when creating an adaptive template.</p>
+     */
+    public $StdExtStreamInfos;
+
+    /**
+     * @param integer $Definition <p>Adaptive bitrate streaming template ID.</p>
+     * @param array $WatermarkSet <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
+     * @param BlindWatermarkInput $BlindWatermark <p>Digital watermark parameter.</p>
+     * @param TaskOutputStorage $OutputStorage <p>Target storage for files after adaptive bitrate streaming. If this is not specified, the upper-level OutputStorage value is used.</p>
+     * @param string $OutputObjectPath <p>Output path for the manifest file after adaptive bitrate streaming, which can be a relative or absolute path.<br>To define the output path, the path must end with <code>.{format}</code>. For variable names, see <a href="https://www.tencentcloud.com/document/product/862/37039?from_cn_redirect=1">Filename Variables</a>.<br>Relative path example:</p><li>Filename_{variable name}.{format}</li><li>Filename.{format}</li>Absolute path example:<li>/custom path/Filename_{variable name}.{format}</li>If this is not specified, the default relative path is {inputName}_adaptiveDynamicStreaming_{definition}.{format}.
+     * @param string $SubStreamObjectName <p>Output path for substream files after adaptive bitrate streaming, which can only be a relative path. If this is not specified, the default relative path is <code>{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}.{format}</code>.</p>
+     * @param string $SegmentObjectName <p>Output path for segment files after adaptive bitrate streaming (HLS only), which can only be a relative path. If this is not specified, the default relative path is <code>{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}_{segmentNumber}.{format}</code>.</p>
+     * @param array $AddOnSubtitles <p>External subtitle feature. Specifies the subtitle file to be inserted.</p>
+     * @param DrmInfo $DrmInfo <p>Drm information.</p>
+     * @param string $DefinitionType <p>Adaptive bitrate streaming template type. Valid values:<br>Common: audio and video.<br>PureAudio: audio only.</p>
+     * @param SubtitleTemplate $SubtitleTemplate <p>Hard subtitle (burned-in subtitle) feature. Specifies the subtitle source, font size, location, and other subtitle parameters.</p>
+     * @param string $StdExtInfo <p>Extended transcoding parameter field.</p>
+     * @param array $KeyPTSList <p>Set the frame at the specified pts time as a key frame and segment it. Unit: milliseconds (a relative deviation of &lt;=1ms is allowed). When gop and segment duration are specified simultaneously, they will work together. Note that RawPts needs to be enabled, keep the frame rate following the source, and ensure the passed-in pts time has a corresponding frame in the source.</p>
+     * @param array $AddOnAudios <p>External audio feature. Specifies the audio files to be inserted.</p>
+     * @param array $StdExtStreamInfos <p>When not empty, directly replace the StreamInfos field of the template. The field format is the same as the StreamInfos when creating an adaptive template.</p>
      */
     function __construct()
     {
@@ -189,6 +169,11 @@ Note: This field may return null, indicating that no valid value can be obtained
                 $obj->deserialize($value);
                 array_push($this->WatermarkSet, $obj);
             }
+        }
+
+        if (array_key_exists("BlindWatermark",$param) and $param["BlindWatermark"] !== null) {
+            $this->BlindWatermark = new BlindWatermarkInput();
+            $this->BlindWatermark->deserialize($param["BlindWatermark"]);
         }
 
         if (array_key_exists("OutputStorage",$param) and $param["OutputStorage"] !== null) {
@@ -233,6 +218,28 @@ Note: This field may return null, indicating that no valid value can be obtained
 
         if (array_key_exists("StdExtInfo",$param) and $param["StdExtInfo"] !== null) {
             $this->StdExtInfo = $param["StdExtInfo"];
+        }
+
+        if (array_key_exists("KeyPTSList",$param) and $param["KeyPTSList"] !== null) {
+            $this->KeyPTSList = $param["KeyPTSList"];
+        }
+
+        if (array_key_exists("AddOnAudios",$param) and $param["AddOnAudios"] !== null) {
+            $this->AddOnAudios = [];
+            foreach ($param["AddOnAudios"] as $key => $value){
+                $obj = new AddOnAudio();
+                $obj->deserialize($value);
+                array_push($this->AddOnAudios, $obj);
+            }
+        }
+
+        if (array_key_exists("StdExtStreamInfos",$param) and $param["StdExtStreamInfos"] !== null) {
+            $this->StdExtStreamInfos = [];
+            foreach ($param["StdExtStreamInfos"] as $key => $value){
+                $obj = new AdaptiveStreamTemplate();
+                $obj->deserialize($value);
+                array_push($this->StdExtStreamInfos, $obj);
+            }
         }
     }
 }

@@ -20,63 +20,115 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSSLStatus response structure.
  *
- * @method string getCertDownloadUrl() Obtain Download address for SSL certificate
- * @method void setCertDownloadUrl(string $CertDownloadUrl) Set Download address for SSL certificate
- * @method string getUrlExpiredTime() Obtain Expiration time of the certificate download address
- * @method void setUrlExpiredTime(string $UrlExpiredTime) Set Expiration time of the certificate download address
- * @method boolean getSSLConfig() Obtain Whether the SSL is enabled for the identified instance.
-- `true`: Enabled
-- `false`: Disabled
- * @method void setSSLConfig(boolean $SSLConfig) Set Whether the SSL is enabled for the identified instance.
-- `true`: Enabled
-- `false`: Disabled
- * @method boolean getFeatureSupport() Obtain Whether SSL is supported for the identified instance.
--`true`: Supported
--`false`: Not supported
- * @method void setFeatureSupport(boolean $FeatureSupport) Set Whether SSL is supported for the identified instance.
--`true`: Supported
--`false`: Not supported
- * @method integer getStatus() Obtain Status of SSL configuration
-- `1`: Configuring
-- `2`: Configured successfully
- * @method void setStatus(integer $Status) Set Status of SSL configuration
-- `1`: Configuring
-- `2`: Configured successfully
+ * @method string getCertDownloadUrl() Obtain <p>SSL certificate download address.</p>
+ * @method void setCertDownloadUrl(string $CertDownloadUrl) Set <p>SSL certificate download address.</p>
+ * @method string getUrlExpiredTime() Obtain <p>Certificate download link expiration time.</p>
+ * @method void setUrlExpiredTime(string $UrlExpiredTime) Set <p>Certificate download link expiration time.</p>
+ * @method boolean getSSLConfig() Obtain <p>Flag whether the instance enables SSL feature.</p><ul><li>true: enable.</li><li>false: disable.</li></ul>
+ * @method void setSSLConfig(boolean $SSLConfig) Set <p>Flag whether the instance enables SSL feature.</p><ul><li>true: enable.</li><li>false: disable.</li></ul>
+ * @method boolean getFeatureSupport() Obtain <p>Flag whether the instance supports SSL feature.</p><ul><li>true: support.</li><li>false: unsupported.</li></ul>
+ * @method void setFeatureSupport(boolean $FeatureSupport) Set <p>Flag whether the instance supports SSL feature.</p><ul><li>true: support.</li><li>false: unsupported.</li></ul>
+ * @method integer getStatus() Obtain <p>Describes the SSL configuration status.</p><ul><li>1: Configuration in progress.</li><li>2: Configured successfully.</li></ul>
+ * @method void setStatus(integer $Status) Set <p>Describes the SSL configuration status.</p><ul><li>1: Configuration in progress.</li><li>2: Configured successfully.</li></ul>
+ * @method integer getAddressType() Obtain <p>Address type.</p><p>Enumeration value:</p><ul><li>0: Unlimited.</li><li>1: Private IPv4 address.</li><li>2: Private IPv6 address.</li><li>3: Public network.</li><li>-1: Unspecified.</li></ul>
+ * @method void setAddressType(integer $AddressType) Set <p>Address type.</p><p>Enumeration value:</p><ul><li>0: Unlimited.</li><li>1: Private IPv4 address.</li><li>2: Private IPv6 address.</li><li>3: Public network.</li><li>-1: Unspecified.</li></ul>
+ * @method string getEncryptAddress() Obtain <p>Current encrypted connection address</p>
+ * @method void setEncryptAddress(string $EncryptAddress) Set <p>Current encrypted connection address</p>
+ * @method integer getCertSource() Obtain <p>Key source</p><p>Enumeration values:</p><ul><li>0: Tencent Cloud provides</li><li>1: Custom certificate</li></ul>
+ * @method void setCertSource(integer $CertSource) Set <p>Key source</p><p>Enumeration values:</p><ul><li>0: Tencent Cloud provides</li><li>1: Custom certificate</li></ul>
+ * @method integer getCertStatus() Obtain <p>Certificate validity</p><p>Enumeration values:</p><ul><li>0: valid</li><li>1: expiring soon (within 30 days)</li><li>2: expired</li><li>404: cert deleted</li><li>500: query exception</li></ul>
+ * @method void setCertStatus(integer $CertStatus) Set <p>Certificate validity</p><p>Enumeration values:</p><ul><li>0: valid</li><li>1: expiring soon (within 30 days)</li><li>2: expired</li><li>404: cert deleted</li><li>500: query exception</li></ul>
+ * @method string getCertId() Obtain <p>Certificate ID of the SSL certificate service. Required when CertSource=1</p>
+ * @method void setCertId(string $CertId) Set <p>Certificate ID of the SSL certificate service. Required when CertSource=1</p>
+ * @method string getCertAlias() Obtain <p>Cert alias</p>
+ * @method void setCertAlias(string $CertAlias) Set <p>Cert alias</p>
+ * @method string getCertExpireTime() Obtain <p>Certificate expiration time</p><p>Parameter format: time format YYYY-MM-DD hh:mm:ss</p>
+ * @method void setCertExpireTime(string $CertExpireTime) Set <p>Certificate expiration time</p><p>Parameter format: time format YYYY-MM-DD hh:mm:ss</p>
+ * @method string getDomain() Obtain <p>Certificate-associated domain name (SAN)</p><p>Includes IP</p>
+ * @method void setDomain(string $Domain) Set <p>Certificate-associated domain name (SAN)</p><p>Includes IP</p>
+ * @method string getSSLMinVersion() Obtain <p>Minimum TLS version</p><p>Enumeration values:</p><ul><li>TLSv1.0: TLSv1.0</li><li>TLSv1.1: TLSv1.1</li><li>TLSv1.2: TLSv1.2</li></ul>
+ * @method void setSSLMinVersion(string $SSLMinVersion) Set <p>Minimum TLS version</p><p>Enumeration values:</p><ul><li>TLSv1.0: TLSv1.0</li><li>TLSv1.1: TLSv1.1</li><li>TLSv1.2: TLSv1.2</li></ul>
+ * @method string getEncryptionMode() Obtain <p>Current encryption mode</p><p>Enumeration values:</p><ul><li>required: Enforced encryption</li><li>flexible: Compatible mode</li></ul>
+ * @method void setEncryptionMode(string $EncryptionMode) Set <p>Current encryption mode</p><p>Enumeration values:</p><ul><li>required: Enforced encryption</li><li>flexible: Compatible mode</li></ul>
  * @method string getRequestId() Obtain The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  * @method void setRequestId(string $RequestId) Set The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  */
 class DescribeSSLStatusResponse extends AbstractModel
 {
     /**
-     * @var string Download address for SSL certificate
+     * @var string <p>SSL certificate download address.</p>
      */
     public $CertDownloadUrl;
 
     /**
-     * @var string Expiration time of the certificate download address
+     * @var string <p>Certificate download link expiration time.</p>
      */
     public $UrlExpiredTime;
 
     /**
-     * @var boolean Whether the SSL is enabled for the identified instance.
-- `true`: Enabled
-- `false`: Disabled
+     * @var boolean <p>Flag whether the instance enables SSL feature.</p><ul><li>true: enable.</li><li>false: disable.</li></ul>
      */
     public $SSLConfig;
 
     /**
-     * @var boolean Whether SSL is supported for the identified instance.
--`true`: Supported
--`false`: Not supported
+     * @var boolean <p>Flag whether the instance supports SSL feature.</p><ul><li>true: support.</li><li>false: unsupported.</li></ul>
      */
     public $FeatureSupport;
 
     /**
-     * @var integer Status of SSL configuration
-- `1`: Configuring
-- `2`: Configured successfully
+     * @var integer <p>Describes the SSL configuration status.</p><ul><li>1: Configuration in progress.</li><li>2: Configured successfully.</li></ul>
      */
     public $Status;
+
+    /**
+     * @var integer <p>Address type.</p><p>Enumeration value:</p><ul><li>0: Unlimited.</li><li>1: Private IPv4 address.</li><li>2: Private IPv6 address.</li><li>3: Public network.</li><li>-1: Unspecified.</li></ul>
+     */
+    public $AddressType;
+
+    /**
+     * @var string <p>Current encrypted connection address</p>
+     */
+    public $EncryptAddress;
+
+    /**
+     * @var integer <p>Key source</p><p>Enumeration values:</p><ul><li>0: Tencent Cloud provides</li><li>1: Custom certificate</li></ul>
+     */
+    public $CertSource;
+
+    /**
+     * @var integer <p>Certificate validity</p><p>Enumeration values:</p><ul><li>0: valid</li><li>1: expiring soon (within 30 days)</li><li>2: expired</li><li>404: cert deleted</li><li>500: query exception</li></ul>
+     */
+    public $CertStatus;
+
+    /**
+     * @var string <p>Certificate ID of the SSL certificate service. Required when CertSource=1</p>
+     */
+    public $CertId;
+
+    /**
+     * @var string <p>Cert alias</p>
+     */
+    public $CertAlias;
+
+    /**
+     * @var string <p>Certificate expiration time</p><p>Parameter format: time format YYYY-MM-DD hh:mm:ss</p>
+     */
+    public $CertExpireTime;
+
+    /**
+     * @var string <p>Certificate-associated domain name (SAN)</p><p>Includes IP</p>
+     */
+    public $Domain;
+
+    /**
+     * @var string <p>Minimum TLS version</p><p>Enumeration values:</p><ul><li>TLSv1.0: TLSv1.0</li><li>TLSv1.1: TLSv1.1</li><li>TLSv1.2: TLSv1.2</li></ul>
+     */
+    public $SSLMinVersion;
+
+    /**
+     * @var string <p>Current encryption mode</p><p>Enumeration values:</p><ul><li>required: Enforced encryption</li><li>flexible: Compatible mode</li></ul>
+     */
+    public $EncryptionMode;
 
     /**
      * @var string The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
@@ -84,17 +136,21 @@ class DescribeSSLStatusResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $CertDownloadUrl Download address for SSL certificate
-     * @param string $UrlExpiredTime Expiration time of the certificate download address
-     * @param boolean $SSLConfig Whether the SSL is enabled for the identified instance.
-- `true`: Enabled
-- `false`: Disabled
-     * @param boolean $FeatureSupport Whether SSL is supported for the identified instance.
--`true`: Supported
--`false`: Not supported
-     * @param integer $Status Status of SSL configuration
-- `1`: Configuring
-- `2`: Configured successfully
+     * @param string $CertDownloadUrl <p>SSL certificate download address.</p>
+     * @param string $UrlExpiredTime <p>Certificate download link expiration time.</p>
+     * @param boolean $SSLConfig <p>Flag whether the instance enables SSL feature.</p><ul><li>true: enable.</li><li>false: disable.</li></ul>
+     * @param boolean $FeatureSupport <p>Flag whether the instance supports SSL feature.</p><ul><li>true: support.</li><li>false: unsupported.</li></ul>
+     * @param integer $Status <p>Describes the SSL configuration status.</p><ul><li>1: Configuration in progress.</li><li>2: Configured successfully.</li></ul>
+     * @param integer $AddressType <p>Address type.</p><p>Enumeration value:</p><ul><li>0: Unlimited.</li><li>1: Private IPv4 address.</li><li>2: Private IPv6 address.</li><li>3: Public network.</li><li>-1: Unspecified.</li></ul>
+     * @param string $EncryptAddress <p>Current encrypted connection address</p>
+     * @param integer $CertSource <p>Key source</p><p>Enumeration values:</p><ul><li>0: Tencent Cloud provides</li><li>1: Custom certificate</li></ul>
+     * @param integer $CertStatus <p>Certificate validity</p><p>Enumeration values:</p><ul><li>0: valid</li><li>1: expiring soon (within 30 days)</li><li>2: expired</li><li>404: cert deleted</li><li>500: query exception</li></ul>
+     * @param string $CertId <p>Certificate ID of the SSL certificate service. Required when CertSource=1</p>
+     * @param string $CertAlias <p>Cert alias</p>
+     * @param string $CertExpireTime <p>Certificate expiration time</p><p>Parameter format: time format YYYY-MM-DD hh:mm:ss</p>
+     * @param string $Domain <p>Certificate-associated domain name (SAN)</p><p>Includes IP</p>
+     * @param string $SSLMinVersion <p>Minimum TLS version</p><p>Enumeration values:</p><ul><li>TLSv1.0: TLSv1.0</li><li>TLSv1.1: TLSv1.1</li><li>TLSv1.2: TLSv1.2</li></ul>
+     * @param string $EncryptionMode <p>Current encryption mode</p><p>Enumeration values:</p><ul><li>required: Enforced encryption</li><li>flexible: Compatible mode</li></ul>
      * @param string $RequestId The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
      */
     function __construct()
@@ -128,6 +184,46 @@ class DescribeSSLStatusResponse extends AbstractModel
 
         if (array_key_exists("Status",$param) and $param["Status"] !== null) {
             $this->Status = $param["Status"];
+        }
+
+        if (array_key_exists("AddressType",$param) and $param["AddressType"] !== null) {
+            $this->AddressType = $param["AddressType"];
+        }
+
+        if (array_key_exists("EncryptAddress",$param) and $param["EncryptAddress"] !== null) {
+            $this->EncryptAddress = $param["EncryptAddress"];
+        }
+
+        if (array_key_exists("CertSource",$param) and $param["CertSource"] !== null) {
+            $this->CertSource = $param["CertSource"];
+        }
+
+        if (array_key_exists("CertStatus",$param) and $param["CertStatus"] !== null) {
+            $this->CertStatus = $param["CertStatus"];
+        }
+
+        if (array_key_exists("CertId",$param) and $param["CertId"] !== null) {
+            $this->CertId = $param["CertId"];
+        }
+
+        if (array_key_exists("CertAlias",$param) and $param["CertAlias"] !== null) {
+            $this->CertAlias = $param["CertAlias"];
+        }
+
+        if (array_key_exists("CertExpireTime",$param) and $param["CertExpireTime"] !== null) {
+            $this->CertExpireTime = $param["CertExpireTime"];
+        }
+
+        if (array_key_exists("Domain",$param) and $param["Domain"] !== null) {
+            $this->Domain = $param["Domain"];
+        }
+
+        if (array_key_exists("SSLMinVersion",$param) and $param["SSLMinVersion"] !== null) {
+            $this->SSLMinVersion = $param["SSLMinVersion"];
+        }
+
+        if (array_key_exists("EncryptionMode",$param) and $param["EncryptionMode"] !== null) {
+            $this->EncryptionMode = $param["EncryptionMode"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

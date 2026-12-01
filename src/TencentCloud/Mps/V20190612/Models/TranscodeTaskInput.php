@@ -18,89 +18,86 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameter type of a transcoding task
+ * Transcode task input parameter type
  *
- * @method integer getDefinition() Obtain ID of a video transcoding template.
- * @method void setDefinition(integer $Definition) Set ID of a video transcoding template.
- * @method RawTranscodeParameter getRawParameter() Obtain Custom video transcoding parameter. valid when Definition is set to 0.
-This parameter is used in high customization scenarios. it is recommended that you preferentially use Definition to specify transcoding parameters.
- * @method void setRawParameter(RawTranscodeParameter $RawParameter) Set Custom video transcoding parameter. valid when Definition is set to 0.
-This parameter is used in high customization scenarios. it is recommended that you preferentially use Definition to specify transcoding parameters.
- * @method OverrideTranscodeParameter getOverrideParameter() Obtain Video transcoding custom parameter, which is valid when `Definition` is not 0.
-When any parameters in this structure are entered, they will be used to override corresponding parameters in templates.
-This parameter is used in highly customized scenarios. We recommend you only use `Definition` to specify the transcoding parameter.
-Note: this field may return `null`, indicating that no valid value was found.
- * @method void setOverrideParameter(OverrideTranscodeParameter $OverrideParameter) Set Video transcoding custom parameter, which is valid when `Definition` is not 0.
-When any parameters in this structure are entered, they will be used to override corresponding parameters in templates.
-This parameter is used in highly customized scenarios. We recommend you only use `Definition` to specify the transcoding parameter.
-Note: this field may return `null`, indicating that no valid value was found.
+ * @method integer getDefinition() Obtain Video transcoding template ID.
+ * @method void setDefinition(integer $Definition) Set Video transcoding template ID.
+ * @method RawTranscodeParameter getRawParameter() Obtain Custom video transcoding parameter. It takes effect when Definition is set to 0.
+This parameter is used in high customization scenarios. It is recommended that you preferentially use Definition to specify transcoding parameters.
+ * @method void setRawParameter(RawTranscodeParameter $RawParameter) Set Custom video transcoding parameter. It takes effect when Definition is set to 0.
+This parameter is used in high customization scenarios. It is recommended that you preferentially use Definition to specify transcoding parameters.
+ * @method OverrideTranscodeParameter getOverrideParameter() Obtain Custom video transcoding parameter. It takes effect when Definition is not set to 0.
+When some transcoding parameters in this structure are filled in, the filled parameters will be used to override the parameters in the transcoding template.
+This parameter is used in high customization scenarios. It is recommended that you use only Definition to specify transcoding parameters.
+ * @method void setOverrideParameter(OverrideTranscodeParameter $OverrideParameter) Set Custom video transcoding parameter. It takes effect when Definition is not set to 0.
+When some transcoding parameters in this structure are filled in, the filled parameters will be used to override the parameters in the transcoding template.
+This parameter is used in high customization scenarios. It is recommended that you use only Definition to specify transcoding parameters.
  * @method array getWatermarkSet() Obtain Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
  * @method void setWatermarkSet(array $WatermarkSet) Set Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
- * @method array getMosaicSet() Obtain List of blurs. Up to 10 ones can be supported.
- * @method void setMosaicSet(array $MosaicSet) Set List of blurs. Up to 10 ones can be supported.
- * @method float getStartTimeOffset() Obtain Start time offset of a transcoded video, in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will start at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will start at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will start at the nth second before the end of the original video.</li>
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of a transcoded video, in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will start at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will start at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will start at the nth second before the end of the original video.</li>
- * @method float getEndTimeOffset() Obtain End time offset of a transcoded video, in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will end at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will end at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will end at the nth second before the end of the original video.</li>
- * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of a transcoded video, in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will end at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will end at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will end at the nth second before the end of the original video.</li>
- * @method TaskOutputStorage getOutputStorage() Obtain Target bucket of an output file. If this parameter is left empty, the `OutputStorage` value of the upper folder will be inherited.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setOutputStorage(TaskOutputStorage $OutputStorage) Set Target bucket of an output file. If this parameter is left empty, the `OutputStorage` value of the upper folder will be inherited.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method BlindWatermarkInput getBlindWatermark() Obtain Digital watermark parameter.
+ * @method void setBlindWatermark(BlindWatermarkInput $BlindWatermark) Set Digital watermark parameter.
+ * @method array getMosaicSet() Obtain Mosaic list. Up to 10 images supported.
+ * @method void setMosaicSet(array $MosaicSet) Set Mosaic list. Up to 10 images supported.
+ * @method float getStartTimeOffset() Obtain Start time offset of the transcoded video, in seconds.
+<li>Leave this parameter empty or set it to 0: transcoding starts from the start of the original video;</li>
+<li>When the value is greater than 0 (assuming n), it means the transcoded video starts from the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), it means the transcoded video starts from the position n seconds before the end of the original video.</li>
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of the transcoded video, in seconds.
+<li>Leave this parameter empty or set it to 0: transcoding starts from the start of the original video;</li>
+<li>When the value is greater than 0 (assuming n), it means the transcoded video starts from the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), it means the transcoded video starts from the position n seconds before the end of the original video.</li>
+ * @method float getEndTimeOffset() Obtain End time offset of the transcoded video, in seconds.
+<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
+<li>When the value is greater than 0 (assuming n), it means the transcoded video lasts until the nth second of the original video and then ends;</li>
+<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of the transcoded video, in seconds.
+<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
+<li>When the value is greater than 0 (assuming n), it means the transcoded video lasts until the nth second of the original video and then ends;</li>
+<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
+ * @method TaskOutputStorage getOutputStorage() Obtain Target storage for transcoded files. If left blank, it inherits the upper-level OutputStorage value.
+ * @method void setOutputStorage(TaskOutputStorage $OutputStorage) Set Target storage for transcoded files. If left blank, it inherits the upper-level OutputStorage value.
  * @method string getOutputObjectPath() Obtain Output path of the main file after transcoding, which can be a relative or absolute path.
-If you need to define an output path, the path must end with `.{format}`. For variable names, refer to [Filename Variable](https://intl.cloud.tencent.com/document/product/862/37039?from_cn_redirect=1).Relative path example:
+To define the output path, the path must end with `.{format}`. For variable names, please refer to [Filename Variable Explanation](https://www.tencentcloud.com/document/product/862/37039?from_cn_redirect=1).
+Relative path example:
 <li>Filename_{Variable name}.{format}.</li>
 <li>Filename.{format}.</li>
 Absolute path example:
-<li>/Custom path/Filename_{Variable name}.{format}.</li>
-If left empty, a relative path is used by default: `{inputName}_transcode_{definition}.{format}`.
+<li>/Custom path/Filename_{Variable name}.{format}</li>
+If not filled in, default relative path: `{inputName}_transcode_{definition}.{format}`.
+
  * @method void setOutputObjectPath(string $OutputObjectPath) Set Output path of the main file after transcoding, which can be a relative or absolute path.
-If you need to define an output path, the path must end with `.{format}`. For variable names, refer to [Filename Variable](https://intl.cloud.tencent.com/document/product/862/37039?from_cn_redirect=1).Relative path example:
+To define the output path, the path must end with `.{format}`. For variable names, please refer to [Filename Variable Explanation](https://www.tencentcloud.com/document/product/862/37039?from_cn_redirect=1).
+Relative path example:
 <li>Filename_{Variable name}.{format}.</li>
 <li>Filename.{format}.</li>
 Absolute path example:
-<li>/Custom path/Filename_{Variable name}.{format}.</li>
-If left empty, a relative path is used by default: `{inputName}_transcode_{definition}.{format}`.
- * @method string getSegmentObjectName() Obtain Path to an output file part (the path to ts during transcoding to HLS), which can only be a relative path. If this parameter is left empty, the following relative path will be used by default: `{inputName}_transcode_{definition}_{number}.{format}`.
- * @method void setSegmentObjectName(string $SegmentObjectName) Set Path to an output file part (the path to ts during transcoding to HLS), which can only be a relative path. If this parameter is left empty, the following relative path will be used by default: `{inputName}_transcode_{definition}_{number}.{format}`.
+<li>/Custom path/Filename_{Variable name}.{format}</li>
+If not filled in, default relative path: `{inputName}_transcode_{definition}.{format}`.
+
+ * @method string getSegmentObjectName() Obtain Output path for segment files after transcoding (the path of TS files when transcoding to HLS), which can only be a relative path. If left empty, it defaults to: `{inputName}_transcode_{definition}_{number}.{format}`.
+ * @method void setSegmentObjectName(string $SegmentObjectName) Set Output path for segment files after transcoding (the path of TS files when transcoding to HLS), which can only be a relative path. If left empty, it defaults to: `{inputName}_transcode_{definition}_{number}.{format}`.
  * @method NumberFormat getObjectNumberFormat() Obtain Rule of the `{number}` variable in the output path after transcoding.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setObjectNumberFormat(NumberFormat $ObjectNumberFormat) Set Rule of the `{number}` variable in the output path after transcoding.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method HeadTailParameter getHeadTailParameter() Obtain Opening and closing credits parameters
-Note: this field may return `null`, indicating that no valid value was found.
- * @method void setHeadTailParameter(HeadTailParameter $HeadTailParameter) Set Opening and closing credits parameters
-Note: this field may return `null`, indicating that no valid value was found.
+ * @method HeadTailParameter getHeadTailParameter() Obtain Opening and ending content parameters.
+ * @method void setHeadTailParameter(HeadTailParameter $HeadTailParameter) Set Opening and ending content parameters.
  */
 class TranscodeTaskInput extends AbstractModel
 {
     /**
-     * @var integer ID of a video transcoding template.
+     * @var integer Video transcoding template ID.
      */
     public $Definition;
 
     /**
-     * @var RawTranscodeParameter Custom video transcoding parameter. valid when Definition is set to 0.
-This parameter is used in high customization scenarios. it is recommended that you preferentially use Definition to specify transcoding parameters.
+     * @var RawTranscodeParameter Custom video transcoding parameter. It takes effect when Definition is set to 0.
+This parameter is used in high customization scenarios. It is recommended that you preferentially use Definition to specify transcoding parameters.
      */
     public $RawParameter;
 
     /**
-     * @var OverrideTranscodeParameter Video transcoding custom parameter, which is valid when `Definition` is not 0.
-When any parameters in this structure are entered, they will be used to override corresponding parameters in templates.
-This parameter is used in highly customized scenarios. We recommend you only use `Definition` to specify the transcoding parameter.
-Note: this field may return `null`, indicating that no valid value was found.
+     * @var OverrideTranscodeParameter Custom video transcoding parameter. It takes effect when Definition is not set to 0.
+When some transcoding parameters in this structure are filled in, the filled parameters will be used to override the parameters in the transcoding template.
+This parameter is used in high customization scenarios. It is recommended that you use only Definition to specify transcoding parameters.
      */
     public $OverrideParameter;
 
@@ -110,92 +107,95 @@ Note: this field may return `null`, indicating that no valid value was found.
     public $WatermarkSet;
 
     /**
-     * @var array List of blurs. Up to 10 ones can be supported.
+     * @var BlindWatermarkInput Digital watermark parameter.
+     */
+    public $BlindWatermark;
+
+    /**
+     * @var array Mosaic list. Up to 10 images supported.
      */
     public $MosaicSet;
 
     /**
-     * @var float Start time offset of a transcoded video, in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will start at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will start at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will start at the nth second before the end of the original video.</li>
+     * @var float Start time offset of the transcoded video, in seconds.
+<li>Leave this parameter empty or set it to 0: transcoding starts from the start of the original video;</li>
+<li>When the value is greater than 0 (assuming n), it means the transcoded video starts from the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), it means the transcoded video starts from the position n seconds before the end of the original video.</li>
      */
     public $StartTimeOffset;
 
     /**
-     * @var float End time offset of a transcoded video, in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will end at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will end at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will end at the nth second before the end of the original video.</li>
+     * @var float End time offset of the transcoded video, in seconds.
+<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
+<li>When the value is greater than 0 (assuming n), it means the transcoded video lasts until the nth second of the original video and then ends;</li>
+<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
      */
     public $EndTimeOffset;
 
     /**
-     * @var TaskOutputStorage Target bucket of an output file. If this parameter is left empty, the `OutputStorage` value of the upper folder will be inherited.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var TaskOutputStorage Target storage for transcoded files. If left blank, it inherits the upper-level OutputStorage value.
      */
     public $OutputStorage;
 
     /**
      * @var string Output path of the main file after transcoding, which can be a relative or absolute path.
-If you need to define an output path, the path must end with `.{format}`. For variable names, refer to [Filename Variable](https://intl.cloud.tencent.com/document/product/862/37039?from_cn_redirect=1).Relative path example:
+To define the output path, the path must end with `.{format}`. For variable names, please refer to [Filename Variable Explanation](https://www.tencentcloud.com/document/product/862/37039?from_cn_redirect=1).
+Relative path example:
 <li>Filename_{Variable name}.{format}.</li>
 <li>Filename.{format}.</li>
 Absolute path example:
-<li>/Custom path/Filename_{Variable name}.{format}.</li>
-If left empty, a relative path is used by default: `{inputName}_transcode_{definition}.{format}`.
+<li>/Custom path/Filename_{Variable name}.{format}</li>
+If not filled in, default relative path: `{inputName}_transcode_{definition}.{format}`.
+
      */
     public $OutputObjectPath;
 
     /**
-     * @var string Path to an output file part (the path to ts during transcoding to HLS), which can only be a relative path. If this parameter is left empty, the following relative path will be used by default: `{inputName}_transcode_{definition}_{number}.{format}`.
+     * @var string Output path for segment files after transcoding (the path of TS files when transcoding to HLS), which can only be a relative path. If left empty, it defaults to: `{inputName}_transcode_{definition}_{number}.{format}`.
      */
     public $SegmentObjectName;
 
     /**
      * @var NumberFormat Rule of the `{number}` variable in the output path after transcoding.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $ObjectNumberFormat;
 
     /**
-     * @var HeadTailParameter Opening and closing credits parameters
-Note: this field may return `null`, indicating that no valid value was found.
+     * @var HeadTailParameter Opening and ending content parameters.
      */
     public $HeadTailParameter;
 
     /**
-     * @param integer $Definition ID of a video transcoding template.
-     * @param RawTranscodeParameter $RawParameter Custom video transcoding parameter. valid when Definition is set to 0.
-This parameter is used in high customization scenarios. it is recommended that you preferentially use Definition to specify transcoding parameters.
-     * @param OverrideTranscodeParameter $OverrideParameter Video transcoding custom parameter, which is valid when `Definition` is not 0.
-When any parameters in this structure are entered, they will be used to override corresponding parameters in templates.
-This parameter is used in highly customized scenarios. We recommend you only use `Definition` to specify the transcoding parameter.
-Note: this field may return `null`, indicating that no valid value was found.
+     * @param integer $Definition Video transcoding template ID.
+     * @param RawTranscodeParameter $RawParameter Custom video transcoding parameter. It takes effect when Definition is set to 0.
+This parameter is used in high customization scenarios. It is recommended that you preferentially use Definition to specify transcoding parameters.
+     * @param OverrideTranscodeParameter $OverrideParameter Custom video transcoding parameter. It takes effect when Definition is not set to 0.
+When some transcoding parameters in this structure are filled in, the filled parameters will be used to override the parameters in the transcoding template.
+This parameter is used in high customization scenarios. It is recommended that you use only Definition to specify transcoding parameters.
      * @param array $WatermarkSet Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
-     * @param array $MosaicSet List of blurs. Up to 10 ones can be supported.
-     * @param float $StartTimeOffset Start time offset of a transcoded video, in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will start at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will start at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will start at the nth second before the end of the original video.</li>
-     * @param float $EndTimeOffset End time offset of a transcoded video, in seconds.
-<li>If this parameter is left empty or set to 0, the transcoded video will end at the same time as the original video.</li>
-<li>If this parameter is set to a positive number (n for example), the transcoded video will end at the nth second of the original video.</li>
-<li>If this parameter is set to a negative number (-n for example), the transcoded video will end at the nth second before the end of the original video.</li>
-     * @param TaskOutputStorage $OutputStorage Target bucket of an output file. If this parameter is left empty, the `OutputStorage` value of the upper folder will be inherited.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param BlindWatermarkInput $BlindWatermark Digital watermark parameter.
+     * @param array $MosaicSet Mosaic list. Up to 10 images supported.
+     * @param float $StartTimeOffset Start time offset of the transcoded video, in seconds.
+<li>Leave this parameter empty or set it to 0: transcoding starts from the start of the original video;</li>
+<li>When the value is greater than 0 (assuming n), it means the transcoded video starts from the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), it means the transcoded video starts from the position n seconds before the end of the original video.</li>
+     * @param float $EndTimeOffset End time offset of the transcoded video, in seconds.
+<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
+<li>When the value is greater than 0 (assuming n), it means the transcoded video lasts until the nth second of the original video and then ends;</li>
+<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
+     * @param TaskOutputStorage $OutputStorage Target storage for transcoded files. If left blank, it inherits the upper-level OutputStorage value.
      * @param string $OutputObjectPath Output path of the main file after transcoding, which can be a relative or absolute path.
-If you need to define an output path, the path must end with `.{format}`. For variable names, refer to [Filename Variable](https://intl.cloud.tencent.com/document/product/862/37039?from_cn_redirect=1).Relative path example:
+To define the output path, the path must end with `.{format}`. For variable names, please refer to [Filename Variable Explanation](https://www.tencentcloud.com/document/product/862/37039?from_cn_redirect=1).
+Relative path example:
 <li>Filename_{Variable name}.{format}.</li>
 <li>Filename.{format}.</li>
 Absolute path example:
-<li>/Custom path/Filename_{Variable name}.{format}.</li>
-If left empty, a relative path is used by default: `{inputName}_transcode_{definition}.{format}`.
-     * @param string $SegmentObjectName Path to an output file part (the path to ts during transcoding to HLS), which can only be a relative path. If this parameter is left empty, the following relative path will be used by default: `{inputName}_transcode_{definition}_{number}.{format}`.
+<li>/Custom path/Filename_{Variable name}.{format}</li>
+If not filled in, default relative path: `{inputName}_transcode_{definition}.{format}`.
+
+     * @param string $SegmentObjectName Output path for segment files after transcoding (the path of TS files when transcoding to HLS), which can only be a relative path. If left empty, it defaults to: `{inputName}_transcode_{definition}_{number}.{format}`.
      * @param NumberFormat $ObjectNumberFormat Rule of the `{number}` variable in the output path after transcoding.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param HeadTailParameter $HeadTailParameter Opening and closing credits parameters
-Note: this field may return `null`, indicating that no valid value was found.
+     * @param HeadTailParameter $HeadTailParameter Opening and ending content parameters.
      */
     function __construct()
     {
@@ -231,6 +231,11 @@ Note: this field may return `null`, indicating that no valid value was found.
                 $obj->deserialize($value);
                 array_push($this->WatermarkSet, $obj);
             }
+        }
+
+        if (array_key_exists("BlindWatermark",$param) and $param["BlindWatermark"] !== null) {
+            $this->BlindWatermark = new BlindWatermarkInput();
+            $this->BlindWatermark->deserialize($param["BlindWatermark"]);
         }
 
         if (array_key_exists("MosaicSet",$param) and $param["MosaicSet"] !== null) {

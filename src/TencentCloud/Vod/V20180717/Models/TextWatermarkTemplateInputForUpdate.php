@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Text watermarking template
  *
- * @method string getFontType() Obtain Font type. Currently, two types are supported:
-<li>simkai.ttf: both Chinese and English are supported;</li>
-<li>arial.ttf: only English is supported.</li>
- * @method void setFontType(string $FontType) Set Font type. Currently, two types are supported:
-<li>simkai.ttf: both Chinese and English are supported;</li>
-<li>arial.ttf: only English is supported.</li>
- * @method string getFontSize() Obtain Font size in Npx format where N is a numeric value.
- * @method void setFontSize(string $FontSize) Set Font size in Npx format where N is a numeric value.
- * @method string getFontColor() Obtain Font color in 0xRRGGBB format. Default value: 0xFFFFFF (white).
- * @method void setFontColor(string $FontColor) Set Font color in 0xRRGGBB format. Default value: 0xFFFFFF (white).
- * @method float getFontAlpha() Obtain Text transparency. Value range: (0, 1]
-<li>0: completely transparent</li>
-<li>1: completely opaque</li>
- * @method void setFontAlpha(float $FontAlpha) Set Text transparency. Value range: (0, 1]
-<li>0: completely transparent</li>
-<li>1: completely opaque</li>
+ * @method string getFontType() Obtain Font type. Currently two are supported:
+<li>simkai.ttf: support Chinese and English;</li>
+<li>arial.ttf: English only.</li>
+ * @method void setFontType(string $FontType) Set Font type. Currently two are supported:
+<li>simkai.ttf: support Chinese and English;</li>
+<li>arial.ttf: English only.</li>
+ * @method string getFontSize() Obtain Font size. Format: Npx, where N is a numerical value.
+ * @method void setFontSize(string $FontSize) Set Font size. Format: Npx, where N is a numerical value.
+ * @method string getFontColor() Obtain Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
+ * @method void setFontColor(string $FontColor) Set Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
+ * @method float getFontAlpha() Obtain Text opacity, value ranges from 0 to 1.
+<li>0: completely transparent.</li>
+<li>1: completely opaque.</li>
+ * @method void setFontAlpha(float $FontAlpha) Set Text opacity, value ranges from 0 to 1.
+<li>0: completely transparent.</li>
+<li>1: completely opaque.</li>
  */
 class TextWatermarkTemplateInputForUpdate extends AbstractModel
 {
     /**
-     * @var string Font type. Currently, two types are supported:
-<li>simkai.ttf: both Chinese and English are supported;</li>
-<li>arial.ttf: only English is supported.</li>
+     * @var string Font type. Currently two are supported:
+<li>simkai.ttf: support Chinese and English;</li>
+<li>arial.ttf: English only.</li>
      */
     public $FontType;
 
     /**
-     * @var string Font size in Npx format where N is a numeric value.
+     * @var string Font size. Format: Npx, where N is a numerical value.
      */
     public $FontSize;
 
     /**
-     * @var string Font color in 0xRRGGBB format. Default value: 0xFFFFFF (white).
+     * @var string Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
      */
     public $FontColor;
 
     /**
-     * @var float Text transparency. Value range: (0, 1]
-<li>0: completely transparent</li>
-<li>1: completely opaque</li>
+     * @var float Text opacity, value ranges from 0 to 1.
+<li>0: completely transparent.</li>
+<li>1: completely opaque.</li>
      */
     public $FontAlpha;
 
     /**
-     * @param string $FontType Font type. Currently, two types are supported:
-<li>simkai.ttf: both Chinese and English are supported;</li>
-<li>arial.ttf: only English is supported.</li>
-     * @param string $FontSize Font size in Npx format where N is a numeric value.
-     * @param string $FontColor Font color in 0xRRGGBB format. Default value: 0xFFFFFF (white).
-     * @param float $FontAlpha Text transparency. Value range: (0, 1]
-<li>0: completely transparent</li>
-<li>1: completely opaque</li>
+     * @param string $FontType Font type. Currently two are supported:
+<li>simkai.ttf: support Chinese and English;</li>
+<li>arial.ttf: English only.</li>
+     * @param string $FontSize Font size. Format: Npx, where N is a numerical value.
+     * @param string $FontColor Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
+     * @param float $FontAlpha Text opacity, value ranges from 0 to 1.
+<li>0: completely transparent.</li>
+<li>1: completely opaque.</li>
      */
     function __construct()
     {

@@ -18,52 +18,52 @@ namespace TencentCloud\Cfs\V20190719\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Versioning - array of regions
+ * Version Control - Zone Array
  *
- * @method string getRegion() Obtain Region name, such as "ap-beijing"
- * @method void setRegion(string $Region) Set Region name, such as "ap-beijing"
- * @method string getRegionName() Obtain Region name, such as "bj"
- * @method void setRegionName(string $RegionName) Set Region name, such as "bj"
- * @method string getRegionStatus() Obtain Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
- * @method void setRegionStatus(string $RegionStatus) Set Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
- * @method array getZones() Obtain Array of AZs
- * @method void setZones(array $Zones) Set Array of AZs
- * @method string getRegionCnName() Obtain Region name, such as "Guangzhou"
- * @method void setRegionCnName(string $RegionCnName) Set Region name, such as "Guangzhou"
+ * @method string getRegion() Obtain Zone name, for example, ap-beijing
+ * @method void setRegion(string $Region) Set Zone name, for example, ap-beijing
+ * @method string getRegionName() Obtain Zone name, for example, bj
+ * @method void setRegionName(string $RegionName) Set Zone name, for example, bj
+ * @method string getRegionStatus() Obtain Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
+ * @method void setRegionStatus(string $RegionStatus) Set Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
+ * @method array getZones() Obtain Availability Zone Array
+ * @method void setZones(array $Zones) Set Availability Zone Array
+ * @method string getRegionCnName() Obtain Zone name (Chinese), for example, Guangzhou
+ * @method void setRegionCnName(string $RegionCnName) Set Zone name (Chinese), for example, Guangzhou
  */
 class AvailableRegion extends AbstractModel
 {
     /**
-     * @var string Region name, such as "ap-beijing"
+     * @var string Zone name, for example, ap-beijing
      */
     public $Region;
 
     /**
-     * @var string Region name, such as "bj"
+     * @var string Zone name, for example, bj
      */
     public $RegionName;
 
     /**
-     * @var string Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
+     * @var string Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
      */
     public $RegionStatus;
 
     /**
-     * @var array Array of AZs
+     * @var array Availability Zone Array
      */
     public $Zones;
 
     /**
-     * @var string Region name, such as "Guangzhou"
+     * @var string Zone name (Chinese), for example, Guangzhou
      */
     public $RegionCnName;
 
     /**
-     * @param string $Region Region name, such as "ap-beijing"
-     * @param string $RegionName Region name, such as "bj"
-     * @param string $RegionStatus Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
-     * @param array $Zones Array of AZs
-     * @param string $RegionCnName Region name, such as "Guangzhou"
+     * @param string $Region Zone name, for example, ap-beijing
+     * @param string $RegionName Zone name, for example, bj
+     * @param string $RegionStatus Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
+     * @param array $Zones Availability Zone Array
+     * @param string $RegionCnName Zone name (Chinese), for example, Guangzhou
      */
     function __construct()
     {

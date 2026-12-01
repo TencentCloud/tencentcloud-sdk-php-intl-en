@@ -20,122 +20,138 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateQualityInspectTemplate request structure.
  *
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getName() Obtain Media quality inspect template name.Length limit: 64 characters.
- * @method void setName(string $Name) Set Media quality inspect template name.Length limit: 64 characters.
- * @method string getComment() Obtain Template description. Length limit: 256 characters.
- * @method void setComment(string $Comment) Set Template description. Length limit: 256 characters.
- * @method float getScreenshotInterval() Obtain Frame interval, unit in seconds, minimum value is 1. When not filled, the default frame interval is 1 second.
- * @method void setScreenshotInterval(float $ScreenshotInterval) Set Frame interval, unit in seconds, minimum value is 1. When not filled, the default frame interval is 1 second.
- * @method JitterConfigureInfo getJitterConfigure() Obtain Control parameters for detecting video jitter and ghosting.
- * @method void setJitterConfigure(JitterConfigureInfo $JitterConfigure) Set Control parameters for detecting video jitter and ghosting.
- * @method BlurConfigureInfo getBlurConfigure() Obtain Control parameters for detecting video blur.
- * @method void setBlurConfigure(BlurConfigureInfo $BlurConfigure) Set Control parameters for detecting video blur.
- * @method AbnormalLightingConfigureInfo getAbnormalLightingConfigure() Obtain Control parameters for detecting low brightness and overexposure of video.
- * @method void setAbnormalLightingConfigure(AbnormalLightingConfigureInfo $AbnormalLightingConfigure) Set Control parameters for detecting low brightness and overexposure of video.
- * @method CrashScreenConfigureInfo getCrashScreenConfigure() Obtain Control parameters for detecting video crash.
- * @method void setCrashScreenConfigure(CrashScreenConfigureInfo $CrashScreenConfigure) Set Control parameters for detecting video crash.
- * @method BlackWhiteEdgeConfigureInfo getBlackWhiteEdgeConfigure() Obtain Control parameters for detecting video black edges, white edges, black screen, and white screen.
- * @method void setBlackWhiteEdgeConfigure(BlackWhiteEdgeConfigureInfo $BlackWhiteEdgeConfigure) Set Control parameters for detecting video black edges, white edges, black screen, and white screen.
- * @method NoiseConfigureInfo getNoiseConfigure() Obtain Control parameters for detecting video noise.
- * @method void setNoiseConfigure(NoiseConfigureInfo $NoiseConfigure) Set Control parameters for detecting video noise.
- * @method MosaicConfigureInfo getMosaicConfigure() Obtain Control parameters for detecting video mosaic.
- * @method void setMosaicConfigure(MosaicConfigureInfo $MosaicConfigure) Set Control parameters for detecting video mosaic.
- * @method QRCodeConfigureInfo getQRCodeConfigure() Obtain Control parameters for QR code detection in video.
- * @method void setQRCodeConfigure(QRCodeConfigureInfo $QRCodeConfigure) Set Control parameters for QR code detection in video.
- * @method VoiceConfigureInfo getVoiceConfigure() Obtain Control parameters for audio (mutes, bass, blast sound).
- * @method void setVoiceConfigure(VoiceConfigureInfo $VoiceConfigure) Set Control parameters for audio (mutes, bass, blast sound).
- * @method QualityEvaluationConfigureInfo getQualityEvaluationConfigure() Obtain Control parameters for video quality evaluation.
- * @method void setQualityEvaluationConfigure(QualityEvaluationConfigureInfo $QualityEvaluationConfigure) Set Control parameters for video quality evaluation.
+ * @method integer getSubAppId() Obtain <p><b>On-demand <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services after December 25, 2023, this field must be filled in as the app ID when accessing resources in on-demand applications, whether it is the default application or a newly created application.</b></p>
+ * @method void setSubAppId(integer $SubAppId) Set <p><b>On-demand <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services after December 25, 2023, this field must be filled in as the app ID when accessing resources in on-demand applications, whether it is the default application or a newly created application.</b></p>
+ * @method string getName() Obtain <p>Audio and video quality inspection template name.</p>
+ * @method void setName(string $Name) Set <p>Audio and video quality inspection template name.</p>
+ * @method string getComment() Obtain <p>Audio and video quality inspection template description.</p>
+ * @method void setComment(string $Comment) Set <p>Audio and video quality inspection template description.</p>
+ * @method array getConfigs() Obtain <p>Audio and video quality detection configuration parameters.</p>
+ * @method void setConfigs(array $Configs) Set <p>Audio and video quality detection configuration parameters.</p>
+ * @method QualityInspectStrategy getStrategy() Obtain <p>Spot check policy parameters for audio and video quality inspection.</p>
+ * @method void setStrategy(QualityInspectStrategy $Strategy) Set <p>Spot check policy parameters for audio and video quality inspection.</p>
+ * @method float getScreenshotInterval() Obtain <p>(Not recommended. Use Configs instead.) Frame interception interval in seconds. Minimum value: 1. If not specified, the default frame interval is 1 second.</p>
+ * @method void setScreenshotInterval(float $ScreenshotInterval) Set <p>(Not recommended. Use Configs instead.) Frame interception interval in seconds. Minimum value: 1. If not specified, the default frame interval is 1 second.</p>
+ * @method JitterConfigureInfo getJitterConfigure() Obtain <p>(Not recommended. Use Configs instead.) Control parameters for video frame jitter and ghosting detection.</p>
+ * @method void setJitterConfigure(JitterConfigureInfo $JitterConfigure) Set <p>(Not recommended. Use Configs instead.) Control parameters for video frame jitter and ghosting detection.</p>
+ * @method BlurConfigureInfo getBlurConfigure() Obtain <p>(Not recommended. Use Configs as an alternative.) Control parameters for video frame blur detection.</p>
+ * @method void setBlurConfigure(BlurConfigureInfo $BlurConfigure) Set <p>(Not recommended. Use Configs as an alternative.) Control parameters for video frame blur detection.</p>
+ * @method AbnormalLightingConfigureInfo getAbnormalLightingConfigure() Obtain <p>(Not recommended. Use Configs instead.) Control parameters for low-light and overexposure detection in video frames.</p>
+ * @method void setAbnormalLightingConfigure(AbnormalLightingConfigureInfo $AbnormalLightingConfigure) Set <p>(Not recommended. Use Configs instead.) Control parameters for low-light and overexposure detection in video frames.</p>
+ * @method CrashScreenConfigureInfo getCrashScreenConfigure() Obtain <p>(Not recommended. Use Configs instead.) Control parameters for screen glitch detection in video footage.</p>
+ * @method void setCrashScreenConfigure(CrashScreenConfigureInfo $CrashScreenConfigure) Set <p>(Not recommended. Use Configs instead.) Control parameters for screen glitch detection in video footage.</p>
+ * @method BlackWhiteEdgeConfigureInfo getBlackWhiteEdgeConfigure() Obtain <p>(Not recommended, use Configs as an alternative) Control parameters for video picture black edge, white edge, black screen, and white screen detection.</p>
+ * @method void setBlackWhiteEdgeConfigure(BlackWhiteEdgeConfigureInfo $BlackWhiteEdgeConfigure) Set <p>(Not recommended, use Configs as an alternative) Control parameters for video picture black edge, white edge, black screen, and white screen detection.</p>
+ * @method NoiseConfigureInfo getNoiseConfigure() Obtain <p>(Not recommended. Use Configs instead.) Control parameters for video frame noise detection.</p>
+ * @method void setNoiseConfigure(NoiseConfigureInfo $NoiseConfigure) Set <p>(Not recommended. Use Configs instead.) Control parameters for video frame noise detection.</p>
+ * @method MosaicConfigureInfo getMosaicConfigure() Obtain <p>(Not recommended. Use Configs instead.) Control parameters for video frame mosaic detection.</p>
+ * @method void setMosaicConfigure(MosaicConfigureInfo $MosaicConfigure) Set <p>(Not recommended. Use Configs instead.) Control parameters for video frame mosaic detection.</p>
+ * @method QRCodeConfigureInfo getQRCodeConfigure() Obtain <p>(Not recommended. Use Configs instead.) Control parameters for video frame QR code detection.</p>
+ * @method void setQRCodeConfigure(QRCodeConfigureInfo $QRCodeConfigure) Set <p>(Not recommended. Use Configs instead.) Control parameters for video frame QR code detection.</p>
+ * @method VoiceConfigureInfo getVoiceConfigure() Obtain <p>(Not recommended. Use Configs as an alternative) Control parameters for audio (mute, bass, pop) detection.</p>
+ * @method void setVoiceConfigure(VoiceConfigureInfo $VoiceConfigure) Set <p>(Not recommended. Use Configs as an alternative) Control parameters for audio (mute, bass, pop) detection.</p>
+ * @method QualityEvaluationConfigureInfo getQualityEvaluationConfigure() Obtain <p>(Not recommended. Use Configs instead.) Control parameters for video frame quality evaluation.</p>
+ * @method void setQualityEvaluationConfigure(QualityEvaluationConfigureInfo $QualityEvaluationConfigure) Set <p>(Not recommended. Use Configs instead.) Control parameters for video frame quality evaluation.</p>
  */
 class CreateQualityInspectTemplateRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <p><b>On-demand <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services after December 25, 2023, this field must be filled in as the app ID when accessing resources in on-demand applications, whether it is the default application or a newly created application.</b></p>
      */
     public $SubAppId;
 
     /**
-     * @var string Media quality inspect template name.Length limit: 64 characters.
+     * @var string <p>Audio and video quality inspection template name.</p>
      */
     public $Name;
 
     /**
-     * @var string Template description. Length limit: 256 characters.
+     * @var string <p>Audio and video quality inspection template description.</p>
      */
     public $Comment;
 
     /**
-     * @var float Frame interval, unit in seconds, minimum value is 1. When not filled, the default frame interval is 1 second.
+     * @var array <p>Audio and video quality detection configuration parameters.</p>
+     */
+    public $Configs;
+
+    /**
+     * @var QualityInspectStrategy <p>Spot check policy parameters for audio and video quality inspection.</p>
+     */
+    public $Strategy;
+
+    /**
+     * @var float <p>(Not recommended. Use Configs instead.) Frame interception interval in seconds. Minimum value: 1. If not specified, the default frame interval is 1 second.</p>
      */
     public $ScreenshotInterval;
 
     /**
-     * @var JitterConfigureInfo Control parameters for detecting video jitter and ghosting.
+     * @var JitterConfigureInfo <p>(Not recommended. Use Configs instead.) Control parameters for video frame jitter and ghosting detection.</p>
      */
     public $JitterConfigure;
 
     /**
-     * @var BlurConfigureInfo Control parameters for detecting video blur.
+     * @var BlurConfigureInfo <p>(Not recommended. Use Configs as an alternative.) Control parameters for video frame blur detection.</p>
      */
     public $BlurConfigure;
 
     /**
-     * @var AbnormalLightingConfigureInfo Control parameters for detecting low brightness and overexposure of video.
+     * @var AbnormalLightingConfigureInfo <p>(Not recommended. Use Configs instead.) Control parameters for low-light and overexposure detection in video frames.</p>
      */
     public $AbnormalLightingConfigure;
 
     /**
-     * @var CrashScreenConfigureInfo Control parameters for detecting video crash.
+     * @var CrashScreenConfigureInfo <p>(Not recommended. Use Configs instead.) Control parameters for screen glitch detection in video footage.</p>
      */
     public $CrashScreenConfigure;
 
     /**
-     * @var BlackWhiteEdgeConfigureInfo Control parameters for detecting video black edges, white edges, black screen, and white screen.
+     * @var BlackWhiteEdgeConfigureInfo <p>(Not recommended, use Configs as an alternative) Control parameters for video picture black edge, white edge, black screen, and white screen detection.</p>
      */
     public $BlackWhiteEdgeConfigure;
 
     /**
-     * @var NoiseConfigureInfo Control parameters for detecting video noise.
+     * @var NoiseConfigureInfo <p>(Not recommended. Use Configs instead.) Control parameters for video frame noise detection.</p>
      */
     public $NoiseConfigure;
 
     /**
-     * @var MosaicConfigureInfo Control parameters for detecting video mosaic.
+     * @var MosaicConfigureInfo <p>(Not recommended. Use Configs instead.) Control parameters for video frame mosaic detection.</p>
      */
     public $MosaicConfigure;
 
     /**
-     * @var QRCodeConfigureInfo Control parameters for QR code detection in video.
+     * @var QRCodeConfigureInfo <p>(Not recommended. Use Configs instead.) Control parameters for video frame QR code detection.</p>
      */
     public $QRCodeConfigure;
 
     /**
-     * @var VoiceConfigureInfo Control parameters for audio (mutes, bass, blast sound).
+     * @var VoiceConfigureInfo <p>(Not recommended. Use Configs as an alternative) Control parameters for audio (mute, bass, pop) detection.</p>
      */
     public $VoiceConfigure;
 
     /**
-     * @var QualityEvaluationConfigureInfo Control parameters for video quality evaluation.
+     * @var QualityEvaluationConfigureInfo <p>(Not recommended. Use Configs instead.) Control parameters for video frame quality evaluation.</p>
      */
     public $QualityEvaluationConfigure;
 
     /**
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $Name Media quality inspect template name.Length limit: 64 characters.
-     * @param string $Comment Template description. Length limit: 256 characters.
-     * @param float $ScreenshotInterval Frame interval, unit in seconds, minimum value is 1. When not filled, the default frame interval is 1 second.
-     * @param JitterConfigureInfo $JitterConfigure Control parameters for detecting video jitter and ghosting.
-     * @param BlurConfigureInfo $BlurConfigure Control parameters for detecting video blur.
-     * @param AbnormalLightingConfigureInfo $AbnormalLightingConfigure Control parameters for detecting low brightness and overexposure of video.
-     * @param CrashScreenConfigureInfo $CrashScreenConfigure Control parameters for detecting video crash.
-     * @param BlackWhiteEdgeConfigureInfo $BlackWhiteEdgeConfigure Control parameters for detecting video black edges, white edges, black screen, and white screen.
-     * @param NoiseConfigureInfo $NoiseConfigure Control parameters for detecting video noise.
-     * @param MosaicConfigureInfo $MosaicConfigure Control parameters for detecting video mosaic.
-     * @param QRCodeConfigureInfo $QRCodeConfigure Control parameters for QR code detection in video.
-     * @param VoiceConfigureInfo $VoiceConfigure Control parameters for audio (mutes, bass, blast sound).
-     * @param QualityEvaluationConfigureInfo $QualityEvaluationConfigure Control parameters for video quality evaluation.
+     * @param integer $SubAppId <p><b>On-demand <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services after December 25, 2023, this field must be filled in as the app ID when accessing resources in on-demand applications, whether it is the default application or a newly created application.</b></p>
+     * @param string $Name <p>Audio and video quality inspection template name.</p>
+     * @param string $Comment <p>Audio and video quality inspection template description.</p>
+     * @param array $Configs <p>Audio and video quality detection configuration parameters.</p>
+     * @param QualityInspectStrategy $Strategy <p>Spot check policy parameters for audio and video quality inspection.</p>
+     * @param float $ScreenshotInterval <p>(Not recommended. Use Configs instead.) Frame interception interval in seconds. Minimum value: 1. If not specified, the default frame interval is 1 second.</p>
+     * @param JitterConfigureInfo $JitterConfigure <p>(Not recommended. Use Configs instead.) Control parameters for video frame jitter and ghosting detection.</p>
+     * @param BlurConfigureInfo $BlurConfigure <p>(Not recommended. Use Configs as an alternative.) Control parameters for video frame blur detection.</p>
+     * @param AbnormalLightingConfigureInfo $AbnormalLightingConfigure <p>(Not recommended. Use Configs instead.) Control parameters for low-light and overexposure detection in video frames.</p>
+     * @param CrashScreenConfigureInfo $CrashScreenConfigure <p>(Not recommended. Use Configs instead.) Control parameters for screen glitch detection in video footage.</p>
+     * @param BlackWhiteEdgeConfigureInfo $BlackWhiteEdgeConfigure <p>(Not recommended, use Configs as an alternative) Control parameters for video picture black edge, white edge, black screen, and white screen detection.</p>
+     * @param NoiseConfigureInfo $NoiseConfigure <p>(Not recommended. Use Configs instead.) Control parameters for video frame noise detection.</p>
+     * @param MosaicConfigureInfo $MosaicConfigure <p>(Not recommended. Use Configs instead.) Control parameters for video frame mosaic detection.</p>
+     * @param QRCodeConfigureInfo $QRCodeConfigure <p>(Not recommended. Use Configs instead.) Control parameters for video frame QR code detection.</p>
+     * @param VoiceConfigureInfo $VoiceConfigure <p>(Not recommended. Use Configs as an alternative) Control parameters for audio (mute, bass, pop) detection.</p>
+     * @param QualityEvaluationConfigureInfo $QualityEvaluationConfigure <p>(Not recommended. Use Configs instead.) Control parameters for video frame quality evaluation.</p>
      */
     function __construct()
     {
@@ -160,6 +176,20 @@ class CreateQualityInspectTemplateRequest extends AbstractModel
 
         if (array_key_exists("Comment",$param) and $param["Comment"] !== null) {
             $this->Comment = $param["Comment"];
+        }
+
+        if (array_key_exists("Configs",$param) and $param["Configs"] !== null) {
+            $this->Configs = [];
+            foreach ($param["Configs"] as $key => $value){
+                $obj = new QualityInspectConfig();
+                $obj->deserialize($value);
+                array_push($this->Configs, $obj);
+            }
+        }
+
+        if (array_key_exists("Strategy",$param) and $param["Strategy"] !== null) {
+            $this->Strategy = new QualityInspectStrategy();
+            $this->Strategy->deserialize($param["Strategy"]);
         }
 
         if (array_key_exists("ScreenshotInterval",$param) and $param["ScreenshotInterval"] !== null) {

@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The input of digital watermark extraction.
+ * Extraction traceability watermark input
  *
- * @method string getUrl() Obtain The URL of the media on which digital watermark extraction is to be performed.
- * @method void setUrl(string $Url) Set The URL of the media on which digital watermark extraction is to be performed.
- * @method string getFileId() Obtain Media file ID. The original media file ID corresponding to the URL.
- * @method void setFileId(string $FileId) Set Media file ID. The original media file ID corresponding to the URL.
+ * @method string getUrl() Obtain URL of the media requiring watermark extraction.
+ * @method void setUrl(string $Url) Set URL of the media requiring watermark extraction.
+ * @method string getFileId() Obtain Media file ID. Original media file ID corresponding to the Url.
+ * @method void setFileId(string $FileId) Set Media file ID. Original media file ID corresponding to the Url.
  */
 class ExtractTraceWatermarkTaskInput extends AbstractModel
 {
     /**
-     * @var string The URL of the media on which digital watermark extraction is to be performed.
+     * @var string URL of the media requiring watermark extraction.
      */
     public $Url;
 
     /**
-     * @var string Media file ID. The original media file ID corresponding to the URL.
+     * @var string Media file ID. Original media file ID corresponding to the Url.
      */
     public $FileId;
 
     /**
-     * @param string $Url The URL of the media on which digital watermark extraction is to be performed.
-     * @param string $FileId Media file ID. The original media file ID corresponding to the URL.
+     * @param string $Url URL of the media requiring watermark extraction.
+     * @param string $FileId Media file ID. Original media file ID corresponding to the Url.
      */
     function __construct()
     {

@@ -20,14 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeFileSystems request structure.
  *
-
+ * @method string getFileSystemIdMarker() Obtain 
+ * @method void setFileSystemIdMarker(string $FileSystemIdMarker) Set 
  */
 class DescribeFileSystemsRequest extends AbstractModel
 {
-
+    /**
+     * @var string 
+     */
+    public $FileSystemIdMarker;
 
     /**
-
+     * @param string $FileSystemIdMarker 
      */
     function __construct()
     {
@@ -42,6 +46,8 @@ class DescribeFileSystemsRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-
+        if (array_key_exists("FileSystemIdMarker",$param) and $param["FileSystemIdMarker"] !== null) {
+            $this->FileSystemIdMarker = $param["FileSystemIdMarker"];
+        }
     }
 }

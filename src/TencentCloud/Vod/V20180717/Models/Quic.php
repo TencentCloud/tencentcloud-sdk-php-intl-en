@@ -18,20 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * QUIC configuration item
+ * Quic configuration item
  *
- * @method string getSwitch() Obtain Quic function configuration switch, the values u200bu200bare: <li>on: on; </li> <li>off: off. </li>
- * @method void setSwitch(string $Switch) Set Quic function configuration switch, the values u200bu200bare: <li>on: on; </li> <li>off: off. </li>
+ * @method string getSwitch() Obtain Quic feature configuration switch. Valid values:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+ * @method void setSwitch(string $Switch) Set Quic feature configuration switch. Valid values:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
  */
 class Quic extends AbstractModel
 {
     /**
-     * @var string Quic function configuration switch, the values u200bu200bare: <li>on: on; </li> <li>off: off. </li>
+     * @var string Quic feature configuration switch. Valid values:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Quic function configuration switch, the values u200bu200bare: <li>on: on; </li> <li>off: off. </li>
+     * @param string $Switch Quic feature configuration switch. Valid values:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
      */
     function __construct()
     {

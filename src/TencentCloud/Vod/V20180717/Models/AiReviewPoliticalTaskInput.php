@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameters for intelligent recognition of politically sensitive content
+ * Task input parameter type for inappropriate information in audio/video moderation
  *
- * @method integer getDefinition() Obtain ID of the template for recognition of politically sensitive content
- * @method void setDefinition(integer $Definition) Set ID of the template for recognition of politically sensitive content
+ * @method integer getDefinition() Obtain Template ID for authenticating content that involves inappropriate information.
+ * @method void setDefinition(integer $Definition) Set Template ID for authenticating content that involves inappropriate information.
  */
 class AiReviewPoliticalTaskInput extends AbstractModel
 {
     /**
-     * @var integer ID of the template for recognition of politically sensitive content
+     * @var integer Template ID for authenticating content that involves inappropriate information.
      */
     public $Definition;
 
     /**
-     * @param integer $Definition ID of the template for recognition of politically sensitive content
+     * @param integer $Definition Template ID for authenticating content that involves inappropriate information.
      */
     function __construct()
     {

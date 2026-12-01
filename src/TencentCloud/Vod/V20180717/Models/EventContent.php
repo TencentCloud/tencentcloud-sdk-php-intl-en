@@ -18,316 +18,324 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Event notification content, where TranscodeCompleteEvent, ConcatCompleteEvent, ClipCompleteEvent, CreateImageSpriteCompleteEvent, and SnapshotByTimeOffsetCompleteEvent are event notifications for tasks that are initiated by v2017-compatible APIs.
+ * Event notification content. Among them, TranscodeCompleteEvent, ConcatCompleteEvent, ClipCompleteEvent, CreateImageSpriteCompleteEvent, and SnapshotByTimeOffsetCompleteEvent are event notifications for tasks initiated via 2017 API-compatible interfaces.
  *
- * @method string getEventHandle() Obtain Event handler. The caller must call `ConfirmEvents` to confirm that the message has been received, and the confirmation is valid for 30 seconds. After the confirmation expires, the event can be obtained again.
- * @method void setEventHandle(string $EventHandle) Set Event handler. The caller must call `ConfirmEvents` to confirm that the message has been received, and the confirmation is valid for 30 seconds. After the confirmation expires, the event can be obtained again.
- * @method string getEventType() Obtain <b>Supported event types:</b><li>`NewFileUpload`: Video uploaded.</li><li>`ProcedureStateChanged`: Task flow status changed.</li><li>`FileDeleted`: Video deleted.</li><li>`RestoreMediaComplete`: Video retrieved.</li><li>`PullComplete`: Finished video pulling.</li><li>`EditMediaComplete`: Finished video editing.</li><li>`SplitMediaComplete`: Finished video splitting.</li><li>`ComposeMediaComplete`: Finished producing the media file.</li><li>`WechatMiniProgramPublishComplete`: Finished publishing on Weixin Mini Program.</li><li>`RemoveWatermark`: Watermark removed.</li><li>`RebuildMediaComplete`: Finished audio/video remastering.</li><li>`ReviewAudioVideoComplete`: Finished moderation.</li><li>`ExtractTraceWatermarkComplete`: Finished digital watermark extraction.</li><li>`DescribeFileAttributesComplete`: Finished getting file attributes.</li><li>`QualityEnhanceComplete`: FinishedQualityEnhance.</li><li>`PersistenceComplete`: Clipping persistented. </li><li>`ComplexAdaptiveDynamicStreamingComplete `: Finished complex adaptive bitrate streaming processing. </li><b>v2017 task types:</b><li>`TranscodeComplete`: Finished video transcoding.</li><li>`ConcatComplete`: Finished video splicing.</li><li>`ClipComplete`: Finished video clipping.</li><li>`CreateImageSpriteComplete`: Finished image sprite generation.</li><li>`CreateSnapshotByTimeOffsetComplete`: Finished time point screencapturing.</li>
- * @method void setEventType(string $EventType) Set <b>Supported event types:</b><li>`NewFileUpload`: Video uploaded.</li><li>`ProcedureStateChanged`: Task flow status changed.</li><li>`FileDeleted`: Video deleted.</li><li>`RestoreMediaComplete`: Video retrieved.</li><li>`PullComplete`: Finished video pulling.</li><li>`EditMediaComplete`: Finished video editing.</li><li>`SplitMediaComplete`: Finished video splitting.</li><li>`ComposeMediaComplete`: Finished producing the media file.</li><li>`WechatMiniProgramPublishComplete`: Finished publishing on Weixin Mini Program.</li><li>`RemoveWatermark`: Watermark removed.</li><li>`RebuildMediaComplete`: Finished audio/video remastering.</li><li>`ReviewAudioVideoComplete`: Finished moderation.</li><li>`ExtractTraceWatermarkComplete`: Finished digital watermark extraction.</li><li>`DescribeFileAttributesComplete`: Finished getting file attributes.</li><li>`QualityEnhanceComplete`: FinishedQualityEnhance.</li><li>`PersistenceComplete`: Clipping persistented. </li><li>`ComplexAdaptiveDynamicStreamingComplete `: Finished complex adaptive bitrate streaming processing. </li><b>v2017 task types:</b><li>`TranscodeComplete`: Finished video transcoding.</li><li>`ConcatComplete`: Finished video splicing.</li><li>`ClipComplete`: Finished video clipping.</li><li>`CreateImageSpriteComplete`: Finished image sprite generation.</li><li>`CreateSnapshotByTimeOffsetComplete`: Finished time point screencapturing.</li>
- * @method FileUploadTask getFileUploadEvent() Obtain Media uploaded event, valid when the event type is NewFileUpload.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setFileUploadEvent(FileUploadTask $FileUploadEvent) Set Media uploaded event, valid when the event type is NewFileUpload.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method ProcedureTask getProcedureStateChangeEvent() Obtain Task flow status changed event, valid when the event type is ProcedureStateChanged.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setProcedureStateChangeEvent(ProcedureTask $ProcedureStateChangeEvent) Set Task flow status changed event, valid when the event type is ProcedureStateChanged.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method FileDeleteTask getFileDeleteEvent() Obtain File deleted event, valid when the event type is FileDeleted.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setFileDeleteEvent(FileDeleteTask $FileDeleteEvent) Set File deleted event, valid when the event type is FileDeleted.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method PullUploadTask getPullCompleteEvent() Obtain PullUpload completion event, valid when the event type is PullComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setPullCompleteEvent(PullUploadTask $PullCompleteEvent) Set PullUpload completion event, valid when the event type is PullComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method EditMediaTask getEditMediaCompleteEvent() Obtain EditMedia completion event, valid when the event type is EditMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setEditMediaCompleteEvent(EditMediaTask $EditMediaCompleteEvent) Set EditMedia completion event, valid when the event type is EditMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method SplitMediaTask getSplitMediaCompleteEvent() Obtain SplitMedia completion event, valid when the event type is SplitMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setSplitMediaCompleteEvent(SplitMediaTask $SplitMediaCompleteEvent) Set SplitMedia completion event, valid when the event type is SplitMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method ComposeMediaTask getComposeMediaCompleteEvent() Obtain ComposeMedia completion event, valid when the event type is ComposeMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setComposeMediaCompleteEvent(ComposeMediaTask $ComposeMediaCompleteEvent) Set ComposeMedia completion event, valid when the event type is ComposeMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method ClipTask2017 getClipCompleteEvent() Obtain Expired.
- * @method void setClipCompleteEvent(ClipTask2017 $ClipCompleteEvent) Set Expired.
- * @method TranscodeTask2017 getTranscodeCompleteEvent() Obtain Expired.
- * @method void setTranscodeCompleteEvent(TranscodeTask2017 $TranscodeCompleteEvent) Set Expired.
- * @method CreateImageSpriteTask2017 getCreateImageSpriteCompleteEvent() Obtain Expired.
- * @method void setCreateImageSpriteCompleteEvent(CreateImageSpriteTask2017 $CreateImageSpriteCompleteEvent) Set Expired.
- * @method ConcatTask2017 getConcatCompleteEvent() Obtain Expired.
- * @method void setConcatCompleteEvent(ConcatTask2017 $ConcatCompleteEvent) Set Expired.
- * @method SnapshotByTimeOffsetTask2017 getSnapshotByTimeOffsetCompleteEvent() Obtain Expired.
- * @method void setSnapshotByTimeOffsetCompleteEvent(SnapshotByTimeOffsetTask2017 $SnapshotByTimeOffsetCompleteEvent) Set Expired.
- * @method WechatPublishTask getWechatPublishCompleteEvent() Obtain Expired.
- * @method void setWechatPublishCompleteEvent(WechatPublishTask $WechatPublishCompleteEvent) Set Expired.
- * @method WechatMiniProgramPublishTask getWechatMiniProgramPublishCompleteEvent() Obtain WechatMiniProgramPublish completion event, valid when the event type is WechatMiniProgramPublishComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setWechatMiniProgramPublishCompleteEvent(WechatMiniProgramPublishTask $WechatMiniProgramPublishCompleteEvent) Set WechatMiniProgramPublish completion event, valid when the event type is WechatMiniProgramPublishComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method RemoveWatermarkTask getRemoveWatermarkCompleteEvent() Obtain RemoveWatermark completion event, valid when the event type is RemoveWatermark.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setRemoveWatermarkCompleteEvent(RemoveWatermarkTask $RemoveWatermarkCompleteEvent) Set RemoveWatermark completion event, valid when the event type is RemoveWatermark.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method RestoreMediaTask getRestoreMediaCompleteEvent() Obtain RestoreMedia completion event, valid when the event type is RestoreMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setRestoreMediaCompleteEvent(RestoreMediaTask $RestoreMediaCompleteEvent) Set RestoreMedia completion event, valid when the event type is RestoreMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method RebuildMediaTask getRebuildMediaCompleteEvent() Obtain RebuildMedia completion event, valid when the event type is RebuildMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setRebuildMediaCompleteEvent(RebuildMediaTask $RebuildMediaCompleteEvent) Set RebuildMedia completion event, valid when the event type is RebuildMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method ExtractTraceWatermarkTask getExtractTraceWatermarkCompleteEvent() Obtain Expired.
- * @method void setExtractTraceWatermarkCompleteEvent(ExtractTraceWatermarkTask $ExtractTraceWatermarkCompleteEvent) Set Expired.
- * @method ExtractCopyRightWatermarkTask getExtractCopyRightWatermarkCompleteEvent() Obtain Expired.
- * @method void setExtractCopyRightWatermarkCompleteEvent(ExtractCopyRightWatermarkTask $ExtractCopyRightWatermarkCompleteEvent) Set Expired.
- * @method ReviewAudioVideoTask getReviewAudioVideoCompleteEvent() Obtain ReviewAudioVideo completion event, valid when the event type is ReviewAudioVideoComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setReviewAudioVideoCompleteEvent(ReviewAudioVideoTask $ReviewAudioVideoCompleteEvent) Set ReviewAudioVideo completion event, valid when the event type is ReviewAudioVideoComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method ReduceMediaBitrateTask getReduceMediaBitrateCompleteEvent() Obtain Expired.
- * @method void setReduceMediaBitrateCompleteEvent(ReduceMediaBitrateTask $ReduceMediaBitrateCompleteEvent) Set Expired.
- * @method DescribeFileAttributesTask getDescribeFileAttributesCompleteEvent() Obtain DescribeFileAttributes completion event, valid when the event type is DescribeFileAttributesComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setDescribeFileAttributesCompleteEvent(DescribeFileAttributesTask $DescribeFileAttributesCompleteEvent) Set DescribeFileAttributes completion event, valid when the event type is DescribeFileAttributesComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method QualityInspectTask getQualityInspectCompleteEvent() Obtain QualityInspect completion event, valid when the event type is QualityInspectComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setQualityInspectCompleteEvent(QualityInspectTask $QualityInspectCompleteEvent) Set QualityInspect completion event, valid when the event type is QualityInspectComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method QualityEnhanceTask getQualityEnhanceCompleteEvent() Obtain Remaster completion event, valid when the event type is QualityEnhanceComplete.
-Pay attention to: this field may return null, indicating that no valid value can be obtained
- * @method void setQualityEnhanceCompleteEvent(QualityEnhanceTask $QualityEnhanceCompleteEvent) Set Remaster completion event, valid when the event type is QualityEnhanceComplete.
-Pay attention to: this field may return null, indicating that no valid value can be obtained
- * @method MediaCastEvent getMediaCastStatusChangedEvent() Obtain MediaCastStatus changed event, valid when the event type is MediaCastStatusChanged.
-Pay attention to: this field may return null, indicating that no valid value can be obtained.
- * @method void setMediaCastStatusChangedEvent(MediaCastEvent $MediaCastStatusChangedEvent) Set MediaCastStatus changed event, valid when the event type is MediaCastStatusChanged.
-Pay attention to: this field may return null, indicating that no valid value can be obtained.
- * @method PersistenceCompleteTask getPersistenceCompleteEvent() Obtain Persistence completion event, valid when the event type is PersistenceComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setPersistenceCompleteEvent(PersistenceCompleteTask $PersistenceCompleteEvent) Set Persistence completion event, valid when the event type is PersistenceComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method ComplexAdaptiveDynamicStreamingTask getComplexAdaptiveDynamicStreamingCompleteEvent() Obtain Complex adaptive bitrate streaming processing completion event, valid when the event type is ComplexAdaptiveDynamicStreamingComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setComplexAdaptiveDynamicStreamingCompleteEvent(ComplexAdaptiveDynamicStreamingTask $ComplexAdaptiveDynamicStreamingCompleteEvent) Set Complex adaptive bitrate streaming processing completion event, valid when the event type is ComplexAdaptiveDynamicStreamingComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+ * @method string getEventHandle() Obtain <p>Event handler. The caller must call ConfirmEvents to acknowledge that the message has been received. The confirmation is valid for 30 seconds. After expiration, the event can be retrieved again.</p>
+ * @method void setEventHandle(string $EventHandle) Set <p>Event handler. The caller must call ConfirmEvents to acknowledge that the message has been received. The confirmation is valid for 30 seconds. After expiration, the event can be retrieved again.</p>
+ * @method string getEventType() Obtain <p><b>Supported event types:</b></p><li>NewFileUpload: video upload completed;</li><li>ProcedureStateChanged: task flow status change;</li><li>FileDeleted: video deletion completed;</li><li>RestoreMediaComplete: video retrieval completion;</li><li>PullComplete: video pull completion;</li><li>EditMediaComplete: video editing completed;</li><li>SplitMediaComplete: video splitting completed;</li><li>ComposeMediaComplete: media file creation completion;</li><li>WechatMiniProgramPublishComplete: WeChat Mini Program Publishing Completed.</li><li>RemoveWatermark: intelligent watermark removal completion.</li><li>RebuildMediaComplete: audio and video quality rebirth completion event (not recommended).</li><li>ReviewAudioVideoComplete: audio/video moderation completed;</li><li>ExtractTraceWatermarkComplete: Traceability watermark extraction completed;</li><li>ExtractCopyRightWatermarkComplete: Extracting copyright watermark completion;</li><li>DescribeFileAttributesComplete: file attribute acquisition completion;</li><li>QualityInspectComplete: audio and video quality inspection completed;</li><li>QualityEnhanceComplete: audio and video quality rebirth task completion;</li><li>PersistenceComplete: edit persistence completion;</li><li>ComplexAdaptiveDynamicStreamingComplete: complex adaptive bitstream task completion.</li><li>ProcessMediaByMPSComplete: MPS video processing completed.</li><li>AigcImageTaskComplete: AIGC image generation task completed.</li><li>AigcVideoTaskComplete: AIGC video generation task completed.</li><li>AigcHunyuan3DTaskComplete: AIGC Hunyuan 3D task completed.</li><li>DescribeAigcFaceInfoAsyncComplete: asynchronously fetch AIGC face information task completed.</li><b>Event types compatible with the 2017 version:</b><li>TranscodeComplete: video transcoding completion;</li><li>ConcatComplete: video splicing completion;</li><li>ClipComplete: video editing completion;</li><li>CreateImageSpriteComplete: Video thumbnail capture completion;</li><li>CreateSnapshotByTimeOffsetComplete: video screenshot by time point.</li>
+ * @method void setEventType(string $EventType) Set <p><b>Supported event types:</b></p><li>NewFileUpload: video upload completed;</li><li>ProcedureStateChanged: task flow status change;</li><li>FileDeleted: video deletion completed;</li><li>RestoreMediaComplete: video retrieval completion;</li><li>PullComplete: video pull completion;</li><li>EditMediaComplete: video editing completed;</li><li>SplitMediaComplete: video splitting completed;</li><li>ComposeMediaComplete: media file creation completion;</li><li>WechatMiniProgramPublishComplete: WeChat Mini Program Publishing Completed.</li><li>RemoveWatermark: intelligent watermark removal completion.</li><li>RebuildMediaComplete: audio and video quality rebirth completion event (not recommended).</li><li>ReviewAudioVideoComplete: audio/video moderation completed;</li><li>ExtractTraceWatermarkComplete: Traceability watermark extraction completed;</li><li>ExtractCopyRightWatermarkComplete: Extracting copyright watermark completion;</li><li>DescribeFileAttributesComplete: file attribute acquisition completion;</li><li>QualityInspectComplete: audio and video quality inspection completed;</li><li>QualityEnhanceComplete: audio and video quality rebirth task completion;</li><li>PersistenceComplete: edit persistence completion;</li><li>ComplexAdaptiveDynamicStreamingComplete: complex adaptive bitstream task completion.</li><li>ProcessMediaByMPSComplete: MPS video processing completed.</li><li>AigcImageTaskComplete: AIGC image generation task completed.</li><li>AigcVideoTaskComplete: AIGC video generation task completed.</li><li>AigcHunyuan3DTaskComplete: AIGC Hunyuan 3D task completed.</li><li>DescribeAigcFaceInfoAsyncComplete: asynchronously fetch AIGC face information task completed.</li><b>Event types compatible with the 2017 version:</b><li>TranscodeComplete: video transcoding completion;</li><li>ConcatComplete: video splicing completion;</li><li>ClipComplete: video editing completion;</li><li>CreateImageSpriteComplete: Video thumbnail capture completion;</li><li>CreateSnapshotByTimeOffsetComplete: video screenshot by time point.</li>
+ * @method FileUploadTask getFileUploadEvent() Obtain <p>Video upload completion event. Valid when the event type is NewFileUpload.</p>
+ * @method void setFileUploadEvent(FileUploadTask $FileUploadEvent) Set <p>Video upload completion event. Valid when the event type is NewFileUpload.</p>
+ * @method ProcedureTask getProcedureStateChangeEvent() Obtain <p>Task flow status change event. Valid when the event type is ProcedureStateChanged.</p>
+ * @method void setProcedureStateChangeEvent(ProcedureTask $ProcedureStateChangeEvent) Set <p>Task flow status change event. Valid when the event type is ProcedureStateChanged.</p>
+ * @method FileDeleteTask getFileDeleteEvent() Obtain <p>File deletion event. Valid when the event type is FileDeleted.</p>
+ * @method void setFileDeleteEvent(FileDeleteTask $FileDeleteEvent) Set <p>File deletion event. Valid when the event type is FileDeleted.</p>
+ * @method PullUploadTask getPullCompleteEvent() Obtain <p>Video pull completion event. Valid when the event type is PullComplete.</p>
+ * @method void setPullCompleteEvent(PullUploadTask $PullCompleteEvent) Set <p>Video pull completion event. Valid when the event type is PullComplete.</p>
+ * @method EditMediaTask getEditMediaCompleteEvent() Obtain <p>Video editing completion event. Valid when the event type is EditMediaComplete.</p>
+ * @method void setEditMediaCompleteEvent(EditMediaTask $EditMediaCompleteEvent) Set <p>Video editing completion event. Valid when the event type is EditMediaComplete.</p>
+ * @method SplitMediaTask getSplitMediaCompleteEvent() Obtain <p>Video splitting completion event. Valid when the event type is SplitMediaComplete.</p>
+ * @method void setSplitMediaCompleteEvent(SplitMediaTask $SplitMediaCompleteEvent) Set <p>Video splitting completion event. Valid when the event type is SplitMediaComplete.</p>
+ * @method ComposeMediaTask getComposeMediaCompleteEvent() Obtain <p>Media file creation task completion event. Valid when the event type is ComposeMediaComplete.</p>
+ * @method void setComposeMediaCompleteEvent(ComposeMediaTask $ComposeMediaCompleteEvent) Set <p>Media file creation task completion event. Valid when the event type is ComposeMediaComplete.</p>
+ * @method ClipTask2017 getClipCompleteEvent() Obtain <p>Video editing completion event. Valid when the event type is ClipComplete.</p>
+ * @method void setClipCompleteEvent(ClipTask2017 $ClipCompleteEvent) Set <p>Video editing completion event. Valid when the event type is ClipComplete.</p>
+ * @method TranscodeTask2017 getTranscodeCompleteEvent() Obtain <p>Video transcoding completion event. Valid when the event type is TranscodeComplete.</p>
+ * @method void setTranscodeCompleteEvent(TranscodeTask2017 $TranscodeCompleteEvent) Set <p>Video transcoding completion event. Valid when the event type is TranscodeComplete.</p>
+ * @method CreateImageSpriteTask2017 getCreateImageSpriteCompleteEvent() Obtain <p>Video thumbnail capture completion event. Valid when the event type is CreateImageSpriteComplete.</p>
+ * @method void setCreateImageSpriteCompleteEvent(CreateImageSpriteTask2017 $CreateImageSpriteCompleteEvent) Set <p>Video thumbnail capture completion event. Valid when the event type is CreateImageSpriteComplete.</p>
+ * @method ConcatTask2017 getConcatCompleteEvent() Obtain <p>Video splicing completion event. Valid when the event type is ConcatComplete.</p>
+ * @method void setConcatCompleteEvent(ConcatTask2017 $ConcatCompleteEvent) Set <p>Video splicing completion event. Valid when the event type is ConcatComplete.</p>
+ * @method SnapshotByTimeOffsetTask2017 getSnapshotByTimeOffsetCompleteEvent() Obtain <p>Video screenshot by time point completion event. Valid when the event type is CreateSnapshotByTimeOffsetComplete.</p>
+ * @method void setSnapshotByTimeOffsetCompleteEvent(SnapshotByTimeOffsetTask2017 $SnapshotByTimeOffsetCompleteEvent) Set <p>Video screenshot by time point completion event. Valid when the event type is CreateSnapshotByTimeOffsetComplete.</p>
+ * @method WechatPublishTask getWechatPublishCompleteEvent() Obtain <p>WeChat Publishing Completion Event, valid when the event type is WechatPublishComplete.</p>
+ * @method void setWechatPublishCompleteEvent(WechatPublishTask $WechatPublishCompleteEvent) Set <p>WeChat Publishing Completion Event, valid when the event type is WechatPublishComplete.</p>
+ * @method WechatMiniProgramPublishTask getWechatMiniProgramPublishCompleteEvent() Obtain <p>WeChat Mini Program Publishing Task Completion Event. Valid when the event type is WechatMiniProgramPublishComplete.</p>
+ * @method void setWechatMiniProgramPublishCompleteEvent(WechatMiniProgramPublishTask $WechatMiniProgramPublishCompleteEvent) Set <p>WeChat Mini Program Publishing Task Completion Event. Valid when the event type is WechatMiniProgramPublishComplete.</p>
+ * @method RemoveWatermarkTask getRemoveWatermarkCompleteEvent() Obtain <p>Intelligent Watermark Removal Completion Event, valid when the event type is RemoveWatermark.</p>
+ * @method void setRemoveWatermarkCompleteEvent(RemoveWatermarkTask $RemoveWatermarkCompleteEvent) Set <p>Intelligent Watermark Removal Completion Event, valid when the event type is RemoveWatermark.</p>
+ * @method RestoreMediaTask getRestoreMediaCompleteEvent() Obtain <p>Video retrieval completion event. Valid when the event type is RestoreMediaComplete.</p>
+ * @method void setRestoreMediaCompleteEvent(RestoreMediaTask $RestoreMediaCompleteEvent) Set <p>Video retrieval completion event. Valid when the event type is RestoreMediaComplete.</p>
+ * @method RebuildMediaTask getRebuildMediaCompleteEvent() Obtain <p>Audio and video quality rebirth completion event. Valid when the event type is RebuildMediaComplete.</p>
+ * @method void setRebuildMediaCompleteEvent(RebuildMediaTask $RebuildMediaCompleteEvent) Set <p>Audio and video quality rebirth completion event. Valid when the event type is RebuildMediaComplete.</p>
+ * @method ExtractTraceWatermarkTask getExtractTraceWatermarkCompleteEvent() Obtain <p>Traceability watermark extraction completion event. Valid when the event type is ExtractTraceWatermarkComplete.</p>
+ * @method void setExtractTraceWatermarkCompleteEvent(ExtractTraceWatermarkTask $ExtractTraceWatermarkCompleteEvent) Set <p>Traceability watermark extraction completion event. Valid when the event type is ExtractTraceWatermarkComplete.</p>
+ * @method ExtractCopyRightWatermarkTask getExtractCopyRightWatermarkCompleteEvent() Obtain <p>Copyright watermark extraction completion event, valid when the event type is ExtractCopyRightWatermarkComplete.</p>
+ * @method void setExtractCopyRightWatermarkCompleteEvent(ExtractCopyRightWatermarkTask $ExtractCopyRightWatermarkCompleteEvent) Set <p>Copyright watermark extraction completion event, valid when the event type is ExtractCopyRightWatermarkComplete.</p>
+ * @method ReviewAudioVideoTask getReviewAudioVideoCompleteEvent() Obtain <p>Audio/video moderation completed event. Valid when the event type is ReviewAudioVideoComplete.</p>
+ * @method void setReviewAudioVideoCompleteEvent(ReviewAudioVideoTask $ReviewAudioVideoCompleteEvent) Set <p>Audio/video moderation completed event. Valid when the event type is ReviewAudioVideoComplete.</p>
+ * @method ReduceMediaBitrateTask getReduceMediaBitrateCompleteEvent() Obtain <p>This field is invalid.</p>
+ * @method void setReduceMediaBitrateCompleteEvent(ReduceMediaBitrateTask $ReduceMediaBitrateCompleteEvent) Set <p>This field is invalid.</p>
+ * @method DescribeFileAttributesTask getDescribeFileAttributesCompleteEvent() Obtain <p>File attribute acquisition completion event. Valid when the event type is DescribeFileAttributesComplete.</p>
+ * @method void setDescribeFileAttributesCompleteEvent(DescribeFileAttributesTask $DescribeFileAttributesCompleteEvent) Set <p>File attribute acquisition completion event. Valid when the event type is DescribeFileAttributesComplete.</p>
+ * @method QualityInspectTask getQualityInspectCompleteEvent() Obtain <p>Audio and video quality detection completion event. Valid when the event type is QualityInspectComplete.</p>
+ * @method void setQualityInspectCompleteEvent(QualityInspectTask $QualityInspectCompleteEvent) Set <p>Audio and video quality detection completion event. Valid when the event type is QualityInspectComplete.</p>
+ * @method QualityEnhanceTask getQualityEnhanceCompleteEvent() Obtain <p>Audio and video quality rebirth completion event. Valid when the event type is QualityEnhanceComplete.</p>
+ * @method void setQualityEnhanceCompleteEvent(QualityEnhanceTask $QualityEnhanceCompleteEvent) Set <p>Audio and video quality rebirth completion event. Valid when the event type is QualityEnhanceComplete.</p>
+ * @method MediaCastEvent getMediaCastStatusChangedEvent() Obtain <p>Media forwarding status change event, valid when the event type is MediaCastStatusChanged.</p>
+ * @method void setMediaCastStatusChangedEvent(MediaCastEvent $MediaCastStatusChangedEvent) Set <p>Media forwarding status change event, valid when the event type is MediaCastStatusChanged.</p>
+ * @method PersistenceCompleteTask getPersistenceCompleteEvent() Obtain <p>Editing solidification completion event. Valid when the event type is PersistenceComplete.</p>
+ * @method void setPersistenceCompleteEvent(PersistenceCompleteTask $PersistenceCompleteEvent) Set <p>Editing solidification completion event. Valid when the event type is PersistenceComplete.</p>
+ * @method ComplexAdaptiveDynamicStreamingTask getComplexAdaptiveDynamicStreamingCompleteEvent() Obtain <p>Adaptive bitrate task information. Valid only when EventType is ComplexAdaptiveDynamicStreamingComplete.</p>
+ * @method void setComplexAdaptiveDynamicStreamingCompleteEvent(ComplexAdaptiveDynamicStreamingTask $ComplexAdaptiveDynamicStreamingCompleteEvent) Set <p>Adaptive bitrate task information. Valid only when EventType is ComplexAdaptiveDynamicStreamingComplete.</p>
+ * @method ProcessMediaByMPS getProcessMediaByMPSCompleteEvent() Obtain <p>MPS video processing task information. Valid only when EventType is ProcessMediaByMPSComplete.</p>
+ * @method void setProcessMediaByMPSCompleteEvent(ProcessMediaByMPS $ProcessMediaByMPSCompleteEvent) Set <p>MPS video processing task information. Valid only when EventType is ProcessMediaByMPSComplete.</p>
+ * @method AigcImageTask getAigcImageCompleteEvent() Obtain <p>AIGC image generation task information. Valid only when EventType is AigcImageTaskComplete.</p>
+ * @method void setAigcImageCompleteEvent(AigcImageTask $AigcImageCompleteEvent) Set <p>AIGC image generation task information. Valid only when EventType is AigcImageTaskComplete.</p>
+ * @method AigcVideoTask getAigcVideoCompleteEvent() Obtain <p>Information of the AIGC video generation task. Valid only when EventType is AigcVideoTaskComplete.</p>
+ * @method void setAigcVideoCompleteEvent(AigcVideoTask $AigcVideoCompleteEvent) Set <p>Information of the AIGC video generation task. Valid only when EventType is AigcVideoTaskComplete.</p>
+ * @method ExtractBlindWatermarkTask getExtractBlindWatermarkComplete() Obtain <p>Extract digital watermark information. Valid only when EventType is ExtractBlindWatermarkComplete.</p>
+ * @method void setExtractBlindWatermarkComplete(ExtractBlindWatermarkTask $ExtractBlindWatermarkComplete) Set <p>Extract digital watermark information. Valid only when EventType is ExtractBlindWatermarkComplete.</p>
+ * @method SceneAigcImageTask getSceneAigcImageCompleteEvent() Obtain <p>AIGC scenario-based image generation task info. Valid only when EventType is SceneAigcImageCompleteEvent.</p>
+ * @method void setSceneAigcImageCompleteEvent(SceneAigcImageTask $SceneAigcImageCompleteEvent) Set <p>AIGC scenario-based image generation task info. Valid only when EventType is SceneAigcImageCompleteEvent.</p>
+ * @method ProcessImageAsyncTask getProcessImageAsyncCompleteEvent() Obtain <p>Image asynchronous task processing information. Valid only when EventType is ProcessImageAsyncCompleteEvent.</p>
+ * @method void setProcessImageAsyncCompleteEvent(ProcessImageAsyncTask $ProcessImageAsyncCompleteEvent) Set <p>Image asynchronous task processing information. Valid only when EventType is ProcessImageAsyncCompleteEvent.</p>
+ * @method CreateAigcAdvancedCustomElementTask getCreateAigcAdvancedCustomElementCompleteEvent() Obtain <p>AIGC custom entity information. This field has a value only when EventType is CreateAigcAdvancedCustomElementCompleteEvent.</p>
+ * @method void setCreateAigcAdvancedCustomElementCompleteEvent(CreateAigcAdvancedCustomElementTask $CreateAigcAdvancedCustomElementCompleteEvent) Set <p>AIGC custom entity information. This field has a value only when EventType is CreateAigcAdvancedCustomElementCompleteEvent.</p>
+ * @method CreateAigcCustomVoiceTask getCreateAigcCustomVoiceCompleteEvent() Obtain <p>AIGC custom tone information. This field has a value only when EventType is CreateAigcCustomVoiceCompleteEvent.</p>
+ * @method void setCreateAigcCustomVoiceCompleteEvent(CreateAigcCustomVoiceTask $CreateAigcCustomVoiceCompleteEvent) Set <p>AIGC custom tone information. This field has a value only when EventType is CreateAigcCustomVoiceCompleteEvent.</p>
+ * @method DescribeAigcFaceInfoAsyncTask getDescribeAigcFaceInfoAsyncCompleteEvent() Obtain <p>Asynchronously fetch AIGC face information. This field has a value only when EventType is DescribeAigcFaceInfoAsyncComplete.</p>
+ * @method void setDescribeAigcFaceInfoAsyncCompleteEvent(DescribeAigcFaceInfoAsyncTask $DescribeAigcFaceInfoAsyncCompleteEvent) Set <p>Asynchronously fetch AIGC face information. This field has a value only when EventType is DescribeAigcFaceInfoAsyncComplete.</p>
+ * @method AigcHunyuan3DTask getAigcHunyuan3DCompleteEvent() Obtain <p>AIGC Hunyuan 3D task information. This field has a value only when EventType is AigcHunyuan3DTaskComplete.</p>
+ * @method void setAigcHunyuan3DCompleteEvent(AigcHunyuan3DTask $AigcHunyuan3DCompleteEvent) Set <p>AIGC Hunyuan 3D task information. This field has a value only when EventType is AigcHunyuan3DTaskComplete.</p>
  */
 class EventContent extends AbstractModel
 {
     /**
-     * @var string Event handler. The caller must call `ConfirmEvents` to confirm that the message has been received, and the confirmation is valid for 30 seconds. After the confirmation expires, the event can be obtained again.
+     * @var string <p>Event handler. The caller must call ConfirmEvents to acknowledge that the message has been received. The confirmation is valid for 30 seconds. After expiration, the event can be retrieved again.</p>
      */
     public $EventHandle;
 
     /**
-     * @var string <b>Supported event types:</b><li>`NewFileUpload`: Video uploaded.</li><li>`ProcedureStateChanged`: Task flow status changed.</li><li>`FileDeleted`: Video deleted.</li><li>`RestoreMediaComplete`: Video retrieved.</li><li>`PullComplete`: Finished video pulling.</li><li>`EditMediaComplete`: Finished video editing.</li><li>`SplitMediaComplete`: Finished video splitting.</li><li>`ComposeMediaComplete`: Finished producing the media file.</li><li>`WechatMiniProgramPublishComplete`: Finished publishing on Weixin Mini Program.</li><li>`RemoveWatermark`: Watermark removed.</li><li>`RebuildMediaComplete`: Finished audio/video remastering.</li><li>`ReviewAudioVideoComplete`: Finished moderation.</li><li>`ExtractTraceWatermarkComplete`: Finished digital watermark extraction.</li><li>`DescribeFileAttributesComplete`: Finished getting file attributes.</li><li>`QualityEnhanceComplete`: FinishedQualityEnhance.</li><li>`PersistenceComplete`: Clipping persistented. </li><li>`ComplexAdaptiveDynamicStreamingComplete `: Finished complex adaptive bitrate streaming processing. </li><b>v2017 task types:</b><li>`TranscodeComplete`: Finished video transcoding.</li><li>`ConcatComplete`: Finished video splicing.</li><li>`ClipComplete`: Finished video clipping.</li><li>`CreateImageSpriteComplete`: Finished image sprite generation.</li><li>`CreateSnapshotByTimeOffsetComplete`: Finished time point screencapturing.</li>
+     * @var string <p><b>Supported event types:</b></p><li>NewFileUpload: video upload completed;</li><li>ProcedureStateChanged: task flow status change;</li><li>FileDeleted: video deletion completed;</li><li>RestoreMediaComplete: video retrieval completion;</li><li>PullComplete: video pull completion;</li><li>EditMediaComplete: video editing completed;</li><li>SplitMediaComplete: video splitting completed;</li><li>ComposeMediaComplete: media file creation completion;</li><li>WechatMiniProgramPublishComplete: WeChat Mini Program Publishing Completed.</li><li>RemoveWatermark: intelligent watermark removal completion.</li><li>RebuildMediaComplete: audio and video quality rebirth completion event (not recommended).</li><li>ReviewAudioVideoComplete: audio/video moderation completed;</li><li>ExtractTraceWatermarkComplete: Traceability watermark extraction completed;</li><li>ExtractCopyRightWatermarkComplete: Extracting copyright watermark completion;</li><li>DescribeFileAttributesComplete: file attribute acquisition completion;</li><li>QualityInspectComplete: audio and video quality inspection completed;</li><li>QualityEnhanceComplete: audio and video quality rebirth task completion;</li><li>PersistenceComplete: edit persistence completion;</li><li>ComplexAdaptiveDynamicStreamingComplete: complex adaptive bitstream task completion.</li><li>ProcessMediaByMPSComplete: MPS video processing completed.</li><li>AigcImageTaskComplete: AIGC image generation task completed.</li><li>AigcVideoTaskComplete: AIGC video generation task completed.</li><li>AigcHunyuan3DTaskComplete: AIGC Hunyuan 3D task completed.</li><li>DescribeAigcFaceInfoAsyncComplete: asynchronously fetch AIGC face information task completed.</li><b>Event types compatible with the 2017 version:</b><li>TranscodeComplete: video transcoding completion;</li><li>ConcatComplete: video splicing completion;</li><li>ClipComplete: video editing completion;</li><li>CreateImageSpriteComplete: Video thumbnail capture completion;</li><li>CreateSnapshotByTimeOffsetComplete: video screenshot by time point.</li>
      */
     public $EventType;
 
     /**
-     * @var FileUploadTask Media uploaded event, valid when the event type is NewFileUpload.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var FileUploadTask <p>Video upload completion event. Valid when the event type is NewFileUpload.</p>
      */
     public $FileUploadEvent;
 
     /**
-     * @var ProcedureTask Task flow status changed event, valid when the event type is ProcedureStateChanged.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var ProcedureTask <p>Task flow status change event. Valid when the event type is ProcedureStateChanged.</p>
      */
     public $ProcedureStateChangeEvent;
 
     /**
-     * @var FileDeleteTask File deleted event, valid when the event type is FileDeleted.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var FileDeleteTask <p>File deletion event. Valid when the event type is FileDeleted.</p>
      */
     public $FileDeleteEvent;
 
     /**
-     * @var PullUploadTask PullUpload completion event, valid when the event type is PullComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var PullUploadTask <p>Video pull completion event. Valid when the event type is PullComplete.</p>
      */
     public $PullCompleteEvent;
 
     /**
-     * @var EditMediaTask EditMedia completion event, valid when the event type is EditMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var EditMediaTask <p>Video editing completion event. Valid when the event type is EditMediaComplete.</p>
      */
     public $EditMediaCompleteEvent;
 
     /**
-     * @var SplitMediaTask SplitMedia completion event, valid when the event type is SplitMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var SplitMediaTask <p>Video splitting completion event. Valid when the event type is SplitMediaComplete.</p>
      */
     public $SplitMediaCompleteEvent;
 
     /**
-     * @var ComposeMediaTask ComposeMedia completion event, valid when the event type is ComposeMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var ComposeMediaTask <p>Media file creation task completion event. Valid when the event type is ComposeMediaComplete.</p>
      */
     public $ComposeMediaCompleteEvent;
 
     /**
-     * @var ClipTask2017 Expired.
+     * @var ClipTask2017 <p>Video editing completion event. Valid when the event type is ClipComplete.</p>
      */
     public $ClipCompleteEvent;
 
     /**
-     * @var TranscodeTask2017 Expired.
+     * @var TranscodeTask2017 <p>Video transcoding completion event. Valid when the event type is TranscodeComplete.</p>
      */
     public $TranscodeCompleteEvent;
 
     /**
-     * @var CreateImageSpriteTask2017 Expired.
+     * @var CreateImageSpriteTask2017 <p>Video thumbnail capture completion event. Valid when the event type is CreateImageSpriteComplete.</p>
      */
     public $CreateImageSpriteCompleteEvent;
 
     /**
-     * @var ConcatTask2017 Expired.
+     * @var ConcatTask2017 <p>Video splicing completion event. Valid when the event type is ConcatComplete.</p>
      */
     public $ConcatCompleteEvent;
 
     /**
-     * @var SnapshotByTimeOffsetTask2017 Expired.
+     * @var SnapshotByTimeOffsetTask2017 <p>Video screenshot by time point completion event. Valid when the event type is CreateSnapshotByTimeOffsetComplete.</p>
      */
     public $SnapshotByTimeOffsetCompleteEvent;
 
     /**
-     * @var WechatPublishTask Expired.
+     * @var WechatPublishTask <p>WeChat Publishing Completion Event, valid when the event type is WechatPublishComplete.</p>
      */
     public $WechatPublishCompleteEvent;
 
     /**
-     * @var WechatMiniProgramPublishTask WechatMiniProgramPublish completion event, valid when the event type is WechatMiniProgramPublishComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var WechatMiniProgramPublishTask <p>WeChat Mini Program Publishing Task Completion Event. Valid when the event type is WechatMiniProgramPublishComplete.</p>
      */
     public $WechatMiniProgramPublishCompleteEvent;
 
     /**
-     * @var RemoveWatermarkTask RemoveWatermark completion event, valid when the event type is RemoveWatermark.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var RemoveWatermarkTask <p>Intelligent Watermark Removal Completion Event, valid when the event type is RemoveWatermark.</p>
      */
     public $RemoveWatermarkCompleteEvent;
 
     /**
-     * @var RestoreMediaTask RestoreMedia completion event, valid when the event type is RestoreMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var RestoreMediaTask <p>Video retrieval completion event. Valid when the event type is RestoreMediaComplete.</p>
      */
     public $RestoreMediaCompleteEvent;
 
     /**
-     * @var RebuildMediaTask RebuildMedia completion event, valid when the event type is RebuildMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var RebuildMediaTask <p>Audio and video quality rebirth completion event. Valid when the event type is RebuildMediaComplete.</p>
      */
     public $RebuildMediaCompleteEvent;
 
     /**
-     * @var ExtractTraceWatermarkTask Expired.
+     * @var ExtractTraceWatermarkTask <p>Traceability watermark extraction completion event. Valid when the event type is ExtractTraceWatermarkComplete.</p>
      */
     public $ExtractTraceWatermarkCompleteEvent;
 
     /**
-     * @var ExtractCopyRightWatermarkTask Expired.
+     * @var ExtractCopyRightWatermarkTask <p>Copyright watermark extraction completion event, valid when the event type is ExtractCopyRightWatermarkComplete.</p>
      */
     public $ExtractCopyRightWatermarkCompleteEvent;
 
     /**
-     * @var ReviewAudioVideoTask ReviewAudioVideo completion event, valid when the event type is ReviewAudioVideoComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var ReviewAudioVideoTask <p>Audio/video moderation completed event. Valid when the event type is ReviewAudioVideoComplete.</p>
      */
     public $ReviewAudioVideoCompleteEvent;
 
     /**
-     * @var ReduceMediaBitrateTask Expired.
+     * @var ReduceMediaBitrateTask <p>This field is invalid.</p>
      */
     public $ReduceMediaBitrateCompleteEvent;
 
     /**
-     * @var DescribeFileAttributesTask DescribeFileAttributes completion event, valid when the event type is DescribeFileAttributesComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var DescribeFileAttributesTask <p>File attribute acquisition completion event. Valid when the event type is DescribeFileAttributesComplete.</p>
      */
     public $DescribeFileAttributesCompleteEvent;
 
     /**
-     * @var QualityInspectTask QualityInspect completion event, valid when the event type is QualityInspectComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var QualityInspectTask <p>Audio and video quality detection completion event. Valid when the event type is QualityInspectComplete.</p>
      */
     public $QualityInspectCompleteEvent;
 
     /**
-     * @var QualityEnhanceTask Remaster completion event, valid when the event type is QualityEnhanceComplete.
-Pay attention to: this field may return null, indicating that no valid value can be obtained
+     * @var QualityEnhanceTask <p>Audio and video quality rebirth completion event. Valid when the event type is QualityEnhanceComplete.</p>
      */
     public $QualityEnhanceCompleteEvent;
 
     /**
-     * @var MediaCastEvent MediaCastStatus changed event, valid when the event type is MediaCastStatusChanged.
-Pay attention to: this field may return null, indicating that no valid value can be obtained.
+     * @var MediaCastEvent <p>Media forwarding status change event, valid when the event type is MediaCastStatusChanged.</p>
      */
     public $MediaCastStatusChangedEvent;
 
     /**
-     * @var PersistenceCompleteTask Persistence completion event, valid when the event type is PersistenceComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var PersistenceCompleteTask <p>Editing solidification completion event. Valid when the event type is PersistenceComplete.</p>
      */
     public $PersistenceCompleteEvent;
 
     /**
-     * @var ComplexAdaptiveDynamicStreamingTask Complex adaptive bitrate streaming processing completion event, valid when the event type is ComplexAdaptiveDynamicStreamingComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var ComplexAdaptiveDynamicStreamingTask <p>Adaptive bitrate task information. Valid only when EventType is ComplexAdaptiveDynamicStreamingComplete.</p>
      */
     public $ComplexAdaptiveDynamicStreamingCompleteEvent;
 
     /**
-     * @param string $EventHandle Event handler. The caller must call `ConfirmEvents` to confirm that the message has been received, and the confirmation is valid for 30 seconds. After the confirmation expires, the event can be obtained again.
-     * @param string $EventType <b>Supported event types:</b><li>`NewFileUpload`: Video uploaded.</li><li>`ProcedureStateChanged`: Task flow status changed.</li><li>`FileDeleted`: Video deleted.</li><li>`RestoreMediaComplete`: Video retrieved.</li><li>`PullComplete`: Finished video pulling.</li><li>`EditMediaComplete`: Finished video editing.</li><li>`SplitMediaComplete`: Finished video splitting.</li><li>`ComposeMediaComplete`: Finished producing the media file.</li><li>`WechatMiniProgramPublishComplete`: Finished publishing on Weixin Mini Program.</li><li>`RemoveWatermark`: Watermark removed.</li><li>`RebuildMediaComplete`: Finished audio/video remastering.</li><li>`ReviewAudioVideoComplete`: Finished moderation.</li><li>`ExtractTraceWatermarkComplete`: Finished digital watermark extraction.</li><li>`DescribeFileAttributesComplete`: Finished getting file attributes.</li><li>`QualityEnhanceComplete`: FinishedQualityEnhance.</li><li>`PersistenceComplete`: Clipping persistented. </li><li>`ComplexAdaptiveDynamicStreamingComplete `: Finished complex adaptive bitrate streaming processing. </li><b>v2017 task types:</b><li>`TranscodeComplete`: Finished video transcoding.</li><li>`ConcatComplete`: Finished video splicing.</li><li>`ClipComplete`: Finished video clipping.</li><li>`CreateImageSpriteComplete`: Finished image sprite generation.</li><li>`CreateSnapshotByTimeOffsetComplete`: Finished time point screencapturing.</li>
-     * @param FileUploadTask $FileUploadEvent Media uploaded event, valid when the event type is NewFileUpload.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param ProcedureTask $ProcedureStateChangeEvent Task flow status changed event, valid when the event type is ProcedureStateChanged.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param FileDeleteTask $FileDeleteEvent File deleted event, valid when the event type is FileDeleted.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param PullUploadTask $PullCompleteEvent PullUpload completion event, valid when the event type is PullComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param EditMediaTask $EditMediaCompleteEvent EditMedia completion event, valid when the event type is EditMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param SplitMediaTask $SplitMediaCompleteEvent SplitMedia completion event, valid when the event type is SplitMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param ComposeMediaTask $ComposeMediaCompleteEvent ComposeMedia completion event, valid when the event type is ComposeMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param ClipTask2017 $ClipCompleteEvent Expired.
-     * @param TranscodeTask2017 $TranscodeCompleteEvent Expired.
-     * @param CreateImageSpriteTask2017 $CreateImageSpriteCompleteEvent Expired.
-     * @param ConcatTask2017 $ConcatCompleteEvent Expired.
-     * @param SnapshotByTimeOffsetTask2017 $SnapshotByTimeOffsetCompleteEvent Expired.
-     * @param WechatPublishTask $WechatPublishCompleteEvent Expired.
-     * @param WechatMiniProgramPublishTask $WechatMiniProgramPublishCompleteEvent WechatMiniProgramPublish completion event, valid when the event type is WechatMiniProgramPublishComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param RemoveWatermarkTask $RemoveWatermarkCompleteEvent RemoveWatermark completion event, valid when the event type is RemoveWatermark.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param RestoreMediaTask $RestoreMediaCompleteEvent RestoreMedia completion event, valid when the event type is RestoreMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param RebuildMediaTask $RebuildMediaCompleteEvent RebuildMedia completion event, valid when the event type is RebuildMediaComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param ExtractTraceWatermarkTask $ExtractTraceWatermarkCompleteEvent Expired.
-     * @param ExtractCopyRightWatermarkTask $ExtractCopyRightWatermarkCompleteEvent Expired.
-     * @param ReviewAudioVideoTask $ReviewAudioVideoCompleteEvent ReviewAudioVideo completion event, valid when the event type is ReviewAudioVideoComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param ReduceMediaBitrateTask $ReduceMediaBitrateCompleteEvent Expired.
-     * @param DescribeFileAttributesTask $DescribeFileAttributesCompleteEvent DescribeFileAttributes completion event, valid when the event type is DescribeFileAttributesComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param QualityInspectTask $QualityInspectCompleteEvent QualityInspect completion event, valid when the event type is QualityInspectComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param QualityEnhanceTask $QualityEnhanceCompleteEvent Remaster completion event, valid when the event type is QualityEnhanceComplete.
-Pay attention to: this field may return null, indicating that no valid value can be obtained
-     * @param MediaCastEvent $MediaCastStatusChangedEvent MediaCastStatus changed event, valid when the event type is MediaCastStatusChanged.
-Pay attention to: this field may return null, indicating that no valid value can be obtained.
-     * @param PersistenceCompleteTask $PersistenceCompleteEvent Persistence completion event, valid when the event type is PersistenceComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param ComplexAdaptiveDynamicStreamingTask $ComplexAdaptiveDynamicStreamingCompleteEvent Complex adaptive bitrate streaming processing completion event, valid when the event type is ComplexAdaptiveDynamicStreamingComplete.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var ProcessMediaByMPS <p>MPS video processing task information. Valid only when EventType is ProcessMediaByMPSComplete.</p>
+     */
+    public $ProcessMediaByMPSCompleteEvent;
+
+    /**
+     * @var AigcImageTask <p>AIGC image generation task information. Valid only when EventType is AigcImageTaskComplete.</p>
+     */
+    public $AigcImageCompleteEvent;
+
+    /**
+     * @var AigcVideoTask <p>Information of the AIGC video generation task. Valid only when EventType is AigcVideoTaskComplete.</p>
+     */
+    public $AigcVideoCompleteEvent;
+
+    /**
+     * @var ExtractBlindWatermarkTask <p>Extract digital watermark information. Valid only when EventType is ExtractBlindWatermarkComplete.</p>
+     */
+    public $ExtractBlindWatermarkComplete;
+
+    /**
+     * @var SceneAigcImageTask <p>AIGC scenario-based image generation task info. Valid only when EventType is SceneAigcImageCompleteEvent.</p>
+     */
+    public $SceneAigcImageCompleteEvent;
+
+    /**
+     * @var ProcessImageAsyncTask <p>Image asynchronous task processing information. Valid only when EventType is ProcessImageAsyncCompleteEvent.</p>
+     */
+    public $ProcessImageAsyncCompleteEvent;
+
+    /**
+     * @var CreateAigcAdvancedCustomElementTask <p>AIGC custom entity information. This field has a value only when EventType is CreateAigcAdvancedCustomElementCompleteEvent.</p>
+     */
+    public $CreateAigcAdvancedCustomElementCompleteEvent;
+
+    /**
+     * @var CreateAigcCustomVoiceTask <p>AIGC custom tone information. This field has a value only when EventType is CreateAigcCustomVoiceCompleteEvent.</p>
+     */
+    public $CreateAigcCustomVoiceCompleteEvent;
+
+    /**
+     * @var DescribeAigcFaceInfoAsyncTask <p>Asynchronously fetch AIGC face information. This field has a value only when EventType is DescribeAigcFaceInfoAsyncComplete.</p>
+     */
+    public $DescribeAigcFaceInfoAsyncCompleteEvent;
+
+    /**
+     * @var AigcHunyuan3DTask <p>AIGC Hunyuan 3D task information. This field has a value only when EventType is AigcHunyuan3DTaskComplete.</p>
+     */
+    public $AigcHunyuan3DCompleteEvent;
+
+    /**
+     * @param string $EventHandle <p>Event handler. The caller must call ConfirmEvents to acknowledge that the message has been received. The confirmation is valid for 30 seconds. After expiration, the event can be retrieved again.</p>
+     * @param string $EventType <p><b>Supported event types:</b></p><li>NewFileUpload: video upload completed;</li><li>ProcedureStateChanged: task flow status change;</li><li>FileDeleted: video deletion completed;</li><li>RestoreMediaComplete: video retrieval completion;</li><li>PullComplete: video pull completion;</li><li>EditMediaComplete: video editing completed;</li><li>SplitMediaComplete: video splitting completed;</li><li>ComposeMediaComplete: media file creation completion;</li><li>WechatMiniProgramPublishComplete: WeChat Mini Program Publishing Completed.</li><li>RemoveWatermark: intelligent watermark removal completion.</li><li>RebuildMediaComplete: audio and video quality rebirth completion event (not recommended).</li><li>ReviewAudioVideoComplete: audio/video moderation completed;</li><li>ExtractTraceWatermarkComplete: Traceability watermark extraction completed;</li><li>ExtractCopyRightWatermarkComplete: Extracting copyright watermark completion;</li><li>DescribeFileAttributesComplete: file attribute acquisition completion;</li><li>QualityInspectComplete: audio and video quality inspection completed;</li><li>QualityEnhanceComplete: audio and video quality rebirth task completion;</li><li>PersistenceComplete: edit persistence completion;</li><li>ComplexAdaptiveDynamicStreamingComplete: complex adaptive bitstream task completion.</li><li>ProcessMediaByMPSComplete: MPS video processing completed.</li><li>AigcImageTaskComplete: AIGC image generation task completed.</li><li>AigcVideoTaskComplete: AIGC video generation task completed.</li><li>AigcHunyuan3DTaskComplete: AIGC Hunyuan 3D task completed.</li><li>DescribeAigcFaceInfoAsyncComplete: asynchronously fetch AIGC face information task completed.</li><b>Event types compatible with the 2017 version:</b><li>TranscodeComplete: video transcoding completion;</li><li>ConcatComplete: video splicing completion;</li><li>ClipComplete: video editing completion;</li><li>CreateImageSpriteComplete: Video thumbnail capture completion;</li><li>CreateSnapshotByTimeOffsetComplete: video screenshot by time point.</li>
+     * @param FileUploadTask $FileUploadEvent <p>Video upload completion event. Valid when the event type is NewFileUpload.</p>
+     * @param ProcedureTask $ProcedureStateChangeEvent <p>Task flow status change event. Valid when the event type is ProcedureStateChanged.</p>
+     * @param FileDeleteTask $FileDeleteEvent <p>File deletion event. Valid when the event type is FileDeleted.</p>
+     * @param PullUploadTask $PullCompleteEvent <p>Video pull completion event. Valid when the event type is PullComplete.</p>
+     * @param EditMediaTask $EditMediaCompleteEvent <p>Video editing completion event. Valid when the event type is EditMediaComplete.</p>
+     * @param SplitMediaTask $SplitMediaCompleteEvent <p>Video splitting completion event. Valid when the event type is SplitMediaComplete.</p>
+     * @param ComposeMediaTask $ComposeMediaCompleteEvent <p>Media file creation task completion event. Valid when the event type is ComposeMediaComplete.</p>
+     * @param ClipTask2017 $ClipCompleteEvent <p>Video editing completion event. Valid when the event type is ClipComplete.</p>
+     * @param TranscodeTask2017 $TranscodeCompleteEvent <p>Video transcoding completion event. Valid when the event type is TranscodeComplete.</p>
+     * @param CreateImageSpriteTask2017 $CreateImageSpriteCompleteEvent <p>Video thumbnail capture completion event. Valid when the event type is CreateImageSpriteComplete.</p>
+     * @param ConcatTask2017 $ConcatCompleteEvent <p>Video splicing completion event. Valid when the event type is ConcatComplete.</p>
+     * @param SnapshotByTimeOffsetTask2017 $SnapshotByTimeOffsetCompleteEvent <p>Video screenshot by time point completion event. Valid when the event type is CreateSnapshotByTimeOffsetComplete.</p>
+     * @param WechatPublishTask $WechatPublishCompleteEvent <p>WeChat Publishing Completion Event, valid when the event type is WechatPublishComplete.</p>
+     * @param WechatMiniProgramPublishTask $WechatMiniProgramPublishCompleteEvent <p>WeChat Mini Program Publishing Task Completion Event. Valid when the event type is WechatMiniProgramPublishComplete.</p>
+     * @param RemoveWatermarkTask $RemoveWatermarkCompleteEvent <p>Intelligent Watermark Removal Completion Event, valid when the event type is RemoveWatermark.</p>
+     * @param RestoreMediaTask $RestoreMediaCompleteEvent <p>Video retrieval completion event. Valid when the event type is RestoreMediaComplete.</p>
+     * @param RebuildMediaTask $RebuildMediaCompleteEvent <p>Audio and video quality rebirth completion event. Valid when the event type is RebuildMediaComplete.</p>
+     * @param ExtractTraceWatermarkTask $ExtractTraceWatermarkCompleteEvent <p>Traceability watermark extraction completion event. Valid when the event type is ExtractTraceWatermarkComplete.</p>
+     * @param ExtractCopyRightWatermarkTask $ExtractCopyRightWatermarkCompleteEvent <p>Copyright watermark extraction completion event, valid when the event type is ExtractCopyRightWatermarkComplete.</p>
+     * @param ReviewAudioVideoTask $ReviewAudioVideoCompleteEvent <p>Audio/video moderation completed event. Valid when the event type is ReviewAudioVideoComplete.</p>
+     * @param ReduceMediaBitrateTask $ReduceMediaBitrateCompleteEvent <p>This field is invalid.</p>
+     * @param DescribeFileAttributesTask $DescribeFileAttributesCompleteEvent <p>File attribute acquisition completion event. Valid when the event type is DescribeFileAttributesComplete.</p>
+     * @param QualityInspectTask $QualityInspectCompleteEvent <p>Audio and video quality detection completion event. Valid when the event type is QualityInspectComplete.</p>
+     * @param QualityEnhanceTask $QualityEnhanceCompleteEvent <p>Audio and video quality rebirth completion event. Valid when the event type is QualityEnhanceComplete.</p>
+     * @param MediaCastEvent $MediaCastStatusChangedEvent <p>Media forwarding status change event, valid when the event type is MediaCastStatusChanged.</p>
+     * @param PersistenceCompleteTask $PersistenceCompleteEvent <p>Editing solidification completion event. Valid when the event type is PersistenceComplete.</p>
+     * @param ComplexAdaptiveDynamicStreamingTask $ComplexAdaptiveDynamicStreamingCompleteEvent <p>Adaptive bitrate task information. Valid only when EventType is ComplexAdaptiveDynamicStreamingComplete.</p>
+     * @param ProcessMediaByMPS $ProcessMediaByMPSCompleteEvent <p>MPS video processing task information. Valid only when EventType is ProcessMediaByMPSComplete.</p>
+     * @param AigcImageTask $AigcImageCompleteEvent <p>AIGC image generation task information. Valid only when EventType is AigcImageTaskComplete.</p>
+     * @param AigcVideoTask $AigcVideoCompleteEvent <p>Information of the AIGC video generation task. Valid only when EventType is AigcVideoTaskComplete.</p>
+     * @param ExtractBlindWatermarkTask $ExtractBlindWatermarkComplete <p>Extract digital watermark information. Valid only when EventType is ExtractBlindWatermarkComplete.</p>
+     * @param SceneAigcImageTask $SceneAigcImageCompleteEvent <p>AIGC scenario-based image generation task info. Valid only when EventType is SceneAigcImageCompleteEvent.</p>
+     * @param ProcessImageAsyncTask $ProcessImageAsyncCompleteEvent <p>Image asynchronous task processing information. Valid only when EventType is ProcessImageAsyncCompleteEvent.</p>
+     * @param CreateAigcAdvancedCustomElementTask $CreateAigcAdvancedCustomElementCompleteEvent <p>AIGC custom entity information. This field has a value only when EventType is CreateAigcAdvancedCustomElementCompleteEvent.</p>
+     * @param CreateAigcCustomVoiceTask $CreateAigcCustomVoiceCompleteEvent <p>AIGC custom tone information. This field has a value only when EventType is CreateAigcCustomVoiceCompleteEvent.</p>
+     * @param DescribeAigcFaceInfoAsyncTask $DescribeAigcFaceInfoAsyncCompleteEvent <p>Asynchronously fetch AIGC face information. This field has a value only when EventType is DescribeAigcFaceInfoAsyncComplete.</p>
+     * @param AigcHunyuan3DTask $AigcHunyuan3DCompleteEvent <p>AIGC Hunyuan 3D task information. This field has a value only when EventType is AigcHunyuan3DTaskComplete.</p>
      */
     function __construct()
     {
@@ -483,6 +491,56 @@ Note: This field may return null, indicating that no valid value can be obtained
         if (array_key_exists("ComplexAdaptiveDynamicStreamingCompleteEvent",$param) and $param["ComplexAdaptiveDynamicStreamingCompleteEvent"] !== null) {
             $this->ComplexAdaptiveDynamicStreamingCompleteEvent = new ComplexAdaptiveDynamicStreamingTask();
             $this->ComplexAdaptiveDynamicStreamingCompleteEvent->deserialize($param["ComplexAdaptiveDynamicStreamingCompleteEvent"]);
+        }
+
+        if (array_key_exists("ProcessMediaByMPSCompleteEvent",$param) and $param["ProcessMediaByMPSCompleteEvent"] !== null) {
+            $this->ProcessMediaByMPSCompleteEvent = new ProcessMediaByMPS();
+            $this->ProcessMediaByMPSCompleteEvent->deserialize($param["ProcessMediaByMPSCompleteEvent"]);
+        }
+
+        if (array_key_exists("AigcImageCompleteEvent",$param) and $param["AigcImageCompleteEvent"] !== null) {
+            $this->AigcImageCompleteEvent = new AigcImageTask();
+            $this->AigcImageCompleteEvent->deserialize($param["AigcImageCompleteEvent"]);
+        }
+
+        if (array_key_exists("AigcVideoCompleteEvent",$param) and $param["AigcVideoCompleteEvent"] !== null) {
+            $this->AigcVideoCompleteEvent = new AigcVideoTask();
+            $this->AigcVideoCompleteEvent->deserialize($param["AigcVideoCompleteEvent"]);
+        }
+
+        if (array_key_exists("ExtractBlindWatermarkComplete",$param) and $param["ExtractBlindWatermarkComplete"] !== null) {
+            $this->ExtractBlindWatermarkComplete = new ExtractBlindWatermarkTask();
+            $this->ExtractBlindWatermarkComplete->deserialize($param["ExtractBlindWatermarkComplete"]);
+        }
+
+        if (array_key_exists("SceneAigcImageCompleteEvent",$param) and $param["SceneAigcImageCompleteEvent"] !== null) {
+            $this->SceneAigcImageCompleteEvent = new SceneAigcImageTask();
+            $this->SceneAigcImageCompleteEvent->deserialize($param["SceneAigcImageCompleteEvent"]);
+        }
+
+        if (array_key_exists("ProcessImageAsyncCompleteEvent",$param) and $param["ProcessImageAsyncCompleteEvent"] !== null) {
+            $this->ProcessImageAsyncCompleteEvent = new ProcessImageAsyncTask();
+            $this->ProcessImageAsyncCompleteEvent->deserialize($param["ProcessImageAsyncCompleteEvent"]);
+        }
+
+        if (array_key_exists("CreateAigcAdvancedCustomElementCompleteEvent",$param) and $param["CreateAigcAdvancedCustomElementCompleteEvent"] !== null) {
+            $this->CreateAigcAdvancedCustomElementCompleteEvent = new CreateAigcAdvancedCustomElementTask();
+            $this->CreateAigcAdvancedCustomElementCompleteEvent->deserialize($param["CreateAigcAdvancedCustomElementCompleteEvent"]);
+        }
+
+        if (array_key_exists("CreateAigcCustomVoiceCompleteEvent",$param) and $param["CreateAigcCustomVoiceCompleteEvent"] !== null) {
+            $this->CreateAigcCustomVoiceCompleteEvent = new CreateAigcCustomVoiceTask();
+            $this->CreateAigcCustomVoiceCompleteEvent->deserialize($param["CreateAigcCustomVoiceCompleteEvent"]);
+        }
+
+        if (array_key_exists("DescribeAigcFaceInfoAsyncCompleteEvent",$param) and $param["DescribeAigcFaceInfoAsyncCompleteEvent"] !== null) {
+            $this->DescribeAigcFaceInfoAsyncCompleteEvent = new DescribeAigcFaceInfoAsyncTask();
+            $this->DescribeAigcFaceInfoAsyncCompleteEvent->deserialize($param["DescribeAigcFaceInfoAsyncCompleteEvent"]);
+        }
+
+        if (array_key_exists("AigcHunyuan3DCompleteEvent",$param) and $param["AigcHunyuan3DCompleteEvent"] !== null) {
+            $this->AigcHunyuan3DCompleteEvent = new AigcHunyuan3DTask();
+            $this->AigcHunyuan3DCompleteEvent->deserialize($param["AigcHunyuan3DCompleteEvent"]);
         }
     }
 }

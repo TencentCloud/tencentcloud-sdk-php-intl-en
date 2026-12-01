@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input of speech keyword recognition.
+ * Input for speech keyword recognition.
  *
- * @method integer getDefinition() Obtain Speech keyword recognition template ID.
- * @method void setDefinition(integer $Definition) Set Speech keyword recognition template ID.
+ * @method integer getDefinition() Obtain Template ID for speech keyword recognition.
+ * @method void setDefinition(integer $Definition) Set Template ID for speech keyword recognition.
  */
 class AiRecognitionTaskAsrWordsResultInput extends AbstractModel
 {
     /**
-     * @var integer Speech keyword recognition template ID.
+     * @var integer Template ID for speech keyword recognition.
      */
     public $Definition;
 
     /**
-     * @param integer $Definition Speech keyword recognition template ID.
+     * @param integer $Definition Template ID for speech keyword recognition.
      */
     function __construct()
     {

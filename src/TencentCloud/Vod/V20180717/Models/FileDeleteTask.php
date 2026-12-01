@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * File deleting task
+ * File deletion task
  *
- * @method array getFileIdSet() Obtain List of IDs of deleted files.
- * @method void setFileIdSet(array $FileIdSet) Set List of IDs of deleted files.
- * @method array getFileDeleteResultInfo() Obtain The information of the files deleted.
- * @method void setFileDeleteResultInfo(array $FileDeleteResultInfo) Set The information of the files deleted.
+ * @method array getFileIdSet() Obtain <p>List of file IDs to delete.</p>
+ * @method void setFileIdSet(array $FileIdSet) Set <p>List of file IDs to delete.</p>
+ * @method array getFileDeleteResultInfo() Obtain <p>List of result information for deleting files.</p>
+ * @method void setFileDeleteResultInfo(array $FileDeleteResultInfo) Set <p>List of result information for deleting files.</p>
  */
 class FileDeleteTask extends AbstractModel
 {
     /**
-     * @var array List of IDs of deleted files.
+     * @var array <p>List of file IDs to delete.</p>
      */
     public $FileIdSet;
 
     /**
-     * @var array The information of the files deleted.
+     * @var array <p>List of result information for deleting files.</p>
      */
     public $FileDeleteResultInfo;
 
     /**
-     * @param array $FileIdSet List of IDs of deleted files.
-     * @param array $FileDeleteResultInfo The information of the files deleted.
+     * @param array $FileIdSet <p>List of file IDs to delete.</p>
+     * @param array $FileDeleteResultInfo <p>List of result information for deleting files.</p>
      */
     function __construct()
     {

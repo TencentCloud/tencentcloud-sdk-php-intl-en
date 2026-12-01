@@ -62,22 +62,27 @@ Callable roles: Distributor, Second-level reseller, Reseller
 Callable roles: Distributor, Second-level reseller, Reseller
  * @method Models\DescribeBillSummaryByRegionResponse DescribeBillSummaryByRegion(Models\DescribeBillSummaryByRegionRequest $req) Description: Obtain the summarized value of sub - account bills by region through API.
 Callable roles: Distributor, Second-level reseller, Reseller
- * @method Models\DescribeCustomerBillDetailResponse DescribeCustomerBillDetail(Models\DescribeCustomerBillDetailRequest $req) This API is used to query the customer bill details by resellers.
-Callable roles: Distributor, Second-level reseller, Reseller.
+ * @method Models\DescribeCustomerBillDetailResponse DescribeCustomerBillDetail(Models\DescribeCustomerBillDetailRequest $req) Description: Query customer bill details.
+Resellers, first-level resellers, and second-level resellers can call this API.
  * @method Models\DescribeCustomerBillDetailByDayResponse DescribeCustomerBillDetailByDay(Models\DescribeCustomerBillDetailByDayRequest $req) This API is used to query the daily bill expenditure of customer by resellers.
 Invocation Role: first-level reseller, second-level reseller, reseller.
  * @method Models\DescribeCustomerBillDownloadUrlResponse DescribeCustomerBillDownloadUrl(Models\DescribeCustomerBillDownloadUrlRequest $req) This API is used to get the URL for downloading the customer bill file by reseller. The download conditions are as follows:
 1. Detailed bills (billDetail and billDetailPack) can be downloaded starting from June 2022; resource bills (billResource and billResourcePack) can be downloaded starting from November 2023.
 2. Bill packages (billDetailPack and billResourcePack) can only be downloaded after billing.
- * @method Models\DescribeCustomerBillSummaryResponse DescribeCustomerBillSummary(Models\DescribeCustomerBillSummaryRequest $req) This API is used to query the total amount of customer bills.
-Callable roles: Distributor, Second-level reseller, Reseller
+ * @method Models\DescribeCustomerBillSummaryResponse DescribeCustomerBillSummary(Models\DescribeCustomerBillSummaryRequest $req) Query the aggregate value of a sub-client bill
  * @method Models\DescribeCustomerInfoResponse DescribeCustomerInfo(Models\DescribeCustomerInfoRequest $req) This API is used to query sub-customer information.
 Invocation roles: reseller, first-level distributor.
+ * @method Models\DescribeCustomerOwnCostExplorerFilterResponse DescribeCustomerOwnCostExplorerFilter(Models\DescribeCustomerOwnCostExplorerFilterRequest $req) Cost analysis API advanced filtering
+ * @method Models\DescribeCustomerOwnCostExplorerSummaryResponse DescribeCustomerOwnCostExplorerSummary(Models\DescribeCustomerOwnCostExplorerSummaryRequest $req) Cost analysis API
  * @method Models\DescribeCustomerOwnVoucherListResponse DescribeCustomerOwnVoucherList(Models\DescribeCustomerOwnVoucherListRequest $req) This API is used to query the voucher list by Customer. 
 Callable roles: Customer.
+ * @method Models\DescribeCustomerOwnVoucherUsageDetailsResponse DescribeCustomerOwnVoucherUsageDetails(Models\DescribeCustomerOwnVoucherUsageDetailsRequest $req) Description: The current API is used to query usage details of customer's own voucher by the customer self.
+Call role: End customer.
  * @method Models\DescribeCustomerUinResponse DescribeCustomerUin(Models\DescribeCustomerUinRequest $req) This API is used to query the list of customer UINs.
  * @method Models\DescribeCustomerVoucherListResponse DescribeCustomerVoucherList(Models\DescribeCustomerVoucherListRequest $req) This API is used to query the customer voucher list by Reseller, Second-level Reseller or Distributor.
 Callable roles: Reseller, Second-level Reseller or Distributor.
+ * @method Models\DescribeCustomerVoucherUsageDetailsResponse DescribeCustomerVoucherUsageDetails(Models\DescribeCustomerVoucherUsageDetailsRequest $req) Description: The current API is used to query the usage details of reseller's customer vouchers by Reseller, Second-level Reseller or Distributor.
+Reseller, Second-level Reseller or Distributor can call this API.
  * @method Models\DescribeRebateDownloadUrlResponse DescribeRebateDownloadUrl(Models\DescribeRebateDownloadUrlRequest $req) This API is used to download the commission bill file by resellers/agents. The file URL is returned.
 Resellers/Agents can call this API.
  * @method Models\ForceQNResponse ForceQN(Models\ForceQNRequest $req) Forced Service Suspension settings and cancellation can be used only after the reseller is whitelisted.

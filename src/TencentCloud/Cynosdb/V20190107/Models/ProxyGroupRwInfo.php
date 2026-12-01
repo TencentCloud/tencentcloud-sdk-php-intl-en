@@ -18,92 +18,124 @@ namespace TencentCloud\Cynosdb\V20190107\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Read/write separation information of the database proxy group
+ * Read-write separation info of the Database Proxy Group
  *
- * @method string getConsistencyType() Obtain Consistency type. Valid values: `eventual` (eventual consistency), `session` (session consistency), `global` (global consistency).
- * @method void setConsistencyType(string $ConsistencyType) Set Consistency type. Valid values: `eventual` (eventual consistency), `session` (session consistency), `global` (global consistency).
- * @method integer getConsistencyTimeOut() Obtain Consistency timeout period
- * @method void setConsistencyTimeOut(integer $ConsistencyTimeOut) Set Consistency timeout period
- * @method string getWeightMode() Obtain Weight mode. Valid values: `system` (auto-assigned), `custom`.
- * @method void setWeightMode(string $WeightMode) Set Weight mode. Valid values: `system` (auto-assigned), `custom`.
- * @method string getFailOver() Obtain Whether to enable failover
- * @method void setFailOver(string $FailOver) Set Whether to enable failover
- * @method string getAutoAddRo() Obtain Whether to automatically add read-only instance. Valid value: `yes`, `no`.
- * @method void setAutoAddRo(string $AutoAddRo) Set Whether to automatically add read-only instance. Valid value: `yes`, `no`.
- * @method array getInstanceWeights() Obtain Instance weight array
- * @method void setInstanceWeights(array $InstanceWeights) Set Instance weight array
- * @method string getOpenRw() Obtain Whether to enable read-write nodes. valid values: yes, no.
- * @method void setOpenRw(string $OpenRw) Set Whether to enable read-write nodes. valid values: yes, no.
- * @method string getRwType() Obtain Read/write attribute. Valid values: `READWRITE`, `READONLY`.
- * @method void setRwType(string $RwType) Set Read/write attribute. Valid values: `READWRITE`, `READONLY`.
- * @method boolean getTransSplit() Obtain Transaction split
- * @method void setTransSplit(boolean $TransSplit) Set Transaction split
- * @method string getAccessMode() Obtain Connection mode. Valid values: `balance`, `nearby`.
- * @method void setAccessMode(string $AccessMode) Set Connection mode. Valid values: `balance`, `nearby`.
+ * @method string getConsistencyType() Obtain <p>Consistency type: eventual - final consistency, global - global consistency, session - session consistency</p>
+ * @method void setConsistencyType(string $ConsistencyType) Set <p>Consistency type: eventual - final consistency, global - global consistency, session - session consistency</p>
+ * @method integer getConsistencyTimeOut() Obtain <p>Consistency timeout</p>
+ * @method void setConsistencyTimeOut(integer $ConsistencyTimeOut) Set <p>Consistency timeout</p>
+ * @method string getWeightMode() Obtain <p>Weight mode: system - system-assigned, custom - custom</p>
+ * @method void setWeightMode(string $WeightMode) Set <p>Weight mode: system - system-assigned, custom - custom</p>
+ * @method string getFailOver() Obtain <p>Whether fault migration is enabled</p>
+ * @method void setFailOver(string $FailOver) Set <p>Whether fault migration is enabled</p>
+ * @method string getAutoAddRo() Obtain <p>Whether to automatically add a read-only instance. yes: add automatically; no: do not add automatically</p>
+ * @method void setAutoAddRo(string $AutoAddRo) Set <p>Whether to automatically add a read-only instance. yes: add automatically; no: do not add automatically</p>
+ * @method array getInstanceWeights() Obtain <p>Instance weight array</p>
+ * @method void setInstanceWeights(array $InstanceWeights) Set <p>Instance weight array</p>
+ * @method string getOpenRw() Obtain <p>Whether to enable read-write node. yes: enable, no: disable</p>
+ * @method void setOpenRw(string $OpenRw) Set <p>Whether to enable read-write node. yes: enable, no: disable</p>
+ * @method string getRwType() Obtain <p>Read-write attribute. Available values: READWRITE, READONLY</p>
+ * @method void setRwType(string $RwType) Set <p>Read-write attribute. Available values: READWRITE, READONLY</p>
+ * @method boolean getTransSplit() Obtain <p>Transaction split</p>
+ * @method void setTransSplit(boolean $TransSplit) Set <p>Transaction split</p>
+ * @method string getAccessMode() Obtain <p>Connection mode. Available values: balance, nearby</p>
+ * @method void setAccessMode(string $AccessMode) Set <p>Connection mode. Available values: balance, nearby</p>
+ * @method boolean getApNodeAsRoNode() Obtain <p>Whether to treat the libra node as an ordinary RO node</p>
+ * @method void setApNodeAsRoNode(boolean $ApNodeAsRoNode) Set <p>Whether to treat the libra node as an ordinary RO node</p>
+ * @method boolean getApQueryToOtherNode() Obtain <p>Whether to forward to other nodes when a libra node fault occurs</p>
+ * @method void setApQueryToOtherNode(boolean $ApQueryToOtherNode) Set <p>Whether to forward to other nodes when a libra node fault occurs</p>
+ * @method string getLoadBalanceMode() Obtain <p>Auto load</p><p>Enumeration values:</p><ul><li>static: Static load</li><li>dynamic: Dynamic load</li></ul>
+ * @method void setLoadBalanceMode(string $LoadBalanceMode) Set <p>Auto load</p><p>Enumeration values:</p><ul><li>static: Static load</li><li>dynamic: Dynamic load</li></ul>
+ * @method boolean getTransAllSplit() Obtain <p>Whether to enable full transaction split. In a transaction, split the reads before and after the transaction write to different instances for execution.</p>
+ * @method void setTransAllSplit(boolean $TransAllSplit) Set <p>Whether to enable full transaction split. In a transaction, split the reads before and after the transaction write to different instances for execution.</p>
  */
 class ProxyGroupRwInfo extends AbstractModel
 {
     /**
-     * @var string Consistency type. Valid values: `eventual` (eventual consistency), `session` (session consistency), `global` (global consistency).
+     * @var string <p>Consistency type: eventual - final consistency, global - global consistency, session - session consistency</p>
      */
     public $ConsistencyType;
 
     /**
-     * @var integer Consistency timeout period
+     * @var integer <p>Consistency timeout</p>
      */
     public $ConsistencyTimeOut;
 
     /**
-     * @var string Weight mode. Valid values: `system` (auto-assigned), `custom`.
+     * @var string <p>Weight mode: system - system-assigned, custom - custom</p>
      */
     public $WeightMode;
 
     /**
-     * @var string Whether to enable failover
+     * @var string <p>Whether fault migration is enabled</p>
      */
     public $FailOver;
 
     /**
-     * @var string Whether to automatically add read-only instance. Valid value: `yes`, `no`.
+     * @var string <p>Whether to automatically add a read-only instance. yes: add automatically; no: do not add automatically</p>
      */
     public $AutoAddRo;
 
     /**
-     * @var array Instance weight array
+     * @var array <p>Instance weight array</p>
      */
     public $InstanceWeights;
 
     /**
-     * @var string Whether to enable read-write nodes. valid values: yes, no.
+     * @var string <p>Whether to enable read-write node. yes: enable, no: disable</p>
      */
     public $OpenRw;
 
     /**
-     * @var string Read/write attribute. Valid values: `READWRITE`, `READONLY`.
+     * @var string <p>Read-write attribute. Available values: READWRITE, READONLY</p>
      */
     public $RwType;
 
     /**
-     * @var boolean Transaction split
+     * @var boolean <p>Transaction split</p>
      */
     public $TransSplit;
 
     /**
-     * @var string Connection mode. Valid values: `balance`, `nearby`.
+     * @var string <p>Connection mode. Available values: balance, nearby</p>
      */
     public $AccessMode;
 
     /**
-     * @param string $ConsistencyType Consistency type. Valid values: `eventual` (eventual consistency), `session` (session consistency), `global` (global consistency).
-     * @param integer $ConsistencyTimeOut Consistency timeout period
-     * @param string $WeightMode Weight mode. Valid values: `system` (auto-assigned), `custom`.
-     * @param string $FailOver Whether to enable failover
-     * @param string $AutoAddRo Whether to automatically add read-only instance. Valid value: `yes`, `no`.
-     * @param array $InstanceWeights Instance weight array
-     * @param string $OpenRw Whether to enable read-write nodes. valid values: yes, no.
-     * @param string $RwType Read/write attribute. Valid values: `READWRITE`, `READONLY`.
-     * @param boolean $TransSplit Transaction split
-     * @param string $AccessMode Connection mode. Valid values: `balance`, `nearby`.
+     * @var boolean <p>Whether to treat the libra node as an ordinary RO node</p>
+     */
+    public $ApNodeAsRoNode;
+
+    /**
+     * @var boolean <p>Whether to forward to other nodes when a libra node fault occurs</p>
+     */
+    public $ApQueryToOtherNode;
+
+    /**
+     * @var string <p>Auto load</p><p>Enumeration values:</p><ul><li>static: Static load</li><li>dynamic: Dynamic load</li></ul>
+     */
+    public $LoadBalanceMode;
+
+    /**
+     * @var boolean <p>Whether to enable full transaction split. In a transaction, split the reads before and after the transaction write to different instances for execution.</p>
+     */
+    public $TransAllSplit;
+
+    /**
+     * @param string $ConsistencyType <p>Consistency type: eventual - final consistency, global - global consistency, session - session consistency</p>
+     * @param integer $ConsistencyTimeOut <p>Consistency timeout</p>
+     * @param string $WeightMode <p>Weight mode: system - system-assigned, custom - custom</p>
+     * @param string $FailOver <p>Whether fault migration is enabled</p>
+     * @param string $AutoAddRo <p>Whether to automatically add a read-only instance. yes: add automatically; no: do not add automatically</p>
+     * @param array $InstanceWeights <p>Instance weight array</p>
+     * @param string $OpenRw <p>Whether to enable read-write node. yes: enable, no: disable</p>
+     * @param string $RwType <p>Read-write attribute. Available values: READWRITE, READONLY</p>
+     * @param boolean $TransSplit <p>Transaction split</p>
+     * @param string $AccessMode <p>Connection mode. Available values: balance, nearby</p>
+     * @param boolean $ApNodeAsRoNode <p>Whether to treat the libra node as an ordinary RO node</p>
+     * @param boolean $ApQueryToOtherNode <p>Whether to forward to other nodes when a libra node fault occurs</p>
+     * @param string $LoadBalanceMode <p>Auto load</p><p>Enumeration values:</p><ul><li>static: Static load</li><li>dynamic: Dynamic load</li></ul>
+     * @param boolean $TransAllSplit <p>Whether to enable full transaction split. In a transaction, split the reads before and after the transaction write to different instances for execution.</p>
      */
     function __construct()
     {
@@ -161,6 +193,22 @@ class ProxyGroupRwInfo extends AbstractModel
 
         if (array_key_exists("AccessMode",$param) and $param["AccessMode"] !== null) {
             $this->AccessMode = $param["AccessMode"];
+        }
+
+        if (array_key_exists("ApNodeAsRoNode",$param) and $param["ApNodeAsRoNode"] !== null) {
+            $this->ApNodeAsRoNode = $param["ApNodeAsRoNode"];
+        }
+
+        if (array_key_exists("ApQueryToOtherNode",$param) and $param["ApQueryToOtherNode"] !== null) {
+            $this->ApQueryToOtherNode = $param["ApQueryToOtherNode"];
+        }
+
+        if (array_key_exists("LoadBalanceMode",$param) and $param["LoadBalanceMode"] !== null) {
+            $this->LoadBalanceMode = $param["LoadBalanceMode"];
+        }
+
+        if (array_key_exists("TransAllSplit",$param) and $param["TransAllSplit"] !== null) {
+            $this->TransAllSplit = $param["TransAllSplit"];
         }
     }
 }

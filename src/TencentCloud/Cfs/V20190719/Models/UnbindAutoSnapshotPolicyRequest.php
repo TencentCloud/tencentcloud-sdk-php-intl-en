@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UnbindAutoSnapshotPolicy request structure.
  *
- * @method string getFileSystemIds() Obtain List of IDs of the file systems to be unbound, separated by comma
- * @method void setFileSystemIds(string $FileSystemIds) Set List of IDs of the file systems to be unbound, separated by comma
- * @method string getAutoSnapshotPolicyId() Obtain ID of the snapshot to be unbound
- * @method void setAutoSnapshotPolicyId(string $AutoSnapshotPolicyId) Set ID of the snapshot to be unbound
+ * @method string getFileSystemIds() Obtain List of file system IDs to unbind, separated by comma (,). You can obtain the file system IDs through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+ * @method void setFileSystemIds(string $FileSystemIds) Set List of file system IDs to unbind, separated by comma (,). You can obtain the file system IDs through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+ * @method string getAutoSnapshotPolicyId() Obtain ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
+ * @method void setAutoSnapshotPolicyId(string $AutoSnapshotPolicyId) Set ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
  */
 class UnbindAutoSnapshotPolicyRequest extends AbstractModel
 {
     /**
-     * @var string List of IDs of the file systems to be unbound, separated by comma
+     * @var string List of file system IDs to unbind, separated by comma (,). You can obtain the file system IDs through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public $FileSystemIds;
 
     /**
-     * @var string ID of the snapshot to be unbound
+     * @var string ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
      */
     public $AutoSnapshotPolicyId;
 
     /**
-     * @param string $FileSystemIds List of IDs of the file systems to be unbound, separated by comma
-     * @param string $AutoSnapshotPolicyId ID of the snapshot to be unbound
+     * @param string $FileSystemIds List of file system IDs to unbind, separated by comma (,). You can obtain the file system IDs through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * @param string $AutoSnapshotPolicyId ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
      */
     function __construct()
     {

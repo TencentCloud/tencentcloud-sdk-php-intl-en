@@ -26,12 +26,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLimit(integer $Limit) Set Query limit.
  * @method string getClusterId() Obtain Cluster ID.
  * @method void setClusterId(string $ClusterId) Set Cluster ID.
- * @method string getNamespaceId() Obtain Namespace.
- * @method void setNamespaceId(string $NamespaceId) Set Namespace.
+ * @method string getNamespaceId() Obtain Namespace of the topic. For 4.x common clusters, the Cluster Namespace is fixed as: tdmq_default
+ * @method void setNamespaceId(string $NamespaceId) Set Namespace of the topic. For 4.x common clusters, the Cluster Namespace is fixed as: tdmq_default
  * @method array getFilterType() Obtain Filter by topic type. Valid values: `Normal`, `GlobalOrder`, `PartitionedOrder`, `Transaction`.
  * @method void setFilterType(array $FilterType) Set Filter by topic type. Valid values: `Normal`, `GlobalOrder`, `PartitionedOrder`, `Transaction`.
  * @method string getFilterName() Obtain Search by topic name. Fuzzy query is supported.
  * @method void setFilterName(string $FilterName) Set Search by topic name. Fuzzy query is supported.
+ * @method string getFilterGroup() Obtain Filters by subscription consumer group name.
+ * @method void setFilterGroup(string $FilterGroup) Set Filters by subscription consumer group name.
+ * @method array getTagFilters() Obtain Tag filter
+ * @method void setTagFilters(array $TagFilters) Set Tag filter
  */
 class DescribeRocketMQTopicsRequest extends AbstractModel
 {
@@ -51,7 +55,7 @@ class DescribeRocketMQTopicsRequest extends AbstractModel
     public $ClusterId;
 
     /**
-     * @var string Namespace.
+     * @var string Namespace of the topic. For 4.x common clusters, the Cluster Namespace is fixed as: tdmq_default
      */
     public $NamespaceId;
 
@@ -66,12 +70,24 @@ class DescribeRocketMQTopicsRequest extends AbstractModel
     public $FilterName;
 
     /**
+     * @var string Filters by subscription consumer group name.
+     */
+    public $FilterGroup;
+
+    /**
+     * @var array Tag filter
+     */
+    public $TagFilters;
+
+    /**
      * @param integer $Offset Offset for query.
      * @param integer $Limit Query limit.
      * @param string $ClusterId Cluster ID.
-     * @param string $NamespaceId Namespace.
+     * @param string $NamespaceId Namespace of the topic. For 4.x common clusters, the Cluster Namespace is fixed as: tdmq_default
      * @param array $FilterType Filter by topic type. Valid values: `Normal`, `GlobalOrder`, `PartitionedOrder`, `Transaction`.
      * @param string $FilterName Search by topic name. Fuzzy query is supported.
+     * @param string $FilterGroup Filters by subscription consumer group name.
+     * @param array $TagFilters Tag filter
      */
     function __construct()
     {
@@ -108,6 +124,19 @@ class DescribeRocketMQTopicsRequest extends AbstractModel
 
         if (array_key_exists("FilterName",$param) and $param["FilterName"] !== null) {
             $this->FilterName = $param["FilterName"];
+        }
+
+        if (array_key_exists("FilterGroup",$param) and $param["FilterGroup"] !== null) {
+            $this->FilterGroup = $param["FilterGroup"];
+        }
+
+        if (array_key_exists("TagFilters",$param) and $param["TagFilters"] !== null) {
+            $this->TagFilters = [];
+            foreach ($param["TagFilters"] as $key => $value){
+                $obj = new TagFilter();
+                $obj->deserialize($value);
+                array_push($this->TagFilters, $obj);
+            }
         }
     }
 }

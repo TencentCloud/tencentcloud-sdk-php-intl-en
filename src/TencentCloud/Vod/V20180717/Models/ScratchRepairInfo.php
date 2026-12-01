@@ -18,56 +18,56 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Banding removal configuration.
+ * Scratch removal control information
  *
- * @method string getSwitch() Obtain Whether to enable banding removal. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
- * @method void setSwitch(string $Switch) Set Whether to enable banding removal. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
- * @method float getIntensity() Obtain The banding removal strength. Value range: 0.0 – 1.0. This parameter is valid only if `Switch` is `ON`.
-Default value: `0.0`.
- * @method void setIntensity(float $Intensity) Set The banding removal strength. Value range: 0.0 – 1.0. This parameter is valid only if `Switch` is `ON`.
-Default value: `0.0`.
- * @method string getType() Obtain The banding removal type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`normal`</li>
-Default value: `normal`.
- * @method void setType(string $Type) Set The banding removal type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`normal`</li>
-Default value: `normal`.
+ * @method string getSwitch() Obtain Scratch control switch. Available values:
+<li>ON: turn on scratch removal;</li>
+<li>OFF: Turn off scratch removal.</li>
+ * @method void setSwitch(string $Switch) Set Scratch control switch. Available values:
+<li>ON: turn on scratch removal;</li>
+<li>OFF: Turn off scratch removal.</li>
+ * @method float getIntensity() Obtain Scratch removal strength. Valid only when the scratch control switch is ON. Value range: 0.0–1.0.
+Default: 0.0.
+ * @method void setIntensity(float $Intensity) Set Scratch removal strength. Valid only when the scratch control switch is ON. Value range: 0.0–1.0.
+Default: 0.0.
+ * @method string getType() Obtain Scratch removal type. Valid only when the scratch control switch is ON. Available values:
+<li>normal: normal scratch removal;</li>
+Default value: normal.
+ * @method void setType(string $Type) Set Scratch removal type. Valid only when the scratch control switch is ON. Available values:
+<li>normal: normal scratch removal;</li>
+Default value: normal.
  */
 class ScratchRepairInfo extends AbstractModel
 {
     /**
-     * @var string Whether to enable banding removal. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
+     * @var string Scratch control switch. Available values:
+<li>ON: turn on scratch removal;</li>
+<li>OFF: Turn off scratch removal.</li>
      */
     public $Switch;
 
     /**
-     * @var float The banding removal strength. Value range: 0.0 – 1.0. This parameter is valid only if `Switch` is `ON`.
-Default value: `0.0`.
+     * @var float Scratch removal strength. Valid only when the scratch control switch is ON. Value range: 0.0–1.0.
+Default: 0.0.
      */
     public $Intensity;
 
     /**
-     * @var string The banding removal type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`normal`</li>
-Default value: `normal`.
+     * @var string Scratch removal type. Valid only when the scratch control switch is ON. Available values:
+<li>normal: normal scratch removal;</li>
+Default value: normal.
      */
     public $Type;
 
     /**
-     * @param string $Switch Whether to enable banding removal. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
-     * @param float $Intensity The banding removal strength. Value range: 0.0 – 1.0. This parameter is valid only if `Switch` is `ON`.
-Default value: `0.0`.
-     * @param string $Type The banding removal type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`normal`</li>
-Default value: `normal`.
+     * @param string $Switch Scratch control switch. Available values:
+<li>ON: turn on scratch removal;</li>
+<li>OFF: Turn off scratch removal.</li>
+     * @param float $Intensity Scratch removal strength. Valid only when the scratch control switch is ON. Value range: 0.0–1.0.
+Default: 0.0.
+     * @param string $Type Scratch removal type. Valid only when the scratch control switch is ON. Available values:
+<li>normal: normal scratch removal;</li>
+Default value: normal.
      */
     function __construct()
     {

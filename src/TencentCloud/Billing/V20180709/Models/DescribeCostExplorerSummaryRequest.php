@@ -36,14 +36,14 @@ zone = Availability zoneactionType = Transaction typepayMode = Billing modetags 
 feeType = Fee typebillType = Bill typebusiness = Product
 product = Sub-productregion=Region
 zone = Availability zoneactionType = Transaction typepayMode = Billing modetags = Tagproject = ProjectpayerUin = Payer accountownerUin = User account
- * @method string getFeeType() Obtain Fee type: cost-total cost, totalCost-original price cost
- * @method void setFeeType(string $FeeType) Set Fee type: cost-total cost, totalCost-original price cost
+ * @method string getFeeType() Obtain Fee type: cost-discounted total cost, totalCost-original price cost
+ * @method void setFeeType(string $FeeType) Set Fee type: cost-discounted total cost, totalCost-original price cost
  * @method integer getPageSize() Obtain Quantity. The maximum value per page is 100.
  * @method void setPageSize(integer $PageSize) Set Quantity. The maximum value per page is 100.
  * @method integer getPageNo() Obtain Starting page, where PageNo=1 indicates the first page, PageNo=2 indicates the second page, and so on.
  * @method void setPageNo(integer $PageNo) Set Starting page, where PageNo=1 indicates the first page, PageNo=2 indicates the second page, and so on.
- * @method string getTagKeyStr() Obtain Cost allocation tag value
- * @method void setTagKeyStr(string $TagKeyStr) Set Cost allocation tag value
+ * @method string getTagKeyStr() Obtain Cost allocation tag key
+ * @method void setTagKeyStr(string $TagKeyStr) Set Cost allocation tag key
  * @method string getNeedConditionValue() Obtain Whether the filter box is needed: 1- indicates it is needed, 0- indicates it is not needed. If it is not specified, it is not required by default.
  * @method void setNeedConditionValue(string $NeedConditionValue) Set Whether the filter box is needed: 1- indicates it is needed, 0- indicates it is not needed. If it is not specified, it is not required by default.
  * @method AnalyseConditions getConditions() Obtain Filter parameters
@@ -80,7 +80,7 @@ zone = Availability zoneactionType = Transaction typepayMode = Billing modetags 
     public $Dimensions;
 
     /**
-     * @var string Fee type: cost-total cost, totalCost-original price cost
+     * @var string Fee type: cost-discounted total cost, totalCost-original price cost
      */
     public $FeeType;
 
@@ -95,7 +95,7 @@ zone = Availability zoneactionType = Transaction typepayMode = Billing modetags 
     public $PageNo;
 
     /**
-     * @var string Cost allocation tag value
+     * @var string Cost allocation tag key
      */
     public $TagKeyStr;
 
@@ -118,10 +118,10 @@ zone = Availability zoneactionType = Transaction typepayMode = Billing modetags 
 feeType = Fee typebillType = Bill typebusiness = Product
 product = Sub-productregion=Region
 zone = Availability zoneactionType = Transaction typepayMode = Billing modetags = Tagproject = ProjectpayerUin = Payer accountownerUin = User account
-     * @param string $FeeType Fee type: cost-total cost, totalCost-original price cost
+     * @param string $FeeType Fee type: cost-discounted total cost, totalCost-original price cost
      * @param integer $PageSize Quantity. The maximum value per page is 100.
      * @param integer $PageNo Starting page, where PageNo=1 indicates the first page, PageNo=2 indicates the second page, and so on.
-     * @param string $TagKeyStr Cost allocation tag value
+     * @param string $TagKeyStr Cost allocation tag key
      * @param string $NeedConditionValue Whether the filter box is needed: 1- indicates it is needed, 0- indicates it is not needed. If it is not specified, it is not required by default.
      * @param AnalyseConditions $Conditions Filter parameters
      */

@@ -20,74 +20,75 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRoundPlays request structure.
  *
- * @method integer getSubAppId() Obtain <B>VOD [subapplication](https://intl.cloud.tencent.com/document/product/266/14574?from_cn_redirect=1) id. starting from december 25, 2023, if you want to access resources in the vod application (whether it is the default application or a newly created application), you must enter the application id in this field.</b>.
- * @method void setSubAppId(integer $SubAppId) Set <B>VOD [subapplication](https://intl.cloud.tencent.com/document/product/266/14574?from_cn_redirect=1) id. starting from december 25, 2023, if you want to access resources in the vod application (whether it is the default application or a newly created application), you must enter the application id in this field.</b>.
- * @method array getRoundPlayIds() Obtain Filter criteria: playlist identifier, array length limit: 100.
- * @method void setRoundPlayIds(array $RoundPlayIds) Set Filter criteria: playlist identifier, array length limit: 100.
- * @method string getStatus() Obtain Filter criteria: playlist status, optional values: <li>enabled: startup status;</li> <li>disabled: stopped status.</li>.
- * @method void setStatus(string $Status) Set Filter criteria: playlist status, optional values: <li>enabled: startup status;</li> <li>disabled: stopped status.</li>.
- * @method TimeRange getCreateTime() Obtain Filter criteria: playlist creation time.
- * @method void setCreateTime(TimeRange $CreateTime) Set Filter criteria: playlist creation time.
- * @method TimeRange getUpdateTime() Obtain Filter criteria: playlist update time.
- * @method void setUpdateTime(TimeRange $UpdateTime) Set Filter criteria: playlist update time.
- * @method string getScrollToken() Obtain Scrolling identifier which is used for pulling in batches. if a single request cannot pull all the data entries, the API will return `scrolltoken`, and if the next request carries it, the next pull will start from the next entry.
- * @method void setScrollToken(string $ScrollToken) Set Scrolling identifier which is used for pulling in batches. if a single request cannot pull all the data entries, the API will return `scrolltoken`, and if the next request carries it, the next pull will start from the next entry.
- * @method integer getOffset() Obtain Pagination offset, default value: 0. this field is obsolete. please use the `scrolltoken` parameter for batch queries.
- * @method void setOffset(integer $Offset) Set Pagination offset, default value: 0. this field is obsolete. please use the `scrolltoken` parameter for batch queries.
- * @method integer getLimit() Obtain Number of returned entries. default value: 10. maximum value: 100.
- * @method void setLimit(integer $Limit) Set Number of returned entries. default value: 10. maximum value: 100.
+ * @method integer getSubAppId() Obtain <p><b>On-demand <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b></p>
+ * @method void setSubAppId(integer $SubAppId) Set <p><b>On-demand <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b></p>
+ * @method array getRoundPlayIds() Obtain <p>Filter criteria: carousel playlist identifier. The array can contain up to 100 identifiers.</p>
+ * @method void setRoundPlayIds(array $RoundPlayIds) Set <p>Filter criteria: carousel playlist identifier. The array can contain up to 100 identifiers.</p>
+ * @method string getStatus() Obtain <p>Filter criteria. Carousel playlist status. Available values: <li>Enabled: Running state;</li> <li>Disabled: Stopped status.</li></p>
+ * @method void setStatus(string $Status) Set <p>Filter criteria. Carousel playlist status. Available values: <li>Enabled: Running state;</li> <li>Disabled: Stopped status.</li></p>
+ * @method TimeRange getCreateTime() Obtain <p>Filter criteria: Carousel Playlist Creation Time.</p>
+ * @method void setCreateTime(TimeRange $CreateTime) Set <p>Filter criteria: Carousel Playlist Creation Time.</p>
+ * @method TimeRange getUpdateTime() Obtain <p>Filter criteria: carousel playlist update time.</p>
+ * @method void setUpdateTime(TimeRange $UpdateTime) Set <p>Filter criteria: carousel playlist update time.</p>
+ * @method string getScrollToken() Obtain <p>Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.</p>
+ * @method void setScrollToken(string $ScrollToken) Set <p>Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.</p>
+ * @method integer getOffset() Obtain <p>Paging offset. Default value: 0. Deprecated. Perform batch query according to the ScrollToken parameter.</p>
+ * @method void setOffset(integer $Offset) Set <p>Paging offset. Default value: 0. Deprecated. Perform batch query according to the ScrollToken parameter.</p>
+ * @method integer getLimit() Obtain <p>Number of returned entries. Default value: 10. Maximum value: 100.</p>
+ * @method void setLimit(integer $Limit) Set <p>Number of returned entries. Default value: 10. Maximum value: 100.</p>
  */
 class DescribeRoundPlaysRequest extends AbstractModel
 {
     /**
-     * @var integer <B>VOD [subapplication](https://intl.cloud.tencent.com/document/product/266/14574?from_cn_redirect=1) id. starting from december 25, 2023, if you want to access resources in the vod application (whether it is the default application or a newly created application), you must enter the application id in this field.</b>.
+     * @var integer <p><b>On-demand <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b></p>
      */
     public $SubAppId;
 
     /**
-     * @var array Filter criteria: playlist identifier, array length limit: 100.
+     * @var array <p>Filter criteria: carousel playlist identifier. The array can contain up to 100 identifiers.</p>
      */
     public $RoundPlayIds;
 
     /**
-     * @var string Filter criteria: playlist status, optional values: <li>enabled: startup status;</li> <li>disabled: stopped status.</li>.
+     * @var string <p>Filter criteria. Carousel playlist status. Available values: <li>Enabled: Running state;</li> <li>Disabled: Stopped status.</li></p>
      */
     public $Status;
 
     /**
-     * @var TimeRange Filter criteria: playlist creation time.
+     * @var TimeRange <p>Filter criteria: Carousel Playlist Creation Time.</p>
      */
     public $CreateTime;
 
     /**
-     * @var TimeRange Filter criteria: playlist update time.
+     * @var TimeRange <p>Filter criteria: carousel playlist update time.</p>
      */
     public $UpdateTime;
 
     /**
-     * @var string Scrolling identifier which is used for pulling in batches. if a single request cannot pull all the data entries, the API will return `scrolltoken`, and if the next request carries it, the next pull will start from the next entry.
+     * @var string <p>Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.</p>
      */
     public $ScrollToken;
 
     /**
-     * @var integer Pagination offset, default value: 0. this field is obsolete. please use the `scrolltoken` parameter for batch queries.
+     * @var integer <p>Paging offset. Default value: 0. Deprecated. Perform batch query according to the ScrollToken parameter.</p>
+     * @deprecated
      */
     public $Offset;
 
     /**
-     * @var integer Number of returned entries. default value: 10. maximum value: 100.
+     * @var integer <p>Number of returned entries. Default value: 10. Maximum value: 100.</p>
      */
     public $Limit;
 
     /**
-     * @param integer $SubAppId <B>VOD [subapplication](https://intl.cloud.tencent.com/document/product/266/14574?from_cn_redirect=1) id. starting from december 25, 2023, if you want to access resources in the vod application (whether it is the default application or a newly created application), you must enter the application id in this field.</b>.
-     * @param array $RoundPlayIds Filter criteria: playlist identifier, array length limit: 100.
-     * @param string $Status Filter criteria: playlist status, optional values: <li>enabled: startup status;</li> <li>disabled: stopped status.</li>.
-     * @param TimeRange $CreateTime Filter criteria: playlist creation time.
-     * @param TimeRange $UpdateTime Filter criteria: playlist update time.
-     * @param string $ScrollToken Scrolling identifier which is used for pulling in batches. if a single request cannot pull all the data entries, the API will return `scrolltoken`, and if the next request carries it, the next pull will start from the next entry.
-     * @param integer $Offset Pagination offset, default value: 0. this field is obsolete. please use the `scrolltoken` parameter for batch queries.
-     * @param integer $Limit Number of returned entries. default value: 10. maximum value: 100.
+     * @param integer $SubAppId <p><b>On-demand <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b></p>
+     * @param array $RoundPlayIds <p>Filter criteria: carousel playlist identifier. The array can contain up to 100 identifiers.</p>
+     * @param string $Status <p>Filter criteria. Carousel playlist status. Available values: <li>Enabled: Running state;</li> <li>Disabled: Stopped status.</li></p>
+     * @param TimeRange $CreateTime <p>Filter criteria: Carousel Playlist Creation Time.</p>
+     * @param TimeRange $UpdateTime <p>Filter criteria: carousel playlist update time.</p>
+     * @param string $ScrollToken <p>Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.</p>
+     * @param integer $Offset <p>Paging offset. Default value: 0. Deprecated. Perform batch query according to the ScrollToken parameter.</p>
+     * @param integer $Limit <p>Number of returned entries. Default value: 10. Maximum value: 100.</p>
      */
     function __construct()
     {

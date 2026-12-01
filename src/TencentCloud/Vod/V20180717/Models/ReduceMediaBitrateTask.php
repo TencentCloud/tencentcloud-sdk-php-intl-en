@@ -18,120 +18,116 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of a bitrate reduction task.
+ * Bitrate reduction task information
  *
- * @method string getTaskId() Obtain The task ID.
- * @method void setTaskId(string $TaskId) Set The task ID.
- * @method string getStatus() Obtain The task flow status. Valid values:
-<li>PROCESSING</li>
-<li>FINISH</li>
- * @method void setStatus(string $Status) Set The task flow status. Valid values:
-<li>PROCESSING</li>
-<li>FINISH</li>
- * @method string getFileId() Obtain The ID of the media file.
- * @method void setFileId(string $FileId) Set The ID of the media file.
- * @method string getFileName() Obtain The name of the media file.
- * @method void setFileName(string $FileName) Set The name of the media file.
- * @method string getFileUrl() Obtain The address of the media file.
- * @method void setFileUrl(string $FileUrl) Set The address of the media file.
- * @method MediaMetaData getMetaData() Obtain The metadata of the source video.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMetaData(MediaMetaData $MetaData) Set The metadata of the source video.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getMediaProcessResultSet() Obtain The execution status and result of the bitrate reduction task.
- * @method void setMediaProcessResultSet(array $MediaProcessResultSet) Set The execution status and result of the bitrate reduction task.
- * @method integer getTasksPriority() Obtain The task priority, which can be a value from -10 to 10.
- * @method void setTasksPriority(integer $TasksPriority) Set The task priority, which can be a value from -10 to 10.
- * @method string getTasksNotifyMode() Obtain The notification mode for the change of task status. Valid values:
-<li>Finish: Send a notification after the task is completed.</li>
-<li>None: Do not send status change notifications for this task.</li>
- * @method void setTasksNotifyMode(string $TasksNotifyMode) Set The notification mode for the change of task status. Valid values:
-<li>Finish: Send a notification after the task is completed.</li>
-<li>None: Do not send status change notifications for this task.</li>
- * @method string getSessionContext() Obtain The source context, which is used to pass through user request information. The `ProcedureStateChanged` callback will return the value of this parameter. It can contain up to 1,000 characters.
- * @method void setSessionContext(string $SessionContext) Set The source context, which is used to pass through user request information. The `ProcedureStateChanged` callback will return the value of this parameter. It can contain up to 1,000 characters.
- * @method string getSessionId() Obtain The session ID, which is used for de-duplication. If there was a request with the same session ID in the last seven days, an error will be returned for the current request. The session ID can contain up to 50 characters. If you do not pass this parameter or pass in an empty string, duplicate sessions will not be identified.
- * @method void setSessionId(string $SessionId) Set The session ID, which is used for de-duplication. If there was a request with the same session ID in the last seven days, an error will be returned for the current request. The session ID can contain up to 50 characters. If you do not pass this parameter or pass in an empty string, duplicate sessions will not be identified.
+ * @method string getTaskId() Obtain Video processing task ID.
+ * @method void setTaskId(string $TaskId) Set Video processing task ID.
+ * @method string getStatus() Obtain Task stream status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+ * @method void setStatus(string $Status) Set Task stream status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+ * @method string getFileId() Obtain Media file ID.
+ * @method void setFileId(string $FileId) Set Media file ID.
+ * @method string getFileName() Obtain Media file name.
+ * @method void setFileName(string $FileName) Set Media file name.
+ * @method string getFileUrl() Obtain Media file address.
+ * @method void setFileUrl(string $FileUrl) Set Media file address.
+ * @method MediaMetaData getMetaData() Obtain Metadata of the original video.
+ * @method void setMetaData(MediaMetaData $MetaData) Set Metadata of the original video.
+ * @method array getMediaProcessResultSet() Obtain Bitrate reduction task execution status and results.
+ * @method void setMediaProcessResultSet(array $MediaProcessResultSet) Set Bitrate reduction task execution status and results.
+ * @method integer getTasksPriority() Obtain Priority of the task flow, with a value range of [-10, 10].
+ * @method void setTasksPriority(integer $TasksPriority) Set Priority of the task flow, with a value range of [-10, 10].
+ * @method string getTasksNotifyMode() Obtain Task flow status change notification mode.
+<li>Finish: Initiate an event notification only when all task flows are completed;</li>
+<li>None: non-acceptance of the task flow callback.</li>
+ * @method void setTasksNotifyMode(string $TasksNotifyMode) Set Task flow status change notification mode.
+<li>Finish: Initiate an event notification only when all task flows are completed;</li>
+<li>None: non-acceptance of the task flow callback.</li>
+ * @method string getSessionContext() Obtain Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
+ * @method void setSessionContext(string $SessionContext) Set Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
+ * @method string getSessionId() Obtain Identifier for deduplication. If a request with the same identifier has been sent within the past seven days, an error is returned for the current request. The maximum length is 50 characters. If this is not specified or left empty, deduplication is not performed.
+ * @method void setSessionId(string $SessionId) Set Identifier for deduplication. If a request with the same identifier has been sent within the past seven days, an error is returned for the current request. The maximum length is 50 characters. If this is not specified or left empty, deduplication is not performed.
  */
 class ReduceMediaBitrateTask extends AbstractModel
 {
     /**
-     * @var string The task ID.
+     * @var string Video processing task ID.
      */
     public $TaskId;
 
     /**
-     * @var string The task flow status. Valid values:
-<li>PROCESSING</li>
-<li>FINISH</li>
+     * @var string Task stream status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
      */
     public $Status;
 
     /**
-     * @var string The ID of the media file.
+     * @var string Media file ID.
      */
     public $FileId;
 
     /**
-     * @var string The name of the media file.
+     * @var string Media file name.
      */
     public $FileName;
 
     /**
-     * @var string The address of the media file.
+     * @var string Media file address.
      */
     public $FileUrl;
 
     /**
-     * @var MediaMetaData The metadata of the source video.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var MediaMetaData Metadata of the original video.
      */
     public $MetaData;
 
     /**
-     * @var array The execution status and result of the bitrate reduction task.
+     * @var array Bitrate reduction task execution status and results.
      */
     public $MediaProcessResultSet;
 
     /**
-     * @var integer The task priority, which can be a value from -10 to 10.
+     * @var integer Priority of the task flow, with a value range of [-10, 10].
      */
     public $TasksPriority;
 
     /**
-     * @var string The notification mode for the change of task status. Valid values:
-<li>Finish: Send a notification after the task is completed.</li>
-<li>None: Do not send status change notifications for this task.</li>
+     * @var string Task flow status change notification mode.
+<li>Finish: Initiate an event notification only when all task flows are completed;</li>
+<li>None: non-acceptance of the task flow callback.</li>
      */
     public $TasksNotifyMode;
 
     /**
-     * @var string The source context, which is used to pass through user request information. The `ProcedureStateChanged` callback will return the value of this parameter. It can contain up to 1,000 characters.
+     * @var string Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
      */
     public $SessionContext;
 
     /**
-     * @var string The session ID, which is used for de-duplication. If there was a request with the same session ID in the last seven days, an error will be returned for the current request. The session ID can contain up to 50 characters. If you do not pass this parameter or pass in an empty string, duplicate sessions will not be identified.
+     * @var string Identifier for deduplication. If a request with the same identifier has been sent within the past seven days, an error is returned for the current request. The maximum length is 50 characters. If this is not specified or left empty, deduplication is not performed.
      */
     public $SessionId;
 
     /**
-     * @param string $TaskId The task ID.
-     * @param string $Status The task flow status. Valid values:
-<li>PROCESSING</li>
-<li>FINISH</li>
-     * @param string $FileId The ID of the media file.
-     * @param string $FileName The name of the media file.
-     * @param string $FileUrl The address of the media file.
-     * @param MediaMetaData $MetaData The metadata of the source video.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $MediaProcessResultSet The execution status and result of the bitrate reduction task.
-     * @param integer $TasksPriority The task priority, which can be a value from -10 to 10.
-     * @param string $TasksNotifyMode The notification mode for the change of task status. Valid values:
-<li>Finish: Send a notification after the task is completed.</li>
-<li>None: Do not send status change notifications for this task.</li>
-     * @param string $SessionContext The source context, which is used to pass through user request information. The `ProcedureStateChanged` callback will return the value of this parameter. It can contain up to 1,000 characters.
-     * @param string $SessionId The session ID, which is used for de-duplication. If there was a request with the same session ID in the last seven days, an error will be returned for the current request. The session ID can contain up to 50 characters. If you do not pass this parameter or pass in an empty string, duplicate sessions will not be identified.
+     * @param string $TaskId Video processing task ID.
+     * @param string $Status Task stream status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+     * @param string $FileId Media file ID.
+     * @param string $FileName Media file name.
+     * @param string $FileUrl Media file address.
+     * @param MediaMetaData $MetaData Metadata of the original video.
+     * @param array $MediaProcessResultSet Bitrate reduction task execution status and results.
+     * @param integer $TasksPriority Priority of the task flow, with a value range of [-10, 10].
+     * @param string $TasksNotifyMode Task flow status change notification mode.
+<li>Finish: Initiate an event notification only when all task flows are completed;</li>
+<li>None: non-acceptance of the task flow callback.</li>
+     * @param string $SessionContext Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
+     * @param string $SessionId Identifier for deduplication. If a request with the same identifier has been sent within the past seven days, an error is returned for the current request. The maximum length is 50 characters. If this is not specified or left empty, deduplication is not performed.
      */
     function __construct()
     {

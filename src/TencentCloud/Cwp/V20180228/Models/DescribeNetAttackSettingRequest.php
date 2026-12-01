@@ -20,14 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeNetAttackSetting request structure.
  *
-
+ * @method integer getProductType() Obtain <p>Product type. 0:CWP; 1:CSC</p>
+ * @method void setProductType(integer $ProductType) Set <p>Product type. 0:CWP; 1:CSC</p>
  */
 class DescribeNetAttackSettingRequest extends AbstractModel
 {
-
+    /**
+     * @var integer <p>Product type. 0:CWP; 1:CSC</p>
+     */
+    public $ProductType;
 
     /**
-
+     * @param integer $ProductType <p>Product type. 0:CWP; 1:CSC</p>
      */
     function __construct()
     {
@@ -42,6 +46,8 @@ class DescribeNetAttackSettingRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-
+        if (array_key_exists("ProductType",$param) and $param["ProductType"] !== null) {
+            $this->ProductType = $param["ProductType"];
+        }
     }
 }

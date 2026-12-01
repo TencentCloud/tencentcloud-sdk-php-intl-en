@@ -18,132 +18,120 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of an audio/video remastering task.
+ * Audio and video quality regeneration task
  *
- * @method string getTaskId() Obtain The task ID.
- * @method void setTaskId(string $TaskId) Set The task ID.
- * @method string getStatus() Obtain The task flow status. Valid values:
-<li>`PROCESSING`</li>
-<li>`FINISH`</li>
- * @method void setStatus(string $Status) Set The task flow status. Valid values:
-<li>`PROCESSING`</li>
-<li>`FINISH`</li>
- * @method integer getErrCode() Obtain The error code. `0` indicates the task is successful. Other values indicate that the task failed.
-<li>`40000`: Invalid input parameter.</li>
-<li>`60000`: Source file error (e.g., video data is corrupted).</li>
-<li>`70000`: Internal server error. Please try again.</li>
- * @method void setErrCode(integer $ErrCode) Set The error code. `0` indicates the task is successful. Other values indicate that the task failed.
-<li>`40000`: Invalid input parameter.</li>
-<li>`60000`: Source file error (e.g., video data is corrupted).</li>
-<li>`70000`: Internal server error. Please try again.</li>
- * @method string getMessage() Obtain The error message.
- * @method void setMessage(string $Message) Set The error message.
- * @method string getErrCodeExt() Obtain The error code. An empty string indicates the task is successful; other values indicate that the task failed. For details, see [Video processing error codes](https://intl.cloud.tencent.com/document/product/266/39145?lang=en&pg=#video-processing).
- * @method void setErrCodeExt(string $ErrCodeExt) Set The error code. An empty string indicates the task is successful; other values indicate that the task failed. For details, see [Video processing error codes](https://intl.cloud.tencent.com/document/product/266/39145?lang=en&pg=#video-processing).
- * @method integer getProgress() Obtain The task progress. Value range: 0-100.
- * @method void setProgress(integer $Progress) Set The task progress. Value range: 0-100.
- * @method RebuildMediaTaskInput getInput() Obtain The input parameters of the audio/video remastering task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setInput(RebuildMediaTaskInput $Input) Set The input parameters of the audio/video remastering task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method RebuildMediaTaskOutput getOutput() Obtain The output parameters of the audio/video remastering task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setOutput(RebuildMediaTaskOutput $Output) Set The output parameters of the audio/video remastering task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method MediaMetaData getMetaData() Obtain The metadata of the output file.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMetaData(MediaMetaData $MetaData) Set The metadata of the output file.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getSessionId() Obtain The session ID, which is used for de-duplication. If there was a request with the same session ID in the last seven days, an error will be returned for the current request. The session ID can contain up to 50 characters. If you do not pass this parameter or pass in an empty string, duplicate sessions will not be identified.
- * @method void setSessionId(string $SessionId) Set The session ID, which is used for de-duplication. If there was a request with the same session ID in the last seven days, an error will be returned for the current request. The session ID can contain up to 50 characters. If you do not pass this parameter or pass in an empty string, duplicate sessions will not be identified.
- * @method string getSessionContext() Obtain The source context, which is used to pass through user request information. The `ProcedureStateChanged` callback will return the value of this parameter. It can contain up to 1,000 characters.
- * @method void setSessionContext(string $SessionContext) Set The source context, which is used to pass through user request information. The `ProcedureStateChanged` callback will return the value of this parameter. It can contain up to 1,000 characters.
+ * @method string getTaskId() Obtain Task ID.
+ * @method void setTaskId(string $TaskId) Set Task ID.
+ * @method string getStatus() Obtain Task flow status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+ * @method void setStatus(string $Status) Set Task flow status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+ * @method integer getErrCode() Obtain Error code. 0 indicates success, and additional values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter;</li>
+<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
+<li>70000: internal service error. Retry is recommended.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates success, and additional values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter;</li>
+<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
+<li>70000: internal service error. Retry is recommended.</li>
+ * @method string getMessage() Obtain Error message.
+ * @method void setMessage(string $Message) Set Error message.
+ * @method string getErrCodeExt() Obtain Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method integer getProgress() Obtain Progress of the audio and video quality regeneration task, in the range of [0,100].
+ * @method void setProgress(integer $Progress) Set Progress of the audio and video quality regeneration task, in the range of [0,100].
+ * @method RebuildMediaTaskInput getInput() Obtain Input of the audio and video quality regeneration task.
+ * @method void setInput(RebuildMediaTaskInput $Input) Set Input of the audio and video quality regeneration task.
+ * @method RebuildMediaTaskOutput getOutput() Obtain Output of the audio and video quality regeneration task.
+ * @method void setOutput(RebuildMediaTaskOutput $Output) Set Output of the audio and video quality regeneration task.
+ * @method MediaMetaData getMetaData() Obtain Meta-information of the output video after audio and video quality revival.
+ * @method void setMetaData(MediaMetaData $MetaData) Set Meta-information of the output video after audio and video quality revival.
+ * @method string getSessionId() Obtain An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+ * @method void setSessionId(string $SessionId) Set An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+ * @method string getSessionContext() Obtain Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
+ * @method void setSessionContext(string $SessionContext) Set Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
  */
 class RebuildMediaTask extends AbstractModel
 {
     /**
-     * @var string The task ID.
+     * @var string Task ID.
      */
     public $TaskId;
 
     /**
-     * @var string The task flow status. Valid values:
-<li>`PROCESSING`</li>
-<li>`FINISH`</li>
+     * @var string Task flow status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
      */
     public $Status;
 
     /**
-     * @var integer The error code. `0` indicates the task is successful. Other values indicate that the task failed.
-<li>`40000`: Invalid input parameter.</li>
-<li>`60000`: Source file error (e.g., video data is corrupted).</li>
-<li>`70000`: Internal server error. Please try again.</li>
+     * @var integer Error code. 0 indicates success, and additional values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter;</li>
+<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
+<li>70000: internal service error. Retry is recommended.</li>
      */
     public $ErrCode;
 
     /**
-     * @var string The error message.
+     * @var string Error message.
      */
     public $Message;
 
     /**
-     * @var string The error code. An empty string indicates the task is successful; other values indicate that the task failed. For details, see [Video processing error codes](https://intl.cloud.tencent.com/document/product/266/39145?lang=en&pg=#video-processing).
+     * @var string Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public $ErrCodeExt;
 
     /**
-     * @var integer The task progress. Value range: 0-100.
+     * @var integer Progress of the audio and video quality regeneration task, in the range of [0,100].
      */
     public $Progress;
 
     /**
-     * @var RebuildMediaTaskInput The input parameters of the audio/video remastering task.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var RebuildMediaTaskInput Input of the audio and video quality regeneration task.
      */
     public $Input;
 
     /**
-     * @var RebuildMediaTaskOutput The output parameters of the audio/video remastering task.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var RebuildMediaTaskOutput Output of the audio and video quality regeneration task.
      */
     public $Output;
 
     /**
-     * @var MediaMetaData The metadata of the output file.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var MediaMetaData Meta-information of the output video after audio and video quality revival.
      */
     public $MetaData;
 
     /**
-     * @var string The session ID, which is used for de-duplication. If there was a request with the same session ID in the last seven days, an error will be returned for the current request. The session ID can contain up to 50 characters. If you do not pass this parameter or pass in an empty string, duplicate sessions will not be identified.
+     * @var string An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
      */
     public $SessionId;
 
     /**
-     * @var string The source context, which is used to pass through user request information. The `ProcedureStateChanged` callback will return the value of this parameter. It can contain up to 1,000 characters.
+     * @var string Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
      */
     public $SessionContext;
 
     /**
-     * @param string $TaskId The task ID.
-     * @param string $Status The task flow status. Valid values:
-<li>`PROCESSING`</li>
-<li>`FINISH`</li>
-     * @param integer $ErrCode The error code. `0` indicates the task is successful. Other values indicate that the task failed.
-<li>`40000`: Invalid input parameter.</li>
-<li>`60000`: Source file error (e.g., video data is corrupted).</li>
-<li>`70000`: Internal server error. Please try again.</li>
-     * @param string $Message The error message.
-     * @param string $ErrCodeExt The error code. An empty string indicates the task is successful; other values indicate that the task failed. For details, see [Video processing error codes](https://intl.cloud.tencent.com/document/product/266/39145?lang=en&pg=#video-processing).
-     * @param integer $Progress The task progress. Value range: 0-100.
-     * @param RebuildMediaTaskInput $Input The input parameters of the audio/video remastering task.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param RebuildMediaTaskOutput $Output The output parameters of the audio/video remastering task.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param MediaMetaData $MetaData The metadata of the output file.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $SessionId The session ID, which is used for de-duplication. If there was a request with the same session ID in the last seven days, an error will be returned for the current request. The session ID can contain up to 50 characters. If you do not pass this parameter or pass in an empty string, duplicate sessions will not be identified.
-     * @param string $SessionContext The source context, which is used to pass through user request information. The `ProcedureStateChanged` callback will return the value of this parameter. It can contain up to 1,000 characters.
+     * @param string $TaskId Task ID.
+     * @param string $Status Task flow status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+     * @param integer $ErrCode Error code. 0 indicates success, and additional values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter;</li>
+<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
+<li>70000: internal service error. Retry is recommended.</li>
+     * @param string $Message Error message.
+     * @param string $ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @param integer $Progress Progress of the audio and video quality regeneration task, in the range of [0,100].
+     * @param RebuildMediaTaskInput $Input Input of the audio and video quality regeneration task.
+     * @param RebuildMediaTaskOutput $Output Output of the audio and video quality regeneration task.
+     * @param MediaMetaData $MetaData Meta-information of the output video after audio and video quality revival.
+     * @param string $SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * @param string $SessionContext Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
      */
     function __construct()
     {

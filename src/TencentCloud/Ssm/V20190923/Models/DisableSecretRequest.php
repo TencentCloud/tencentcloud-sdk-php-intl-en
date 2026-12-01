@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DisableSecret request structure.
  *
- * @method string getSecretName() Obtain Name of the Secret to be disabled.
- * @method void setSecretName(string $SecretName) Set Name of the Secret to be disabled.
+ * @method string getSecretName() Obtain Specifies the name of the secret to disable.
+ * @method void setSecretName(string $SecretName) Set Specifies the name of the secret to disable.
  */
 class DisableSecretRequest extends AbstractModel
 {
     /**
-     * @var string Name of the Secret to be disabled.
+     * @var string Specifies the name of the secret to disable.
      */
     public $SecretName;
 
     /**
-     * @param string $SecretName Name of the Secret to be disabled.
+     * @param string $SecretName Specifies the name of the secret to disable.
      */
     function __construct()
     {

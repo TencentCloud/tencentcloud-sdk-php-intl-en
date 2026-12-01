@@ -18,36 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * AI-based sample management - keyword input information.
+ * AI sample management, keyword input.
  *
- * @method string getKeyword() Obtain Keyword. Length limit: 20 characters.
- * @method void setKeyword(string $Keyword) Set Keyword. Length limit: 20 characters.
- * @method array getTags() Obtain Keyword tag
-<li>Array length limit: 20 tags;</li>
-<li>Tag length limit: 128 characters.</li>
- * @method void setTags(array $Tags) Set Keyword tag
-<li>Array length limit: 20 tags;</li>
-<li>Tag length limit: 128 characters.</li>
+ * @method string getKeyword() Obtain <p>Keyword. Length limit: 20 characters.</p>
+ * @method void setKeyword(string $Keyword) Set <p>Keyword. Length limit: 20 characters.</p>
+ * @method array getTags() Obtain <p>Keyword tag</p><li>Array length limit: 20 tags;</li><li>Single tag length limited to 128 characters.</li>
+ * @method void setTags(array $Tags) Set <p>Keyword tag</p><li>Array length limit: 20 tags;</li><li>Single tag length limited to 128 characters.</li>
  */
 class AiSampleWordInfo extends AbstractModel
 {
     /**
-     * @var string Keyword. Length limit: 20 characters.
+     * @var string <p>Keyword. Length limit: 20 characters.</p>
      */
     public $Keyword;
 
     /**
-     * @var array Keyword tag
-<li>Array length limit: 20 tags;</li>
-<li>Tag length limit: 128 characters.</li>
+     * @var array <p>Keyword tag</p><li>Array length limit: 20 tags;</li><li>Single tag length limited to 128 characters.</li>
      */
     public $Tags;
 
     /**
-     * @param string $Keyword Keyword. Length limit: 20 characters.
-     * @param array $Tags Keyword tag
-<li>Array length limit: 20 tags;</li>
-<li>Tag length limit: 128 characters.</li>
+     * @param string $Keyword <p>Keyword. Length limit: 20 characters.</p>
+     * @param array $Tags <p>Keyword tag</p><li>Array length limit: 20 tags;</li><li>Single tag length limited to 128 characters.</li>
      */
     function __construct()
     {

@@ -18,32 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameter type of sampling screencapturing task
+ * Task input parameter type for sampling screenshot taking in a video
  *
- * @method integer getDefinition() Obtain Sampled screencapturing template ID.
- * @method void setDefinition(integer $Definition) Set Sampled screencapturing template ID.
- * @method array getWatermarkSet() Obtain List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setWatermarkSet(array $WatermarkSet) Set List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method integer getDefinition() Obtain Sampled screenshot template ID.
+ * @method void setDefinition(integer $Definition) Set Sampled screenshot template ID.
+ * @method array getWatermarkSet() Obtain Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
+ * @method void setWatermarkSet(array $WatermarkSet) Set Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
  */
 class SampleSnapshotTaskInput extends AbstractModel
 {
     /**
-     * @var integer Sampled screencapturing template ID.
+     * @var integer Sampled screenshot template ID.
      */
     public $Definition;
 
     /**
-     * @var array List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
      */
     public $WatermarkSet;
 
     /**
-     * @param integer $Definition Sampled screencapturing template ID.
-     * @param array $WatermarkSet List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param integer $Definition Sampled screenshot template ID.
+     * @param array $WatermarkSet Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
      */
     function __construct()
     {

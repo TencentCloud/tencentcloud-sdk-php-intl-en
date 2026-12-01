@@ -18,48 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Media file composing task information
+ * Media file production task information
  *
  * @method string getTaskId() Obtain Task ID.
  * @method void setTaskId(string $TaskId) Set Task ID.
- * @method string getStatus() Obtain Task flow status. Valid values:
-<li>PROCESSING: processing;</li>
-<li>FINISH: completed.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setStatus(string $Status) Set Task flow status. Valid values:
-<li>PROCESSING: processing;</li>
-<li>FINISH: completed.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getErrCode() Obtain Error code
+ * @method string getStatus() Obtain Task stream status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+ * @method void setStatus(string $Status) Set Task stream status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+ * @method integer getErrCode() Obtain Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setErrCode(integer $ErrCode) Set Error code
+<li>Other value: failure.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
  * @method string getMessage() Obtain Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
  * @method void setMessage(string $Message) Set Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getProgress() Obtain Progress of a media file composing task. Value range: [0, 100]
- * @method void setProgress(integer $Progress) Set Progress of a media file composing task. Value range: [0, 100]
- * @method ComposeMediaTaskInput getInput() Obtain Input of media file composing task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setInput(ComposeMediaTaskInput $Input) Set Input of media file composing task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method ComposeMediaTaskOutput getOutput() Obtain Output of media file composing task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setOutput(ComposeMediaTaskOutput $Output) Set Output of media file composing task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method MediaMetaData getMetaData() Obtain The metadata of the output video.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method void setMetaData(MediaMetaData $MetaData) Set The metadata of the output video.
-Note: This field may return `null`, indicating that no valid value was found.
- * @method string getSessionId() Obtain ID used for deduplication. If there was a request with the same ID in the last seven days, the current request will return an error. The ID can contain up to 50 characters. If this parameter is not carried or is left empty, no deduplication will be performed.
- * @method void setSessionId(string $SessionId) Set ID used for deduplication. If there was a request with the same ID in the last seven days, the current request will return an error. The ID can contain up to 50 characters. If this parameter is not carried or is left empty, no deduplication will be performed.
- * @method string getSessionContext() Obtain The source context which is used to pass through the user request information. The task flow status change callback will return the value of this parameter. It can contain up to 1000 characters.
- * @method void setSessionContext(string $SessionContext) Set The source context which is used to pass through the user request information. The task flow status change callback will return the value of this parameter. It can contain up to 1000 characters.
+ * @method integer getProgress() Obtain Progress of the media file creation task, in the range of [0,100].
+ * @method void setProgress(integer $Progress) Set Progress of the media file creation task, in the range of [0,100].
+ * @method ComposeMediaTaskInput getInput() Obtain Input of a media file creation task.
+ * @method void setInput(ComposeMediaTaskInput $Input) Set Input of a media file creation task.
+ * @method ComposeMediaTaskOutput getOutput() Obtain Output of the media file creation task.
+ * @method void setOutput(ComposeMediaTaskOutput $Output) Set Output of the media file creation task.
+ * @method MediaMetaData getMetaData() Obtain Metadata of the output video.
+ * @method void setMetaData(MediaMetaData $MetaData) Set Metadata of the output video.
+ * @method string getSessionId() Obtain An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+ * @method void setSessionId(string $SessionId) Set An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+ * @method string getSessionContext() Obtain Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
+ * @method void setSessionContext(string $SessionContext) Set Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
  */
 class ComposeMediaTask extends AbstractModel
 {
@@ -69,81 +57,69 @@ class ComposeMediaTask extends AbstractModel
     public $TaskId;
 
     /**
-     * @var string Task flow status. Valid values:
-<li>PROCESSING: processing;</li>
-<li>FINISH: completed.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Task stream status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
      */
     public $Status;
 
     /**
-     * @var integer Error code
+     * @var integer Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
      */
     public $ErrCode;
 
     /**
      * @var string Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     public $Message;
 
     /**
-     * @var integer Progress of a media file composing task. Value range: [0, 100]
+     * @var integer Progress of the media file creation task, in the range of [0,100].
      */
     public $Progress;
 
     /**
-     * @var ComposeMediaTaskInput Input of media file composing task.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var ComposeMediaTaskInput Input of a media file creation task.
      */
     public $Input;
 
     /**
-     * @var ComposeMediaTaskOutput Output of media file composing task.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var ComposeMediaTaskOutput Output of the media file creation task.
      */
     public $Output;
 
     /**
-     * @var MediaMetaData The metadata of the output video.
-Note: This field may return `null`, indicating that no valid value was found.
+     * @var MediaMetaData Metadata of the output video.
      */
     public $MetaData;
 
     /**
-     * @var string ID used for deduplication. If there was a request with the same ID in the last seven days, the current request will return an error. The ID can contain up to 50 characters. If this parameter is not carried or is left empty, no deduplication will be performed.
+     * @var string An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
      */
     public $SessionId;
 
     /**
-     * @var string The source context which is used to pass through the user request information. The task flow status change callback will return the value of this parameter. It can contain up to 1000 characters.
+     * @var string Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
      */
     public $SessionContext;
 
     /**
      * @param string $TaskId Task ID.
-     * @param string $Status Task flow status. Valid values:
-<li>PROCESSING: processing;</li>
-<li>FINISH: completed.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $ErrCode Error code
+     * @param string $Status Task stream status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+     * @param integer $ErrCode Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
      * @param string $Message Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $Progress Progress of a media file composing task. Value range: [0, 100]
-     * @param ComposeMediaTaskInput $Input Input of media file composing task.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param ComposeMediaTaskOutput $Output Output of media file composing task.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param MediaMetaData $MetaData The metadata of the output video.
-Note: This field may return `null`, indicating that no valid value was found.
-     * @param string $SessionId ID used for deduplication. If there was a request with the same ID in the last seven days, the current request will return an error. The ID can contain up to 50 characters. If this parameter is not carried or is left empty, no deduplication will be performed.
-     * @param string $SessionContext The source context which is used to pass through the user request information. The task flow status change callback will return the value of this parameter. It can contain up to 1000 characters.
+     * @param integer $Progress Progress of the media file creation task, in the range of [0,100].
+     * @param ComposeMediaTaskInput $Input Input of a media file creation task.
+     * @param ComposeMediaTaskOutput $Output Output of the media file creation task.
+     * @param MediaMetaData $MetaData Metadata of the output video.
+     * @param string $SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * @param string $SessionContext Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
      */
     function __construct()
     {

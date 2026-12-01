@@ -20,34 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyPrometheusInstanceAttributes request structure.
  *
- * @method string getInstanceName() Obtain Instance name
- * @method void setInstanceName(string $InstanceName) Set Instance name
- * @method string getInstanceId() Obtain Instance ID
- * @method void setInstanceId(string $InstanceId) Set Instance ID
- * @method integer getDataRetentionTime() Obtain Storage period. Valid values: 15, 30, 45. This parameter is not applicable to monthly subscribed instances.
- * @method void setDataRetentionTime(integer $DataRetentionTime) Set Storage period. Valid values: 15, 30, 45. This parameter is not applicable to monthly subscribed instances.
+ * @method string getInstanceId() Obtain <p>Instance ID</p>
+ * @method void setInstanceId(string $InstanceId) Set <p>Instance ID</p>
+ * @method string getInstanceName() Obtain <p>Instance name.</p>
+ * @method void setInstanceName(string $InstanceName) Set <p>Instance name.</p>
+ * @method integer getDataRetentionTime() Obtain <p>Data retention period (in days). The limit value is one of 15, 30, 45, 90, 180, 365, 730</p>
+ * @method void setDataRetentionTime(integer $DataRetentionTime) Set <p>Data retention period (in days). The limit value is one of 15, 30, 45, 90, 180, 365, 730</p>
+ * @method array getInstanceAttributes() Obtain <p>Flag for special attributes of a prom instance</p><p>Archive storage duration (days):<br>key: LongTermStorageRetentionTime<br>value: 60-730</p>
+ * @method void setInstanceAttributes(array $InstanceAttributes) Set <p>Flag for special attributes of a prom instance</p><p>Archive storage duration (days):<br>key: LongTermStorageRetentionTime<br>value: 60-730</p>
  */
 class ModifyPrometheusInstanceAttributesRequest extends AbstractModel
 {
     /**
-     * @var string Instance name
-     */
-    public $InstanceName;
-
-    /**
-     * @var string Instance ID
+     * @var string <p>Instance ID</p>
      */
     public $InstanceId;
 
     /**
-     * @var integer Storage period. Valid values: 15, 30, 45. This parameter is not applicable to monthly subscribed instances.
+     * @var string <p>Instance name.</p>
+     */
+    public $InstanceName;
+
+    /**
+     * @var integer <p>Data retention period (in days). The limit value is one of 15, 30, 45, 90, 180, 365, 730</p>
      */
     public $DataRetentionTime;
 
     /**
-     * @param string $InstanceName Instance name
-     * @param string $InstanceId Instance ID
-     * @param integer $DataRetentionTime Storage period. Valid values: 15, 30, 45. This parameter is not applicable to monthly subscribed instances.
+     * @var array <p>Flag for special attributes of a prom instance</p><p>Archive storage duration (days):<br>key: LongTermStorageRetentionTime<br>value: 60-730</p>
+     */
+    public $InstanceAttributes;
+
+    /**
+     * @param string $InstanceId <p>Instance ID</p>
+     * @param string $InstanceName <p>Instance name.</p>
+     * @param integer $DataRetentionTime <p>Data retention period (in days). The limit value is one of 15, 30, 45, 90, 180, 365, 730</p>
+     * @param array $InstanceAttributes <p>Flag for special attributes of a prom instance</p><p>Archive storage duration (days):<br>key: LongTermStorageRetentionTime<br>value: 60-730</p>
      */
     function __construct()
     {
@@ -62,16 +70,25 @@ class ModifyPrometheusInstanceAttributesRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("InstanceName",$param) and $param["InstanceName"] !== null) {
-            $this->InstanceName = $param["InstanceName"];
-        }
-
         if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
             $this->InstanceId = $param["InstanceId"];
         }
 
+        if (array_key_exists("InstanceName",$param) and $param["InstanceName"] !== null) {
+            $this->InstanceName = $param["InstanceName"];
+        }
+
         if (array_key_exists("DataRetentionTime",$param) and $param["DataRetentionTime"] !== null) {
             $this->DataRetentionTime = $param["DataRetentionTime"];
+        }
+
+        if (array_key_exists("InstanceAttributes",$param) and $param["InstanceAttributes"] !== null) {
+            $this->InstanceAttributes = [];
+            foreach ($param["InstanceAttributes"] as $key => $value){
+                $obj = new PrometheusRuleKV();
+                $obj->deserialize($value);
+                array_push($this->InstanceAttributes, $obj);
+            }
         }
     }
 }

@@ -20,50 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeTopicDetail request structure.
  *
- * @method string getInstanceId() Obtain Instance ID
- * @method void setInstanceId(string $InstanceId) Set Instance ID
- * @method string getSearchWord() Obtain (Filter) filter by `topicName`. Fuzzy search is supported
- * @method void setSearchWord(string $SearchWord) Set (Filter) filter by `topicName`. Fuzzy search is supported
- * @method integer getOffset() Obtain Offset. If this parameter is left empty, 0 will be used by default
- * @method void setOffset(integer $Offset) Set Offset. If this parameter is left empty, 0 will be used by default
- * @method integer getLimit() Obtain Number of results to be returned. If this parameter is left empty, 10 will be used by default. The maximum value is 20. This value must be greater than 0
- * @method void setLimit(integer $Limit) Set Number of results to be returned. If this parameter is left empty, 10 will be used by default. The maximum value is 20. This value must be greater than 0
- * @method string getAclRuleName() Obtain Name of the preset ACL rule.
- * @method void setAclRuleName(string $AclRuleName) Set Name of the preset ACL rule.
+ * @method string getInstanceId() Obtain <p>ckafka cluster instance Id, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/597/40835?from_cn_redirect=1">DescribeInstances</a> API</p>
+ * @method void setInstanceId(string $InstanceId) Set <p>ckafka cluster instance Id, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/597/40835?from_cn_redirect=1">DescribeInstances</a> API</p>
+ * @method string getSearchWord() Obtain <p>(Filtering Conditions) Filter by topicName. Fuzzy query is supported.</p>
+ * @method void setSearchWord(string $SearchWord) Set <p>(Filtering Conditions) Filter by topicName. Fuzzy query is supported.</p>
+ * @method integer getOffset() Obtain <p>Offset, which is 0 by default</p>
+ * @method void setOffset(integer $Offset) Set <p>Offset, which is 0 by default</p>
+ * @method integer getLimit() Obtain <p>Number of returned results. Default value: 20. Value must be above 0.</p>
+ * @method void setLimit(integer $Limit) Set <p>Number of returned results. Default value: 20. Value must be above 0.</p>
+ * @method string getAclRuleName() Obtain <p>Acl preset policy name</p>
+ * @method void setAclRuleName(string $AclRuleName) Set <p>Acl preset policy name</p>
+ * @method string getOrderBy() Obtain <p>Sort by specific attributes (Currently supports PartitionNum/CreateTime). Default value is CreateTime.</p><p>If empty, default to reverse sort by CreateTime.</p>
+ * @method void setOrderBy(string $OrderBy) Set <p>Sort by specific attributes (Currently supports PartitionNum/CreateTime). Default value is CreateTime.</p><p>If empty, default to reverse sort by CreateTime.</p>
+ * @method integer getOrderType() Obtain <p>0-sequential, 1-reverse, default value is 0.</p>
+ * @method void setOrderType(integer $OrderType) Set <p>0-sequential, 1-reverse, default value is 0.</p>
+ * @method array getFilters() Obtain <p>Currently supports filtering by ReplicaNum (number of replicas)</p>
+ * @method void setFilters(array $Filters) Set <p>Currently supports filtering by ReplicaNum (number of replicas)</p>
  */
 class DescribeTopicDetailRequest extends AbstractModel
 {
     /**
-     * @var string Instance ID
+     * @var string <p>ckafka cluster instance Id, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/597/40835?from_cn_redirect=1">DescribeInstances</a> API</p>
      */
     public $InstanceId;
 
     /**
-     * @var string (Filter) filter by `topicName`. Fuzzy search is supported
+     * @var string <p>(Filtering Conditions) Filter by topicName. Fuzzy query is supported.</p>
      */
     public $SearchWord;
 
     /**
-     * @var integer Offset. If this parameter is left empty, 0 will be used by default
+     * @var integer <p>Offset, which is 0 by default</p>
      */
     public $Offset;
 
     /**
-     * @var integer Number of results to be returned. If this parameter is left empty, 10 will be used by default. The maximum value is 20. This value must be greater than 0
+     * @var integer <p>Number of returned results. Default value: 20. Value must be above 0.</p>
      */
     public $Limit;
 
     /**
-     * @var string Name of the preset ACL rule.
+     * @var string <p>Acl preset policy name</p>
      */
     public $AclRuleName;
 
     /**
-     * @param string $InstanceId Instance ID
-     * @param string $SearchWord (Filter) filter by `topicName`. Fuzzy search is supported
-     * @param integer $Offset Offset. If this parameter is left empty, 0 will be used by default
-     * @param integer $Limit Number of results to be returned. If this parameter is left empty, 10 will be used by default. The maximum value is 20. This value must be greater than 0
-     * @param string $AclRuleName Name of the preset ACL rule.
+     * @var string <p>Sort by specific attributes (Currently supports PartitionNum/CreateTime). Default value is CreateTime.</p><p>If empty, default to reverse sort by CreateTime.</p>
+     */
+    public $OrderBy;
+
+    /**
+     * @var integer <p>0-sequential, 1-reverse, default value is 0.</p>
+     */
+    public $OrderType;
+
+    /**
+     * @var array <p>Currently supports filtering by ReplicaNum (number of replicas)</p>
+     */
+    public $Filters;
+
+    /**
+     * @param string $InstanceId <p>ckafka cluster instance Id, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/597/40835?from_cn_redirect=1">DescribeInstances</a> API</p>
+     * @param string $SearchWord <p>(Filtering Conditions) Filter by topicName. Fuzzy query is supported.</p>
+     * @param integer $Offset <p>Offset, which is 0 by default</p>
+     * @param integer $Limit <p>Number of returned results. Default value: 20. Value must be above 0.</p>
+     * @param string $AclRuleName <p>Acl preset policy name</p>
+     * @param string $OrderBy <p>Sort by specific attributes (Currently supports PartitionNum/CreateTime). Default value is CreateTime.</p><p>If empty, default to reverse sort by CreateTime.</p>
+     * @param integer $OrderType <p>0-sequential, 1-reverse, default value is 0.</p>
+     * @param array $Filters <p>Currently supports filtering by ReplicaNum (number of replicas)</p>
      */
     function __construct()
     {
@@ -96,6 +120,23 @@ class DescribeTopicDetailRequest extends AbstractModel
 
         if (array_key_exists("AclRuleName",$param) and $param["AclRuleName"] !== null) {
             $this->AclRuleName = $param["AclRuleName"];
+        }
+
+        if (array_key_exists("OrderBy",$param) and $param["OrderBy"] !== null) {
+            $this->OrderBy = $param["OrderBy"];
+        }
+
+        if (array_key_exists("OrderType",$param) and $param["OrderType"] !== null) {
+            $this->OrderType = $param["OrderType"];
+        }
+
+        if (array_key_exists("Filters",$param) and $param["Filters"] !== null) {
+            $this->Filters = [];
+            foreach ($param["Filters"] as $key => $value){
+                $obj = new Filter();
+                $obj->deserialize($value);
+                array_push($this->Filters, $obj);
+            }
         }
     }
 }

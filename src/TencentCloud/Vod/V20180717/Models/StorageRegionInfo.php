@@ -18,68 +18,68 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of a storage region.
+ * Storage region information
  *
- * @method string getRegion() Obtain The storage region.
- * @method void setRegion(string $Region) Set The storage region.
- * @method string getDescription() Obtain The description of the storage region.
- * @method void setDescription(string $Description) Set The description of the storage region.
- * @method string getStatus() Obtain Whether storage is enabled in the region. Valid values:
-<li>opened: Enabled</li>
-<li>unopened: Not enabled</li>
- * @method void setStatus(string $Status) Set Whether storage is enabled in the region. Valid values:
-<li>opened: Enabled</li>
-<li>unopened: Not enabled</li>
- * @method boolean getIsDefault() Obtain Whether the region is the default storage region. Valid values: true, false.
- * @method void setIsDefault(boolean $IsDefault) Set Whether the region is the default storage region. Valid values: true, false.
- * @method string getArea() Obtain Whether the storage region is inside or outside the Chinese mainland. Valid values:
-<li>Chinese Mainland</li>
-<li>Outside Chinese Mainland</li>
- * @method void setArea(string $Area) Set Whether the storage region is inside or outside the Chinese mainland. Valid values:
-<li>Chinese Mainland</li>
-<li>Outside Chinese Mainland</li>
+ * @method string getRegion() Obtain Storage region.
+ * @method void setRegion(string $Region) Set Storage region.
+ * @method string getDescription() Obtain Store region description information.
+ * @method void setDescription(string $Description) Set Store region description information.
+ * @method string getStatus() Obtain Status. Whether it is enabled. Valid values:
+<li>opened: enabled.</li>
+<li>unopened: Not activated.</li>
+ * @method void setStatus(string $Status) Set Status. Whether it is enabled. Valid values:
+<li>opened: enabled.</li>
+<li>unopened: Not activated.</li>
+ * @method boolean getIsDefault() Obtain Whether it is the default storage region. true: yes; false: no.
+ * @method void setIsDefault(boolean $IsDefault) Set Whether it is the default storage region. true: yes; false: no.
+ * @method string getArea() Obtain Storage area. Valid values:
+<li>Chinese Mainland: within the Chinese mainland (excluding Hong Kong (China), Macao (China), and Taiwan (China)).</li>
+<li>Outside Chinese Mainland: outside the Chinese mainland.</li>
+ * @method void setArea(string $Area) Set Storage area. Valid values:
+<li>Chinese Mainland: within the Chinese mainland (excluding Hong Kong (China), Macao (China), and Taiwan (China)).</li>
+<li>Outside Chinese Mainland: outside the Chinese mainland.</li>
  */
 class StorageRegionInfo extends AbstractModel
 {
     /**
-     * @var string The storage region.
+     * @var string Storage region.
      */
     public $Region;
 
     /**
-     * @var string The description of the storage region.
+     * @var string Store region description information.
      */
     public $Description;
 
     /**
-     * @var string Whether storage is enabled in the region. Valid values:
-<li>opened: Enabled</li>
-<li>unopened: Not enabled</li>
+     * @var string Status. Whether it is enabled. Valid values:
+<li>opened: enabled.</li>
+<li>unopened: Not activated.</li>
      */
     public $Status;
 
     /**
-     * @var boolean Whether the region is the default storage region. Valid values: true, false.
+     * @var boolean Whether it is the default storage region. true: yes; false: no.
      */
     public $IsDefault;
 
     /**
-     * @var string Whether the storage region is inside or outside the Chinese mainland. Valid values:
-<li>Chinese Mainland</li>
-<li>Outside Chinese Mainland</li>
+     * @var string Storage area. Valid values:
+<li>Chinese Mainland: within the Chinese mainland (excluding Hong Kong (China), Macao (China), and Taiwan (China)).</li>
+<li>Outside Chinese Mainland: outside the Chinese mainland.</li>
      */
     public $Area;
 
     /**
-     * @param string $Region The storage region.
-     * @param string $Description The description of the storage region.
-     * @param string $Status Whether storage is enabled in the region. Valid values:
-<li>opened: Enabled</li>
-<li>unopened: Not enabled</li>
-     * @param boolean $IsDefault Whether the region is the default storage region. Valid values: true, false.
-     * @param string $Area Whether the storage region is inside or outside the Chinese mainland. Valid values:
-<li>Chinese Mainland</li>
-<li>Outside Chinese Mainland</li>
+     * @param string $Region Storage region.
+     * @param string $Description Store region description information.
+     * @param string $Status Status. Whether it is enabled. Valid values:
+<li>opened: enabled.</li>
+<li>unopened: Not activated.</li>
+     * @param boolean $IsDefault Whether it is the default storage region. true: yes; false: no.
+     * @param string $Area Storage area. Valid values:
+<li>Chinese Mainland: within the Chinese mainland (excluding Hong Kong (China), Macao (China), and Taiwan (China)).</li>
+<li>Outside Chinese Mainland: outside the Chinese mainland.</li>
      */
     function __construct()
     {

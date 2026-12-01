@@ -20,62 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DisIsolateDBInstances request structure.
  *
- * @method array getDBInstanceIdSet() Obtain Instance ID list. Currently, you can't remove multiple instances from isolation in batches. Only one instance ID can be passed in here.
- * @method void setDBInstanceIdSet(array $DBInstanceIdSet) Set Instance ID list. Currently, you can't remove multiple instances from isolation in batches. Only one instance ID can be passed in here.
- * @method integer getPeriod() Obtain Validity period in months
-<li>Monthly subscription: `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `24`, `36`.
-<li>Pay-as-you-go: `1`.
- * @method void setPeriod(integer $Period) Set Validity period in months
-<li>Monthly subscription: `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `24`, `36`.
-<li>Pay-as-you-go: `1`.
- * @method boolean getAutoVoucher() Obtain Whether to use vouchers. Valid values:
-<li>`true`: Yes.
-u200c<li>`false`: No.
-Default value: `false`.
- * @method void setAutoVoucher(boolean $AutoVoucher) Set Whether to use vouchers. Valid values:
-<li>`true`: Yes.
-u200c<li>`false`: No.
-Default value: `false`.
- * @method array getVoucherIds() Obtain Voucher ID list
- * @method void setVoucherIds(array $VoucherIds) Set Voucher ID list
+ * @method array getDBInstanceIdSet() Obtain <p>Instance ID list, which can be obtained through the <a href="https://www.tencentcloud.com/document/api/409/16773?from_cn_redirect=1">DescribeDBInstances</a> API. Supports simultaneous de-isolation of multiple instances.</p>
+ * @method void setDBInstanceIdSet(array $DBInstanceIdSet) Set <p>Instance ID list, which can be obtained through the <a href="https://www.tencentcloud.com/document/api/409/16773?from_cn_redirect=1">DescribeDBInstances</a> API. Supports simultaneous de-isolation of multiple instances.</p>
+ * @method integer getPeriod() Obtain <p>Purchase duration, in months.</p><li>Prepaid: supports 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 24, and 36.</li><li>Postpaid: this parameter does not take effect.</li>
+ * @method void setPeriod(integer $Period) Set <p>Purchase duration, in months.</p><li>Prepaid: supports 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 24, and 36.</li><li>Postpaid: this parameter does not take effect.</li>
+ * @method boolean getAutoVoucher() Obtain <p>Whether to use a voucher:</p><li>true: Use</li><li>false: Non-use</li>Default value: false
+ * @method void setAutoVoucher(boolean $AutoVoucher) Set <p>Whether to use a voucher:</p><li>true: Use</li><li>false: Non-use</li>Default value: false
+ * @method array getVoucherIds() Obtain <p>Voucher id list.</p>
+ * @method void setVoucherIds(array $VoucherIds) Set <p>Voucher id list.</p>
  */
 class DisIsolateDBInstancesRequest extends AbstractModel
 {
     /**
-     * @var array Instance ID list. Currently, you can't remove multiple instances from isolation in batches. Only one instance ID can be passed in here.
+     * @var array <p>Instance ID list, which can be obtained through the <a href="https://www.tencentcloud.com/document/api/409/16773?from_cn_redirect=1">DescribeDBInstances</a> API. Supports simultaneous de-isolation of multiple instances.</p>
      */
     public $DBInstanceIdSet;
 
     /**
-     * @var integer Validity period in months
-<li>Monthly subscription: `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `24`, `36`.
-<li>Pay-as-you-go: `1`.
+     * @var integer <p>Purchase duration, in months.</p><li>Prepaid: supports 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 24, and 36.</li><li>Postpaid: this parameter does not take effect.</li>
      */
     public $Period;
 
     /**
-     * @var boolean Whether to use vouchers. Valid values:
-<li>`true`: Yes.
-u200c<li>`false`: No.
-Default value: `false`.
+     * @var boolean <p>Whether to use a voucher:</p><li>true: Use</li><li>false: Non-use</li>Default value: false
      */
     public $AutoVoucher;
 
     /**
-     * @var array Voucher ID list
+     * @var array <p>Voucher id list.</p>
      */
     public $VoucherIds;
 
     /**
-     * @param array $DBInstanceIdSet Instance ID list. Currently, you can't remove multiple instances from isolation in batches. Only one instance ID can be passed in here.
-     * @param integer $Period Validity period in months
-<li>Monthly subscription: `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `24`, `36`.
-<li>Pay-as-you-go: `1`.
-     * @param boolean $AutoVoucher Whether to use vouchers. Valid values:
-<li>`true`: Yes.
-u200c<li>`false`: No.
-Default value: `false`.
-     * @param array $VoucherIds Voucher ID list
+     * @param array $DBInstanceIdSet <p>Instance ID list, which can be obtained through the <a href="https://www.tencentcloud.com/document/api/409/16773?from_cn_redirect=1">DescribeDBInstances</a> API. Supports simultaneous de-isolation of multiple instances.</p>
+     * @param integer $Period <p>Purchase duration, in months.</p><li>Prepaid: supports 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 24, and 36.</li><li>Postpaid: this parameter does not take effect.</li>
+     * @param boolean $AutoVoucher <p>Whether to use a voucher:</p><li>true: Use</li><li>false: Non-use</li>Default value: false
+     * @param array $VoucherIds <p>Voucher id list.</p>
      */
     function __construct()
     {

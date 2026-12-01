@@ -18,104 +18,84 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Segment information of media track
+ * Segment information of the media track.
  *
- * @method string getType() Obtain Segment type. Valid values:
-<li>Video: video segment.</li>
-<li>Audio: audio segment.</li>
-<li>Sticker: sticker segment.</li>
+ * @method string getType() Obtain Fragment type. Valid values:
+<li>Video: video clip.</li>
+<li>Audio: audio recording clip.</li>
+<li>Sticker: texture segment.</li>
 <li>Transition: transition.</li>
 <li>Empty: empty segment.</li>
- * @method void setType(string $Type) Set Segment type. Valid values:
-<li>Video: video segment.</li>
-<li>Audio: audio segment.</li>
-<li>Sticker: sticker segment.</li>
+ * @method void setType(string $Type) Set Fragment type. Valid values:
+<li>Video: video clip.</li>
+<li>Audio: audio recording clip.</li>
+<li>Sticker: texture segment.</li>
 <li>Transition: transition.</li>
 <li>Empty: empty segment.</li>
- * @method VideoTrackItem getVideoItem() Obtain Video segment, which is valid if `Type` is `Video`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setVideoItem(VideoTrackItem $VideoItem) Set Video segment, which is valid if `Type` is `Video`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AudioTrackItem getAudioItem() Obtain Audio segment, which is valid if `Type` is `Audio`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAudioItem(AudioTrackItem $AudioItem) Set Audio segment, which is valid if `Type` is `Audio`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method StickerTrackItem getStickerItem() Obtain Sticker segment, which is valid if `Type` is `Sticker`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setStickerItem(StickerTrackItem $StickerItem) Set Sticker segment, which is valid if `Type` is `Sticker`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method MediaTransitionItem getTransitionItem() Obtain Transition, which is valid if `Type` is `Transition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setTransitionItem(MediaTransitionItem $TransitionItem) Set Transition, which is valid if `Type` is `Transition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method EmptyTrackItem getEmptyItem() Obtain Empty segment, which is valid if `Type` is `Empty`. It is used as placeholder on time axis. <li>If you want a period of silence between two audio segments, you can use `EmptyTrackItem` to hold the place.</li>
-<li>Use `EmptyTrackItem` as a placeholder to locate an item.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setEmptyItem(EmptyTrackItem $EmptyItem) Set Empty segment, which is valid if `Type` is `Empty`. It is used as placeholder on time axis. <li>If you want a period of silence between two audio segments, you can use `EmptyTrackItem` to hold the place.</li>
-<li>Use `EmptyTrackItem` as a placeholder to locate an item.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method VideoTrackItem getVideoItem() Obtain Video clip. Valid when Type is Video.
+ * @method void setVideoItem(VideoTrackItem $VideoItem) Set Video clip. Valid when Type is Video.
+ * @method AudioTrackItem getAudioItem() Obtain Audio clip. Valid when Type is Audio.
+ * @method void setAudioItem(AudioTrackItem $AudioItem) Set Audio clip. Valid when Type is Audio.
+ * @method StickerTrackItem getStickerItem() Obtain Texture segment. Valid when Type is Sticker.
+ * @method void setStickerItem(StickerTrackItem $StickerItem) Set Texture segment. Valid when Type is Sticker.
+ * @method MediaTransitionItem getTransitionItem() Obtain Transition. Valid when Type is Transition.
+ * @method void setTransitionItem(MediaTransitionItem $TransitionItem) Set Transition. Valid when Type is Transition.
+ * @method EmptyTrackItem getEmptyItem() Obtain Empty segment. Valid when Type = Empty. The empty segment is used as a placeholder on the timeline.<li>If a period of silence is required between two audio clips, you can use EmptyTrackItem as a placeholder.</li>
+<li>Use EmptyTrackItem as a placeholder to locate a certain Item.</li>
+ * @method void setEmptyItem(EmptyTrackItem $EmptyItem) Set Empty segment. Valid when Type = Empty. The empty segment is used as a placeholder on the timeline.<li>If a period of silence is required between two audio clips, you can use EmptyTrackItem as a placeholder.</li>
+<li>Use EmptyTrackItem as a placeholder to locate a certain Item.</li>
  */
 class MediaTrackItem extends AbstractModel
 {
     /**
-     * @var string Segment type. Valid values:
-<li>Video: video segment.</li>
-<li>Audio: audio segment.</li>
-<li>Sticker: sticker segment.</li>
+     * @var string Fragment type. Valid values:
+<li>Video: video clip.</li>
+<li>Audio: audio recording clip.</li>
+<li>Sticker: texture segment.</li>
 <li>Transition: transition.</li>
 <li>Empty: empty segment.</li>
      */
     public $Type;
 
     /**
-     * @var VideoTrackItem Video segment, which is valid if `Type` is `Video`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var VideoTrackItem Video clip. Valid when Type is Video.
      */
     public $VideoItem;
 
     /**
-     * @var AudioTrackItem Audio segment, which is valid if `Type` is `Audio`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AudioTrackItem Audio clip. Valid when Type is Audio.
      */
     public $AudioItem;
 
     /**
-     * @var StickerTrackItem Sticker segment, which is valid if `Type` is `Sticker`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var StickerTrackItem Texture segment. Valid when Type is Sticker.
      */
     public $StickerItem;
 
     /**
-     * @var MediaTransitionItem Transition, which is valid if `Type` is `Transition`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var MediaTransitionItem Transition. Valid when Type is Transition.
      */
     public $TransitionItem;
 
     /**
-     * @var EmptyTrackItem Empty segment, which is valid if `Type` is `Empty`. It is used as placeholder on time axis. <li>If you want a period of silence between two audio segments, you can use `EmptyTrackItem` to hold the place.</li>
-<li>Use `EmptyTrackItem` as a placeholder to locate an item.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var EmptyTrackItem Empty segment. Valid when Type = Empty. The empty segment is used as a placeholder on the timeline.<li>If a period of silence is required between two audio clips, you can use EmptyTrackItem as a placeholder.</li>
+<li>Use EmptyTrackItem as a placeholder to locate a certain Item.</li>
      */
     public $EmptyItem;
 
     /**
-     * @param string $Type Segment type. Valid values:
-<li>Video: video segment.</li>
-<li>Audio: audio segment.</li>
-<li>Sticker: sticker segment.</li>
+     * @param string $Type Fragment type. Valid values:
+<li>Video: video clip.</li>
+<li>Audio: audio recording clip.</li>
+<li>Sticker: texture segment.</li>
 <li>Transition: transition.</li>
 <li>Empty: empty segment.</li>
-     * @param VideoTrackItem $VideoItem Video segment, which is valid if `Type` is `Video`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AudioTrackItem $AudioItem Audio segment, which is valid if `Type` is `Audio`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param StickerTrackItem $StickerItem Sticker segment, which is valid if `Type` is `Sticker`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param MediaTransitionItem $TransitionItem Transition, which is valid if `Type` is `Transition`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param EmptyTrackItem $EmptyItem Empty segment, which is valid if `Type` is `Empty`. It is used as placeholder on time axis. <li>If you want a period of silence between two audio segments, you can use `EmptyTrackItem` to hold the place.</li>
-<li>Use `EmptyTrackItem` as a placeholder to locate an item.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param VideoTrackItem $VideoItem Video clip. Valid when Type is Video.
+     * @param AudioTrackItem $AudioItem Audio clip. Valid when Type is Audio.
+     * @param StickerTrackItem $StickerItem Texture segment. Valid when Type is Sticker.
+     * @param MediaTransitionItem $TransitionItem Transition. Valid when Type is Transition.
+     * @param EmptyTrackItem $EmptyItem Empty segment. Valid when Type = Empty. The empty segment is used as a placeholder on the timeline.<li>If a period of silence is required between two audio clips, you can use EmptyTrackItem as a placeholder.</li>
+<li>Use EmptyTrackItem as a placeholder to locate a certain Item.</li>
      */
     function __construct()
     {

@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateClass request structure.
  *
- * @method integer getParentId() Obtain Parent category ID. For a first-level category, enter `-1`.
- * @method void setParentId(integer $ParentId) Set Parent category ID. For a first-level category, enter `-1`.
- * @method string getClassName() Obtain Category name. Length limit: 1-64 characters.
- * @method void setClassName(string $ClassName) Set Category name. Length limit: 1-64 characters.
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+ * @method integer getParentId() Obtain Parent category ID. Enter -1 for the first-level category.
+ * @method void setParentId(integer $ParentId) Set Parent category ID. Enter -1 for the first-level category.
+ * @method string getClassName() Obtain Category name, with a length limit of 1-64 characters.
+ * @method void setClassName(string $ClassName) Set Category name, with a length limit of 1-64 characters.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be set to the application ID.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be set to the application ID.</b>
  */
 class CreateClassRequest extends AbstractModel
 {
     /**
-     * @var integer Parent category ID. For a first-level category, enter `-1`.
+     * @var integer Parent category ID. Enter -1 for the first-level category.
      */
     public $ParentId;
 
     /**
-     * @var string Category name. Length limit: 1-64 characters.
+     * @var string Category name, with a length limit of 1-64 characters.
      */
     public $ClassName;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be set to the application ID.</b>
      */
     public $SubAppId;
 
     /**
-     * @param integer $ParentId Parent category ID. For a first-level category, enter `-1`.
-     * @param string $ClassName Category name. Length limit: 1-64 characters.
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @param integer $ParentId Parent category ID. Enter -1 for the first-level category.
+     * @param string $ClassName Category name, with a length limit of 1-64 characters.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be set to the application ID.</b>
      */
     function __construct()
     {

@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameters for video screen blur detection.
+ * Control parameters for distortion detection in video footage.
  *
- * @method string getSwitch() Obtain Video screen distortion detection switch, optional values:
-<li>ON: turn on;</li>
-<li>OFF: turn off. </li>
- * @method void setSwitch(string $Switch) Set Video screen distortion detection switch, optional values:
-<li>ON: turn on;</li>
-<li>OFF: turn off. </li>
+ * @method string getSwitch() Obtain Screen glitch detection switch for video footage. Available values:
+<li>ON: enabled;</li>
+<li>OFF: disabled</li>
+ * @method void setSwitch(string $Switch) Set Screen glitch detection switch for video footage. Available values:
+<li>ON: enabled;</li>
+<li>OFF: disabled</li>
  */
 class CrashScreenConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var string Video screen distortion detection switch, optional values:
-<li>ON: turn on;</li>
-<li>OFF: turn off. </li>
+     * @var string Screen glitch detection switch for video footage. Available values:
+<li>ON: enabled;</li>
+<li>OFF: disabled</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Video screen distortion detection switch, optional values:
-<li>ON: turn on;</li>
-<li>OFF: turn off. </li>
+     * @param string $Switch Screen glitch detection switch for video footage. Available values:
+<li>ON: enabled;</li>
+<li>OFF: disabled</li>
      */
     function __construct()
     {

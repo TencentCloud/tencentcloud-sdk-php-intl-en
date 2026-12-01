@@ -20,146 +20,162 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyProxyRwSplit request structure.
  *
- * @method string getClusterId() Obtain Cluster ID
- * @method void setClusterId(string $ClusterId) Set Cluster ID
- * @method string getProxyGroupId() Obtain Database proxy group ID
- * @method void setProxyGroupId(string $ProxyGroupId) Set Database proxy group ID
- * @method string getConsistencyType() Obtain Consistency type. Valid values: `eventual` (eventual consistency), `session` (session consistency), `global` (global consistency).
- * @method void setConsistencyType(string $ConsistencyType) Set Consistency type. Valid values: `eventual` (eventual consistency), `session` (session consistency), `global` (global consistency).
- * @method string getConsistencyTimeOut() Obtain Consistency timeout period
- * @method void setConsistencyTimeOut(string $ConsistencyTimeOut) Set Consistency timeout period
- * @method string getWeightMode() Obtain Assignment mode of read/write weights. Valid values: `system` (auto-assigned), `custom`
- * @method void setWeightMode(string $WeightMode) Set Assignment mode of read/write weights. Valid values: `system` (auto-assigned), `custom`
- * @method array getInstanceWeights() Obtain Read-Only weight of an instance
- * @method void setInstanceWeights(array $InstanceWeights) Set Read-Only weight of an instance
- * @method string getFailOver() Obtain Whether to enable failover. If it is enabled, the connection address will route requests to the source instance in case of proxy failure. Valid values: `true`, `false`.
- * @method void setFailOver(string $FailOver) Set Whether to enable failover. If it is enabled, the connection address will route requests to the source instance in case of proxy failure. Valid values: `true`, `false`.
- * @method string getAutoAddRo() Obtain Whether to automatically add read-only instances. Valid values: `true`, `false`
- * @method void setAutoAddRo(string $AutoAddRo) Set Whether to automatically add read-only instances. Valid values: `true`, `false`
- * @method string getOpenRw() Obtain Whether to enable read/write separation
- * @method void setOpenRw(string $OpenRw) Set Whether to enable read/write separation
- * @method string getRwType() Obtain Read/Write type. Valid values:
-`READWRITE`, `READONLY`.
- * @method void setRwType(string $RwType) Set Read/Write type. Valid values:
-`READWRITE`, `READONLY`.
- * @method boolean getTransSplit() Obtain Transaction split
- * @method void setTransSplit(boolean $TransSplit) Set Transaction split
- * @method string getAccessMode() Obtain Connection mode. Valid values:
-`nearby`, `balance`.
- * @method void setAccessMode(string $AccessMode) Set Connection mode. Valid values:
-`nearby`, `balance`.
- * @method string getOpenConnectionPool() Obtain Whether to enable the connection pool. Valid values: 
-`yes`, `no`.
- * @method void setOpenConnectionPool(string $OpenConnectionPool) Set Whether to enable the connection pool. Valid values: 
-`yes`, `no`.
- * @method string getConnectionPoolType() Obtain Connection pool type. Valid values:
-`ConnectionPoolType`, `SessionConnectionPool`.
- * @method void setConnectionPoolType(string $ConnectionPoolType) Set Connection pool type. Valid values:
-`ConnectionPoolType`, `SessionConnectionPool`.
- * @method integer getConnectionPoolTimeOut() Obtain Connection persistence timeout
- * @method void setConnectionPoolTimeOut(integer $ConnectionPoolTimeOut) Set Connection persistence timeout
+ * @method string getClusterId() Obtain <p>Cluster ID, for example, cynosdbmysql-asd123</p>
+ * @method void setClusterId(string $ClusterId) Set <p>Cluster ID, for example, cynosdbmysql-asd123</p>
+ * @method string getProxyGroupId() Obtain <p>Database Proxy Group ID, for example, cynosdbmysql-proxy-qwe123</p>
+ * @method void setProxyGroupId(string $ProxyGroupId) Set <p>Database Proxy Group ID, for example, cynosdbmysql-proxy-qwe123</p>
+ * @method string getConsistencyType() Obtain <p>Consistency type; "eventual"-final consistency, "session"-session consistency, "global"-global consistency</p>
+ * @method void setConsistencyType(string $ConsistencyType) Set <p>Consistency type; "eventual"-final consistency, "session"-session consistency, "global"-global consistency</p>
+ * @method string getConsistencyTimeOut() Obtain <p>Consistency timeout. Value range: 0–1000000 (ms). If set to 0, requests will wait indefinitely when a read-only instance has a delay that causes the consistency policy to fail.</p>
+ * @method void setConsistencyTimeOut(string $ConsistencyTimeOut) Set <p>Consistency timeout. Value range: 0–1000000 (ms). If set to 0, requests will wait indefinitely when a read-only instance has a delay that causes the consistency policy to fail.</p>
+ * @method string getWeightMode() Obtain <p>Read-write weight allocation mode; system auto-assignment: "system", custom: "custom"</p>
+ * @method void setWeightMode(string $WeightMode) Set <p>Read-write weight allocation mode; system auto-assignment: "system", custom: "custom"</p>
+ * @method array getInstanceWeights() Obtain <p>Instance Read-Only Weight.</p>
+ * @method void setInstanceWeights(array $InstanceWeights) Set <p>Instance Read-Only Weight.</p>
+ * @method string getFailOver() Obtain <p>Whether failover is enabled. After a fault occurs on the proxy, the connection address will be routed to the primary instance. Value: "yes", "no"</p>
+ * @method void setFailOver(string $FailOver) Set <p>Whether failover is enabled. After a fault occurs on the proxy, the connection address will be routed to the primary instance. Value: "yes", "no"</p>
+ * @method string getAutoAddRo() Obtain <p>Whether to automatically add read-only instance. Parameter Value: "yes", "no"</p>
+ * @method void setAutoAddRo(string $AutoAddRo) Set <p>Whether to automatically add read-only instance. Parameter Value: "yes", "no"</p>
+ * @method string getOpenRw() Obtain <p>Whether to enable read-write separation.<br>This parameter is deprecated. Set the read-write attribute through RwType.</p>
+ * @method void setOpenRw(string $OpenRw) Set <p>Whether to enable read-write separation.<br>This parameter is deprecated. Set the read-write attribute through RwType.</p>
+ * @method string getRwType() Obtain <p>Read-write type:<br>READWRITE,READONLY</p>
+ * @method void setRwType(string $RwType) Set <p>Read-write type:<br>READWRITE,READONLY</p>
+ * @method boolean getTransSplit() Obtain <p>Transaction split.<br>Split reads and writes in a transaction to different instances for execution.</p>
+ * @method void setTransSplit(boolean $TransSplit) Set <p>Transaction split.<br>Split reads and writes in a transaction to different instances for execution.</p>
+ * @method string getAccessMode() Obtain <p>Connection mode: <br>nearby, balance</p>
+ * @method void setAccessMode(string $AccessMode) Set <p>Connection mode: <br>nearby, balance</p>
+ * @method string getOpenConnectionPool() Obtain <p>Whether to enable connection pool: <br>yes,no</p>
+ * @method void setOpenConnectionPool(string $OpenConnectionPool) Set <p>Whether to enable connection pool: <br>yes,no</p>
+ * @method string getConnectionPoolType() Obtain <p>Connection pool type: <br>SessionConnectionPool</p>
+ * @method void setConnectionPoolType(string $ConnectionPoolType) Set <p>Connection pool type: <br>SessionConnectionPool</p>
+ * @method integer getConnectionPoolTimeOut() Obtain <p>Connection pool time.<br>Optional range: 0–300 (seconds)</p>
+ * @method void setConnectionPoolTimeOut(integer $ConnectionPoolTimeOut) Set <p>Connection pool time.<br>Optional range: 0–300 (seconds)</p>
+ * @method boolean getApNodeAsRoNode() Obtain <p>Whether to treat the libra node as an ordinary RO node</p>
+ * @method void setApNodeAsRoNode(boolean $ApNodeAsRoNode) Set <p>Whether to treat the libra node as an ordinary RO node</p>
+ * @method boolean getApQueryToOtherNode() Obtain <p>Whether to forward to other nodes when a libra node fault occurs</p>
+ * @method void setApQueryToOtherNode(boolean $ApQueryToOtherNode) Set <p>Whether to forward to other nodes when a libra node fault occurs</p>
+ * @method string getLoadBalanceMode() Obtain <p>Load balancing mode</p><p>Enumeration values:</p><ul><li>static: Static load</li><li>dynamic: Dynamic load</li></ul>
+ * @method void setLoadBalanceMode(string $LoadBalanceMode) Set <p>Load balancing mode</p><p>Enumeration values:</p><ul><li>static: Static load</li><li>dynamic: Dynamic load</li></ul>
+ * @method boolean getTransAllSplit() Obtain <p>Whether to enable full transactional split. In a transaction, split the reads before and after the write to different instances for execution.</p>
+ * @method void setTransAllSplit(boolean $TransAllSplit) Set <p>Whether to enable full transactional split. In a transaction, split the reads before and after the write to different instances for execution.</p>
  */
 class ModifyProxyRwSplitRequest extends AbstractModel
 {
     /**
-     * @var string Cluster ID
+     * @var string <p>Cluster ID, for example, cynosdbmysql-asd123</p>
      */
     public $ClusterId;
 
     /**
-     * @var string Database proxy group ID
+     * @var string <p>Database Proxy Group ID, for example, cynosdbmysql-proxy-qwe123</p>
      */
     public $ProxyGroupId;
 
     /**
-     * @var string Consistency type. Valid values: `eventual` (eventual consistency), `session` (session consistency), `global` (global consistency).
+     * @var string <p>Consistency type; "eventual"-final consistency, "session"-session consistency, "global"-global consistency</p>
      */
     public $ConsistencyType;
 
     /**
-     * @var string Consistency timeout period
+     * @var string <p>Consistency timeout. Value range: 0–1000000 (ms). If set to 0, requests will wait indefinitely when a read-only instance has a delay that causes the consistency policy to fail.</p>
      */
     public $ConsistencyTimeOut;
 
     /**
-     * @var string Assignment mode of read/write weights. Valid values: `system` (auto-assigned), `custom`
+     * @var string <p>Read-write weight allocation mode; system auto-assignment: "system", custom: "custom"</p>
      */
     public $WeightMode;
 
     /**
-     * @var array Read-Only weight of an instance
+     * @var array <p>Instance Read-Only Weight.</p>
      */
     public $InstanceWeights;
 
     /**
-     * @var string Whether to enable failover. If it is enabled, the connection address will route requests to the source instance in case of proxy failure. Valid values: `true`, `false`.
+     * @var string <p>Whether failover is enabled. After a fault occurs on the proxy, the connection address will be routed to the primary instance. Value: "yes", "no"</p>
      */
     public $FailOver;
 
     /**
-     * @var string Whether to automatically add read-only instances. Valid values: `true`, `false`
+     * @var string <p>Whether to automatically add read-only instance. Parameter Value: "yes", "no"</p>
      */
     public $AutoAddRo;
 
     /**
-     * @var string Whether to enable read/write separation
+     * @var string <p>Whether to enable read-write separation.<br>This parameter is deprecated. Set the read-write attribute through RwType.</p>
      */
     public $OpenRw;
 
     /**
-     * @var string Read/Write type. Valid values:
-`READWRITE`, `READONLY`.
+     * @var string <p>Read-write type:<br>READWRITE,READONLY</p>
      */
     public $RwType;
 
     /**
-     * @var boolean Transaction split
+     * @var boolean <p>Transaction split.<br>Split reads and writes in a transaction to different instances for execution.</p>
      */
     public $TransSplit;
 
     /**
-     * @var string Connection mode. Valid values:
-`nearby`, `balance`.
+     * @var string <p>Connection mode: <br>nearby, balance</p>
      */
     public $AccessMode;
 
     /**
-     * @var string Whether to enable the connection pool. Valid values: 
-`yes`, `no`.
+     * @var string <p>Whether to enable connection pool: <br>yes,no</p>
      */
     public $OpenConnectionPool;
 
     /**
-     * @var string Connection pool type. Valid values:
-`ConnectionPoolType`, `SessionConnectionPool`.
+     * @var string <p>Connection pool type: <br>SessionConnectionPool</p>
      */
     public $ConnectionPoolType;
 
     /**
-     * @var integer Connection persistence timeout
+     * @var integer <p>Connection pool time.<br>Optional range: 0–300 (seconds)</p>
      */
     public $ConnectionPoolTimeOut;
 
     /**
-     * @param string $ClusterId Cluster ID
-     * @param string $ProxyGroupId Database proxy group ID
-     * @param string $ConsistencyType Consistency type. Valid values: `eventual` (eventual consistency), `session` (session consistency), `global` (global consistency).
-     * @param string $ConsistencyTimeOut Consistency timeout period
-     * @param string $WeightMode Assignment mode of read/write weights. Valid values: `system` (auto-assigned), `custom`
-     * @param array $InstanceWeights Read-Only weight of an instance
-     * @param string $FailOver Whether to enable failover. If it is enabled, the connection address will route requests to the source instance in case of proxy failure. Valid values: `true`, `false`.
-     * @param string $AutoAddRo Whether to automatically add read-only instances. Valid values: `true`, `false`
-     * @param string $OpenRw Whether to enable read/write separation
-     * @param string $RwType Read/Write type. Valid values:
-`READWRITE`, `READONLY`.
-     * @param boolean $TransSplit Transaction split
-     * @param string $AccessMode Connection mode. Valid values:
-`nearby`, `balance`.
-     * @param string $OpenConnectionPool Whether to enable the connection pool. Valid values: 
-`yes`, `no`.
-     * @param string $ConnectionPoolType Connection pool type. Valid values:
-`ConnectionPoolType`, `SessionConnectionPool`.
-     * @param integer $ConnectionPoolTimeOut Connection persistence timeout
+     * @var boolean <p>Whether to treat the libra node as an ordinary RO node</p>
+     */
+    public $ApNodeAsRoNode;
+
+    /**
+     * @var boolean <p>Whether to forward to other nodes when a libra node fault occurs</p>
+     */
+    public $ApQueryToOtherNode;
+
+    /**
+     * @var string <p>Load balancing mode</p><p>Enumeration values:</p><ul><li>static: Static load</li><li>dynamic: Dynamic load</li></ul>
+     */
+    public $LoadBalanceMode;
+
+    /**
+     * @var boolean <p>Whether to enable full transactional split. In a transaction, split the reads before and after the write to different instances for execution.</p>
+     */
+    public $TransAllSplit;
+
+    /**
+     * @param string $ClusterId <p>Cluster ID, for example, cynosdbmysql-asd123</p>
+     * @param string $ProxyGroupId <p>Database Proxy Group ID, for example, cynosdbmysql-proxy-qwe123</p>
+     * @param string $ConsistencyType <p>Consistency type; "eventual"-final consistency, "session"-session consistency, "global"-global consistency</p>
+     * @param string $ConsistencyTimeOut <p>Consistency timeout. Value range: 0–1000000 (ms). If set to 0, requests will wait indefinitely when a read-only instance has a delay that causes the consistency policy to fail.</p>
+     * @param string $WeightMode <p>Read-write weight allocation mode; system auto-assignment: "system", custom: "custom"</p>
+     * @param array $InstanceWeights <p>Instance Read-Only Weight.</p>
+     * @param string $FailOver <p>Whether failover is enabled. After a fault occurs on the proxy, the connection address will be routed to the primary instance. Value: "yes", "no"</p>
+     * @param string $AutoAddRo <p>Whether to automatically add read-only instance. Parameter Value: "yes", "no"</p>
+     * @param string $OpenRw <p>Whether to enable read-write separation.<br>This parameter is deprecated. Set the read-write attribute through RwType.</p>
+     * @param string $RwType <p>Read-write type:<br>READWRITE,READONLY</p>
+     * @param boolean $TransSplit <p>Transaction split.<br>Split reads and writes in a transaction to different instances for execution.</p>
+     * @param string $AccessMode <p>Connection mode: <br>nearby, balance</p>
+     * @param string $OpenConnectionPool <p>Whether to enable connection pool: <br>yes,no</p>
+     * @param string $ConnectionPoolType <p>Connection pool type: <br>SessionConnectionPool</p>
+     * @param integer $ConnectionPoolTimeOut <p>Connection pool time.<br>Optional range: 0–300 (seconds)</p>
+     * @param boolean $ApNodeAsRoNode <p>Whether to treat the libra node as an ordinary RO node</p>
+     * @param boolean $ApQueryToOtherNode <p>Whether to forward to other nodes when a libra node fault occurs</p>
+     * @param string $LoadBalanceMode <p>Load balancing mode</p><p>Enumeration values:</p><ul><li>static: Static load</li><li>dynamic: Dynamic load</li></ul>
+     * @param boolean $TransAllSplit <p>Whether to enable full transactional split. In a transaction, split the reads before and after the write to different instances for execution.</p>
      */
     function __construct()
     {
@@ -237,6 +253,22 @@ class ModifyProxyRwSplitRequest extends AbstractModel
 
         if (array_key_exists("ConnectionPoolTimeOut",$param) and $param["ConnectionPoolTimeOut"] !== null) {
             $this->ConnectionPoolTimeOut = $param["ConnectionPoolTimeOut"];
+        }
+
+        if (array_key_exists("ApNodeAsRoNode",$param) and $param["ApNodeAsRoNode"] !== null) {
+            $this->ApNodeAsRoNode = $param["ApNodeAsRoNode"];
+        }
+
+        if (array_key_exists("ApQueryToOtherNode",$param) and $param["ApQueryToOtherNode"] !== null) {
+            $this->ApQueryToOtherNode = $param["ApQueryToOtherNode"];
+        }
+
+        if (array_key_exists("LoadBalanceMode",$param) and $param["LoadBalanceMode"] !== null) {
+            $this->LoadBalanceMode = $param["LoadBalanceMode"];
+        }
+
+        if (array_key_exists("TransAllSplit",$param) and $param["TransAllSplit"] !== null) {
+            $this->TransAllSplit = $param["TransAllSplit"];
         }
     }
 }

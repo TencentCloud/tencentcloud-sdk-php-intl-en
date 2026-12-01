@@ -18,28 +18,40 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Subapplication information.
+ * Sub-application information.
  *
  * @method integer getSubAppId() Obtain Subapplication ID.
  * @method void setSubAppId(integer $SubAppId) Set Subapplication ID.
- * @method string getSubAppIdName() Obtain The subapplication name.
- * @method void setSubAppIdName(string $SubAppIdName) Set The subapplication name.
- * @method string getDescription() Obtain Subapplication overview.
- * @method void setDescription(string $Description) Set Subapplication overview.
- * @method string getCreateTime() Obtain Subapplication creation time of task in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setCreateTime(string $CreateTime) Set Subapplication creation time of task in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getSubAppIdName() Obtain Subapplication name.
+ * @method void setSubAppIdName(string $SubAppIdName) Set Subapplication name.
+ * @method string getDescription() Obtain Sub-application description.
+ * @method void setDescription(string $Description) Set Sub-application description.
+ * @method string getCreateTime() Obtain Subapplication creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setCreateTime(string $CreateTime) Set Subapplication creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  * @method string getStatus() Obtain Subapplication status. Valid values:
-<li>On: enabled</li>
+<li>On: enabled;</li>
 <li>Off: disabled</li>
-<li>Destroying: terminating</li>
-<li>Destroyed: terminated</li>
+<li>Destroying: Being destroyed.</li>
+<li>Destroyed: completion of destruction.</li>
  * @method void setStatus(string $Status) Set Subapplication status. Valid values:
-<li>On: enabled</li>
+<li>On: enabled;</li>
 <li>Off: disabled</li>
-<li>Destroying: terminating</li>
-<li>Destroyed: terminated</li>
- * @method string getName() Obtain The subapplication name. This parameter is not recommended. Please use `SubAppIdName` instead.
- * @method void setName(string $Name) Set The subapplication name. This parameter is not recommended. Please use `SubAppIdName` instead.
+<li>Destroying: Being destroyed.</li>
+<li>Destroyed: completion of destruction.</li>
+ * @method string getName() Obtain Subapplication name (this field is not recommended; use the new subapplication name field SubAppIdName instead).
+ * @method void setName(string $Name) Set Subapplication name (this field is not recommended; use the new subapplication name field SubAppIdName instead).
+ * @method string getMode() Obtain Application mode. Valid values:
+- fileid: FileID mode only
+- - fileid+path: FileID & Path mode
+Leave empty to select FileID-only mode by default.
+ * @method void setMode(string $Mode) Set Application mode. Valid values:
+- fileid: FileID mode only
+- - fileid+path: FileID & Path mode
+Leave empty to select FileID-only mode by default.
+ * @method array getStorageRegions() Obtain Storage region where the sub-application is enabled.
+ * @method void setStorageRegions(array $StorageRegions) Set Storage region where the sub-application is enabled.
+ * @method array getTags() Obtain tag bound to the sub-application.
+ * @method void setTags(array $Tags) Set tag bound to the sub-application.
  */
 class SubAppIdInfo extends AbstractModel
 {
@@ -49,45 +61,69 @@ class SubAppIdInfo extends AbstractModel
     public $SubAppId;
 
     /**
-     * @var string The subapplication name.
+     * @var string Subapplication name.
      */
     public $SubAppIdName;
 
     /**
-     * @var string Subapplication overview.
+     * @var string Sub-application description.
      */
     public $Description;
 
     /**
-     * @var string Subapplication creation time of task in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Subapplication creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $CreateTime;
 
     /**
      * @var string Subapplication status. Valid values:
-<li>On: enabled</li>
+<li>On: enabled;</li>
 <li>Off: disabled</li>
-<li>Destroying: terminating</li>
-<li>Destroyed: terminated</li>
+<li>Destroying: Being destroyed.</li>
+<li>Destroyed: completion of destruction.</li>
      */
     public $Status;
 
     /**
-     * @var string The subapplication name. This parameter is not recommended. Please use `SubAppIdName` instead.
+     * @var string Subapplication name (this field is not recommended; use the new subapplication name field SubAppIdName instead).
      */
     public $Name;
 
     /**
+     * @var string Application mode. Valid values:
+- fileid: FileID mode only
+- - fileid+path: FileID & Path mode
+Leave empty to select FileID-only mode by default.
+     */
+    public $Mode;
+
+    /**
+     * @var array Storage region where the sub-application is enabled.
+     */
+    public $StorageRegions;
+
+    /**
+     * @var array tag bound to the sub-application.
+     */
+    public $Tags;
+
+    /**
      * @param integer $SubAppId Subapplication ID.
-     * @param string $SubAppIdName The subapplication name.
-     * @param string $Description Subapplication overview.
-     * @param string $CreateTime Subapplication creation time of task in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $SubAppIdName Subapplication name.
+     * @param string $Description Sub-application description.
+     * @param string $CreateTime Subapplication creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      * @param string $Status Subapplication status. Valid values:
-<li>On: enabled</li>
+<li>On: enabled;</li>
 <li>Off: disabled</li>
-<li>Destroying: terminating</li>
-<li>Destroyed: terminated</li>
-     * @param string $Name The subapplication name. This parameter is not recommended. Please use `SubAppIdName` instead.
+<li>Destroying: Being destroyed.</li>
+<li>Destroyed: completion of destruction.</li>
+     * @param string $Name Subapplication name (this field is not recommended; use the new subapplication name field SubAppIdName instead).
+     * @param string $Mode Application mode. Valid values:
+- fileid: FileID mode only
+- - fileid+path: FileID & Path mode
+Leave empty to select FileID-only mode by default.
+     * @param array $StorageRegions Storage region where the sub-application is enabled.
+     * @param array $Tags tag bound to the sub-application.
      */
     function __construct()
     {
@@ -124,6 +160,23 @@ class SubAppIdInfo extends AbstractModel
 
         if (array_key_exists("Name",$param) and $param["Name"] !== null) {
             $this->Name = $param["Name"];
+        }
+
+        if (array_key_exists("Mode",$param) and $param["Mode"] !== null) {
+            $this->Mode = $param["Mode"];
+        }
+
+        if (array_key_exists("StorageRegions",$param) and $param["StorageRegions"] !== null) {
+            $this->StorageRegions = $param["StorageRegions"];
+        }
+
+        if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {
+            $this->Tags = [];
+            foreach ($param["Tags"] as $key => $value){
+                $obj = new ResourceTag();
+                $obj->deserialize($value);
+                array_push($this->Tags, $obj);
+            }
         }
     }
 }

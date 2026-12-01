@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeScanTaskList request structure.
  *
- * @method Filter getFilter() Obtain Filter conditions
- * @method void setFilter(Filter $Filter) Set Filter conditions
- * @method array getTags() Obtain Tags
- * @method void setTags(array $Tags) Set Tags
+ * @method array getMemberId() Obtain Group Account Member ID
+ * @method void setMemberId(array $MemberId) Set Group Account Member ID
+ * @method Filter getFilter() Obtain Filtered Content
+ * @method void setFilter(Filter $Filter) Set Filtered Content
+ * @method array getTags() Obtain Tag.
+ * @method void setTags(array $Tags) Set Tag.
  */
 class DescribeScanTaskListRequest extends AbstractModel
 {
     /**
-     * @var Filter Filter conditions
+     * @var array Group Account Member ID
+     */
+    public $MemberId;
+
+    /**
+     * @var Filter Filtered Content
      */
     public $Filter;
 
     /**
-     * @var array Tags
+     * @var array Tag.
      */
     public $Tags;
 
     /**
-     * @param Filter $Filter Filter conditions
-     * @param array $Tags Tags
+     * @param array $MemberId Group Account Member ID
+     * @param Filter $Filter Filtered Content
+     * @param array $Tags Tag.
      */
     function __construct()
     {
@@ -54,6 +62,10 @@ class DescribeScanTaskListRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
+        }
+
         if (array_key_exists("Filter",$param) and $param["Filter"] !== null) {
             $this->Filter = new Filter();
             $this->Filter->deserialize($param["Filter"]);

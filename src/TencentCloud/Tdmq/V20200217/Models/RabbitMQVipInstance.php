@@ -18,156 +18,212 @@ namespace TencentCloud\Tdmq\V20200217\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * TDMQ for RabbitMQ exclusive instance information
+ * RabbitMQ managed instance information.
  *
- * @method string getInstanceId() Obtain Instance ID
- * @method void setInstanceId(string $InstanceId) Set Instance ID
- * @method string getInstanceName() Obtain Instance name
- * @method void setInstanceName(string $InstanceName) Set Instance name
- * @method string getInstanceVersion() Obtain Instance version
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setInstanceVersion(string $InstanceVersion) Set Instance version
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method integer getStatus() Obtain Instance status. Valid values: `0` (Creating), `1` (Normal), `2` (Isolated), `3` (Terminated), `4` (Abnormal), `5` (Delivery failed).
- * @method void setStatus(integer $Status) Set Instance status. Valid values: `0` (Creating), `1` (Normal), `2` (Isolated), `3` (Terminated), `4` (Abnormal), `5` (Delivery failed).
- * @method integer getNodeCount() Obtain Number of nodes
- * @method void setNodeCount(integer $NodeCount) Set Number of nodes
- * @method string getConfigDisplay() Obtain Instance specification name
- * @method void setConfigDisplay(string $ConfigDisplay) Set Instance specification name
- * @method integer getMaxTps() Obtain Peak TPS
- * @method void setMaxTps(integer $MaxTps) Set Peak TPS
- * @method integer getMaxBandWidth() Obtain Peak bandwidth in Mbps
- * @method void setMaxBandWidth(integer $MaxBandWidth) Set Peak bandwidth in Mbps
- * @method integer getMaxStorage() Obtain Storage capacity in GB
- * @method void setMaxStorage(integer $MaxStorage) Set Storage capacity in GB
- * @method integer getExpireTime() Obtain Instance expiration time in milliseconds
- * @method void setExpireTime(integer $ExpireTime) Set Instance expiration time in milliseconds
- * @method integer getAutoRenewFlag() Obtain Renewal mode. Valid values: `0` (Manual renewal, which is the default mode), `1` (Auto-renewal), `2` (Manual renewal, which is specified by users).
- * @method void setAutoRenewFlag(integer $AutoRenewFlag) Set Renewal mode. Valid values: `0` (Manual renewal, which is the default mode), `1` (Auto-renewal), `2` (Manual renewal, which is specified by users).
- * @method integer getPayMode() Obtain Payment mode. `0`: Postpaid; `1`: Prepaid.
- * @method void setPayMode(integer $PayMode) Set Payment mode. `0`: Postpaid; `1`: Prepaid.
- * @method string getRemark() Obtain Remarks
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setRemark(string $Remark) Set Remarks
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method string getSpecName() Obtain Instance specification ID
- * @method void setSpecName(string $SpecName) Set Instance specification ID
- * @method string getExceptionInformation() Obtain Cluster exception
+ * @method string getInstanceId() Obtain <p>Instance ID</p>
+ * @method void setInstanceId(string $InstanceId) Set <p>Instance ID</p>
+ * @method string getInstanceName() Obtain <p>Instance name</p>
+ * @method void setInstanceName(string $InstanceName) Set <p>Instance name</p>
+ * @method string getInstanceVersion() Obtain <p>Instance version</p>
+ * @method void setInstanceVersion(string $InstanceVersion) Set <p>Instance version</p>
+ * @method integer getStatus() Obtain <p>Instance status. 0 indicates creating in progress, 1 indicates normal, 2 indicates isolated, 3 indicates terminated, 4 - abnormal, 5 - delivery failed</p>
+ * @method void setStatus(integer $Status) Set <p>Instance status. 0 indicates creating in progress, 1 indicates normal, 2 indicates isolated, 3 indicates terminated, 4 - abnormal, 5 - delivery failed</p>
+ * @method integer getNodeCount() Obtain <p>Node count</p>
+ * @method void setNodeCount(integer $NodeCount) Set <p>Node count</p>
+ * @method string getConfigDisplay() Obtain <p>Instance configuration specification name</p>
+ * @method void setConfigDisplay(string $ConfigDisplay) Set <p>Instance configuration specification name</p>
+ * @method integer getMaxTps() Obtain <p>Peak TPS</p>
+ * @method void setMaxTps(integer $MaxTps) Set <p>Peak TPS</p>
+ * @method integer getMaxBandWidth() Obtain <p>Peak bandwidth in Mbps</p>
+ * @method void setMaxBandWidth(integer $MaxBandWidth) Set <p>Peak bandwidth in Mbps</p>
+ * @method integer getMaxStorage() Obtain <p>Storage capacity in GB</p>
+ * @method void setMaxStorage(integer $MaxStorage) Set <p>Storage capacity in GB</p>
+ * @method integer getExpireTime() Obtain <p>Instance expiration time. The value is 0 for pay-as-you-go instances, in milliseconds. unix timestamp.</p>
+ * @method void setExpireTime(integer $ExpireTime) Set <p>Instance expiration time. The value is 0 for pay-as-you-go instances, in milliseconds. unix timestamp.</p>
+ * @method integer getAutoRenewFlag() Obtain <p>Auto-renewal flag. 0 means default state (not set by the user, i.e., initial state is manual renewal), 1 means auto-renew, 2 means explicitly no auto-renew (set by the user)</p>
+ * @method void setAutoRenewFlag(integer $AutoRenewFlag) Set <p>Auto-renewal flag. 0 means default state (not set by the user, i.e., initial state is manual renewal), 1 means auto-renew, 2 means explicitly no auto-renew (set by the user)</p>
+ * @method integer getPayMode() Obtain <p>1 indicates prepaid mode, 0 indicates postpaid</p>
+ * @method void setPayMode(integer $PayMode) Set <p>1 indicates prepaid mode, 0 indicates postpaid</p>
+ * @method string getRemark() Obtain <p>Remark information</p>
+ * @method void setRemark(string $Remark) Set <p>Remark information</p>
+ * @method string getSpecName() Obtain <p>Node specification of the cluster with corresponding flag:<br>2C8G: rabbit-vip-profession-2c8g<br>4C16G: rabbit-vip-profession-4c16g<br>8C32G: rabbit-vip-profession-8c32g<br>16C32G: rabbit-vip-basic-4<br>16C64G: rabbit-vip-profession-16c64g<br>2C4G: rabbit-vip-basic-5<br>4C8G: rabbit-vip-basic-1<br>8C16G (sold out): rabbit-vip-basic-2<br>Defaults to 4C8G: rabbit-vip-basic-1 if not specified</p>
+ * @method void setSpecName(string $SpecName) Set <p>Node specification of the cluster with corresponding flag:<br>2C8G: rabbit-vip-profession-2c8g<br>4C16G: rabbit-vip-profession-4c16g<br>8C32G: rabbit-vip-profession-8c32g<br>16C32G: rabbit-vip-basic-4<br>16C64G: rabbit-vip-profession-16c64g<br>2C4G: rabbit-vip-basic-5<br>4C8G: rabbit-vip-basic-1<br>8C16G (sold out): rabbit-vip-basic-2<br>Defaults to 4C8G: rabbit-vip-basic-1 if not specified</p>
+ * @method string getExceptionInformation() Obtain <p>Cluster exception information</p>
 Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setExceptionInformation(string $ExceptionInformation) Set Cluster exception
+ * @method void setExceptionInformation(string $ExceptionInformation) Set <p>Cluster exception information</p>
 Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getClusterStatus() Obtain Instance status. Valid values: `0` (Creating), `1` (Normal), `2` (Isolated), `3` (Terminated), `4` (Abnormal), `5` (Delivery failed).
-This parameter is used to display the instance status additionally and distinguish from the `Status` parameter.
- * @method void setClusterStatus(integer $ClusterStatus) Set Instance status. Valid values: `0` (Creating), `1` (Normal), `2` (Isolated), `3` (Terminated), `4` (Abnormal), `5` (Delivery failed).
-This parameter is used to display the instance status additionally and distinguish from the `Status` parameter.
+ * @method integer getClusterStatus() Obtain <p>Instance status. 0 indicates creating in progress, 1 indicates normal, 2 indicates isolated, 3 indicates terminated, 4 - abnormal, 5 - delivery failed<br>To separate from the billing area, enable an additional status bit for display.</p>
+ * @method void setClusterStatus(integer $ClusterStatus) Set <p>Instance status. 0 indicates creating in progress, 1 indicates normal, 2 indicates isolated, 3 indicates terminated, 4 - abnormal, 5 - delivery failed<br>To separate from the billing area, enable an additional status bit for display.</p>
+ * @method string getPublicAccessEndpoint() Obtain <p>public network access point</p>
+Note: This field may return null, indicating that no valid values can be obtained.
+ * @method void setPublicAccessEndpoint(string $PublicAccessEndpoint) Set <p>public network access point</p>
+Note: This field may return null, indicating that no valid values can be obtained.
+ * @method array getVpcs() Obtain <p>VPC access point list</p>
+ * @method void setVpcs(array $Vpcs) Set <p>VPC access point list</p>
+ * @method integer getCreateTime() Obtain <p>Creation time in milliseconds. unix timestamp</p>
+ * @method void setCreateTime(integer $CreateTime) Set <p>Creation time in milliseconds. unix timestamp</p>
+ * @method integer getInstanceType() Obtain <p>Instance type</p><p>Enumeration value:</p><ul><li>0: Managed version instance</li></ul>
+ * @method void setInstanceType(integer $InstanceType) Set <p>Instance type</p><p>Enumeration value:</p><ul><li>0: Managed version instance</li></ul>
+ * @method integer getIsolatedTime() Obtain <p>Isolation time in milliseconds. unix timestamp</p>
+ * @method void setIsolatedTime(integer $IsolatedTime) Set <p>Isolation time in milliseconds. unix timestamp</p>
+ * @method boolean getEnableDeletionProtection() Obtain <p>Whether deletion protection is enabled</p>
+ * @method void setEnableDeletionProtection(boolean $EnableDeletionProtection) Set <p>Whether deletion protection is enabled</p>
+ * @method array getTags() Obtain <p>Tag list</p>
+ * @method void setTags(array $Tags) Set <p>Tag list</p>
+ * @method string getPublicStreamAccessEndpoint() Obtain <p>public data stream Stream access point</p>
+ * @method void setPublicStreamAccessEndpoint(string $PublicStreamAccessEndpoint) Set <p>public data stream Stream access point</p>
  */
 class RabbitMQVipInstance extends AbstractModel
 {
     /**
-     * @var string Instance ID
+     * @var string <p>Instance ID</p>
      */
     public $InstanceId;
 
     /**
-     * @var string Instance name
+     * @var string <p>Instance name</p>
      */
     public $InstanceName;
 
     /**
-     * @var string Instance version
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var string <p>Instance version</p>
      */
     public $InstanceVersion;
 
     /**
-     * @var integer Instance status. Valid values: `0` (Creating), `1` (Normal), `2` (Isolated), `3` (Terminated), `4` (Abnormal), `5` (Delivery failed).
+     * @var integer <p>Instance status. 0 indicates creating in progress, 1 indicates normal, 2 indicates isolated, 3 indicates terminated, 4 - abnormal, 5 - delivery failed</p>
      */
     public $Status;
 
     /**
-     * @var integer Number of nodes
+     * @var integer <p>Node count</p>
      */
     public $NodeCount;
 
     /**
-     * @var string Instance specification name
+     * @var string <p>Instance configuration specification name</p>
      */
     public $ConfigDisplay;
 
     /**
-     * @var integer Peak TPS
+     * @var integer <p>Peak TPS</p>
      */
     public $MaxTps;
 
     /**
-     * @var integer Peak bandwidth in Mbps
+     * @var integer <p>Peak bandwidth in Mbps</p>
      */
     public $MaxBandWidth;
 
     /**
-     * @var integer Storage capacity in GB
+     * @var integer <p>Storage capacity in GB</p>
      */
     public $MaxStorage;
 
     /**
-     * @var integer Instance expiration time in milliseconds
+     * @var integer <p>Instance expiration time. The value is 0 for pay-as-you-go instances, in milliseconds. unix timestamp.</p>
      */
     public $ExpireTime;
 
     /**
-     * @var integer Renewal mode. Valid values: `0` (Manual renewal, which is the default mode), `1` (Auto-renewal), `2` (Manual renewal, which is specified by users).
+     * @var integer <p>Auto-renewal flag. 0 means default state (not set by the user, i.e., initial state is manual renewal), 1 means auto-renew, 2 means explicitly no auto-renew (set by the user)</p>
      */
     public $AutoRenewFlag;
 
     /**
-     * @var integer Payment mode. `0`: Postpaid; `1`: Prepaid.
+     * @var integer <p>1 indicates prepaid mode, 0 indicates postpaid</p>
      */
     public $PayMode;
 
     /**
-     * @var string Remarks
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var string <p>Remark information</p>
      */
     public $Remark;
 
     /**
-     * @var string Instance specification ID
+     * @var string <p>Node specification of the cluster with corresponding flag:<br>2C8G: rabbit-vip-profession-2c8g<br>4C16G: rabbit-vip-profession-4c16g<br>8C32G: rabbit-vip-profession-8c32g<br>16C32G: rabbit-vip-basic-4<br>16C64G: rabbit-vip-profession-16c64g<br>2C4G: rabbit-vip-basic-5<br>4C8G: rabbit-vip-basic-1<br>8C16G (sold out): rabbit-vip-basic-2<br>Defaults to 4C8G: rabbit-vip-basic-1 if not specified</p>
      */
     public $SpecName;
 
     /**
-     * @var string Cluster exception
+     * @var string <p>Cluster exception information</p>
 Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $ExceptionInformation;
 
     /**
-     * @var integer Instance status. Valid values: `0` (Creating), `1` (Normal), `2` (Isolated), `3` (Terminated), `4` (Abnormal), `5` (Delivery failed).
-This parameter is used to display the instance status additionally and distinguish from the `Status` parameter.
+     * @var integer <p>Instance status. 0 indicates creating in progress, 1 indicates normal, 2 indicates isolated, 3 indicates terminated, 4 - abnormal, 5 - delivery failed<br>To separate from the billing area, enable an additional status bit for display.</p>
      */
     public $ClusterStatus;
 
     /**
-     * @param string $InstanceId Instance ID
-     * @param string $InstanceName Instance name
-     * @param string $InstanceVersion Instance version
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param integer $Status Instance status. Valid values: `0` (Creating), `1` (Normal), `2` (Isolated), `3` (Terminated), `4` (Abnormal), `5` (Delivery failed).
-     * @param integer $NodeCount Number of nodes
-     * @param string $ConfigDisplay Instance specification name
-     * @param integer $MaxTps Peak TPS
-     * @param integer $MaxBandWidth Peak bandwidth in Mbps
-     * @param integer $MaxStorage Storage capacity in GB
-     * @param integer $ExpireTime Instance expiration time in milliseconds
-     * @param integer $AutoRenewFlag Renewal mode. Valid values: `0` (Manual renewal, which is the default mode), `1` (Auto-renewal), `2` (Manual renewal, which is specified by users).
-     * @param integer $PayMode Payment mode. `0`: Postpaid; `1`: Prepaid.
-     * @param string $Remark Remarks
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param string $SpecName Instance specification ID
-     * @param string $ExceptionInformation Cluster exception
+     * @var string <p>public network access point</p>
 Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $ClusterStatus Instance status. Valid values: `0` (Creating), `1` (Normal), `2` (Isolated), `3` (Terminated), `4` (Abnormal), `5` (Delivery failed).
-This parameter is used to display the instance status additionally and distinguish from the `Status` parameter.
+     */
+    public $PublicAccessEndpoint;
+
+    /**
+     * @var array <p>VPC access point list</p>
+     */
+    public $Vpcs;
+
+    /**
+     * @var integer <p>Creation time in milliseconds. unix timestamp</p>
+     */
+    public $CreateTime;
+
+    /**
+     * @var integer <p>Instance type</p><p>Enumeration value:</p><ul><li>0: Managed version instance</li></ul>
+     */
+    public $InstanceType;
+
+    /**
+     * @var integer <p>Isolation time in milliseconds. unix timestamp</p>
+     */
+    public $IsolatedTime;
+
+    /**
+     * @var boolean <p>Whether deletion protection is enabled</p>
+     */
+    public $EnableDeletionProtection;
+
+    /**
+     * @var array <p>Tag list</p>
+     */
+    public $Tags;
+
+    /**
+     * @var string <p>public data stream Stream access point</p>
+     */
+    public $PublicStreamAccessEndpoint;
+
+    /**
+     * @param string $InstanceId <p>Instance ID</p>
+     * @param string $InstanceName <p>Instance name</p>
+     * @param string $InstanceVersion <p>Instance version</p>
+     * @param integer $Status <p>Instance status. 0 indicates creating in progress, 1 indicates normal, 2 indicates isolated, 3 indicates terminated, 4 - abnormal, 5 - delivery failed</p>
+     * @param integer $NodeCount <p>Node count</p>
+     * @param string $ConfigDisplay <p>Instance configuration specification name</p>
+     * @param integer $MaxTps <p>Peak TPS</p>
+     * @param integer $MaxBandWidth <p>Peak bandwidth in Mbps</p>
+     * @param integer $MaxStorage <p>Storage capacity in GB</p>
+     * @param integer $ExpireTime <p>Instance expiration time. The value is 0 for pay-as-you-go instances, in milliseconds. unix timestamp.</p>
+     * @param integer $AutoRenewFlag <p>Auto-renewal flag. 0 means default state (not set by the user, i.e., initial state is manual renewal), 1 means auto-renew, 2 means explicitly no auto-renew (set by the user)</p>
+     * @param integer $PayMode <p>1 indicates prepaid mode, 0 indicates postpaid</p>
+     * @param string $Remark <p>Remark information</p>
+     * @param string $SpecName <p>Node specification of the cluster with corresponding flag:<br>2C8G: rabbit-vip-profession-2c8g<br>4C16G: rabbit-vip-profession-4c16g<br>8C32G: rabbit-vip-profession-8c32g<br>16C32G: rabbit-vip-basic-4<br>16C64G: rabbit-vip-profession-16c64g<br>2C4G: rabbit-vip-basic-5<br>4C8G: rabbit-vip-basic-1<br>8C16G (sold out): rabbit-vip-basic-2<br>Defaults to 4C8G: rabbit-vip-basic-1 if not specified</p>
+     * @param string $ExceptionInformation <p>Cluster exception information</p>
+Note: This field may return null, indicating that no valid values can be obtained.
+     * @param integer $ClusterStatus <p>Instance status. 0 indicates creating in progress, 1 indicates normal, 2 indicates isolated, 3 indicates terminated, 4 - abnormal, 5 - delivery failed<br>To separate from the billing area, enable an additional status bit for display.</p>
+     * @param string $PublicAccessEndpoint <p>public network access point</p>
+Note: This field may return null, indicating that no valid values can be obtained.
+     * @param array $Vpcs <p>VPC access point list</p>
+     * @param integer $CreateTime <p>Creation time in milliseconds. unix timestamp</p>
+     * @param integer $InstanceType <p>Instance type</p><p>Enumeration value:</p><ul><li>0: Managed version instance</li></ul>
+     * @param integer $IsolatedTime <p>Isolation time in milliseconds. unix timestamp</p>
+     * @param boolean $EnableDeletionProtection <p>Whether deletion protection is enabled</p>
+     * @param array $Tags <p>Tag list</p>
+     * @param string $PublicStreamAccessEndpoint <p>public data stream Stream access point</p>
      */
     function __construct()
     {
@@ -244,6 +300,48 @@ This parameter is used to display the instance status additionally and distingui
 
         if (array_key_exists("ClusterStatus",$param) and $param["ClusterStatus"] !== null) {
             $this->ClusterStatus = $param["ClusterStatus"];
+        }
+
+        if (array_key_exists("PublicAccessEndpoint",$param) and $param["PublicAccessEndpoint"] !== null) {
+            $this->PublicAccessEndpoint = $param["PublicAccessEndpoint"];
+        }
+
+        if (array_key_exists("Vpcs",$param) and $param["Vpcs"] !== null) {
+            $this->Vpcs = [];
+            foreach ($param["Vpcs"] as $key => $value){
+                $obj = new VpcEndpointInfo();
+                $obj->deserialize($value);
+                array_push($this->Vpcs, $obj);
+            }
+        }
+
+        if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {
+            $this->CreateTime = $param["CreateTime"];
+        }
+
+        if (array_key_exists("InstanceType",$param) and $param["InstanceType"] !== null) {
+            $this->InstanceType = $param["InstanceType"];
+        }
+
+        if (array_key_exists("IsolatedTime",$param) and $param["IsolatedTime"] !== null) {
+            $this->IsolatedTime = $param["IsolatedTime"];
+        }
+
+        if (array_key_exists("EnableDeletionProtection",$param) and $param["EnableDeletionProtection"] !== null) {
+            $this->EnableDeletionProtection = $param["EnableDeletionProtection"];
+        }
+
+        if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {
+            $this->Tags = [];
+            foreach ($param["Tags"] as $key => $value){
+                $obj = new Tag();
+                $obj->deserialize($value);
+                array_push($this->Tags, $obj);
+            }
+        }
+
+        if (array_key_exists("PublicStreamAccessEndpoint",$param) and $param["PublicStreamAccessEndpoint"] !== null) {
+            $this->PublicStreamAccessEndpoint = $param["PublicStreamAccessEndpoint"];
         }
     }
 }

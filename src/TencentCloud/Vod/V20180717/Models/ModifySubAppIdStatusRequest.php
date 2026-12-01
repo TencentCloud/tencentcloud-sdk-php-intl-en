@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifySubAppIdStatus request structure.
  *
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getStatus() Obtain Subapplication status. Valid values:
-<li>On: enabled</li>
+ * @method integer getSubAppId() Obtain <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</b>
+ * @method string getStatus() Obtain App status. Valid values:
+<li>On: enabled.</li>
 <li>Off: disabled</li>
-<li>Destroyed: terminated</li>
-You cannot enable a subapplication whose status is "Destroying". You can enable it after it was terminated.
- * @method void setStatus(string $Status) Set Subapplication status. Valid values:
-<li>On: enabled</li>
+<li>Destroyed: Terminated.</li>
+If the current status is `Destoying`, the enable operation is not allowed. You have to wait until the destruction is completed before you can re-enable it.
+ * @method void setStatus(string $Status) Set App status. Valid values:
+<li>On: enabled.</li>
 <li>Off: disabled</li>
-<li>Destroyed: terminated</li>
-You cannot enable a subapplication whose status is "Destroying". You can enable it after it was terminated.
+<li>Destroyed: Terminated.</li>
+If the current status is `Destoying`, the enable operation is not allowed. You have to wait until the destruction is completed before you can re-enable it.
  */
 class ModifySubAppIdStatusRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</b>
      */
     public $SubAppId;
 
     /**
-     * @var string Subapplication status. Valid values:
-<li>On: enabled</li>
+     * @var string App status. Valid values:
+<li>On: enabled.</li>
 <li>Off: disabled</li>
-<li>Destroyed: terminated</li>
-You cannot enable a subapplication whose status is "Destroying". You can enable it after it was terminated.
+<li>Destroyed: Terminated.</li>
+If the current status is `Destoying`, the enable operation is not allowed. You have to wait until the destruction is completed before you can re-enable it.
      */
     public $Status;
 
     /**
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $Status Subapplication status. Valid values:
-<li>On: enabled</li>
+     * @param integer $SubAppId <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</b>
+     * @param string $Status App status. Valid values:
+<li>On: enabled.</li>
 <li>Off: disabled</li>
-<li>Destroyed: terminated</li>
-You cannot enable a subapplication whose status is "Destroying". You can enable it after it was terminated.
+<li>Destroyed: Terminated.</li>
+If the current status is `Destoying`, the enable operation is not allowed. You have to wait until the destruction is completed before you can re-enable it.
      */
     function __construct()
     {

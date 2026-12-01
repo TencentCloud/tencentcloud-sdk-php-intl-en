@@ -18,31 +18,27 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- *  
+ * Mini Program Audio and Video review information unit
  *
- * @method integer getDefinition() Obtain Template ID, which is the ID of the transcoding template corresponding to the video published on WeChat Mini Program. 0 represents the source video.
- * @method void setDefinition(integer $Definition) Set Template ID, which is the ID of the transcoding template corresponding to the video published on WeChat Mini Program. 0 represents the source video.
+ * @method integer getDefinition() Obtain Template ID. The transcoding template ID corresponding to the video released in the mini program. 0 indicates the original video.
+ * @method void setDefinition(integer $Definition) Set Template ID. The transcoding template ID corresponding to the video released in the mini program. 0 indicates the original video.
  * @method MediaMetaData getMetaData() Obtain Video metadata.
  * @method void setMetaData(MediaMetaData $MetaData) Set Video metadata.
- * @method string getUrl() Obtain Video playback address for WeChat Mini Program audit
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setUrl(string $Url) Set Video playback address for WeChat Mini Program audit
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getReviewResult() Obtain Status of video release on WeChat Mini Program
-<li>Pass: succeeded.</li>
-<li>Rejected: rejected.</li>
- * @method void setReviewResult(string $ReviewResult) Set Status of video release on WeChat Mini Program
-<li>Pass: succeeded.</li>
-<li>Rejected: rejected.</li>
- * @method array getReviewSummary() Obtain WeChat Mini Program audit element.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setReviewSummary(array $ReviewSummary) Set WeChat Mini Program audit element.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method string getUrl() Obtain Video playback address for Mini Program Audio and Video review.
+ * @method void setUrl(string $Url) Set Video playback address for Mini Program Audio and Video review.
+ * @method string getReviewResult() Obtain Mini program video publishing status:
+<li>Pass: Succeeded.</li>
+<li>Rejected: failed.</li>
+ * @method void setReviewResult(string $ReviewResult) Set Mini program video publishing status:
+<li>Pass: Succeeded.</li>
+<li>Rejected: failed.</li>
+ * @method array getReviewSummary() Obtain Mini Program Audio and Video review element.
+ * @method void setReviewSummary(array $ReviewSummary) Set Mini Program Audio and Video review element.
  */
 class MediaMiniProgramReviewInfoItem extends AbstractModel
 {
     /**
-     * @var integer Template ID, which is the ID of the transcoding template corresponding to the video published on WeChat Mini Program. 0 represents the source video.
+     * @var integer Template ID. The transcoding template ID corresponding to the video released in the mini program. 0 indicates the original video.
      */
     public $Definition;
 
@@ -52,34 +48,30 @@ class MediaMiniProgramReviewInfoItem extends AbstractModel
     public $MetaData;
 
     /**
-     * @var string Video playback address for WeChat Mini Program audit
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Video playback address for Mini Program Audio and Video review.
      */
     public $Url;
 
     /**
-     * @var string Status of video release on WeChat Mini Program
-<li>Pass: succeeded.</li>
-<li>Rejected: rejected.</li>
+     * @var string Mini program video publishing status:
+<li>Pass: Succeeded.</li>
+<li>Rejected: failed.</li>
      */
     public $ReviewResult;
 
     /**
-     * @var array WeChat Mini Program audit element.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array Mini Program Audio and Video review element.
      */
     public $ReviewSummary;
 
     /**
-     * @param integer $Definition Template ID, which is the ID of the transcoding template corresponding to the video published on WeChat Mini Program. 0 represents the source video.
+     * @param integer $Definition Template ID. The transcoding template ID corresponding to the video released in the mini program. 0 indicates the original video.
      * @param MediaMetaData $MetaData Video metadata.
-     * @param string $Url Video playback address for WeChat Mini Program audit
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $ReviewResult Status of video release on WeChat Mini Program
-<li>Pass: succeeded.</li>
-<li>Rejected: rejected.</li>
-     * @param array $ReviewSummary WeChat Mini Program audit element.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param string $Url Video playback address for Mini Program Audio and Video review.
+     * @param string $ReviewResult Mini program video publishing status:
+<li>Pass: Succeeded.</li>
+<li>Rejected: failed.</li>
+     * @param array $ReviewSummary Mini Program Audio and Video review element.
      */
     function __construct()
     {

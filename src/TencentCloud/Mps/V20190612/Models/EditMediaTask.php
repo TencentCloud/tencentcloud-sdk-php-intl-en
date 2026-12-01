@@ -23,23 +23,23 @@ use TencentCloud\Common\AbstractModel;
  * @method string getTaskId() Obtain Task ID.
  * @method void setTaskId(string $TaskId) Set Task ID.
  * @method string getStatus() Obtain Task status. Valid values:
-<li>PROCESSING: processing;</li>
-<li>FINISH: completed.</li>
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
  * @method void setStatus(string $Status) Set Task status. Valid values:
-<li>PROCESSING: processing;</li>
-<li>FINISH: completed.</li>
- * @method integer getErrCode() Obtain Error code
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+ * @method integer getErrCode() Obtain Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
- * @method void setErrCode(integer $ErrCode) Set Error code
+<li>Other values: Failed.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
+<li>Other values: Failed.</li>
  * @method string getMessage() Obtain Error message.
  * @method void setMessage(string $Message) Set Error message.
- * @method EditMediaTaskInput getInput() Obtain Input of video editing task.
- * @method void setInput(EditMediaTaskInput $Input) Set Input of video editing task.
- * @method EditMediaTaskOutput getOutput() Obtain Output of video editing task.
- * @method void setOutput(EditMediaTaskOutput $Output) Set Output of video editing task.
+ * @method EditMediaTaskInput getInput() Obtain Input for a video editing task.
+ * @method void setInput(EditMediaTaskInput $Input) Set Input for a video editing task.
+ * @method EditMediaTaskOutput getOutput() Obtain Output of the video editing task.
+ * @method void setOutput(EditMediaTaskOutput $Output) Set Output of the video editing task.
  */
 class EditMediaTask extends AbstractModel
 {
@@ -50,15 +50,15 @@ class EditMediaTask extends AbstractModel
 
     /**
      * @var string Task status. Valid values:
-<li>PROCESSING: processing;</li>
-<li>FINISH: completed.</li>
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
      */
     public $Status;
 
     /**
-     * @var integer Error code
+     * @var integer Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
+<li>Other values: Failed.</li>
      */
     public $ErrCode;
 
@@ -68,26 +68,26 @@ class EditMediaTask extends AbstractModel
     public $Message;
 
     /**
-     * @var EditMediaTaskInput Input of video editing task.
+     * @var EditMediaTaskInput Input for a video editing task.
      */
     public $Input;
 
     /**
-     * @var EditMediaTaskOutput Output of video editing task.
+     * @var EditMediaTaskOutput Output of the video editing task.
      */
     public $Output;
 
     /**
      * @param string $TaskId Task ID.
      * @param string $Status Task status. Valid values:
-<li>PROCESSING: processing;</li>
-<li>FINISH: completed.</li>
-     * @param integer $ErrCode Error code
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+     * @param integer $ErrCode Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
+<li>Other values: Failed.</li>
      * @param string $Message Error message.
-     * @param EditMediaTaskInput $Input Input of video editing task.
-     * @param EditMediaTaskOutput $Output Output of video editing task.
+     * @param EditMediaTaskInput $Input Input for a video editing task.
+     * @param EditMediaTaskOutput $Output Output of the video editing task.
      */
     function __construct()
     {

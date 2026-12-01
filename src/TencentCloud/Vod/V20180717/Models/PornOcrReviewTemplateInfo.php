@@ -18,44 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Parameters for OCR-based recognition of pornographic content
+ * Task control parameters for text recognition involving offensive content
  *
- * @method string getSwitch() Obtain Whether to enable OCR-based recognition of pornographic content. Valid values:
-<li>ON</li>
-<li>OFF</li>
- * @method void setSwitch(string $Switch) Set Whether to enable OCR-based recognition of pornographic content. Valid values:
-<li>ON</li>
-<li>OFF</li>
- * @method integer getBlockConfidence() Obtain Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. If this parameter is left empty, `100` will be used by default. Value range: 0-100
- * @method void setBlockConfidence(integer $BlockConfidence) Set Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. If this parameter is left empty, `100` will be used by default. Value range: 0-100
- * @method integer getReviewConfidence() Obtain Confidence score threshold for human review. If this threshold is reached, human review is needed. If this parameter is left empty, `75` will be used by default. Value range: 0-100
- * @method void setReviewConfidence(integer $ReviewConfidence) Set Confidence score threshold for human review. If this threshold is reached, human review is needed. If this parameter is left empty, `75` will be used by default. Value range: 0-100
+ * @method string getSwitch() Obtain Task switch for text recognition involving offensive content. Available values:
+<li>ON: enable the task of text recognition involving offensive content;</li>
+<li>OFF: Disable the task involving text recognition of offensive content.</li>
+ * @method void setSwitch(string $Switch) Set Task switch for text recognition involving offensive content. Available values:
+<li>ON: enable the task of text recognition involving offensive content;</li>
+<li>OFF: Disable the task involving text recognition of offensive content.</li>
+ * @method integer getBlockConfidence() Obtain Threshold score for determining suspected violations. When the review score reaches or exceeds this threshold, it is considered a suspected violation. If not specified, it defaults to 100 points. Value range: 0–100.
+ * @method void setBlockConfidence(integer $BlockConfidence) Set Threshold score for determining suspected violations. When the review score reaches or exceeds this threshold, it is considered a suspected violation. If not specified, it defaults to 100 points. Value range: 0–100.
+ * @method integer getReviewConfidence() Obtain Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is deemed necessary. If not specified, it defaults to 75 points. Value range: 0–100.
+ * @method void setReviewConfidence(integer $ReviewConfidence) Set Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is deemed necessary. If not specified, it defaults to 75 points. Value range: 0–100.
  */
 class PornOcrReviewTemplateInfo extends AbstractModel
 {
     /**
-     * @var string Whether to enable OCR-based recognition of pornographic content. Valid values:
-<li>ON</li>
-<li>OFF</li>
+     * @var string Task switch for text recognition involving offensive content. Available values:
+<li>ON: enable the task of text recognition involving offensive content;</li>
+<li>OFF: Disable the task involving text recognition of offensive content.</li>
      */
     public $Switch;
 
     /**
-     * @var integer Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. If this parameter is left empty, `100` will be used by default. Value range: 0-100
+     * @var integer Threshold score for determining suspected violations. When the review score reaches or exceeds this threshold, it is considered a suspected violation. If not specified, it defaults to 100 points. Value range: 0–100.
      */
     public $BlockConfidence;
 
     /**
-     * @var integer Confidence score threshold for human review. If this threshold is reached, human review is needed. If this parameter is left empty, `75` will be used by default. Value range: 0-100
+     * @var integer Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is deemed necessary. If not specified, it defaults to 75 points. Value range: 0–100.
      */
     public $ReviewConfidence;
 
     /**
-     * @param string $Switch Whether to enable OCR-based recognition of pornographic content. Valid values:
-<li>ON</li>
-<li>OFF</li>
-     * @param integer $BlockConfidence Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. If this parameter is left empty, `100` will be used by default. Value range: 0-100
-     * @param integer $ReviewConfidence Confidence score threshold for human review. If this threshold is reached, human review is needed. If this parameter is left empty, `75` will be used by default. Value range: 0-100
+     * @param string $Switch Task switch for text recognition involving offensive content. Available values:
+<li>ON: enable the task of text recognition involving offensive content;</li>
+<li>OFF: Disable the task involving text recognition of offensive content.</li>
+     * @param integer $BlockConfidence Threshold score for determining suspected violations. When the review score reaches or exceeds this threshold, it is considered a suspected violation. If not specified, it defaults to 100 points. Value range: 0–100.
+     * @param integer $ReviewConfidence Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is deemed necessary. If not specified, it defaults to 75 points. Value range: 0–100.
      */
     function __construct()
     {

@@ -18,180 +18,140 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Intelligent recognition result
+ * Audio/video moderation result
  *
  * @method string getType() Obtain Task type. Valid values:
-<li>`Porn`: porn information recognition in images</li>
-<li>`Terrorism`: terrorism information recognition in images</li>
-<li>`Political`: politically sensitive information recognition in images</li>
-<li>`Porn.Asr`: ASR-based porn information recognition in speech</li>
-<li>`Porn.Ocr`: OCR-based porn information recognition in text</li>
-<li>`Political.Asr`: ASR-based politically sensitive information recognition in speech</li>
-<li>`Political.Ocr`: OCR-based politically sensitive information recognition in text</li>
-<li>`Terrorism.Ocr`: OCR-based terrorism information recognition in text</li>
-<li>`Prohibited.Asr`: ASR-based prohibited information recognition in speech</li>
-<li>`Prohibited.Ocr`: OCR-based prohibited information recognition in text</li>
+<li>Porn: whether image recognition involves offensive content</li>
+<li>Terrorism: image recognition for unsafe information</li>
+<li>Political: Whether image recognition involves inappropriate information</li>
+<li>Porn.Asr: ASR text (text in audio) authentication for whether it involves offensive content</li>
+<li>Porn.Ocr: whether Ocr text identification involves offensive content</li>
+<li>Political.Asr: ASR text (text in audio) authentication whether it involves inappropriate information</li>
+<li>Political.Ocr: whether Ocr text identification involves inappropriate information</li>
+<li>Terrorism.Ocr: whether Ocr text identification involves unsafe information</li>
+<li>Prohibited.Asr: Prohibited information recognition for ASR text (text in audio)</li>
+<li>Prohibited.Ocr: OCR text prohibited information recognition</li>
  * @method void setType(string $Type) Set Task type. Valid values:
-<li>`Porn`: porn information recognition in images</li>
-<li>`Terrorism`: terrorism information recognition in images</li>
-<li>`Political`: politically sensitive information recognition in images</li>
-<li>`Porn.Asr`: ASR-based porn information recognition in speech</li>
-<li>`Porn.Ocr`: OCR-based porn information recognition in text</li>
-<li>`Political.Asr`: ASR-based politically sensitive information recognition in speech</li>
-<li>`Political.Ocr`: OCR-based politically sensitive information recognition in text</li>
-<li>`Terrorism.Ocr`: OCR-based terrorism information recognition in text</li>
-<li>`Prohibited.Asr`: ASR-based prohibited information recognition in speech</li>
-<li>`Prohibited.Ocr`: OCR-based prohibited information recognition in text</li>
- * @method AiReviewTaskPornResult getPornTask() Obtain Result for intelligent recognition of pornographic content in images. This parameter is valid when `Type` is `Porn`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setPornTask(AiReviewTaskPornResult $PornTask) Set Result for intelligent recognition of pornographic content in images. This parameter is valid when `Type` is `Porn`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method AiReviewTaskTerrorismResult getTerrorismTask() Obtain Result for intelligent recognition of terrorism content in images. This parameter is valid when `Type` is `Terrorism`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setTerrorismTask(AiReviewTaskTerrorismResult $TerrorismTask) Set Result for intelligent recognition of terrorism content in images. This parameter is valid when `Type` is `Terrorism`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method AiReviewTaskPoliticalResult getPoliticalTask() Obtain Result for intelligent recognition of politically sensitive content in images. This parameter is valid when `Type` is `Political`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setPoliticalTask(AiReviewTaskPoliticalResult $PoliticalTask) Set Result for intelligent recognition of politically sensitive content in images. This parameter is valid when `Type` is `Political`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method AiReviewTaskPornAsrResult getPornAsrTask() Obtain Result for ASR-based recognition of pornographic content. This parameter is valid when `Type` is `Porn.Asr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setPornAsrTask(AiReviewTaskPornAsrResult $PornAsrTask) Set Result for ASR-based recognition of pornographic content. This parameter is valid when `Type` is `Porn.Asr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method AiReviewTaskPornOcrResult getPornOcrTask() Obtain Result for OCR-based recognition of pornographic content. This parameter is valid when `Type` is `Porn.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setPornOcrTask(AiReviewTaskPornOcrResult $PornOcrTask) Set Result for OCR-based recognition of pornographic content. This parameter is valid when `Type` is `Porn.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method AiReviewTaskPoliticalAsrResult getPoliticalAsrTask() Obtain Result for ASR-based recognition of politically sensitive content. This parameter is valid when `Type` is `Political.Asr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setPoliticalAsrTask(AiReviewTaskPoliticalAsrResult $PoliticalAsrTask) Set Result for ASR-based recognition of politically sensitive content. This parameter is valid when `Type` is `Political.Asr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method AiReviewTaskPoliticalOcrResult getPoliticalOcrTask() Obtain Result for OCR-based recognition of politically sensitive content. This parameter is valid when `Type` is `Political.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setPoliticalOcrTask(AiReviewTaskPoliticalOcrResult $PoliticalOcrTask) Set Result for OCR-based recognition of politically sensitive content. This parameter is valid when `Type` is `Political.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method AiReviewTaskTerrorismOcrResult getTerrorismOcrTask() Obtain Result for OCR-based recognition of terrorism content. This parameter is valid when `Type` is `Terrorism.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setTerrorismOcrTask(AiReviewTaskTerrorismOcrResult $TerrorismOcrTask) Set Result for OCR-based recognition of terrorism content. This parameter is valid when `Type` is `Terrorism.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method AiReviewTaskProhibitedOcrResult getProhibitedOcrTask() Obtain Result for OCR-based recognition of banned content. This parameter is valid when `Type` is `Prohibited.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setProhibitedOcrTask(AiReviewTaskProhibitedOcrResult $ProhibitedOcrTask) Set Result for OCR-based recognition of banned content. This parameter is valid when `Type` is `Prohibited.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method AiReviewTaskProhibitedAsrResult getProhibitedAsrTask() Obtain Result for ASR-based recognition of banned content. This parameter is valid when `Type` is `Prohibited.Asr`.
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setProhibitedAsrTask(AiReviewTaskProhibitedAsrResult $ProhibitedAsrTask) Set Result for ASR-based recognition of banned content. This parameter is valid when `Type` is `Prohibited.Asr`.
-Note: This field may return `null`, indicating that no valid value can be found.
+<li>Porn: whether image recognition involves offensive content</li>
+<li>Terrorism: image recognition for unsafe information</li>
+<li>Political: Whether image recognition involves inappropriate information</li>
+<li>Porn.Asr: ASR text (text in audio) authentication for whether it involves offensive content</li>
+<li>Porn.Ocr: whether Ocr text identification involves offensive content</li>
+<li>Political.Asr: ASR text (text in audio) authentication whether it involves inappropriate information</li>
+<li>Political.Ocr: whether Ocr text identification involves inappropriate information</li>
+<li>Terrorism.Ocr: whether Ocr text identification involves unsafe information</li>
+<li>Prohibited.Asr: Prohibited information recognition for ASR text (text in audio)</li>
+<li>Prohibited.Ocr: OCR text prohibited information recognition</li>
+ * @method AiReviewTaskPornResult getPornTask() Obtain Query result of a video audio/video moderation task (visual contains offensive content). Valid when the task type is Porn.
+ * @method void setPornTask(AiReviewTaskPornResult $PornTask) Set Query result of a video audio/video moderation task (visual contains offensive content). Valid when the task type is Porn.
+ * @method AiReviewTaskTerrorismResult getTerrorismTask() Obtain Query result of a video audio/video moderation task (frames involving unsafe information). Valid when the task type is Terrorism.
+ * @method void setTerrorismTask(AiReviewTaskTerrorismResult $TerrorismTask) Set Query result of a video audio/video moderation task (frames involving unsafe information). Valid when the task type is Terrorism.
+ * @method AiReviewTaskPoliticalResult getPoliticalTask() Obtain Query result of the video audio/video moderation task (visuals involving inappropriate information). Valid when the task type is Political.
+ * @method void setPoliticalTask(AiReviewTaskPoliticalResult $PoliticalTask) Set Query result of the video audio/video moderation task (visuals involving inappropriate information). Valid when the task type is Political.
+ * @method AiReviewTaskPornAsrResult getPornAsrTask() Obtain Query result of a video audio/video moderation task (ASR text involves offensive content). Valid when the task type is Porn.Asr.
+ * @method void setPornAsrTask(AiReviewTaskPornAsrResult $PornAsrTask) Set Query result of a video audio/video moderation task (ASR text involves offensive content). Valid when the task type is Porn.Asr.
+ * @method AiReviewTaskPornOcrResult getPornOcrTask() Obtain Query result of a video audio/video moderation task (OCR text contains offensive content). Valid when the task type is Porn.Ocr.
+ * @method void setPornOcrTask(AiReviewTaskPornOcrResult $PornOcrTask) Set Query result of a video audio/video moderation task (OCR text contains offensive content). Valid when the task type is Porn.Ocr.
+ * @method AiReviewTaskPoliticalAsrResult getPoliticalAsrTask() Obtain Query result of the video audio/video moderation task (ASR text involving inappropriate information). Valid when the task type is Political.Asr.
+ * @method void setPoliticalAsrTask(AiReviewTaskPoliticalAsrResult $PoliticalAsrTask) Set Query result of the video audio/video moderation task (ASR text involving inappropriate information). Valid when the task type is Political.Asr.
+ * @method AiReviewTaskPoliticalOcrResult getPoliticalOcrTask() Obtain Query result of a video/audio moderation task (OCR text involving inappropriate information). Valid when the task type is Political.Ocr.
+ * @method void setPoliticalOcrTask(AiReviewTaskPoliticalOcrResult $PoliticalOcrTask) Set Query result of a video/audio moderation task (OCR text involving inappropriate information). Valid when the task type is Political.Ocr.
+ * @method AiReviewTaskTerrorismOcrResult getTerrorismOcrTask() Obtain Query result of a video/audio moderation task (OCR text involving unsafe information). Valid when the task type is Terrorism.Ocr.
+ * @method void setTerrorismOcrTask(AiReviewTaskTerrorismOcrResult $TerrorismOcrTask) Set Query result of a video/audio moderation task (OCR text involving unsafe information). Valid when the task type is Terrorism.Ocr.
+ * @method AiReviewTaskProhibitedOcrResult getProhibitedOcrTask() Obtain Query result of a video audio/video moderation OCR text prohibited task. Valid when the task type is Prohibited.Ocr.
+ * @method void setProhibitedOcrTask(AiReviewTaskProhibitedOcrResult $ProhibitedOcrTask) Set Query result of a video audio/video moderation OCR text prohibited task. Valid when the task type is Prohibited.Ocr.
+ * @method AiReviewTaskProhibitedAsrResult getProhibitedAsrTask() Obtain Query result of the ASR text prohibited task in video moderation. Valid when the task type is Prohibited.Asr.
+ * @method void setProhibitedAsrTask(AiReviewTaskProhibitedAsrResult $ProhibitedAsrTask) Set Query result of the ASR text prohibited task in video moderation. Valid when the task type is Prohibited.Asr.
  */
 class AiContentReviewResult extends AbstractModel
 {
     /**
      * @var string Task type. Valid values:
-<li>`Porn`: porn information recognition in images</li>
-<li>`Terrorism`: terrorism information recognition in images</li>
-<li>`Political`: politically sensitive information recognition in images</li>
-<li>`Porn.Asr`: ASR-based porn information recognition in speech</li>
-<li>`Porn.Ocr`: OCR-based porn information recognition in text</li>
-<li>`Political.Asr`: ASR-based politically sensitive information recognition in speech</li>
-<li>`Political.Ocr`: OCR-based politically sensitive information recognition in text</li>
-<li>`Terrorism.Ocr`: OCR-based terrorism information recognition in text</li>
-<li>`Prohibited.Asr`: ASR-based prohibited information recognition in speech</li>
-<li>`Prohibited.Ocr`: OCR-based prohibited information recognition in text</li>
+<li>Porn: whether image recognition involves offensive content</li>
+<li>Terrorism: image recognition for unsafe information</li>
+<li>Political: Whether image recognition involves inappropriate information</li>
+<li>Porn.Asr: ASR text (text in audio) authentication for whether it involves offensive content</li>
+<li>Porn.Ocr: whether Ocr text identification involves offensive content</li>
+<li>Political.Asr: ASR text (text in audio) authentication whether it involves inappropriate information</li>
+<li>Political.Ocr: whether Ocr text identification involves inappropriate information</li>
+<li>Terrorism.Ocr: whether Ocr text identification involves unsafe information</li>
+<li>Prohibited.Asr: Prohibited information recognition for ASR text (text in audio)</li>
+<li>Prohibited.Ocr: OCR text prohibited information recognition</li>
      */
     public $Type;
 
     /**
-     * @var AiReviewTaskPornResult Result for intelligent recognition of pornographic content in images. This parameter is valid when `Type` is `Porn`.
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var AiReviewTaskPornResult Query result of a video audio/video moderation task (visual contains offensive content). Valid when the task type is Porn.
      */
     public $PornTask;
 
     /**
-     * @var AiReviewTaskTerrorismResult Result for intelligent recognition of terrorism content in images. This parameter is valid when `Type` is `Terrorism`.
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var AiReviewTaskTerrorismResult Query result of a video audio/video moderation task (frames involving unsafe information). Valid when the task type is Terrorism.
      */
     public $TerrorismTask;
 
     /**
-     * @var AiReviewTaskPoliticalResult Result for intelligent recognition of politically sensitive content in images. This parameter is valid when `Type` is `Political`.
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var AiReviewTaskPoliticalResult Query result of the video audio/video moderation task (visuals involving inappropriate information). Valid when the task type is Political.
      */
     public $PoliticalTask;
 
     /**
-     * @var AiReviewTaskPornAsrResult Result for ASR-based recognition of pornographic content. This parameter is valid when `Type` is `Porn.Asr`.
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var AiReviewTaskPornAsrResult Query result of a video audio/video moderation task (ASR text involves offensive content). Valid when the task type is Porn.Asr.
      */
     public $PornAsrTask;
 
     /**
-     * @var AiReviewTaskPornOcrResult Result for OCR-based recognition of pornographic content. This parameter is valid when `Type` is `Porn.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var AiReviewTaskPornOcrResult Query result of a video audio/video moderation task (OCR text contains offensive content). Valid when the task type is Porn.Ocr.
      */
     public $PornOcrTask;
 
     /**
-     * @var AiReviewTaskPoliticalAsrResult Result for ASR-based recognition of politically sensitive content. This parameter is valid when `Type` is `Political.Asr`.
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var AiReviewTaskPoliticalAsrResult Query result of the video audio/video moderation task (ASR text involving inappropriate information). Valid when the task type is Political.Asr.
      */
     public $PoliticalAsrTask;
 
     /**
-     * @var AiReviewTaskPoliticalOcrResult Result for OCR-based recognition of politically sensitive content. This parameter is valid when `Type` is `Political.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var AiReviewTaskPoliticalOcrResult Query result of a video/audio moderation task (OCR text involving inappropriate information). Valid when the task type is Political.Ocr.
      */
     public $PoliticalOcrTask;
 
     /**
-     * @var AiReviewTaskTerrorismOcrResult Result for OCR-based recognition of terrorism content. This parameter is valid when `Type` is `Terrorism.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var AiReviewTaskTerrorismOcrResult Query result of a video/audio moderation task (OCR text involving unsafe information). Valid when the task type is Terrorism.Ocr.
      */
     public $TerrorismOcrTask;
 
     /**
-     * @var AiReviewTaskProhibitedOcrResult Result for OCR-based recognition of banned content. This parameter is valid when `Type` is `Prohibited.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var AiReviewTaskProhibitedOcrResult Query result of a video audio/video moderation OCR text prohibited task. Valid when the task type is Prohibited.Ocr.
      */
     public $ProhibitedOcrTask;
 
     /**
-     * @var AiReviewTaskProhibitedAsrResult Result for ASR-based recognition of banned content. This parameter is valid when `Type` is `Prohibited.Asr`.
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var AiReviewTaskProhibitedAsrResult Query result of the ASR text prohibited task in video moderation. Valid when the task type is Prohibited.Asr.
      */
     public $ProhibitedAsrTask;
 
     /**
      * @param string $Type Task type. Valid values:
-<li>`Porn`: porn information recognition in images</li>
-<li>`Terrorism`: terrorism information recognition in images</li>
-<li>`Political`: politically sensitive information recognition in images</li>
-<li>`Porn.Asr`: ASR-based porn information recognition in speech</li>
-<li>`Porn.Ocr`: OCR-based porn information recognition in text</li>
-<li>`Political.Asr`: ASR-based politically sensitive information recognition in speech</li>
-<li>`Political.Ocr`: OCR-based politically sensitive information recognition in text</li>
-<li>`Terrorism.Ocr`: OCR-based terrorism information recognition in text</li>
-<li>`Prohibited.Asr`: ASR-based prohibited information recognition in speech</li>
-<li>`Prohibited.Ocr`: OCR-based prohibited information recognition in text</li>
-     * @param AiReviewTaskPornResult $PornTask Result for intelligent recognition of pornographic content in images. This parameter is valid when `Type` is `Porn`.
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param AiReviewTaskTerrorismResult $TerrorismTask Result for intelligent recognition of terrorism content in images. This parameter is valid when `Type` is `Terrorism`.
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param AiReviewTaskPoliticalResult $PoliticalTask Result for intelligent recognition of politically sensitive content in images. This parameter is valid when `Type` is `Political`.
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param AiReviewTaskPornAsrResult $PornAsrTask Result for ASR-based recognition of pornographic content. This parameter is valid when `Type` is `Porn.Asr`.
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param AiReviewTaskPornOcrResult $PornOcrTask Result for OCR-based recognition of pornographic content. This parameter is valid when `Type` is `Porn.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param AiReviewTaskPoliticalAsrResult $PoliticalAsrTask Result for ASR-based recognition of politically sensitive content. This parameter is valid when `Type` is `Political.Asr`.
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param AiReviewTaskPoliticalOcrResult $PoliticalOcrTask Result for OCR-based recognition of politically sensitive content. This parameter is valid when `Type` is `Political.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param AiReviewTaskTerrorismOcrResult $TerrorismOcrTask Result for OCR-based recognition of terrorism content. This parameter is valid when `Type` is `Terrorism.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param AiReviewTaskProhibitedOcrResult $ProhibitedOcrTask Result for OCR-based recognition of banned content. This parameter is valid when `Type` is `Prohibited.Ocr`.
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param AiReviewTaskProhibitedAsrResult $ProhibitedAsrTask Result for ASR-based recognition of banned content. This parameter is valid when `Type` is `Prohibited.Asr`.
-Note: This field may return `null`, indicating that no valid value can be found.
+<li>Porn: whether image recognition involves offensive content</li>
+<li>Terrorism: image recognition for unsafe information</li>
+<li>Political: Whether image recognition involves inappropriate information</li>
+<li>Porn.Asr: ASR text (text in audio) authentication for whether it involves offensive content</li>
+<li>Porn.Ocr: whether Ocr text identification involves offensive content</li>
+<li>Political.Asr: ASR text (text in audio) authentication whether it involves inappropriate information</li>
+<li>Political.Ocr: whether Ocr text identification involves inappropriate information</li>
+<li>Terrorism.Ocr: whether Ocr text identification involves unsafe information</li>
+<li>Prohibited.Asr: Prohibited information recognition for ASR text (text in audio)</li>
+<li>Prohibited.Ocr: OCR text prohibited information recognition</li>
+     * @param AiReviewTaskPornResult $PornTask Query result of a video audio/video moderation task (visual contains offensive content). Valid when the task type is Porn.
+     * @param AiReviewTaskTerrorismResult $TerrorismTask Query result of a video audio/video moderation task (frames involving unsafe information). Valid when the task type is Terrorism.
+     * @param AiReviewTaskPoliticalResult $PoliticalTask Query result of the video audio/video moderation task (visuals involving inappropriate information). Valid when the task type is Political.
+     * @param AiReviewTaskPornAsrResult $PornAsrTask Query result of a video audio/video moderation task (ASR text involves offensive content). Valid when the task type is Porn.Asr.
+     * @param AiReviewTaskPornOcrResult $PornOcrTask Query result of a video audio/video moderation task (OCR text contains offensive content). Valid when the task type is Porn.Ocr.
+     * @param AiReviewTaskPoliticalAsrResult $PoliticalAsrTask Query result of the video audio/video moderation task (ASR text involving inappropriate information). Valid when the task type is Political.Asr.
+     * @param AiReviewTaskPoliticalOcrResult $PoliticalOcrTask Query result of a video/audio moderation task (OCR text involving inappropriate information). Valid when the task type is Political.Ocr.
+     * @param AiReviewTaskTerrorismOcrResult $TerrorismOcrTask Query result of a video/audio moderation task (OCR text involving unsafe information). Valid when the task type is Terrorism.Ocr.
+     * @param AiReviewTaskProhibitedOcrResult $ProhibitedOcrTask Query result of a video audio/video moderation OCR text prohibited task. Valid when the task type is Prohibited.Ocr.
+     * @param AiReviewTaskProhibitedAsrResult $ProhibitedAsrTask Query result of the ASR text prohibited task in video moderation. Valid when the task type is Prohibited.Asr.
      */
     function __construct()
     {

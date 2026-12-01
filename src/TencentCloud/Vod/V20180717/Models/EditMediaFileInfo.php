@@ -18,14 +18,14 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * VOD video file editing information
+ * Edit information of VOD video files
  *
  * @method string getFileId() Obtain Video ID.
  * @method void setFileId(string $FileId) Set Video ID.
- * @method float getStartTimeOffset() Obtain Offset time of the start of the video clip, unit: seconds.
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Offset time of the start of the video clip, unit: seconds.
- * @method float getEndTimeOffset() Obtain Offset time at the end of the video clip, unit: seconds.
- * @method void setEndTimeOffset(float $EndTimeOffset) Set Offset time at the end of the video clip, unit: seconds.
+ * @method float getStartTimeOffset() Obtain Start time offset of video editing, in seconds.
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of video editing, in seconds.
+ * @method float getEndTimeOffset() Obtain End time offset of video editing, in seconds.
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of video editing, in seconds.
  */
 class EditMediaFileInfo extends AbstractModel
 {
@@ -35,19 +35,19 @@ class EditMediaFileInfo extends AbstractModel
     public $FileId;
 
     /**
-     * @var float Offset time of the start of the video clip, unit: seconds.
+     * @var float Start time offset of video editing, in seconds.
      */
     public $StartTimeOffset;
 
     /**
-     * @var float Offset time at the end of the video clip, unit: seconds.
+     * @var float End time offset of video editing, in seconds.
      */
     public $EndTimeOffset;
 
     /**
      * @param string $FileId Video ID.
-     * @param float $StartTimeOffset Offset time of the start of the video clip, unit: seconds.
-     * @param float $EndTimeOffset Offset time at the end of the video clip, unit: seconds.
+     * @param float $StartTimeOffset Start time offset of video editing, in seconds.
+     * @param float $EndTimeOffset End time offset of video editing, in seconds.
      */
     function __construct()
     {

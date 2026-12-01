@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Extract copyright watermark task input
+ * Input of the Copyright Watermark Extraction Task
  *
- * @method string getUrl() Obtain The media URL from which the watermark needs to be extracted.
- * @method void setUrl(string $Url) Set The media URL from which the watermark needs to be extracted.
+ * @method string getUrl() Obtain URL of the media requiring watermark extraction.
+ * @method void setUrl(string $Url) Set URL of the media requiring watermark extraction.
  */
 class ExtractCopyRightWatermarkTaskInput extends AbstractModel
 {
     /**
-     * @var string The media URL from which the watermark needs to be extracted.
+     * @var string URL of the media requiring watermark extraction.
      */
     public $Url;
 
     /**
-     * @param string $Url The media URL from which the watermark needs to be extracted.
+     * @param string $Url URL of the media requiring watermark extraction.
      */
     function __construct()
     {

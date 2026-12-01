@@ -18,42 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The details of a video transcoding task. This parameter is only valid for tasks initiated by the v2017 video transcoding API.
+ * Video transcoding task information. This structure is only used for tasks initiated via the 2017 video transcoding API.
  *
  * @method string getTaskId() Obtain Transcoding task ID.
  * @method void setTaskId(string $TaskId) Set Transcoding task ID.
- * @method integer getErrCode() Obtain Error code
+ * @method integer getErrCode() Obtain Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setErrCode(integer $ErrCode) Set Error code
+<li>Other value: failure.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
  * @method string getMessage() Obtain Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
  * @method void setMessage(string $Message) Set Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getFileId() Obtain ID of transcoded file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setFileId(string $FileId) Set ID of transcoded file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getFileName() Obtain Name of transcoded file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setFileName(string $FileName) Set Name of transcoded file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getDuration() Obtain Video duration in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setDuration(integer $Duration) Set Video duration in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getCoverUrl() Obtain Cover address.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setCoverUrl(string $CoverUrl) Set Cover address.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method string getFileId() Obtain Transcoded file ID.
+ * @method void setFileId(string $FileId) Set Transcoded file ID.
+ * @method string getFileName() Obtain Name of the transcoded file.
+ * @method void setFileName(string $FileName) Set Name of the transcoded file.
+ * @method integer getDuration() Obtain Video duration, in seconds.
+ * @method void setDuration(integer $Duration) Set Video duration, in seconds.
+ * @method string getCoverUrl() Obtain Address of a cover.
+ * @method void setCoverUrl(string $CoverUrl) Set Address of a cover.
  * @method array getPlayInfoSet() Obtain Playback information generated after video transcoding.
-Note: this field may return null, indicating that no valid values can be obtained.
  * @method void setPlayInfoSet(array $PlayInfoSet) Set Playback information generated after video transcoding.
-Note: this field may return null, indicating that no valid values can be obtained.
  */
 class TranscodeTask2017 extends AbstractModel
 {
@@ -63,67 +49,53 @@ class TranscodeTask2017 extends AbstractModel
     public $TaskId;
 
     /**
-     * @var integer Error code
+     * @var integer Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
      */
     public $ErrCode;
 
     /**
      * @var string Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     public $Message;
 
     /**
-     * @var string ID of transcoded file.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Transcoded file ID.
      */
     public $FileId;
 
     /**
-     * @var string Name of transcoded file.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Name of the transcoded file.
      */
     public $FileName;
 
     /**
-     * @var integer Video duration in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer Video duration, in seconds.
      */
     public $Duration;
 
     /**
-     * @var string Cover address.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Address of a cover.
      */
     public $CoverUrl;
 
     /**
      * @var array Playback information generated after video transcoding.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     public $PlayInfoSet;
 
     /**
      * @param string $TaskId Transcoding task ID.
-     * @param integer $ErrCode Error code
+     * @param integer $ErrCode Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
      * @param string $Message Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $FileId ID of transcoded file.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $FileName Name of transcoded file.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $Duration Video duration in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $CoverUrl Cover address.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param string $FileId Transcoded file ID.
+     * @param string $FileName Name of the transcoded file.
+     * @param integer $Duration Video duration, in seconds.
+     * @param string $CoverUrl Address of a cover.
      * @param array $PlayInfoSet Playback information generated after video transcoding.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     function __construct()
     {

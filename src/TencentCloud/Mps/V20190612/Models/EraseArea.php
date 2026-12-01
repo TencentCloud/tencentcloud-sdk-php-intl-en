@@ -18,84 +18,60 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Smart erasure. coordinate configuration of the removal area.
-The region is defined by the coordinates of the upper left corner and the bottom-right corner.
-The coordinate origin is the top-left corner of the frame and the coordinate points can be specified using pixel values or percentage units.
-**For the Automatic Erasing Area:**
-When the unit is %, the coordinate range is [0,1].
-When unit is px, X value range is [0, video image width]. Y value range is [0, video image height].
-**For the Specified area erasing:**
-Specifies the coordinate range as [0,1) when the unit is %.
-When unit: px, X value range [0, video image width], Y value range [0, video image height].
+ * Smart erasing, coordinate configuration of the removal area.
+The region is determined by the coordinates of the top-left and bottom-right corners.
+The coordinate origin is the top-left corner of the frame. Coordinate points can be specified in pixel values or percentage units.
+For the auto erase area:
+When the unit is %, the coordinate range is [0,1];
+When the unit is px, the X value ranges from 0 to the video image width, and the Y value ranges from 0 to the video image height.
+For the specified removal area:
+When the unit is %, the coordinate range is [0,1);
+When the unit is px, the X value range is [0, video image width], and the Y value range is [0, video image height].
  *
- * @method float getLeftTopX() Obtain X-Axis coordinate of the upper left corner.
-When Unit is set to 1 (percentage Unit), 0.05 indicates the horizontal distance from the upper left corner of the region to the top-left corner of the entire frame is 5% of the frame width.
- * @method void setLeftTopX(float $LeftTopX) Set X-Axis coordinate of the upper left corner.
-When Unit is set to 1 (percentage Unit), 0.05 indicates the horizontal distance from the upper left corner of the region to the top-left corner of the entire frame is 5% of the frame width.
- * @method float getLeftTopY() Obtain Y-Axis coordinate of the upper left corner.
-When Unit is set to 1 (using percentage Unit), 0.1 indicates the vertical distance from the top-left corner of the area to the top-left corner of the entire frame is 10% of the screen height.
- * @method void setLeftTopY(float $LeftTopY) Set Y-Axis coordinate of the upper left corner.
-When Unit is set to 1 (using percentage Unit), 0.1 indicates the vertical distance from the top-left corner of the area to the top-left corner of the entire frame is 10% of the screen height.
- * @method float getRightBottomX() Obtain X-Axis coordinate of the bottom-right corner.
-When Unit is set to 1 (percentage Unit), 0.75 indicates the horizontal distance from the bottom-right corner of the region to the top-left corner of the entire frame is 75% of the frame width.
- * @method void setRightBottomX(float $RightBottomX) Set X-Axis coordinate of the bottom-right corner.
-When Unit is set to 1 (percentage Unit), 0.75 indicates the horizontal distance from the bottom-right corner of the region to the top-left corner of the entire frame is 75% of the frame width.
- * @method float getRightBottomY() Obtain Y-Axis coordinate of the bottom-right corner.
-When Unit is set to 1 (using percentage Unit), 0.9 indicates the vertical distance from the bottom-right corner of the area to the top-left corner of the entire frame is 90% of the screen height.
- * @method void setRightBottomY(float $RightBottomY) Set Y-Axis coordinate of the bottom-right corner.
-When Unit is set to 1 (using percentage Unit), 0.9 indicates the vertical distance from the bottom-right corner of the area to the top-left corner of the entire frame is 90% of the screen height.
- * @method integer getUnit() Obtain Specifies the coordinate unit.
--Percentage.
--2 pixel values.
- * @method void setUnit(integer $Unit) Set Specifies the coordinate unit.
--Percentage.
--2 pixel values.
+ * @method float getLeftTopX() Obtain <p>Top-left X-axis coordinate of the region.<br>For example, when Unit is 1, meaning usage percentage, 0.05 indicates the horizontal distance from the top-left corner of the region to the top-left corner of the entire frame is 5% of the frame width.</p>
+ * @method void setLeftTopX(float $LeftTopX) Set <p>Top-left X-axis coordinate of the region.<br>For example, when Unit is 1, meaning usage percentage, 0.05 indicates the horizontal distance from the top-left corner of the region to the top-left corner of the entire frame is 5% of the frame width.</p>
+ * @method float getLeftTopY() Obtain <p>Y-coordinate of the upper left corner of the region.<br>For example, when Unit is 1, i.e., using percentage as the measurement unit, 0.1 means the vertical distance from the upper left corner of the region to the upper left corner of the entire frame is 10% of the screen height.</p>
+ * @method void setLeftTopY(float $LeftTopY) Set <p>Y-coordinate of the upper left corner of the region.<br>For example, when Unit is 1, i.e., using percentage as the measurement unit, 0.1 means the vertical distance from the upper left corner of the region to the upper left corner of the entire frame is 10% of the screen height.</p>
+ * @method float getRightBottomX() Obtain <p>X-coordinate of the region's bottom-right corner.<br>For example, when Unit is 1 (percentage), 0.75 means the horizontal distance from the bottom-right corner of the region to the upper left corner of the entire frame is 75% of the frame width.</p>
+ * @method void setRightBottomX(float $RightBottomX) Set <p>X-coordinate of the region's bottom-right corner.<br>For example, when Unit is 1 (percentage), 0.75 means the horizontal distance from the bottom-right corner of the region to the upper left corner of the entire frame is 75% of the frame width.</p>
+ * @method float getRightBottomY() Obtain <p>Y-axis coordinate of the bottom-right corner of the region.<br>For example, when Unit is 1 (usage percentage), 0.9 means the vertical distance from the bottom-right corner of the region to the top-left corner of the entire frame is 90% of the screen height.</p>
+ * @method void setRightBottomY(float $RightBottomY) Set <p>Y-axis coordinate of the bottom-right corner of the region.<br>For example, when Unit is 1 (usage percentage), 0.9 means the vertical distance from the bottom-right corner of the region to the top-left corner of the entire frame is 90% of the screen height.</p>
+ * @method integer getUnit() Obtain <p>Coordinate unit</p><ul><li>1 Percentage</li><li>2 Pixel value</li></ul>
+ * @method void setUnit(integer $Unit) Set <p>Coordinate unit</p><ul><li>1 Percentage</li><li>2 Pixel value</li></ul>
  */
 class EraseArea extends AbstractModel
 {
     /**
-     * @var float X-Axis coordinate of the upper left corner.
-When Unit is set to 1 (percentage Unit), 0.05 indicates the horizontal distance from the upper left corner of the region to the top-left corner of the entire frame is 5% of the frame width.
+     * @var float <p>Top-left X-axis coordinate of the region.<br>For example, when Unit is 1, meaning usage percentage, 0.05 indicates the horizontal distance from the top-left corner of the region to the top-left corner of the entire frame is 5% of the frame width.</p>
      */
     public $LeftTopX;
 
     /**
-     * @var float Y-Axis coordinate of the upper left corner.
-When Unit is set to 1 (using percentage Unit), 0.1 indicates the vertical distance from the top-left corner of the area to the top-left corner of the entire frame is 10% of the screen height.
+     * @var float <p>Y-coordinate of the upper left corner of the region.<br>For example, when Unit is 1, i.e., using percentage as the measurement unit, 0.1 means the vertical distance from the upper left corner of the region to the upper left corner of the entire frame is 10% of the screen height.</p>
      */
     public $LeftTopY;
 
     /**
-     * @var float X-Axis coordinate of the bottom-right corner.
-When Unit is set to 1 (percentage Unit), 0.75 indicates the horizontal distance from the bottom-right corner of the region to the top-left corner of the entire frame is 75% of the frame width.
+     * @var float <p>X-coordinate of the region's bottom-right corner.<br>For example, when Unit is 1 (percentage), 0.75 means the horizontal distance from the bottom-right corner of the region to the upper left corner of the entire frame is 75% of the frame width.</p>
      */
     public $RightBottomX;
 
     /**
-     * @var float Y-Axis coordinate of the bottom-right corner.
-When Unit is set to 1 (using percentage Unit), 0.9 indicates the vertical distance from the bottom-right corner of the area to the top-left corner of the entire frame is 90% of the screen height.
+     * @var float <p>Y-axis coordinate of the bottom-right corner of the region.<br>For example, when Unit is 1 (usage percentage), 0.9 means the vertical distance from the bottom-right corner of the region to the top-left corner of the entire frame is 90% of the screen height.</p>
      */
     public $RightBottomY;
 
     /**
-     * @var integer Specifies the coordinate unit.
--Percentage.
--2 pixel values.
+     * @var integer <p>Coordinate unit</p><ul><li>1 Percentage</li><li>2 Pixel value</li></ul>
      */
     public $Unit;
 
     /**
-     * @param float $LeftTopX X-Axis coordinate of the upper left corner.
-When Unit is set to 1 (percentage Unit), 0.05 indicates the horizontal distance from the upper left corner of the region to the top-left corner of the entire frame is 5% of the frame width.
-     * @param float $LeftTopY Y-Axis coordinate of the upper left corner.
-When Unit is set to 1 (using percentage Unit), 0.1 indicates the vertical distance from the top-left corner of the area to the top-left corner of the entire frame is 10% of the screen height.
-     * @param float $RightBottomX X-Axis coordinate of the bottom-right corner.
-When Unit is set to 1 (percentage Unit), 0.75 indicates the horizontal distance from the bottom-right corner of the region to the top-left corner of the entire frame is 75% of the frame width.
-     * @param float $RightBottomY Y-Axis coordinate of the bottom-right corner.
-When Unit is set to 1 (using percentage Unit), 0.9 indicates the vertical distance from the bottom-right corner of the area to the top-left corner of the entire frame is 90% of the screen height.
-     * @param integer $Unit Specifies the coordinate unit.
--Percentage.
--2 pixel values.
+     * @param float $LeftTopX <p>Top-left X-axis coordinate of the region.<br>For example, when Unit is 1, meaning usage percentage, 0.05 indicates the horizontal distance from the top-left corner of the region to the top-left corner of the entire frame is 5% of the frame width.</p>
+     * @param float $LeftTopY <p>Y-coordinate of the upper left corner of the region.<br>For example, when Unit is 1, i.e., using percentage as the measurement unit, 0.1 means the vertical distance from the upper left corner of the region to the upper left corner of the entire frame is 10% of the screen height.</p>
+     * @param float $RightBottomX <p>X-coordinate of the region's bottom-right corner.<br>For example, when Unit is 1 (percentage), 0.75 means the horizontal distance from the bottom-right corner of the region to the upper left corner of the entire frame is 75% of the frame width.</p>
+     * @param float $RightBottomY <p>Y-axis coordinate of the bottom-right corner of the region.<br>For example, when Unit is 1 (usage percentage), 0.9 means the vertical distance from the bottom-right corner of the region to the top-left corner of the entire frame is 90% of the screen height.</p>
+     * @param integer $Unit <p>Coordinate unit</p><ul><li>1 Percentage</li><li>2 Pixel value</li></ul>
      */
     function __construct()
     {

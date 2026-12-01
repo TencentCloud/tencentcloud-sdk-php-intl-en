@@ -18,64 +18,60 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameter type of cover generating task
+ * Task input parameter type for screencapturing for cover image in a video
  *
- * @method integer getDefinition() Obtain Time point screencapturing template ID.
- * @method void setDefinition(integer $Definition) Set Time point screencapturing template ID.
- * @method string getPositionType() Obtain Screencapturing mode. Valid values:
-<li>Time: screencaptures by time point</li>
-<li>Percent: screencaptures by percentage</li>
- * @method void setPositionType(string $PositionType) Set Screencapturing mode. Valid values:
-<li>Time: screencaptures by time point</li>
-<li>Percent: screencaptures by percentage</li>
+ * @method integer getDefinition() Obtain Time point screenshot template ID.
+ * @method void setDefinition(integer $Definition) Set Time point screenshot template ID.
+ * @method string getPositionType() Obtain Screenshot type. Valid values:
+<li>Time: screenshot by time point</li>
+<li>Percent: screenshot by percentage</li>
+ * @method void setPositionType(string $PositionType) Set Screenshot type. Valid values:
+<li>Time: screenshot by time point</li>
+<li>Percent: screenshot by percentage</li>
  * @method float getPositionValue() Obtain Screenshot position:
-<li>For time point screencapturing, this means to take a screenshot at a specified time point (in seconds) and use it as the cover</li>
-<li>For percentage screencapturing, this value means to take a screenshot at a specified percentage of the video duration and use it as the cover</li>
+<li>For time point screenshots, this value indicates the second of the specified video to use as the cover</li>
+<li>For screenshot by percentage, this value indicates the percentage of the video used as the cover.</li>
  * @method void setPositionValue(float $PositionValue) Set Screenshot position:
-<li>For time point screencapturing, this means to take a screenshot at a specified time point (in seconds) and use it as the cover</li>
-<li>For percentage screencapturing, this value means to take a screenshot at a specified percentage of the video duration and use it as the cover</li>
- * @method array getWatermarkSet() Obtain List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setWatermarkSet(array $WatermarkSet) Set List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>For time point screenshots, this value indicates the second of the specified video to use as the cover</li>
+<li>For screenshot by percentage, this value indicates the percentage of the video used as the cover.</li>
+ * @method array getWatermarkSet() Obtain Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
+ * @method void setWatermarkSet(array $WatermarkSet) Set Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
  */
 class CoverBySnapshotTaskInput extends AbstractModel
 {
     /**
-     * @var integer Time point screencapturing template ID.
+     * @var integer Time point screenshot template ID.
      */
     public $Definition;
 
     /**
-     * @var string Screencapturing mode. Valid values:
-<li>Time: screencaptures by time point</li>
-<li>Percent: screencaptures by percentage</li>
+     * @var string Screenshot type. Valid values:
+<li>Time: screenshot by time point</li>
+<li>Percent: screenshot by percentage</li>
      */
     public $PositionType;
 
     /**
      * @var float Screenshot position:
-<li>For time point screencapturing, this means to take a screenshot at a specified time point (in seconds) and use it as the cover</li>
-<li>For percentage screencapturing, this value means to take a screenshot at a specified percentage of the video duration and use it as the cover</li>
+<li>For time point screenshots, this value indicates the second of the specified video to use as the cover</li>
+<li>For screenshot by percentage, this value indicates the percentage of the video used as the cover.</li>
      */
     public $PositionValue;
 
     /**
-     * @var array List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
      */
     public $WatermarkSet;
 
     /**
-     * @param integer $Definition Time point screencapturing template ID.
-     * @param string $PositionType Screencapturing mode. Valid values:
-<li>Time: screencaptures by time point</li>
-<li>Percent: screencaptures by percentage</li>
+     * @param integer $Definition Time point screenshot template ID.
+     * @param string $PositionType Screenshot type. Valid values:
+<li>Time: screenshot by time point</li>
+<li>Percent: screenshot by percentage</li>
      * @param float $PositionValue Screenshot position:
-<li>For time point screencapturing, this means to take a screenshot at a specified time point (in seconds) and use it as the cover</li>
-<li>For percentage screencapturing, this value means to take a screenshot at a specified percentage of the video duration and use it as the cover</li>
-     * @param array $WatermarkSet List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>For time point screenshots, this value indicates the second of the specified video to use as the cover</li>
+<li>For screenshot by percentage, this value indicates the percentage of the video used as the cover.</li>
+     * @param array $WatermarkSet Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
      */
     function __construct()
     {

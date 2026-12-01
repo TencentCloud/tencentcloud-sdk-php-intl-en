@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameter of full text recognition task
+ * Task control parameters for full text recognition
  *
- * @method string getSwitch() Obtain Switch of full text recognition task. Valid values:
-<li>ON: enables intelligent full text recognition task;</li>
-<li>OFF: disables intelligent full text recognition task.</li>
- * @method void setSwitch(string $Switch) Set Switch of full text recognition task. Valid values:
-<li>ON: enables intelligent full text recognition task;</li>
-<li>OFF: disables intelligent full text recognition task.</li>
+ * @method string getSwitch() Obtain Switch for the full text recognition task. Available values:
+<li>ON: Enable the intelligent full text recognition task;</li>
+<li>OFF: Disable the intelligent full text recognition task.</li>
+ * @method void setSwitch(string $Switch) Set Switch for the full text recognition task. Available values:
+<li>ON: Enable the intelligent full text recognition task;</li>
+<li>OFF: Disable the intelligent full text recognition task.</li>
  */
 class OcrFullTextConfigureInfo extends AbstractModel
 {
     /**
-     * @var string Switch of full text recognition task. Valid values:
-<li>ON: enables intelligent full text recognition task;</li>
-<li>OFF: disables intelligent full text recognition task.</li>
+     * @var string Switch for the full text recognition task. Available values:
+<li>ON: Enable the intelligent full text recognition task;</li>
+<li>OFF: Disable the intelligent full text recognition task.</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Switch of full text recognition task. Valid values:
-<li>ON: enables intelligent full text recognition task;</li>
-<li>OFF: disables intelligent full text recognition task.</li>
+     * @param string $Switch Switch for the full text recognition task. Available values:
+<li>ON: Enable the intelligent full text recognition task;</li>
+<li>OFF: Disable the intelligent full text recognition task.</li>
      */
     function __construct()
     {

@@ -18,52 +18,52 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of an adaptive bitrate (bitrate reduction) task.
+ * Adaptive bitrate stream result type of a bitrate reduction task
  *
- * @method string getStatus() Obtain The task status. Valid values: PROCESSING, SUCCESS, FAIL.
- * @method void setStatus(string $Status) Set The task status. Valid values: PROCESSING, SUCCESS, FAIL.
- * @method string getErrCodeExt() Obtain The error code. An empty string indicates the task is successful; other values indicate that the task failed. For details, see [Video processing error codes](https://intl.cloud.tencent.com/document/product/266/39145?lang=en&pg=#video-processing).
- * @method void setErrCodeExt(string $ErrCodeExt) Set The error code. An empty string indicates the task is successful; other values indicate that the task failed. For details, see [Video processing error codes](https://intl.cloud.tencent.com/document/product/266/39145?lang=en&pg=#video-processing).
- * @method string getMessage() Obtain The error message.
- * @method void setMessage(string $Message) Set The error message.
- * @method AdaptiveDynamicStreamingTaskInput getInput() Obtain The input of an adaptive bitrate task.
- * @method void setInput(AdaptiveDynamicStreamingTaskInput $Input) Set The input of an adaptive bitrate task.
- * @method AdaptiveDynamicStreamingInfoItem getOutput() Obtain The output of an adaptive bitrate task.
- * @method void setOutput(AdaptiveDynamicStreamingInfoItem $Output) Set The output of an adaptive bitrate task.
+ * @method string getStatus() Obtain Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
+ * @method void setStatus(string $Status) Set Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
+ * @method string getErrCodeExt() Obtain Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method string getMessage() Obtain Error message.
+ * @method void setMessage(string $Message) Set Error message.
+ * @method AdaptiveDynamicStreamingTaskInput getInput() Obtain Input of a video to adaptive streaming task.
+ * @method void setInput(AdaptiveDynamicStreamingTaskInput $Input) Set Input of a video to adaptive streaming task.
+ * @method AdaptiveDynamicStreamingInfoItem getOutput() Obtain Output of a video to adaptive streaming task.
+ * @method void setOutput(AdaptiveDynamicStreamingInfoItem $Output) Set Output of a video to adaptive streaming task.
  */
 class ReduceMediaBitrateAdaptiveDynamicStreamingResult extends AbstractModel
 {
     /**
-     * @var string The task status. Valid values: PROCESSING, SUCCESS, FAIL.
+     * @var string Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
      */
     public $Status;
 
     /**
-     * @var string The error code. An empty string indicates the task is successful; other values indicate that the task failed. For details, see [Video processing error codes](https://intl.cloud.tencent.com/document/product/266/39145?lang=en&pg=#video-processing).
+     * @var string Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public $ErrCodeExt;
 
     /**
-     * @var string The error message.
+     * @var string Error message.
      */
     public $Message;
 
     /**
-     * @var AdaptiveDynamicStreamingTaskInput The input of an adaptive bitrate task.
+     * @var AdaptiveDynamicStreamingTaskInput Input of a video to adaptive streaming task.
      */
     public $Input;
 
     /**
-     * @var AdaptiveDynamicStreamingInfoItem The output of an adaptive bitrate task.
+     * @var AdaptiveDynamicStreamingInfoItem Output of a video to adaptive streaming task.
      */
     public $Output;
 
     /**
-     * @param string $Status The task status. Valid values: PROCESSING, SUCCESS, FAIL.
-     * @param string $ErrCodeExt The error code. An empty string indicates the task is successful; other values indicate that the task failed. For details, see [Video processing error codes](https://intl.cloud.tencent.com/document/product/266/39145?lang=en&pg=#video-processing).
-     * @param string $Message The error message.
-     * @param AdaptiveDynamicStreamingTaskInput $Input The input of an adaptive bitrate task.
-     * @param AdaptiveDynamicStreamingInfoItem $Output The output of an adaptive bitrate task.
+     * @param string $Status Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
+     * @param string $ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @param string $Message Error message.
+     * @param AdaptiveDynamicStreamingTaskInput $Input Input of a video to adaptive streaming task.
+     * @param AdaptiveDynamicStreamingInfoItem $Output Output of a video to adaptive streaming task.
      */
     function __construct()
     {

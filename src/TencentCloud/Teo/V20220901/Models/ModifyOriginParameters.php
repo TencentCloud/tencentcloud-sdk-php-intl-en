@@ -18,132 +18,128 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Modifying origin server configuration parameters
+ * Modify origin server configuration parameters.
  *
- * @method string getOriginType() Obtain The origin type. values:.
-<Li>IPDomain: ipv4, ipv6, or domain name type origin server;</li>.
-<Li>OriginGroup: origin server group type origin server;</li>.
-<Li>LoadBalance: cloud load balancer (clb), this feature is in beta test. to use it, please submit a ticket or contact smart customer service;</li>.
-<Li>COS: tencent cloud COS origin server;</li>.
-<Li>AWSS3: all object storage origin servers that support the aws s3 protocol.</li>.
- * @method void setOriginType(string $OriginType) Set The origin type. values:.
-<Li>IPDomain: ipv4, ipv6, or domain name type origin server;</li>.
-<Li>OriginGroup: origin server group type origin server;</li>.
-<Li>LoadBalance: cloud load balancer (clb), this feature is in beta test. to use it, please submit a ticket or contact smart customer service;</li>.
-<Li>COS: tencent cloud COS origin server;</li>.
-<Li>AWSS3: all object storage origin servers that support the aws s3 protocol.</li>.
- * @method string getOrigin() Obtain Origin server address, which varies according to the value of origintype:.
-<Li>When origintype = ipdomain, fill in an ipv4 address, an ipv6 address, or a domain name;</li>.
-<Li>When origintype = cos, please fill in the access domain name of the cos bucket;</li>.
-<Li>When origintype = awss3, fill in the access domain name of the s3 bucket;</li>.
-<Li>When origintype = origingroup, fill in the origin server group id;</li>.
-<Li>When origintype = loadbalance, fill in the cloud load balancer instance id. this feature is currently only available to the allowlist.</li>.
- * @method void setOrigin(string $Origin) Set Origin server address, which varies according to the value of origintype:.
-<Li>When origintype = ipdomain, fill in an ipv4 address, an ipv6 address, or a domain name;</li>.
-<Li>When origintype = cos, please fill in the access domain name of the cos bucket;</li>.
-<Li>When origintype = awss3, fill in the access domain name of the s3 bucket;</li>.
-<Li>When origintype = origingroup, fill in the origin server group id;</li>.
-<Li>When origintype = loadbalance, fill in the cloud load balancer instance id. this feature is currently only available to the allowlist.</li>.
- * @method string getOriginProtocol() Obtain Origin-Pull protocol configuration. this parameter is required when origintype is ipdomain, origingroup, or loadbalance. valid values are:.
-<Li>Http: use http protocol;</li>.
-<Li>Https: use https protocol;</li>.
-<Li>Follow: follow the protocol.</li>.
- * @method void setOriginProtocol(string $OriginProtocol) Set Origin-Pull protocol configuration. this parameter is required when origintype is ipdomain, origingroup, or loadbalance. valid values are:.
-<Li>Http: use http protocol;</li>.
-<Li>Https: use https protocol;</li>.
-<Li>Follow: follow the protocol.</li>.
- * @method integer getHTTPOriginPort() Obtain The HTTP origin port, value ranges from 1 to 65535. this parameter is required when the origin-pull protocol OriginProtocol is HTTP or follow.
- * @method void setHTTPOriginPort(integer $HTTPOriginPort) Set The HTTP origin port, value ranges from 1 to 65535. this parameter is required when the origin-pull protocol OriginProtocol is HTTP or follow.
- * @method integer getHTTPSOriginPort() Obtain The HTTPS origin port, value ranges from 1 to 65535. this parameter is required when the origin-pull protocol OriginProtocol is HTTPS or follow.
- * @method void setHTTPSOriginPort(integer $HTTPSOriginPort) Set The HTTPS origin port, value ranges from 1 to 65535. this parameter is required when the origin-pull protocol OriginProtocol is HTTPS or follow.
- * @method string getPrivateAccess() Obtain Specifies whether access to the private object storage origin server is allowed. this parameter is required when the origin server type OriginType is COS or AWSS3. valid values:.
-<Li>On: enable private authentication;</li>.
-<li>off: disable private authentication.</li>.
- * @method void setPrivateAccess(string $PrivateAccess) Set Specifies whether access to the private object storage origin server is allowed. this parameter is required when the origin server type OriginType is COS or AWSS3. valid values:.
-<Li>On: enable private authentication;</li>.
-<li>off: disable private authentication.</li>.
- * @method OriginPrivateParameters getPrivateParameters() Obtain Private authentication parameter. this parameter is valid only when origintype = awss3 and privateaccess = on.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setPrivateParameters(OriginPrivateParameters $PrivateParameters) Set Private authentication parameter. this parameter is valid only when origintype = awss3 and privateaccess = on.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+ * @method string getOriginType() Obtain Origin server type. Valid values:
+<li>IPDomain: IPV4, IPV6, or domain type origin server;</li>
+<li>OriginGroup: origin server group type origin server;</li>
+<li>LoadBalance: load balancing. This feature is in beta test. If needed, submit a ticket;</li>
+<li>COS: Tencent Cloud COS origin server;</li>
+<li>AWSS3: supports all COS origin servers using the AWS S3 protocol.</li>
+ * @method void setOriginType(string $OriginType) Set Origin server type. Valid values:
+<li>IPDomain: IPV4, IPV6, or domain type origin server;</li>
+<li>OriginGroup: origin server group type origin server;</li>
+<li>LoadBalance: load balancing. This feature is in beta test. If needed, submit a ticket;</li>
+<li>COS: Tencent Cloud COS origin server;</li>
+<li>AWSS3: supports all COS origin servers using the AWS S3 protocol.</li>
+ * @method string getOrigin() Obtain Origin server address, which varies according to the value of OriginType:
+<li>When OriginType = IPDomain, fill in an IPV4 address, an IPV6 address, or a domain name;</li>
+<li>When OriginType = COS, specify the access domain of the COS bucket;</li>
+<li>When OriginType = AWSS3, fill in the access domain name of the S3 bucket;</li>
+<li>When OriginType = OriginGroup, fill in the origin server group ID. As an output parameter, if an origin server group from another site is referenced, the format is {origin server group ID}@{ZoneID}. For example: og-testorigin@zone-38moq1z10wwwy;</li>
+<li>When OriginType = LoadBalance, specify the Cloud Load Balancer instance ID. This feature is currently only available to the allowlist. As an output parameter, if a load balancer from another site is referenced, the format is {load balancer ID}@{ZoneID}. For example: lb-2rxpamcyqfzg@zone-38moq1z10wwwy.</li>
+ * @method void setOrigin(string $Origin) Set Origin server address, which varies according to the value of OriginType:
+<li>When OriginType = IPDomain, fill in an IPV4 address, an IPV6 address, or a domain name;</li>
+<li>When OriginType = COS, specify the access domain of the COS bucket;</li>
+<li>When OriginType = AWSS3, fill in the access domain name of the S3 bucket;</li>
+<li>When OriginType = OriginGroup, fill in the origin server group ID. As an output parameter, if an origin server group from another site is referenced, the format is {origin server group ID}@{ZoneID}. For example: og-testorigin@zone-38moq1z10wwwy;</li>
+<li>When OriginType = LoadBalance, specify the Cloud Load Balancer instance ID. This feature is currently only available to the allowlist. As an output parameter, if a load balancer from another site is referenced, the format is {load balancer ID}@{ZoneID}. For example: lb-2rxpamcyqfzg@zone-38moq1z10wwwy.</li>
+ * @method string getOriginProtocol() Obtain Origin-pull protocol configuration. This parameter is required when OriginType is IPDomain, OriginGroup, or LoadBalance. Valid values:
+<li>http: use HTTP protocol;</li>
+<li>https: Use HTTPS protocol;</li>
+<li>follow: follow protocol.</li>
+ * @method void setOriginProtocol(string $OriginProtocol) Set Origin-pull protocol configuration. This parameter is required when OriginType is IPDomain, OriginGroup, or LoadBalance. Valid values:
+<li>http: use HTTP protocol;</li>
+<li>https: Use HTTPS protocol;</li>
+<li>follow: follow protocol.</li>
+ * @method integer getHTTPOriginPort() Obtain HTTP origin-pull port, value ranges from 1 to 65535. This parameter is required when the origin-pull protocol OriginProtocol is http or follow.
+ * @method void setHTTPOriginPort(integer $HTTPOriginPort) Set HTTP origin-pull port, value ranges from 1 to 65535. This parameter is required when the origin-pull protocol OriginProtocol is http or follow.
+ * @method integer getHTTPSOriginPort() Obtain HTTPS origin-pull port, value range: 1–65535. This parameter is required when OriginProtocol is https or follow.
+ * @method void setHTTPSOriginPort(integer $HTTPSOriginPort) Set HTTPS origin-pull port, value range: 1–65535. This parameter is required when OriginProtocol is https or follow.
+ * @method string getPrivateAccess() Obtain Whether access to the private object storage origin server is allowed. This parameter is required when the origin server type OriginType is COS or AWSS3. Valid values:
+<li>on: Enable private authentication;</li>
+<li>off: Disable private authentication. </li>
+ * @method void setPrivateAccess(string $PrivateAccess) Set Whether access to the private object storage origin server is allowed. This parameter is required when the origin server type OriginType is COS or AWSS3. Valid values:
+<li>on: Enable private authentication;</li>
+<li>off: Disable private authentication. </li>
+ * @method OriginPrivateParameters getPrivateParameters() Obtain Private authentication parameter. This parameter is valid only when OriginType = AWSS3 and PrivateAccess = on.
+ * @method void setPrivateParameters(OriginPrivateParameters $PrivateParameters) Set Private authentication parameter. This parameter is valid only when OriginType = AWSS3 and PrivateAccess = on.
  */
 class ModifyOriginParameters extends AbstractModel
 {
     /**
-     * @var string The origin type. values:.
-<Li>IPDomain: ipv4, ipv6, or domain name type origin server;</li>.
-<Li>OriginGroup: origin server group type origin server;</li>.
-<Li>LoadBalance: cloud load balancer (clb), this feature is in beta test. to use it, please submit a ticket or contact smart customer service;</li>.
-<Li>COS: tencent cloud COS origin server;</li>.
-<Li>AWSS3: all object storage origin servers that support the aws s3 protocol.</li>.
+     * @var string Origin server type. Valid values:
+<li>IPDomain: IPV4, IPV6, or domain type origin server;</li>
+<li>OriginGroup: origin server group type origin server;</li>
+<li>LoadBalance: load balancing. This feature is in beta test. If needed, submit a ticket;</li>
+<li>COS: Tencent Cloud COS origin server;</li>
+<li>AWSS3: supports all COS origin servers using the AWS S3 protocol.</li>
      */
     public $OriginType;
 
     /**
-     * @var string Origin server address, which varies according to the value of origintype:.
-<Li>When origintype = ipdomain, fill in an ipv4 address, an ipv6 address, or a domain name;</li>.
-<Li>When origintype = cos, please fill in the access domain name of the cos bucket;</li>.
-<Li>When origintype = awss3, fill in the access domain name of the s3 bucket;</li>.
-<Li>When origintype = origingroup, fill in the origin server group id;</li>.
-<Li>When origintype = loadbalance, fill in the cloud load balancer instance id. this feature is currently only available to the allowlist.</li>.
+     * @var string Origin server address, which varies according to the value of OriginType:
+<li>When OriginType = IPDomain, fill in an IPV4 address, an IPV6 address, or a domain name;</li>
+<li>When OriginType = COS, specify the access domain of the COS bucket;</li>
+<li>When OriginType = AWSS3, fill in the access domain name of the S3 bucket;</li>
+<li>When OriginType = OriginGroup, fill in the origin server group ID. As an output parameter, if an origin server group from another site is referenced, the format is {origin server group ID}@{ZoneID}. For example: og-testorigin@zone-38moq1z10wwwy;</li>
+<li>When OriginType = LoadBalance, specify the Cloud Load Balancer instance ID. This feature is currently only available to the allowlist. As an output parameter, if a load balancer from another site is referenced, the format is {load balancer ID}@{ZoneID}. For example: lb-2rxpamcyqfzg@zone-38moq1z10wwwy.</li>
      */
     public $Origin;
 
     /**
-     * @var string Origin-Pull protocol configuration. this parameter is required when origintype is ipdomain, origingroup, or loadbalance. valid values are:.
-<Li>Http: use http protocol;</li>.
-<Li>Https: use https protocol;</li>.
-<Li>Follow: follow the protocol.</li>.
+     * @var string Origin-pull protocol configuration. This parameter is required when OriginType is IPDomain, OriginGroup, or LoadBalance. Valid values:
+<li>http: use HTTP protocol;</li>
+<li>https: Use HTTPS protocol;</li>
+<li>follow: follow protocol.</li>
      */
     public $OriginProtocol;
 
     /**
-     * @var integer The HTTP origin port, value ranges from 1 to 65535. this parameter is required when the origin-pull protocol OriginProtocol is HTTP or follow.
+     * @var integer HTTP origin-pull port, value ranges from 1 to 65535. This parameter is required when the origin-pull protocol OriginProtocol is http or follow.
      */
     public $HTTPOriginPort;
 
     /**
-     * @var integer The HTTPS origin port, value ranges from 1 to 65535. this parameter is required when the origin-pull protocol OriginProtocol is HTTPS or follow.
+     * @var integer HTTPS origin-pull port, value range: 1–65535. This parameter is required when OriginProtocol is https or follow.
      */
     public $HTTPSOriginPort;
 
     /**
-     * @var string Specifies whether access to the private object storage origin server is allowed. this parameter is required when the origin server type OriginType is COS or AWSS3. valid values:.
-<Li>On: enable private authentication;</li>.
-<li>off: disable private authentication.</li>.
+     * @var string Whether access to the private object storage origin server is allowed. This parameter is required when the origin server type OriginType is COS or AWSS3. Valid values:
+<li>on: Enable private authentication;</li>
+<li>off: Disable private authentication. </li>
      */
     public $PrivateAccess;
 
     /**
-     * @var OriginPrivateParameters Private authentication parameter. this parameter is valid only when origintype = awss3 and privateaccess = on.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var OriginPrivateParameters Private authentication parameter. This parameter is valid only when OriginType = AWSS3 and PrivateAccess = on.
      */
     public $PrivateParameters;
 
     /**
-     * @param string $OriginType The origin type. values:.
-<Li>IPDomain: ipv4, ipv6, or domain name type origin server;</li>.
-<Li>OriginGroup: origin server group type origin server;</li>.
-<Li>LoadBalance: cloud load balancer (clb), this feature is in beta test. to use it, please submit a ticket or contact smart customer service;</li>.
-<Li>COS: tencent cloud COS origin server;</li>.
-<Li>AWSS3: all object storage origin servers that support the aws s3 protocol.</li>.
-     * @param string $Origin Origin server address, which varies according to the value of origintype:.
-<Li>When origintype = ipdomain, fill in an ipv4 address, an ipv6 address, or a domain name;</li>.
-<Li>When origintype = cos, please fill in the access domain name of the cos bucket;</li>.
-<Li>When origintype = awss3, fill in the access domain name of the s3 bucket;</li>.
-<Li>When origintype = origingroup, fill in the origin server group id;</li>.
-<Li>When origintype = loadbalance, fill in the cloud load balancer instance id. this feature is currently only available to the allowlist.</li>.
-     * @param string $OriginProtocol Origin-Pull protocol configuration. this parameter is required when origintype is ipdomain, origingroup, or loadbalance. valid values are:.
-<Li>Http: use http protocol;</li>.
-<Li>Https: use https protocol;</li>.
-<Li>Follow: follow the protocol.</li>.
-     * @param integer $HTTPOriginPort The HTTP origin port, value ranges from 1 to 65535. this parameter is required when the origin-pull protocol OriginProtocol is HTTP or follow.
-     * @param integer $HTTPSOriginPort The HTTPS origin port, value ranges from 1 to 65535. this parameter is required when the origin-pull protocol OriginProtocol is HTTPS or follow.
-     * @param string $PrivateAccess Specifies whether access to the private object storage origin server is allowed. this parameter is required when the origin server type OriginType is COS or AWSS3. valid values:.
-<Li>On: enable private authentication;</li>.
-<li>off: disable private authentication.</li>.
-     * @param OriginPrivateParameters $PrivateParameters Private authentication parameter. this parameter is valid only when origintype = awss3 and privateaccess = on.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @param string $OriginType Origin server type. Valid values:
+<li>IPDomain: IPV4, IPV6, or domain type origin server;</li>
+<li>OriginGroup: origin server group type origin server;</li>
+<li>LoadBalance: load balancing. This feature is in beta test. If needed, submit a ticket;</li>
+<li>COS: Tencent Cloud COS origin server;</li>
+<li>AWSS3: supports all COS origin servers using the AWS S3 protocol.</li>
+     * @param string $Origin Origin server address, which varies according to the value of OriginType:
+<li>When OriginType = IPDomain, fill in an IPV4 address, an IPV6 address, or a domain name;</li>
+<li>When OriginType = COS, specify the access domain of the COS bucket;</li>
+<li>When OriginType = AWSS3, fill in the access domain name of the S3 bucket;</li>
+<li>When OriginType = OriginGroup, fill in the origin server group ID. As an output parameter, if an origin server group from another site is referenced, the format is {origin server group ID}@{ZoneID}. For example: og-testorigin@zone-38moq1z10wwwy;</li>
+<li>When OriginType = LoadBalance, specify the Cloud Load Balancer instance ID. This feature is currently only available to the allowlist. As an output parameter, if a load balancer from another site is referenced, the format is {load balancer ID}@{ZoneID}. For example: lb-2rxpamcyqfzg@zone-38moq1z10wwwy.</li>
+     * @param string $OriginProtocol Origin-pull protocol configuration. This parameter is required when OriginType is IPDomain, OriginGroup, or LoadBalance. Valid values:
+<li>http: use HTTP protocol;</li>
+<li>https: Use HTTPS protocol;</li>
+<li>follow: follow protocol.</li>
+     * @param integer $HTTPOriginPort HTTP origin-pull port, value ranges from 1 to 65535. This parameter is required when the origin-pull protocol OriginProtocol is http or follow.
+     * @param integer $HTTPSOriginPort HTTPS origin-pull port, value range: 1–65535. This parameter is required when OriginProtocol is https or follow.
+     * @param string $PrivateAccess Whether access to the private object storage origin server is allowed. This parameter is required when the origin server type OriginType is COS or AWSS3. Valid values:
+<li>on: Enable private authentication;</li>
+<li>off: Disable private authentication. </li>
+     * @param OriginPrivateParameters $PrivateParameters Private authentication parameter. This parameter is valid only when OriginType = AWSS3 and PrivateAccess = on.
      */
     function __construct()
     {

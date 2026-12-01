@@ -20,18 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RCE authentication option instance information.
  *
- * @method string getChannel() Obtain Channel information.
- * @method void setChannel(string $Channel) Set Channel information.
+ * @method string getChannel() Obtain Channel info.
+ * @method void setChannel(string $Channel) Set Channel info.
+ * @method string getRegion() Obtain Enabled regions for RCE Channel. Currently optional values: <li>ap-beijing: North China (Beijing);</li><li>ap-jakarta: Southeast Asia Pacific (Jakarta);</li><li>ap-singapore: Southeast Asia Pacific (Singapore);</li><li>eu-frankfurt: Europe (Frankfurt);</li><li>na-siliconvalley: West US (Silicon Valley).</li>
+ * @method void setRegion(string $Region) Set Enabled regions for RCE Channel. Currently optional values: <li>ap-beijing: North China (Beijing);</li><li>ap-jakarta: Southeast Asia Pacific (Jakarta);</li><li>ap-singapore: Southeast Asia Pacific (Singapore);</li><li>eu-frankfurt: Europe (Frankfurt);</li><li>na-siliconvalley: West US (Silicon Valley).</li>
  */
 class TCRCEOption extends AbstractModel
 {
     /**
-     * @var string Channel information.
+     * @var string Channel info.
      */
     public $Channel;
 
     /**
-     * @param string $Channel Channel information.
+     * @var string Enabled regions for RCE Channel. Currently optional values: <li>ap-beijing: North China (Beijing);</li><li>ap-jakarta: Southeast Asia Pacific (Jakarta);</li><li>ap-singapore: Southeast Asia Pacific (Singapore);</li><li>eu-frankfurt: Europe (Frankfurt);</li><li>na-siliconvalley: West US (Silicon Valley).</li>
+     */
+    public $Region;
+
+    /**
+     * @param string $Channel Channel info.
+     * @param string $Region Enabled regions for RCE Channel. Currently optional values: <li>ap-beijing: North China (Beijing);</li><li>ap-jakarta: Southeast Asia Pacific (Jakarta);</li><li>ap-singapore: Southeast Asia Pacific (Singapore);</li><li>eu-frankfurt: Europe (Frankfurt);</li><li>na-siliconvalley: West US (Silicon Valley).</li>
      */
     function __construct()
     {
@@ -48,6 +56,10 @@ class TCRCEOption extends AbstractModel
         }
         if (array_key_exists("Channel",$param) and $param["Channel"] !== null) {
             $this->Channel = $param["Channel"];
+        }
+
+        if (array_key_exists("Region",$param) and $param["Region"] !== null) {
+            $this->Region = $param["Region"];
         }
     }
 }

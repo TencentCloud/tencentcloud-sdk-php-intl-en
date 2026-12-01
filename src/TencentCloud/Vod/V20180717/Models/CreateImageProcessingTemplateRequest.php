@@ -20,46 +20,46 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateImageProcessingTemplate request structure.
  *
- * @method array getOperations() Obtain An array of image processing operations. The operations will be performed in the specified order.
+ * @method array getOperations() Obtain Image processing operation array. Operations are performed in their sequential order in the array.
 <li>Length limit: 10.</li>
- * @method void setOperations(array $Operations) Set An array of image processing operations. The operations will be performed in the specified order.
+ * @method void setOperations(array $Operations) Set Image processing operation array. Operations are performed in their sequential order in the array.
 <li>Length limit: 10.</li>
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getName() Obtain The name of the image processing template. Length limit: 64 characters.
- * @method void setName(string $Name) Set The name of the image processing template. Length limit: 64 characters.
- * @method string getComment() Obtain The template description. Length limit: 256 characters.
- * @method void setComment(string $Comment) Set The template description. Length limit: 256 characters.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method string getName() Obtain Image processing template name. The length cannot exceed 64 characters.
+ * @method void setName(string $Name) Set Image processing template name. The length cannot exceed 64 characters.
+ * @method string getComment() Obtain Template description, with a length limit of 256 characters.
+ * @method void setComment(string $Comment) Set Template description, with a length limit of 256 characters.
  */
 class CreateImageProcessingTemplateRequest extends AbstractModel
 {
     /**
-     * @var array An array of image processing operations. The operations will be performed in the specified order.
+     * @var array Image processing operation array. Operations are performed in their sequential order in the array.
 <li>Length limit: 10.</li>
      */
     public $Operations;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
      */
     public $SubAppId;
 
     /**
-     * @var string The name of the image processing template. Length limit: 64 characters.
+     * @var string Image processing template name. The length cannot exceed 64 characters.
      */
     public $Name;
 
     /**
-     * @var string The template description. Length limit: 256 characters.
+     * @var string Template description, with a length limit of 256 characters.
      */
     public $Comment;
 
     /**
-     * @param array $Operations An array of image processing operations. The operations will be performed in the specified order.
+     * @param array $Operations Image processing operation array. Operations are performed in their sequential order in the array.
 <li>Length limit: 10.</li>
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $Name The name of the image processing template. Length limit: 64 characters.
-     * @param string $Comment The template description. Length limit: 256 characters.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+     * @param string $Name Image processing template name. The length cannot exceed 64 characters.
+     * @param string $Comment Template description, with a length limit of 256 characters.
      */
     function __construct()
     {

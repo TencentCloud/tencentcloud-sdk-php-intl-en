@@ -18,92 +18,84 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Result type of time point screencapturing task
+ * Task result type of screenshot taking at specified time points in a video
  *
- * @method string getStatus() Obtain Task status. Valid values: PROCESSING, SUCCESS, FAIL.
- * @method void setStatus(string $Status) Set Task status. Valid values: PROCESSING, SUCCESS, FAIL.
- * @method string getErrCodeExt() Obtain Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video Processing Error Codes](https://intl.cloud.tencent.com/zh/document/product/266/39145).
- * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video Processing Error Codes](https://intl.cloud.tencent.com/zh/document/product/266/39145).
- * @method integer getErrCode() Obtain Error code. 0 indicates the task is successful; other values indicate failure. You’re not recommended to use this parameter, but to use the new parameter `ErrCodeExt`.
- * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates the task is successful; other values indicate failure. You’re not recommended to use this parameter, but to use the new parameter `ErrCodeExt`.
+ * @method string getStatus() Obtain Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
+ * @method void setStatus(string $Status) Set Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
+ * @method string getErrCodeExt() Obtain Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method integer getErrCode() Obtain Error code. 0 indicates that the task is successful, and other values indicate that the task has failed. (This field is not recommended. Use the new error code field ErrCodeExt instead.)
+ * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates that the task is successful, and other values indicate that the task has failed. (This field is not recommended. Use the new error code field ErrCodeExt instead.)
  * @method string getMessage() Obtain Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
  * @method void setMessage(string $Message) Set Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method SnapshotByTimeOffsetTaskInput getInput() Obtain Input of time point screencapturing task.
- * @method void setInput(SnapshotByTimeOffsetTaskInput $Input) Set Input of time point screencapturing task.
- * @method MediaSnapshotByTimeOffsetItem getOutput() Obtain Output of time point screencapturing task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setOutput(MediaSnapshotByTimeOffsetItem $Output) Set Output of time point screencapturing task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getProgress() Obtain The progress of a time point screenshot task. Value range: 0-100.
- * @method void setProgress(integer $Progress) Set The progress of a time point screenshot task. Value range: 0-100.
- * @method string getBeginProcessTime() Obtain The time when the point-in-time screenshot task started to be executed, using [ISO date format](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
- * @method void setBeginProcessTime(string $BeginProcessTime) Set The time when the point-in-time screenshot task started to be executed, using [ISO date format](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
- * @method string getFinishTime() Obtain The time when the point-in-time screenshot task is completed, using [ISO date format](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
- * @method void setFinishTime(string $FinishTime) Set The time when the point-in-time screenshot task is completed, using [ISO date format](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
+ * @method SnapshotByTimeOffsetTaskInput getInput() Obtain Task input of screenshot taking at specified time points in a video.
+ * @method void setInput(SnapshotByTimeOffsetTaskInput $Input) Set Task input of screenshot taking at specified time points in a video.
+ * @method MediaSnapshotByTimeOffsetItem getOutput() Obtain Output of the time point screenshot task for videos.
+ * @method void setOutput(MediaSnapshotByTimeOffsetItem $Output) Set Output of the time point screenshot task for videos.
+ * @method integer getProgress() Obtain Progress of the screenshot taking task at specified time points, in the range of [0,100].
+ * @method void setProgress(integer $Progress) Set Progress of the screenshot taking task at specified time points, in the range of [0,100].
+ * @method string getBeginProcessTime() Obtain Time point screenshot task start execution time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setBeginProcessTime(string $BeginProcessTime) Set Time point screenshot task start execution time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getFinishTime() Obtain Time point screenshot task completion time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setFinishTime(string $FinishTime) Set Time point screenshot task completion time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class MediaProcessTaskSnapshotByTimeOffsetResult extends AbstractModel
 {
     /**
-     * @var string Task status. Valid values: PROCESSING, SUCCESS, FAIL.
+     * @var string Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
      */
     public $Status;
 
     /**
-     * @var string Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video Processing Error Codes](https://intl.cloud.tencent.com/zh/document/product/266/39145).
+     * @var string Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public $ErrCodeExt;
 
     /**
-     * @var integer Error code. 0 indicates the task is successful; other values indicate failure. You’re not recommended to use this parameter, but to use the new parameter `ErrCodeExt`.
+     * @var integer Error code. 0 indicates that the task is successful, and other values indicate that the task has failed. (This field is not recommended. Use the new error code field ErrCodeExt instead.)
      */
     public $ErrCode;
 
     /**
      * @var string Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     public $Message;
 
     /**
-     * @var SnapshotByTimeOffsetTaskInput Input of time point screencapturing task.
+     * @var SnapshotByTimeOffsetTaskInput Task input of screenshot taking at specified time points in a video.
      */
     public $Input;
 
     /**
-     * @var MediaSnapshotByTimeOffsetItem Output of time point screencapturing task.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var MediaSnapshotByTimeOffsetItem Output of the time point screenshot task for videos.
      */
     public $Output;
 
     /**
-     * @var integer The progress of a time point screenshot task. Value range: 0-100.
+     * @var integer Progress of the screenshot taking task at specified time points, in the range of [0,100].
      */
     public $Progress;
 
     /**
-     * @var string The time when the point-in-time screenshot task started to be executed, using [ISO date format](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
+     * @var string Time point screenshot task start execution time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $BeginProcessTime;
 
     /**
-     * @var string The time when the point-in-time screenshot task is completed, using [ISO date format](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
+     * @var string Time point screenshot task completion time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $FinishTime;
 
     /**
-     * @param string $Status Task status. Valid values: PROCESSING, SUCCESS, FAIL.
-     * @param string $ErrCodeExt Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video Processing Error Codes](https://intl.cloud.tencent.com/zh/document/product/266/39145).
-     * @param integer $ErrCode Error code. 0 indicates the task is successful; other values indicate failure. You’re not recommended to use this parameter, but to use the new parameter `ErrCodeExt`.
+     * @param string $Status Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
+     * @param string $ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @param integer $ErrCode Error code. 0 indicates that the task is successful, and other values indicate that the task has failed. (This field is not recommended. Use the new error code field ErrCodeExt instead.)
      * @param string $Message Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param SnapshotByTimeOffsetTaskInput $Input Input of time point screencapturing task.
-     * @param MediaSnapshotByTimeOffsetItem $Output Output of time point screencapturing task.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $Progress The progress of a time point screenshot task. Value range: 0-100.
-     * @param string $BeginProcessTime The time when the point-in-time screenshot task started to be executed, using [ISO date format](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
-     * @param string $FinishTime The time when the point-in-time screenshot task is completed, using [ISO date format](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
+     * @param SnapshotByTimeOffsetTaskInput $Input Task input of screenshot taking at specified time points in a video.
+     * @param MediaSnapshotByTimeOffsetItem $Output Output of the time point screenshot task for videos.
+     * @param integer $Progress Progress of the screenshot taking task at specified time points, in the range of [0,100].
+     * @param string $BeginProcessTime Time point screenshot task start execution time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $FinishTime Time point screenshot task completion time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

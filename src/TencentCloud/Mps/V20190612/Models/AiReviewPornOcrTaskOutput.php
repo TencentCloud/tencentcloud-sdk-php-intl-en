@@ -18,30 +18,30 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * OCR-detected porn information in text
+ * Pornographic information in Ocr text.
  *
- * @method float getConfidence() Obtain Score of the OCR-detected porn information in text from 0 to 100.
- * @method void setConfidence(float $Confidence) Set Score of the OCR-detected porn information in text from 0 to 100.
- * @method string getSuggestion() Obtain Suggestion for the OCR-detected porn information in text. Valid values:
+ * @method float getConfidence() Obtain Ocr text porn score. Value range: 0-100.
+ * @method void setConfidence(float $Confidence) Set Ocr text porn score. Value range: 0-100.
+ * @method string getSuggestion() Obtain Suggestion for the porn detection result of Ocr text. Value range:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
- * @method void setSuggestion(string $Suggestion) Set Suggestion for the OCR-detected porn information in text. Valid values:
+ * @method void setSuggestion(string $Suggestion) Set Suggestion for the porn detection result of Ocr text. Value range:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
- * @method array getSegmentSet() Obtain List of video segments that contain the OCR-detected porn information in text.
- * @method void setSegmentSet(array $SegmentSet) Set List of video segments that contain the OCR-detected porn information in text.
+ * @method array getSegmentSet() Obtain List of video segments where the Ocr text is suspected of containing pornographic content.
+ * @method void setSegmentSet(array $SegmentSet) Set List of video segments where the Ocr text is suspected of containing pornographic content.
  */
 class AiReviewPornOcrTaskOutput extends AbstractModel
 {
     /**
-     * @var float Score of the OCR-detected porn information in text from 0 to 100.
+     * @var float Ocr text porn score. Value range: 0-100.
      */
     public $Confidence;
 
     /**
-     * @var string Suggestion for the OCR-detected porn information in text. Valid values:
+     * @var string Suggestion for the porn detection result of Ocr text. Value range:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -49,17 +49,17 @@ class AiReviewPornOcrTaskOutput extends AbstractModel
     public $Suggestion;
 
     /**
-     * @var array List of video segments that contain the OCR-detected porn information in text.
+     * @var array List of video segments where the Ocr text is suspected of containing pornographic content.
      */
     public $SegmentSet;
 
     /**
-     * @param float $Confidence Score of the OCR-detected porn information in text from 0 to 100.
-     * @param string $Suggestion Suggestion for the OCR-detected porn information in text. Valid values:
+     * @param float $Confidence Ocr text porn score. Value range: 0-100.
+     * @param string $Suggestion Suggestion for the porn detection result of Ocr text. Value range:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-     * @param array $SegmentSet List of video segments that contain the OCR-detected porn information in text.
+     * @param array $SegmentSet List of video segments where the Ocr text is suspected of containing pornographic content.
      */
     function __construct()
     {

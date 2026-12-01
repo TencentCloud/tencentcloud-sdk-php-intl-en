@@ -18,48 +18,44 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Banding removal configuration.
+ * Scratch removal configuration
  *
- * @method string getSwitch() Obtain Whether to enable the feature. Valid values:
-<li>ON</li>
-<li>OFF</li>
+ * @method string getSwitch() Obtain Capability configuration switch. Available values:
+<li>ON: enabled</li>
+<li>OFF: disabled.</li>
 Default value: ON.
- * @method void setSwitch(string $Switch) Set Whether to enable the feature. Valid values:
-<li>ON</li>
-<li>OFF</li>
+ * @method void setSwitch(string $Switch) Set Capability configuration switch. Available values:
+<li>ON: enabled</li>
+<li>OFF: disabled.</li>
 Default value: ON.
- * @method float getIntensity() Obtain The strength. Value range: 0.0-1.0
-Default value: 0.0
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setIntensity(float $Intensity) Set The strength. Value range: 0.0-1.0
-Default value: 0.0
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method float getIntensity() Obtain Strength. Value range: 0.0 to 1.0.
+Default: 0.0.
+ * @method void setIntensity(float $Intensity) Set Strength. Value range: 0.0 to 1.0.
+Default: 0.0.
  */
 class ScratchRepairConfig extends AbstractModel
 {
     /**
-     * @var string Whether to enable the feature. Valid values:
-<li>ON</li>
-<li>OFF</li>
+     * @var string Capability configuration switch. Available values:
+<li>ON: enabled</li>
+<li>OFF: disabled.</li>
 Default value: ON.
      */
     public $Switch;
 
     /**
-     * @var float The strength. Value range: 0.0-1.0
-Default value: 0.0
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var float Strength. Value range: 0.0 to 1.0.
+Default: 0.0.
      */
     public $Intensity;
 
     /**
-     * @param string $Switch Whether to enable the feature. Valid values:
-<li>ON</li>
-<li>OFF</li>
+     * @param string $Switch Capability configuration switch. Available values:
+<li>ON: enabled</li>
+<li>OFF: disabled.</li>
 Default value: ON.
-     * @param float $Intensity The strength. Value range: 0.0-1.0
-Default value: 0.0
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param float $Intensity Strength. Value range: 0.0 to 1.0.
+Default: 0.0.
      */
     function __construct()
     {

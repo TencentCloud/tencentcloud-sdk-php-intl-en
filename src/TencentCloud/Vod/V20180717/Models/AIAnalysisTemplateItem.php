@@ -18,108 +18,92 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * AI-based intelligent analysis template details
+ * Details of the AI intelligent analysis template
  *
- * @method integer getDefinition() Obtain Unique ID of intelligent analysis template.
- * @method void setDefinition(integer $Definition) Set Unique ID of intelligent analysis template.
- * @method string getName() Obtain Intelligent analysis template name.
- * @method void setName(string $Name) Set Intelligent analysis template name.
- * @method string getComment() Obtain Intelligent analysis template description.
- * @method void setComment(string $Comment) Set Intelligent analysis template description.
- * @method ClassificationConfigureInfo getClassificationConfigure() Obtain Control parameter of intelligent categorization task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setClassificationConfigure(ClassificationConfigureInfo $ClassificationConfigure) Set Control parameter of intelligent categorization task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method TagConfigureInfo getTagConfigure() Obtain Control parameter of intelligent tagging task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setTagConfigure(TagConfigureInfo $TagConfigure) Set Control parameter of intelligent tagging task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method CoverConfigureInfo getCoverConfigure() Obtain Control parameter of intelligent cover generating task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setCoverConfigure(CoverConfigureInfo $CoverConfigure) Set Control parameter of intelligent cover generating task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method FrameTagConfigureInfo getFrameTagConfigure() Obtain Control parameter of intelligent frame-specific tagging task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setFrameTagConfigure(FrameTagConfigureInfo $FrameTagConfigure) Set Control parameter of intelligent frame-specific tagging task.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method HighlightsConfigureInfo getHighlightConfigure() Obtain Control parameter of an intelligent highlight generating task.
- * @method void setHighlightConfigure(HighlightsConfigureInfo $HighlightConfigure) Set Control parameter of an intelligent highlight generating task.
- * @method string getCreateTime() Obtain Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setCreateTime(string $CreateTime) Set Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method string getUpdateTime() Obtain Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setUpdateTime(string $UpdateTime) Set Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method integer getDefinition() Obtain Unique identifier of the intelligent analysis template.
+ * @method void setDefinition(integer $Definition) Set Unique identifier of the intelligent analysis template.
+ * @method string getName() Obtain Name of the intelligent analysis template.
+ * @method void setName(string $Name) Set Name of the intelligent analysis template.
+ * @method string getComment() Obtain Description of the intelligent analysis template.
+ * @method void setComment(string $Comment) Set Description of the intelligent analysis template.
+ * @method ClassificationConfigureInfo getClassificationConfigure() Obtain Intelligent Classification Task Control Parameters.
+ * @method void setClassificationConfigure(ClassificationConfigureInfo $ClassificationConfigure) Set Intelligent Classification Task Control Parameters.
+ * @method TagConfigureInfo getTagConfigure() Obtain Intelligent tag task control parameter.
+ * @method void setTagConfigure(TagConfigureInfo $TagConfigure) Set Intelligent tag task control parameter.
+ * @method CoverConfigureInfo getCoverConfigure() Obtain Intelligent cover task control parameters.
+ * @method void setCoverConfigure(CoverConfigureInfo $CoverConfigure) Set Intelligent cover task control parameters.
+ * @method FrameTagConfigureInfo getFrameTagConfigure() Obtain Intelligent frame tagging task control parameter.
+ * @method void setFrameTagConfigure(FrameTagConfigureInfo $FrameTagConfigure) Set Intelligent frame tagging task control parameter.
+ * @method HighlightsConfigureInfo getHighlightConfigure() Obtain Control parameters for the intelligent highlights compilation task.
+ * @method void setHighlightConfigure(HighlightsConfigureInfo $HighlightConfigure) Set Control parameters for the intelligent highlights compilation task.
+ * @method string getCreateTime() Obtain Template creation time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setCreateTime(string $CreateTime) Set Template creation time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getUpdateTime() Obtain Template last modified time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setUpdateTime(string $UpdateTime) Set Template last modified time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class AIAnalysisTemplateItem extends AbstractModel
 {
     /**
-     * @var integer Unique ID of intelligent analysis template.
+     * @var integer Unique identifier of the intelligent analysis template.
      */
     public $Definition;
 
     /**
-     * @var string Intelligent analysis template name.
+     * @var string Name of the intelligent analysis template.
      */
     public $Name;
 
     /**
-     * @var string Intelligent analysis template description.
+     * @var string Description of the intelligent analysis template.
      */
     public $Comment;
 
     /**
-     * @var ClassificationConfigureInfo Control parameter of intelligent categorization task.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var ClassificationConfigureInfo Intelligent Classification Task Control Parameters.
      */
     public $ClassificationConfigure;
 
     /**
-     * @var TagConfigureInfo Control parameter of intelligent tagging task.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var TagConfigureInfo Intelligent tag task control parameter.
      */
     public $TagConfigure;
 
     /**
-     * @var CoverConfigureInfo Control parameter of intelligent cover generating task.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var CoverConfigureInfo Intelligent cover task control parameters.
      */
     public $CoverConfigure;
 
     /**
-     * @var FrameTagConfigureInfo Control parameter of intelligent frame-specific tagging task.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var FrameTagConfigureInfo Intelligent frame tagging task control parameter.
      */
     public $FrameTagConfigure;
 
     /**
-     * @var HighlightsConfigureInfo Control parameter of an intelligent highlight generating task.
+     * @var HighlightsConfigureInfo Control parameters for the intelligent highlights compilation task.
      */
     public $HighlightConfigure;
 
     /**
-     * @var string Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Template creation time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $CreateTime;
 
     /**
-     * @var string Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Template last modified time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $UpdateTime;
 
     /**
-     * @param integer $Definition Unique ID of intelligent analysis template.
-     * @param string $Name Intelligent analysis template name.
-     * @param string $Comment Intelligent analysis template description.
-     * @param ClassificationConfigureInfo $ClassificationConfigure Control parameter of intelligent categorization task.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param TagConfigureInfo $TagConfigure Control parameter of intelligent tagging task.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param CoverConfigureInfo $CoverConfigure Control parameter of intelligent cover generating task.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param FrameTagConfigureInfo $FrameTagConfigure Control parameter of intelligent frame-specific tagging task.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param HighlightsConfigureInfo $HighlightConfigure Control parameter of an intelligent highlight generating task.
-     * @param string $CreateTime Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param string $UpdateTime Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param integer $Definition Unique identifier of the intelligent analysis template.
+     * @param string $Name Name of the intelligent analysis template.
+     * @param string $Comment Description of the intelligent analysis template.
+     * @param ClassificationConfigureInfo $ClassificationConfigure Intelligent Classification Task Control Parameters.
+     * @param TagConfigureInfo $TagConfigure Intelligent tag task control parameter.
+     * @param CoverConfigureInfo $CoverConfigure Intelligent cover task control parameters.
+     * @param FrameTagConfigureInfo $FrameTagConfigure Intelligent frame tagging task control parameter.
+     * @param HighlightsConfigureInfo $HighlightConfigure Control parameters for the intelligent highlights compilation task.
+     * @param string $CreateTime Template creation time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $UpdateTime Template last modified time in [ISO datetime format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

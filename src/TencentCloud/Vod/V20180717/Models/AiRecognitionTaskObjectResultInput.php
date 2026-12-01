@@ -18,7 +18,7 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input type of object recognition task.
+ * Object recognition task input type.
  *
  * @method integer getDefinition() Obtain Object recognition template ID.
  * @method void setDefinition(integer $Definition) Set Object recognition template ID.

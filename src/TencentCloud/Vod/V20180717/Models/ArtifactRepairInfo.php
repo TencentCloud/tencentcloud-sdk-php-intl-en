@@ -18,48 +18,48 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Artifact removal (smoothing) configuration.
+ * Artifact (burr) removal control information.
  *
- * @method string getSwitch() Obtain Whether to enable artifact removal. Valid values:
-<li>`ON`</li>
-<li>`OFF</li>
- * @method void setSwitch(string $Switch) Set Whether to enable artifact removal. Valid values:
-<li>`ON`</li>
-<li>`OFF</li>
- * @method string getType() Obtain The artifact removal type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`weak`</li>
-<li>`strong`</li>
-Default value: `weak`.
- * @method void setType(string $Type) Set The artifact removal type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`weak`</li>
-<li>`strong`</li>
-Default value: `weak`.
+ * @method string getSwitch() Obtain Artifact (burr) removal control switch. Available values:
+<li>ON: enable artifact (burr) removal;</li>
+<li>OFF: disables artifact (burr) removal.</li>
+ * @method void setSwitch(string $Switch) Set Artifact (burr) removal control switch. Available values:
+<li>ON: enable artifact (burr) removal;</li>
+<li>OFF: disables artifact (burr) removal.</li>
+ * @method string getType() Obtain Artifact (burr) removal type. It is valid only when the artifact (burr) removal control switch is ON. Available values:
+<li>weak: slightly remove artifacts (burrs);</li>
+<li>strong: Strong artifact removal (burr).</li>
+Default value: weak.
+ * @method void setType(string $Type) Set Artifact (burr) removal type. It is valid only when the artifact (burr) removal control switch is ON. Available values:
+<li>weak: slightly remove artifacts (burrs);</li>
+<li>strong: Strong artifact removal (burr).</li>
+Default value: weak.
  */
 class ArtifactRepairInfo extends AbstractModel
 {
     /**
-     * @var string Whether to enable artifact removal. Valid values:
-<li>`ON`</li>
-<li>`OFF</li>
+     * @var string Artifact (burr) removal control switch. Available values:
+<li>ON: enable artifact (burr) removal;</li>
+<li>OFF: disables artifact (burr) removal.</li>
      */
     public $Switch;
 
     /**
-     * @var string The artifact removal type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`weak`</li>
-<li>`strong`</li>
-Default value: `weak`.
+     * @var string Artifact (burr) removal type. It is valid only when the artifact (burr) removal control switch is ON. Available values:
+<li>weak: slightly remove artifacts (burrs);</li>
+<li>strong: Strong artifact removal (burr).</li>
+Default value: weak.
      */
     public $Type;
 
     /**
-     * @param string $Switch Whether to enable artifact removal. Valid values:
-<li>`ON`</li>
-<li>`OFF</li>
-     * @param string $Type The artifact removal type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`weak`</li>
-<li>`strong`</li>
-Default value: `weak`.
+     * @param string $Switch Artifact (burr) removal control switch. Available values:
+<li>ON: enable artifact (burr) removal;</li>
+<li>OFF: disables artifact (burr) removal.</li>
+     * @param string $Type Artifact (burr) removal type. It is valid only when the artifact (burr) removal control switch is ON. Available values:
+<li>weak: slightly remove artifacts (burrs);</li>
+<li>strong: Strong artifact removal (burr).</li>
+Default value: weak.
      */
     function __construct()
     {

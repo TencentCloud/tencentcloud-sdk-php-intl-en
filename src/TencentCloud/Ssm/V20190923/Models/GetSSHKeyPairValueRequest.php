@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetSSHKeyPairValue request structure.
  *
- * @method string getSecretName() Obtain Secret name. This field is only valid for SSH key secrets.
- * @method void setSecretName(string $SecretName) Set Secret name. This field is only valid for SSH key secrets.
- * @method string getSSHKeyId() Obtain ID of the key pair, which is the unique identifier of the key pair in the CVM.
- * @method void setSSHKeyId(string $SSHKeyId) Set ID of the key pair, which is the unique identifier of the key pair in the CVM.
+ * @method string getSecretName() Obtain Secret name. This secret can only be of the SSH key pair secret type.
+ * @method void setSecretName(string $SecretName) Set Secret name. This secret can only be of the SSH key pair secret type.
+ * @method string getSSHKeyId() Obtain SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
+ * @method void setSSHKeyId(string $SSHKeyId) Set SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
  */
 class GetSSHKeyPairValueRequest extends AbstractModel
 {
     /**
-     * @var string Secret name. This field is only valid for SSH key secrets.
+     * @var string Secret name. This secret can only be of the SSH key pair secret type.
      */
     public $SecretName;
 
     /**
-     * @var string ID of the key pair, which is the unique identifier of the key pair in the CVM.
+     * @var string SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
      */
     public $SSHKeyId;
 
     /**
-     * @param string $SecretName Secret name. This field is only valid for SSH key secrets.
-     * @param string $SSHKeyId ID of the key pair, which is the unique identifier of the key pair in the CVM.
+     * @param string $SecretName Secret name. This secret can only be of the SSH key pair secret type.
+     * @param string $SSHKeyId SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
      */
     function __construct()
     {

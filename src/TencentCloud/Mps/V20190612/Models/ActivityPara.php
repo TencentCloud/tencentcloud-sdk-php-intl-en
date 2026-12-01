@@ -18,132 +18,124 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * A subtask of a scheme.
+ * 
  *
- * @method TranscodeTaskInput getTranscodeTask() Obtain A transcoding task.
- * @method void setTranscodeTask(TranscodeTaskInput $TranscodeTask) Set A transcoding task.
- * @method AnimatedGraphicTaskInput getAnimatedGraphicTask() Obtain An animated screenshot generation task.
- * @method void setAnimatedGraphicTask(AnimatedGraphicTaskInput $AnimatedGraphicTask) Set An animated screenshot generation task.
- * @method SnapshotByTimeOffsetTaskInput getSnapshotByTimeOffsetTask() Obtain A time point screenshot task.
- * @method void setSnapshotByTimeOffsetTask(SnapshotByTimeOffsetTaskInput $SnapshotByTimeOffsetTask) Set A time point screenshot task.
- * @method SampleSnapshotTaskInput getSampleSnapshotTask() Obtain A sampled screenshot task.
- * @method void setSampleSnapshotTask(SampleSnapshotTaskInput $SampleSnapshotTask) Set A sampled screenshot task.
- * @method ImageSpriteTaskInput getImageSpriteTask() Obtain An image sprite screenshot task.
- * @method void setImageSpriteTask(ImageSpriteTaskInput $ImageSpriteTask) Set An image sprite screenshot task.
- * @method AdaptiveDynamicStreamingTaskInput getAdaptiveDynamicStreamingTask() Obtain An adaptive bitrate streaming task.
- * @method void setAdaptiveDynamicStreamingTask(AdaptiveDynamicStreamingTaskInput $AdaptiveDynamicStreamingTask) Set An adaptive bitrate streaming task.
- * @method AiContentReviewTaskInput getAiContentReviewTask() Obtain A content moderation task.
- * @method void setAiContentReviewTask(AiContentReviewTaskInput $AiContentReviewTask) Set A content moderation task.
- * @method AiAnalysisTaskInput getAiAnalysisTask() Obtain A content analysis task.
- * @method void setAiAnalysisTask(AiAnalysisTaskInput $AiAnalysisTask) Set A content analysis task.
- * @method AiRecognitionTaskInput getAiRecognitionTask() Obtain A content recognition task.
- * @method void setAiRecognitionTask(AiRecognitionTaskInput $AiRecognitionTask) Set A content recognition task.
- * @method AiQualityControlTaskInput getQualityControlTask() Obtain Media quality inspection task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setQualityControlTask(AiQualityControlTaskInput $QualityControlTask) Set Media quality inspection task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method ExecRulesTask getExecRulesTask() Obtain Conditional judgment of the task.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setExecRulesTask(ExecRulesTask $ExecRulesTask) Set Conditional judgment of the task.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method SmartSubtitlesTaskInput getSmartSubtitlesTask() Obtain Smart subtitle task.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setSmartSubtitlesTask(SmartSubtitlesTaskInput $SmartSubtitlesTask) Set Smart subtitle task.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method SmartEraseTaskInput getSmartEraseTask() Obtain Smart erasure task.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setSmartEraseTask(SmartEraseTaskInput $SmartEraseTask) Set Smart erasure task.
-Note: This field may return null, indicating that no valid value can be obtained.
+ * @method TranscodeTaskInput getTranscodeTask() Obtain <p>Video transcoding task</p>
+ * @method void setTranscodeTask(TranscodeTaskInput $TranscodeTask) Set <p>Video transcoding task</p>
+ * @method AnimatedGraphicTaskInput getAnimatedGraphicTask() Obtain <p>Video-to-GIF task</p>
+ * @method void setAnimatedGraphicTask(AnimatedGraphicTaskInput $AnimatedGraphicTask) Set <p>Video-to-GIF task</p>
+ * @method SnapshotByTimeOffsetTaskInput getSnapshotByTimeOffsetTask() Obtain <p>Video time point screenshot task</p>
+ * @method void setSnapshotByTimeOffsetTask(SnapshotByTimeOffsetTaskInput $SnapshotByTimeOffsetTask) Set <p>Video time point screenshot task</p>
+ * @method SampleSnapshotTaskInput getSampleSnapshotTask() Obtain <p>Video sampling screenshot task</p>
+ * @method void setSampleSnapshotTask(SampleSnapshotTaskInput $SampleSnapshotTask) Set <p>Video sampling screenshot task</p>
+ * @method ImageSpriteTaskInput getImageSpriteTask() Obtain <p>Video image sprite task</p>
+ * @method void setImageSpriteTask(ImageSpriteTaskInput $ImageSpriteTask) Set <p>Video image sprite task</p>
+ * @method AdaptiveDynamicStreamingTaskInput getAdaptiveDynamicStreamingTask() Obtain <p>Adaptive bitrate streaming task</p>
+ * @method void setAdaptiveDynamicStreamingTask(AdaptiveDynamicStreamingTaskInput $AdaptiveDynamicStreamingTask) Set <p>Adaptive bitrate streaming task</p>
+ * @method AiContentReviewTaskInput getAiContentReviewTask() Obtain <p>Video content review task</p>
+ * @method void setAiContentReviewTask(AiContentReviewTaskInput $AiContentReviewTask) Set <p>Video content review task</p>
+ * @method AiAnalysisTaskInput getAiAnalysisTask() Obtain <p>Video content analysis task</p>
+ * @method void setAiAnalysisTask(AiAnalysisTaskInput $AiAnalysisTask) Set <p>Video content analysis task</p>
+ * @method AiRecognitionTaskInput getAiRecognitionTask() Obtain <p>Video content recognition task</p>
+ * @method void setAiRecognitionTask(AiRecognitionTaskInput $AiRecognitionTask) Set <p>Video content recognition task</p>
+ * @method AiQualityControlTaskInput getQualityControlTask() Obtain <p>Media quality inspection task</p>
+ * @method void setQualityControlTask(AiQualityControlTaskInput $QualityControlTask) Set <p>Media quality inspection task</p>
+ * @method ExecRulesTask getExecRulesTask() Obtain <p>Conditional judgment of the task.</p>
+ * @method void setExecRulesTask(ExecRulesTask $ExecRulesTask) Set <p>Conditional judgment of the task.</p>
+ * @method SmartSubtitlesTaskInput getSmartSubtitlesTask() Obtain <p>Smart subtitle task.</p>
+ * @method void setSmartSubtitlesTask(SmartSubtitlesTaskInput $SmartSubtitlesTask) Set <p>Smart subtitle task.</p>
+ * @method SmartEraseTaskInput getSmartEraseTask() Obtain <p>Intelligent erasure task</p>
+ * @method void setSmartEraseTask(SmartEraseTaskInput $SmartEraseTask) Set <p>Intelligent erasure task</p>
+ * @method AIDubbingTaskInput getAIDubbingTask() Obtain <p>AI Dubbing task.</p>
+ * @method void setAIDubbingTask(AIDubbingTaskInput $AIDubbingTask) Set <p>AI Dubbing task.</p>
  */
 class ActivityPara extends AbstractModel
 {
     /**
-     * @var TranscodeTaskInput A transcoding task.
+     * @var TranscodeTaskInput <p>Video transcoding task</p>
      */
     public $TranscodeTask;
 
     /**
-     * @var AnimatedGraphicTaskInput An animated screenshot generation task.
+     * @var AnimatedGraphicTaskInput <p>Video-to-GIF task</p>
      */
     public $AnimatedGraphicTask;
 
     /**
-     * @var SnapshotByTimeOffsetTaskInput A time point screenshot task.
+     * @var SnapshotByTimeOffsetTaskInput <p>Video time point screenshot task</p>
      */
     public $SnapshotByTimeOffsetTask;
 
     /**
-     * @var SampleSnapshotTaskInput A sampled screenshot task.
+     * @var SampleSnapshotTaskInput <p>Video sampling screenshot task</p>
      */
     public $SampleSnapshotTask;
 
     /**
-     * @var ImageSpriteTaskInput An image sprite screenshot task.
+     * @var ImageSpriteTaskInput <p>Video image sprite task</p>
      */
     public $ImageSpriteTask;
 
     /**
-     * @var AdaptiveDynamicStreamingTaskInput An adaptive bitrate streaming task.
+     * @var AdaptiveDynamicStreamingTaskInput <p>Adaptive bitrate streaming task</p>
      */
     public $AdaptiveDynamicStreamingTask;
 
     /**
-     * @var AiContentReviewTaskInput A content moderation task.
+     * @var AiContentReviewTaskInput <p>Video content review task</p>
      */
     public $AiContentReviewTask;
 
     /**
-     * @var AiAnalysisTaskInput A content analysis task.
+     * @var AiAnalysisTaskInput <p>Video content analysis task</p>
      */
     public $AiAnalysisTask;
 
     /**
-     * @var AiRecognitionTaskInput A content recognition task.
+     * @var AiRecognitionTaskInput <p>Video content recognition task</p>
      */
     public $AiRecognitionTask;
 
     /**
-     * @var AiQualityControlTaskInput Media quality inspection task.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var AiQualityControlTaskInput <p>Media quality inspection task</p>
      */
     public $QualityControlTask;
 
     /**
-     * @var ExecRulesTask Conditional judgment of the task.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var ExecRulesTask <p>Conditional judgment of the task.</p>
      */
     public $ExecRulesTask;
 
     /**
-     * @var SmartSubtitlesTaskInput Smart subtitle task.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var SmartSubtitlesTaskInput <p>Smart subtitle task.</p>
      */
     public $SmartSubtitlesTask;
 
     /**
-     * @var SmartEraseTaskInput Smart erasure task.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var SmartEraseTaskInput <p>Intelligent erasure task</p>
      */
     public $SmartEraseTask;
 
     /**
-     * @param TranscodeTaskInput $TranscodeTask A transcoding task.
-     * @param AnimatedGraphicTaskInput $AnimatedGraphicTask An animated screenshot generation task.
-     * @param SnapshotByTimeOffsetTaskInput $SnapshotByTimeOffsetTask A time point screenshot task.
-     * @param SampleSnapshotTaskInput $SampleSnapshotTask A sampled screenshot task.
-     * @param ImageSpriteTaskInput $ImageSpriteTask An image sprite screenshot task.
-     * @param AdaptiveDynamicStreamingTaskInput $AdaptiveDynamicStreamingTask An adaptive bitrate streaming task.
-     * @param AiContentReviewTaskInput $AiContentReviewTask A content moderation task.
-     * @param AiAnalysisTaskInput $AiAnalysisTask A content analysis task.
-     * @param AiRecognitionTaskInput $AiRecognitionTask A content recognition task.
-     * @param AiQualityControlTaskInput $QualityControlTask Media quality inspection task.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ExecRulesTask $ExecRulesTask Conditional judgment of the task.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param SmartSubtitlesTaskInput $SmartSubtitlesTask Smart subtitle task.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param SmartEraseTaskInput $SmartEraseTask Smart erasure task.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var AIDubbingTaskInput <p>AI Dubbing task.</p>
+     */
+    public $AIDubbingTask;
+
+    /**
+     * @param TranscodeTaskInput $TranscodeTask <p>Video transcoding task</p>
+     * @param AnimatedGraphicTaskInput $AnimatedGraphicTask <p>Video-to-GIF task</p>
+     * @param SnapshotByTimeOffsetTaskInput $SnapshotByTimeOffsetTask <p>Video time point screenshot task</p>
+     * @param SampleSnapshotTaskInput $SampleSnapshotTask <p>Video sampling screenshot task</p>
+     * @param ImageSpriteTaskInput $ImageSpriteTask <p>Video image sprite task</p>
+     * @param AdaptiveDynamicStreamingTaskInput $AdaptiveDynamicStreamingTask <p>Adaptive bitrate streaming task</p>
+     * @param AiContentReviewTaskInput $AiContentReviewTask <p>Video content review task</p>
+     * @param AiAnalysisTaskInput $AiAnalysisTask <p>Video content analysis task</p>
+     * @param AiRecognitionTaskInput $AiRecognitionTask <p>Video content recognition task</p>
+     * @param AiQualityControlTaskInput $QualityControlTask <p>Media quality inspection task</p>
+     * @param ExecRulesTask $ExecRulesTask <p>Conditional judgment of the task.</p>
+     * @param SmartSubtitlesTaskInput $SmartSubtitlesTask <p>Smart subtitle task.</p>
+     * @param SmartEraseTaskInput $SmartEraseTask <p>Intelligent erasure task</p>
+     * @param AIDubbingTaskInput $AIDubbingTask <p>AI Dubbing task.</p>
      */
     function __construct()
     {
@@ -221,6 +213,11 @@ Note: This field may return null, indicating that no valid value can be obtained
         if (array_key_exists("SmartEraseTask",$param) and $param["SmartEraseTask"] !== null) {
             $this->SmartEraseTask = new SmartEraseTaskInput();
             $this->SmartEraseTask->deserialize($param["SmartEraseTask"]);
+        }
+
+        if (array_key_exists("AIDubbingTask",$param) and $param["AIDubbingTask"] !== null) {
+            $this->AIDubbingTask = new AIDubbingTaskInput();
+            $this->AIDubbingTask->deserialize($param["AIDubbingTask"]);
         }
     }
 }

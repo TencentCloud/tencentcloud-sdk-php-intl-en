@@ -18,52 +18,52 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Acceleration region information of the domain name
+ * Region acceleration information of the domain
  *
- * @method string getArea() Obtain Acceleration region. Valid values:
-<li>Chinese Mainland</li>
-<li>Outside Chinese Mainland</li>
- * @method void setArea(string $Area) Set Acceleration region. Valid values:
-<li>Chinese Mainland</li>
-<li>Outside Chinese Mainland</li>
- * @method string getTencentDisableReason() Obtain Reason why acceleration is disabled by Tencent Cloud. Valid values:
-<li>ForLegalReasons: legal reasons</li>
-<li>ForOverdueBills: overdue payment</li>
- * @method void setTencentDisableReason(string $TencentDisableReason) Set Reason why acceleration is disabled by Tencent Cloud. Valid values:
-<li>ForLegalReasons: legal reasons</li>
-<li>ForOverdueBills: overdue payment</li>
- * @method string getTencentEdgeDomain() Obtain CNAME of the acceleration domain name
- * @method void setTencentEdgeDomain(string $TencentEdgeDomain) Set CNAME of the acceleration domain name
+ * @method string getArea() Obtain Acceleration region. Available values:
+<li>Chinese Mainland: within the Chinese mainland (excluding Hong Kong (China), Macao (China), and Taiwan (China)).</li>
+<li>Outside Chinese Mainland: outside the Chinese mainland.</li>
+ * @method void setArea(string $Area) Set Acceleration region. Available values:
+<li>Chinese Mainland: within the Chinese mainland (excluding Hong Kong (China), Macao (China), and Taiwan (China)).</li>
+<li>Outside Chinese Mainland: outside the Chinese mainland.</li>
+ * @method string getTencentDisableReason() Obtain Tencent disable reason. Available values:
+<li>ForLegalReasons: Acceleration disabled due to legal reasons;</li>
+<li>ForOverdueBills: Acceleration is disabled due to service suspension for overdue payment.</li>
+ * @method void setTencentDisableReason(string $TencentDisableReason) Set Tencent disable reason. Available values:
+<li>ForLegalReasons: Acceleration disabled due to legal reasons;</li>
+<li>ForOverdueBills: Acceleration is disabled due to service suspension for overdue payment.</li>
+ * @method string getTencentEdgeDomain() Obtain CNAME domain name corresponding to the acceleration domain.
+ * @method void setTencentEdgeDomain(string $TencentEdgeDomain) Set CNAME domain name corresponding to the acceleration domain.
  */
 class AccelerateAreaInfo extends AbstractModel
 {
     /**
-     * @var string Acceleration region. Valid values:
-<li>Chinese Mainland</li>
-<li>Outside Chinese Mainland</li>
+     * @var string Acceleration region. Available values:
+<li>Chinese Mainland: within the Chinese mainland (excluding Hong Kong (China), Macao (China), and Taiwan (China)).</li>
+<li>Outside Chinese Mainland: outside the Chinese mainland.</li>
      */
     public $Area;
 
     /**
-     * @var string Reason why acceleration is disabled by Tencent Cloud. Valid values:
-<li>ForLegalReasons: legal reasons</li>
-<li>ForOverdueBills: overdue payment</li>
+     * @var string Tencent disable reason. Available values:
+<li>ForLegalReasons: Acceleration disabled due to legal reasons;</li>
+<li>ForOverdueBills: Acceleration is disabled due to service suspension for overdue payment.</li>
      */
     public $TencentDisableReason;
 
     /**
-     * @var string CNAME of the acceleration domain name
+     * @var string CNAME domain name corresponding to the acceleration domain.
      */
     public $TencentEdgeDomain;
 
     /**
-     * @param string $Area Acceleration region. Valid values:
-<li>Chinese Mainland</li>
-<li>Outside Chinese Mainland</li>
-     * @param string $TencentDisableReason Reason why acceleration is disabled by Tencent Cloud. Valid values:
-<li>ForLegalReasons: legal reasons</li>
-<li>ForOverdueBills: overdue payment</li>
-     * @param string $TencentEdgeDomain CNAME of the acceleration domain name
+     * @param string $Area Acceleration region. Available values:
+<li>Chinese Mainland: within the Chinese mainland (excluding Hong Kong (China), Macao (China), and Taiwan (China)).</li>
+<li>Outside Chinese Mainland: outside the Chinese mainland.</li>
+     * @param string $TencentDisableReason Tencent disable reason. Available values:
+<li>ForLegalReasons: Acceleration disabled due to legal reasons;</li>
+<li>ForOverdueBills: Acceleration is disabled due to service suspension for overdue payment.</li>
+     * @param string $TencentEdgeDomain CNAME domain name corresponding to the acceleration domain.
      */
     function __construct()
     {

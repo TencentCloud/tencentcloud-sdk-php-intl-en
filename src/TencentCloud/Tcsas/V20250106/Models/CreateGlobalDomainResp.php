@@ -18,60 +18,44 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Response of creating a global domain name
+ * Response for creating a global domain.
  *
- * @method boolean getResult() Obtain Result
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setResult(boolean $Result) Set Result
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getRepeatUrls() Obtain List of duplicate domain names
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setRepeatUrls(array $RepeatUrls) Set List of duplicate domain names
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getExistsWhiteUrls() Obtain List of allowed domain names
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setExistsWhiteUrls(array $ExistsWhiteUrls) Set List of allowed domain names
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getExistsBlackUrls() Obtain List of blocked domain names
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setExistsBlackUrls(array $ExistsBlackUrls) Set List of blocked domain names
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method boolean getResult() Obtain Operation result. 
+ * @method void setResult(boolean $Result) Set Operation result. 
+ * @method array getRepeatUrls() Obtain Duplicate domains.
+ * @method void setRepeatUrls(array $RepeatUrls) Set Duplicate domains.
+ * @method array getExistsWhiteUrls() Obtain Domains that already exist in the allowlist.
+ * @method void setExistsWhiteUrls(array $ExistsWhiteUrls) Set Domains that already exist in the allowlist.
+ * @method array getExistsBlackUrls() Obtain Domains that already exist in the blocklist. 
+ * @method void setExistsBlackUrls(array $ExistsBlackUrls) Set Domains that already exist in the blocklist. 
  */
 class CreateGlobalDomainResp extends AbstractModel
 {
     /**
-     * @var boolean Result
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var boolean Operation result. 
      */
     public $Result;
 
     /**
-     * @var array List of duplicate domain names
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array Duplicate domains.
      */
     public $RepeatUrls;
 
     /**
-     * @var array List of allowed domain names
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array Domains that already exist in the allowlist.
      */
     public $ExistsWhiteUrls;
 
     /**
-     * @var array List of blocked domain names
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array Domains that already exist in the blocklist. 
      */
     public $ExistsBlackUrls;
 
     /**
-     * @param boolean $Result Result
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $RepeatUrls List of duplicate domain names
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $ExistsWhiteUrls List of allowed domain names
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $ExistsBlackUrls List of blocked domain names
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param boolean $Result Operation result. 
+     * @param array $RepeatUrls Duplicate domains.
+     * @param array $ExistsWhiteUrls Domains that already exist in the allowlist.
+     * @param array $ExistsBlackUrls Domains that already exist in the blocklist. 
      */
     function __construct()
     {

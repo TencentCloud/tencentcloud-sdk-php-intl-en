@@ -18,36 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameter of intelligent frame-specific tagging task
+ * Intelligent frame-specific tagging task control parameter.
  *
- * @method string getSwitch() Obtain Switch of intelligent frame-specific tagging task. Valid values:
-<li>ON: enables intelligent frame-specific tagging task;</li>
-<li>OFF: disables intelligent frame-specific tagging task.</li>
- * @method void setSwitch(string $Switch) Set Switch of intelligent frame-specific tagging task. Valid values:
-<li>ON: enables intelligent frame-specific tagging task;</li>
-<li>OFF: disables intelligent frame-specific tagging task.</li>
- * @method float getScreenshotInterval() Obtain Frame capturing interval in seconds. If this parameter is left empty, 1 second will be used by default. Minimum value: 0.5 seconds.
- * @method void setScreenshotInterval(float $ScreenshotInterval) Set Frame capturing interval in seconds. If this parameter is left empty, 1 second will be used by default. Minimum value: 0.5 seconds.
+ * @method string getSwitch() Obtain Switch for the intelligent frame-specific tagging task. Available values:
+<li>ON: enable the intelligent frame tagging task;</li>
+<li>OFF: Disable the intelligent frame-specific tagging task.</li>
+ * @method void setSwitch(string $Switch) Set Switch for the intelligent frame-specific tagging task. Available values:
+<li>ON: enable the intelligent frame tagging task;</li>
+<li>OFF: Disable the intelligent frame-specific tagging task.</li>
+ * @method float getScreenshotInterval() Obtain Frame interception interval in seconds. If not specified, the default frame interval is 1 second. Minimum value: 0.5 seconds.
+ * @method void setScreenshotInterval(float $ScreenshotInterval) Set Frame interception interval in seconds. If not specified, the default frame interval is 1 second. Minimum value: 0.5 seconds.
  */
 class FrameTagConfigureInfo extends AbstractModel
 {
     /**
-     * @var string Switch of intelligent frame-specific tagging task. Valid values:
-<li>ON: enables intelligent frame-specific tagging task;</li>
-<li>OFF: disables intelligent frame-specific tagging task.</li>
+     * @var string Switch for the intelligent frame-specific tagging task. Available values:
+<li>ON: enable the intelligent frame tagging task;</li>
+<li>OFF: Disable the intelligent frame-specific tagging task.</li>
      */
     public $Switch;
 
     /**
-     * @var float Frame capturing interval in seconds. If this parameter is left empty, 1 second will be used by default. Minimum value: 0.5 seconds.
+     * @var float Frame interception interval in seconds. If not specified, the default frame interval is 1 second. Minimum value: 0.5 seconds.
      */
     public $ScreenshotInterval;
 
     /**
-     * @param string $Switch Switch of intelligent frame-specific tagging task. Valid values:
-<li>ON: enables intelligent frame-specific tagging task;</li>
-<li>OFF: disables intelligent frame-specific tagging task.</li>
-     * @param float $ScreenshotInterval Frame capturing interval in seconds. If this parameter is left empty, 1 second will be used by default. Minimum value: 0.5 seconds.
+     * @param string $Switch Switch for the intelligent frame-specific tagging task. Available values:
+<li>ON: enable the intelligent frame tagging task;</li>
+<li>OFF: Disable the intelligent frame-specific tagging task.</li>
+     * @param float $ScreenshotInterval Frame interception interval in seconds. If not specified, the default frame interval is 1 second. Minimum value: 0.5 seconds.
      */
     function __construct()
     {

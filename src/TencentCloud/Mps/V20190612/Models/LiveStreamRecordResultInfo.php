@@ -23,17 +23,11 @@ use TencentCloud\Common\AbstractModel;
  * @method integer getRecordOver() Obtain Whether recording ends.
 0: Recording does not end, returning a single file.
 1: Recording ends, returning all recording files.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setRecordOver(integer $RecordOver) Set Whether recording ends.
 0: Recording does not end, returning a single file.
 1: Recording ends, returning all recording files.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method array getFileResults() Obtain File list.
-
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setFileResults(array $FileResults) Set File list.
-
-Note: This field may return null, indicating that no valid values can be obtained.
  */
 class LiveStreamRecordResultInfo extends AbstractModel
 {
@@ -41,14 +35,11 @@ class LiveStreamRecordResultInfo extends AbstractModel
      * @var integer Whether recording ends.
 0: Recording does not end, returning a single file.
 1: Recording ends, returning all recording files.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $RecordOver;
 
     /**
      * @var array File list.
-
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $FileResults;
 
@@ -56,10 +47,7 @@ Note: This field may return null, indicating that no valid values can be obtaine
      * @param integer $RecordOver Whether recording ends.
 0: Recording does not end, returning a single file.
 1: Recording ends, returning all recording files.
-Note: This field may return null, indicating that no valid values can be obtained.
      * @param array $FileResults File list.
-
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     function __construct()
     {

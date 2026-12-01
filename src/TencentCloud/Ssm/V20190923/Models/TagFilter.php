@@ -18,28 +18,28 @@ namespace TencentCloud\Ssm\V20190923\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Tag filter.
+ * Tag filter
  *
- * @method string getTagKey() Obtain Tag key
- * @method void setTagKey(string $TagKey) Set Tag key
- * @method array getTagValue() Obtain Tag value
- * @method void setTagValue(array $TagValue) Set Tag value
+ * @method string getTagKey() Obtain Tag key.
+ * @method void setTagKey(string $TagKey) Set Tag key.
+ * @method array getTagValue() Obtain Tag value.
+ * @method void setTagValue(array $TagValue) Set Tag value.
  */
 class TagFilter extends AbstractModel
 {
     /**
-     * @var string Tag key
+     * @var string Tag key.
      */
     public $TagKey;
 
     /**
-     * @var array Tag value
+     * @var array Tag value.
      */
     public $TagValue;
 
     /**
-     * @param string $TagKey Tag key
-     * @param array $TagValue Tag value
+     * @param string $TagKey Tag key.
+     * @param array $TagValue Tag value.
      */
     function __construct()
     {

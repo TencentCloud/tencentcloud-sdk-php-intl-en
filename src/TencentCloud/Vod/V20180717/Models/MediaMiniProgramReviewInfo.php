@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- *  
+ * Mini Program Audio and Video moderation information
  *
- * @method array getMiniProgramReviewList() Obtain Audit information list.
- * @method void setMiniProgramReviewList(array $MiniProgramReviewList) Set Audit information list.
+ * @method array getMiniProgramReviewList() Obtain Audio/video moderation information list.
+ * @method void setMiniProgramReviewList(array $MiniProgramReviewList) Set Audio/video moderation information list.
  */
 class MediaMiniProgramReviewInfo extends AbstractModel
 {
     /**
-     * @var array Audit information list.
+     * @var array Audio/video moderation information list.
      */
     public $MiniProgramReviewList;
 
     /**
-     * @param array $MiniProgramReviewList Audit information list.
+     * @param array $MiniProgramReviewList Audio/video moderation information list.
      */
     function __construct()
     {

@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAdaptiveDynamicStreamingTemplates request structure.
  *
- * @method integer getSubAppId() Obtain <B>VOD [subapplication](https://intl.cloud.tencent.com/document/product/266/14574?from_cn_redirect=1) id. starting from december 25, 2023, if you want to access resources in the vod application (whether it is the default application or a newly created application), you must enter the application id in this field.</b>.
- * @method void setSubAppId(integer $SubAppId) Set <B>VOD [subapplication](https://intl.cloud.tencent.com/document/product/266/14574?from_cn_redirect=1) id. starting from december 25, 2023, if you want to access resources in the vod application (whether it is the default application or a newly created application), you must enter the application id in this field.</b>.
- * @method array getDefinitions() Obtain Unique id filter of transcoding to adaptive bitrate streaming templates. array length limit: 100.
- * @method void setDefinitions(array $Definitions) Set Unique id filter of transcoding to adaptive bitrate streaming templates. array length limit: 100.
- * @method integer getOffset() Obtain Pagination offset. default value: 0.
- * @method void setOffset(integer $Offset) Set Pagination offset. default value: 0.
- * @method integer getLimit() Obtain Number of returned entries. default value: 10. maximum value: 100.
- * @method void setLimit(integer $Limit) Set Number of returned entries. default value: 10. maximum value: 100.
- * @method string getType() Obtain Template type filter. valid values:.
-<Li>Preset: system preset template;</li>.
-<Li>Custom: user-defined template.</li>.
- * @method void setType(string $Type) Set Template type filter. valid values:.
-<Li>Preset: system preset template;</li>.
-<Li>Custom: user-defined template.</li>.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method array getDefinitions() Obtain Filtering condition for the unique identifier of the adaptive bitstream template. The array length cannot exceed 100.
+ * @method void setDefinitions(array $Definitions) Set Filtering condition for the unique identifier of the adaptive bitstream template. The array length cannot exceed 100.
+ * @method integer getOffset() Obtain Pagination offset. Default value: 0.
+ * @method void setOffset(integer $Offset) Set Pagination offset. Default value: 0.
+ * @method integer getLimit() Obtain Number of returned entries. Default value: 10. Maximum value: 100.
+ * @method void setLimit(integer $Limit) Set Number of returned entries. Default value: 10. Maximum value: 100.
+ * @method string getType() Obtain Condition for filtering templates by type. Valid values:
+<li>Preset: system preset template;</li>
+<li>Custom: custom template.</li>
+ * @method void setType(string $Type) Set Condition for filtering templates by type. Valid values:
+<li>Preset: system preset template;</li>
+<li>Custom: custom template.</li>
  */
 class DescribeAdaptiveDynamicStreamingTemplatesRequest extends AbstractModel
 {
     /**
-     * @var integer <B>VOD [subapplication](https://intl.cloud.tencent.com/document/product/266/14574?from_cn_redirect=1) id. starting from december 25, 2023, if you want to access resources in the vod application (whether it is the default application or a newly created application), you must enter the application id in this field.</b>.
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
      */
     public $SubAppId;
 
     /**
-     * @var array Unique id filter of transcoding to adaptive bitrate streaming templates. array length limit: 100.
+     * @var array Filtering condition for the unique identifier of the adaptive bitstream template. The array length cannot exceed 100.
      */
     public $Definitions;
 
     /**
-     * @var integer Pagination offset. default value: 0.
+     * @var integer Pagination offset. Default value: 0.
      */
     public $Offset;
 
     /**
-     * @var integer Number of returned entries. default value: 10. maximum value: 100.
+     * @var integer Number of returned entries. Default value: 10. Maximum value: 100.
      */
     public $Limit;
 
     /**
-     * @var string Template type filter. valid values:.
-<Li>Preset: system preset template;</li>.
-<Li>Custom: user-defined template.</li>.
+     * @var string Condition for filtering templates by type. Valid values:
+<li>Preset: system preset template;</li>
+<li>Custom: custom template.</li>
      */
     public $Type;
 
     /**
-     * @param integer $SubAppId <B>VOD [subapplication](https://intl.cloud.tencent.com/document/product/266/14574?from_cn_redirect=1) id. starting from december 25, 2023, if you want to access resources in the vod application (whether it is the default application or a newly created application), you must enter the application id in this field.</b>.
-     * @param array $Definitions Unique id filter of transcoding to adaptive bitrate streaming templates. array length limit: 100.
-     * @param integer $Offset Pagination offset. default value: 0.
-     * @param integer $Limit Number of returned entries. default value: 10. maximum value: 100.
-     * @param string $Type Template type filter. valid values:.
-<Li>Preset: system preset template;</li>.
-<Li>Custom: user-defined template.</li>.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+     * @param array $Definitions Filtering condition for the unique identifier of the adaptive bitstream template. The array length cannot exceed 100.
+     * @param integer $Offset Pagination offset. Default value: 0.
+     * @param integer $Limit Number of returned entries. Default value: 10. Maximum value: 100.
+     * @param string $Type Condition for filtering templates by type. Valid values:
+<li>Preset: system preset template;</li>
+<li>Custom: custom template.</li>
      */
     function __construct()
     {

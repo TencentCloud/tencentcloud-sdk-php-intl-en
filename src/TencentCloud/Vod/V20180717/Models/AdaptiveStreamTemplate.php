@@ -18,72 +18,68 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Adaptive bitrate streaming parameter template
+ * Adaptive transcoding stream parameter template
  *
- * @method VideoTemplateInfo getVideo() Obtain Video parameter information.
- * @method void setVideo(VideoTemplateInfo $Video) Set Video parameter information.
- * @method AudioTemplateInfo getAudio() Obtain Audio parameter information.
- * @method void setAudio(AudioTemplateInfo $Audio) Set Audio parameter information.
- * @method integer getRemoveAudio() Obtain Whether to remove audio stream. Valid values:
-<li>0: no,</li>
-<li>1: yes.</li>
- * @method void setRemoveAudio(integer $RemoveAudio) Set Whether to remove audio stream. Valid values:
-<li>0: no,</li>
-<li>1: yes.</li>
- * @method integer getRemoveVideo() Obtain Whether to remove a video stream. Valid values:
-<li>0: no</li>
-<li>1: yes</li>
- * @method void setRemoveVideo(integer $RemoveVideo) Set Whether to remove a video stream. Valid values:
-<li>0: no</li>
-<li>1: yes</li>
- * @method TEHDConfig getTEHDConfig() Obtain TESHD transcoding parameters
-Note: This field may return `null`, indicating that no valid value was found.
- * @method void setTEHDConfig(TEHDConfig $TEHDConfig) Set TESHD transcoding parameters
-Note: This field may return `null`, indicating that no valid value was found.
+ * @method VideoTemplateInfo getVideo() Obtain <p>Video parameter information.</p>
+ * @method void setVideo(VideoTemplateInfo $Video) Set <p>Video parameter information.</p>
+ * @method AudioTemplateInfo getAudio() Obtain <p>Audio parameter information.</p>
+ * @method void setAudio(AudioTemplateInfo $Audio) Set <p>Audio parameter information.</p>
+ * @method integer getRemoveAudio() Obtain <p>Indicates whether to remove the audio stream. Value range:</p><li>0: No.</li><li>1: Yes.</li>
+ * @method void setRemoveAudio(integer $RemoveAudio) Set <p>Indicates whether to remove the audio stream. Value range:</p><li>0: No.</li><li>1: Yes.</li>
+ * @method integer getRemoveVideo() Obtain <p>Indicates whether to remove the video stream. Value range:</p><li>0: No.</li><li>1: Yes.</li>
+ * @method void setRemoveVideo(integer $RemoveVideo) Set <p>Indicates whether to remove the video stream. Value range:</p><li>0: No.</li><li>1: Yes.</li>
+ * @method TEHDConfig getTEHDConfig() Obtain <p>Top Speed Codec transcoding parameters.</p>
+ * @method void setTEHDConfig(TEHDConfig $TEHDConfig) Set <p>Top Speed Codec transcoding parameters.</p>
+ * @method EnhanceConfig getEnhanceConfig() Obtain <p>Audio/video enhancement configurations.</p>
+ * @method void setEnhanceConfig(EnhanceConfig $EnhanceConfig) Set <p>Audio/video enhancement configurations.</p>
+ * @method string getStdExtInfo() Obtain <p>Extended parameter.</p>
+ * @method void setStdExtInfo(string $StdExtInfo) Set <p>Extended parameter.</p>
  */
 class AdaptiveStreamTemplate extends AbstractModel
 {
     /**
-     * @var VideoTemplateInfo Video parameter information.
+     * @var VideoTemplateInfo <p>Video parameter information.</p>
      */
     public $Video;
 
     /**
-     * @var AudioTemplateInfo Audio parameter information.
+     * @var AudioTemplateInfo <p>Audio parameter information.</p>
      */
     public $Audio;
 
     /**
-     * @var integer Whether to remove audio stream. Valid values:
-<li>0: no,</li>
-<li>1: yes.</li>
+     * @var integer <p>Indicates whether to remove the audio stream. Value range:</p><li>0: No.</li><li>1: Yes.</li>
      */
     public $RemoveAudio;
 
     /**
-     * @var integer Whether to remove a video stream. Valid values:
-<li>0: no</li>
-<li>1: yes</li>
+     * @var integer <p>Indicates whether to remove the video stream. Value range:</p><li>0: No.</li><li>1: Yes.</li>
      */
     public $RemoveVideo;
 
     /**
-     * @var TEHDConfig TESHD transcoding parameters
-Note: This field may return `null`, indicating that no valid value was found.
+     * @var TEHDConfig <p>Top Speed Codec transcoding parameters.</p>
      */
     public $TEHDConfig;
 
     /**
-     * @param VideoTemplateInfo $Video Video parameter information.
-     * @param AudioTemplateInfo $Audio Audio parameter information.
-     * @param integer $RemoveAudio Whether to remove audio stream. Valid values:
-<li>0: no,</li>
-<li>1: yes.</li>
-     * @param integer $RemoveVideo Whether to remove a video stream. Valid values:
-<li>0: no</li>
-<li>1: yes</li>
-     * @param TEHDConfig $TEHDConfig TESHD transcoding parameters
-Note: This field may return `null`, indicating that no valid value was found.
+     * @var EnhanceConfig <p>Audio/video enhancement configurations.</p>
+     */
+    public $EnhanceConfig;
+
+    /**
+     * @var string <p>Extended parameter.</p>
+     */
+    public $StdExtInfo;
+
+    /**
+     * @param VideoTemplateInfo $Video <p>Video parameter information.</p>
+     * @param AudioTemplateInfo $Audio <p>Audio parameter information.</p>
+     * @param integer $RemoveAudio <p>Indicates whether to remove the audio stream. Value range:</p><li>0: No.</li><li>1: Yes.</li>
+     * @param integer $RemoveVideo <p>Indicates whether to remove the video stream. Value range:</p><li>0: No.</li><li>1: Yes.</li>
+     * @param TEHDConfig $TEHDConfig <p>Top Speed Codec transcoding parameters.</p>
+     * @param EnhanceConfig $EnhanceConfig <p>Audio/video enhancement configurations.</p>
+     * @param string $StdExtInfo <p>Extended parameter.</p>
      */
     function __construct()
     {
@@ -119,6 +115,15 @@ Note: This field may return `null`, indicating that no valid value was found.
         if (array_key_exists("TEHDConfig",$param) and $param["TEHDConfig"] !== null) {
             $this->TEHDConfig = new TEHDConfig();
             $this->TEHDConfig->deserialize($param["TEHDConfig"]);
+        }
+
+        if (array_key_exists("EnhanceConfig",$param) and $param["EnhanceConfig"] !== null) {
+            $this->EnhanceConfig = new EnhanceConfig();
+            $this->EnhanceConfig->deserialize($param["EnhanceConfig"]);
+        }
+
+        if (array_key_exists("StdExtInfo",$param) and $param["StdExtInfo"] !== null) {
+            $this->StdExtInfo = $param["StdExtInfo"];
         }
     }
 }

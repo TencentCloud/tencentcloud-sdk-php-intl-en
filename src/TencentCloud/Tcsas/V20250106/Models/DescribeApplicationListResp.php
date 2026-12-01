@@ -18,36 +18,28 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * List of applications
+ * Response for querying the superapp list.
  *
- * @method integer getTotalCount() Obtain Total number of entries
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTotalCount(integer $TotalCount) Set Total number of entries
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getDataList() Obtain List information
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDataList(array $DataList) Set List information
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method integer getTotalCount() Obtain Total number of entries.
+ * @method void setTotalCount(integer $TotalCount) Set Total number of entries.
+ * @method array getDataList() Obtain Superapp list data.
+ * @method void setDataList(array $DataList) Set Superapp list data.
  */
 class DescribeApplicationListResp extends AbstractModel
 {
     /**
-     * @var integer Total number of entries
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Total number of entries.
      */
     public $TotalCount;
 
     /**
-     * @var array List information
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array Superapp list data.
      */
     public $DataList;
 
     /**
-     * @param integer $TotalCount Total number of entries
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $DataList List information
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param integer $TotalCount Total number of entries.
+     * @param array $DataList Superapp list data.
      */
     function __construct()
     {

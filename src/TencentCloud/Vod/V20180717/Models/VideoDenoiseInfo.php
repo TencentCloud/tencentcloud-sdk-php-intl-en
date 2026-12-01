@@ -18,48 +18,48 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Image noise removal configuration.
+ * Video noise reduction control parameters
  *
- * @method string getSwitch() Obtain Whether to enable image noise removal. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
- * @method void setSwitch(string $Switch) Set Whether to enable image noise removal. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
- * @method string getType() Obtain The image noise removal type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`weak`</li>
-<li>`strong`</li>
-Default value: `weak`.
- * @method void setType(string $Type) Set The image noise removal type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`weak`</li>
-<li>`strong`</li>
-Default value: `weak`.
+ * @method string getSwitch() Obtain Video noise reduction control switch. Available values:
+<li>ON: enable video noise reduction;</li>
+<li>OFF: disable video noise reduction.</li>
+ * @method void setSwitch(string $Switch) Set Video noise reduction control switch. Available values:
+<li>ON: enable video noise reduction;</li>
+<li>OFF: disable video noise reduction.</li>
+ * @method string getType() Obtain Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
+<li>weak: light video noise reduction;</li>
+<li>strong: strong video noise reduction.</li>
+Default value: weak.
+ * @method void setType(string $Type) Set Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
+<li>weak: light video noise reduction;</li>
+<li>strong: strong video noise reduction.</li>
+Default value: weak.
  */
 class VideoDenoiseInfo extends AbstractModel
 {
     /**
-     * @var string Whether to enable image noise removal. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
+     * @var string Video noise reduction control switch. Available values:
+<li>ON: enable video noise reduction;</li>
+<li>OFF: disable video noise reduction.</li>
      */
     public $Switch;
 
     /**
-     * @var string The image noise removal type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`weak`</li>
-<li>`strong`</li>
-Default value: `weak`.
+     * @var string Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
+<li>weak: light video noise reduction;</li>
+<li>strong: strong video noise reduction.</li>
+Default value: weak.
      */
     public $Type;
 
     /**
-     * @param string $Switch Whether to enable image noise removal. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
-     * @param string $Type The image noise removal type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`weak`</li>
-<li>`strong`</li>
-Default value: `weak`.
+     * @param string $Switch Video noise reduction control switch. Available values:
+<li>ON: enable video noise reduction;</li>
+<li>OFF: disable video noise reduction.</li>
+     * @param string $Type Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
+<li>weak: light video noise reduction;</li>
+<li>strong: strong video noise reduction.</li>
+Default value: weak.
      */
     function __construct()
     {

@@ -18,36 +18,36 @@ namespace TencentCloud\Cynosdb\V20190107\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Filter conditions for querying audit instances.
  *
- * @method string getName() Obtain 
- * @method void setName(string $Name) Set 
- * @method boolean getExactMatch() Obtain 
- * @method void setExactMatch(boolean $ExactMatch) Set 
- * @method array getValues() Obtain 
- * @method void setValues(array $Values) Set 
+ * @method string getName() Obtain Filter condition value. Supports InstanceId (instance ID), InstanceName (instance name), ProjectId (project ID), TagKey (tag key), and Tag (tag, separated by vertical bars, for example: Tagkey|Tagvalue).
+ * @method void setName(string $Name) Set Filter condition value. Supports InstanceId (instance ID), InstanceName (instance name), ProjectId (project ID), TagKey (tag key), and Tag (tag, separated by vertical bars, for example: Tagkey|Tagvalue).
+ * @method boolean getExactMatch() Obtain true indicates exact matching; false indicates fuzzy matching.
+ * @method void setExactMatch(boolean $ExactMatch) Set true indicates exact matching; false indicates fuzzy matching.
+ * @method array getValues() Obtain Filter value.
+ * @method void setValues(array $Values) Set Filter value.
  */
 class AuditInstanceFilters extends AbstractModel
 {
     /**
-     * @var string 
+     * @var string Filter condition value. Supports InstanceId (instance ID), InstanceName (instance name), ProjectId (project ID), TagKey (tag key), and Tag (tag, separated by vertical bars, for example: Tagkey|Tagvalue).
      */
     public $Name;
 
     /**
-     * @var boolean 
+     * @var boolean true indicates exact matching; false indicates fuzzy matching.
      */
     public $ExactMatch;
 
     /**
-     * @var array 
+     * @var array Filter value.
      */
     public $Values;
 
     /**
-     * @param string $Name 
-     * @param boolean $ExactMatch 
-     * @param array $Values 
+     * @param string $Name Filter condition value. Supports InstanceId (instance ID), InstanceName (instance name), ProjectId (project ID), TagKey (tag key), and Tag (tag, separated by vertical bars, for example: Tagkey|Tagvalue).
+     * @param boolean $ExactMatch true indicates exact matching; false indicates fuzzy matching.
+     * @param array $Values Filter value.
      */
     function __construct()
     {

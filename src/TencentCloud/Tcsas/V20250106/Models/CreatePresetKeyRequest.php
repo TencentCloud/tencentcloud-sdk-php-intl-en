@@ -20,14 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreatePresetKey request structure.
  *
-
+ * @method string getPlatformId() Obtain Platform ID.
+ * @method void setPlatformId(string $PlatformId) Set Platform ID.
  */
 class CreatePresetKeyRequest extends AbstractModel
 {
-
+    /**
+     * @var string Platform ID.
+     */
+    public $PlatformId;
 
     /**
-
+     * @param string $PlatformId Platform ID.
      */
     function __construct()
     {
@@ -42,6 +46,8 @@ class CreatePresetKeyRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-
+        if (array_key_exists("PlatformId",$param) and $param["PlatformId"] !== null) {
+            $this->PlatformId = $param["PlatformId"];
+        }
     }
 }

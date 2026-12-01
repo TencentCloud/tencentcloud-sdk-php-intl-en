@@ -18,80 +18,68 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of the object to process.
+ * Information of the media processing input object.
  *
- * @method string getType() Obtain Type of input source object. valid values:.
-<Li>COS: specifies the cos origin.</li>
-<Li>URL: the url source.</li>
-<Li>AWS-S3: aws source. currently only supports transcoding tasks.</li>
-<Li>VOD: video-on-demand pro edition (VOD Pro). </li>
- * @method void setType(string $Type) Set Type of input source object. valid values:.
-<Li>COS: specifies the cos origin.</li>
-<Li>URL: the url source.</li>
-<Li>AWS-S3: aws source. currently only supports transcoding tasks.</li>
-<Li>VOD: video-on-demand pro edition (VOD Pro). </li>
- * @method CosInputInfo getCosInputInfo() Obtain The information of the COS object to process. This parameter is valid and required when `Type` is `COS`.
- * @method void setCosInputInfo(CosInputInfo $CosInputInfo) Set The information of the COS object to process. This parameter is valid and required when `Type` is `COS`.
- * @method UrlInputInfo getUrlInputInfo() Obtain The URL of the object to process. This parameter is valid and required when `Type` is `URL`.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setUrlInputInfo(UrlInputInfo $UrlInputInfo) Set The URL of the object to process. This parameter is valid and required when `Type` is `URL`.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method S3InputInfo getS3InputInfo() Obtain The information of the AWS S3 object processed. This parameter is required if `Type` is `AWS-S3`.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setS3InputInfo(S3InputInfo $S3InputInfo) Set The information of the AWS S3 object processed. This parameter is required if `Type` is `AWS-S3`.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method VODInputInfo getVODInputInfo() Obtain The information of the VOD Pro object processed. This parameter is required if `Type` is `VOD`.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setVODInputInfo(VODInputInfo $VODInputInfo) Set The information of the VOD Pro object processed. This parameter is required if `Type` is `VOD`.
-Note: This field may return null, indicating that no valid value can be obtained.
+ * @method string getType() Obtain Type of the input source object. Supported values:
+<li> COS: COS origin</li>
+<li> URL: URL source</li>
+<li> AWS-S3: AWS source, currently only support transcoding task </li>
+<li> VOD: VOD Pro Edition </li>
+ * @method void setType(string $Type) Set Type of the input source object. Supported values:
+<li> COS: COS origin</li>
+<li> URL: URL source</li>
+<li> AWS-S3: AWS source, currently only support transcoding task </li>
+<li> VOD: VOD Pro Edition </li>
+ * @method CosInputInfo getCosInputInfo() Obtain Required when Type is COS. It refers to the COS object information for media processing.
+ * @method void setCosInputInfo(CosInputInfo $CosInputInfo) Set Required when Type is COS. It refers to the COS object information for media processing.
+ * @method UrlInputInfo getUrlInputInfo() Obtain Valid when Type is URL. This item is required and refers to media processing URL object information.
+ * @method void setUrlInputInfo(UrlInputInfo $UrlInputInfo) Set Valid when Type is URL. This item is required and refers to media processing URL object information.
+ * @method S3InputInfo getS3InputInfo() Obtain Valid when Type is AWS-S3. This item is required and refers to the AWS S3 object information for media processing.
+ * @method void setS3InputInfo(S3InputInfo $S3InputInfo) Set Valid when Type is AWS-S3. This item is required and refers to the AWS S3 object information for media processing.
+ * @method VODInputInfo getVODInputInfo() Obtain Required when `Type` is `VOD`. It represents the object information of MPS on-demand pro edition.
+ * @method void setVODInputInfo(VODInputInfo $VODInputInfo) Set Required when `Type` is `VOD`. It represents the object information of MPS on-demand pro edition.
  */
 class MediaInputInfo extends AbstractModel
 {
     /**
-     * @var string Type of input source object. valid values:.
-<Li>COS: specifies the cos origin.</li>
-<Li>URL: the url source.</li>
-<Li>AWS-S3: aws source. currently only supports transcoding tasks.</li>
-<Li>VOD: video-on-demand pro edition (VOD Pro). </li>
+     * @var string Type of the input source object. Supported values:
+<li> COS: COS origin</li>
+<li> URL: URL source</li>
+<li> AWS-S3: AWS source, currently only support transcoding task </li>
+<li> VOD: VOD Pro Edition </li>
      */
     public $Type;
 
     /**
-     * @var CosInputInfo The information of the COS object to process. This parameter is valid and required when `Type` is `COS`.
+     * @var CosInputInfo Required when Type is COS. It refers to the COS object information for media processing.
      */
     public $CosInputInfo;
 
     /**
-     * @var UrlInputInfo The URL of the object to process. This parameter is valid and required when `Type` is `URL`.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var UrlInputInfo Valid when Type is URL. This item is required and refers to media processing URL object information.
      */
     public $UrlInputInfo;
 
     /**
-     * @var S3InputInfo The information of the AWS S3 object processed. This parameter is required if `Type` is `AWS-S3`.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var S3InputInfo Valid when Type is AWS-S3. This item is required and refers to the AWS S3 object information for media processing.
      */
     public $S3InputInfo;
 
     /**
-     * @var VODInputInfo The information of the VOD Pro object processed. This parameter is required if `Type` is `VOD`.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var VODInputInfo Required when `Type` is `VOD`. It represents the object information of MPS on-demand pro edition.
      */
     public $VODInputInfo;
 
     /**
-     * @param string $Type Type of input source object. valid values:.
-<Li>COS: specifies the cos origin.</li>
-<Li>URL: the url source.</li>
-<Li>AWS-S3: aws source. currently only supports transcoding tasks.</li>
-<Li>VOD: video-on-demand pro edition (VOD Pro). </li>
-     * @param CosInputInfo $CosInputInfo The information of the COS object to process. This parameter is valid and required when `Type` is `COS`.
-     * @param UrlInputInfo $UrlInputInfo The URL of the object to process. This parameter is valid and required when `Type` is `URL`.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param S3InputInfo $S3InputInfo The information of the AWS S3 object processed. This parameter is required if `Type` is `AWS-S3`.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param VODInputInfo $VODInputInfo The information of the VOD Pro object processed. This parameter is required if `Type` is `VOD`.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @param string $Type Type of the input source object. Supported values:
+<li> COS: COS origin</li>
+<li> URL: URL source</li>
+<li> AWS-S3: AWS source, currently only support transcoding task </li>
+<li> VOD: VOD Pro Edition </li>
+     * @param CosInputInfo $CosInputInfo Required when Type is COS. It refers to the COS object information for media processing.
+     * @param UrlInputInfo $UrlInputInfo Valid when Type is URL. This item is required and refers to media processing URL object information.
+     * @param S3InputInfo $S3InputInfo Valid when Type is AWS-S3. This item is required and refers to the AWS S3 object information for media processing.
+     * @param VODInputInfo $VODInputInfo Required when `Type` is `VOD`. It represents the object information of MPS on-demand pro edition.
      */
     function __construct()
     {

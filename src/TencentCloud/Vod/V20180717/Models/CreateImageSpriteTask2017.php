@@ -18,112 +18,76 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The details of an image sprite task. This parameter is only valid for tasks initiated by the v2017 image sprite API.
+ * Video image sprite task. This structure is only used for tasks initiated by the 2017 capture CSS sprites API.
  *
- * @method string getTaskId() Obtain Image sprite generating task ID.
- * @method void setTaskId(string $TaskId) Set Image sprite generating task ID.
- * @method integer getErrCode() Obtain Error code
-<li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setErrCode(integer $ErrCode) Set Error code
-<li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getMessage() Obtain Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setMessage(string $Message) Set Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getFileId() Obtain ID of generated image sprite file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setFileId(string $FileId) Set ID of generated image sprite file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getDefinition() Obtain Image sprite specification. For more information, please see [Image Sprite Generating Template](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setDefinition(integer $Definition) Set Image sprite specification. For more information, please see [Image Sprite Generating Template](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getTotalCount() Obtain Total number of subimages in image sprite.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setTotalCount(integer $TotalCount) Set Total number of subimages in image sprite.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method array getImageSpriteUrlSet() Obtain Address of output image sprite.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setImageSpriteUrlSet(array $ImageSpriteUrlSet) Set Address of output image sprite.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getWebVttUrl() Obtain Address of WebVtt file for the position-time relationship among subimages in an image sprite.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setWebVttUrl(string $WebVttUrl) Set Address of WebVtt file for the position-time relationship among subimages in an image sprite.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method string getTaskId() Obtain <p>Screenshot image sprite task ID.</p>
+ * @method void setTaskId(string $TaskId) Set <p>Screenshot image sprite task ID.</p>
+ * @method integer getErrCode() Obtain <p>Error code</p><li>0: Successful;</li><li>Other values: Failed.</li>
+ * @method void setErrCode(integer $ErrCode) Set <p>Error code</p><li>0: Successful;</li><li>Other values: Failed.</li>
+ * @method string getMessage() Obtain <p>Error message.</p>
+ * @method void setMessage(string $Message) Set <p>Error message.</p>
+ * @method string getFileId() Obtain <p>Capture the file ID of CSS sprites.</p>
+ * @method void setFileId(string $FileId) Set <p>Capture the file ID of CSS sprites.</p>
+ * @method integer getDefinition() Obtain <p>Image sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">image sprite screenshot template</a>.</p>
+ * @method void setDefinition(integer $Definition) Set <p>Image sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">image sprite screenshot template</a>.</p>
+ * @method integer getTotalCount() Obtain <p>Total number of small images in the sprite sheet.</p>
+ * @method void setTotalCount(integer $TotalCount) Set <p>Total number of small images in the sprite sheet.</p>
+ * @method array getImageSpriteUrlSet() Obtain <p>Capture the domain names or IP addresses output by CSS sprites.</p>
+ * @method void setImageSpriteUrlSet(array $ImageSpriteUrlSet) Set <p>Capture the domain names or IP addresses output by CSS sprites.</p>
+ * @method string getWebVttUrl() Obtain <p>Sprite sheet sub-image position and temporal relationship WebVtt file address.</p>
+ * @method void setWebVttUrl(string $WebVttUrl) Set <p>Sprite sheet sub-image position and temporal relationship WebVtt file address.</p>
  */
 class CreateImageSpriteTask2017 extends AbstractModel
 {
     /**
-     * @var string Image sprite generating task ID.
+     * @var string <p>Screenshot image sprite task ID.</p>
      */
     public $TaskId;
 
     /**
-     * @var integer Error code
-<li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Error code</p><li>0: Successful;</li><li>Other values: Failed.</li>
      */
     public $ErrCode;
 
     /**
-     * @var string Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Error message.</p>
      */
     public $Message;
 
     /**
-     * @var string ID of generated image sprite file.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Capture the file ID of CSS sprites.</p>
      */
     public $FileId;
 
     /**
-     * @var integer Image sprite specification. For more information, please see [Image Sprite Generating Template](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Image sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">image sprite screenshot template</a>.</p>
      */
     public $Definition;
 
     /**
-     * @var integer Total number of subimages in image sprite.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Total number of small images in the sprite sheet.</p>
      */
     public $TotalCount;
 
     /**
-     * @var array Address of output image sprite.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array <p>Capture the domain names or IP addresses output by CSS sprites.</p>
      */
     public $ImageSpriteUrlSet;
 
     /**
-     * @var string Address of WebVtt file for the position-time relationship among subimages in an image sprite.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Sprite sheet sub-image position and temporal relationship WebVtt file address.</p>
      */
     public $WebVttUrl;
 
     /**
-     * @param string $TaskId Image sprite generating task ID.
-     * @param integer $ErrCode Error code
-<li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $Message Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $FileId ID of generated image sprite file.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $Definition Image sprite specification. For more information, please see [Image Sprite Generating Template](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $TotalCount Total number of subimages in image sprite.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param array $ImageSpriteUrlSet Address of output image sprite.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $WebVttUrl Address of WebVtt file for the position-time relationship among subimages in an image sprite.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param string $TaskId <p>Screenshot image sprite task ID.</p>
+     * @param integer $ErrCode <p>Error code</p><li>0: Successful;</li><li>Other values: Failed.</li>
+     * @param string $Message <p>Error message.</p>
+     * @param string $FileId <p>Capture the file ID of CSS sprites.</p>
+     * @param integer $Definition <p>Image sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">image sprite screenshot template</a>.</p>
+     * @param integer $TotalCount <p>Total number of small images in the sprite sheet.</p>
+     * @param array $ImageSpriteUrlSet <p>Capture the domain names or IP addresses output by CSS sprites.</p>
+     * @param string $WebVttUrl <p>Sprite sheet sub-image position and temporal relationship WebVtt file address.</p>
      */
     function __construct()
     {

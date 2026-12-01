@@ -18,36 +18,36 @@ namespace TencentCloud\Cls\V20201016\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Authentication-free conditional information.
  *
- * @method string getAttributes() Obtain 
- * @method void setAttributes(string $Attributes) Set 
- * @method integer getRule() Obtain 
- * @method void setRule(integer $Rule) Set 
- * @method string getConditionValue() Obtain 
- * @method void setConditionValue(string $ConditionValue) Set 
+ * @method string getAttributes() Obtain Condition attribute. Currently, only VpcID is supported.
+ * @method void setAttributes(string $Attributes) Set Condition attribute. Currently, only VpcID is supported.
+ * @method integer getRule() Obtain Conditional rule. 1: equal to; 2: not equal to.
+ * @method void setRule(integer $Rule) Set Conditional rule. 1: equal to; 2: not equal to.
+ * @method string getConditionValue() Obtain Value corresponding to the condition attribute.
+ * @method void setConditionValue(string $ConditionValue) Set Value corresponding to the condition attribute.
  */
 class ConditionInfo extends AbstractModel
 {
     /**
-     * @var string 
+     * @var string Condition attribute. Currently, only VpcID is supported.
      */
     public $Attributes;
 
     /**
-     * @var integer 
+     * @var integer Conditional rule. 1: equal to; 2: not equal to.
      */
     public $Rule;
 
     /**
-     * @var string 
+     * @var string Value corresponding to the condition attribute.
      */
     public $ConditionValue;
 
     /**
-     * @param string $Attributes 
-     * @param integer $Rule 
-     * @param string $ConditionValue 
+     * @param string $Attributes Condition attribute. Currently, only VpcID is supported.
+     * @param integer $Rule Conditional rule. 1: equal to; 2: not equal to.
+     * @param string $ConditionValue Value corresponding to the condition attribute.
      */
     function __construct()
     {

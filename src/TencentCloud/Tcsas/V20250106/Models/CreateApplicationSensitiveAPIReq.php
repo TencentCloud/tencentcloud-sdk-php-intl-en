@@ -18,48 +18,44 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The request to add a sensitive API
+ * Request object for creating a sensitive API.
  *
- * @method string getAPIName() Obtain API name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAPIName(string $APIName) Set API name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getAPIDesc() Obtain API description
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAPIDesc(string $APIDesc) Set API description
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getAPIType() Obtain API type. 1: System; 2: Custom
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAPIType(integer $APIType) Set API type. 1: System; 2: Custom
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getAPIName() Obtain <p>API name.</p>
+ * @method void setAPIName(string $APIName) Set <p>API name.</p>
+ * @method string getAPIDesc() Obtain <p>API description.</p>
+ * @method void setAPIDesc(string $APIDesc) Set <p>API description.</p>
+ * @method integer getAPIType() Obtain <p>API type. Valid values: 1: System; 2: Custom.</p>
+ * @method void setAPIType(integer $APIType) Set <p>API type. Valid values: 1: System; 2: Custom.</p>
+ * @method integer getUseScope() Obtain <p>Applicable scope: Valid values: 0: Mini program; 1: Mini game; 100: Both.</p>
+ * @method void setUseScope(integer $UseScope) Set <p>Applicable scope: Valid values: 0: Mini program; 1: Mini game; 100: Both.</p>
  */
 class CreateApplicationSensitiveAPIReq extends AbstractModel
 {
     /**
-     * @var string API name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>API name.</p>
      */
     public $APIName;
 
     /**
-     * @var string API description
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>API description.</p>
      */
     public $APIDesc;
 
     /**
-     * @var integer API type. 1: System; 2: Custom
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>API type. Valid values: 1: System; 2: Custom.</p>
      */
     public $APIType;
 
     /**
-     * @param string $APIName API name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $APIDesc API description
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $APIType API type. 1: System; 2: Custom
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Applicable scope: Valid values: 0: Mini program; 1: Mini game; 100: Both.</p>
+     */
+    public $UseScope;
+
+    /**
+     * @param string $APIName <p>API name.</p>
+     * @param string $APIDesc <p>API description.</p>
+     * @param integer $APIType <p>API type. Valid values: 1: System; 2: Custom.</p>
+     * @param integer $UseScope <p>Applicable scope: Valid values: 0: Mini program; 1: Mini game; 100: Both.</p>
      */
     function __construct()
     {
@@ -84,6 +80,10 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("APIType",$param) and $param["APIType"] !== null) {
             $this->APIType = $param["APIType"];
+        }
+
+        if (array_key_exists("UseScope",$param) and $param["UseScope"] !== null) {
+            $this->UseScope = $param["UseScope"];
         }
     }
 }

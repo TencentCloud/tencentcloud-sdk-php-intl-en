@@ -18,44 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameter of prohibited information detection in text task
+ * Prohibited task control parameters for text.
  *
- * @method string getSwitch() Obtain Switch of prohibited information detection in text task. Valid values:
-<li>ON: enables prohibited information detection in text task;</li>
-<li>OFF: disables prohibited information detection in text task.</li>
- * @method void setSwitch(string $Switch) Set Switch of prohibited information detection in text task. Valid values:
-<li>ON: enables prohibited information detection in text task;</li>
-<li>OFF: disables prohibited information detection in text task.</li>
- * @method integer getBlockConfidence() Obtain Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. If this parameter is left empty, `100` will be used by default. Value range: 0-100
- * @method void setBlockConfidence(integer $BlockConfidence) Set Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. If this parameter is left empty, `100` will be used by default. Value range: 0-100
- * @method integer getReviewConfidence() Obtain Confidence score threshold for human review. If this threshold is reached, human review is needed. If this parameter is left empty, `75` will be used by default. Value range: 0-100
- * @method void setReviewConfidence(integer $ReviewConfidence) Set Confidence score threshold for human review. If this threshold is reached, human review is needed. If this parameter is left empty, `75` will be used by default. Value range: 0-100
+ * @method string getSwitch() Obtain Text prohibition task switch. Value range:
+<li>ON: enable the text prohibition task;</li>
+<li>OFF: disables the text prohibition task.</li>
+ * @method void setSwitch(string $Switch) Set Text prohibition task switch. Value range:
+<li>ON: enable the text prohibition task;</li>
+<li>OFF: disables the text prohibition task.</li>
+ * @method integer getBlockConfidence() Obtain Threshold score for determining suspected violations. When the review score reaches this threshold or above, it is considered a suspected violation. Default value: 100. Value range: 0–100.
+ * @method void setBlockConfidence(integer $BlockConfidence) Set Threshold score for determining suspected violations. When the review score reaches this threshold or above, it is considered a suspected violation. Default value: 100. Value range: 0–100.
+ * @method integer getReviewConfidence() Obtain Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is required. Default value: 75. Value range: 0-100.
+ * @method void setReviewConfidence(integer $ReviewConfidence) Set Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is required. Default value: 75. Value range: 0-100.
  */
 class ProhibitedOcrReviewTemplateInfoForUpdate extends AbstractModel
 {
     /**
-     * @var string Switch of prohibited information detection in text task. Valid values:
-<li>ON: enables prohibited information detection in text task;</li>
-<li>OFF: disables prohibited information detection in text task.</li>
+     * @var string Text prohibition task switch. Value range:
+<li>ON: enable the text prohibition task;</li>
+<li>OFF: disables the text prohibition task.</li>
      */
     public $Switch;
 
     /**
-     * @var integer Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. If this parameter is left empty, `100` will be used by default. Value range: 0-100
+     * @var integer Threshold score for determining suspected violations. When the review score reaches this threshold or above, it is considered a suspected violation. Default value: 100. Value range: 0–100.
      */
     public $BlockConfidence;
 
     /**
-     * @var integer Confidence score threshold for human review. If this threshold is reached, human review is needed. If this parameter is left empty, `75` will be used by default. Value range: 0-100
+     * @var integer Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is required. Default value: 75. Value range: 0-100.
      */
     public $ReviewConfidence;
 
     /**
-     * @param string $Switch Switch of prohibited information detection in text task. Valid values:
-<li>ON: enables prohibited information detection in text task;</li>
-<li>OFF: disables prohibited information detection in text task.</li>
-     * @param integer $BlockConfidence Confidence score threshold for determining that something should be blocked. If this threshold is reached, VOD will suggest that the content be blocked. If this parameter is left empty, `100` will be used by default. Value range: 0-100
-     * @param integer $ReviewConfidence Confidence score threshold for human review. If this threshold is reached, human review is needed. If this parameter is left empty, `75` will be used by default. Value range: 0-100
+     * @param string $Switch Text prohibition task switch. Value range:
+<li>ON: enable the text prohibition task;</li>
+<li>OFF: disables the text prohibition task.</li>
+     * @param integer $BlockConfidence Threshold score for determining suspected violations. When the review score reaches this threshold or above, it is considered a suspected violation. Default value: 100. Value range: 0–100.
+     * @param integer $ReviewConfidence Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is required. Default value: 75. Value range: 0-100.
      */
     function __construct()
     {

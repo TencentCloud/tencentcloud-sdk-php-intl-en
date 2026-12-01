@@ -18,144 +18,124 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Video enhancement configuration.
+ * Video enhancement configuration
  *
- * @method FrameRateConfig getFrameRate() Obtain Frame interpolation configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setFrameRate(FrameRateConfig $FrameRate) Set Frame interpolation configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method SuperResolutionConfig getSuperResolution() Obtain Super resolution configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSuperResolution(SuperResolutionConfig $SuperResolution) Set Super resolution configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method HdrConfig getHdr() Obtain HDR configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setHdr(HdrConfig $Hdr) Set HDR configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method VideoDenoiseConfig getDenoise() Obtain Image noise removal configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDenoise(VideoDenoiseConfig $Denoise) Set Image noise removal configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method ImageQualityEnhanceConfig getImageQualityEnhance() Obtain Overall enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setImageQualityEnhance(ImageQualityEnhanceConfig $ImageQualityEnhance) Set Overall enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method ColorEnhanceConfig getColorEnhance() Obtain Color enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setColorEnhance(ColorEnhanceConfig $ColorEnhance) Set Color enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method SharpEnhanceConfig getSharpEnhance() Obtain Detail enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSharpEnhance(SharpEnhanceConfig $SharpEnhance) Set Detail enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method FaceEnhanceConfig getFaceEnhance() Obtain Face enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setFaceEnhance(FaceEnhanceConfig $FaceEnhance) Set Face enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method LowLightEnhanceConfig getLowLightEnhance() Obtain Low-light enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setLowLightEnhance(LowLightEnhanceConfig $LowLightEnhance) Set Low-light enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method ScratchRepairConfig getScratchRepair() Obtain Banding removal configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setScratchRepair(ScratchRepairConfig $ScratchRepair) Set Banding removal configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method ArtifactRepairConfig getArtifactRepair() Obtain Artifact removal (smoothing) configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setArtifactRepair(ArtifactRepairConfig $ArtifactRepair) Set Artifact removal (smoothing) configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method FrameRateConfig getFrameRate() Obtain <p>Frame rate configuration (old) for the frame interpolation. New users are recommended to use FrameRateWithDen for configuring the frame rate of frame interpolation, which supports fractions and provides better results. Note that FrameRate and FrameRateWithDen are mutually exclusive; configuring both simultaneously may cause task failures. The configuration does not take effect if the source frame rate is greater than or equal to the target frame rate.</p>
+ * @method void setFrameRate(FrameRateConfig $FrameRate) Set <p>Frame rate configuration (old) for the frame interpolation. New users are recommended to use FrameRateWithDen for configuring the frame rate of frame interpolation, which supports fractions and provides better results. Note that FrameRate and FrameRateWithDen are mutually exclusive; configuring both simultaneously may cause task failures. The configuration does not take effect if the source frame rate is greater than or equal to the target frame rate.</p>
+ * @method SuperResolutionConfig getSuperResolution() Obtain <p>Super-resolution configuration. The video is not processed when the source resolution is higher than the target resolution. Note that it cannot be enabled simultaneously with LLM enhancement.</p>
+ * @method void setSuperResolution(SuperResolutionConfig $SuperResolution) Set <p>Super-resolution configuration. The video is not processed when the source resolution is higher than the target resolution. Note that it cannot be enabled simultaneously with LLM enhancement.</p>
+ * @method HdrConfig getHdr() Obtain <p>HDR configuration.</p>
+ * @method void setHdr(HdrConfig $Hdr) Set <p>HDR configuration.</p>
+ * @method VideoDenoiseConfig getDenoise() Obtain <p>Video noise reduction configuration. Note that it cannot be enabled simultaneously with LLM enhancement.</p>
+ * @method void setDenoise(VideoDenoiseConfig $Denoise) Set <p>Video noise reduction configuration. Note that it cannot be enabled simultaneously with LLM enhancement.</p>
+ * @method ImageQualityEnhanceConfig getImageQualityEnhance() Obtain <p>Comprehensive enhancement configuration. Note that only one of the three items, large model, comprehensive enhancement, and artifacts removal, can be configured.</p>
+ * @method void setImageQualityEnhance(ImageQualityEnhanceConfig $ImageQualityEnhance) Set <p>Comprehensive enhancement configuration. Note that only one of the three items, large model, comprehensive enhancement, and artifacts removal, can be configured.</p>
+ * @method ColorEnhanceConfig getColorEnhance() Obtain <p>Color enhancement configuration.</p>
+ * @method void setColorEnhance(ColorEnhanceConfig $ColorEnhance) Set <p>Color enhancement configuration.</p>
+ * @method LowLightEnhanceConfig getLowLightEnhance() Obtain <p>Low-light enhancement configuration.</p>
+ * @method void setLowLightEnhance(LowLightEnhanceConfig $LowLightEnhance) Set <p>Low-light enhancement configuration.</p>
+ * @method ScratchRepairConfig getScratchRepair() Obtain <p>Scratch removal configuration.</p>
+ * @method void setScratchRepair(ScratchRepairConfig $ScratchRepair) Set <p>Scratch removal configuration.</p>
+ * @method ArtifactRepairConfig getArtifactRepair() Obtain <p>Artifacts removal configuration. Note that only one of the three items, large model, comprehensive enhancement, and artifacts removal, can be configured.</p>
+ * @method void setArtifactRepair(ArtifactRepairConfig $ArtifactRepair) Set <p>Artifacts removal configuration. Note that only one of the three items, large model, comprehensive enhancement, and artifacts removal, can be configured.</p>
+ * @method string getEnhanceSceneType() Obtain <p>Enhancement scenario configuration. Available values:</p><li>common: general enhancement parameters, basic optimization parameters suitable for various video types, improving overall video quality.</li><li>AIGC: overall resolution enhancement, using AI technology to improve the overall video resolution and enhance image clarity.</li><li>short_play (mini-drama & AI virtual human drama): enhances face and subtitle details, highlights facial expression details and subtitle clarity, improving the viewing experience.</li><li>AI_comic (AI comic drama): enhances comic-style image details.</li><li>short_video: optimizes complex and diverse video quality issues, optimizes video quality for complex short video scenarios, and resolves various visual issues.</li><li>game (game video): repairs motion blur and enhances details, focusing on enhancing the clarity of game details, restoring motion blur areas, and making the game screen content clearer and richer.</li><li>HD_movie_series (UHD TV shows and movies): obtains UHD smooth effects, generates 4K 60fps HDR UHD standard videos for broadcasting/OTT UHD video demands. Supports broadcasting scenario format standards.</li><li>LQ_material (low-quality material/classic film restoration): overall resolution enhancement, specially optimized for issues in old videos such as insufficient resolution, blur distortion, scratch damage, and color temperature due to their age.</li><li>lecture (live show/e-commerce/conference/lecture): beautifies and enhances face effects, specially optimized for face region, noise reduction, and burr processing in scenarios where people explain, such as live shows/e-commerce/conferences/lectures.</li><li>An empty string indicates non-use of enhancement scenarios.</li>
+ * @method void setEnhanceSceneType(string $EnhanceSceneType) Set <p>Enhancement scenario configuration. Available values:</p><li>common: general enhancement parameters, basic optimization parameters suitable for various video types, improving overall video quality.</li><li>AIGC: overall resolution enhancement, using AI technology to improve the overall video resolution and enhance image clarity.</li><li>short_play (mini-drama & AI virtual human drama): enhances face and subtitle details, highlights facial expression details and subtitle clarity, improving the viewing experience.</li><li>AI_comic (AI comic drama): enhances comic-style image details.</li><li>short_video: optimizes complex and diverse video quality issues, optimizes video quality for complex short video scenarios, and resolves various visual issues.</li><li>game (game video): repairs motion blur and enhances details, focusing on enhancing the clarity of game details, restoring motion blur areas, and making the game screen content clearer and richer.</li><li>HD_movie_series (UHD TV shows and movies): obtains UHD smooth effects, generates 4K 60fps HDR UHD standard videos for broadcasting/OTT UHD video demands. Supports broadcasting scenario format standards.</li><li>LQ_material (low-quality material/classic film restoration): overall resolution enhancement, specially optimized for issues in old videos such as insufficient resolution, blur distortion, scratch damage, and color temperature due to their age.</li><li>lecture (live show/e-commerce/conference/lecture): beautifies and enhances face effects, specially optimized for face region, noise reduction, and burr processing in scenarios where people explain, such as live shows/e-commerce/conferences/lectures.</li><li>An empty string indicates non-use of enhancement scenarios.</li>
+ * @method DiffusionEnhanceConfig getDiffusionEnhance() Obtain <p>Large model enhancement configuration. Note that only one of the three items, large model, comprehensive enhancement, and artifacts removal, can be configured. It cannot be enabled simultaneously with super resolution and noise reduction.</p>
+ * @method void setDiffusionEnhance(DiffusionEnhanceConfig $DiffusionEnhance) Set <p>Large model enhancement configuration. Note that only one of the three items, large model, comprehensive enhancement, and artifacts removal, can be configured. It cannot be enabled simultaneously with super resolution and noise reduction.</p>
+ * @method FrameRateWithDenConfig getFrameRateWithDen() Obtain <p>New frame interpolation frame rate configuration, supporting fractions. Note that you can only choose one between this and FrameRate. The capacity will not take effect when the source frame rate is equal to or greater than the target frame rate.</p>
+ * @method void setFrameRateWithDen(FrameRateWithDenConfig $FrameRateWithDen) Set <p>New frame interpolation frame rate configuration, supporting fractions. Note that you can only choose one between this and FrameRate. The capacity will not take effect when the source frame rate is equal to or greater than the target frame rate.</p>
+ * @method AiRestorationConfig getAiRestoration() Obtain <p>Large model repair configuration. Note that at most one of large model, comprehensive enhancement, and jitter removal can be configured. It cannot be enabled simultaneously with super resolution or noise reduction.</p>
+ * @method void setAiRestoration(AiRestorationConfig $AiRestoration) Set <p>Large model repair configuration. Note that at most one of large model, comprehensive enhancement, and jitter removal can be configured. It cannot be enabled simultaneously with super resolution or noise reduction.</p>
+ * @method DiffusionEnhanceV2Config getDiffusionEnhanceV2() Obtain <p>LLM enhancement professional edition configuration. Note that only one of the three items, LLM enhancement, comprehensive enhancement, and artifacts removal, can be configured. It cannot be enabled simultaneously with super-resolution and noise reduction.</p>
+ * @method void setDiffusionEnhanceV2(DiffusionEnhanceV2Config $DiffusionEnhanceV2) Set <p>LLM enhancement professional edition configuration. Note that only one of the three items, LLM enhancement, comprehensive enhancement, and artifacts removal, can be configured. It cannot be enabled simultaneously with super-resolution and noise reduction.</p>
  */
 class VideoEnhanceConfig extends AbstractModel
 {
     /**
-     * @var FrameRateConfig Frame interpolation configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var FrameRateConfig <p>Frame rate configuration (old) for the frame interpolation. New users are recommended to use FrameRateWithDen for configuring the frame rate of frame interpolation, which supports fractions and provides better results. Note that FrameRate and FrameRateWithDen are mutually exclusive; configuring both simultaneously may cause task failures. The configuration does not take effect if the source frame rate is greater than or equal to the target frame rate.</p>
      */
     public $FrameRate;
 
     /**
-     * @var SuperResolutionConfig Super resolution configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var SuperResolutionConfig <p>Super-resolution configuration. The video is not processed when the source resolution is higher than the target resolution. Note that it cannot be enabled simultaneously with LLM enhancement.</p>
      */
     public $SuperResolution;
 
     /**
-     * @var HdrConfig HDR configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var HdrConfig <p>HDR configuration.</p>
      */
     public $Hdr;
 
     /**
-     * @var VideoDenoiseConfig Image noise removal configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var VideoDenoiseConfig <p>Video noise reduction configuration. Note that it cannot be enabled simultaneously with LLM enhancement.</p>
      */
     public $Denoise;
 
     /**
-     * @var ImageQualityEnhanceConfig Overall enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var ImageQualityEnhanceConfig <p>Comprehensive enhancement configuration. Note that only one of the three items, large model, comprehensive enhancement, and artifacts removal, can be configured.</p>
      */
     public $ImageQualityEnhance;
 
     /**
-     * @var ColorEnhanceConfig Color enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var ColorEnhanceConfig <p>Color enhancement configuration.</p>
      */
     public $ColorEnhance;
 
     /**
-     * @var SharpEnhanceConfig Detail enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     */
-    public $SharpEnhance;
-
-    /**
-     * @var FaceEnhanceConfig Face enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     */
-    public $FaceEnhance;
-
-    /**
-     * @var LowLightEnhanceConfig Low-light enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var LowLightEnhanceConfig <p>Low-light enhancement configuration.</p>
      */
     public $LowLightEnhance;
 
     /**
-     * @var ScratchRepairConfig Banding removal configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var ScratchRepairConfig <p>Scratch removal configuration.</p>
      */
     public $ScratchRepair;
 
     /**
-     * @var ArtifactRepairConfig Artifact removal (smoothing) configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var ArtifactRepairConfig <p>Artifacts removal configuration. Note that only one of the three items, large model, comprehensive enhancement, and artifacts removal, can be configured.</p>
      */
     public $ArtifactRepair;
 
     /**
-     * @param FrameRateConfig $FrameRate Frame interpolation configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param SuperResolutionConfig $SuperResolution Super resolution configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param HdrConfig $Hdr HDR configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param VideoDenoiseConfig $Denoise Image noise removal configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ImageQualityEnhanceConfig $ImageQualityEnhance Overall enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ColorEnhanceConfig $ColorEnhance Color enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param SharpEnhanceConfig $SharpEnhance Detail enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param FaceEnhanceConfig $FaceEnhance Face enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param LowLightEnhanceConfig $LowLightEnhance Low-light enhancement configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ScratchRepairConfig $ScratchRepair Banding removal configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ArtifactRepairConfig $ArtifactRepair Artifact removal (smoothing) configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Enhancement scenario configuration. Available values:</p><li>common: general enhancement parameters, basic optimization parameters suitable for various video types, improving overall video quality.</li><li>AIGC: overall resolution enhancement, using AI technology to improve the overall video resolution and enhance image clarity.</li><li>short_play (mini-drama & AI virtual human drama): enhances face and subtitle details, highlights facial expression details and subtitle clarity, improving the viewing experience.</li><li>AI_comic (AI comic drama): enhances comic-style image details.</li><li>short_video: optimizes complex and diverse video quality issues, optimizes video quality for complex short video scenarios, and resolves various visual issues.</li><li>game (game video): repairs motion blur and enhances details, focusing on enhancing the clarity of game details, restoring motion blur areas, and making the game screen content clearer and richer.</li><li>HD_movie_series (UHD TV shows and movies): obtains UHD smooth effects, generates 4K 60fps HDR UHD standard videos for broadcasting/OTT UHD video demands. Supports broadcasting scenario format standards.</li><li>LQ_material (low-quality material/classic film restoration): overall resolution enhancement, specially optimized for issues in old videos such as insufficient resolution, blur distortion, scratch damage, and color temperature due to their age.</li><li>lecture (live show/e-commerce/conference/lecture): beautifies and enhances face effects, specially optimized for face region, noise reduction, and burr processing in scenarios where people explain, such as live shows/e-commerce/conferences/lectures.</li><li>An empty string indicates non-use of enhancement scenarios.</li>
+     */
+    public $EnhanceSceneType;
+
+    /**
+     * @var DiffusionEnhanceConfig <p>Large model enhancement configuration. Note that only one of the three items, large model, comprehensive enhancement, and artifacts removal, can be configured. It cannot be enabled simultaneously with super resolution and noise reduction.</p>
+     */
+    public $DiffusionEnhance;
+
+    /**
+     * @var FrameRateWithDenConfig <p>New frame interpolation frame rate configuration, supporting fractions. Note that you can only choose one between this and FrameRate. The capacity will not take effect when the source frame rate is equal to or greater than the target frame rate.</p>
+     */
+    public $FrameRateWithDen;
+
+    /**
+     * @var AiRestorationConfig <p>Large model repair configuration. Note that at most one of large model, comprehensive enhancement, and jitter removal can be configured. It cannot be enabled simultaneously with super resolution or noise reduction.</p>
+     */
+    public $AiRestoration;
+
+    /**
+     * @var DiffusionEnhanceV2Config <p>LLM enhancement professional edition configuration. Note that only one of the three items, LLM enhancement, comprehensive enhancement, and artifacts removal, can be configured. It cannot be enabled simultaneously with super-resolution and noise reduction.</p>
+     */
+    public $DiffusionEnhanceV2;
+
+    /**
+     * @param FrameRateConfig $FrameRate <p>Frame rate configuration (old) for the frame interpolation. New users are recommended to use FrameRateWithDen for configuring the frame rate of frame interpolation, which supports fractions and provides better results. Note that FrameRate and FrameRateWithDen are mutually exclusive; configuring both simultaneously may cause task failures. The configuration does not take effect if the source frame rate is greater than or equal to the target frame rate.</p>
+     * @param SuperResolutionConfig $SuperResolution <p>Super-resolution configuration. The video is not processed when the source resolution is higher than the target resolution. Note that it cannot be enabled simultaneously with LLM enhancement.</p>
+     * @param HdrConfig $Hdr <p>HDR configuration.</p>
+     * @param VideoDenoiseConfig $Denoise <p>Video noise reduction configuration. Note that it cannot be enabled simultaneously with LLM enhancement.</p>
+     * @param ImageQualityEnhanceConfig $ImageQualityEnhance <p>Comprehensive enhancement configuration. Note that only one of the three items, large model, comprehensive enhancement, and artifacts removal, can be configured.</p>
+     * @param ColorEnhanceConfig $ColorEnhance <p>Color enhancement configuration.</p>
+     * @param LowLightEnhanceConfig $LowLightEnhance <p>Low-light enhancement configuration.</p>
+     * @param ScratchRepairConfig $ScratchRepair <p>Scratch removal configuration.</p>
+     * @param ArtifactRepairConfig $ArtifactRepair <p>Artifacts removal configuration. Note that only one of the three items, large model, comprehensive enhancement, and artifacts removal, can be configured.</p>
+     * @param string $EnhanceSceneType <p>Enhancement scenario configuration. Available values:</p><li>common: general enhancement parameters, basic optimization parameters suitable for various video types, improving overall video quality.</li><li>AIGC: overall resolution enhancement, using AI technology to improve the overall video resolution and enhance image clarity.</li><li>short_play (mini-drama & AI virtual human drama): enhances face and subtitle details, highlights facial expression details and subtitle clarity, improving the viewing experience.</li><li>AI_comic (AI comic drama): enhances comic-style image details.</li><li>short_video: optimizes complex and diverse video quality issues, optimizes video quality for complex short video scenarios, and resolves various visual issues.</li><li>game (game video): repairs motion blur and enhances details, focusing on enhancing the clarity of game details, restoring motion blur areas, and making the game screen content clearer and richer.</li><li>HD_movie_series (UHD TV shows and movies): obtains UHD smooth effects, generates 4K 60fps HDR UHD standard videos for broadcasting/OTT UHD video demands. Supports broadcasting scenario format standards.</li><li>LQ_material (low-quality material/classic film restoration): overall resolution enhancement, specially optimized for issues in old videos such as insufficient resolution, blur distortion, scratch damage, and color temperature due to their age.</li><li>lecture (live show/e-commerce/conference/lecture): beautifies and enhances face effects, specially optimized for face region, noise reduction, and burr processing in scenarios where people explain, such as live shows/e-commerce/conferences/lectures.</li><li>An empty string indicates non-use of enhancement scenarios.</li>
+     * @param DiffusionEnhanceConfig $DiffusionEnhance <p>Large model enhancement configuration. Note that only one of the three items, large model, comprehensive enhancement, and artifacts removal, can be configured. It cannot be enabled simultaneously with super resolution and noise reduction.</p>
+     * @param FrameRateWithDenConfig $FrameRateWithDen <p>New frame interpolation frame rate configuration, supporting fractions. Note that you can only choose one between this and FrameRate. The capacity will not take effect when the source frame rate is equal to or greater than the target frame rate.</p>
+     * @param AiRestorationConfig $AiRestoration <p>Large model repair configuration. Note that at most one of large model, comprehensive enhancement, and jitter removal can be configured. It cannot be enabled simultaneously with super resolution or noise reduction.</p>
+     * @param DiffusionEnhanceV2Config $DiffusionEnhanceV2 <p>LLM enhancement professional edition configuration. Note that only one of the three items, LLM enhancement, comprehensive enhancement, and artifacts removal, can be configured. It cannot be enabled simultaneously with super-resolution and noise reduction.</p>
      */
     function __construct()
     {
@@ -200,16 +180,6 @@ Note: This field may return null, indicating that no valid values can be obtaine
             $this->ColorEnhance->deserialize($param["ColorEnhance"]);
         }
 
-        if (array_key_exists("SharpEnhance",$param) and $param["SharpEnhance"] !== null) {
-            $this->SharpEnhance = new SharpEnhanceConfig();
-            $this->SharpEnhance->deserialize($param["SharpEnhance"]);
-        }
-
-        if (array_key_exists("FaceEnhance",$param) and $param["FaceEnhance"] !== null) {
-            $this->FaceEnhance = new FaceEnhanceConfig();
-            $this->FaceEnhance->deserialize($param["FaceEnhance"]);
-        }
-
         if (array_key_exists("LowLightEnhance",$param) and $param["LowLightEnhance"] !== null) {
             $this->LowLightEnhance = new LowLightEnhanceConfig();
             $this->LowLightEnhance->deserialize($param["LowLightEnhance"]);
@@ -223,6 +193,30 @@ Note: This field may return null, indicating that no valid values can be obtaine
         if (array_key_exists("ArtifactRepair",$param) and $param["ArtifactRepair"] !== null) {
             $this->ArtifactRepair = new ArtifactRepairConfig();
             $this->ArtifactRepair->deserialize($param["ArtifactRepair"]);
+        }
+
+        if (array_key_exists("EnhanceSceneType",$param) and $param["EnhanceSceneType"] !== null) {
+            $this->EnhanceSceneType = $param["EnhanceSceneType"];
+        }
+
+        if (array_key_exists("DiffusionEnhance",$param) and $param["DiffusionEnhance"] !== null) {
+            $this->DiffusionEnhance = new DiffusionEnhanceConfig();
+            $this->DiffusionEnhance->deserialize($param["DiffusionEnhance"]);
+        }
+
+        if (array_key_exists("FrameRateWithDen",$param) and $param["FrameRateWithDen"] !== null) {
+            $this->FrameRateWithDen = new FrameRateWithDenConfig();
+            $this->FrameRateWithDen->deserialize($param["FrameRateWithDen"]);
+        }
+
+        if (array_key_exists("AiRestoration",$param) and $param["AiRestoration"] !== null) {
+            $this->AiRestoration = new AiRestorationConfig();
+            $this->AiRestoration->deserialize($param["AiRestoration"]);
+        }
+
+        if (array_key_exists("DiffusionEnhanceV2",$param) and $param["DiffusionEnhanceV2"] !== null) {
+            $this->DiffusionEnhanceV2 = new DiffusionEnhanceV2Config();
+            $this->DiffusionEnhanceV2->deserialize($param["DiffusionEnhanceV2"]);
         }
     }
 }

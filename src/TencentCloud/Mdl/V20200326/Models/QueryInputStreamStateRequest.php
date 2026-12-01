@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * QueryInputStreamState request structure.
  *
- * @method string getId() Obtain The StreamLive input ID.
- * @method void setId(string $Id) Set The StreamLive input ID.
+ * @method string getId() Obtain The StreamLive input ID.Currently, only RTMP_PUSH and RTMPS_PUSH are supported
+ * @method void setId(string $Id) Set The StreamLive input ID.Currently, only RTMP_PUSH and RTMPS_PUSH are supported
  */
 class QueryInputStreamStateRequest extends AbstractModel
 {
     /**
-     * @var string The StreamLive input ID.
+     * @var string The StreamLive input ID.Currently, only RTMP_PUSH and RTMPS_PUSH are supported
      */
     public $Id;
 
     /**
-     * @param string $Id The StreamLive input ID.
+     * @param string $Id The StreamLive input ID.Currently, only RTMP_PUSH and RTMPS_PUSH are supported
      */
     function __construct()
     {

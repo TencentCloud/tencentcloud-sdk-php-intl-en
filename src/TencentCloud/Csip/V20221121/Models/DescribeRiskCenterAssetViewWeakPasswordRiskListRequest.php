@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRiskCenterAssetViewWeakPasswordRiskList request structure.
  *
- * @method Filter getFilter() Obtain Filter conditions
- * @method void setFilter(Filter $Filter) Set Filter conditions
- * @method array getTags() Obtain Asset tags
- * @method void setTags(array $Tags) Set Asset tags
+ * @method array getMemberId() Obtain Group Account Member ID
+ * @method void setMemberId(array $MemberId) Set Group Account Member ID
+ * @method Filter getFilter() Obtain Filtered Content
+ * @method void setFilter(Filter $Filter) Set Filtered Content
+ * @method array getTags() Obtain Asset tag
+ * @method void setTags(array $Tags) Set Asset tag
  */
 class DescribeRiskCenterAssetViewWeakPasswordRiskListRequest extends AbstractModel
 {
     /**
-     * @var Filter Filter conditions
+     * @var array Group Account Member ID
+     */
+    public $MemberId;
+
+    /**
+     * @var Filter Filtered Content
      */
     public $Filter;
 
     /**
-     * @var array Asset tags
+     * @var array Asset tag
      */
     public $Tags;
 
     /**
-     * @param Filter $Filter Filter conditions
-     * @param array $Tags Asset tags
+     * @param array $MemberId Group Account Member ID
+     * @param Filter $Filter Filtered Content
+     * @param array $Tags Asset tag
      */
     function __construct()
     {
@@ -54,6 +62,10 @@ class DescribeRiskCenterAssetViewWeakPasswordRiskListRequest extends AbstractMod
         if ($param === null) {
             return;
         }
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
+        }
+
         if (array_key_exists("Filter",$param) and $param["Filter"] !== null) {
             $this->Filter = new Filter();
             $this->Filter->deserialize($param["Filter"]);

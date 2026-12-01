@@ -20,122 +20,126 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyAIRecognitionTemplate request structure.
  *
- * @method integer getDefinition() Obtain Unique ID of video content recognition template.
- * @method void setDefinition(integer $Definition) Set Unique ID of video content recognition template.
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getName() Obtain Video content recognition template name. Length limit: 64 characters.
- * @method void setName(string $Name) Set Video content recognition template name. Length limit: 64 characters.
- * @method string getComment() Obtain Description of video content recognition template. Length limit: 256 characters.
- * @method void setComment(string $Comment) Set Description of video content recognition template. Length limit: 256 characters.
- * @method HeadTailConfigureInfoForUpdate getHeadTailConfigure() Obtain Control parameter of video opening and ending credits recognition.
- * @method void setHeadTailConfigure(HeadTailConfigureInfoForUpdate $HeadTailConfigure) Set Control parameter of video opening and ending credits recognition.
- * @method SegmentConfigureInfoForUpdate getSegmentConfigure() Obtain Control parameter of video splitting recognition.
- * @method void setSegmentConfigure(SegmentConfigureInfoForUpdate $SegmentConfigure) Set Control parameter of video splitting recognition.
- * @method FaceConfigureInfoForUpdate getFaceConfigure() Obtain Control parameter of face recognition.
- * @method void setFaceConfigure(FaceConfigureInfoForUpdate $FaceConfigure) Set Control parameter of face recognition.
- * @method OcrFullTextConfigureInfoForUpdate getOcrFullTextConfigure() Obtain Control parameter of full text recognition.
- * @method void setOcrFullTextConfigure(OcrFullTextConfigureInfoForUpdate $OcrFullTextConfigure) Set Control parameter of full text recognition.
- * @method OcrWordsConfigureInfoForUpdate getOcrWordsConfigure() Obtain Control parameter of text keyword recognition.
- * @method void setOcrWordsConfigure(OcrWordsConfigureInfoForUpdate $OcrWordsConfigure) Set Control parameter of text keyword recognition.
- * @method AsrFullTextConfigureInfoForUpdate getAsrFullTextConfigure() Obtain Control parameter of full speech recognition.
- * @method void setAsrFullTextConfigure(AsrFullTextConfigureInfoForUpdate $AsrFullTextConfigure) Set Control parameter of full speech recognition.
- * @method AsrWordsConfigureInfoForUpdate getAsrWordsConfigure() Obtain Control parameter of speech keyword recognition.
- * @method void setAsrWordsConfigure(AsrWordsConfigureInfoForUpdate $AsrWordsConfigure) Set Control parameter of speech keyword recognition.
- * @method AsrTranslateConfigureInfoForUpdate getAsrTranslateConfigure() Obtain Control parameter of voice translation.
- * @method void setAsrTranslateConfigure(AsrTranslateConfigureInfoForUpdate $AsrTranslateConfigure) Set Control parameter of voice translation.
- * @method ObjectConfigureInfoForUpdate getObjectConfigure() Obtain Control parameter of object recognition.
- * @method void setObjectConfigure(ObjectConfigureInfoForUpdate $ObjectConfigure) Set Control parameter of object recognition.
- * @method float getScreenshotInterval() Obtain Frame capturing interval in seconds. Minimum value: 0.5 seconds.
- * @method void setScreenshotInterval(float $ScreenshotInterval) Set Frame capturing interval in seconds. Minimum value: 0.5 seconds.
+ * @method integer getDefinition() Obtain Unique ID of the audio/video content recognition template.
+ * @method void setDefinition(integer $Definition) Set Unique ID of the audio/video content recognition template.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method string getName() Obtain Audio/Video content recognition template name, with a length limit of 64 characters.
+ * @method void setName(string $Name) Set Audio/Video content recognition template name, with a length limit of 64 characters.
+ * @method string getComment() Obtain Description of the audio/video content recognition template, with a length limit of 256 characters.
+ * @method void setComment(string $Comment) Set Description of the audio/video content recognition template, with a length limit of 256 characters.
+ * @method HeadTailConfigureInfoForUpdate getHeadTailConfigure() Obtain Video opening and closing recognition control parameter.
+ * @method void setHeadTailConfigure(HeadTailConfigureInfoForUpdate $HeadTailConfigure) Set Video opening and closing recognition control parameter.
+ * @method SegmentConfigureInfoForUpdate getSegmentConfigure() Obtain Video split recognition control parameters.
+ * @method void setSegmentConfigure(SegmentConfigureInfoForUpdate $SegmentConfigure) Set Video split recognition control parameters.
+ * @method FaceConfigureInfoForUpdate getFaceConfigure() Obtain Face recognition control parameter.
+ * @method void setFaceConfigure(FaceConfigureInfoForUpdate $FaceConfigure) Set Face recognition control parameter.
+ * @method OcrFullTextConfigureInfoForUpdate getOcrFullTextConfigure() Obtain Text Full-text Recognition Control Parameters.
+ * @method void setOcrFullTextConfigure(OcrFullTextConfigureInfoForUpdate $OcrFullTextConfigure) Set Text Full-text Recognition Control Parameters.
+ * @method OcrWordsConfigureInfoForUpdate getOcrWordsConfigure() Obtain Text keyword recognition control parameters.
+ * @method void setOcrWordsConfigure(OcrWordsConfigureInfoForUpdate $OcrWordsConfigure) Set Text keyword recognition control parameters.
+ * @method AsrFullTextConfigureInfoForUpdate getAsrFullTextConfigure() Obtain Voice full-text recognition control parameters.
+<font color=red>Note: This parameter is no longer maintained. It is recommended to use the AsrTranslateConfigure parameter to initiate voice translation recognition (when DstLanguage is not specified or is an empty string, no translation is performed, and the billing item is the same as full text speech recognition).</font>
+ * @method void setAsrFullTextConfigure(AsrFullTextConfigureInfoForUpdate $AsrFullTextConfigure) Set Voice full-text recognition control parameters.
+<font color=red>Note: This parameter is no longer maintained. It is recommended to use the AsrTranslateConfigure parameter to initiate voice translation recognition (when DstLanguage is not specified or is an empty string, no translation is performed, and the billing item is the same as full text speech recognition).</font>
+ * @method AsrWordsConfigureInfoForUpdate getAsrWordsConfigure() Obtain Voice keyword recognition control parameters.
+ * @method void setAsrWordsConfigure(AsrWordsConfigureInfoForUpdate $AsrWordsConfigure) Set Voice keyword recognition control parameters.
+ * @method AsrTranslateConfigureInfoForUpdate getAsrTranslateConfigure() Obtain Voice translation recognition control parameters.
+ * @method void setAsrTranslateConfigure(AsrTranslateConfigureInfoForUpdate $AsrTranslateConfigure) Set Voice translation recognition control parameters.
+ * @method ObjectConfigureInfoForUpdate getObjectConfigure() Obtain Object recognition control parameter.
+ * @method void setObjectConfigure(ObjectConfigureInfoForUpdate $ObjectConfigure) Set Object recognition control parameter.
+ * @method float getScreenshotInterval() Obtain Frame interval in seconds, with a minimum value of 0.5 seconds.
+ * @method void setScreenshotInterval(float $ScreenshotInterval) Set Frame interval in seconds, with a minimum value of 0.5 seconds.
  */
 class ModifyAIRecognitionTemplateRequest extends AbstractModel
 {
     /**
-     * @var integer Unique ID of video content recognition template.
+     * @var integer Unique ID of the audio/video content recognition template.
      */
     public $Definition;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
      */
     public $SubAppId;
 
     /**
-     * @var string Video content recognition template name. Length limit: 64 characters.
+     * @var string Audio/Video content recognition template name, with a length limit of 64 characters.
      */
     public $Name;
 
     /**
-     * @var string Description of video content recognition template. Length limit: 256 characters.
+     * @var string Description of the audio/video content recognition template, with a length limit of 256 characters.
      */
     public $Comment;
 
     /**
-     * @var HeadTailConfigureInfoForUpdate Control parameter of video opening and ending credits recognition.
+     * @var HeadTailConfigureInfoForUpdate Video opening and closing recognition control parameter.
      */
     public $HeadTailConfigure;
 
     /**
-     * @var SegmentConfigureInfoForUpdate Control parameter of video splitting recognition.
+     * @var SegmentConfigureInfoForUpdate Video split recognition control parameters.
      */
     public $SegmentConfigure;
 
     /**
-     * @var FaceConfigureInfoForUpdate Control parameter of face recognition.
+     * @var FaceConfigureInfoForUpdate Face recognition control parameter.
      */
     public $FaceConfigure;
 
     /**
-     * @var OcrFullTextConfigureInfoForUpdate Control parameter of full text recognition.
+     * @var OcrFullTextConfigureInfoForUpdate Text Full-text Recognition Control Parameters.
      */
     public $OcrFullTextConfigure;
 
     /**
-     * @var OcrWordsConfigureInfoForUpdate Control parameter of text keyword recognition.
+     * @var OcrWordsConfigureInfoForUpdate Text keyword recognition control parameters.
      */
     public $OcrWordsConfigure;
 
     /**
-     * @var AsrFullTextConfigureInfoForUpdate Control parameter of full speech recognition.
+     * @var AsrFullTextConfigureInfoForUpdate Voice full-text recognition control parameters.
+<font color=red>Note: This parameter is no longer maintained. It is recommended to use the AsrTranslateConfigure parameter to initiate voice translation recognition (when DstLanguage is not specified or is an empty string, no translation is performed, and the billing item is the same as full text speech recognition).</font>
      */
     public $AsrFullTextConfigure;
 
     /**
-     * @var AsrWordsConfigureInfoForUpdate Control parameter of speech keyword recognition.
+     * @var AsrWordsConfigureInfoForUpdate Voice keyword recognition control parameters.
      */
     public $AsrWordsConfigure;
 
     /**
-     * @var AsrTranslateConfigureInfoForUpdate Control parameter of voice translation.
+     * @var AsrTranslateConfigureInfoForUpdate Voice translation recognition control parameters.
      */
     public $AsrTranslateConfigure;
 
     /**
-     * @var ObjectConfigureInfoForUpdate Control parameter of object recognition.
+     * @var ObjectConfigureInfoForUpdate Object recognition control parameter.
      */
     public $ObjectConfigure;
 
     /**
-     * @var float Frame capturing interval in seconds. Minimum value: 0.5 seconds.
+     * @var float Frame interval in seconds, with a minimum value of 0.5 seconds.
      */
     public $ScreenshotInterval;
 
     /**
-     * @param integer $Definition Unique ID of video content recognition template.
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $Name Video content recognition template name. Length limit: 64 characters.
-     * @param string $Comment Description of video content recognition template. Length limit: 256 characters.
-     * @param HeadTailConfigureInfoForUpdate $HeadTailConfigure Control parameter of video opening and ending credits recognition.
-     * @param SegmentConfigureInfoForUpdate $SegmentConfigure Control parameter of video splitting recognition.
-     * @param FaceConfigureInfoForUpdate $FaceConfigure Control parameter of face recognition.
-     * @param OcrFullTextConfigureInfoForUpdate $OcrFullTextConfigure Control parameter of full text recognition.
-     * @param OcrWordsConfigureInfoForUpdate $OcrWordsConfigure Control parameter of text keyword recognition.
-     * @param AsrFullTextConfigureInfoForUpdate $AsrFullTextConfigure Control parameter of full speech recognition.
-     * @param AsrWordsConfigureInfoForUpdate $AsrWordsConfigure Control parameter of speech keyword recognition.
-     * @param AsrTranslateConfigureInfoForUpdate $AsrTranslateConfigure Control parameter of voice translation.
-     * @param ObjectConfigureInfoForUpdate $ObjectConfigure Control parameter of object recognition.
-     * @param float $ScreenshotInterval Frame capturing interval in seconds. Minimum value: 0.5 seconds.
+     * @param integer $Definition Unique ID of the audio/video content recognition template.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+     * @param string $Name Audio/Video content recognition template name, with a length limit of 64 characters.
+     * @param string $Comment Description of the audio/video content recognition template, with a length limit of 256 characters.
+     * @param HeadTailConfigureInfoForUpdate $HeadTailConfigure Video opening and closing recognition control parameter.
+     * @param SegmentConfigureInfoForUpdate $SegmentConfigure Video split recognition control parameters.
+     * @param FaceConfigureInfoForUpdate $FaceConfigure Face recognition control parameter.
+     * @param OcrFullTextConfigureInfoForUpdate $OcrFullTextConfigure Text Full-text Recognition Control Parameters.
+     * @param OcrWordsConfigureInfoForUpdate $OcrWordsConfigure Text keyword recognition control parameters.
+     * @param AsrFullTextConfigureInfoForUpdate $AsrFullTextConfigure Voice full-text recognition control parameters.
+<font color=red>Note: This parameter is no longer maintained. It is recommended to use the AsrTranslateConfigure parameter to initiate voice translation recognition (when DstLanguage is not specified or is an empty string, no translation is performed, and the billing item is the same as full text speech recognition).</font>
+     * @param AsrWordsConfigureInfoForUpdate $AsrWordsConfigure Voice keyword recognition control parameters.
+     * @param AsrTranslateConfigureInfoForUpdate $AsrTranslateConfigure Voice translation recognition control parameters.
+     * @param ObjectConfigureInfoForUpdate $ObjectConfigure Object recognition control parameter.
+     * @param float $ScreenshotInterval Frame interval in seconds, with a minimum value of 0.5 seconds.
      */
     function __construct()
     {

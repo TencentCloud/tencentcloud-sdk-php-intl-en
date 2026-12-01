@@ -18,36 +18,28 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * List of mini program approval requests of an application
+ * Paginated mini program approval list.
  *
- * @method integer getTotalCount() Obtain Total number of entries
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTotalCount(integer $TotalCount) Set Total number of entries
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getDataList() Obtain List information
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDataList(array $DataList) Set List information
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method integer getTotalCount() Obtain Total number of entries.
+ * @method void setTotalCount(integer $TotalCount) Set Total number of entries.
+ * @method array getDataList() Obtain List data.
+ * @method void setDataList(array $DataList) Set List data.
  */
 class DescribeMNPApprovalListResp extends AbstractModel
 {
     /**
-     * @var integer Total number of entries
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Total number of entries.
      */
     public $TotalCount;
 
     /**
-     * @var array List information
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array List data.
      */
     public $DataList;
 
     /**
-     * @param integer $TotalCount Total number of entries
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $DataList List information
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param integer $TotalCount Total number of entries.
+     * @param array $DataList List data.
      */
     function __construct()
     {

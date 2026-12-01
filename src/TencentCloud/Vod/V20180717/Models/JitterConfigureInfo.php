@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameters for video jitter and ghost detection.
+ * Control parameters for video frame jitter and ghosting detection.
  *
- * @method string getSwitch() Obtain Video shake and ghost detection switch, optional values:
-<li>ON: turn on;</li>
-<li>OFF: turn off. </li>
- * @method void setSwitch(string $Switch) Set Video shake and ghost detection switch, optional values:
-<li>ON: turn on;</li>
-<li>OFF: turn off. </li>
+ * @method string getSwitch() Obtain Video frame jitter and ghosting detection switch. Value range:
+<li>ON: enabled</li>
+<li>OFF: disabled.</li>
+ * @method void setSwitch(string $Switch) Set Video frame jitter and ghosting detection switch. Value range:
+<li>ON: enabled</li>
+<li>OFF: disabled.</li>
  */
 class JitterConfigureInfo extends AbstractModel
 {
     /**
-     * @var string Video shake and ghost detection switch, optional values:
-<li>ON: turn on;</li>
-<li>OFF: turn off. </li>
+     * @var string Video frame jitter and ghosting detection switch. Value range:
+<li>ON: enabled</li>
+<li>OFF: disabled.</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Video shake and ghost detection switch, optional values:
-<li>ON: turn on;</li>
-<li>OFF: turn off. </li>
+     * @param string $Switch Video frame jitter and ghosting detection switch. Value range:
+<li>ON: enabled</li>
+<li>OFF: disabled.</li>
      */
     function __construct()
     {

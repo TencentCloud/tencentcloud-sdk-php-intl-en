@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameters for ASR-based recognition of banned content
+ * Input parameter type for prohibited information recognition in Asr text in audio/video moderation
  *
- * @method integer getDefinition() Obtain Prohibited information detection template ID.
- * @method void setDefinition(integer $Definition) Set Prohibited information detection template ID.
+ * @method integer getDefinition() Obtain Prohibited information recognition template ID.
+ * @method void setDefinition(integer $Definition) Set Prohibited information recognition template ID.
  */
 class AiReviewProhibitedAsrTaskInput extends AbstractModel
 {
     /**
-     * @var integer Prohibited information detection template ID.
+     * @var integer Prohibited information recognition template ID.
      */
     public $Definition;
 
     /**
-     * @param integer $Definition Prohibited information detection template ID.
+     * @param integer $Definition Prohibited information recognition template ID.
      */
     function __construct()
     {

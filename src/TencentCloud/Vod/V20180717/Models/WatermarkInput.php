@@ -18,84 +18,84 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Watermark parameter type of video processing task
+ * Watermark parameter type in a video processing task.
  *
- * @method integer getDefinition() Obtain Watermarking template ID.
- * @method void setDefinition(integer $Definition) Set Watermarking template ID.
- * @method string getTextContent() Obtain Text content, which contains up to 100 characters. Set this parameter only when the watermark type is text.
-VOD does not support adding text watermarks on screenshots.
- * @method void setTextContent(string $TextContent) Set Text content, which contains up to 100 characters. Set this parameter only when the watermark type is text.
-VOD does not support adding text watermarks on screenshots.
- * @method string getSvgContent() Obtain SVG content, which contains up to 2,000,000 characters. Set this parameter only when the watermark type is SVG.
-VOD does not support adding SVG watermarks on screenshots.
- * @method void setSvgContent(string $SvgContent) Set SVG content, which contains up to 2,000,000 characters. Set this parameter only when the watermark type is SVG.
-VOD does not support adding SVG watermarks on screenshots.
- * @method float getStartTimeOffset() Obtain Start time offset of a watermark in seconds. If this parameter is left blank or 0 is entered, the watermark will appear upon the first video frame.
-<li>If this parameter is left blank or 0 is entered, the watermark will appear upon the first video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the watermark will appear at second n after the first video frame;</li>
-<li>If this value is smaller than 0 (e.g., -n), the watermark will appear at second n before the last video frame.</li>
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of a watermark in seconds. If this parameter is left blank or 0 is entered, the watermark will appear upon the first video frame.
-<li>If this parameter is left blank or 0 is entered, the watermark will appear upon the first video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the watermark will appear at second n after the first video frame;</li>
-<li>If this value is smaller than 0 (e.g., -n), the watermark will appear at second n before the last video frame.</li>
- * @method float getEndTimeOffset() Obtain End time offset of a watermark in seconds.
-<li>If this parameter is left blank or 0 is entered, the watermark will exist till the last video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the watermark will exist till second n;</li>
-<li>If this value is smaller than 0 (e.g., -n), the watermark will exist till second n before the last video frame.</li>
- * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of a watermark in seconds.
-<li>If this parameter is left blank or 0 is entered, the watermark will exist till the last video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the watermark will exist till second n;</li>
-<li>If this value is smaller than 0 (e.g., -n), the watermark will exist till second n before the last video frame.</li>
+ * @method integer getDefinition() Obtain Watermark template ID.
+ * @method void setDefinition(integer $Definition) Set Watermark template ID.
+ * @method string getTextContent() Obtain Text content, up to 100 characters. Fill in only when the watermark type is text watermark.
+Text watermarks do not support watermarking screenshots.
+ * @method void setTextContent(string $TextContent) Set Text content, up to 100 characters. Fill in only when the watermark type is text watermark.
+Text watermarks do not support watermarking screenshots.
+ * @method string getSvgContent() Obtain SVG content. Length not exceeding 2,000,000 characters. Fill in only when the watermark type is SVG watermark.
+SVG watermark does not support screenshot watermarking.
+ * @method void setSvgContent(string $SvgContent) Set SVG content. Length not exceeding 2,000,000 characters. Fill in only when the watermark type is SVG watermark.
+SVG watermark does not support screenshot watermarking.
+ * @method float getStartTimeOffset() Obtain Start time offset of a watermark, in seconds. If not set or set to 0, a watermark starts appearing when a video starts.
+<li>If not set or set to 0, a watermark starts appearing when a video starts.</li>
+<li>If the value is greater than 0 (for example, n), a watermark will appear at second n of a video.</li>
+<li>When the value is less than 0 (assuming -n), the watermark appears n seconds before the end of the video.</li>
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of a watermark, in seconds. If not set or set to 0, a watermark starts appearing when a video starts.
+<li>If not set or set to 0, a watermark starts appearing when a video starts.</li>
+<li>If the value is greater than 0 (for example, n), a watermark will appear at second n of a video.</li>
+<li>When the value is less than 0 (assuming -n), the watermark appears n seconds before the end of the video.</li>
+ * @method float getEndTimeOffset() Obtain End time offset of a watermark, in seconds.
+<li>If not set or set to 0, a watermark will last until the end of a video.</li>
+<li>If the value is greater than 0 (for example, n), a watermark will disappear at second n.</li>
+<li>When the value is less than 0 (assuming -n), the watermark persists until n seconds before the end of a video.</li>
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of a watermark, in seconds.
+<li>If not set or set to 0, a watermark will last until the end of a video.</li>
+<li>If the value is greater than 0 (for example, n), a watermark will disappear at second n.</li>
+<li>When the value is less than 0 (assuming -n), the watermark persists until n seconds before the end of a video.</li>
  */
 class WatermarkInput extends AbstractModel
 {
     /**
-     * @var integer Watermarking template ID.
+     * @var integer Watermark template ID.
      */
     public $Definition;
 
     /**
-     * @var string Text content, which contains up to 100 characters. Set this parameter only when the watermark type is text.
-VOD does not support adding text watermarks on screenshots.
+     * @var string Text content, up to 100 characters. Fill in only when the watermark type is text watermark.
+Text watermarks do not support watermarking screenshots.
      */
     public $TextContent;
 
     /**
-     * @var string SVG content, which contains up to 2,000,000 characters. Set this parameter only when the watermark type is SVG.
-VOD does not support adding SVG watermarks on screenshots.
+     * @var string SVG content. Length not exceeding 2,000,000 characters. Fill in only when the watermark type is SVG watermark.
+SVG watermark does not support screenshot watermarking.
      */
     public $SvgContent;
 
     /**
-     * @var float Start time offset of a watermark in seconds. If this parameter is left blank or 0 is entered, the watermark will appear upon the first video frame.
-<li>If this parameter is left blank or 0 is entered, the watermark will appear upon the first video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the watermark will appear at second n after the first video frame;</li>
-<li>If this value is smaller than 0 (e.g., -n), the watermark will appear at second n before the last video frame.</li>
+     * @var float Start time offset of a watermark, in seconds. If not set or set to 0, a watermark starts appearing when a video starts.
+<li>If not set or set to 0, a watermark starts appearing when a video starts.</li>
+<li>If the value is greater than 0 (for example, n), a watermark will appear at second n of a video.</li>
+<li>When the value is less than 0 (assuming -n), the watermark appears n seconds before the end of the video.</li>
      */
     public $StartTimeOffset;
 
     /**
-     * @var float End time offset of a watermark in seconds.
-<li>If this parameter is left blank or 0 is entered, the watermark will exist till the last video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the watermark will exist till second n;</li>
-<li>If this value is smaller than 0 (e.g., -n), the watermark will exist till second n before the last video frame.</li>
+     * @var float End time offset of a watermark, in seconds.
+<li>If not set or set to 0, a watermark will last until the end of a video.</li>
+<li>If the value is greater than 0 (for example, n), a watermark will disappear at second n.</li>
+<li>When the value is less than 0 (assuming -n), the watermark persists until n seconds before the end of a video.</li>
      */
     public $EndTimeOffset;
 
     /**
-     * @param integer $Definition Watermarking template ID.
-     * @param string $TextContent Text content, which contains up to 100 characters. Set this parameter only when the watermark type is text.
-VOD does not support adding text watermarks on screenshots.
-     * @param string $SvgContent SVG content, which contains up to 2,000,000 characters. Set this parameter only when the watermark type is SVG.
-VOD does not support adding SVG watermarks on screenshots.
-     * @param float $StartTimeOffset Start time offset of a watermark in seconds. If this parameter is left blank or 0 is entered, the watermark will appear upon the first video frame.
-<li>If this parameter is left blank or 0 is entered, the watermark will appear upon the first video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the watermark will appear at second n after the first video frame;</li>
-<li>If this value is smaller than 0 (e.g., -n), the watermark will appear at second n before the last video frame.</li>
-     * @param float $EndTimeOffset End time offset of a watermark in seconds.
-<li>If this parameter is left blank or 0 is entered, the watermark will exist till the last video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the watermark will exist till second n;</li>
-<li>If this value is smaller than 0 (e.g., -n), the watermark will exist till second n before the last video frame.</li>
+     * @param integer $Definition Watermark template ID.
+     * @param string $TextContent Text content, up to 100 characters. Fill in only when the watermark type is text watermark.
+Text watermarks do not support watermarking screenshots.
+     * @param string $SvgContent SVG content. Length not exceeding 2,000,000 characters. Fill in only when the watermark type is SVG watermark.
+SVG watermark does not support screenshot watermarking.
+     * @param float $StartTimeOffset Start time offset of a watermark, in seconds. If not set or set to 0, a watermark starts appearing when a video starts.
+<li>If not set or set to 0, a watermark starts appearing when a video starts.</li>
+<li>If the value is greater than 0 (for example, n), a watermark will appear at second n of a video.</li>
+<li>When the value is less than 0 (assuming -n), the watermark appears n seconds before the end of the video.</li>
+     * @param float $EndTimeOffset End time offset of a watermark, in seconds.
+<li>If not set or set to 0, a watermark will last until the end of a video.</li>
+<li>If the value is greater than 0 (for example, n), a watermark will disappear at second n.</li>
+<li>When the value is less than 0 (assuming -n), the watermark persists until n seconds before the end of a video.</li>
      */
     function __construct()
     {

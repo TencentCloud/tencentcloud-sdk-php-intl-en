@@ -18,144 +18,124 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Intelligent recognition template details
+ * Audio/video moderation template details
  *
- * @method integer getDefinition() Obtain Unique ID of an intelligent recognition template
- * @method void setDefinition(integer $Definition) Set Unique ID of an intelligent recognition template
- * @method string getName() Obtain Name of an intelligent recognition template. Max 64 characters
- * @method void setName(string $Name) Set Name of an intelligent recognition template. Max 64 characters
- * @method string getComment() Obtain Description of an intelligent recognition template. Max 256 characters
- * @method void setComment(string $Comment) Set Description of an intelligent recognition template. Max 256 characters
- * @method PornConfigureInfo getPornConfigure() Obtain Parameters for recognition of pornographic content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setPornConfigure(PornConfigureInfo $PornConfigure) Set Parameters for recognition of pornographic content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method TerrorismConfigureInfo getTerrorismConfigure() Obtain Parameters for recognition of terrorism content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setTerrorismConfigure(TerrorismConfigureInfo $TerrorismConfigure) Set Parameters for recognition of terrorism content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method PoliticalConfigureInfo getPoliticalConfigure() Obtain Parameters for recognition of politically sensitive content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setPoliticalConfigure(PoliticalConfigureInfo $PoliticalConfigure) Set Parameters for recognition of politically sensitive content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method ProhibitedConfigureInfo getProhibitedConfigure() Obtain Control parameter of prohibited information detection. Prohibited information includes:
-<li>Abusive;</li>
-<li>Drug-related.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setProhibitedConfigure(ProhibitedConfigureInfo $ProhibitedConfigure) Set Control parameter of prohibited information detection. Prohibited information includes:
-<li>Abusive;</li>
-<li>Drug-related.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method UserDefineConfigureInfo getUserDefineConfigure() Obtain Custom recognition parameters
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setUserDefineConfigure(UserDefineConfigureInfo $UserDefineConfigure) Set Custom recognition parameters
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method string getReviewWallSwitch() Obtain Whether to subject the recognition result to human review
-<li>ON</li>
-<li>OFF</li>
- * @method void setReviewWallSwitch(string $ReviewWallSwitch) Set Whether to subject the recognition result to human review
-<li>ON</li>
-<li>OFF</li>
- * @method float getScreenshotInterval() Obtain Frame capturing interval in seconds. If this parameter is left empty, 1 second will be used by default. Minimum value: 0.5 seconds.
- * @method void setScreenshotInterval(float $ScreenshotInterval) Set Frame capturing interval in seconds. If this parameter is left empty, 1 second will be used by default. Minimum value: 0.5 seconds.
- * @method string getCreateTime() Obtain Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setCreateTime(string $CreateTime) Set Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method string getUpdateTime() Obtain Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setUpdateTime(string $UpdateTime) Set Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method integer getDefinition() Obtain Unique identifier of an audio and video review template.
+ * @method void setDefinition(integer $Definition) Set Unique identifier of an audio and video review template.
+ * @method string getName() Obtain Audio/video moderation template name. Length limit: 64 characters.
+ * @method void setName(string $Name) Set Audio/video moderation template name. Length limit: 64 characters.
+ * @method string getComment() Obtain Description of the audio and video review template, with a length limit of 256 characters.
+ * @method void setComment(string $Comment) Set Description of the audio and video review template, with a length limit of 256 characters.
+ * @method PornConfigureInfo getPornConfigure() Obtain Control parameters for authentication involving offensive information.
+ * @method void setPornConfigure(PornConfigureInfo $PornConfigure) Set Control parameters for authentication involving offensive information.
+ * @method TerrorismConfigureInfo getTerrorismConfigure() Obtain Authentication involves control parameters for unsafe information.
+ * @method void setTerrorismConfigure(TerrorismConfigureInfo $TerrorismConfigure) Set Authentication involves control parameters for unsafe information.
+ * @method PoliticalConfigureInfo getPoliticalConfigure() Obtain Control parameters for authentication involving inappropriate information.
+ * @method void setPoliticalConfigure(PoliticalConfigureInfo $PoliticalConfigure) Set Control parameters for authentication involving inappropriate information.
+ * @method ProhibitedConfigureInfo getProhibitedConfigure() Obtain Prohibited control parameters. Restricted content includes:
+<li>Abusive language;</li>
+<li>Drug-related violation.</li>
+ * @method void setProhibitedConfigure(ProhibitedConfigureInfo $ProhibitedConfigure) Set Prohibited control parameters. Restricted content includes:
+<li>Abusive language;</li>
+<li>Drug-related violation.</li>
+ * @method UserDefineConfigureInfo getUserDefineConfigure() Obtain Control parameters of custom audio/video moderation.
+ * @method void setUserDefineConfigure(UserDefineConfigureInfo $UserDefineConfigure) Set Control parameters of custom audio/video moderation.
+ * @method string getReviewWallSwitch() Obtain Whether the audio/video moderation result enters the audio/video moderation wall (for manual review of the audio/video moderation result).
+<li>ON: Yes;</li>
+<li>OFF: no</li>
+ * @method void setReviewWallSwitch(string $ReviewWallSwitch) Set Whether the audio/video moderation result enters the audio/video moderation wall (for manual review of the audio/video moderation result).
+<li>ON: Yes;</li>
+<li>OFF: no</li>
+ * @method float getScreenshotInterval() Obtain Frame interception interval in seconds. If not specified, the default frame interval is 1 second, with a minimum value of 0.5 seconds.
+ * @method void setScreenshotInterval(float $ScreenshotInterval) Set Frame interception interval in seconds. If not specified, the default frame interval is 1 second, with a minimum value of 0.5 seconds.
+ * @method string getCreateTime() Obtain Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setCreateTime(string $CreateTime) Set Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getUpdateTime() Obtain Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setUpdateTime(string $UpdateTime) Set Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class ContentReviewTemplateItem extends AbstractModel
 {
     /**
-     * @var integer Unique ID of an intelligent recognition template
+     * @var integer Unique identifier of an audio and video review template.
      */
     public $Definition;
 
     /**
-     * @var string Name of an intelligent recognition template. Max 64 characters
+     * @var string Audio/video moderation template name. Length limit: 64 characters.
      */
     public $Name;
 
     /**
-     * @var string Description of an intelligent recognition template. Max 256 characters
+     * @var string Description of the audio and video review template, with a length limit of 256 characters.
      */
     public $Comment;
 
     /**
-     * @var PornConfigureInfo Parameters for recognition of pornographic content
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var PornConfigureInfo Control parameters for authentication involving offensive information.
      */
     public $PornConfigure;
 
     /**
-     * @var TerrorismConfigureInfo Parameters for recognition of terrorism content
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var TerrorismConfigureInfo Authentication involves control parameters for unsafe information.
      */
     public $TerrorismConfigure;
 
     /**
-     * @var PoliticalConfigureInfo Parameters for recognition of politically sensitive content
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var PoliticalConfigureInfo Control parameters for authentication involving inappropriate information.
      */
     public $PoliticalConfigure;
 
     /**
-     * @var ProhibitedConfigureInfo Control parameter of prohibited information detection. Prohibited information includes:
-<li>Abusive;</li>
-<li>Drug-related.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var ProhibitedConfigureInfo Prohibited control parameters. Restricted content includes:
+<li>Abusive language;</li>
+<li>Drug-related violation.</li>
      */
     public $ProhibitedConfigure;
 
     /**
-     * @var UserDefineConfigureInfo Custom recognition parameters
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var UserDefineConfigureInfo Control parameters of custom audio/video moderation.
      */
     public $UserDefineConfigure;
 
     /**
-     * @var string Whether to subject the recognition result to human review
-<li>ON</li>
-<li>OFF</li>
+     * @var string Whether the audio/video moderation result enters the audio/video moderation wall (for manual review of the audio/video moderation result).
+<li>ON: Yes;</li>
+<li>OFF: no</li>
      */
     public $ReviewWallSwitch;
 
     /**
-     * @var float Frame capturing interval in seconds. If this parameter is left empty, 1 second will be used by default. Minimum value: 0.5 seconds.
+     * @var float Frame interception interval in seconds. If not specified, the default frame interval is 1 second, with a minimum value of 0.5 seconds.
      */
     public $ScreenshotInterval;
 
     /**
-     * @var string Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $CreateTime;
 
     /**
-     * @var string Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $UpdateTime;
 
     /**
-     * @param integer $Definition Unique ID of an intelligent recognition template
-     * @param string $Name Name of an intelligent recognition template. Max 64 characters
-     * @param string $Comment Description of an intelligent recognition template. Max 256 characters
-     * @param PornConfigureInfo $PornConfigure Parameters for recognition of pornographic content
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param TerrorismConfigureInfo $TerrorismConfigure Parameters for recognition of terrorism content
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param PoliticalConfigureInfo $PoliticalConfigure Parameters for recognition of politically sensitive content
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param ProhibitedConfigureInfo $ProhibitedConfigure Control parameter of prohibited information detection. Prohibited information includes:
-<li>Abusive;</li>
-<li>Drug-related.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param UserDefineConfigureInfo $UserDefineConfigure Custom recognition parameters
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param string $ReviewWallSwitch Whether to subject the recognition result to human review
-<li>ON</li>
-<li>OFF</li>
-     * @param float $ScreenshotInterval Frame capturing interval in seconds. If this parameter is left empty, 1 second will be used by default. Minimum value: 0.5 seconds.
-     * @param string $CreateTime Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param string $UpdateTime Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param integer $Definition Unique identifier of an audio and video review template.
+     * @param string $Name Audio/video moderation template name. Length limit: 64 characters.
+     * @param string $Comment Description of the audio and video review template, with a length limit of 256 characters.
+     * @param PornConfigureInfo $PornConfigure Control parameters for authentication involving offensive information.
+     * @param TerrorismConfigureInfo $TerrorismConfigure Authentication involves control parameters for unsafe information.
+     * @param PoliticalConfigureInfo $PoliticalConfigure Control parameters for authentication involving inappropriate information.
+     * @param ProhibitedConfigureInfo $ProhibitedConfigure Prohibited control parameters. Restricted content includes:
+<li>Abusive language;</li>
+<li>Drug-related violation.</li>
+     * @param UserDefineConfigureInfo $UserDefineConfigure Control parameters of custom audio/video moderation.
+     * @param string $ReviewWallSwitch Whether the audio/video moderation result enters the audio/video moderation wall (for manual review of the audio/video moderation result).
+<li>ON: Yes;</li>
+<li>OFF: no</li>
+     * @param float $ScreenshotInterval Frame interception interval in seconds. If not specified, the default frame interval is 1 second, with a minimum value of 0.5 seconds.
+     * @param string $CreateTime Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $UpdateTime Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

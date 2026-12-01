@@ -18,30 +18,30 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * OCR-detected prohibited information in text
+ * Prohibited information in Ocr text
  *
- * @method float getConfidence() Obtain Score of OCR-detected prohibited information in text between 0 and 100.
- * @method void setConfidence(float $Confidence) Set Score of OCR-detected prohibited information in text between 0 and 100.
- * @method string getSuggestion() Obtain Suggestion for OCR-detected prohibited information in text. Valid values:
+ * @method float getConfidence() Obtain Prohibited content score of the Ocr text. Value range: 0–100.
+ * @method void setConfidence(float $Confidence) Set Prohibited content score of the Ocr text. Value range: 0–100.
+ * @method string getSuggestion() Obtain Ocr text violation result suggestion. Value range:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
- * @method void setSuggestion(string $Suggestion) Set Suggestion for OCR-detected prohibited information in text. Valid values:
+ * @method void setSuggestion(string $Suggestion) Set Ocr text violation result suggestion. Value range:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
- * @method array getSegmentSet() Obtain List of video segments that contain the OCR-detected prohibited information in text.
- * @method void setSegmentSet(array $SegmentSet) Set List of video segments that contain the OCR-detected prohibited information in text.
+ * @method array getSegmentSet() Obtain List of video segments with Ocr text suspected of prohibition violations.
+ * @method void setSegmentSet(array $SegmentSet) Set List of video segments with Ocr text suspected of prohibition violations.
  */
 class AiReviewProhibitedOcrTaskOutput extends AbstractModel
 {
     /**
-     * @var float Score of OCR-detected prohibited information in text between 0 and 100.
+     * @var float Prohibited content score of the Ocr text. Value range: 0–100.
      */
     public $Confidence;
 
     /**
-     * @var string Suggestion for OCR-detected prohibited information in text. Valid values:
+     * @var string Ocr text violation result suggestion. Value range:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -49,17 +49,17 @@ class AiReviewProhibitedOcrTaskOutput extends AbstractModel
     public $Suggestion;
 
     /**
-     * @var array List of video segments that contain the OCR-detected prohibited information in text.
+     * @var array List of video segments with Ocr text suspected of prohibition violations.
      */
     public $SegmentSet;
 
     /**
-     * @param float $Confidence Score of OCR-detected prohibited information in text between 0 and 100.
-     * @param string $Suggestion Suggestion for OCR-detected prohibited information in text. Valid values:
+     * @param float $Confidence Prohibited content score of the Ocr text. Value range: 0–100.
+     * @param string $Suggestion Ocr text violation result suggestion. Value range:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-     * @param array $SegmentSet List of video segments that contain the OCR-detected prohibited information in text.
+     * @param array $SegmentSet List of video segments with Ocr text suspected of prohibition violations.
      */
     function __construct()
     {

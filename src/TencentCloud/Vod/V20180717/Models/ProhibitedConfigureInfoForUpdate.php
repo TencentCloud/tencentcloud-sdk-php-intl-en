@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameter of prohibited information detection task
+ * Prohibited task control parameters.
  *
- * @method ProhibitedAsrReviewTemplateInfoForUpdate getAsrReviewInfo() Obtain Control parameter of prohibited information detection in speech.
- * @method void setAsrReviewInfo(ProhibitedAsrReviewTemplateInfoForUpdate $AsrReviewInfo) Set Control parameter of prohibited information detection in speech.
- * @method ProhibitedOcrReviewTemplateInfoForUpdate getOcrReviewInfo() Obtain Control parameter of prohibited information detection in text.
- * @method void setOcrReviewInfo(ProhibitedOcrReviewTemplateInfoForUpdate $OcrReviewInfo) Set Control parameter of prohibited information detection in text.
+ * @method ProhibitedAsrReviewTemplateInfoForUpdate getAsrReviewInfo() Obtain Voice prohibition control parameter.
+ * @method void setAsrReviewInfo(ProhibitedAsrReviewTemplateInfoForUpdate $AsrReviewInfo) Set Voice prohibition control parameter.
+ * @method ProhibitedOcrReviewTemplateInfoForUpdate getOcrReviewInfo() Obtain Prohibited control parameters for text.
+ * @method void setOcrReviewInfo(ProhibitedOcrReviewTemplateInfoForUpdate $OcrReviewInfo) Set Prohibited control parameters for text.
  */
 class ProhibitedConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var ProhibitedAsrReviewTemplateInfoForUpdate Control parameter of prohibited information detection in speech.
+     * @var ProhibitedAsrReviewTemplateInfoForUpdate Voice prohibition control parameter.
      */
     public $AsrReviewInfo;
 
     /**
-     * @var ProhibitedOcrReviewTemplateInfoForUpdate Control parameter of prohibited information detection in text.
+     * @var ProhibitedOcrReviewTemplateInfoForUpdate Prohibited control parameters for text.
      */
     public $OcrReviewInfo;
 
     /**
-     * @param ProhibitedAsrReviewTemplateInfoForUpdate $AsrReviewInfo Control parameter of prohibited information detection in speech.
-     * @param ProhibitedOcrReviewTemplateInfoForUpdate $OcrReviewInfo Control parameter of prohibited information detection in text.
+     * @param ProhibitedAsrReviewTemplateInfoForUpdate $AsrReviewInfo Voice prohibition control parameter.
+     * @param ProhibitedOcrReviewTemplateInfoForUpdate $OcrReviewInfo Prohibited control parameters for text.
      */
     function __construct()
     {

@@ -18,36 +18,36 @@ namespace TencentCloud\Cynosdb\V20190107\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Modify database kernel version task information
  *
- * @method string getOldVersion() Obtain 
- * @method void setOldVersion(string $OldVersion) Set 
- * @method string getNewVersion() Obtain 
- * @method void setNewVersion(string $NewVersion) Set 
- * @method string getUpgradeType() Obtain 
- * @method void setUpgradeType(string $UpgradeType) Set 
+ * @method string getOldVersion() Obtain <p>Version before modification</p>
+ * @method void setOldVersion(string $OldVersion) Set <p>Version before modification</p>
+ * @method string getNewVersion() Obtain <p>Modified version</p>
+ * @method void setNewVersion(string $NewVersion) Set <p>Modified version</p>
+ * @method string getUpgradeType() Obtain <p>Upgrade method</p>
+ * @method void setUpgradeType(string $UpgradeType) Set <p>Upgrade method</p>
  */
 class ModifyDbVersionData extends AbstractModel
 {
     /**
-     * @var string 
+     * @var string <p>Version before modification</p>
      */
     public $OldVersion;
 
     /**
-     * @var string 
+     * @var string <p>Modified version</p>
      */
     public $NewVersion;
 
     /**
-     * @var string 
+     * @var string <p>Upgrade method</p>
      */
     public $UpgradeType;
 
     /**
-     * @param string $OldVersion 
-     * @param string $NewVersion 
-     * @param string $UpgradeType 
+     * @param string $OldVersion <p>Version before modification</p>
+     * @param string $NewVersion <p>Modified version</p>
+     * @param string $UpgradeType <p>Upgrade method</p>
      */
     function __construct()
     {

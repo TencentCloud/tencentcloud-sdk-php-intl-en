@@ -18,76 +18,76 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The moderation result for terrorist content in an image.
+ * Task result type for unsafe information involved in image moderation
  *
- * @method float getConfidence() Obtain The confidence score for the moderation result. Value range: 0-100.
- * @method void setConfidence(float $Confidence) Set The confidence score for the moderation result. Value range: 0-100.
- * @method string getSuggestion() Obtain The suggestion for handling the detected terrorist content. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
- * @method void setSuggestion(string $Suggestion) Set The suggestion for handling the detected terrorist content. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
- * @method string getLabel() Obtain The label for the detected terrorist content. Valid values:
-<li>`guns`</li>
-<li>`crowd`</li>
-<li>`police`</li>
-<li>`bloody`</li>
-<li>`banners`</li>
-<li>`explosion`</li>
-<li>`scenario` (terrorist scenes) </li>
- * @method void setLabel(string $Label) Set The label for the detected terrorist content. Valid values:
-<li>`guns`</li>
-<li>`crowd`</li>
-<li>`police`</li>
-<li>`bloody`</li>
-<li>`banners`</li>
-<li>`explosion`</li>
-<li>`scenario` (terrorist scenes) </li>
+ * @method float getConfidence() Obtain Authentication involves scoring unsafe information, with a score from 0 to 100.
+ * @method void setConfidence(float $Confidence) Set Authentication involves scoring unsafe information, with a score from 0 to 100.
+ * @method string getSuggestion() Obtain Authentication result suggestions involving unsafe information. Value range:
+<li>pass;</li>
+<li>review;</li>
+<li>block.</li>
+ * @method void setSuggestion(string $Suggestion) Set Authentication result suggestions involving unsafe information. Value range:
+<li>pass;</li>
+<li>review;</li>
+<li>block.</li>
+ * @method string getLabel() Obtain Tag of the authentication result involving unsafe information. Value range:
+<li>guns: weapons and firearms;</li>
+<li>crowd: crowd gathering;</li>
+<li>police: police force;</li>
+<li>bloody: graphic violence;</li>
+<li>banners: violent and terrorist flags;</li>
+<li>explosion: explosions and fires;</li>
+<li>scenario: Violent and terrorist visuals.</li>
+ * @method void setLabel(string $Label) Set Tag of the authentication result involving unsafe information. Value range:
+<li>guns: weapons and firearms;</li>
+<li>crowd: crowd gathering;</li>
+<li>police: police force;</li>
+<li>bloody: graphic violence;</li>
+<li>banners: violent and terrorist flags;</li>
+<li>explosion: explosions and fires;</li>
+<li>scenario: Violent and terrorist visuals.</li>
  */
 class TerrorismImageResult extends AbstractModel
 {
     /**
-     * @var float The confidence score for the moderation result. Value range: 0-100.
+     * @var float Authentication involves scoring unsafe information, with a score from 0 to 100.
      */
     public $Confidence;
 
     /**
-     * @var string The suggestion for handling the detected terrorist content. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
+     * @var string Authentication result suggestions involving unsafe information. Value range:
+<li>pass;</li>
+<li>review;</li>
+<li>block.</li>
      */
     public $Suggestion;
 
     /**
-     * @var string The label for the detected terrorist content. Valid values:
-<li>`guns`</li>
-<li>`crowd`</li>
-<li>`police`</li>
-<li>`bloody`</li>
-<li>`banners`</li>
-<li>`explosion`</li>
-<li>`scenario` (terrorist scenes) </li>
+     * @var string Tag of the authentication result involving unsafe information. Value range:
+<li>guns: weapons and firearms;</li>
+<li>crowd: crowd gathering;</li>
+<li>police: police force;</li>
+<li>bloody: graphic violence;</li>
+<li>banners: violent and terrorist flags;</li>
+<li>explosion: explosions and fires;</li>
+<li>scenario: Violent and terrorist visuals.</li>
      */
     public $Label;
 
     /**
-     * @param float $Confidence The confidence score for the moderation result. Value range: 0-100.
-     * @param string $Suggestion The suggestion for handling the detected terrorist content. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
-     * @param string $Label The label for the detected terrorist content. Valid values:
-<li>`guns`</li>
-<li>`crowd`</li>
-<li>`police`</li>
-<li>`bloody`</li>
-<li>`banners`</li>
-<li>`explosion`</li>
-<li>`scenario` (terrorist scenes) </li>
+     * @param float $Confidence Authentication involves scoring unsafe information, with a score from 0 to 100.
+     * @param string $Suggestion Authentication result suggestions involving unsafe information. Value range:
+<li>pass;</li>
+<li>review;</li>
+<li>block.</li>
+     * @param string $Label Tag of the authentication result involving unsafe information. Value range:
+<li>guns: weapons and firearms;</li>
+<li>crowd: crowd gathering;</li>
+<li>police: police force;</li>
+<li>bloody: graphic violence;</li>
+<li>banners: violent and terrorist flags;</li>
+<li>explosion: explosions and fires;</li>
+<li>scenario: Violent and terrorist visuals.</li>
      */
     function __construct()
     {

@@ -20,86 +20,91 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Zone information entity
  *
- * @method string getZoneId() Obtain Zone ID
- * @method void setZoneId(string $ZoneId) Set Zone ID
- * @method integer getIsInternalApp() Obtain Whether it is an internal application.
- * @method void setIsInternalApp(integer $IsInternalApp) Set Whether it is an internal application.
- * @method integer getAppId() Obtain Application ID
- * @method void setAppId(integer $AppId) Set Application ID
- * @method boolean getFlag() Obtain Flag
- * @method void setFlag(boolean $Flag) Set Flag
- * @method string getZoneName() Obtain Zone name
- * @method void setZoneName(string $ZoneName) Set Zone name
- * @method integer getZoneStatus() Obtain Zone status
- * @method void setZoneStatus(integer $ZoneStatus) Set Zone status
- * @method string getExflag() Obtain Extra flag
- * @method void setExflag(string $Exflag) Set Extra flag
- * @method string getSoldOut() Obtain JSON object. The key is the model. The value `true` means “sold out”, and `false` means “not sold out”.
- * @method void setSoldOut(string $SoldOut) Set JSON object. The key is the model. The value `true` means “sold out”, and `false` means “not sold out”.
- * @method array getSalesInfo() Obtain Information on whether Standard Edition has been sold out.
-Note: this field may return `null`, indicating that no valid values can be obtained.
- * @method void setSalesInfo(array $SalesInfo) Set Information on whether Standard Edition has been sold out.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+ * @method string getZoneId() Obtain <p>Availability zone</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Availability zone</p>
+ * @method integer getIsInternalApp() Obtain <p>Whether the APP is internal</p><p>Enumeration value:</p><ul><li>0: Public</li><li>1: Internal</li></ul><p>Default value: 0</p>
+ * @method void setIsInternalApp(integer $IsInternalApp) Set <p>Whether the APP is internal</p><p>Enumeration value:</p><ul><li>0: Public</li><li>1: Internal</li></ul><p>Default value: 0</p>
+ * @method integer getAppId() Obtain <p>AppID</p>
+ * @method void setAppId(integer $AppId) Set <p>AppID</p>
+ * @method boolean getFlag() Obtain <p>Flag indicating whether the availability zone is sold out. true indicates sold out, false indicates not sold out.</p>
+ * @method void setFlag(boolean $Flag) Set <p>Flag indicating whether the availability zone is sold out. true indicates sold out, false indicates not sold out.</p>
+ * @method string getZoneName() Obtain <p>Availability zone name</p>
+ * @method void setZoneName(string $ZoneName) Set <p>Availability zone name</p>
+ * @method integer getZoneStatus() Obtain <p>Availability zone status</p><p>Enumeration value:</p><ul><li>3: Enable</li><li>4: Disable</li></ul><p>AZ status is subject to SoldOut</p>
+ * @method void setZoneStatus(integer $ZoneStatus) Set <p>Availability zone status</p><p>Enumeration value:</p><ul><li>3: Enable</li><li>4: Disable</li></ul><p>AZ status is subject to SoldOut</p>
+ * @method string getExflag() Obtain <p>Additional flag</p>
+ * @method void setExflag(string $Exflag) Set <p>Additional flag</p>
+ * @method string getSoldOut() Obtain <p>true indicates sold out, false indicates not sold out.</p>
+ * @method void setSoldOut(string $SoldOut) Set <p>true indicates sold out, false indicates not sold out.</p>
+ * @method array getSalesInfo() Obtain <p>Standard version sell-out information</p>
+ * @method void setSalesInfo(array $SalesInfo) Set <p>Standard version sell-out information</p>
+ * @method string getExtraFlag() Obtain <p>Additional flag</p>
+ * @method void setExtraFlag(string $ExtraFlag) Set <p>Additional flag</p>
  */
 class ZoneInfo extends AbstractModel
 {
     /**
-     * @var string Zone ID
+     * @var string <p>Availability zone</p>
      */
     public $ZoneId;
 
     /**
-     * @var integer Whether it is an internal application.
+     * @var integer <p>Whether the APP is internal</p><p>Enumeration value:</p><ul><li>0: Public</li><li>1: Internal</li></ul><p>Default value: 0</p>
      */
     public $IsInternalApp;
 
     /**
-     * @var integer Application ID
+     * @var integer <p>AppID</p>
      */
     public $AppId;
 
     /**
-     * @var boolean Flag
+     * @var boolean <p>Flag indicating whether the availability zone is sold out. true indicates sold out, false indicates not sold out.</p>
      */
     public $Flag;
 
     /**
-     * @var string Zone name
+     * @var string <p>Availability zone name</p>
      */
     public $ZoneName;
 
     /**
-     * @var integer Zone status
+     * @var integer <p>Availability zone status</p><p>Enumeration value:</p><ul><li>3: Enable</li><li>4: Disable</li></ul><p>AZ status is subject to SoldOut</p>
      */
     public $ZoneStatus;
 
     /**
-     * @var string Extra flag
+     * @var string <p>Additional flag</p>
+     * @deprecated
      */
     public $Exflag;
 
     /**
-     * @var string JSON object. The key is the model. The value `true` means “sold out”, and `false` means “not sold out”.
+     * @var string <p>true indicates sold out, false indicates not sold out.</p>
      */
     public $SoldOut;
 
     /**
-     * @var array Information on whether Standard Edition has been sold out.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+     * @var array <p>Standard version sell-out information</p>
      */
     public $SalesInfo;
 
     /**
-     * @param string $ZoneId Zone ID
-     * @param integer $IsInternalApp Whether it is an internal application.
-     * @param integer $AppId Application ID
-     * @param boolean $Flag Flag
-     * @param string $ZoneName Zone name
-     * @param integer $ZoneStatus Zone status
-     * @param string $Exflag Extra flag
-     * @param string $SoldOut JSON object. The key is the model. The value `true` means “sold out”, and `false` means “not sold out”.
-     * @param array $SalesInfo Information on whether Standard Edition has been sold out.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+     * @var string <p>Additional flag</p>
+     */
+    public $ExtraFlag;
+
+    /**
+     * @param string $ZoneId <p>Availability zone</p>
+     * @param integer $IsInternalApp <p>Whether the APP is internal</p><p>Enumeration value:</p><ul><li>0: Public</li><li>1: Internal</li></ul><p>Default value: 0</p>
+     * @param integer $AppId <p>AppID</p>
+     * @param boolean $Flag <p>Flag indicating whether the availability zone is sold out. true indicates sold out, false indicates not sold out.</p>
+     * @param string $ZoneName <p>Availability zone name</p>
+     * @param integer $ZoneStatus <p>Availability zone status</p><p>Enumeration value:</p><ul><li>3: Enable</li><li>4: Disable</li></ul><p>AZ status is subject to SoldOut</p>
+     * @param string $Exflag <p>Additional flag</p>
+     * @param string $SoldOut <p>true indicates sold out, false indicates not sold out.</p>
+     * @param array $SalesInfo <p>Standard version sell-out information</p>
+     * @param string $ExtraFlag <p>Additional flag</p>
      */
     function __construct()
     {
@@ -153,6 +158,10 @@ Note: this field may return `null`, indicating that no valid values can be obtai
                 $obj->deserialize($value);
                 array_push($this->SalesInfo, $obj);
             }
+        }
+
+        if (array_key_exists("ExtraFlag",$param) and $param["ExtraFlag"] !== null) {
+            $this->ExtraFlag = $param["ExtraFlag"];
         }
     }
 }

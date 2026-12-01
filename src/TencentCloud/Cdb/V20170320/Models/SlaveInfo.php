@@ -20,30 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Slave server information
  *
- * @method SlaveInstanceInfo getFirst() Obtain Information of secondary server 1
- * @method void setFirst(SlaveInstanceInfo $First) Set Information of secondary server 1
- * @method SlaveInstanceInfo getSecond() Obtain Information of secondary server 2
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSecond(SlaveInstanceInfo $Second) Set Information of secondary server 2
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method SlaveInstanceInfo getFirst() Obtain <p>Secondary server information of the top spot</p>
+ * @method void setFirst(SlaveInstanceInfo $First) Set <p>Secondary server information of the top spot</p>
+ * @method SlaveInstanceInfo getSecond() Obtain <p>Second standby machine information</p>
+ * @method void setSecond(SlaveInstanceInfo $Second) Set <p>Second standby machine information</p>
  */
 class SlaveInfo extends AbstractModel
 {
     /**
-     * @var SlaveInstanceInfo Information of secondary server 1
+     * @var SlaveInstanceInfo <p>Secondary server information of the top spot</p>
      */
     public $First;
 
     /**
-     * @var SlaveInstanceInfo Information of secondary server 2
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var SlaveInstanceInfo <p>Second standby machine information</p>
      */
     public $Second;
 
     /**
-     * @param SlaveInstanceInfo $First Information of secondary server 1
-     * @param SlaveInstanceInfo $Second Information of secondary server 2
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param SlaveInstanceInfo $First <p>Secondary server information of the top spot</p>
+     * @param SlaveInstanceInfo $Second <p>Second standby machine information</p>
      */
     function __construct()
     {

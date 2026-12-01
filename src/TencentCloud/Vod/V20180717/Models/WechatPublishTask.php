@@ -18,62 +18,46 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Release on WeChat task information
+ * WeChat publishing task information
  *
  * @method string getTaskId() Obtain Task ID.
  * @method void setTaskId(string $TaskId) Set Task ID.
  * @method string getStatus() Obtain Task status. Valid values:
-WAITING: waiting;
-PROCESSING: processing;
+WAITING: waiting.
+PROCESSING: Processing;
 FINISH: completed.
  * @method void setStatus(string $Status) Set Task status. Valid values:
-WAITING: waiting;
-PROCESSING: processing;
+WAITING: waiting.
+PROCESSING: Processing;
 FINISH: completed.
- * @method integer getErrCode() Obtain Error code
+ * @method integer getErrCode() Obtain Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setErrCode(integer $ErrCode) Set Error code
+<li>Other value: failure.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
  * @method string getMessage() Obtain Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
  * @method void setMessage(string $Message) Set Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getFileId() Obtain ID of published video file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setFileId(string $FileId) Set ID of published video file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getDefinition() Obtain Release on WeChat template ID.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setDefinition(integer $Definition) Set Release on WeChat template ID.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getSourceDefinition() Obtain ID of the transcoding template corresponding to the published video. 0 represents the source video.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setSourceDefinition(integer $SourceDefinition) Set ID of the transcoding template corresponding to the published video. 0 represents the source video.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getWechatStatus() Obtain Release on WeChat status. Valid values:
-<li>FAIL: failure;</li>
-<li>SUCCESS: success;</li>
-<li>AUDITNOTPASS: rejected</li>
-<li>NOTTRIGGERED: release on WeChat not initiated yet.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setWechatStatus(string $WechatStatus) Set Release on WeChat status. Valid values:
-<li>FAIL: failure;</li>
-<li>SUCCESS: success;</li>
-<li>AUDITNOTPASS: rejected</li>
-<li>NOTTRIGGERED: release on WeChat not initiated yet.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getWechatVid() Obtain WeChat `Vid`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setWechatVid(string $WechatVid) Set WeChat `Vid`.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method string getFileId() Obtain Video file ID to publish.
+ * @method void setFileId(string $FileId) Set Video file ID to publish.
+ * @method integer getDefinition() Obtain Template ID for publishing on WeChat.
+ * @method void setDefinition(integer $Definition) Set Template ID for publishing on WeChat.
+ * @method integer getSourceDefinition() Obtain Transcoding template ID of the published video. 0 represents the original video.
+ * @method void setSourceDefinition(integer $SourceDefinition) Set Transcoding template ID of the published video. 0 represents the original video.
+ * @method string getWechatStatus() Obtain WeChat publishing status. Valid values:
+<li>FAIL: Failed;</li>
+<li>SUCCESS: Succeeded;</li>
+<li>AUDITNOTPASS: failed to pass moderation;</li>
+<li>NOTTRIGGERED: Publishing on WeChat has not been initiated.</li>
+ * @method void setWechatStatus(string $WechatStatus) Set WeChat publishing status. Valid values:
+<li>FAIL: Failed;</li>
+<li>SUCCESS: Succeeded;</li>
+<li>AUDITNOTPASS: failed to pass moderation;</li>
+<li>NOTTRIGGERED: Publishing on WeChat has not been initiated.</li>
+ * @method string getWechatVid() Obtain WeChat Vid.
+ * @method void setWechatVid(string $WechatVid) Set WeChat Vid.
  * @method string getWechatUrl() Obtain WeChat address.
-Note: this field may return null, indicating that no valid values can be obtained.
  * @method void setWechatUrl(string $WechatUrl) Set WeChat address.
-Note: this field may return null, indicating that no valid values can be obtained.
  */
 class WechatPublishTask extends AbstractModel
 {
@@ -84,94 +68,78 @@ class WechatPublishTask extends AbstractModel
 
     /**
      * @var string Task status. Valid values:
-WAITING: waiting;
-PROCESSING: processing;
+WAITING: waiting.
+PROCESSING: Processing;
 FINISH: completed.
      */
     public $Status;
 
     /**
-     * @var integer Error code
+     * @var integer Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
      */
     public $ErrCode;
 
     /**
      * @var string Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     public $Message;
 
     /**
-     * @var string ID of published video file.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Video file ID to publish.
      */
     public $FileId;
 
     /**
-     * @var integer Release on WeChat template ID.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer Template ID for publishing on WeChat.
      */
     public $Definition;
 
     /**
-     * @var integer ID of the transcoding template corresponding to the published video. 0 represents the source video.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer Transcoding template ID of the published video. 0 represents the original video.
      */
     public $SourceDefinition;
 
     /**
-     * @var string Release on WeChat status. Valid values:
-<li>FAIL: failure;</li>
-<li>SUCCESS: success;</li>
-<li>AUDITNOTPASS: rejected</li>
-<li>NOTTRIGGERED: release on WeChat not initiated yet.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string WeChat publishing status. Valid values:
+<li>FAIL: Failed;</li>
+<li>SUCCESS: Succeeded;</li>
+<li>AUDITNOTPASS: failed to pass moderation;</li>
+<li>NOTTRIGGERED: Publishing on WeChat has not been initiated.</li>
      */
     public $WechatStatus;
 
     /**
-     * @var string WeChat `Vid`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string WeChat Vid.
      */
     public $WechatVid;
 
     /**
      * @var string WeChat address.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     public $WechatUrl;
 
     /**
      * @param string $TaskId Task ID.
      * @param string $Status Task status. Valid values:
-WAITING: waiting;
-PROCESSING: processing;
+WAITING: waiting.
+PROCESSING: Processing;
 FINISH: completed.
-     * @param integer $ErrCode Error code
+     * @param integer $ErrCode Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
      * @param string $Message Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $FileId ID of published video file.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $Definition Release on WeChat template ID.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $SourceDefinition ID of the transcoding template corresponding to the published video. 0 represents the source video.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $WechatStatus Release on WeChat status. Valid values:
-<li>FAIL: failure;</li>
-<li>SUCCESS: success;</li>
-<li>AUDITNOTPASS: rejected</li>
-<li>NOTTRIGGERED: release on WeChat not initiated yet.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $WechatVid WeChat `Vid`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param string $FileId Video file ID to publish.
+     * @param integer $Definition Template ID for publishing on WeChat.
+     * @param integer $SourceDefinition Transcoding template ID of the published video. 0 represents the original video.
+     * @param string $WechatStatus WeChat publishing status. Valid values:
+<li>FAIL: Failed;</li>
+<li>SUCCESS: Succeeded;</li>
+<li>AUDITNOTPASS: failed to pass moderation;</li>
+<li>NOTTRIGGERED: Publishing on WeChat has not been initiated.</li>
+     * @param string $WechatVid WeChat Vid.
      * @param string $WechatUrl WeChat address.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     function __construct()
     {

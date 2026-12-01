@@ -18,180 +18,180 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The output video parameters of an audio/video remastering task.
+ * Video information of the remastered output
  *
- * @method string getCodec() Obtain The video codec. Valid values:
-<li>`libx264`: H.264</li>
-<li>`libx265`: H.265</li>
-<li>`av1`: AOMedia Video 1</li>
-The default codec is H.264.
- * @method void setCodec(string $Codec) Set The video codec. Valid values:
-<li>`libx264`: H.264</li>
-<li>`libx265`: H.265</li>
-<li>`av1`: AOMedia Video 1</li>
-The default codec is H.264.
- * @method integer getBitrate() Obtain The video bitrate (Kbps). Value range: 0 and 128-35000.
-If the value is `0`, the original video bitrate will be used.
- * @method void setBitrate(integer $Bitrate) Set The video bitrate (Kbps). Value range: 0 and 128-35000.
-If the value is `0`, the original video bitrate will be used.
- * @method integer getFps() Obtain The video frame rate (Hz). Value range: 0-100. If the value is `0`, the original video frame rate will be used.
- * @method void setFps(integer $Fps) Set The video frame rate (Hz). Value range: 0-100. If the value is `0`, the original video frame rate will be used.
- * @method string getResolutionAdaptive() Obtain Resolution adaption. Valid values:
-<li>`open`: Enable. When resolution adaption is enabled, `Width` indicates the long side of a video, while `Height` indicates the short side.</li>
-<li>`close`: Disable. When resolution adaption is disabled, `Width` indicates the width of a video, while `Height` indicates the height.</li>
+ * @method string getCodec() Obtain Encoding format for video streams. Optional values:
+<li>libx264: H.264 encoding;</li>
+<li>libx265: H.265 encoding;</li>
+<li>av1: AOMedia Video 1 encoding.</li>
+Default video stream encoding format: H.264.
+ * @method void setCodec(string $Codec) Set Encoding format for video streams. Optional values:
+<li>libx264: H.264 encoding;</li>
+<li>libx265: H.265 encoding;</li>
+<li>av1: AOMedia Video 1 encoding.</li>
+Default video stream encoding format: H.264.
+ * @method integer getBitrate() Obtain Bitrate of video stream. Value range: 0 and [128, 35000]. Unit: kbps.
+When the value is 0, VOD automatically sets the bitrate.
+ * @method void setBitrate(integer $Bitrate) Set Bitrate of video stream. Value range: 0 and [128, 35000]. Unit: kbps.
+When the value is 0, VOD automatically sets the bitrate.
+ * @method integer getFps() Obtain Video frame rate. Value range: [0, 100]. Unit: Hz. A value of 0 means the frame rate is consistent with the original video.
+ * @method void setFps(integer $Fps) Set Video frame rate. Value range: [0, 100]. Unit: Hz. A value of 0 means the frame rate is consistent with the original video.
+ * @method string getResolutionAdaptive() Obtain Resolution adaptation. Available values:
+<li>open: enabled. At this point, Width represents the long side of the video, and Height represents the short side of the video;</li>
+<li>close: closed. At this point, Width represents the width of the video, and Height indicates the height of the video.</li>
 
-Default value: `open`.
- * @method void setResolutionAdaptive(string $ResolutionAdaptive) Set Resolution adaption. Valid values:
-<li>`open`: Enable. When resolution adaption is enabled, `Width` indicates the long side of a video, while `Height` indicates the short side.</li>
-<li>`close`: Disable. When resolution adaption is disabled, `Width` indicates the width of a video, while `Height` indicates the height.</li>
+Default value: open.
+ * @method void setResolutionAdaptive(string $ResolutionAdaptive) Set Resolution adaptation. Available values:
+<li>open: enabled. At this point, Width represents the long side of the video, and Height represents the short side of the video;</li>
+<li>close: closed. At this point, Width represents the width of the video, and Height indicates the height of the video.</li>
 
-Default value: `open`.
- * @method integer getWidth() Obtain The maximum video width (or long side) in pixels. Value range: 0 and 128-4096.
-<li>If both `Width` and `Height` are `0`, the original resolution will be used.</li>
-<li>If `Width` is 0 and `Height` is not, the video width will be proportionally scaled.</li>
-<li>If `Width` is not 0 and `Height` is, the video height will be proportionally scaled.</li>
-<li>If neither `Width` nor `Height` is 0, the specified width and height will be used.</li>
+Default value: open.
+ * @method integer getWidth() Obtain Maximum value of the video stream width (or long edge) in px. Value range: 0 and [128, 4096].
+<li>If both Width and Height are 0, the resolution is the same as the source.</li>
+<li>If Width is 0 but Height is not 0, the width will be proportionally scaled.</li>
+<li>If Width is not 0 but Height is 0, the height will be proportionally scaled.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
 
-Default value: `0`.
- * @method void setWidth(integer $Width) Set The maximum video width (or long side) in pixels. Value range: 0 and 128-4096.
-<li>If both `Width` and `Height` are `0`, the original resolution will be used.</li>
-<li>If `Width` is 0 and `Height` is not, the video width will be proportionally scaled.</li>
-<li>If `Width` is not 0 and `Height` is, the video height will be proportionally scaled.</li>
-<li>If neither `Width` nor `Height` is 0, the specified width and height will be used.</li>
+Default value: 0.
+ * @method void setWidth(integer $Width) Set Maximum value of the video stream width (or long edge) in px. Value range: 0 and [128, 4096].
+<li>If both Width and Height are 0, the resolution is the same as the source.</li>
+<li>If Width is 0 but Height is not 0, the width will be proportionally scaled.</li>
+<li>If Width is not 0 but Height is 0, the height will be proportionally scaled.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
 
-Default value: `0`.
- * @method integer getHeight() Obtain The maximum video width (or short side) in pixels. Value range: 0 and [128, 4096].
-<li>If both `Width` and `Height` are `0`, the original resolution will be used.</li>
-<li>If `Width` is 0 and `Height` is not, the video width will be proportionally scaled.</li>
-<li>If `Width` is not 0 and `Height` is, the video height will be proportionally scaled.</li>
-<li>If neither `Width` nor `Height` is 0, the specified width and height will be used.</li>
+Default value: 0.
+ * @method integer getHeight() Obtain Maximum height (or short side) of the video stream. Value range: 0 and [128, 4096]. Unit: px.
+<li>If both Width and Height are 0, the resolution is the same as the source.</li>
+<li>If Width is 0 but Height is not 0, the width will be proportionally scaled.</li>
+<li>If Width is not 0 but Height is 0, the height will be proportionally scaled.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
 
-Default value: `0`.
- * @method void setHeight(integer $Height) Set The maximum video width (or short side) in pixels. Value range: 0 and [128, 4096].
-<li>If both `Width` and `Height` are `0`, the original resolution will be used.</li>
-<li>If `Width` is 0 and `Height` is not, the video width will be proportionally scaled.</li>
-<li>If `Width` is not 0 and `Height` is, the video height will be proportionally scaled.</li>
-<li>If neither `Width` nor `Height` is 0, the specified width and height will be used.</li>
+Default value: 0.
+ * @method void setHeight(integer $Height) Set Maximum height (or short side) of the video stream. Value range: 0 and [128, 4096]. Unit: px.
+<li>If both Width and Height are 0, the resolution is the same as the source.</li>
+<li>If Width is 0 but Height is not 0, the width will be proportionally scaled.</li>
+<li>If Width is not 0 but Height is 0, the height will be proportionally scaled.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
 
-Default value: `0`.
- * @method string getFillType() Obtain The fill mode, which indicates how a video is resized when the video’s original aspect ratio is different from the target aspect ratio. Valid values:
-<li>`stretch`: Stretch the image frame by frame to fill the entire screen. The video image may become "squashed" or "stretched" after transcoding.</li>
-<li>`black`: Keep the image's original aspect ratio and fill the blank space with black bars.</li>
+Default value: 0.
+ * @method string getFillType() Obtain Filling method. When the video stream configuration width and height parameters are inconsistent with the aspect ratio of the original video, the processing method for transcoding is "padding". Optional filling modes:
+<li>stretch: Stretch each frame to fill the entire screen, possibly causing the transcoded video to be "squashed" or "stretched";</li>
+<li>black: black bars, maintain video aspect ratio, edges filled with black.</li>
 
-Default value: `stretch`.
- * @method void setFillType(string $FillType) Set The fill mode, which indicates how a video is resized when the video’s original aspect ratio is different from the target aspect ratio. Valid values:
-<li>`stretch`: Stretch the image frame by frame to fill the entire screen. The video image may become "squashed" or "stretched" after transcoding.</li>
-<li>`black`: Keep the image's original aspect ratio and fill the blank space with black bars.</li>
+Default value: stretch.
+ * @method void setFillType(string $FillType) Set Filling method. When the video stream configuration width and height parameters are inconsistent with the aspect ratio of the original video, the processing method for transcoding is "padding". Optional filling modes:
+<li>stretch: Stretch each frame to fill the entire screen, possibly causing the transcoded video to be "squashed" or "stretched";</li>
+<li>black: black bars, maintain video aspect ratio, edges filled with black.</li>
 
-Default value: `stretch`.
- * @method integer getGop() Obtain The number of frames between two I-frames. Valid values: 0 and 1-100000.
-If this parameter is `0` or left empty, the interval will be determined by the system.
- * @method void setGop(integer $Gop) Set The number of frames between two I-frames. Valid values: 0 and 1-100000.
-If this parameter is `0` or left empty, the interval will be determined by the system.
+Default value: stretch.
+ * @method integer getGop() Obtain Interval between I-frames, in frames. Value range: 0 and [1, 100000].
+If this parameter is 0 or left blank, the system will automatically set the GOP length.
+ * @method void setGop(integer $Gop) Set Interval between I-frames, in frames. Value range: 0 and [1, 100000].
+If this parameter is 0 or left blank, the system will automatically set the GOP length.
  */
 class RebuildMediaTargetVideoStream extends AbstractModel
 {
     /**
-     * @var string The video codec. Valid values:
-<li>`libx264`: H.264</li>
-<li>`libx265`: H.265</li>
-<li>`av1`: AOMedia Video 1</li>
-The default codec is H.264.
+     * @var string Encoding format for video streams. Optional values:
+<li>libx264: H.264 encoding;</li>
+<li>libx265: H.265 encoding;</li>
+<li>av1: AOMedia Video 1 encoding.</li>
+Default video stream encoding format: H.264.
      */
     public $Codec;
 
     /**
-     * @var integer The video bitrate (Kbps). Value range: 0 and 128-35000.
-If the value is `0`, the original video bitrate will be used.
+     * @var integer Bitrate of video stream. Value range: 0 and [128, 35000]. Unit: kbps.
+When the value is 0, VOD automatically sets the bitrate.
      */
     public $Bitrate;
 
     /**
-     * @var integer The video frame rate (Hz). Value range: 0-100. If the value is `0`, the original video frame rate will be used.
+     * @var integer Video frame rate. Value range: [0, 100]. Unit: Hz. A value of 0 means the frame rate is consistent with the original video.
      */
     public $Fps;
 
     /**
-     * @var string Resolution adaption. Valid values:
-<li>`open`: Enable. When resolution adaption is enabled, `Width` indicates the long side of a video, while `Height` indicates the short side.</li>
-<li>`close`: Disable. When resolution adaption is disabled, `Width` indicates the width of a video, while `Height` indicates the height.</li>
+     * @var string Resolution adaptation. Available values:
+<li>open: enabled. At this point, Width represents the long side of the video, and Height represents the short side of the video;</li>
+<li>close: closed. At this point, Width represents the width of the video, and Height indicates the height of the video.</li>
 
-Default value: `open`.
+Default value: open.
      */
     public $ResolutionAdaptive;
 
     /**
-     * @var integer The maximum video width (or long side) in pixels. Value range: 0 and 128-4096.
-<li>If both `Width` and `Height` are `0`, the original resolution will be used.</li>
-<li>If `Width` is 0 and `Height` is not, the video width will be proportionally scaled.</li>
-<li>If `Width` is not 0 and `Height` is, the video height will be proportionally scaled.</li>
-<li>If neither `Width` nor `Height` is 0, the specified width and height will be used.</li>
+     * @var integer Maximum value of the video stream width (or long edge) in px. Value range: 0 and [128, 4096].
+<li>If both Width and Height are 0, the resolution is the same as the source.</li>
+<li>If Width is 0 but Height is not 0, the width will be proportionally scaled.</li>
+<li>If Width is not 0 but Height is 0, the height will be proportionally scaled.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
 
-Default value: `0`.
+Default value: 0.
      */
     public $Width;
 
     /**
-     * @var integer The maximum video width (or short side) in pixels. Value range: 0 and [128, 4096].
-<li>If both `Width` and `Height` are `0`, the original resolution will be used.</li>
-<li>If `Width` is 0 and `Height` is not, the video width will be proportionally scaled.</li>
-<li>If `Width` is not 0 and `Height` is, the video height will be proportionally scaled.</li>
-<li>If neither `Width` nor `Height` is 0, the specified width and height will be used.</li>
+     * @var integer Maximum height (or short side) of the video stream. Value range: 0 and [128, 4096]. Unit: px.
+<li>If both Width and Height are 0, the resolution is the same as the source.</li>
+<li>If Width is 0 but Height is not 0, the width will be proportionally scaled.</li>
+<li>If Width is not 0 but Height is 0, the height will be proportionally scaled.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
 
-Default value: `0`.
+Default value: 0.
      */
     public $Height;
 
     /**
-     * @var string The fill mode, which indicates how a video is resized when the video’s original aspect ratio is different from the target aspect ratio. Valid values:
-<li>`stretch`: Stretch the image frame by frame to fill the entire screen. The video image may become "squashed" or "stretched" after transcoding.</li>
-<li>`black`: Keep the image's original aspect ratio and fill the blank space with black bars.</li>
+     * @var string Filling method. When the video stream configuration width and height parameters are inconsistent with the aspect ratio of the original video, the processing method for transcoding is "padding". Optional filling modes:
+<li>stretch: Stretch each frame to fill the entire screen, possibly causing the transcoded video to be "squashed" or "stretched";</li>
+<li>black: black bars, maintain video aspect ratio, edges filled with black.</li>
 
-Default value: `stretch`.
+Default value: stretch.
      */
     public $FillType;
 
     /**
-     * @var integer The number of frames between two I-frames. Valid values: 0 and 1-100000.
-If this parameter is `0` or left empty, the interval will be determined by the system.
+     * @var integer Interval between I-frames, in frames. Value range: 0 and [1, 100000].
+If this parameter is 0 or left blank, the system will automatically set the GOP length.
      */
     public $Gop;
 
     /**
-     * @param string $Codec The video codec. Valid values:
-<li>`libx264`: H.264</li>
-<li>`libx265`: H.265</li>
-<li>`av1`: AOMedia Video 1</li>
-The default codec is H.264.
-     * @param integer $Bitrate The video bitrate (Kbps). Value range: 0 and 128-35000.
-If the value is `0`, the original video bitrate will be used.
-     * @param integer $Fps The video frame rate (Hz). Value range: 0-100. If the value is `0`, the original video frame rate will be used.
-     * @param string $ResolutionAdaptive Resolution adaption. Valid values:
-<li>`open`: Enable. When resolution adaption is enabled, `Width` indicates the long side of a video, while `Height` indicates the short side.</li>
-<li>`close`: Disable. When resolution adaption is disabled, `Width` indicates the width of a video, while `Height` indicates the height.</li>
+     * @param string $Codec Encoding format for video streams. Optional values:
+<li>libx264: H.264 encoding;</li>
+<li>libx265: H.265 encoding;</li>
+<li>av1: AOMedia Video 1 encoding.</li>
+Default video stream encoding format: H.264.
+     * @param integer $Bitrate Bitrate of video stream. Value range: 0 and [128, 35000]. Unit: kbps.
+When the value is 0, VOD automatically sets the bitrate.
+     * @param integer $Fps Video frame rate. Value range: [0, 100]. Unit: Hz. A value of 0 means the frame rate is consistent with the original video.
+     * @param string $ResolutionAdaptive Resolution adaptation. Available values:
+<li>open: enabled. At this point, Width represents the long side of the video, and Height represents the short side of the video;</li>
+<li>close: closed. At this point, Width represents the width of the video, and Height indicates the height of the video.</li>
 
-Default value: `open`.
-     * @param integer $Width The maximum video width (or long side) in pixels. Value range: 0 and 128-4096.
-<li>If both `Width` and `Height` are `0`, the original resolution will be used.</li>
-<li>If `Width` is 0 and `Height` is not, the video width will be proportionally scaled.</li>
-<li>If `Width` is not 0 and `Height` is, the video height will be proportionally scaled.</li>
-<li>If neither `Width` nor `Height` is 0, the specified width and height will be used.</li>
+Default value: open.
+     * @param integer $Width Maximum value of the video stream width (or long edge) in px. Value range: 0 and [128, 4096].
+<li>If both Width and Height are 0, the resolution is the same as the source.</li>
+<li>If Width is 0 but Height is not 0, the width will be proportionally scaled.</li>
+<li>If Width is not 0 but Height is 0, the height will be proportionally scaled.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
 
-Default value: `0`.
-     * @param integer $Height The maximum video width (or short side) in pixels. Value range: 0 and [128, 4096].
-<li>If both `Width` and `Height` are `0`, the original resolution will be used.</li>
-<li>If `Width` is 0 and `Height` is not, the video width will be proportionally scaled.</li>
-<li>If `Width` is not 0 and `Height` is, the video height will be proportionally scaled.</li>
-<li>If neither `Width` nor `Height` is 0, the specified width and height will be used.</li>
+Default value: 0.
+     * @param integer $Height Maximum height (or short side) of the video stream. Value range: 0 and [128, 4096]. Unit: px.
+<li>If both Width and Height are 0, the resolution is the same as the source.</li>
+<li>If Width is 0 but Height is not 0, the width will be proportionally scaled.</li>
+<li>If Width is not 0 but Height is 0, the height will be proportionally scaled.</li>
+<li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
 
-Default value: `0`.
-     * @param string $FillType The fill mode, which indicates how a video is resized when the video’s original aspect ratio is different from the target aspect ratio. Valid values:
-<li>`stretch`: Stretch the image frame by frame to fill the entire screen. The video image may become "squashed" or "stretched" after transcoding.</li>
-<li>`black`: Keep the image's original aspect ratio and fill the blank space with black bars.</li>
+Default value: 0.
+     * @param string $FillType Filling method. When the video stream configuration width and height parameters are inconsistent with the aspect ratio of the original video, the processing method for transcoding is "padding". Optional filling modes:
+<li>stretch: Stretch each frame to fill the entire screen, possibly causing the transcoded video to be "squashed" or "stretched";</li>
+<li>black: black bars, maintain video aspect ratio, edges filled with black.</li>
 
-Default value: `stretch`.
-     * @param integer $Gop The number of frames between two I-frames. Valid values: 0 and 1-100000.
-If this parameter is `0` or left empty, the interval will be determined by the system.
+Default value: stretch.
+     * @param integer $Gop Interval between I-frames, in frames. Value range: 0 and [1, 100000].
+If this parameter is 0 or left blank, the system will automatically set the GOP length.
      */
     function __construct()
     {

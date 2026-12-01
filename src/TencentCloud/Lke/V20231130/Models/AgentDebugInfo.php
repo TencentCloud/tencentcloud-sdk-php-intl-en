@@ -18,28 +18,36 @@ namespace TencentCloud\Lke\V20231130\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Agent debugging information
  *
- * @method string getInput() Obtain 
- * @method void setInput(string $Input) Set 
- * @method string getOutput() Obtain 
- * @method void setOutput(string $Output) Set 
+ * @method string getInput() Obtain Input information of the tool and large model, json
+ * @method void setInput(string $Input) Set Input information of the tool and large model, json
+ * @method string getOutput() Obtain Output information of tools and large models, in json format
+ * @method void setOutput(string $Output) Set Output information of tools and large models, in json format
+ * @method string getModelName() Obtain Model name.
+ * @method void setModelName(string $ModelName) Set Model name.
  */
 class AgentDebugInfo extends AbstractModel
 {
     /**
-     * @var string 
+     * @var string Input information of the tool and large model, json
      */
     public $Input;
 
     /**
-     * @var string 
+     * @var string Output information of tools and large models, in json format
      */
     public $Output;
 
     /**
-     * @param string $Input 
-     * @param string $Output 
+     * @var string Model name.
+     */
+    public $ModelName;
+
+    /**
+     * @param string $Input Input information of the tool and large model, json
+     * @param string $Output Output information of tools and large models, in json format
+     * @param string $ModelName Model name.
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class AgentDebugInfo extends AbstractModel
 
         if (array_key_exists("Output",$param) and $param["Output"] !== null) {
             $this->Output = $param["Output"];
+        }
+
+        if (array_key_exists("ModelName",$param) and $param["ModelName"] !== null) {
+            $this->ModelName = $param["ModelName"];
         }
     }
 }

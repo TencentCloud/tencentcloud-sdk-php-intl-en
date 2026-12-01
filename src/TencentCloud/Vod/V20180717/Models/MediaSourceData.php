@@ -18,52 +18,76 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Source file information.
+ * Source file information
  *
- * @method string getSourceType() Obtain Media files source category: <li>Record: From recording. Such as live streaming recording, live time shift recording, etc.</li> <li>Upload: From upload. Such as pull upload, upload from server, client UGC upload, etc.</li> <li>VideoProcessing: From video processing. Such as video splicing, video editing, etc.</li> <li>TrtcRecord: From TRTC accompanying recording.</li> <li>WebPageRecord: From panoramic recording.</li> <li>Unknown: Unknown source.</li>
- * @method void setSourceType(string $SourceType) Set Media files source category: <li>Record: From recording. Such as live streaming recording, live time shift recording, etc.</li> <li>Upload: From upload. Such as pull upload, upload from server, client UGC upload, etc.</li> <li>VideoProcessing: From video processing. Such as video splicing, video editing, etc.</li> <li>TrtcRecord: From TRTC accompanying recording.</li> <li>WebPageRecord: From panoramic recording.</li> <li>Unknown: Unknown source.</li>
- * @method string getSourceContext() Obtain User-transparent transmission field when creating a file.
- * @method void setSourceContext(string $SourceContext) Set User-transparent transmission field when creating a file.
- * @method LiveRecordInfo getLiveRecordInfo() Obtain Live streaming recording information, valid when the file source is Record.
- * @method void setLiveRecordInfo(LiveRecordInfo $LiveRecordInfo) Set Live streaming recording information, valid when the file source is Record.
- * @method TrtcRecordInfo getTrtcRecordInfo() Obtain TRTC recording information, valid when the file source is TrtcRecord.
- * @method void setTrtcRecordInfo(TrtcRecordInfo $TrtcRecordInfo) Set TRTC recording information, valid when the file source is TrtcRecord.
- * @method WebPageRecordInfo getWebPageRecordInfo() Obtain Panoramic recording information, valid when the file source is WebPageRecord.
- * @method void setWebPageRecordInfo(WebPageRecordInfo $WebPageRecordInfo) Set Panoramic recording information, valid when the file source is WebPageRecord.
+ * @method string getSourceType() Obtain Media file source category:
+<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
+<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
+<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
+<li>WebPageRecord: comes from panoramic recording.</li>
+<li>Unknown: Unknown source.</li>
+ * @method void setSourceType(string $SourceType) Set Media file source category:
+<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
+<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
+<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
+<li>WebPageRecord: comes from panoramic recording.</li>
+<li>Unknown: Unknown source.</li>
+ * @method string getSourceContext() Obtain Field passed through when the user creates a file.
+ * @method void setSourceContext(string $SourceContext) Set Field passed through when the user creates a file.
+ * @method LiveRecordInfo getLiveRecordInfo() Obtain Live recording information is valid when the file source is Record.
+ * @method void setLiveRecordInfo(LiveRecordInfo $LiveRecordInfo) Set Live recording information is valid when the file source is Record.
+ * @method TrtcRecordInfo getTrtcRecordInfo() Obtain TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
+ * @method void setTrtcRecordInfo(TrtcRecordInfo $TrtcRecordInfo) Set TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
+ * @method WebPageRecordInfo getWebPageRecordInfo() Obtain Panoramic recording information. Valid when the file source is WebPageRecord.
+ * @method void setWebPageRecordInfo(WebPageRecordInfo $WebPageRecordInfo) Set Panoramic recording information. Valid when the file source is WebPageRecord.
  */
 class MediaSourceData extends AbstractModel
 {
     /**
-     * @var string Media files source category: <li>Record: From recording. Such as live streaming recording, live time shift recording, etc.</li> <li>Upload: From upload. Such as pull upload, upload from server, client UGC upload, etc.</li> <li>VideoProcessing: From video processing. Such as video splicing, video editing, etc.</li> <li>TrtcRecord: From TRTC accompanying recording.</li> <li>WebPageRecord: From panoramic recording.</li> <li>Unknown: Unknown source.</li>
+     * @var string Media file source category:
+<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
+<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
+<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
+<li>WebPageRecord: comes from panoramic recording.</li>
+<li>Unknown: Unknown source.</li>
      */
     public $SourceType;
 
     /**
-     * @var string User-transparent transmission field when creating a file.
+     * @var string Field passed through when the user creates a file.
      */
     public $SourceContext;
 
     /**
-     * @var LiveRecordInfo Live streaming recording information, valid when the file source is Record.
+     * @var LiveRecordInfo Live recording information is valid when the file source is Record.
      */
     public $LiveRecordInfo;
 
     /**
-     * @var TrtcRecordInfo TRTC recording information, valid when the file source is TrtcRecord.
+     * @var TrtcRecordInfo TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
      */
     public $TrtcRecordInfo;
 
     /**
-     * @var WebPageRecordInfo Panoramic recording information, valid when the file source is WebPageRecord.
+     * @var WebPageRecordInfo Panoramic recording information. Valid when the file source is WebPageRecord.
      */
     public $WebPageRecordInfo;
 
     /**
-     * @param string $SourceType Media files source category: <li>Record: From recording. Such as live streaming recording, live time shift recording, etc.</li> <li>Upload: From upload. Such as pull upload, upload from server, client UGC upload, etc.</li> <li>VideoProcessing: From video processing. Such as video splicing, video editing, etc.</li> <li>TrtcRecord: From TRTC accompanying recording.</li> <li>WebPageRecord: From panoramic recording.</li> <li>Unknown: Unknown source.</li>
-     * @param string $SourceContext User-transparent transmission field when creating a file.
-     * @param LiveRecordInfo $LiveRecordInfo Live streaming recording information, valid when the file source is Record.
-     * @param TrtcRecordInfo $TrtcRecordInfo TRTC recording information, valid when the file source is TrtcRecord.
-     * @param WebPageRecordInfo $WebPageRecordInfo Panoramic recording information, valid when the file source is WebPageRecord.
+     * @param string $SourceType Media file source category:
+<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
+<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
+<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
+<li>WebPageRecord: comes from panoramic recording.</li>
+<li>Unknown: Unknown source.</li>
+     * @param string $SourceContext Field passed through when the user creates a file.
+     * @param LiveRecordInfo $LiveRecordInfo Live recording information is valid when the file source is Record.
+     * @param TrtcRecordInfo $TrtcRecordInfo TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
+     * @param WebPageRecordInfo $WebPageRecordInfo Panoramic recording information. Valid when the file source is WebPageRecord.
      */
     function __construct()
     {

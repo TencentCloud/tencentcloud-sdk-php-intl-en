@@ -18,20 +18,24 @@ namespace TencentCloud\Cls\V20201016\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Log topic extension information.
  *
- * @method AnonymousInfo getAnonymousAccess() Obtain 
- * @method void setAnonymousAccess(AnonymousInfo $AnonymousAccess) Set 
+ * @method AnonymousInfo getAnonymousAccess() Obtain Log topic authentication-free configuration information.
+Note: This field may return null, indicating that no valid values can be obtained.
+ * @method void setAnonymousAccess(AnonymousInfo $AnonymousAccess) Set Log topic authentication-free configuration information.
+Note: This field may return null, indicating that no valid values can be obtained.
  */
 class TopicExtendInfo extends AbstractModel
 {
     /**
-     * @var AnonymousInfo 
+     * @var AnonymousInfo Log topic authentication-free configuration information.
+Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $AnonymousAccess;
 
     /**
-     * @param AnonymousInfo $AnonymousAccess 
+     * @param AnonymousInfo $AnonymousAccess Log topic authentication-free configuration information.
+Note: This field may return null, indicating that no valid values can be obtained.
      */
     function __construct()
     {

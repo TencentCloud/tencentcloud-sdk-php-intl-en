@@ -18,92 +18,116 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of an image moderation segment.
+ * Image moderation clip.
  *
- * @method float getConfidence() Obtain The confidence score for the suspicious segment.
- * @method void setConfidence(float $Confidence) Set The confidence score for the suspicious segment.
- * @method string getSuggestion() Obtain The suggestion. Valid values:
-<li>`review`: The content may be non-compliant and needs to be reviewed.</li>
-<li>`block`: The content is non-compliant and should be blocked.</li>
- * @method void setSuggestion(string $Suggestion) Set The suggestion. Valid values:
-<li>`review`: The content may be non-compliant and needs to be reviewed.</li>
-<li>`block`: The content is non-compliant and should be blocked.</li>
- * @method string getLabel() Obtain The most likely label for the suspicious content. Valid values: <li>`Porn`</li> <li>`Terror`</li>
- * @method void setLabel(string $Label) Set The most likely label for the suspicious content. Valid values: <li>`Porn`</li> <li>`Terror`</li>
- * @method string getSubLabel() Obtain The sub-label.
- * @method void setSubLabel(string $SubLabel) Set The sub-label.
- * @method string getForm() Obtain The type of the suspicious segment. Valid values:
-<li>`Image` (people or icons in images)</li>
-<li>`OCR` (text in images)</li>
- * @method void setForm(string $Form) Set The type of the suspicious segment. Valid values:
-<li>`Image` (people or icons in images)</li>
-<li>`OCR` (text in images)</li>
- * @method array getAreaCoordSet() Obtain The pixel coordinates of the suspicious people, icons, or text. The format is [x1, y1, x2, y2], which indicates the coordinates of the top-left and bottom-right corners.
- * @method void setAreaCoordSet(array $AreaCoordSet) Set The pixel coordinates of the suspicious people, icons, or text. The format is [x1, y1, x2, y2], which indicates the coordinates of the top-left and bottom-right corners.
- * @method string getText() Obtain The content of the suspicious text detected. This parameter is valid only if `Form` is `OCR`.
- * @method void setText(string $Text) Set The content of the suspicious text detected. This parameter is valid only if `Form` is `OCR`.
- * @method array getKeywordSet() Obtain The keywords that match the suspicious text. This parameter is valid only if `Form` is `OCR`.
- * @method void setKeywordSet(array $KeywordSet) Set The keywords that match the suspicious text. This parameter is valid only if `Form` is `OCR`.
+ * @method float getConfidence() Obtain Score of offensive information involved in suspected clips.
+ * @method void setConfidence(float $Confidence) Set Score of offensive information involved in suspected clips.
+ * @method string getSuggestion() Obtain Result suggestions for identifying violations in suspected clips. Value range:
+<li>review: suspected violation, suggest re-examination;</li>
+<li>block: confirmed violation, suggest banning.</li>
+ * @method void setSuggestion(string $Suggestion) Set Result suggestions for identifying violations in suspected clips. Value range:
+<li>review: suspected violation, suggest re-examination;</li>
+<li>block: confirmed violation, suggest banning.</li>
+ * @method string getLabel() Obtain Tag of the most likely rule violation for the suspected segment. Value range:
+<li>Porn: Pornography;</li>
+<li>Terror: violence.</li>
+<li>Polity: inappropriate information;</li>
+<li>Ad: advertisement;</li>
+<li>Illegal: illegal;</li>
+<li>Abuse: abusive language.</li>
+ * @method void setLabel(string $Label) Set Tag of the most likely rule violation for the suspected segment. Value range:
+<li>Porn: Pornography;</li>
+<li>Terror: violence.</li>
+<li>Polity: inappropriate information;</li>
+<li>Ad: advertisement;</li>
+<li>Illegal: illegal;</li>
+<li>Abuse: abusive language.</li>
+ * @method string getSubLabel() Obtain Rule-violating subtag.
+ * @method void setSubLabel(string $SubLabel) Set Rule-violating subtag.
+ * @method string getForm() Obtain Suspected segment violation type. Value range:
+<li>Image: people or icons on the screen;</li>
+<li>OCR: text in the image.</li>
+ * @method void setForm(string $Form) Set Suspected segment violation type. Value range:
+<li>Image: people or icons on the screen;</li>
+<li>OCR: text in the image.</li>
+ * @method array getAreaCoordSet() Obtain Coordinates of the area where the suspected object, icon, or text appears (pixel-level), [x1, y1, x2, y2], which are the coordinates of the top-left corner and bottom-right corner.
+ * @method void setAreaCoordSet(array $AreaCoordSet) Set Coordinates of the area where the suspected object, icon, or text appears (pixel-level), [x1, y1, x2, y2], which are the coordinates of the top-left corner and bottom-right corner.
+ * @method string getText() Obtain Valid when Form is OCR. It indicates the recognized OCR text content.
+ * @method void setText(string $Text) Set Valid when Form is OCR. It indicates the recognized OCR text content.
+ * @method array getKeywordSet() Obtain Valid when Form is OCR. It indicates the list of violation keywords hit by suspicious fragments.
+ * @method void setKeywordSet(array $KeywordSet) Set Valid when Form is OCR. It indicates the list of violation keywords hit by suspicious fragments.
  */
 class ReviewImageSegmentItem extends AbstractModel
 {
     /**
-     * @var float The confidence score for the suspicious segment.
+     * @var float Score of offensive information involved in suspected clips.
      */
     public $Confidence;
 
     /**
-     * @var string The suggestion. Valid values:
-<li>`review`: The content may be non-compliant and needs to be reviewed.</li>
-<li>`block`: The content is non-compliant and should be blocked.</li>
+     * @var string Result suggestions for identifying violations in suspected clips. Value range:
+<li>review: suspected violation, suggest re-examination;</li>
+<li>block: confirmed violation, suggest banning.</li>
      */
     public $Suggestion;
 
     /**
-     * @var string The most likely label for the suspicious content. Valid values: <li>`Porn`</li> <li>`Terror`</li>
+     * @var string Tag of the most likely rule violation for the suspected segment. Value range:
+<li>Porn: Pornography;</li>
+<li>Terror: violence.</li>
+<li>Polity: inappropriate information;</li>
+<li>Ad: advertisement;</li>
+<li>Illegal: illegal;</li>
+<li>Abuse: abusive language.</li>
      */
     public $Label;
 
     /**
-     * @var string The sub-label.
+     * @var string Rule-violating subtag.
      */
     public $SubLabel;
 
     /**
-     * @var string The type of the suspicious segment. Valid values:
-<li>`Image` (people or icons in images)</li>
-<li>`OCR` (text in images)</li>
+     * @var string Suspected segment violation type. Value range:
+<li>Image: people or icons on the screen;</li>
+<li>OCR: text in the image.</li>
      */
     public $Form;
 
     /**
-     * @var array The pixel coordinates of the suspicious people, icons, or text. The format is [x1, y1, x2, y2], which indicates the coordinates of the top-left and bottom-right corners.
+     * @var array Coordinates of the area where the suspected object, icon, or text appears (pixel-level), [x1, y1, x2, y2], which are the coordinates of the top-left corner and bottom-right corner.
      */
     public $AreaCoordSet;
 
     /**
-     * @var string The content of the suspicious text detected. This parameter is valid only if `Form` is `OCR`.
+     * @var string Valid when Form is OCR. It indicates the recognized OCR text content.
      */
     public $Text;
 
     /**
-     * @var array The keywords that match the suspicious text. This parameter is valid only if `Form` is `OCR`.
+     * @var array Valid when Form is OCR. It indicates the list of violation keywords hit by suspicious fragments.
      */
     public $KeywordSet;
 
     /**
-     * @param float $Confidence The confidence score for the suspicious segment.
-     * @param string $Suggestion The suggestion. Valid values:
-<li>`review`: The content may be non-compliant and needs to be reviewed.</li>
-<li>`block`: The content is non-compliant and should be blocked.</li>
-     * @param string $Label The most likely label for the suspicious content. Valid values: <li>`Porn`</li> <li>`Terror`</li>
-     * @param string $SubLabel The sub-label.
-     * @param string $Form The type of the suspicious segment. Valid values:
-<li>`Image` (people or icons in images)</li>
-<li>`OCR` (text in images)</li>
-     * @param array $AreaCoordSet The pixel coordinates of the suspicious people, icons, or text. The format is [x1, y1, x2, y2], which indicates the coordinates of the top-left and bottom-right corners.
-     * @param string $Text The content of the suspicious text detected. This parameter is valid only if `Form` is `OCR`.
-     * @param array $KeywordSet The keywords that match the suspicious text. This parameter is valid only if `Form` is `OCR`.
+     * @param float $Confidence Score of offensive information involved in suspected clips.
+     * @param string $Suggestion Result suggestions for identifying violations in suspected clips. Value range:
+<li>review: suspected violation, suggest re-examination;</li>
+<li>block: confirmed violation, suggest banning.</li>
+     * @param string $Label Tag of the most likely rule violation for the suspected segment. Value range:
+<li>Porn: Pornography;</li>
+<li>Terror: violence.</li>
+<li>Polity: inappropriate information;</li>
+<li>Ad: advertisement;</li>
+<li>Illegal: illegal;</li>
+<li>Abuse: abusive language.</li>
+     * @param string $SubLabel Rule-violating subtag.
+     * @param string $Form Suspected segment violation type. Value range:
+<li>Image: people or icons on the screen;</li>
+<li>OCR: text in the image.</li>
+     * @param array $AreaCoordSet Coordinates of the area where the suspected object, icon, or text appears (pixel-level), [x1, y1, x2, y2], which are the coordinates of the top-left corner and bottom-right corner.
+     * @param string $Text Valid when Form is OCR. It indicates the recognized OCR text content.
+     * @param array $KeywordSet Valid when Form is OCR. It indicates the list of violation keywords hit by suspicious fragments.
      */
     function __construct()
     {

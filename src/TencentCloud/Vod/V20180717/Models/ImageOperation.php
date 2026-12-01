@@ -18,56 +18,56 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * An image operation.
+ * One image processing operation.
  *
- * @method string getType() Obtain Image processing type. Optional types are:
-<li>Scale: image thumbnail processing;</li>
-<li>CenterCut: image cropping processing;</li>
-<li>Blur: image blur processing. </li>
- * @method void setType(string $Type) Set Image processing type. Optional types are:
-<li>Scale: image thumbnail processing;</li>
-<li>CenterCut: image cropping processing;</li>
-<li>Blur: image blur processing. </li>
- * @method ImageScale getScale() Obtain The scaling details. This parameter is valid only if `Type` is `Scale`.
- * @method void setScale(ImageScale $Scale) Set The scaling details. This parameter is valid only if `Type` is `Scale`.
- * @method ImageCenterCut getCenterCut() Obtain The cropping details. This parameter is valid only if `Type` is `CenterCut`.
- * @method void setCenterCut(ImageCenterCut $CenterCut) Set The cropping details. This parameter is valid only if `Type` is `CenterCut`.
- * @method ImageBlur getBlur() Obtain Image blurring. This parameter is valid only if `Type` is `Blur`.
- * @method void setBlur(ImageBlur $Blur) Set Image blurring. This parameter is valid only if `Type` is `Blur`.
+ * @method string getType() Obtain Image processing type. Optional types:
+<li>Scale: Image thumbnail processing;</li>
+<li>CenterCut: image cropping;</li>
+<li>Blur: fuzzily process an image.</li>
+ * @method void setType(string $Type) Set Image processing type. Optional types:
+<li>Scale: Image thumbnail processing;</li>
+<li>CenterCut: image cropping;</li>
+<li>Blur: fuzzily process an image.</li>
+ * @method ImageScale getScale() Obtain Image thumbnail processing. This parameter is valid only when Type is Scale.
+ * @method void setScale(ImageScale $Scale) Set Image thumbnail processing. This parameter is valid only when Type is Scale.
+ * @method ImageCenterCut getCenterCut() Obtain Image crop processing. Valid only when Type is CenterCut.
+ * @method void setCenterCut(ImageCenterCut $CenterCut) Set Image crop processing. Valid only when Type is CenterCut.
+ * @method ImageBlur getBlur() Obtain Blur the image. This parameter is valid only when Type is Blur.
+ * @method void setBlur(ImageBlur $Blur) Set Blur the image. This parameter is valid only when Type is Blur.
  */
 class ImageOperation extends AbstractModel
 {
     /**
-     * @var string Image processing type. Optional types are:
-<li>Scale: image thumbnail processing;</li>
-<li>CenterCut: image cropping processing;</li>
-<li>Blur: image blur processing. </li>
+     * @var string Image processing type. Optional types:
+<li>Scale: Image thumbnail processing;</li>
+<li>CenterCut: image cropping;</li>
+<li>Blur: fuzzily process an image.</li>
      */
     public $Type;
 
     /**
-     * @var ImageScale The scaling details. This parameter is valid only if `Type` is `Scale`.
+     * @var ImageScale Image thumbnail processing. This parameter is valid only when Type is Scale.
      */
     public $Scale;
 
     /**
-     * @var ImageCenterCut The cropping details. This parameter is valid only if `Type` is `CenterCut`.
+     * @var ImageCenterCut Image crop processing. Valid only when Type is CenterCut.
      */
     public $CenterCut;
 
     /**
-     * @var ImageBlur Image blurring. This parameter is valid only if `Type` is `Blur`.
+     * @var ImageBlur Blur the image. This parameter is valid only when Type is Blur.
      */
     public $Blur;
 
     /**
-     * @param string $Type Image processing type. Optional types are:
-<li>Scale: image thumbnail processing;</li>
-<li>CenterCut: image cropping processing;</li>
-<li>Blur: image blur processing. </li>
-     * @param ImageScale $Scale The scaling details. This parameter is valid only if `Type` is `Scale`.
-     * @param ImageCenterCut $CenterCut The cropping details. This parameter is valid only if `Type` is `CenterCut`.
-     * @param ImageBlur $Blur Image blurring. This parameter is valid only if `Type` is `Blur`.
+     * @param string $Type Image processing type. Optional types:
+<li>Scale: Image thumbnail processing;</li>
+<li>CenterCut: image cropping;</li>
+<li>Blur: fuzzily process an image.</li>
+     * @param ImageScale $Scale Image thumbnail processing. This parameter is valid only when Type is Scale.
+     * @param ImageCenterCut $CenterCut Image crop processing. Valid only when Type is CenterCut.
+     * @param ImageBlur $Blur Blur the image. This parameter is valid only when Type is Blur.
      */
     function __construct()
     {

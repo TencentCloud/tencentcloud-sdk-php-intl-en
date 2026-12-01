@@ -18,20 +18,20 @@ namespace TencentCloud\Faceid\V20180301\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Additional detailed information
  *
- * @method array getRetrievalLivenessExtraInfo() Obtain 
- * @method void setRetrievalLivenessExtraInfo(array $RetrievalLivenessExtraInfo) Set 
+ * @method array getRetrievalLivenessExtraInfo() Obtain Detailed information of the matched template. Only the template with the highest similarity is returned.
+ * @method void setRetrievalLivenessExtraInfo(array $RetrievalLivenessExtraInfo) Set Detailed information of the matched template. Only the template with the highest similarity is returned.
  */
 class ExtraInfo extends AbstractModel
 {
     /**
-     * @var array 
+     * @var array Detailed information of the matched template. Only the template with the highest similarity is returned.
      */
     public $RetrievalLivenessExtraInfo;
 
     /**
-     * @param array $RetrievalLivenessExtraInfo 
+     * @param array $RetrievalLivenessExtraInfo Detailed information of the matched template. Only the template with the highest similarity is returned.
      */
     function __construct()
     {

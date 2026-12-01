@@ -18,44 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Output of video opening and ending credits recognition.
+ * Video start and end recognition output.
  *
- * @method float getHeadConfidence() Obtain Confidence of recognized opening credits. Value range: 0-100.
- * @method void setHeadConfidence(float $HeadConfidence) Set Confidence of recognized opening credits. Value range: 0-100.
- * @method float getHeadTimeOffset() Obtain End time point of video opening credits in seconds.
- * @method void setHeadTimeOffset(float $HeadTimeOffset) Set End time point of video opening credits in seconds.
- * @method float getTailConfidence() Obtain Confidence of recognized closing credits. Value range: 0-100.
- * @method void setTailConfidence(float $TailConfidence) Set Confidence of recognized closing credits. Value range: 0-100.
- * @method float getTailTimeOffset() Obtain Start time point of video closing credits in seconds.
- * @method void setTailTimeOffset(float $TailTimeOffset) Set Start time point of video closing credits in seconds.
+ * @method float getHeadConfidence() Obtain Confidence of opening scene recognition. Value range: 0-100.
+ * @method void setHeadConfidence(float $HeadConfidence) Set Confidence of opening scene recognition. Value range: 0-100.
+ * @method float getHeadTimeOffset() Obtain End time point of the video intro, in seconds.
+ * @method void setHeadTimeOffset(float $HeadTimeOffset) Set End time point of the video intro, in seconds.
+ * @method float getTailConfidence() Obtain Recognition confidence of the ending scene. Value range: 0-100.
+ * @method void setTailConfidence(float $TailConfidence) Set Recognition confidence of the ending scene. Value range: 0-100.
+ * @method float getTailTimeOffset() Obtain Start time point of the video ending scene. Unit: seconds.
+ * @method void setTailTimeOffset(float $TailTimeOffset) Set Start time point of the video ending scene. Unit: seconds.
  */
 class AiRecognitionTaskHeadTailResultOutput extends AbstractModel
 {
     /**
-     * @var float Confidence of recognized opening credits. Value range: 0-100.
+     * @var float Confidence of opening scene recognition. Value range: 0-100.
      */
     public $HeadConfidence;
 
     /**
-     * @var float End time point of video opening credits in seconds.
+     * @var float End time point of the video intro, in seconds.
      */
     public $HeadTimeOffset;
 
     /**
-     * @var float Confidence of recognized closing credits. Value range: 0-100.
+     * @var float Recognition confidence of the ending scene. Value range: 0-100.
      */
     public $TailConfidence;
 
     /**
-     * @var float Start time point of video closing credits in seconds.
+     * @var float Start time point of the video ending scene. Unit: seconds.
      */
     public $TailTimeOffset;
 
     /**
-     * @param float $HeadConfidence Confidence of recognized opening credits. Value range: 0-100.
-     * @param float $HeadTimeOffset End time point of video opening credits in seconds.
-     * @param float $TailConfidence Confidence of recognized closing credits. Value range: 0-100.
-     * @param float $TailTimeOffset Start time point of video closing credits in seconds.
+     * @param float $HeadConfidence Confidence of opening scene recognition. Value range: 0-100.
+     * @param float $HeadTimeOffset End time point of the video intro, in seconds.
+     * @param float $TailConfidence Recognition confidence of the ending scene. Value range: 0-100.
+     * @param float $TailTimeOffset Start time point of the video ending scene. Unit: seconds.
      */
     function __construct()
     {

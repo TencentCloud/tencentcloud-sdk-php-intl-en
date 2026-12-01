@@ -18,148 +18,148 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Blur parameter type of video processing task
+ * Mosaic parameter type in a video processing task
  *
- * @method string getCoordinateOrigin() Obtain Origin position, which currently can only be:
-<li>TopLeft: the origin of coordinates is in the top-left corner of the video, and the origin of the blur is in the top-left corner of the image or text.</li>
+ * @method string getCoordinateOrigin() Obtain Origin position. Currently only support:
+<li>TopLeft: indicates that the coordinate origin is at the top left corner of the video image and the mosaic origin is at the top left corner of the image or text.</li>
 Default value: TopLeft.
- * @method void setCoordinateOrigin(string $CoordinateOrigin) Set Origin position, which currently can only be:
-<li>TopLeft: the origin of coordinates is in the top-left corner of the video, and the origin of the blur is in the top-left corner of the image or text.</li>
+ * @method void setCoordinateOrigin(string $CoordinateOrigin) Set Origin position. Currently only support:
+<li>TopLeft: indicates that the coordinate origin is at the top left corner of the video image and the mosaic origin is at the top left corner of the image or text.</li>
 Default value: TopLeft.
- * @method string getXPos() Obtain The horizontal position of the origin of the blur relative to the origin of coordinates of the video. % and px formats are supported:
-<li>If the string ends in %, the `XPos` of the blur will be the specified percentage of the video width; for example, `10%` means that `XPos` is 10% of the video width;</li>
-<li>If the string ends in px, the `XPos` of the blur will be the specified px; for example, `100px` means that `XPos` is 100 px.</li>
-Default value: 0 px.
- * @method void setXPos(string $XPos) Set The horizontal position of the origin of the blur relative to the origin of coordinates of the video. % and px formats are supported:
-<li>If the string ends in %, the `XPos` of the blur will be the specified percentage of the video width; for example, `10%` means that `XPos` is 10% of the video width;</li>
-<li>If the string ends in px, the `XPos` of the blur will be the specified px; for example, `100px` means that `XPos` is 100 px.</li>
-Default value: 0 px.
- * @method string getYPos() Obtain Vertical position of the origin of blur relative to the origin of coordinates of video. % and px formats are supported:
-<li>If the string ends in %, the `YPos` of the blur will be the specified percentage of the video height; for example, `10%` means that `YPos` is 10% of the video height;</li>
-<li>If the string ends in px, the `YPos` of the blur will be the specified px; for example, `100px` means that `YPos` is 100 px.</li>
-Default value: 0 px.
- * @method void setYPos(string $YPos) Set Vertical position of the origin of blur relative to the origin of coordinates of video. % and px formats are supported:
-<li>If the string ends in %, the `YPos` of the blur will be the specified percentage of the video height; for example, `10%` means that `YPos` is 10% of the video height;</li>
-<li>If the string ends in px, the `YPos` of the blur will be the specified px; for example, `100px` means that `YPos` is 100 px.</li>
-Default value: 0 px.
- * @method string getWidth() Obtain Blur width. % and px formats are supported:
-<li>If the string ends in %, the `Width` of the blur will be the specified percentage of the video width; for example, `10%` means that `Width` is 10% of the video width;</li>
-<li>If the string ends in px, the `Width` of the blur will be in px; for example, `100px` means that `Width` is 100 px.</li>
+ * @method string getXPos() Obtain Horizontal position of the mosaic origin relative to the origin of coordinates of the video image. Supports two formats: % and px.
+<li>If a string ends with %, it indicates that the `XPos` of a mosaic is a specified percentage of a video's width. For example, `10%` means that `XPos` is 10% of a video's width.</li>
+<li>If a string ends with px, it means the mosaic XPos is specified in pixels. For example, 100px means XPos is 100 pixels.</li>
+Default value: 0px.
+ * @method void setXPos(string $XPos) Set Horizontal position of the mosaic origin relative to the origin of coordinates of the video image. Supports two formats: % and px.
+<li>If a string ends with %, it indicates that the `XPos` of a mosaic is a specified percentage of a video's width. For example, `10%` means that `XPos` is 10% of a video's width.</li>
+<li>If a string ends with px, it means the mosaic XPos is specified in pixels. For example, 100px means XPos is 100 pixels.</li>
+Default value: 0px.
+ * @method string getYPos() Obtain Vertical position of the mosaic origin relative to the origin of coordinates of the video image. Supports two formats: % and px.
+<li>If a string ends with %, it indicates that the `YPos` of a mosaic is a specified percentage of a video's height. For example, `10%` means that `YPos` is 10% of a video's height.</li>
+<li>If a string ends with px, it means the mosaic YPos is specified in pixels. For example, 100px means YPos is 100 pixels.</li>
+Default value: 0px.
+ * @method void setYPos(string $YPos) Set Vertical position of the mosaic origin relative to the origin of coordinates of the video image. Supports two formats: % and px.
+<li>If a string ends with %, it indicates that the `YPos` of a mosaic is a specified percentage of a video's height. For example, `10%` means that `YPos` is 10% of a video's height.</li>
+<li>If a string ends with px, it means the mosaic YPos is specified in pixels. For example, 100px means YPos is 100 pixels.</li>
+Default value: 0px.
+ * @method string getWidth() Obtain Width of a mosaic, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Width` of a mosaic is a percentage of a video's width. For example, `10%` means that `Width` is 10% of a video's width.</li>
+<li>If a string ends with px, it means the mosaic Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
 Default value: 10%.
- * @method void setWidth(string $Width) Set Blur width. % and px formats are supported:
-<li>If the string ends in %, the `Width` of the blur will be the specified percentage of the video width; for example, `10%` means that `Width` is 10% of the video width;</li>
-<li>If the string ends in px, the `Width` of the blur will be in px; for example, `100px` means that `Width` is 100 px.</li>
+ * @method void setWidth(string $Width) Set Width of a mosaic, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Width` of a mosaic is a percentage of a video's width. For example, `10%` means that `Width` is 10% of a video's width.</li>
+<li>If a string ends with px, it means the mosaic Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
 Default value: 10%.
- * @method string getHeight() Obtain Blur height. % and px formats are supported:
-<li>If the string ends in %, the `Height` of the blur will be the specified percentage of the video height; for example, `10%` means that `Height` is 10% of the video height;</li>
-<li>If the string ends in px, the `Height` of the blur will be in px; for example, `100px` means that `Height` is 100 px.</li>
+ * @method string getHeight() Obtain Height of the mosaic, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Height` of a mosaic is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
+<li>If a string ends with px, it means the mosaic Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
 Default value: 10%.
- * @method void setHeight(string $Height) Set Blur height. % and px formats are supported:
-<li>If the string ends in %, the `Height` of the blur will be the specified percentage of the video height; for example, `10%` means that `Height` is 10% of the video height;</li>
-<li>If the string ends in px, the `Height` of the blur will be in px; for example, `100px` means that `Height` is 100 px.</li>
+ * @method void setHeight(string $Height) Set Height of the mosaic, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Height` of a mosaic is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
+<li>If a string ends with px, it means the mosaic Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
 Default value: 10%.
- * @method float getStartTimeOffset() Obtain Start time offset of blur in seconds. If this parameter is left empty or 0 is entered, the blur will appear upon the first video frame.
-<li>If this parameter is left empty or 0 is entered, the blur will appear upon the first video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the blur will appear at second n after the first video frame;</li>
-<li>If this value is smaller than 0 (e.g., -n), the blur will appear at second n before the last video frame.</li>
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of blur in seconds. If this parameter is left empty or 0 is entered, the blur will appear upon the first video frame.
-<li>If this parameter is left empty or 0 is entered, the blur will appear upon the first video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the blur will appear at second n after the first video frame;</li>
-<li>If this value is smaller than 0 (e.g., -n), the blur will appear at second n before the last video frame.</li>
- * @method float getEndTimeOffset() Obtain End time offset of blur in seconds.
-<li>If this parameter is left empty or 0 is entered, the blur will exist till the last video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the blur will exist till second n;</li>
-<li>If this value is smaller than 0 (e.g., -n), the blur will exist till second n before the last video frame.</li>
- * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of blur in seconds.
-<li>If this parameter is left empty or 0 is entered, the blur will exist till the last video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the blur will exist till second n;</li>
-<li>If this value is smaller than 0 (e.g., -n), the blur will exist till second n before the last video frame.</li>
+ * @method float getStartTimeOffset() Obtain Start time offset of a mosaic, in seconds. If not set or set to 0, a mosaic starts appearing when a video starts.
+<li>If not set or set to 0, a mosaic starts appearing when a video starts.</li>
+<li>If the value is greater than 0 (for example, n), a mosaic will appear at second n of a video.</li>
+<li>When the value is less than 0 (assuming -n), it means the mosaic appears n seconds before the end of a video.</li>
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of a mosaic, in seconds. If not set or set to 0, a mosaic starts appearing when a video starts.
+<li>If not set or set to 0, a mosaic starts appearing when a video starts.</li>
+<li>If the value is greater than 0 (for example, n), a mosaic will appear at second n of a video.</li>
+<li>When the value is less than 0 (assuming -n), it means the mosaic appears n seconds before the end of a video.</li>
+ * @method float getEndTimeOffset() Obtain End time offset of a mosaic, in seconds.
+<li>If not set or set to 0, a mosaic will last until the end of a frame.</li>
+<li>If the value is greater than 0 (for example, n), the mosaic will disappear at second n.</li>
+<li>When the value is less than 0 (assuming -n), it means the mosaic lasts until n seconds before the end of a video.</li>
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of a mosaic, in seconds.
+<li>If not set or set to 0, a mosaic will last until the end of a frame.</li>
+<li>If the value is greater than 0 (for example, n), the mosaic will disappear at second n.</li>
+<li>When the value is less than 0 (assuming -n), it means the mosaic lasts until n seconds before the end of a video.</li>
  */
 class MosaicInput extends AbstractModel
 {
     /**
-     * @var string Origin position, which currently can only be:
-<li>TopLeft: the origin of coordinates is in the top-left corner of the video, and the origin of the blur is in the top-left corner of the image or text.</li>
+     * @var string Origin position. Currently only support:
+<li>TopLeft: indicates that the coordinate origin is at the top left corner of the video image and the mosaic origin is at the top left corner of the image or text.</li>
 Default value: TopLeft.
      */
     public $CoordinateOrigin;
 
     /**
-     * @var string The horizontal position of the origin of the blur relative to the origin of coordinates of the video. % and px formats are supported:
-<li>If the string ends in %, the `XPos` of the blur will be the specified percentage of the video width; for example, `10%` means that `XPos` is 10% of the video width;</li>
-<li>If the string ends in px, the `XPos` of the blur will be the specified px; for example, `100px` means that `XPos` is 100 px.</li>
-Default value: 0 px.
+     * @var string Horizontal position of the mosaic origin relative to the origin of coordinates of the video image. Supports two formats: % and px.
+<li>If a string ends with %, it indicates that the `XPos` of a mosaic is a specified percentage of a video's width. For example, `10%` means that `XPos` is 10% of a video's width.</li>
+<li>If a string ends with px, it means the mosaic XPos is specified in pixels. For example, 100px means XPos is 100 pixels.</li>
+Default value: 0px.
      */
     public $XPos;
 
     /**
-     * @var string Vertical position of the origin of blur relative to the origin of coordinates of video. % and px formats are supported:
-<li>If the string ends in %, the `YPos` of the blur will be the specified percentage of the video height; for example, `10%` means that `YPos` is 10% of the video height;</li>
-<li>If the string ends in px, the `YPos` of the blur will be the specified px; for example, `100px` means that `YPos` is 100 px.</li>
-Default value: 0 px.
+     * @var string Vertical position of the mosaic origin relative to the origin of coordinates of the video image. Supports two formats: % and px.
+<li>If a string ends with %, it indicates that the `YPos` of a mosaic is a specified percentage of a video's height. For example, `10%` means that `YPos` is 10% of a video's height.</li>
+<li>If a string ends with px, it means the mosaic YPos is specified in pixels. For example, 100px means YPos is 100 pixels.</li>
+Default value: 0px.
      */
     public $YPos;
 
     /**
-     * @var string Blur width. % and px formats are supported:
-<li>If the string ends in %, the `Width` of the blur will be the specified percentage of the video width; for example, `10%` means that `Width` is 10% of the video width;</li>
-<li>If the string ends in px, the `Width` of the blur will be in px; for example, `100px` means that `Width` is 100 px.</li>
+     * @var string Width of a mosaic, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Width` of a mosaic is a percentage of a video's width. For example, `10%` means that `Width` is 10% of a video's width.</li>
+<li>If a string ends with px, it means the mosaic Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
 Default value: 10%.
      */
     public $Width;
 
     /**
-     * @var string Blur height. % and px formats are supported:
-<li>If the string ends in %, the `Height` of the blur will be the specified percentage of the video height; for example, `10%` means that `Height` is 10% of the video height;</li>
-<li>If the string ends in px, the `Height` of the blur will be in px; for example, `100px` means that `Height` is 100 px.</li>
+     * @var string Height of the mosaic, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Height` of a mosaic is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
+<li>If a string ends with px, it means the mosaic Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
 Default value: 10%.
      */
     public $Height;
 
     /**
-     * @var float Start time offset of blur in seconds. If this parameter is left empty or 0 is entered, the blur will appear upon the first video frame.
-<li>If this parameter is left empty or 0 is entered, the blur will appear upon the first video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the blur will appear at second n after the first video frame;</li>
-<li>If this value is smaller than 0 (e.g., -n), the blur will appear at second n before the last video frame.</li>
+     * @var float Start time offset of a mosaic, in seconds. If not set or set to 0, a mosaic starts appearing when a video starts.
+<li>If not set or set to 0, a mosaic starts appearing when a video starts.</li>
+<li>If the value is greater than 0 (for example, n), a mosaic will appear at second n of a video.</li>
+<li>When the value is less than 0 (assuming -n), it means the mosaic appears n seconds before the end of a video.</li>
      */
     public $StartTimeOffset;
 
     /**
-     * @var float End time offset of blur in seconds.
-<li>If this parameter is left empty or 0 is entered, the blur will exist till the last video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the blur will exist till second n;</li>
-<li>If this value is smaller than 0 (e.g., -n), the blur will exist till second n before the last video frame.</li>
+     * @var float End time offset of a mosaic, in seconds.
+<li>If not set or set to 0, a mosaic will last until the end of a frame.</li>
+<li>If the value is greater than 0 (for example, n), the mosaic will disappear at second n.</li>
+<li>When the value is less than 0 (assuming -n), it means the mosaic lasts until n seconds before the end of a video.</li>
      */
     public $EndTimeOffset;
 
     /**
-     * @param string $CoordinateOrigin Origin position, which currently can only be:
-<li>TopLeft: the origin of coordinates is in the top-left corner of the video, and the origin of the blur is in the top-left corner of the image or text.</li>
+     * @param string $CoordinateOrigin Origin position. Currently only support:
+<li>TopLeft: indicates that the coordinate origin is at the top left corner of the video image and the mosaic origin is at the top left corner of the image or text.</li>
 Default value: TopLeft.
-     * @param string $XPos The horizontal position of the origin of the blur relative to the origin of coordinates of the video. % and px formats are supported:
-<li>If the string ends in %, the `XPos` of the blur will be the specified percentage of the video width; for example, `10%` means that `XPos` is 10% of the video width;</li>
-<li>If the string ends in px, the `XPos` of the blur will be the specified px; for example, `100px` means that `XPos` is 100 px.</li>
-Default value: 0 px.
-     * @param string $YPos Vertical position of the origin of blur relative to the origin of coordinates of video. % and px formats are supported:
-<li>If the string ends in %, the `YPos` of the blur will be the specified percentage of the video height; for example, `10%` means that `YPos` is 10% of the video height;</li>
-<li>If the string ends in px, the `YPos` of the blur will be the specified px; for example, `100px` means that `YPos` is 100 px.</li>
-Default value: 0 px.
-     * @param string $Width Blur width. % and px formats are supported:
-<li>If the string ends in %, the `Width` of the blur will be the specified percentage of the video width; for example, `10%` means that `Width` is 10% of the video width;</li>
-<li>If the string ends in px, the `Width` of the blur will be in px; for example, `100px` means that `Width` is 100 px.</li>
+     * @param string $XPos Horizontal position of the mosaic origin relative to the origin of coordinates of the video image. Supports two formats: % and px.
+<li>If a string ends with %, it indicates that the `XPos` of a mosaic is a specified percentage of a video's width. For example, `10%` means that `XPos` is 10% of a video's width.</li>
+<li>If a string ends with px, it means the mosaic XPos is specified in pixels. For example, 100px means XPos is 100 pixels.</li>
+Default value: 0px.
+     * @param string $YPos Vertical position of the mosaic origin relative to the origin of coordinates of the video image. Supports two formats: % and px.
+<li>If a string ends with %, it indicates that the `YPos` of a mosaic is a specified percentage of a video's height. For example, `10%` means that `YPos` is 10% of a video's height.</li>
+<li>If a string ends with px, it means the mosaic YPos is specified in pixels. For example, 100px means YPos is 100 pixels.</li>
+Default value: 0px.
+     * @param string $Width Width of a mosaic, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Width` of a mosaic is a percentage of a video's width. For example, `10%` means that `Width` is 10% of a video's width.</li>
+<li>If a string ends with px, it means the mosaic Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
 Default value: 10%.
-     * @param string $Height Blur height. % and px formats are supported:
-<li>If the string ends in %, the `Height` of the blur will be the specified percentage of the video height; for example, `10%` means that `Height` is 10% of the video height;</li>
-<li>If the string ends in px, the `Height` of the blur will be in px; for example, `100px` means that `Height` is 100 px.</li>
+     * @param string $Height Height of the mosaic, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Height` of a mosaic is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
+<li>If a string ends with px, it means the mosaic Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
 Default value: 10%.
-     * @param float $StartTimeOffset Start time offset of blur in seconds. If this parameter is left empty or 0 is entered, the blur will appear upon the first video frame.
-<li>If this parameter is left empty or 0 is entered, the blur will appear upon the first video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the blur will appear at second n after the first video frame;</li>
-<li>If this value is smaller than 0 (e.g., -n), the blur will appear at second n before the last video frame.</li>
-     * @param float $EndTimeOffset End time offset of blur in seconds.
-<li>If this parameter is left empty or 0 is entered, the blur will exist till the last video frame;</li>
-<li>If this value is greater than 0 (e.g., n), the blur will exist till second n;</li>
-<li>If this value is smaller than 0 (e.g., -n), the blur will exist till second n before the last video frame.</li>
+     * @param float $StartTimeOffset Start time offset of a mosaic, in seconds. If not set or set to 0, a mosaic starts appearing when a video starts.
+<li>If not set or set to 0, a mosaic starts appearing when a video starts.</li>
+<li>If the value is greater than 0 (for example, n), a mosaic will appear at second n of a video.</li>
+<li>When the value is less than 0 (assuming -n), it means the mosaic appears n seconds before the end of a video.</li>
+     * @param float $EndTimeOffset End time offset of a mosaic, in seconds.
+<li>If not set or set to 0, a mosaic will last until the end of a frame.</li>
+<li>If the value is greater than 0 (for example, n), the mosaic will disappear at second n.</li>
+<li>When the value is less than 0 (assuming -n), it means the mosaic lasts until n seconds before the end of a video.</li>
      */
     function __construct()
     {

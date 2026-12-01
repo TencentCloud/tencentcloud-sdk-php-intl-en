@@ -62,9 +62,11 @@ Calling this API is a high-risk operation because the key cannot be recovered on
  * @method Models\DetachRolePolicyResponse DetachRolePolicy(Models\DetachRolePolicyRequest $req) This API (DetachRolePolicy) is used to unassociate a policy and a role.
  * @method Models\DetachUserPolicyResponse DetachUserPolicy(Models\DetachUserPolicyRequest $req) This API (DetachUserPolicy) is used to unassociate a policy and a user.
  * @method Models\DisableUserSSOResponse DisableUserSSO(Models\DisableUserSSORequest $req) This API is used to disable user SSO.
+ * @method Models\GenerateOIDCAccessTokenResponse GenerateOIDCAccessToken(Models\GenerateOIDCAccessTokenRequest $req) Generate an OIDC access token. This feature is in grayscale stage. Contact Tencent Cloud if needed.
  * @method Models\GetAccountSummaryResponse GetAccountSummary(Models\GetAccountSummaryRequest $req) This API is used to query account summary. 
  * @method Models\GetCustomMFATokenInfoResponse GetCustomMFATokenInfo(Models\GetCustomMFATokenInfoRequest $req) This API is used to get information associated with a custom multi-factor Token
  * @method Models\GetGroupResponse GetGroup(Models\GetGroupRequest $req) This API is used to query user group details.
+ * @method Models\GetPasswordRulesResponse GetPasswordRules(Models\GetPasswordRulesRequest $req) Obtaining CAM Console Password Rules
  * @method Models\GetPolicyResponse GetPolicy(Models\GetPolicyRequest $req) This API (GetPolicy) is used to query and view policy details.
  * @method Models\GetPolicyVersionResponse GetPolicyVersion(Models\GetPolicyVersionRequest $req) This API is used to query policy version details.
  * @method Models\GetRoleResponse GetRole(Models\GetRoleRequest $req) This API (GetRole) is used to get the details of a specified role.
@@ -74,6 +76,7 @@ Calling this API is a high-risk operation because the key cannot be recovered on
  * @method Models\GetUserResponse GetUser(Models\GetUserRequest $req) This API is used to query sub-users.
  * @method Models\GetUserAppIdResponse GetUserAppId(Models\GetUserAppIdRequest $req) This API is used to get the user AppId.
  * @method Models\ListAccessKeysResponse ListAccessKeys(Models\ListAccessKeysRequest $req) This API is used to list the access keys associated with a specified CAM user.
+ * @method Models\ListAccountsResponse ListAccounts(Models\ListAccountsRequest $req) Query all account lists.
  * @method Models\ListAttachedGroupPoliciesResponse ListAttachedGroupPolicies(Models\ListAttachedGroupPoliciesRequest $req) This API (ListAttachedGroupPolicies) is used to query the list of policies associated with a user group.
  * @method Models\ListAttachedRolePoliciesResponse ListAttachedRolePolicies(Models\ListAttachedRolePoliciesRequest $req) This API (ListAttachedRolePolicies) is used to obtain the list of the policies associated with a role.
  * @method Models\ListAttachedUserAllPoliciesResponse ListAttachedUserAllPolicies(Models\ListAttachedUserAllPoliciesRequest $req) This API is used to list policies associated with the user (including those inherited from the user group).
@@ -98,6 +101,7 @@ Calling this API is a high-risk operation because the key cannot be recovered on
  * @method Models\UpdateAssumeRolePolicyResponse UpdateAssumeRolePolicy(Models\UpdateAssumeRolePolicyRequest $req) This API (UpdateAssumeRolePolicy) is used to modify the trust policy of a role.
  * @method Models\UpdateGroupResponse UpdateGroup(Models\UpdateGroupRequest $req) This API is used to update a user group.
  * @method Models\UpdateOIDCConfigResponse UpdateOIDCConfig(Models\UpdateOIDCConfigRequest $req) This API is used to modify role OIDC configurations.
+ * @method Models\UpdatePasswordRulesResponse UpdatePasswordRules(Models\UpdatePasswordRulesRequest $req) Updating CAM Console Password Rules
  * @method Models\UpdatePolicyResponse UpdatePolicy(Models\UpdatePolicyRequest $req) This API is used to update a policy.
 This API will update the default version of an existing policy instead of creating a new one. If no policy exists, a default version will be created.
  * @method Models\UpdateRoleConsoleLoginResponse UpdateRoleConsoleLogin(Models\UpdateRoleConsoleLoginRequest $req) This API is used to modify a role's login permissions.

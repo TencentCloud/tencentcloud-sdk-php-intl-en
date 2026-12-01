@@ -20,106 +20,122 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Mount target information
  *
- * @method string getFileSystemId() Obtain File system ID
- * @method void setFileSystemId(string $FileSystemId) Set File system ID
- * @method string getMountTargetId() Obtain Mount target ID
- * @method void setMountTargetId(string $MountTargetId) Set Mount target ID
- * @method string getIpAddress() Obtain Mount target IP
- * @method void setIpAddress(string $IpAddress) Set Mount target IP
- * @method string getFSID() Obtain Mount root-directory
- * @method void setFSID(string $FSID) Set Mount root-directory
- * @method string getLifeCycleState() Obtain Mount target status
- * @method void setLifeCycleState(string $LifeCycleState) Set Mount target status
- * @method string getNetworkInterface() Obtain Network type
- * @method void setNetworkInterface(string $NetworkInterface) Set Network type
- * @method string getVpcId() Obtain VPC ID
- * @method void setVpcId(string $VpcId) Set VPC ID
- * @method string getVpcName() Obtain VPC name
- * @method void setVpcName(string $VpcName) Set VPC name
- * @method string getSubnetId() Obtain Subnet ID
- * @method void setSubnetId(string $SubnetId) Set Subnet ID
- * @method string getSubnetName() Obtain Subnet name
- * @method void setSubnetName(string $SubnetName) Set Subnet name
- * @method string getCcnID() Obtain CCN instance ID used by CFS Turbo
- * @method void setCcnID(string $CcnID) Set CCN instance ID used by CFS Turbo
- * @method string getCidrBlock() Obtain CCN IP range used by CFS Turbo
- * @method void setCidrBlock(string $CidrBlock) Set CCN IP range used by CFS Turbo
+ * @method string getFileSystemId() Obtain <p>File system ID</p>
+ * @method void setFileSystemId(string $FileSystemId) Set <p>File system ID</p>
+ * @method string getMountTargetId() Obtain <p>Mount target ID</p>
+ * @method void setMountTargetId(string $MountTargetId) Set <p>Mount target ID</p>
+ * @method string getIpAddress() Obtain <p>Mount target IP</p>
+ * @method void setIpAddress(string $IpAddress) Set <p>Mount target IP</p>
+ * @method string getFSID() Obtain <p>Mount root directory</p>
+ * @method void setFSID(string $FSID) Set <p>Mount root directory</p>
+ * @method string getLifeCycleState() Obtain <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
+ * @method void setLifeCycleState(string $LifeCycleState) Set <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
+ * @method string getNetworkInterface() Obtain <p>Network type. Valid values: VPC and CCN.</p>
+ * @method void setNetworkInterface(string $NetworkInterface) Set <p>Network type. Valid values: VPC and CCN.</p>
+ * @method string getVpcId() Obtain <p>VPC ID</p>
+ * @method void setVpcId(string $VpcId) Set <p>VPC ID</p>
+ * @method string getVpcName() Obtain <p>VPC name</p>
+ * @method void setVpcName(string $VpcName) Set <p>VPC name</p>
+ * @method string getSubnetId() Obtain <p>Subnet Id</p>
+ * @method void setSubnetId(string $SubnetId) Set <p>Subnet Id</p>
+ * @method string getSubnetName() Obtain <p>Subnet name.</p>
+ * @method void setSubnetName(string $SubnetName) Set <p>Subnet name.</p>
+ * @method string getCcnID() Obtain <p>CCN ID used by CFS Turbo</p>
+ * @method void setCcnID(string $CcnID) Set <p>CCN ID used by CFS Turbo</p>
+ * @method string getCidrBlock() Obtain <p>Subnet used by CFS Turbo in CCN</p>
+ * @method void setCidrBlock(string $CidrBlock) Set <p>Subnet used by CFS Turbo in CCN</p>
+ * @method array getServerList() Obtain <p>List of occupied user IPs</p>
+ * @method void setServerList(array $ServerList) Set <p>List of occupied user IPs</p>
+ * @method boolean getServerListTruncated() Obtain <p>Whether more than 200 IPs are occupied</p>
+ * @method void setServerListTruncated(boolean $ServerListTruncated) Set <p>Whether more than 200 IPs are occupied</p>
  */
 class MountInfo extends AbstractModel
 {
     /**
-     * @var string File system ID
+     * @var string <p>File system ID</p>
      */
     public $FileSystemId;
 
     /**
-     * @var string Mount target ID
+     * @var string <p>Mount target ID</p>
      */
     public $MountTargetId;
 
     /**
-     * @var string Mount target IP
+     * @var string <p>Mount target IP</p>
      */
     public $IpAddress;
 
     /**
-     * @var string Mount root-directory
+     * @var string <p>Mount root directory</p>
      */
     public $FSID;
 
     /**
-     * @var string Mount target status
+     * @var string <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
      */
     public $LifeCycleState;
 
     /**
-     * @var string Network type
+     * @var string <p>Network type. Valid values: VPC and CCN.</p>
      */
     public $NetworkInterface;
 
     /**
-     * @var string VPC ID
+     * @var string <p>VPC ID</p>
      */
     public $VpcId;
 
     /**
-     * @var string VPC name
+     * @var string <p>VPC name</p>
      */
     public $VpcName;
 
     /**
-     * @var string Subnet ID
+     * @var string <p>Subnet Id</p>
      */
     public $SubnetId;
 
     /**
-     * @var string Subnet name
+     * @var string <p>Subnet name.</p>
      */
     public $SubnetName;
 
     /**
-     * @var string CCN instance ID used by CFS Turbo
+     * @var string <p>CCN ID used by CFS Turbo</p>
      */
     public $CcnID;
 
     /**
-     * @var string CCN IP range used by CFS Turbo
+     * @var string <p>Subnet used by CFS Turbo in CCN</p>
      */
     public $CidrBlock;
 
     /**
-     * @param string $FileSystemId File system ID
-     * @param string $MountTargetId Mount target ID
-     * @param string $IpAddress Mount target IP
-     * @param string $FSID Mount root-directory
-     * @param string $LifeCycleState Mount target status
-     * @param string $NetworkInterface Network type
-     * @param string $VpcId VPC ID
-     * @param string $VpcName VPC name
-     * @param string $SubnetId Subnet ID
-     * @param string $SubnetName Subnet name
-     * @param string $CcnID CCN instance ID used by CFS Turbo
-     * @param string $CidrBlock CCN IP range used by CFS Turbo
+     * @var array <p>List of occupied user IPs</p>
+     */
+    public $ServerList;
+
+    /**
+     * @var boolean <p>Whether more than 200 IPs are occupied</p>
+     */
+    public $ServerListTruncated;
+
+    /**
+     * @param string $FileSystemId <p>File system ID</p>
+     * @param string $MountTargetId <p>Mount target ID</p>
+     * @param string $IpAddress <p>Mount target IP</p>
+     * @param string $FSID <p>Mount root directory</p>
+     * @param string $LifeCycleState <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
+     * @param string $NetworkInterface <p>Network type. Valid values: VPC and CCN.</p>
+     * @param string $VpcId <p>VPC ID</p>
+     * @param string $VpcName <p>VPC name</p>
+     * @param string $SubnetId <p>Subnet Id</p>
+     * @param string $SubnetName <p>Subnet name.</p>
+     * @param string $CcnID <p>CCN ID used by CFS Turbo</p>
+     * @param string $CidrBlock <p>Subnet used by CFS Turbo in CCN</p>
+     * @param array $ServerList <p>List of occupied user IPs</p>
+     * @param boolean $ServerListTruncated <p>Whether more than 200 IPs are occupied</p>
      */
     function __construct()
     {
@@ -180,6 +196,14 @@ class MountInfo extends AbstractModel
 
         if (array_key_exists("CidrBlock",$param) and $param["CidrBlock"] !== null) {
             $this->CidrBlock = $param["CidrBlock"];
+        }
+
+        if (array_key_exists("ServerList",$param) and $param["ServerList"] !== null) {
+            $this->ServerList = $param["ServerList"];
+        }
+
+        if (array_key_exists("ServerListTruncated",$param) and $param["ServerListTruncated"] !== null) {
+            $this->ServerListTruncated = $param["ServerListTruncated"];
         }
     }
 }

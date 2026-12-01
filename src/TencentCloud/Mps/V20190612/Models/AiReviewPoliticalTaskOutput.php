@@ -18,72 +18,72 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The sensitive information detected.
+ * Sensitive information
  *
- * @method float getConfidence() Obtain The confidence score for the detection of sensitive information. Value range: 0-100.
- * @method void setConfidence(float $Confidence) Set The confidence score for the detection of sensitive information. Value range: 0-100.
- * @method string getSuggestion() Obtain The suggestion for handling the sensitive information detected. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
- * @method void setSuggestion(string $Suggestion) Set The suggestion for handling the sensitive information detected. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
- * @method string getLabel() Obtain The labels for the detected sensitive content. The relationship between the values of this parameter and those of the `LabelSet` parameter in [PoliticalImgReviewTemplateInfo](https://intl.cloud.tencent.com/document/api/862/37615?from_cn_redirect=1#AiReviewPoliticalTaskOutput) is as follows:
+ * @method float getConfidence() Obtain Sensitive score of the video. The score ranges from 0 to 100.
+ * @method void setConfidence(float $Confidence) Set Sensitive score of the video. The score ranges from 0 to 100.
+ * @method string getSuggestion() Obtain Sensitive result suggestion. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+ * @method void setSuggestion(string $Suggestion) Set Sensitive result suggestion. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+ * @method string getLabel() Obtain Video sensitive information tag. Mapping between the LabelSet parameter in the frame sensitive information task control parameter (https://www.tencentcloud.com/document/api/862/37615?from_cn_redirect=1#AiReviewPoliticalTaskOutput) of the content review template and the value range of this parameter:
 violation_photo:
-<li>violation_photo (banned icons)</li>
-Other values (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>politician</li>
- * @method void setLabel(string $Label) Set The labels for the detected sensitive content. The relationship between the values of this parameter and those of the `LabelSet` parameter in [PoliticalImgReviewTemplateInfo](https://intl.cloud.tencent.com/document/api/862/37615?from_cn_redirect=1#AiReviewPoliticalTaskOutput) is as follows:
+<li>violation_photo: violation icon.</li>
+Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: sensitive person.</li>
+ * @method void setLabel(string $Label) Set Video sensitive information tag. Mapping between the LabelSet parameter in the frame sensitive information task control parameter (https://www.tencentcloud.com/document/api/862/37615?from_cn_redirect=1#AiReviewPoliticalTaskOutput) of the content review template and the value range of this parameter:
 violation_photo:
-<li>violation_photo (banned icons)</li>
-Other values (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>politician</li>
- * @method array getSegmentSet() Obtain The video segments that contain sensitive information.
- * @method void setSegmentSet(array $SegmentSet) Set The video segments that contain sensitive information.
+<li>violation_photo: violation icon.</li>
+Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: sensitive person.</li>
+ * @method array getSegmentSet() Obtain List of video segments suspected of containing sensitive content.
+ * @method void setSegmentSet(array $SegmentSet) Set List of video segments suspected of containing sensitive content.
  */
 class AiReviewPoliticalTaskOutput extends AbstractModel
 {
     /**
-     * @var float The confidence score for the detection of sensitive information. Value range: 0-100.
+     * @var float Sensitive score of the video. The score ranges from 0 to 100.
      */
     public $Confidence;
 
     /**
-     * @var string The suggestion for handling the sensitive information detected. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
+     * @var string Sensitive result suggestion. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
      */
     public $Suggestion;
 
     /**
-     * @var string The labels for the detected sensitive content. The relationship between the values of this parameter and those of the `LabelSet` parameter in [PoliticalImgReviewTemplateInfo](https://intl.cloud.tencent.com/document/api/862/37615?from_cn_redirect=1#AiReviewPoliticalTaskOutput) is as follows:
+     * @var string Video sensitive information tag. Mapping between the LabelSet parameter in the frame sensitive information task control parameter (https://www.tencentcloud.com/document/api/862/37615?from_cn_redirect=1#AiReviewPoliticalTaskOutput) of the content review template and the value range of this parameter:
 violation_photo:
-<li>violation_photo (banned icons)</li>
-Other values (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>politician</li>
+<li>violation_photo: violation icon.</li>
+Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: sensitive person.</li>
      */
     public $Label;
 
     /**
-     * @var array The video segments that contain sensitive information.
+     * @var array List of video segments suspected of containing sensitive content.
      */
     public $SegmentSet;
 
     /**
-     * @param float $Confidence The confidence score for the detection of sensitive information. Value range: 0-100.
-     * @param string $Suggestion The suggestion for handling the sensitive information detected. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
-     * @param string $Label The labels for the detected sensitive content. The relationship between the values of this parameter and those of the `LabelSet` parameter in [PoliticalImgReviewTemplateInfo](https://intl.cloud.tencent.com/document/api/862/37615?from_cn_redirect=1#AiReviewPoliticalTaskOutput) is as follows:
+     * @param float $Confidence Sensitive score of the video. The score ranges from 0 to 100.
+     * @param string $Suggestion Sensitive result suggestion. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+     * @param string $Label Video sensitive information tag. Mapping between the LabelSet parameter in the frame sensitive information task control parameter (https://www.tencentcloud.com/document/api/862/37615?from_cn_redirect=1#AiReviewPoliticalTaskOutput) of the content review template and the value range of this parameter:
 violation_photo:
-<li>violation_photo (banned icons)</li>
-Other values (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>politician</li>
-     * @param array $SegmentSet The video segments that contain sensitive information.
+<li>violation_photo: violation icon.</li>
+Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: sensitive person.</li>
+     * @param array $SegmentSet List of video segments suspected of containing sensitive content.
      */
     function __construct()
     {

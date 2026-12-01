@@ -18,28 +18,28 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Tags
+ * Native tag key-value pair in the cloud.
  *
- * @method string getName() Obtain Tag name.
- * @method void setName(string $Name) Set Tag name.
- * @method string getValue() Obtain Tag value
- * @method void setValue(string $Value) Set Tag value
+ * @method string getName() Obtain Tag key.
+ * @method void setName(string $Name) Set Tag key.
+ * @method string getValue() Obtain Tag value.
+ * @method void setValue(string $Value) Set Tag value.
  */
 class Tag extends AbstractModel
 {
     /**
-     * @var string Tag name.
+     * @var string Tag key.
      */
     public $Name;
 
     /**
-     * @var string Tag value
+     * @var string Tag value.
      */
     public $Value;
 
     /**
-     * @param string $Name Tag name.
-     * @param string $Value Tag value
+     * @param string $Name Tag key.
+     * @param string $Value Tag value.
      */
     function __construct()
     {

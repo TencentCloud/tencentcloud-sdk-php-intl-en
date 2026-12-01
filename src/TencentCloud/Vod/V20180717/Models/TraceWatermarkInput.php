@@ -18,37 +18,37 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of a digital watermark.
+ * Traceability watermark parameters
  *
- * @method string getSwitch() Obtain Whether to use digital watermarks. This parameter is required. Valid values:
-<li>ON</li>
-<li>OFF</li>
- * @method void setSwitch(string $Switch) Set Whether to use digital watermarks. This parameter is required. Valid values:
-<li>ON</li>
-<li>OFF</li>
- * @method integer getDefinition() Obtain This parameter has been deprecated.
- * @method void setDefinition(integer $Definition) Set This parameter has been deprecated.
+ * @method string getSwitch() Obtain Traceability watermark task switch. Required. Available values:
+<li>ON: enable traceability watermark</li>
+<li>OFF: Disable traceability watermark.</li>
+ * @method void setSwitch(string $Switch) Set Traceability watermark task switch. Required. Available values:
+<li>ON: enable traceability watermark</li>
+<li>OFF: Disable traceability watermark.</li>
+ * @method integer getDefinition() Obtain Deprecated. Do not use.
+ * @method void setDefinition(integer $Definition) Set Deprecated. Do not use.
  */
 class TraceWatermarkInput extends AbstractModel
 {
     /**
-     * @var string Whether to use digital watermarks. This parameter is required. Valid values:
-<li>ON</li>
-<li>OFF</li>
+     * @var string Traceability watermark task switch. Required. Available values:
+<li>ON: enable traceability watermark</li>
+<li>OFF: Disable traceability watermark.</li>
      */
     public $Switch;
 
     /**
-     * @var integer This parameter has been deprecated.
+     * @var integer Deprecated. Do not use.
      * @deprecated
      */
     public $Definition;
 
     /**
-     * @param string $Switch Whether to use digital watermarks. This parameter is required. Valid values:
-<li>ON</li>
-<li>OFF</li>
-     * @param integer $Definition This parameter has been deprecated.
+     * @param string $Switch Traceability watermark task switch. Required. Available values:
+<li>ON: enable traceability watermark</li>
+<li>OFF: Disable traceability watermark.</li>
+     * @param integer $Definition Deprecated. Do not use.
      */
     function __construct()
     {

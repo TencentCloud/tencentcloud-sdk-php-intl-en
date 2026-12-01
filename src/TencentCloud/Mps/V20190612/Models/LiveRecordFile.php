@@ -18,72 +18,52 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of a live recording file.
+ * Live recording output file information
  *
- * @method string getUrl() Obtain The URL of the recording file.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUrl(string $Url) Set The URL of the recording file.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getSize() Obtain The size of the recording file.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSize(integer $Size) Set The size of the recording file.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getDuration() Obtain The duration of the recording file.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDuration(integer $Duration) Set The duration of the recording file.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getStartTime() Obtain The recording start time in [ISO date format](https://intl.cloud.tencent.com/document/product/862/37710?from_cn_redirect=1#52).
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setStartTime(string $StartTime) Set The recording start time in [ISO date format](https://intl.cloud.tencent.com/document/product/862/37710?from_cn_redirect=1#52).
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getEndTime() Obtain The recording end time in [ISO date format](https://intl.cloud.tencent.com/document/product/862/37710?from_cn_redirect=1#52).
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setEndTime(string $EndTime) Set The recording end time in [ISO date format](https://intl.cloud.tencent.com/document/product/862/37710?from_cn_redirect=1#52).
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getUrl() Obtain Live recording file URL
+ * @method void setUrl(string $Url) Set Live recording file URL
+ * @method integer getSize() Obtain Live recording file size
+ * @method void setSize(integer $Size) Set Live recording file size
+ * @method integer getDuration() Obtain Recording file duration of live stream
+ * @method void setDuration(integer $Duration) Set Recording file duration of live stream
+ * @method string getStartTime() Obtain Start time of the live streaming recording file in [ISO date format](https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
+ * @method void setStartTime(string $StartTime) Set Start time of the live streaming recording file in [ISO date format](https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
+ * @method string getEndTime() Obtain End time of the live streaming recording file in [ISO date format](https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
+ * @method void setEndTime(string $EndTime) Set End time of the live streaming recording file in [ISO date format](https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
  */
 class LiveRecordFile extends AbstractModel
 {
     /**
-     * @var string The URL of the recording file.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Live recording file URL
      */
     public $Url;
 
     /**
-     * @var integer The size of the recording file.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Live recording file size
      */
     public $Size;
 
     /**
-     * @var integer The duration of the recording file.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Recording file duration of live stream
      */
     public $Duration;
 
     /**
-     * @var string The recording start time in [ISO date format](https://intl.cloud.tencent.com/document/product/862/37710?from_cn_redirect=1#52).
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Start time of the live streaming recording file in [ISO date format](https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
      */
     public $StartTime;
 
     /**
-     * @var string The recording end time in [ISO date format](https://intl.cloud.tencent.com/document/product/862/37710?from_cn_redirect=1#52).
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string End time of the live streaming recording file in [ISO date format](https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
      */
     public $EndTime;
 
     /**
-     * @param string $Url The URL of the recording file.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $Size The size of the recording file.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $Duration The duration of the recording file.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $StartTime The recording start time in [ISO date format](https://intl.cloud.tencent.com/document/product/862/37710?from_cn_redirect=1#52).
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $EndTime The recording end time in [ISO date format](https://intl.cloud.tencent.com/document/product/862/37710?from_cn_redirect=1#52).
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $Url Live recording file URL
+     * @param integer $Size Live recording file size
+     * @param integer $Duration Recording file duration of live stream
+     * @param string $StartTime Start time of the live streaming recording file in [ISO date format](https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
+     * @param string $EndTime End time of the live streaming recording file in [ISO date format](https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
      */
     function __construct()
     {

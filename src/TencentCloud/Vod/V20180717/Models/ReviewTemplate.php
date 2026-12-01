@@ -18,76 +18,76 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The details of a moderation template.
+ * Moderation template details
  *
- * @method integer getDefinition() Obtain The unique ID of the moderation template.
- * @method void setDefinition(integer $Definition) Set The unique ID of the moderation template.
- * @method string getName() Obtain The template name.
- * @method void setName(string $Name) Set The template name.
- * @method string getComment() Obtain The template description.
- * @method void setComment(string $Comment) Set The template description.
- * @method string getType() Obtain The template type. Valid values:
-<li>Preset</li>
-<li>Custom</li>
- * @method void setType(string $Type) Set The template type. Valid values:
-<li>Preset</li>
-<li>Custom</li>
- * @method array getLabels() Obtain The violation labels used.
- * @method void setLabels(array $Labels) Set The violation labels used.
- * @method string getCreateTime() Obtain The template creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setCreateTime(string $CreateTime) Set The template creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method string getUpdateTime() Obtain The last updated time of the template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setUpdateTime(string $UpdateTime) Set The last updated time of the template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method integer getDefinition() Obtain Unique tag of the moderation template.
+ * @method void setDefinition(integer $Definition) Set Unique tag of the moderation template.
+ * @method string getName() Obtain Template Name
+ * @method void setName(string $Name) Set Template Name
+ * @method string getComment() Obtain Template description information.
+ * @method void setComment(string $Comment) Set Template description information.
+ * @method string getType() Obtain Template type. Available values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
+ * @method void setType(string $Type) Set Template type. Available values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
+ * @method array getLabels() Obtain List of violation labels to return.
+ * @method void setLabels(array $Labels) Set List of violation labels to return.
+ * @method string getCreateTime() Obtain Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setCreateTime(string $CreateTime) Set Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getUpdateTime() Obtain Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setUpdateTime(string $UpdateTime) Set Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class ReviewTemplate extends AbstractModel
 {
     /**
-     * @var integer The unique ID of the moderation template.
+     * @var integer Unique tag of the moderation template.
      */
     public $Definition;
 
     /**
-     * @var string The template name.
+     * @var string Template Name
      */
     public $Name;
 
     /**
-     * @var string The template description.
+     * @var string Template description information.
      */
     public $Comment;
 
     /**
-     * @var string The template type. Valid values:
-<li>Preset</li>
-<li>Custom</li>
+     * @var string Template type. Available values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
      */
     public $Type;
 
     /**
-     * @var array The violation labels used.
+     * @var array List of violation labels to return.
      */
     public $Labels;
 
     /**
-     * @var string The template creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $CreateTime;
 
     /**
-     * @var string The last updated time of the template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $UpdateTime;
 
     /**
-     * @param integer $Definition The unique ID of the moderation template.
-     * @param string $Name The template name.
-     * @param string $Comment The template description.
-     * @param string $Type The template type. Valid values:
-<li>Preset</li>
-<li>Custom</li>
-     * @param array $Labels The violation labels used.
-     * @param string $CreateTime The template creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param string $UpdateTime The last updated time of the template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param integer $Definition Unique tag of the moderation template.
+     * @param string $Name Template Name
+     * @param string $Comment Template description information.
+     * @param string $Type Template type. Available values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
+     * @param array $Labels List of violation labels to return.
+     * @param string $CreateTime Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $UpdateTime Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

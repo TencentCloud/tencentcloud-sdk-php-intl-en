@@ -18,36 +18,52 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Domain name HTTPS acceleration configuration. This is disabled by default.
+ * https acceleration configuration for the domain name. Disabled by default.
  *
- * @method string getSwitch() Obtain https configuration switch, value: <li>on: on; </li> <li>off: off. </li>
- * @method void setSwitch(string $Switch) Set https configuration switch, value: <li>on: on; </li> <li>off: off. </li>
- * @method string getHttp2() Obtain http2 configuration switch, value: <li>on: on; </li> <li>off: off. </li>
- * @method void setHttp2(string $Http2) Set http2 configuration switch, value: <li>on: on; </li> <li>off: off. </li>
- * @method CDNCertInfo getCertInfo() Obtain Server certificate configuration information
- * @method void setCertInfo(CDNCertInfo $CertInfo) Set Server certificate configuration information
+ * @method string getSwitch() Obtain https configuration switch. Value:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+ * @method void setSwitch(string $Switch) Set https configuration switch. Value:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+ * @method string getHttp2() Obtain http/2 configuration switch. Value:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+ * @method void setHttp2(string $Http2) Set http/2 configuration switch. Value:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+ * @method CDNCertInfo getCertInfo() Obtain Certificate configuration information.
+ * @method void setCertInfo(CDNCertInfo $CertInfo) Set Certificate configuration information.
  */
 class Https extends AbstractModel
 {
     /**
-     * @var string https configuration switch, value: <li>on: on; </li> <li>off: off. </li>
+     * @var string https configuration switch. Value:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
      */
     public $Switch;
 
     /**
-     * @var string http2 configuration switch, value: <li>on: on; </li> <li>off: off. </li>
+     * @var string http/2 configuration switch. Value:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
      */
     public $Http2;
 
     /**
-     * @var CDNCertInfo Server certificate configuration information
+     * @var CDNCertInfo Certificate configuration information.
      */
     public $CertInfo;
 
     /**
-     * @param string $Switch https configuration switch, value: <li>on: on; </li> <li>off: off. </li>
-     * @param string $Http2 http2 configuration switch, value: <li>on: on; </li> <li>off: off. </li>
-     * @param CDNCertInfo $CertInfo Server certificate configuration information
+     * @param string $Switch https configuration switch. Value:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+     * @param string $Http2 http/2 configuration switch. Value:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+     * @param CDNCertInfo $CertInfo Certificate configuration information.
      */
     function __construct()
     {

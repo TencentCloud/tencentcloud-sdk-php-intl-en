@@ -18,160 +18,164 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Audio stream configuration parameter
+ * Audio stream configuration parameters
  *
- * @method string getCodec() Obtain The audio codec.
-If `Container` is `mp3`, the valid value is:
-<li>`libmp3lame`</li>
-If `Container` is `ogg` or `flac`, the valid value is:
-<li>`flac`</li>
-If `Container` is `m4a`, the valid values are:
-<li>`libfdk_aac`</li>
-<li>`libmp3lame`</li>
-<li>`ac3`</li>
-If `Container` is `mp4` or `flv`, the valid values are:
-<li>`libfdk_aac` (Recommended for MP4)</li>
-<li>`libmp3lame` (Recommended for FLV)</li>
-<li>`mp2`</li>
-If `Container` is `hls`, the valid value is:
-<li>`libfdk_aac`</li>
-If `Format` is `HLS` or `MPEG-DASH`, the valid value is:
-<li>`libfdk_aac`</li>
-If `Container` is `wav`, the valid value is:
-<li>`pcm16`</li>
- * @method void setCodec(string $Codec) Set The audio codec.
-If `Container` is `mp3`, the valid value is:
-<li>`libmp3lame`</li>
-If `Container` is `ogg` or `flac`, the valid value is:
-<li>`flac`</li>
-If `Container` is `m4a`, the valid values are:
-<li>`libfdk_aac`</li>
-<li>`libmp3lame`</li>
-<li>`ac3`</li>
-If `Container` is `mp4` or `flv`, the valid values are:
-<li>`libfdk_aac` (Recommended for MP4)</li>
-<li>`libmp3lame` (Recommended for FLV)</li>
-<li>`mp2`</li>
-If `Container` is `hls`, the valid value is:
-<li>`libfdk_aac`</li>
-If `Format` is `HLS` or `MPEG-DASH`, the valid value is:
-<li>`libfdk_aac`</li>
-If `Container` is `wav`, the valid value is:
-<li>`pcm16`</li>
- * @method integer getBitrate() Obtain Audio stream bitrate in Kbps. Value range: 0 and [26, 256].
-If the value is 0, the bitrate of the audio stream will be the same as that of the original audio.
- * @method void setBitrate(integer $Bitrate) Set Audio stream bitrate in Kbps. Value range: 0 and [26, 256].
-If the value is 0, the bitrate of the audio stream will be the same as that of the original audio.
- * @method integer getSampleRate() Obtain The audio sample rate. Valid values:
-<li>`16000` (valid only if `Codec` is `pcm16`)</li>
-<li>`32000`</li>
-<li>`44100`</li>
-<li>`48000`</li>
+ * @method string getCodec() Obtain Audio stream encoding format.
+When the outer parameter Container is mp3, optional values:
+<li>libmp3lame.</li>
+When the outer parameter Container is ogg or flac, optional values:
+<li>flac.</li>
+When the outer parameter Container is m4a, valid values are:
+<li>libfdk_aac;</li>
+<li>libmp3lame;</li>
+<li>ac3.</li>
+When the outer parameter Container is mp4 or flv, valid values are:
+<li>libfdk_aac: more suitable for mp4;</li>
+<li>libmp3lame: more suitable for flv;</li>
+<li>mp2.</li>
+When the outer parameter Container is hls, valid values are:
+<li>libfdk_aac.</li>
+When the outer parameter Format is HLS or MPEG-DASH, valid values are:
+<li>libfdk_aac.</li>
+When the outer parameter Container is wav, valid values are:
+<li>pcm16.</li>
+ * @method void setCodec(string $Codec) Set Audio stream encoding format.
+When the outer parameter Container is mp3, optional values:
+<li>libmp3lame.</li>
+When the outer parameter Container is ogg or flac, optional values:
+<li>flac.</li>
+When the outer parameter Container is m4a, valid values are:
+<li>libfdk_aac;</li>
+<li>libmp3lame;</li>
+<li>ac3.</li>
+When the outer parameter Container is mp4 or flv, valid values are:
+<li>libfdk_aac: more suitable for mp4;</li>
+<li>libmp3lame: more suitable for flv;</li>
+<li>mp2.</li>
+When the outer parameter Container is hls, valid values are:
+<li>libfdk_aac.</li>
+When the outer parameter Format is HLS or MPEG-DASH, valid values are:
+<li>libfdk_aac.</li>
+When the outer parameter Container is wav, valid values are:
+<li>pcm16.</li>
+ * @method integer getBitrate() Obtain Bitrate of the audio stream. Value range: 0 and [26, 256]. Unit: kbps.
+When the value is 0, it means VOD automatically sets the bitrate.
+ * @method void setBitrate(integer $Bitrate) Set Bitrate of the audio stream. Value range: 0 and [26, 256]. Unit: kbps.
+When the value is 0, it means VOD automatically sets the bitrate.
+ * @method integer getSampleRate() Obtain Sampling rate of the audio stream. Available values:
+<li>16000. This is selectable only when Codec is pcm16.</li>
+<li>32000</li>
+<li>44100</li>
+<li>48000</li>
 Unit: Hz.
- * @method void setSampleRate(integer $SampleRate) Set The audio sample rate. Valid values:
-<li>`16000` (valid only if `Codec` is `pcm16`)</li>
-<li>`32000`</li>
-<li>`44100`</li>
-<li>`48000`</li>
+ * @method void setSampleRate(integer $SampleRate) Set Sampling rate of the audio stream. Available values:
+<li>16000. This is selectable only when Codec is pcm16.</li>
+<li>32000</li>
+<li>44100</li>
+<li>48000</li>
 Unit: Hz.
- * @method integer getAudioChannel() Obtain Audio channel system. Valid values:
-<li>1: mono-channel</li>
-<li>2: dual-channel</li>
-<li>6: stereo</li>
-You cannot set the sound channel as stereo for media files in container formats for audios (FLAC, OGG, MP3, M4A).
-Default value: 2
- * @method void setAudioChannel(integer $AudioChannel) Set Audio channel system. Valid values:
-<li>1: mono-channel</li>
-<li>2: dual-channel</li>
-<li>6: stereo</li>
-You cannot set the sound channel as stereo for media files in container formats for audios (FLAC, OGG, MP3, M4A).
-Default value: 2
+ * @method integer getAudioChannel() Obtain Audio channel. Valid values:
+<li>1: single channel.</li>
+<li>2: dual channel.</li>
+<li>6: Stereo</li>
+<li>0: The number of audio channels remains the same as the original audio</li>
+When the media encapsulation format is audio (flac, ogg, mp3, and m4a), the number of channels cannot be set to stereo.
+Default value: 2.
+ * @method void setAudioChannel(integer $AudioChannel) Set Audio channel. Valid values:
+<li>1: single channel.</li>
+<li>2: dual channel.</li>
+<li>6: Stereo</li>
+<li>0: The number of audio channels remains the same as the original audio</li>
+When the media encapsulation format is audio (flac, ogg, mp3, and m4a), the number of channels cannot be set to stereo.
+Default value: 2.
  */
 class AudioTemplateInfo extends AbstractModel
 {
     /**
-     * @var string The audio codec.
-If `Container` is `mp3`, the valid value is:
-<li>`libmp3lame`</li>
-If `Container` is `ogg` or `flac`, the valid value is:
-<li>`flac`</li>
-If `Container` is `m4a`, the valid values are:
-<li>`libfdk_aac`</li>
-<li>`libmp3lame`</li>
-<li>`ac3`</li>
-If `Container` is `mp4` or `flv`, the valid values are:
-<li>`libfdk_aac` (Recommended for MP4)</li>
-<li>`libmp3lame` (Recommended for FLV)</li>
-<li>`mp2`</li>
-If `Container` is `hls`, the valid value is:
-<li>`libfdk_aac`</li>
-If `Format` is `HLS` or `MPEG-DASH`, the valid value is:
-<li>`libfdk_aac`</li>
-If `Container` is `wav`, the valid value is:
-<li>`pcm16`</li>
+     * @var string Audio stream encoding format.
+When the outer parameter Container is mp3, optional values:
+<li>libmp3lame.</li>
+When the outer parameter Container is ogg or flac, optional values:
+<li>flac.</li>
+When the outer parameter Container is m4a, valid values are:
+<li>libfdk_aac;</li>
+<li>libmp3lame;</li>
+<li>ac3.</li>
+When the outer parameter Container is mp4 or flv, valid values are:
+<li>libfdk_aac: more suitable for mp4;</li>
+<li>libmp3lame: more suitable for flv;</li>
+<li>mp2.</li>
+When the outer parameter Container is hls, valid values are:
+<li>libfdk_aac.</li>
+When the outer parameter Format is HLS or MPEG-DASH, valid values are:
+<li>libfdk_aac.</li>
+When the outer parameter Container is wav, valid values are:
+<li>pcm16.</li>
      */
     public $Codec;
 
     /**
-     * @var integer Audio stream bitrate in Kbps. Value range: 0 and [26, 256].
-If the value is 0, the bitrate of the audio stream will be the same as that of the original audio.
+     * @var integer Bitrate of the audio stream. Value range: 0 and [26, 256]. Unit: kbps.
+When the value is 0, it means VOD automatically sets the bitrate.
      */
     public $Bitrate;
 
     /**
-     * @var integer The audio sample rate. Valid values:
-<li>`16000` (valid only if `Codec` is `pcm16`)</li>
-<li>`32000`</li>
-<li>`44100`</li>
-<li>`48000`</li>
+     * @var integer Sampling rate of the audio stream. Available values:
+<li>16000. This is selectable only when Codec is pcm16.</li>
+<li>32000</li>
+<li>44100</li>
+<li>48000</li>
 Unit: Hz.
      */
     public $SampleRate;
 
     /**
-     * @var integer Audio channel system. Valid values:
-<li>1: mono-channel</li>
-<li>2: dual-channel</li>
-<li>6: stereo</li>
-You cannot set the sound channel as stereo for media files in container formats for audios (FLAC, OGG, MP3, M4A).
-Default value: 2
+     * @var integer Audio channel. Valid values:
+<li>1: single channel.</li>
+<li>2: dual channel.</li>
+<li>6: Stereo</li>
+<li>0: The number of audio channels remains the same as the original audio</li>
+When the media encapsulation format is audio (flac, ogg, mp3, and m4a), the number of channels cannot be set to stereo.
+Default value: 2.
      */
     public $AudioChannel;
 
     /**
-     * @param string $Codec The audio codec.
-If `Container` is `mp3`, the valid value is:
-<li>`libmp3lame`</li>
-If `Container` is `ogg` or `flac`, the valid value is:
-<li>`flac`</li>
-If `Container` is `m4a`, the valid values are:
-<li>`libfdk_aac`</li>
-<li>`libmp3lame`</li>
-<li>`ac3`</li>
-If `Container` is `mp4` or `flv`, the valid values are:
-<li>`libfdk_aac` (Recommended for MP4)</li>
-<li>`libmp3lame` (Recommended for FLV)</li>
-<li>`mp2`</li>
-If `Container` is `hls`, the valid value is:
-<li>`libfdk_aac`</li>
-If `Format` is `HLS` or `MPEG-DASH`, the valid value is:
-<li>`libfdk_aac`</li>
-If `Container` is `wav`, the valid value is:
-<li>`pcm16`</li>
-     * @param integer $Bitrate Audio stream bitrate in Kbps. Value range: 0 and [26, 256].
-If the value is 0, the bitrate of the audio stream will be the same as that of the original audio.
-     * @param integer $SampleRate The audio sample rate. Valid values:
-<li>`16000` (valid only if `Codec` is `pcm16`)</li>
-<li>`32000`</li>
-<li>`44100`</li>
-<li>`48000`</li>
+     * @param string $Codec Audio stream encoding format.
+When the outer parameter Container is mp3, optional values:
+<li>libmp3lame.</li>
+When the outer parameter Container is ogg or flac, optional values:
+<li>flac.</li>
+When the outer parameter Container is m4a, valid values are:
+<li>libfdk_aac;</li>
+<li>libmp3lame;</li>
+<li>ac3.</li>
+When the outer parameter Container is mp4 or flv, valid values are:
+<li>libfdk_aac: more suitable for mp4;</li>
+<li>libmp3lame: more suitable for flv;</li>
+<li>mp2.</li>
+When the outer parameter Container is hls, valid values are:
+<li>libfdk_aac.</li>
+When the outer parameter Format is HLS or MPEG-DASH, valid values are:
+<li>libfdk_aac.</li>
+When the outer parameter Container is wav, valid values are:
+<li>pcm16.</li>
+     * @param integer $Bitrate Bitrate of the audio stream. Value range: 0 and [26, 256]. Unit: kbps.
+When the value is 0, it means VOD automatically sets the bitrate.
+     * @param integer $SampleRate Sampling rate of the audio stream. Available values:
+<li>16000. This is selectable only when Codec is pcm16.</li>
+<li>32000</li>
+<li>44100</li>
+<li>48000</li>
 Unit: Hz.
-     * @param integer $AudioChannel Audio channel system. Valid values:
-<li>1: mono-channel</li>
-<li>2: dual-channel</li>
-<li>6: stereo</li>
-You cannot set the sound channel as stereo for media files in container formats for audios (FLAC, OGG, MP3, M4A).
-Default value: 2
+     * @param integer $AudioChannel Audio channel. Valid values:
+<li>1: single channel.</li>
+<li>2: dual channel.</li>
+<li>6: Stereo</li>
+<li>0: The number of audio channels remains the same as the original audio</li>
+When the media encapsulation format is audio (flac, ogg, mp3, and m4a), the number of channels cannot be set to stereo.
+Default value: 2.
      */
     function __construct()
     {

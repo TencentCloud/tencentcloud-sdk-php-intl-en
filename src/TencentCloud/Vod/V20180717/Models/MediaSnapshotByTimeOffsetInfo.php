@@ -18,24 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of time point screenshot in VOD file
+ * Screenshot information of a VOD file at the specified time point
  *
- * @method array getSnapshotByTimeOffsetSet() Obtain Information set of time point screenshots with a specified specification. Currently, there can be only one set of screenshots for each specification.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setSnapshotByTimeOffsetSet(array $SnapshotByTimeOffsetSet) Set Information set of time point screenshots with a specified specification. Currently, there can be only one set of screenshots for each specification.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method array getSnapshotByTimeOffsetSet() Obtain Collection of screenshot information at the specified time point for a specific specification. Currently, each specification can have only one set of screenshots.
+ * @method void setSnapshotByTimeOffsetSet(array $SnapshotByTimeOffsetSet) Set Collection of screenshot information at the specified time point for a specific specification. Currently, each specification can have only one set of screenshots.
  */
 class MediaSnapshotByTimeOffsetInfo extends AbstractModel
 {
     /**
-     * @var array Information set of time point screenshots with a specified specification. Currently, there can be only one set of screenshots for each specification.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array Collection of screenshot information at the specified time point for a specific specification. Currently, each specification can have only one set of screenshots.
      */
     public $SnapshotByTimeOffsetSet;
 
     /**
-     * @param array $SnapshotByTimeOffsetSet Information set of time point screenshots with a specified specification. Currently, there can be only one set of screenshots for each specification.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param array $SnapshotByTimeOffsetSet Collection of screenshot information at the specified time point for a specific specification. Currently, each specification can have only one set of screenshots.
      */
     function __construct()
     {

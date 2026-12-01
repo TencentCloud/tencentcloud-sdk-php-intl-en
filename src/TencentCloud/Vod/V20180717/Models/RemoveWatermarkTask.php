@@ -18,112 +18,104 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of a watermark removal task. This parameter is valid only if `TaskType` is `RemoveWatermark`.
+ * Intelligent watermark removal task information. This field has a value only when TaskType is RemoveWatermark.
  *
- * @method string getTaskId() Obtain The task ID.
- * @method void setTaskId(string $TaskId) Set The task ID.
- * @method string getStatus() Obtain The task flow status. Valid values:
-<li>PROCESSING</li>
-<li>FINISH</li>
- * @method void setStatus(string $Status) Set The task flow status. Valid values:
-<li>PROCESSING</li>
-<li>FINISH</li>
- * @method string getErrCodeExt() Obtain Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video processing error codes](https://intl.cloud.tencent.com/document/product/266/39145?lang=en&pg=#video-processing).
- * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video processing error codes](https://intl.cloud.tencent.com/document/product/266/39145?lang=en&pg=#video-processing).
- * @method integer getErrCode() Obtain Error code. 0: Successful; other values: Failed.
-<li>40000: Invalid input parameter.</li>
-<li>60000: Source file error (e.g., video data is corrupted).</li>
-<li>70000: Internal server error. Please try again.</li>
- * @method void setErrCode(integer $ErrCode) Set Error code. 0: Successful; other values: Failed.
-<li>40000: Invalid input parameter.</li>
-<li>60000: Source file error (e.g., video data is corrupted).</li>
-<li>70000: Internal server error. Please try again.</li>
- * @method string getMessage() Obtain The error message.
- * @method void setMessage(string $Message) Set The error message.
- * @method RemoveWaterMarkTaskInput getInput() Obtain The input of a watermark removal task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setInput(RemoveWaterMarkTaskInput $Input) Set The input of a watermark removal task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method RemoveWaterMarkTaskOutput getOutput() Obtain The output of a watermark removal task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setOutput(RemoveWaterMarkTaskOutput $Output) Set The output of a watermark removal task.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getSessionId() Obtain The session ID, which is used for de-duplication. If there was a request with the same session ID in the last seven days, an error will be returned for the current request. The session ID can contain up to 50 characters. If you do not pass this parameter or pass in an empty string, duplicate sessions will not be identified.
- * @method void setSessionId(string $SessionId) Set The session ID, which is used for de-duplication. If there was a request with the same session ID in the last seven days, an error will be returned for the current request. The session ID can contain up to 50 characters. If you do not pass this parameter or pass in an empty string, duplicate sessions will not be identified.
- * @method string getSessionContext() Obtain The source context, which is used to pass through user request information. The `ProcedureStateChanged` callback will return the value of this parameter. It can contain up to 1,000 characters.
- * @method void setSessionContext(string $SessionContext) Set The source context, which is used to pass through user request information. The `ProcedureStateChanged` callback will return the value of this parameter. It can contain up to 1,000 characters.
+ * @method string getTaskId() Obtain Task ID.
+ * @method void setTaskId(string $TaskId) Set Task ID.
+ * @method string getStatus() Obtain Task flow status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+ * @method void setStatus(string $Status) Set Task flow status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+ * @method string getErrCodeExt() Obtain Error code. An empty string indicates success, and additional values indicate failure. For values, see [video processing error code](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81) list.
+ * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success, and additional values indicate failure. For values, see [video processing error code](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81) list.
+ * @method integer getErrCode() Obtain Error code. 0 indicates success, and other values indicate failure:
+<li>40000: invalid parameters. Check the input parameters;</li>
+<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
+<li>70000: internal service error. Retry is recommended.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates success, and other values indicate failure:
+<li>40000: invalid parameters. Check the input parameters;</li>
+<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
+<li>70000: internal service error. Retry is recommended.</li>
+ * @method string getMessage() Obtain Error message.
+ * @method void setMessage(string $Message) Set Error message.
+ * @method RemoveWaterMarkTaskInput getInput() Obtain Input for the intelligent watermark removal task.
+ * @method void setInput(RemoveWaterMarkTaskInput $Input) Set Input for the intelligent watermark removal task.
+ * @method RemoveWaterMarkTaskOutput getOutput() Obtain Output of the intelligent watermark removal task.
+ * @method void setOutput(RemoveWaterMarkTaskOutput $Output) Set Output of the intelligent watermark removal task.
+ * @method string getSessionId() Obtain An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+ * @method void setSessionId(string $SessionId) Set An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+ * @method string getSessionContext() Obtain Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
+ * @method void setSessionContext(string $SessionContext) Set Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
  */
 class RemoveWatermarkTask extends AbstractModel
 {
     /**
-     * @var string The task ID.
+     * @var string Task ID.
      */
     public $TaskId;
 
     /**
-     * @var string The task flow status. Valid values:
-<li>PROCESSING</li>
-<li>FINISH</li>
+     * @var string Task flow status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
      */
     public $Status;
 
     /**
-     * @var string Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video processing error codes](https://intl.cloud.tencent.com/document/product/266/39145?lang=en&pg=#video-processing).
+     * @var string Error code. An empty string indicates success, and additional values indicate failure. For values, see [video processing error code](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81) list.
      */
     public $ErrCodeExt;
 
     /**
-     * @var integer Error code. 0: Successful; other values: Failed.
-<li>40000: Invalid input parameter.</li>
-<li>60000: Source file error (e.g., video data is corrupted).</li>
-<li>70000: Internal server error. Please try again.</li>
+     * @var integer Error code. 0 indicates success, and other values indicate failure:
+<li>40000: invalid parameters. Check the input parameters;</li>
+<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
+<li>70000: internal service error. Retry is recommended.</li>
      */
     public $ErrCode;
 
     /**
-     * @var string The error message.
+     * @var string Error message.
      */
     public $Message;
 
     /**
-     * @var RemoveWaterMarkTaskInput The input of a watermark removal task.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var RemoveWaterMarkTaskInput Input for the intelligent watermark removal task.
      */
     public $Input;
 
     /**
-     * @var RemoveWaterMarkTaskOutput The output of a watermark removal task.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var RemoveWaterMarkTaskOutput Output of the intelligent watermark removal task.
      */
     public $Output;
 
     /**
-     * @var string The session ID, which is used for de-duplication. If there was a request with the same session ID in the last seven days, an error will be returned for the current request. The session ID can contain up to 50 characters. If you do not pass this parameter or pass in an empty string, duplicate sessions will not be identified.
+     * @var string An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
      */
     public $SessionId;
 
     /**
-     * @var string The source context, which is used to pass through user request information. The `ProcedureStateChanged` callback will return the value of this parameter. It can contain up to 1,000 characters.
+     * @var string Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
      */
     public $SessionContext;
 
     /**
-     * @param string $TaskId The task ID.
-     * @param string $Status The task flow status. Valid values:
-<li>PROCESSING</li>
-<li>FINISH</li>
-     * @param string $ErrCodeExt Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video processing error codes](https://intl.cloud.tencent.com/document/product/266/39145?lang=en&pg=#video-processing).
-     * @param integer $ErrCode Error code. 0: Successful; other values: Failed.
-<li>40000: Invalid input parameter.</li>
-<li>60000: Source file error (e.g., video data is corrupted).</li>
-<li>70000: Internal server error. Please try again.</li>
-     * @param string $Message The error message.
-     * @param RemoveWaterMarkTaskInput $Input The input of a watermark removal task.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param RemoveWaterMarkTaskOutput $Output The output of a watermark removal task.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $SessionId The session ID, which is used for de-duplication. If there was a request with the same session ID in the last seven days, an error will be returned for the current request. The session ID can contain up to 50 characters. If you do not pass this parameter or pass in an empty string, duplicate sessions will not be identified.
-     * @param string $SessionContext The source context, which is used to pass through user request information. The `ProcedureStateChanged` callback will return the value of this parameter. It can contain up to 1,000 characters.
+     * @param string $TaskId Task ID.
+     * @param string $Status Task flow status. Valid values:
+<li>PROCESSING: Processing;</li>
+<li>FINISH: completed</li>
+     * @param string $ErrCodeExt Error code. An empty string indicates success, and additional values indicate failure. For values, see [video processing error code](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81) list.
+     * @param integer $ErrCode Error code. 0 indicates success, and other values indicate failure:
+<li>40000: invalid parameters. Check the input parameters;</li>
+<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
+<li>70000: internal service error. Retry is recommended.</li>
+     * @param string $Message Error message.
+     * @param RemoveWaterMarkTaskInput $Input Input for the intelligent watermark removal task.
+     * @param RemoveWaterMarkTaskOutput $Output Output of the intelligent watermark removal task.
+     * @param string $SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * @param string $SessionContext Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
      */
     function __construct()
     {

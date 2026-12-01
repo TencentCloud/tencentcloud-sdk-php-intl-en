@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameter of an intelligent highlight generating task
+ * Intelligent highlight task control parameter
  *
- * @method string getSwitch() Obtain Switch of an intelligent highlight generating task. Valid values:
-<li>ON: enable an intelligent highlight generating task;</li>
-<li>OFF: disable an intelligent highlight generating task.</li>
- * @method void setSwitch(string $Switch) Set Switch of an intelligent highlight generating task. Valid values:
-<li>ON: enable an intelligent highlight generating task;</li>
-<li>OFF: disable an intelligent highlight generating task.</li>
+ * @method string getSwitch() Obtain Task switch for intelligent highlight. Available values:
+<li>ON: enable the intelligent highlight task;</li>
+<li>OFF: disables the intelligent highlight task.</li>
+ * @method void setSwitch(string $Switch) Set Task switch for intelligent highlight. Available values:
+<li>ON: enable the intelligent highlight task;</li>
+<li>OFF: disables the intelligent highlight task.</li>
  */
 class HighlightsConfigureInfo extends AbstractModel
 {
     /**
-     * @var string Switch of an intelligent highlight generating task. Valid values:
-<li>ON: enable an intelligent highlight generating task;</li>
-<li>OFF: disable an intelligent highlight generating task.</li>
+     * @var string Task switch for intelligent highlight. Available values:
+<li>ON: enable the intelligent highlight task;</li>
+<li>OFF: disables the intelligent highlight task.</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Switch of an intelligent highlight generating task. Valid values:
-<li>ON: enable an intelligent highlight generating task;</li>
-<li>OFF: disable an intelligent highlight generating task.</li>
+     * @param string $Switch Task switch for intelligent highlight. Available values:
+<li>ON: enable the intelligent highlight task;</li>
+<li>OFF: disables the intelligent highlight task.</li>
      */
     function __construct()
     {

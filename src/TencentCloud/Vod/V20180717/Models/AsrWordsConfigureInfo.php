@@ -18,40 +18,40 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Speech keyword recognition control parameter.
+ * Voice keyword recognition control parameters.
  *
- * @method string getSwitch() Obtain Switch of speech keyword recognition task. Valid values:
-<li>ON: enables speech keyword recognition task;</li>
-<li>OFF: disables speech keyword recognition task.</li>
- * @method void setSwitch(string $Switch) Set Switch of speech keyword recognition task. Valid values:
-<li>ON: enables speech keyword recognition task;</li>
-<li>OFF: disables speech keyword recognition task.</li>
- * @method array getLabelSet() Obtain Keyword filter tag, which specifies the keyword tag that needs to be returned. If this parameter is left empty, all results will be returned.
-There can be up to 10 tags, each with a length limit of 16 characters.
- * @method void setLabelSet(array $LabelSet) Set Keyword filter tag, which specifies the keyword tag that needs to be returned. If this parameter is left empty, all results will be returned.
-There can be up to 10 tags, each with a length limit of 16 characters.
+ * @method string getSwitch() Obtain Speech keyword recognition task switch. Available values:
+<li>ON: enable the speech keyword recognition task;</li>
+<li>OFF: disables the speech keyword recognition task.</li>
+ * @method void setSwitch(string $Switch) Set Speech keyword recognition task switch. Available values:
+<li>ON: enable the speech keyword recognition task;</li>
+<li>OFF: disables the speech keyword recognition task.</li>
+ * @method array getLabelSet() Obtain Tag for keyword-based filtering. Specify the tag of keywords to return. If this parameter is not specified or is empty, all results are returned.
+The number of tags can be up to 10, and each tag can contain up to 16 characters.
+ * @method void setLabelSet(array $LabelSet) Set Tag for keyword-based filtering. Specify the tag of keywords to return. If this parameter is not specified or is empty, all results are returned.
+The number of tags can be up to 10, and each tag can contain up to 16 characters.
  */
 class AsrWordsConfigureInfo extends AbstractModel
 {
     /**
-     * @var string Switch of speech keyword recognition task. Valid values:
-<li>ON: enables speech keyword recognition task;</li>
-<li>OFF: disables speech keyword recognition task.</li>
+     * @var string Speech keyword recognition task switch. Available values:
+<li>ON: enable the speech keyword recognition task;</li>
+<li>OFF: disables the speech keyword recognition task.</li>
      */
     public $Switch;
 
     /**
-     * @var array Keyword filter tag, which specifies the keyword tag that needs to be returned. If this parameter is left empty, all results will be returned.
-There can be up to 10 tags, each with a length limit of 16 characters.
+     * @var array Tag for keyword-based filtering. Specify the tag of keywords to return. If this parameter is not specified or is empty, all results are returned.
+The number of tags can be up to 10, and each tag can contain up to 16 characters.
      */
     public $LabelSet;
 
     /**
-     * @param string $Switch Switch of speech keyword recognition task. Valid values:
-<li>ON: enables speech keyword recognition task;</li>
-<li>OFF: disables speech keyword recognition task.</li>
-     * @param array $LabelSet Keyword filter tag, which specifies the keyword tag that needs to be returned. If this parameter is left empty, all results will be returned.
-There can be up to 10 tags, each with a length limit of 16 characters.
+     * @param string $Switch Speech keyword recognition task switch. Available values:
+<li>ON: enable the speech keyword recognition task;</li>
+<li>OFF: disables the speech keyword recognition task.</li>
+     * @param array $LabelSet Tag for keyword-based filtering. Specify the tag of keywords to return. If this parameter is not specified or is empty, all results are returned.
+The number of tags can be up to 10, and each tag can contain up to 16 characters.
      */
     function __construct()
     {

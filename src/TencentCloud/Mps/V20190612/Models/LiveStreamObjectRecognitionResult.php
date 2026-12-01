@@ -31,9 +31,7 @@ use TencentCloud\Common\AbstractModel;
  * @method array getAreaCoordSet() Obtain Zone coordinates of the recognition result. An array contains four elements: [x1, y1, x2, y2], representing the horizontal and vertical coordinates of the top-left and bottom-right corners, respectively.
  * @method void setAreaCoordSet(array $AreaCoordSet) Set Zone coordinates of the recognition result. An array contains four elements: [x1, y1, x2, y2], representing the horizontal and vertical coordinates of the top-left and bottom-right corners, respectively.
  * @method string getUrl() Obtain Screenshot link.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setUrl(string $Url) Set Screenshot link.
-Note: This field may return null, indicating that no valid values can be obtained.
  */
 class LiveStreamObjectRecognitionResult extends AbstractModel
 {
@@ -64,7 +62,6 @@ class LiveStreamObjectRecognitionResult extends AbstractModel
 
     /**
      * @var string Screenshot link.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $Url;
 
@@ -75,7 +72,6 @@ Note: This field may return null, indicating that no valid values can be obtaine
      * @param float $Confidence Confidence of a recognized segment. Value range: 0-100.
      * @param array $AreaCoordSet Zone coordinates of the recognition result. An array contains four elements: [x1, y1, x2, y2], representing the horizontal and vertical coordinates of the top-left and bottom-right corners, respectively.
      * @param string $Url Screenshot link.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     function __construct()
     {

@@ -21,61 +21,81 @@ use TencentCloud\Common\AbstractModel;
  * Smart subtitle task result.
  *
  * @method string getType() Obtain Task type. Valid values:
-<li>AsrFullTextRecognition: full speech recognition</li>
-<li>TransTextRecognition: speech translation</li>
+- AsrFullTextRecognition: full speech recognition.
+- TransTextRecognition: speech translation.
+- PureSubtitleTrans: pure subtitle translation.
+- OcrFullTextRecognition: text-based subtitle extraction.
  * @method void setType(string $Type) Set Task type. Valid values:
-<li>AsrFullTextRecognition: full speech recognition</li>
-<li>TransTextRecognition: speech translation</li>
+- AsrFullTextRecognition: full speech recognition.
+- TransTextRecognition: speech translation.
+- PureSubtitleTrans: pure subtitle translation.
+- OcrFullTextRecognition: text-based subtitle extraction.
  * @method SmartSubtitleTaskAsrFullTextResult getAsrFullTextTask() Obtain Full speech recognition result. When Type is
- set to AsrFullTextRecognition, this parameter takes effect.
-Note: This field may return null, indicating that no valid value can be obtained.
+Valid when AsrFullTextRecognition is set.
  * @method void setAsrFullTextTask(SmartSubtitleTaskAsrFullTextResult $AsrFullTextTask) Set Full speech recognition result. When Type is
- set to AsrFullTextRecognition, this parameter takes effect.
-Note: This field may return null, indicating that no valid value can be obtained.
+Valid when AsrFullTextRecognition is set.
  * @method SmartSubtitleTaskTransTextResult getTransTextTask() Obtain Translation result. When Type is
 
- set to TransTextRecognition, this parameter takes effect.
-Note: This field may return null, indicating that no valid value can be obtained.
+Valid when set to TransTextRecognition.
  * @method void setTransTextTask(SmartSubtitleTaskTransTextResult $TransTextTask) Set Translation result. When Type is
 
- set to TransTextRecognition, this parameter takes effect.
-Note: This field may return null, indicating that no valid value can be obtained.
+Valid when set to TransTextRecognition.
+ * @method PureSubtitleTransResult getPureSubtitleTransTask() Obtain The translation result of the pure subtitle file is returned when the translation type is PureSubtitleTrans.
+ * @method void setPureSubtitleTransTask(PureSubtitleTransResult $PureSubtitleTransTask) Set The translation result of the pure subtitle file is returned when the translation type is PureSubtitleTrans.
+ * @method SmartSubtitleTaskFullTextResult getOcrFullTextTask() Obtain Text-based subtitle extraction result. This field is valid when the value of Type is
+Valid when OcrFullTextRecognition is set.
+ * @method void setOcrFullTextTask(SmartSubtitleTaskFullTextResult $OcrFullTextTask) Set Text-based subtitle extraction result. This field is valid when the value of Type is
+Valid when OcrFullTextRecognition is set.
  */
 class SmartSubtitlesResult extends AbstractModel
 {
     /**
      * @var string Task type. Valid values:
-<li>AsrFullTextRecognition: full speech recognition</li>
-<li>TransTextRecognition: speech translation</li>
+- AsrFullTextRecognition: full speech recognition.
+- TransTextRecognition: speech translation.
+- PureSubtitleTrans: pure subtitle translation.
+- OcrFullTextRecognition: text-based subtitle extraction.
      */
     public $Type;
 
     /**
      * @var SmartSubtitleTaskAsrFullTextResult Full speech recognition result. When Type is
- set to AsrFullTextRecognition, this parameter takes effect.
-Note: This field may return null, indicating that no valid value can be obtained.
+Valid when AsrFullTextRecognition is set.
      */
     public $AsrFullTextTask;
 
     /**
      * @var SmartSubtitleTaskTransTextResult Translation result. When Type is
 
- set to TransTextRecognition, this parameter takes effect.
-Note: This field may return null, indicating that no valid value can be obtained.
+Valid when set to TransTextRecognition.
      */
     public $TransTextTask;
 
     /**
+     * @var PureSubtitleTransResult The translation result of the pure subtitle file is returned when the translation type is PureSubtitleTrans.
+     */
+    public $PureSubtitleTransTask;
+
+    /**
+     * @var SmartSubtitleTaskFullTextResult Text-based subtitle extraction result. This field is valid when the value of Type is
+Valid when OcrFullTextRecognition is set.
+     */
+    public $OcrFullTextTask;
+
+    /**
      * @param string $Type Task type. Valid values:
-<li>AsrFullTextRecognition: full speech recognition</li>
-<li>TransTextRecognition: speech translation</li>
+- AsrFullTextRecognition: full speech recognition.
+- TransTextRecognition: speech translation.
+- PureSubtitleTrans: pure subtitle translation.
+- OcrFullTextRecognition: text-based subtitle extraction.
      * @param SmartSubtitleTaskAsrFullTextResult $AsrFullTextTask Full speech recognition result. When Type is
- set to AsrFullTextRecognition, this parameter takes effect.
-Note: This field may return null, indicating that no valid value can be obtained.
+Valid when AsrFullTextRecognition is set.
      * @param SmartSubtitleTaskTransTextResult $TransTextTask Translation result. When Type is
 
- set to TransTextRecognition, this parameter takes effect.
-Note: This field may return null, indicating that no valid value can be obtained.
+Valid when set to TransTextRecognition.
+     * @param PureSubtitleTransResult $PureSubtitleTransTask The translation result of the pure subtitle file is returned when the translation type is PureSubtitleTrans.
+     * @param SmartSubtitleTaskFullTextResult $OcrFullTextTask Text-based subtitle extraction result. This field is valid when the value of Type is
+Valid when OcrFullTextRecognition is set.
      */
     function __construct()
     {
@@ -102,6 +122,16 @@ Note: This field may return null, indicating that no valid value can be obtained
         if (array_key_exists("TransTextTask",$param) and $param["TransTextTask"] !== null) {
             $this->TransTextTask = new SmartSubtitleTaskTransTextResult();
             $this->TransTextTask->deserialize($param["TransTextTask"]);
+        }
+
+        if (array_key_exists("PureSubtitleTransTask",$param) and $param["PureSubtitleTransTask"] !== null) {
+            $this->PureSubtitleTransTask = new PureSubtitleTransResult();
+            $this->PureSubtitleTransTask->deserialize($param["PureSubtitleTransTask"]);
+        }
+
+        if (array_key_exists("OcrFullTextTask",$param) and $param["OcrFullTextTask"] !== null) {
+            $this->OcrFullTextTask = new SmartSubtitleTaskFullTextResult();
+            $this->OcrFullTextTask->deserialize($param["OcrFullTextTask"]);
         }
     }
 }

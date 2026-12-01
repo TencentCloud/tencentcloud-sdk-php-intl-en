@@ -38,10 +38,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNotAfter(integer $NotAfter) Set Task stop timestamp. unix second-level timestamp.
  * @method integer getTries() Obtain Maximum attempts, 1-3 times.
  * @method void setTries(integer $Tries) Set Maximum attempts, 1-3 times.
- * @method array getVariables() Obtain Custom variables (supported only in advanced versions).
- * @method void setVariables(array $Variables) Set Custom variables (supported only in advanced versions).
- * @method string getUUI() Obtain UUI
- * @method void setUUI(string $UUI) Set UUI
+ * @method array getVariables() Obtain Custom variable (advanced edition support). using the same variable in the CalleeAttributes field will overwrite here.
+ * @method void setVariables(array $Variables) Set Custom variable (advanced edition support). using the same variable in the CalleeAttributes field will overwrite here.
+ * @method string getUUI() Obtain User-Defined data. specifies that using UUI in the CalleeAttributes field will overwrite here.
+ * @method void setUUI(string $UUI) Set User-Defined data. specifies that using UUI in the CalleeAttributes field will overwrite here.
  * @method array getCalleeAttributes() Obtain Property of the called.
  * @method void setCalleeAttributes(array $CalleeAttributes) Set Property of the called.
  * @method string getTimeZone() Obtain IANA time zone name. see https://datatracker.ietf.org/doc/html/draft-ietf-netmod-iana-timezones.
@@ -50,6 +50,20 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAvailableTime(array $AvailableTime) Set Available time period.
  * @method integer getAIAgentId() Obtain Intelligent agent ID. if not filled, IvrId needs to be filled.
  * @method void setAIAgentId(integer $AIAgentId) Set Intelligent agent ID. if not filled, IvrId needs to be filled.
+ * @method integer getRetryInterval() Obtain Retry interval for task failure. value range: 600-86400 seconds.
+ * @method void setRetryInterval(integer $RetryInterval) Set Retry interval for task failure. value range: 600-86400 seconds.
+ * @method integer getMaxRingTimeoutSecond() Obtain Maximum ringing duration. auto hang up when the duration threshold is reached. only own number supports this parameter.
+ * @method void setMaxRingTimeoutSecond(integer $MaxRingTimeoutSecond) Set Maximum ringing duration. auto hang up when the duration threshold is reached. only own number supports this parameter.
+ * @method array getRetryHangupTypes() Obtain <p>Retry according to the specified hang-up reasons (optional hang-up status codes: 202, 203, 204, 205, 206, 207, 208, 210, 212, 213, 215, 216, 217, 218, 219, 221, 222, 234). This only takes effect for tasks using AIAgentID. For the description of hang-up status codes</p>
+<p><a href="https://cloud.tencent.com/document/product/679/123938">see details</a></p>
+ * @method void setRetryHangupTypes(array $RetryHangupTypes) Set <p>Retry according to the specified hang-up reasons (optional hang-up status codes: 202, 203, 204, 205, 206, 207, 208, 210, 212, 213, 215, 216, 217, 218, 219, 221, 222, 234). This only takes effect for tasks using AIAgentID. For the description of hang-up status codes</p>
+<p><a href="https://cloud.tencent.com/document/product/679/123938">see details</a></p>
+ * @method array getRetryTags() Obtain Retry based on the specified post-dialogue tag. It only takes effect for AIAgentID tasks that use the dialogue model. Tag information can be queried in the agent configuration.
+ * @method void setRetryTags(array $RetryTags) Set Retry based on the specified post-dialogue tag. It only takes effect for AIAgentID tasks that use the dialogue model. Tag information can be queried in the agent configuration.
+ * @method array getAvailableWorkTimeConfig() Obtain <p>Effective working time configuration. It is recommended to use this field instead of the AvailableTime field. If both are used simultaneously, AvailableTime takes priority.</p>
+ * @method void setAvailableWorkTimeConfig(array $AvailableWorkTimeConfig) Set <p>Effective working time configuration. It is recommended to use this field instead of the AvailableTime field. If both are used simultaneously, AvailableTime takes priority.</p>
+ * @method array getTriggerStrategy() Obtain <p>Trigger Strategy</p>
+ * @method void setTriggerStrategy(array $TriggerStrategy) Set <p>Trigger Strategy</p>
  */
 class CreateAutoCalloutTaskRequest extends AbstractModel
 {
@@ -99,12 +113,12 @@ class CreateAutoCalloutTaskRequest extends AbstractModel
     public $Tries;
 
     /**
-     * @var array Custom variables (supported only in advanced versions).
+     * @var array Custom variable (advanced edition support). using the same variable in the CalleeAttributes field will overwrite here.
      */
     public $Variables;
 
     /**
-     * @var string UUI
+     * @var string User-Defined data. specifies that using UUI in the CalleeAttributes field will overwrite here.
      */
     public $UUI;
 
@@ -129,6 +143,37 @@ class CreateAutoCalloutTaskRequest extends AbstractModel
     public $AIAgentId;
 
     /**
+     * @var integer Retry interval for task failure. value range: 600-86400 seconds.
+     */
+    public $RetryInterval;
+
+    /**
+     * @var integer Maximum ringing duration. auto hang up when the duration threshold is reached. only own number supports this parameter.
+     */
+    public $MaxRingTimeoutSecond;
+
+    /**
+     * @var array <p>Retry according to the specified hang-up reasons (optional hang-up status codes: 202, 203, 204, 205, 206, 207, 208, 210, 212, 213, 215, 216, 217, 218, 219, 221, 222, 234). This only takes effect for tasks using AIAgentID. For the description of hang-up status codes</p>
+<p><a href="https://cloud.tencent.com/document/product/679/123938">see details</a></p>
+     */
+    public $RetryHangupTypes;
+
+    /**
+     * @var array Retry based on the specified post-dialogue tag. It only takes effect for AIAgentID tasks that use the dialogue model. Tag information can be queried in the agent configuration.
+     */
+    public $RetryTags;
+
+    /**
+     * @var array <p>Effective working time configuration. It is recommended to use this field instead of the AvailableTime field. If both are used simultaneously, AvailableTime takes priority.</p>
+     */
+    public $AvailableWorkTimeConfig;
+
+    /**
+     * @var array <p>Trigger Strategy</p>
+     */
+    public $TriggerStrategy;
+
+    /**
      * @param integer $SdkAppId Application id (required) can be found at https://console.cloud.tencent.com/ccc.
      * @param integer $NotBefore Task starting timestamp. unix second-level timestamp.
      * @param array $Callees List of called numbers.
@@ -138,12 +183,19 @@ class CreateAutoCalloutTaskRequest extends AbstractModel
      * @param string $Description <Task description>.
      * @param integer $NotAfter Task stop timestamp. unix second-level timestamp.
      * @param integer $Tries Maximum attempts, 1-3 times.
-     * @param array $Variables Custom variables (supported only in advanced versions).
-     * @param string $UUI UUI
+     * @param array $Variables Custom variable (advanced edition support). using the same variable in the CalleeAttributes field will overwrite here.
+     * @param string $UUI User-Defined data. specifies that using UUI in the CalleeAttributes field will overwrite here.
      * @param array $CalleeAttributes Property of the called.
      * @param string $TimeZone IANA time zone name. see https://datatracker.ietf.org/doc/html/draft-ietf-netmod-iana-timezones.
      * @param array $AvailableTime Available time period.
      * @param integer $AIAgentId Intelligent agent ID. if not filled, IvrId needs to be filled.
+     * @param integer $RetryInterval Retry interval for task failure. value range: 600-86400 seconds.
+     * @param integer $MaxRingTimeoutSecond Maximum ringing duration. auto hang up when the duration threshold is reached. only own number supports this parameter.
+     * @param array $RetryHangupTypes <p>Retry according to the specified hang-up reasons (optional hang-up status codes: 202, 203, 204, 205, 206, 207, 208, 210, 212, 213, 215, 216, 217, 218, 219, 221, 222, 234). This only takes effect for tasks using AIAgentID. For the description of hang-up status codes</p>
+<p><a href="https://cloud.tencent.com/document/product/679/123938">see details</a></p>
+     * @param array $RetryTags Retry based on the specified post-dialogue tag. It only takes effect for AIAgentID tasks that use the dialogue model. Tag information can be queried in the agent configuration.
+     * @param array $AvailableWorkTimeConfig <p>Effective working time configuration. It is recommended to use this field instead of the AvailableTime field. If both are used simultaneously, AvailableTime takes priority.</p>
+     * @param array $TriggerStrategy <p>Trigger Strategy</p>
      */
     function __construct()
     {
@@ -231,6 +283,45 @@ class CreateAutoCalloutTaskRequest extends AbstractModel
 
         if (array_key_exists("AIAgentId",$param) and $param["AIAgentId"] !== null) {
             $this->AIAgentId = $param["AIAgentId"];
+        }
+
+        if (array_key_exists("RetryInterval",$param) and $param["RetryInterval"] !== null) {
+            $this->RetryInterval = $param["RetryInterval"];
+        }
+
+        if (array_key_exists("MaxRingTimeoutSecond",$param) and $param["MaxRingTimeoutSecond"] !== null) {
+            $this->MaxRingTimeoutSecond = $param["MaxRingTimeoutSecond"];
+        }
+
+        if (array_key_exists("RetryHangupTypes",$param) and $param["RetryHangupTypes"] !== null) {
+            $this->RetryHangupTypes = $param["RetryHangupTypes"];
+        }
+
+        if (array_key_exists("RetryTags",$param) and $param["RetryTags"] !== null) {
+            $this->RetryTags = [];
+            foreach ($param["RetryTags"] as $key => $value){
+                $obj = new RetryTagItem();
+                $obj->deserialize($value);
+                array_push($this->RetryTags, $obj);
+            }
+        }
+
+        if (array_key_exists("AvailableWorkTimeConfig",$param) and $param["AvailableWorkTimeConfig"] !== null) {
+            $this->AvailableWorkTimeConfig = [];
+            foreach ($param["AvailableWorkTimeConfig"] as $key => $value){
+                $obj = new AvailableTimeConfig();
+                $obj->deserialize($value);
+                array_push($this->AvailableWorkTimeConfig, $obj);
+            }
+        }
+
+        if (array_key_exists("TriggerStrategy",$param) and $param["TriggerStrategy"] !== null) {
+            $this->TriggerStrategy = [];
+            foreach ($param["TriggerStrategy"] as $key => $value){
+                $obj = new TriggerStrategyItem();
+                $obj->deserialize($value);
+                array_push($this->TriggerStrategy, $obj);
+            }
         }
     }
 }

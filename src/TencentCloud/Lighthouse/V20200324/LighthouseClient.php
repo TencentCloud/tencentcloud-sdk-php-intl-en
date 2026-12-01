@@ -36,6 +36,8 @@ use TencentCloud\Lighthouse\V20200324\Models as Models;
 * This API is async. After the request is sent successfully, a `RequestId` will be returned. At this time, the operation is not completed immediately. The result of the instance operation can be queried by calling the `DescribeInstances` API. If the latest operation status (LatestOperationState) of the instance is `SUCCESS`, the operation is successful.
  * @method Models\AttachCcnResponse AttachCcn(Models\AttachCcnRequest $req) This API is used to associate a CCN instance.
  * @method Models\AttachDisksResponse AttachDisks(Models\AttachDisksRequest $req) This API is used to attach one or more cloud disks.
+ * @method Models\CancelShareBlueprintAcrossAccountsResponse CancelShareBlueprintAcrossAccounts(Models\CancelShareBlueprintAcrossAccountsRequest $req) This API is used to cancel image sharing across accounts.
+An image to be canceled sharing must be a custom image that is originally shared from another account to your account.
  * @method Models\CreateBlueprintResponse CreateBlueprint(Models\CreateBlueprintRequest $req) This API is used to create an image.
  * @method Models\CreateDisksResponse CreateDisks(Models\CreateDisksRequest $req) This API is used to create one or more cloud disks.
  * @method Models\CreateFirewallRulesResponse CreateFirewallRules(Models\CreateFirewallRulesRequest $req) This API is used to add a firewall rule on an instance.
@@ -80,7 +82,7 @@ The snapshot must be in `NORMAL` status. To query the status of a snapshot, you 
  * @method Models\DescribeFirewallRulesResponse DescribeFirewallRules(Models\DescribeFirewallRulesRequest $req) This API is used to query the firewall rules of an instance.
  * @method Models\DescribeFirewallRulesTemplateResponse DescribeFirewallRulesTemplate(Models\DescribeFirewallRulesTemplateRequest $req) This API is used to query a firewall rule template.
  * @method Models\DescribeGeneralResourceQuotasResponse DescribeGeneralResourceQuotas(Models\DescribeGeneralResourceQuotasRequest $req) This API is used to query the quota information of general resources.
- * @method Models\DescribeInstanceLoginKeyPairAttributeResponse DescribeInstanceLoginKeyPairAttribute(Models\DescribeInstanceLoginKeyPairAttributeRequest $req) This API is used to query the attributes of the default login key of an instance.
+ * @method Models\DescribeImagesToShareResponse DescribeImagesToShare(Models\DescribeImagesToShareRequest $req) This API is used to query the list of Cloud Virtual Machine (CVM) custom images and share the images to Tencent Cloud Lighthouse (Lighthouse).
  * @method Models\DescribeInstanceVncUrlResponse DescribeInstanceVncUrl(Models\DescribeInstanceVncUrlRequest $req) This API is used to query the URL for VNC login.
 
 * It does not support `STOPPED` CVMs.
@@ -95,12 +97,12 @@ After you get the value of `InstanceVncUrl`, you need to append `InstanceVncUrl=
 https://img.qcloud.com/qcloud/app/active_vnc/index.html?InstanceVncUrl=wss%3A%2F%2Fbjvnc.qcloud.com%3A26789%2Fvnc%3Fs%3DaHpjWnRVMFNhYmxKdDM5MjRHNlVTSVQwajNUSW0wb2tBbmFtREFCTmFrcy8vUUNPMG0wSHZNOUUxRm5PMmUzWmFDcWlOdDJIbUJxSTZDL0RXcHZxYnZZMmRkWWZWcEZia2lyb09XMzdKNmM9
 ```
 
- * @method Models\DescribeInstancesResponse DescribeInstances(Models\DescribeInstancesRequest $req) This API is used to query the details of one or multiple instances.
+ * @method Models\DescribeInstancesResponse DescribeInstances(Models\DescribeInstancesRequest $req) This API is used to query the detailed information of one or more instances.
 
-* You can query the details of an instance according to its ID, name, or private IP.
-* For more information on filters, please see [Filters](https://intl.cloud.tencent.com/document/product/1207/47576?from_cn_redirect=1#Filter).
-* If no parameter is defined, the status of a certain number of instances under the current account will be returned. The number is specified by `Limit` and is 20 by default.
-* The latest operation (LatestOperation) and the latest operation status (LatestOperationState) of the instance can be queried.
+* You can query the detailed information of instances by instance ID, instance name, or private IP of the instance.
+* For detailed filter information, see [Filters](https://www.tencentcloud.com/document/product/1207/47576?from_cn_redirect=1#Filter).
+* If the parameter is empty, a certain number of instances (the number specified by `Limit`, 20 by default) under the current user will be returned.
+* You can query the latest operation (LatestOperation) and the latest operation state (LatestOperationState) of an instance.
  * @method Models\DescribeInstancesDeniedActionsResponse DescribeInstancesDeniedActions(Models\DescribeInstancesDeniedActionsRequest $req) This API is used to query the list of operation limits of one or more instances.
  * @method Models\DescribeInstancesDiskNumResponse DescribeInstancesDiskNum(Models\DescribeInstancesDiskNumRequest $req) This API is used to query the number of cloud disks attached to instances.
  * @method Models\DescribeInstancesReturnableResponse DescribeInstancesReturnable(Models\DescribeInstancesReturnableRequest $req) This API is used to query whether the specified instance can be returned.
@@ -164,17 +166,22 @@ In the `FirewallRules` parameter:
 * For the `CidrBlock` field, you can enter any string that conforms to the CIDR format standard. Multi-Tenant network isolation rules take precedence over private network rules in the firewall.
 * For the `Action` field, you can enter only `ACCEPT` or `DROP`.
 * The length of the `FirewallRuleDescription` field cannot exceed 64 characters.
+ * @method Models\ModifyImageSharePermissionResponse ModifyImageSharePermission(Models\ModifyImageSharePermissionRequest $req) This API is used to share and cancel sharing of CVM custom images to the Lighthouse service.
+Sharing CVM images to Lighthouse requires the following conditions to be met:
+1. Images that have been shared cannot be shared again.
+2. Images imported from external sources are not supported for sharing.
+3. Full-instance images are not supported for sharing.
+4. Images need to support CloudInit to be eligible for sharing.
+5. The Platform and OsName of the images must meet the sharing conditions before the images are eligible for sharing.
+6. Only images in the NORMAL status are supported for sharing.
  * @method Models\ModifyInstancesAttributeResponse ModifyInstancesAttribute(Models\ModifyInstancesAttributeRequest $req) This API is used to modify an instance attribute. 
 * The instance name is used only for users’ convenience. 
 * Batch operations are supported. The maximum number of instances in each request is 100.
- * @method Models\ModifyInstancesBundleResponse ModifyInstancesBundle(Models\ModifyInstancesBundleRequest $req) This API is used change one or more Lighthouse instance bundles. 
-* Only `RUNNING` and `STOPPED` instances can be changed. 
-* Batch operations are supported. The maximum number of instances in each request is 30. 
-* This API is async. After the request is sent successfully, a `RequestId` will be returned. At this time, the operation is not completed immediately. The result of the instance operation can be queried by calling the `DescribeInstances` API. If the latest operation status (LatestOperationState) of the instance is `SUCCESS`, the operation is successful.
- * @method Models\ModifyInstancesLoginKeyPairAttributeResponse ModifyInstancesLoginKeyPairAttribute(Models\ModifyInstancesLoginKeyPairAttributeRequest $req) This API is used to set the attributes of the default login key pair of an instance.
-
-
- * @method Models\ModifyInstancesRenewFlagResponse ModifyInstancesRenewFlag(Models\ModifyInstancesRenewFlagRequest $req) This API is used to change the auto-renewal setting of monthly-subscribed instances. 
+ * @method Models\ModifyInstancesBundleResponse ModifyInstancesBundle(Models\ModifyInstancesBundleRequest $req) This API is used to change the bundle of one or more Lighthouse instances.
+* Only instances in the RUNNING or STOPPED state can be operated through this API.
+* Batch operations are supported. The maximum number of instances in each request is 15.
+* This API is an async API. After a request is sent successfully, a RequestId is returned, but the operation is not completed immediately. You can call the <a href="https://www.tencentcloud.com/document/product/1207/47573?from_cn_redirect=1" target="_blank">DescribeInstances</a> API to query the instance operation result. If the latest operation state (LatestOperationState) of the instance is "SUCCESS", the operation is successful.
+ * @method Models\ModifyInstancesRenewFlagResponse ModifyInstancesRenewFlag(Models\ModifyInstancesRenewFlagRequest $req) This API is used to change the auto-renewal setting of yearly/monthly-subscribed instances. 
 
 * Instances with auto-renewal enabled are automatically renewed on a monthly basis upon the expiration. 
 * Batch operations are supported. Up to 100 instances per request is allowed.
@@ -208,6 +215,10 @@ This API is async. After the request is sent, a `RequestId` is returned. At this
 * It’s recommended to shut down the instance first and then reset the password. If the instance is running, this API will try to shut it down normally. If the attempt fails, it will force to instance to shut down.
 * This API is async. After the request is sent successfully, a `RequestId` will be returned. At this time, the operation is not completed immediately. The result of the instance operation can be queried by calling the `DescribeInstances` API. If the latest operation status (LatestOperationState) of the instance is `SUCCESS`, the operation is successful.
 Note: Just like powering off a physical PC, a forced shutdown may cause data loss or the corruption of file system.
+ * @method Models\ResizeDisksResponse ResizeDisks(Models\ResizeDisksRequest $req) This API is used to scale out a cloud disk. The operation currently only supports cloud disks of the data disk type that are in the ATTACHED or UNATTACHED status.
+ * @method Models\ShareBlueprintAcrossAccountsResponse ShareBlueprintAcrossAccounts(Models\ShareBlueprintAcrossAccountsRequest $req) This API is used to share an image across accounts.
+This API is used to share custom images only, and the status of the shared image must be NORMAL.
+The account receiving the shared image must be a root account.
  * @method Models\StartInstancesResponse StartInstances(Models\StartInstancesRequest $req) This API is used to start one or more instances.
 
 * You can only perform this operation on instances whose status is `STOPPED`.
@@ -219,6 +230,13 @@ Note: Just like powering off a physical PC, a forced shutdown may cause data los
 * The instance status will become `STOPPING` when the API is called successfully and will become `STOPPED` when the instance is successfully shut down.
 * Batch operations are supported. The maximum number of instances in each request is 100.
 * This API is async. After the request is sent successfully, a `RequestId` will be returned. At this time, the operation is not completed immediately. The result of the instance operation can be queried by calling the `DescribeInstances` API. If the latest operation status (LatestOperationState) of the instance is `SUCCESS`, the operation is successful.
+ * @method Models\SyncBlueprintResponse SyncBlueprint(Models\SyncBlueprintRequest $req) This API is used to synchronize a custom image to other regions.
+
+* Synchronization to multiple regions is supported. Up to 10 regions are supported.
+* Synchronization to the source region is not supported.
+* Only images in the NORMAL status are supported for synchronization.
+* Synchronization between Chinese mainland regions and regions outside the Chinese mainland is not supported.
+ * You can use the [DescribeBlueprints](https://www.tencentcloud.com/document/api/1207/47689?from_cn_redirect=1) API to query the image status. When the status is NORMAL, it indicates that the source region synchronization ends.
  * @method Models\TerminateDisksResponse TerminateDisks(Models\TerminateDisksRequest $req) This API is used to terminate one or more cloud disk.
  * @method Models\TerminateInstancesResponse TerminateInstances(Models\TerminateInstancesRequest $req) This API is used to terminate one or more instances.
 

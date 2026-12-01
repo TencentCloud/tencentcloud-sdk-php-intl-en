@@ -18,48 +18,48 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information about the sensitive content detected based on ASR.
+ * Sensitive information in Asr text
  *
- * @method float getConfidence() Obtain The confidence score for the ASR-based detection of sensitive information. Value range: 0-100.
- * @method void setConfidence(float $Confidence) Set The confidence score for the ASR-based detection of sensitive information. Value range: 0-100.
- * @method string getSuggestion() Obtain The suggestion for handling the sensitive information detected based on ASR. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
- * @method void setSuggestion(string $Suggestion) Set The suggestion for handling the sensitive information detected based on ASR. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
- * @method array getSegmentSet() Obtain The video segments that contain sensitive information detected based on ASR.
- * @method void setSegmentSet(array $SegmentSet) Set The video segments that contain sensitive information detected based on ASR.
+ * @method float getConfidence() Obtain Sensitive score of the Asr text. Value range: 0–100.
+ * @method void setConfidence(float $Confidence) Set Sensitive score of the Asr text. Value range: 0–100.
+ * @method string getSuggestion() Obtain Sensitive result suggestions for Asr text. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+ * @method void setSuggestion(string $Suggestion) Set Sensitive result suggestions for Asr text. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+ * @method array getSegmentSet() Obtain List of video segments with sensitive Asr text.
+ * @method void setSegmentSet(array $SegmentSet) Set List of video segments with sensitive Asr text.
  */
 class AiReviewPoliticalAsrTaskOutput extends AbstractModel
 {
     /**
-     * @var float The confidence score for the ASR-based detection of sensitive information. Value range: 0-100.
+     * @var float Sensitive score of the Asr text. Value range: 0–100.
      */
     public $Confidence;
 
     /**
-     * @var string The suggestion for handling the sensitive information detected based on ASR. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
+     * @var string Sensitive result suggestions for Asr text. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
      */
     public $Suggestion;
 
     /**
-     * @var array The video segments that contain sensitive information detected based on ASR.
+     * @var array List of video segments with sensitive Asr text.
      */
     public $SegmentSet;
 
     /**
-     * @param float $Confidence The confidence score for the ASR-based detection of sensitive information. Value range: 0-100.
-     * @param string $Suggestion The suggestion for handling the sensitive information detected based on ASR. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
-     * @param array $SegmentSet The video segments that contain sensitive information detected based on ASR.
+     * @param float $Confidence Sensitive score of the Asr text. Value range: 0–100.
+     * @param string $Suggestion Sensitive result suggestions for Asr text. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+     * @param array $SegmentSet List of video segments with sensitive Asr text.
      */
     function __construct()
     {

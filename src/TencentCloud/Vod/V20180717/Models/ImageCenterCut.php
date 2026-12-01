@@ -18,52 +18,52 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Image cropping details.
+ * Crop the image center.
  *
- * @method string getType() Obtain The cropping type. Valid values:
-<li>Circle: Cropping to circle. `Radius` specifies the radius of the output image.</li>
-<li>Rectangle: Cropping to rectangle. `Width` and `Height` specify the width and height of the output image.</li>
- * @method void setType(string $Type) Set The cropping type. Valid values:
-<li>Circle: Cropping to circle. `Radius` specifies the radius of the output image.</li>
-<li>Rectangle: Cropping to rectangle. `Width` and `Height` specify the width and height of the output image.</li>
- * @method integer getWidth() Obtain The width (pixels) of the output image. This parameter is valid if `Type` is `Rectangle`.
- * @method void setWidth(integer $Width) Set The width (pixels) of the output image. This parameter is valid if `Type` is `Rectangle`.
- * @method integer getHeight() Obtain The height (pixels) of the output image. This parameter is valid if `Type` is `Rectangle`.
- * @method void setHeight(integer $Height) Set The height (pixels) of the output image. This parameter is valid if `Type` is `Rectangle`.
- * @method integer getRadius() Obtain The radius of the output image. This parameter is valid if `Type` is `Circle`.
- * @method void setRadius(integer $Radius) Set The radius of the output image. This parameter is valid if `Type` is `Circle`.
+ * @method string getType() Obtain Image cropping type. Selectable values: Circle and Rectangle.
+<li>Circle: Inscribed circle cropping, with the output image radius as Radius.</li>
+<li>Rectangle: Rectangular crop. The output image width is Width and height is Height.</li>
+ * @method void setType(string $Type) Set Image cropping type. Selectable values: Circle and Rectangle.
+<li>Circle: Inscribed circle cropping, with the output image radius as Radius.</li>
+<li>Rectangle: Rectangular crop. The output image width is Width and height is Height.</li>
+ * @method integer getWidth() Obtain Width of the output image in pixels. Valid when Type is Rectangle.
+ * @method void setWidth(integer $Width) Set Width of the output image in pixels. Valid when Type is Rectangle.
+ * @method integer getHeight() Obtain Height of the output image. Unit: pixel. Valid when Type is Rectangle.
+ * @method void setHeight(integer $Height) Set Height of the output image. Unit: pixel. Valid when Type is Rectangle.
+ * @method integer getRadius() Obtain Radius of the output image. Unit: pixel. Valid when Type is Circle.
+ * @method void setRadius(integer $Radius) Set Radius of the output image. Unit: pixel. Valid when Type is Circle.
  */
 class ImageCenterCut extends AbstractModel
 {
     /**
-     * @var string The cropping type. Valid values:
-<li>Circle: Cropping to circle. `Radius` specifies the radius of the output image.</li>
-<li>Rectangle: Cropping to rectangle. `Width` and `Height` specify the width and height of the output image.</li>
+     * @var string Image cropping type. Selectable values: Circle and Rectangle.
+<li>Circle: Inscribed circle cropping, with the output image radius as Radius.</li>
+<li>Rectangle: Rectangular crop. The output image width is Width and height is Height.</li>
      */
     public $Type;
 
     /**
-     * @var integer The width (pixels) of the output image. This parameter is valid if `Type` is `Rectangle`.
+     * @var integer Width of the output image in pixels. Valid when Type is Rectangle.
      */
     public $Width;
 
     /**
-     * @var integer The height (pixels) of the output image. This parameter is valid if `Type` is `Rectangle`.
+     * @var integer Height of the output image. Unit: pixel. Valid when Type is Rectangle.
      */
     public $Height;
 
     /**
-     * @var integer The radius of the output image. This parameter is valid if `Type` is `Circle`.
+     * @var integer Radius of the output image. Unit: pixel. Valid when Type is Circle.
      */
     public $Radius;
 
     /**
-     * @param string $Type The cropping type. Valid values:
-<li>Circle: Cropping to circle. `Radius` specifies the radius of the output image.</li>
-<li>Rectangle: Cropping to rectangle. `Width` and `Height` specify the width and height of the output image.</li>
-     * @param integer $Width The width (pixels) of the output image. This parameter is valid if `Type` is `Rectangle`.
-     * @param integer $Height The height (pixels) of the output image. This parameter is valid if `Type` is `Rectangle`.
-     * @param integer $Radius The radius of the output image. This parameter is valid if `Type` is `Circle`.
+     * @param string $Type Image cropping type. Selectable values: Circle and Rectangle.
+<li>Circle: Inscribed circle cropping, with the output image radius as Radius.</li>
+<li>Rectangle: Rectangular crop. The output image width is Width and height is Height.</li>
+     * @param integer $Width Width of the output image in pixels. Valid when Type is Rectangle.
+     * @param integer $Height Height of the output image. Unit: pixel. Valid when Type is Rectangle.
+     * @param integer $Radius Radius of the output image. Unit: pixel. Valid when Type is Circle.
      */
     function __construct()
     {

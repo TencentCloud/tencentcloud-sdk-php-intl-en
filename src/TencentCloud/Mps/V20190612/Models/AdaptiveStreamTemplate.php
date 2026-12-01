@@ -18,32 +18,28 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Adaptive bitrate streaming parameter template
+ * Adaptive transcoding stream parameter template
  *
  * @method AudioTemplateInfo getAudio() Obtain Audio parameter information.
  * @method void setAudio(AudioTemplateInfo $Audio) Set Audio parameter information.
  * @method VideoTemplateInfo getVideo() Obtain Video parameter information.
  * @method void setVideo(VideoTemplateInfo $Video) Set Video parameter information.
- * @method integer getRemoveAudio() Obtain Whether to remove audio stream. Valid values:
-<li>0: no,</li>
-<li>1: yes.</li>
- * @method void setRemoveAudio(integer $RemoveAudio) Set Whether to remove audio stream. Valid values:
-<li>0: no,</li>
-<li>1: yes.</li>
- * @method integer getRemoveVideo() Obtain Whether to remove video stream. Valid values:
-<li>0: no,</li>
-<li>1: yes.</li>
- * @method void setRemoveVideo(integer $RemoveVideo) Set Whether to remove video stream. Valid values:
-<li>0: no,</li>
-<li>1: yes.</li>
+ * @method integer getRemoveAudio() Obtain Whether to remove the audio stream. Value range:
+<li>`0`: no,</li>
+<li>1: Yes.</li>
+ * @method void setRemoveAudio(integer $RemoveAudio) Set Whether to remove the audio stream. Value range:
+<li>`0`: no,</li>
+<li>1: Yes.</li>
+ * @method integer getRemoveVideo() Obtain Whether to remove the video stream. Value range:
+<li>`0`: no,</li>
+<li>1: Yes.</li>
+ * @method void setRemoveVideo(integer $RemoveVideo) Set Whether to remove the video stream. Value range:
+<li>`0`: no,</li>
+<li>1: Yes.</li>
  * @method array getAudioList() Obtain Audio parameter information list.
-The parameter is only used when merging multiple audio tracks in adaptive bitrate transcoding. the maximum length of the parameter array is 64.
-
-Note: This field may return null, indicating that no valid value can be obtained.
+Note: This parameter is used only when audio tracks are merged in self-adaptive transcoding. The maximum length of the parameter array is 64.
  * @method void setAudioList(array $AudioList) Set Audio parameter information list.
-The parameter is only used when merging multiple audio tracks in adaptive bitrate transcoding. the maximum length of the parameter array is 64.
-
-Note: This field may return null, indicating that no valid value can be obtained.
+Note: This parameter is used only when audio tracks are merged in self-adaptive transcoding. The maximum length of the parameter array is 64.
  */
 class AdaptiveStreamTemplate extends AbstractModel
 {
@@ -58,40 +54,36 @@ class AdaptiveStreamTemplate extends AbstractModel
     public $Video;
 
     /**
-     * @var integer Whether to remove audio stream. Valid values:
-<li>0: no,</li>
-<li>1: yes.</li>
+     * @var integer Whether to remove the audio stream. Value range:
+<li>`0`: no,</li>
+<li>1: Yes.</li>
      */
     public $RemoveAudio;
 
     /**
-     * @var integer Whether to remove video stream. Valid values:
-<li>0: no,</li>
-<li>1: yes.</li>
+     * @var integer Whether to remove the video stream. Value range:
+<li>`0`: no,</li>
+<li>1: Yes.</li>
      */
     public $RemoveVideo;
 
     /**
      * @var array Audio parameter information list.
-The parameter is only used when merging multiple audio tracks in adaptive bitrate transcoding. the maximum length of the parameter array is 64.
-
-Note: This field may return null, indicating that no valid value can be obtained.
+Note: This parameter is used only when audio tracks are merged in self-adaptive transcoding. The maximum length of the parameter array is 64.
      */
     public $AudioList;
 
     /**
      * @param AudioTemplateInfo $Audio Audio parameter information.
      * @param VideoTemplateInfo $Video Video parameter information.
-     * @param integer $RemoveAudio Whether to remove audio stream. Valid values:
-<li>0: no,</li>
-<li>1: yes.</li>
-     * @param integer $RemoveVideo Whether to remove video stream. Valid values:
-<li>0: no,</li>
-<li>1: yes.</li>
+     * @param integer $RemoveAudio Whether to remove the audio stream. Value range:
+<li>`0`: no,</li>
+<li>1: Yes.</li>
+     * @param integer $RemoveVideo Whether to remove the video stream. Value range:
+<li>`0`: no,</li>
+<li>1: Yes.</li>
      * @param array $AudioList Audio parameter information list.
-The parameter is only used when merging multiple audio tracks in adaptive bitrate transcoding. the maximum length of the parameter array is 64.
-
-Note: This field may return null, indicating that no valid value can be obtained.
+Note: This parameter is used only when audio tracks are merged in self-adaptive transcoding. The maximum length of the parameter array is 64.
      */
     function __construct()
     {

@@ -20,34 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyKafkaConsumer request structure.
  *
- * @method string getFromTopicId() Obtain Log Topic ID
- * @method void setFromTopicId(string $FromTopicId) Set Log Topic ID
- * @method integer getCompression() Obtain Compression mode [0: NONE; 2: SNAPPY; 3: LZ4]
- * @method void setCompression(integer $Compression) Set Compression mode [0: NONE; 2: SNAPPY; 3: LZ4]
- * @method KafkaConsumerContent getConsumerContent() Obtain Kafka protocol consumer data format
- * @method void setConsumerContent(KafkaConsumerContent $ConsumerContent) Set Kafka protocol consumer data format
+ * @method string getFromTopicId() Obtain <p>Log topic Id.</p><ul><li>Get the log topic Id through <a href="https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1">getting the log topic list</a>.</li><li>Get the log topic Id through <a href="https://www.tencentcloud.com/document/product/614/56456?from_cn_redirect=1">creating a log topic</a>.</li></ul>
+ * @method void setFromTopicId(string $FromTopicId) Set <p>Log topic Id.</p><ul><li>Get the log topic Id through <a href="https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1">getting the log topic list</a>.</li><li>Get the log topic Id through <a href="https://www.tencentcloud.com/document/product/614/56456?from_cn_redirect=1">creating a log topic</a>.</li></ul>
+ * @method integer getCompression() Obtain <p>Compression method. 0: No compression; 2: Snappy compression; 3: LZ4 compression</p>
+ * @method void setCompression(integer $Compression) Set <p>Compression method. 0: No compression; 2: Snappy compression; 3: LZ4 compression</p>
+ * @method KafkaConsumerContent getConsumerContent() Obtain <p>kafka consumption data format</p>
+ * @method void setConsumerContent(KafkaConsumerContent $ConsumerContent) Set <p>kafka consumption data format</p>
+ * @method integer getHasServicesLog() Obtain <p>Whether to enable delivery service logs. 1: Disable, 2: Enable.</p>
+ * @method void setHasServicesLog(integer $HasServicesLog) Set <p>Whether to enable delivery service logs. 1: Disable, 2: Enable.</p>
+ * @method boolean getEnableInternetConsume() Obtain <p>Public network consumption switch.</p>
+ * @method void setEnableInternetConsume(boolean $EnableInternetConsume) Set <p>Public network consumption switch.</p>
+ * @method boolean getEnableIntranetConsume() Obtain <p>Private network consumption switch.</p>
+ * @method void setEnableIntranetConsume(boolean $EnableIntranetConsume) Set <p>Private network consumption switch.</p>
+ * @method integer getScopeType() Obtain <p>Consumption scope type. 0: Latest, 1: Historical + latest</p>
+ * @method void setScopeType(integer $ScopeType) Set <p>Consumption scope type. 0: Latest, 1: Historical + latest</p>
  */
 class ModifyKafkaConsumerRequest extends AbstractModel
 {
     /**
-     * @var string Log Topic ID
+     * @var string <p>Log topic Id.</p><ul><li>Get the log topic Id through <a href="https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1">getting the log topic list</a>.</li><li>Get the log topic Id through <a href="https://www.tencentcloud.com/document/product/614/56456?from_cn_redirect=1">creating a log topic</a>.</li></ul>
      */
     public $FromTopicId;
 
     /**
-     * @var integer Compression mode [0: NONE; 2: SNAPPY; 3: LZ4]
+     * @var integer <p>Compression method. 0: No compression; 2: Snappy compression; 3: LZ4 compression</p>
      */
     public $Compression;
 
     /**
-     * @var KafkaConsumerContent Kafka protocol consumer data format
+     * @var KafkaConsumerContent <p>kafka consumption data format</p>
      */
     public $ConsumerContent;
 
     /**
-     * @param string $FromTopicId Log Topic ID
-     * @param integer $Compression Compression mode [0: NONE; 2: SNAPPY; 3: LZ4]
-     * @param KafkaConsumerContent $ConsumerContent Kafka protocol consumer data format
+     * @var integer <p>Whether to enable delivery service logs. 1: Disable, 2: Enable.</p>
+     */
+    public $HasServicesLog;
+
+    /**
+     * @var boolean <p>Public network consumption switch.</p>
+     */
+    public $EnableInternetConsume;
+
+    /**
+     * @var boolean <p>Private network consumption switch.</p>
+     */
+    public $EnableIntranetConsume;
+
+    /**
+     * @var integer <p>Consumption scope type. 0: Latest, 1: Historical + latest</p>
+     */
+    public $ScopeType;
+
+    /**
+     * @param string $FromTopicId <p>Log topic Id.</p><ul><li>Get the log topic Id through <a href="https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1">getting the log topic list</a>.</li><li>Get the log topic Id through <a href="https://www.tencentcloud.com/document/product/614/56456?from_cn_redirect=1">creating a log topic</a>.</li></ul>
+     * @param integer $Compression <p>Compression method. 0: No compression; 2: Snappy compression; 3: LZ4 compression</p>
+     * @param KafkaConsumerContent $ConsumerContent <p>kafka consumption data format</p>
+     * @param integer $HasServicesLog <p>Whether to enable delivery service logs. 1: Disable, 2: Enable.</p>
+     * @param boolean $EnableInternetConsume <p>Public network consumption switch.</p>
+     * @param boolean $EnableIntranetConsume <p>Private network consumption switch.</p>
+     * @param integer $ScopeType <p>Consumption scope type. 0: Latest, 1: Historical + latest</p>
      */
     function __construct()
     {
@@ -73,6 +105,22 @@ class ModifyKafkaConsumerRequest extends AbstractModel
         if (array_key_exists("ConsumerContent",$param) and $param["ConsumerContent"] !== null) {
             $this->ConsumerContent = new KafkaConsumerContent();
             $this->ConsumerContent->deserialize($param["ConsumerContent"]);
+        }
+
+        if (array_key_exists("HasServicesLog",$param) and $param["HasServicesLog"] !== null) {
+            $this->HasServicesLog = $param["HasServicesLog"];
+        }
+
+        if (array_key_exists("EnableInternetConsume",$param) and $param["EnableInternetConsume"] !== null) {
+            $this->EnableInternetConsume = $param["EnableInternetConsume"];
+        }
+
+        if (array_key_exists("EnableIntranetConsume",$param) and $param["EnableIntranetConsume"] !== null) {
+            $this->EnableIntranetConsume = $param["EnableIntranetConsume"];
+        }
+
+        if (array_key_exists("ScopeType",$param) and $param["ScopeType"] !== null) {
+            $this->ScopeType = $param["ScopeType"];
         }
     }
 }

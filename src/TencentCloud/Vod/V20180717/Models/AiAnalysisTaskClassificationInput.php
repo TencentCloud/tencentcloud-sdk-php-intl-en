@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input type of intelligent categorization task
+ * Intelligent classification task input type.
  *
- * @method integer getDefinition() Obtain Intelligent video categorization template ID.
- * @method void setDefinition(integer $Definition) Set Intelligent video categorization template ID.
+ * @method integer getDefinition() Obtain Video intelligent classification template ID.
+ * @method void setDefinition(integer $Definition) Set Video intelligent classification template ID.
  */
 class AiAnalysisTaskClassificationInput extends AbstractModel
 {
     /**
-     * @var integer Intelligent video categorization template ID.
+     * @var integer Video intelligent classification template ID.
      */
     public $Definition;
 
     /**
-     * @param integer $Definition Intelligent video categorization template ID.
+     * @param integer $Definition Video intelligent classification template ID.
      */
     function __construct()
     {

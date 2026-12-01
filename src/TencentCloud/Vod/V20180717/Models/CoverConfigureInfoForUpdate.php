@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameter of intelligent cover generating task
+ * Intelligent cover task control parameters
  *
- * @method string getSwitch() Obtain Switch of intelligent cover generating task. Valid values:
-<li>ON: enables intelligent cover generating task;</li>
-<li>OFF: disables intelligent cover generating task.</li>
- * @method void setSwitch(string $Switch) Set Switch of intelligent cover generating task. Valid values:
-<li>ON: enables intelligent cover generating task;</li>
-<li>OFF: disables intelligent cover generating task.</li>
+ * @method string getSwitch() Obtain Intelligent cover task switch. Available values:
+<li>ON: enable intelligent thumbnail generation;</li>
+<li>OFF: disables the intelligent thumbnail generation task.</li>
+ * @method void setSwitch(string $Switch) Set Intelligent cover task switch. Available values:
+<li>ON: enable intelligent thumbnail generation;</li>
+<li>OFF: disables the intelligent thumbnail generation task.</li>
  */
 class CoverConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var string Switch of intelligent cover generating task. Valid values:
-<li>ON: enables intelligent cover generating task;</li>
-<li>OFF: disables intelligent cover generating task.</li>
+     * @var string Intelligent cover task switch. Available values:
+<li>ON: enable intelligent thumbnail generation;</li>
+<li>OFF: disables the intelligent thumbnail generation task.</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Switch of intelligent cover generating task. Valid values:
-<li>ON: enables intelligent cover generating task;</li>
-<li>OFF: disables intelligent cover generating task.</li>
+     * @param string $Switch Intelligent cover task switch. Available values:
+<li>ON: enable intelligent thumbnail generation;</li>
+<li>OFF: disables the intelligent thumbnail generation task.</li>
      */
     function __construct()
     {

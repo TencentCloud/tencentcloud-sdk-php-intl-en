@@ -18,104 +18,92 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Specifies the authentication option configuration.
+ * Authentication option configuration.
  *
- * @method string getId() Obtain Authentication option ID.
- * @method void setId(string $Id) Set Authentication option ID.
- * @method string getName() Obtain Specifies the authentication option name.
- * @method void setName(string $Name) Set Specifies the authentication option name.
- * @method string getType() Obtain Authentication rule type. only returned in the response. valid values:.
-<li>PRESET: system PRESET rule. only AttesterDuration can be modified.</li>.
-<Li>CUSTOM: user-defined rules.</li>.
- * @method void setType(string $Type) Set Authentication rule type. only returned in the response. valid values:.
-<li>PRESET: system PRESET rule. only AttesterDuration can be modified.</li>.
-<Li>CUSTOM: user-defined rules.</li>.
- * @method string getAttesterSource() Obtain Authentication method. valid values:.
-<Li>TC-RCE: uses the full-stack risk control engine for authentication.</li>.
-<Li>TC-CAPTCHA-Intl: specifies authentication using captcha-intl.</li>.
- * @method void setAttesterSource(string $AttesterSource) Set Authentication method. valid values:.
-<Li>TC-RCE: uses the full-stack risk control engine for authentication.</li>.
-<Li>TC-CAPTCHA-Intl: specifies authentication using captcha-intl.</li>.
- * @method string getAttesterDuration() Obtain Validity time of the authentication. defaults to 60s. supported measurement units:.
-<Li>S: specifies seconds. value range: 60–43200.</li>.
-<Li>M: specifies minutes. value range: 1–720.</li>.
-<Li>H. specifies the hour. value range: 1–12.</li>.
- * @method void setAttesterDuration(string $AttesterDuration) Set Validity time of the authentication. defaults to 60s. supported measurement units:.
-<Li>S: specifies seconds. value range: 60–43200.</li>.
-<Li>M: specifies minutes. value range: 1–720.</li>.
-<Li>H. specifies the hour. value range: 1–12.</li>.
- * @method TCRCEOption getTCRCEOption() Obtain TC-RCE authentication configuration message.
-<li>Specifies the required field when the AttesterSource parameter value is TC-RCE.</li>.
- * @method void setTCRCEOption(TCRCEOption $TCRCEOption) Set TC-RCE authentication configuration message.
-<li>Specifies the required field when the AttesterSource parameter value is TC-RCE.</li>.
- * @method TCCaptchaOption getTCCaptchaOption() Obtain Specifies the configuration message for TC-CAPTCHA certification.
-<li>Specifies the required field when the AttesterSource parameter value is TC-CAPTCHA.</li>.
- * @method void setTCCaptchaOption(TCCaptchaOption $TCCaptchaOption) Set Specifies the configuration message for TC-CAPTCHA certification.
-<li>Specifies the required field when the AttesterSource parameter value is TC-CAPTCHA.</li>.
+ * @method string getId() Obtain <p>Authentication option ID.</p>
+ * @method void setId(string $Id) Set <p>Authentication option ID.</p>
+ * @method string getName() Obtain <p>Authentication option name.</p>
+ * @method void setName(string $Name) Set <p>Authentication option name.</p>
+ * @method string getType() Obtain <p>Authentication rule type. Returned only as an output parameter. Valid values:</p><li>PRESET: system preset rule. Only AttesterDuration can be modified;</li><li>CUSTOM: user-defined rule.</li>
+ * @method void setType(string $Type) Set <p>Authentication rule type. Returned only as an output parameter. Valid values:</p><li>PRESET: system preset rule. Only AttesterDuration can be modified;</li><li>CUSTOM: user-defined rule.</li>
+ * @method string getAttesterSource() Obtain <p>Authentication method. Valid values:</p><li>TC-RCE: Use risk identification RCE for authentication;</li><li>TC-CAPTCHA: Use Tencent Cloud CAPTCHA for authentication;</li><li>TC-EO-CAPTCHA: Use EdgeOne human-machine verification for authentication.</li>
+ * @method void setAttesterSource(string $AttesterSource) Set <p>Authentication method. Valid values:</p><li>TC-RCE: Use risk identification RCE for authentication;</li><li>TC-CAPTCHA: Use Tencent Cloud CAPTCHA for authentication;</li><li>TC-EO-CAPTCHA: Use EdgeOne human-machine verification for authentication.</li>
+ * @method string getAttesterDuration() Obtain <p>Authentication validity time. Default is 60s. Supported units:</p><li>s: second, value ranges from 60 to 43200;</li><li>m: minute, value ranges from 1 to 720;</li><li>h: hour, value ranges from 1 to 12.</li>
+ * @method void setAttesterDuration(string $AttesterDuration) Set <p>Authentication validity time. Default is 60s. Supported units:</p><li>s: second, value ranges from 60 to 43200;</li><li>m: minute, value ranges from 1 to 720;</li><li>h: hour, value ranges from 1 to 12.</li>
+ * @method string getUsageLimit() Obtain <p>Whether to enable usage limits on authentication results. </p><p>Enumeration values:</p><ul><li>on: Enable</li><li>off: Disable</li></ul><p>Default value: off</p>
+ * @method void setUsageLimit(string $UsageLimit) Set <p>Whether to enable usage limits on authentication results. </p><p>Enumeration values:</p><ul><li>on: Enable</li><li>off: Disable</li></ul><p>Default value: off</p>
+ * @method integer getMaxUsageCount() Obtain <p>Maximum number of uses for the authentication result. This field is required when UsageLimit is on.</p><p>Value range: [1, 100000]</p>
+ * @method void setMaxUsageCount(integer $MaxUsageCount) Set <p>Maximum number of uses for the authentication result. This field is required when UsageLimit is on.</p><p>Value range: [1, 100000]</p>
+ * @method TCRCEOption getTCRCEOption() Obtain <p>Configuration message for TC-RCE certification.</p><li>This field is required when the AttesterSource parameter value is TC-RCE.</li>
+ * @method void setTCRCEOption(TCRCEOption $TCRCEOption) Set <p>Configuration message for TC-RCE certification.</p><li>This field is required when the AttesterSource parameter value is TC-RCE.</li>
+ * @method TCCaptchaOption getTCCaptchaOption() Obtain <p>Configuration message for TC-CAPTCHA authentication.</p><li>Required when the AttesterSource parameter value is TC-CAPTCHA.</li>
+ * @method void setTCCaptchaOption(TCCaptchaOption $TCCaptchaOption) Set <p>Configuration message for TC-CAPTCHA authentication.</p><li>Required when the AttesterSource parameter value is TC-CAPTCHA.</li>
+ * @method TCEOCaptchaOption getTCEOCaptchaOption() Obtain <p>Configuration message for TC-EO-CAPTCHA authentication.</p><li>Required when the AttesterSource parameter value is TC-EO-CAPTCHA.</li>
+ * @method void setTCEOCaptchaOption(TCEOCaptchaOption $TCEOCaptchaOption) Set <p>Configuration message for TC-EO-CAPTCHA authentication.</p><li>Required when the AttesterSource parameter value is TC-EO-CAPTCHA.</li>
  */
 class ClientAttester extends AbstractModel
 {
     /**
-     * @var string Authentication option ID.
+     * @var string <p>Authentication option ID.</p>
      */
     public $Id;
 
     /**
-     * @var string Specifies the authentication option name.
+     * @var string <p>Authentication option name.</p>
      */
     public $Name;
 
     /**
-     * @var string Authentication rule type. only returned in the response. valid values:.
-<li>PRESET: system PRESET rule. only AttesterDuration can be modified.</li>.
-<Li>CUSTOM: user-defined rules.</li>.
+     * @var string <p>Authentication rule type. Returned only as an output parameter. Valid values:</p><li>PRESET: system preset rule. Only AttesterDuration can be modified;</li><li>CUSTOM: user-defined rule.</li>
      */
     public $Type;
 
     /**
-     * @var string Authentication method. valid values:.
-<Li>TC-RCE: uses the full-stack risk control engine for authentication.</li>.
-<Li>TC-CAPTCHA-Intl: specifies authentication using captcha-intl.</li>.
+     * @var string <p>Authentication method. Valid values:</p><li>TC-RCE: Use risk identification RCE for authentication;</li><li>TC-CAPTCHA: Use Tencent Cloud CAPTCHA for authentication;</li><li>TC-EO-CAPTCHA: Use EdgeOne human-machine verification for authentication.</li>
      */
     public $AttesterSource;
 
     /**
-     * @var string Validity time of the authentication. defaults to 60s. supported measurement units:.
-<Li>S: specifies seconds. value range: 60–43200.</li>.
-<Li>M: specifies minutes. value range: 1–720.</li>.
-<Li>H. specifies the hour. value range: 1–12.</li>.
+     * @var string <p>Authentication validity time. Default is 60s. Supported units:</p><li>s: second, value ranges from 60 to 43200;</li><li>m: minute, value ranges from 1 to 720;</li><li>h: hour, value ranges from 1 to 12.</li>
      */
     public $AttesterDuration;
 
     /**
-     * @var TCRCEOption TC-RCE authentication configuration message.
-<li>Specifies the required field when the AttesterSource parameter value is TC-RCE.</li>.
+     * @var string <p>Whether to enable usage limits on authentication results. </p><p>Enumeration values:</p><ul><li>on: Enable</li><li>off: Disable</li></ul><p>Default value: off</p>
+     */
+    public $UsageLimit;
+
+    /**
+     * @var integer <p>Maximum number of uses for the authentication result. This field is required when UsageLimit is on.</p><p>Value range: [1, 100000]</p>
+     */
+    public $MaxUsageCount;
+
+    /**
+     * @var TCRCEOption <p>Configuration message for TC-RCE certification.</p><li>This field is required when the AttesterSource parameter value is TC-RCE.</li>
      */
     public $TCRCEOption;
 
     /**
-     * @var TCCaptchaOption Specifies the configuration message for TC-CAPTCHA certification.
-<li>Specifies the required field when the AttesterSource parameter value is TC-CAPTCHA.</li>.
+     * @var TCCaptchaOption <p>Configuration message for TC-CAPTCHA authentication.</p><li>Required when the AttesterSource parameter value is TC-CAPTCHA.</li>
      */
     public $TCCaptchaOption;
 
     /**
-     * @param string $Id Authentication option ID.
-     * @param string $Name Specifies the authentication option name.
-     * @param string $Type Authentication rule type. only returned in the response. valid values:.
-<li>PRESET: system PRESET rule. only AttesterDuration can be modified.</li>.
-<Li>CUSTOM: user-defined rules.</li>.
-     * @param string $AttesterSource Authentication method. valid values:.
-<Li>TC-RCE: uses the full-stack risk control engine for authentication.</li>.
-<Li>TC-CAPTCHA-Intl: specifies authentication using captcha-intl.</li>.
-     * @param string $AttesterDuration Validity time of the authentication. defaults to 60s. supported measurement units:.
-<Li>S: specifies seconds. value range: 60–43200.</li>.
-<Li>M: specifies minutes. value range: 1–720.</li>.
-<Li>H. specifies the hour. value range: 1–12.</li>.
-     * @param TCRCEOption $TCRCEOption TC-RCE authentication configuration message.
-<li>Specifies the required field when the AttesterSource parameter value is TC-RCE.</li>.
-     * @param TCCaptchaOption $TCCaptchaOption Specifies the configuration message for TC-CAPTCHA certification.
-<li>Specifies the required field when the AttesterSource parameter value is TC-CAPTCHA.</li>.
+     * @var TCEOCaptchaOption <p>Configuration message for TC-EO-CAPTCHA authentication.</p><li>Required when the AttesterSource parameter value is TC-EO-CAPTCHA.</li>
+     */
+    public $TCEOCaptchaOption;
+
+    /**
+     * @param string $Id <p>Authentication option ID.</p>
+     * @param string $Name <p>Authentication option name.</p>
+     * @param string $Type <p>Authentication rule type. Returned only as an output parameter. Valid values:</p><li>PRESET: system preset rule. Only AttesterDuration can be modified;</li><li>CUSTOM: user-defined rule.</li>
+     * @param string $AttesterSource <p>Authentication method. Valid values:</p><li>TC-RCE: Use risk identification RCE for authentication;</li><li>TC-CAPTCHA: Use Tencent Cloud CAPTCHA for authentication;</li><li>TC-EO-CAPTCHA: Use EdgeOne human-machine verification for authentication.</li>
+     * @param string $AttesterDuration <p>Authentication validity time. Default is 60s. Supported units:</p><li>s: second, value ranges from 60 to 43200;</li><li>m: minute, value ranges from 1 to 720;</li><li>h: hour, value ranges from 1 to 12.</li>
+     * @param string $UsageLimit <p>Whether to enable usage limits on authentication results. </p><p>Enumeration values:</p><ul><li>on: Enable</li><li>off: Disable</li></ul><p>Default value: off</p>
+     * @param integer $MaxUsageCount <p>Maximum number of uses for the authentication result. This field is required when UsageLimit is on.</p><p>Value range: [1, 100000]</p>
+     * @param TCRCEOption $TCRCEOption <p>Configuration message for TC-RCE certification.</p><li>This field is required when the AttesterSource parameter value is TC-RCE.</li>
+     * @param TCCaptchaOption $TCCaptchaOption <p>Configuration message for TC-CAPTCHA authentication.</p><li>Required when the AttesterSource parameter value is TC-CAPTCHA.</li>
+     * @param TCEOCaptchaOption $TCEOCaptchaOption <p>Configuration message for TC-EO-CAPTCHA authentication.</p><li>Required when the AttesterSource parameter value is TC-EO-CAPTCHA.</li>
      */
     function __construct()
     {
@@ -150,6 +138,14 @@ class ClientAttester extends AbstractModel
             $this->AttesterDuration = $param["AttesterDuration"];
         }
 
+        if (array_key_exists("UsageLimit",$param) and $param["UsageLimit"] !== null) {
+            $this->UsageLimit = $param["UsageLimit"];
+        }
+
+        if (array_key_exists("MaxUsageCount",$param) and $param["MaxUsageCount"] !== null) {
+            $this->MaxUsageCount = $param["MaxUsageCount"];
+        }
+
         if (array_key_exists("TCRCEOption",$param) and $param["TCRCEOption"] !== null) {
             $this->TCRCEOption = new TCRCEOption();
             $this->TCRCEOption->deserialize($param["TCRCEOption"]);
@@ -158,6 +154,11 @@ class ClientAttester extends AbstractModel
         if (array_key_exists("TCCaptchaOption",$param) and $param["TCCaptchaOption"] !== null) {
             $this->TCCaptchaOption = new TCCaptchaOption();
             $this->TCCaptchaOption->deserialize($param["TCCaptchaOption"]);
+        }
+
+        if (array_key_exists("TCEOCaptchaOption",$param) and $param["TCEOCaptchaOption"] !== null) {
+            $this->TCEOCaptchaOption = new TCEOCaptchaOption();
+            $this->TCEOCaptchaOption->deserialize($param["TCEOCaptchaOption"]);
         }
     }
 }

@@ -18,39 +18,37 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Result for ASR-based recognition of banned content
+ * Result type of prohibited task for Asr text in audio/video moderation
  *
- * @method string getStatus() Obtain Task status. Valid values: PROCESSING, SUCCESS, FAIL.
- * @method void setStatus(string $Status) Set Task status. Valid values: PROCESSING, SUCCESS, FAIL.
- * @method string getErrCodeExt() Obtain Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video Processing Error Codes](https://intl.cloud.tencent.com/zh/document/product/266/39145).
- * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video Processing Error Codes](https://intl.cloud.tencent.com/zh/document/product/266/39145).
- * @method integer getErrCode() Obtain Error code. 0 indicates the task is successful; other values indicate failure. You’re not recommended to use this parameter, but to use the new parameter `ErrCodeExt`.
- * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates the task is successful; other values indicate failure. You’re not recommended to use this parameter, but to use the new parameter `ErrCodeExt`.
+ * @method string getStatus() Obtain Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
+ * @method void setStatus(string $Status) Set Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
+ * @method string getErrCodeExt() Obtain Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method integer getErrCode() Obtain Error code. 0 indicates that the task is successful, and other values indicate that the task has failed. (This field is not recommended. Use the new error code field ErrCodeExt instead.)
+ * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates that the task is successful, and other values indicate that the task has failed. (This field is not recommended. Use the new error code field ErrCodeExt instead.)
  * @method string getMessage() Obtain Error message.
  * @method void setMessage(string $Message) Set Error message.
- * @method AiReviewProhibitedAsrTaskInput getInput() Obtain Input for ASR-based recognition of banned content
- * @method void setInput(AiReviewProhibitedAsrTaskInput $Input) Set Input for ASR-based recognition of banned content
- * @method AiReviewProhibitedAsrTaskOutput getOutput() Obtain Output for ASR-based recognition of banned content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setOutput(AiReviewProhibitedAsrTaskOutput $Output) Set Output for ASR-based recognition of banned content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method integer getProgress() Obtain The progress of an ASR-based moderation task (banned content). Value range: 0-100.
- * @method void setProgress(integer $Progress) Set The progress of an ASR-based moderation task (banned content). Value range: 0-100.
+ * @method AiReviewProhibitedAsrTaskInput getInput() Obtain Task input for prohibited information recognition in Asr text during audio/video moderation.
+ * @method void setInput(AiReviewProhibitedAsrTaskInput $Input) Set Task input for prohibited information recognition in Asr text during audio/video moderation.
+ * @method AiReviewProhibitedAsrTaskOutput getOutput() Obtain Task output of prohibited information recognition in Asr text during audio/video moderation.
+ * @method void setOutput(AiReviewProhibitedAsrTaskOutput $Output) Set Task output of prohibited information recognition in Asr text during audio/video moderation.
+ * @method integer getProgress() Obtain Progress of the Asr text prohibited task moderation for audio/video. Value range: 0-100.
+ * @method void setProgress(integer $Progress) Set Progress of the Asr text prohibited task moderation for audio/video. Value range: 0-100.
  */
 class AiReviewTaskProhibitedAsrResult extends AbstractModel
 {
     /**
-     * @var string Task status. Valid values: PROCESSING, SUCCESS, FAIL.
+     * @var string Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
      */
     public $Status;
 
     /**
-     * @var string Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video Processing Error Codes](https://intl.cloud.tencent.com/zh/document/product/266/39145).
+     * @var string Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public $ErrCodeExt;
 
     /**
-     * @var integer Error code. 0 indicates the task is successful; other values indicate failure. You’re not recommended to use this parameter, but to use the new parameter `ErrCodeExt`.
+     * @var integer Error code. 0 indicates that the task is successful, and other values indicate that the task has failed. (This field is not recommended. Use the new error code field ErrCodeExt instead.)
      */
     public $ErrCode;
 
@@ -60,30 +58,28 @@ class AiReviewTaskProhibitedAsrResult extends AbstractModel
     public $Message;
 
     /**
-     * @var AiReviewProhibitedAsrTaskInput Input for ASR-based recognition of banned content
+     * @var AiReviewProhibitedAsrTaskInput Task input for prohibited information recognition in Asr text during audio/video moderation.
      */
     public $Input;
 
     /**
-     * @var AiReviewProhibitedAsrTaskOutput Output for ASR-based recognition of banned content
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var AiReviewProhibitedAsrTaskOutput Task output of prohibited information recognition in Asr text during audio/video moderation.
      */
     public $Output;
 
     /**
-     * @var integer The progress of an ASR-based moderation task (banned content). Value range: 0-100.
+     * @var integer Progress of the Asr text prohibited task moderation for audio/video. Value range: 0-100.
      */
     public $Progress;
 
     /**
-     * @param string $Status Task status. Valid values: PROCESSING, SUCCESS, FAIL.
-     * @param string $ErrCodeExt Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video Processing Error Codes](https://intl.cloud.tencent.com/zh/document/product/266/39145).
-     * @param integer $ErrCode Error code. 0 indicates the task is successful; other values indicate failure. You’re not recommended to use this parameter, but to use the new parameter `ErrCodeExt`.
+     * @param string $Status Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
+     * @param string $ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @param integer $ErrCode Error code. 0 indicates that the task is successful, and other values indicate that the task has failed. (This field is not recommended. Use the new error code field ErrCodeExt instead.)
      * @param string $Message Error message.
-     * @param AiReviewProhibitedAsrTaskInput $Input Input for ASR-based recognition of banned content
-     * @param AiReviewProhibitedAsrTaskOutput $Output Output for ASR-based recognition of banned content
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param integer $Progress The progress of an ASR-based moderation task (banned content). Value range: 0-100.
+     * @param AiReviewProhibitedAsrTaskInput $Input Task input for prohibited information recognition in Asr text during audio/video moderation.
+     * @param AiReviewProhibitedAsrTaskOutput $Output Task output of prohibited information recognition in Asr text during audio/video moderation.
+     * @param integer $Progress Progress of the Asr text prohibited task moderation for audio/video. Value range: 0-100.
      */
     function __construct()
     {

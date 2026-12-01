@@ -20,50 +20,62 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Timestamp hotlink protection configuration
  *
- * @method string getSwitch() Obtain Anti-hotlink configuration switch, value: <li>on: on; </li> <li>off: off. </li>
- * @method void setSwitch(string $Switch) Set Anti-hotlink configuration switch, value: <li>on: on; </li> <li>off: off. </li>
- * @method AuthenticationTypeA getTypeA() Obtain Timestamp hotlink protection mode A configuration
- * @method void setTypeA(AuthenticationTypeA $TypeA) Set Timestamp hotlink protection mode A configuration
- * @method AuthenticationTypeB getTypeB() Obtain Timestamp hotlink protection mode B configuration
- * @method void setTypeB(AuthenticationTypeB $TypeB) Set Timestamp hotlink protection mode B configuration
- * @method AuthenticationTypeC getTypeC() Obtain Timestamp hotlink protection mode C configuration
- * @method void setTypeC(AuthenticationTypeC $TypeC) Set Timestamp hotlink protection mode C configuration
- * @method AuthenticationTypeD getTypeD() Obtain Timestamp hotlink protection mode D configuration
- * @method void setTypeD(AuthenticationTypeD $TypeD) Set Timestamp hotlink protection mode D configuration
+ * @method string getSwitch() Obtain Hotlink protection configuration switch. Value:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+
+ * @method void setSwitch(string $Switch) Set Hotlink protection configuration switch. Value:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+
+ * @method AuthenticationTypeA getTypeA() Obtain Timestamp hotlink protection mode A configuration.
+ * @method void setTypeA(AuthenticationTypeA $TypeA) Set Timestamp hotlink protection mode A configuration.
+ * @method AuthenticationTypeB getTypeB() Obtain Configuration of timestamp hotlink protection mode B.
+ * @method void setTypeB(AuthenticationTypeB $TypeB) Set Configuration of timestamp hotlink protection mode B.
+ * @method AuthenticationTypeC getTypeC() Obtain Configuration of timestamp hotlink protection mode C.
+ * @method void setTypeC(AuthenticationTypeC $TypeC) Set Configuration of timestamp hotlink protection mode C.
+ * @method AuthenticationTypeD getTypeD() Obtain Configuration of timestamp hotlink protection mode D.
+ * @method void setTypeD(AuthenticationTypeD $TypeD) Set Configuration of timestamp hotlink protection mode D.
  */
 class Authentication extends AbstractModel
 {
     /**
-     * @var string Anti-hotlink configuration switch, value: <li>on: on; </li> <li>off: off. </li>
+     * @var string Hotlink protection configuration switch. Value:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+
      */
     public $Switch;
 
     /**
-     * @var AuthenticationTypeA Timestamp hotlink protection mode A configuration
+     * @var AuthenticationTypeA Timestamp hotlink protection mode A configuration.
      */
     public $TypeA;
 
     /**
-     * @var AuthenticationTypeB Timestamp hotlink protection mode B configuration
+     * @var AuthenticationTypeB Configuration of timestamp hotlink protection mode B.
      */
     public $TypeB;
 
     /**
-     * @var AuthenticationTypeC Timestamp hotlink protection mode C configuration
+     * @var AuthenticationTypeC Configuration of timestamp hotlink protection mode C.
      */
     public $TypeC;
 
     /**
-     * @var AuthenticationTypeD Timestamp hotlink protection mode D configuration
+     * @var AuthenticationTypeD Configuration of timestamp hotlink protection mode D.
      */
     public $TypeD;
 
     /**
-     * @param string $Switch Anti-hotlink configuration switch, value: <li>on: on; </li> <li>off: off. </li>
-     * @param AuthenticationTypeA $TypeA Timestamp hotlink protection mode A configuration
-     * @param AuthenticationTypeB $TypeB Timestamp hotlink protection mode B configuration
-     * @param AuthenticationTypeC $TypeC Timestamp hotlink protection mode C configuration
-     * @param AuthenticationTypeD $TypeD Timestamp hotlink protection mode D configuration
+     * @param string $Switch Hotlink protection configuration switch. Value:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+
+     * @param AuthenticationTypeA $TypeA Timestamp hotlink protection mode A configuration.
+     * @param AuthenticationTypeB $TypeB Configuration of timestamp hotlink protection mode B.
+     * @param AuthenticationTypeC $TypeC Configuration of timestamp hotlink protection mode C.
+     * @param AuthenticationTypeD $TypeD Configuration of timestamp hotlink protection mode D.
      */
     function __construct()
     {

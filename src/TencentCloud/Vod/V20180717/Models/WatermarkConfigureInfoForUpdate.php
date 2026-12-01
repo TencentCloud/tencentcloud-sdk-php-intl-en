@@ -18,76 +18,76 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Just In Time transcoding watermark template update configuration.
+ * Update the watermark template configuration for JIT transcoding.
  *
- * @method string getSwitch() Obtain Whether to enable watermark. Possible values:
-<li>ON: means enabling watermark;</li>
-<li>OFF: means turning off watermark. </li>
- * @method void setSwitch(string $Switch) Set Whether to enable watermark. Possible values:
-<li>ON: means enabling watermark;</li>
-<li>OFF: means turning off watermark. </li>
- * @method string getImageContent() Obtain Watermark image Base64 encoded string. Supports jpeg, png image formats.
- * @method void setImageContent(string $ImageContent) Set Watermark image Base64 encoded string. Supports jpeg, png image formats.
- * @method string getWidth() Obtain The width of the watermark. 
-<li>The string ends with %, indicating that the watermark Width is a percentage of the video width, such as 10% indicating that the Width is 10% of the video width;</li>
- * @method void setWidth(string $Width) Set The width of the watermark. 
-<li>The string ends with %, indicating that the watermark Width is a percentage of the video width, such as 10% indicating that the Width is 10% of the video width;</li>
- * @method string getHeight() Obtain The height of the watermark. 
-<li>The string ends with %, indicating that the watermark Height is a percentage of the video height, for example, 10% means that the Height is 10% of the video height;</li>
- * @method void setHeight(string $Height) Set The height of the watermark. 
-<li>The string ends with %, indicating that the watermark Height is a percentage of the video height, for example, 10% means that the Height is 10% of the video height;</li>
- * @method string getXPos() Obtain The horizontal position of the watermark origin from the video image coordinate origin. The string ends with %, indicating that the watermark XPos specifies a percentage of the video width, such as 10% indicating that XPos is 10% of the video width.
- * @method void setXPos(string $XPos) Set The horizontal position of the watermark origin from the video image coordinate origin. The string ends with %, indicating that the watermark XPos specifies a percentage of the video width, such as 10% indicating that XPos is 10% of the video width.
- * @method string getYPos() Obtain The vertical position of the watermark origin from the video image coordinate origin. When the string ends with %, it means that the watermark YPos specifies a percentage of the video height. For example, 10% means that YPos is 10% of the video height.
- * @method void setYPos(string $YPos) Set The vertical position of the watermark origin from the video image coordinate origin. When the string ends with %, it means that the watermark YPos specifies a percentage of the video height. For example, 10% means that YPos is 10% of the video height.
+ * @method string getSwitch() Obtain Whether to enable watermark. Valid values:
+<li>ON: Enable watermark;</li>
+<li>OFF: Turn off watermark.</li>
+ * @method void setSwitch(string $Switch) Set Whether to enable watermark. Valid values:
+<li>ON: Enable watermark;</li>
+<li>OFF: Turn off watermark.</li>
+ * @method string getImageContent() Obtain Base64-encoded string of the watermark image. Supports jpeg and png image formats.
+ * @method void setImageContent(string $ImageContent) Set Base64-encoded string of the watermark image. Supports jpeg and png image formats.
+ * @method string getWidth() Obtain Width of a watermark.
+<li>If a string ends with %, it indicates that the `Width` of a watermark is a percentage of a video's width. For example, `10%` means that `Width` is 10% of a video's width.</li>
+ * @method void setWidth(string $Width) Set Width of a watermark.
+<li>If a string ends with %, it indicates that the `Width` of a watermark is a percentage of a video's width. For example, `10%` means that `Width` is 10% of a video's width.</li>
+ * @method string getHeight() Obtain Height of the watermark.
+<li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
+ * @method void setHeight(string $Height) Set Height of the watermark.
+<li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
+ * @method string getXPos() Obtain Horizontal position of the watermark origin relative to the origin of coordinates of the video image. A string ending with % means the watermark XPos is a specified percentage of the video width. For example, 10% means XPos is 10% of the video width.
+ * @method void setXPos(string $XPos) Set Horizontal position of the watermark origin relative to the origin of coordinates of the video image. A string ending with % means the watermark XPos is a specified percentage of the video width. For example, 10% means XPos is 10% of the video width.
+ * @method string getYPos() Obtain Vertical position of the watermark origin relative to the origin of coordinates of the video image. When the string ends with %, the watermark YPos is the specified percentage of the video height. For example, 10% means YPos is 10% of the video height.
+ * @method void setYPos(string $YPos) Set Vertical position of the watermark origin relative to the origin of coordinates of the video image. When the string ends with %, the watermark YPos is the specified percentage of the video height. For example, 10% means YPos is 10% of the video height.
  */
 class WatermarkConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var string Whether to enable watermark. Possible values:
-<li>ON: means enabling watermark;</li>
-<li>OFF: means turning off watermark. </li>
+     * @var string Whether to enable watermark. Valid values:
+<li>ON: Enable watermark;</li>
+<li>OFF: Turn off watermark.</li>
      */
     public $Switch;
 
     /**
-     * @var string Watermark image Base64 encoded string. Supports jpeg, png image formats.
+     * @var string Base64-encoded string of the watermark image. Supports jpeg and png image formats.
      */
     public $ImageContent;
 
     /**
-     * @var string The width of the watermark. 
-<li>The string ends with %, indicating that the watermark Width is a percentage of the video width, such as 10% indicating that the Width is 10% of the video width;</li>
+     * @var string Width of a watermark.
+<li>If a string ends with %, it indicates that the `Width` of a watermark is a percentage of a video's width. For example, `10%` means that `Width` is 10% of a video's width.</li>
      */
     public $Width;
 
     /**
-     * @var string The height of the watermark. 
-<li>The string ends with %, indicating that the watermark Height is a percentage of the video height, for example, 10% means that the Height is 10% of the video height;</li>
+     * @var string Height of the watermark.
+<li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
      */
     public $Height;
 
     /**
-     * @var string The horizontal position of the watermark origin from the video image coordinate origin. The string ends with %, indicating that the watermark XPos specifies a percentage of the video width, such as 10% indicating that XPos is 10% of the video width.
+     * @var string Horizontal position of the watermark origin relative to the origin of coordinates of the video image. A string ending with % means the watermark XPos is a specified percentage of the video width. For example, 10% means XPos is 10% of the video width.
      */
     public $XPos;
 
     /**
-     * @var string The vertical position of the watermark origin from the video image coordinate origin. When the string ends with %, it means that the watermark YPos specifies a percentage of the video height. For example, 10% means that YPos is 10% of the video height.
+     * @var string Vertical position of the watermark origin relative to the origin of coordinates of the video image. When the string ends with %, the watermark YPos is the specified percentage of the video height. For example, 10% means YPos is 10% of the video height.
      */
     public $YPos;
 
     /**
-     * @param string $Switch Whether to enable watermark. Possible values:
-<li>ON: means enabling watermark;</li>
-<li>OFF: means turning off watermark. </li>
-     * @param string $ImageContent Watermark image Base64 encoded string. Supports jpeg, png image formats.
-     * @param string $Width The width of the watermark. 
-<li>The string ends with %, indicating that the watermark Width is a percentage of the video width, such as 10% indicating that the Width is 10% of the video width;</li>
-     * @param string $Height The height of the watermark. 
-<li>The string ends with %, indicating that the watermark Height is a percentage of the video height, for example, 10% means that the Height is 10% of the video height;</li>
-     * @param string $XPos The horizontal position of the watermark origin from the video image coordinate origin. The string ends with %, indicating that the watermark XPos specifies a percentage of the video width, such as 10% indicating that XPos is 10% of the video width.
-     * @param string $YPos The vertical position of the watermark origin from the video image coordinate origin. When the string ends with %, it means that the watermark YPos specifies a percentage of the video height. For example, 10% means that YPos is 10% of the video height.
+     * @param string $Switch Whether to enable watermark. Valid values:
+<li>ON: Enable watermark;</li>
+<li>OFF: Turn off watermark.</li>
+     * @param string $ImageContent Base64-encoded string of the watermark image. Supports jpeg and png image formats.
+     * @param string $Width Width of a watermark.
+<li>If a string ends with %, it indicates that the `Width` of a watermark is a percentage of a video's width. For example, `10%` means that `Width` is 10% of a video's width.</li>
+     * @param string $Height Height of the watermark.
+<li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
+     * @param string $XPos Horizontal position of the watermark origin relative to the origin of coordinates of the video image. A string ending with % means the watermark XPos is a specified percentage of the video width. For example, 10% means XPos is 10% of the video width.
+     * @param string $YPos Vertical position of the watermark origin relative to the origin of coordinates of the video image. When the string ends with %, the watermark YPos is the specified percentage of the video height. For example, 10% means YPos is 10% of the video height.
      */
     function __construct()
     {

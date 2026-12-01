@@ -18,7 +18,7 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Canvas information. When a video is composed, if the source material (video or image) cannot fill the output video window, the background will be drawn with the set canvas.
+ * Canvas information. In video production, if the source material (video or image) cannot fill the output video window, the set canvas is used to draw the background.
  *
  * @method string getColor() Obtain Background color. Valid values:
 <li>Black: black background</li>
@@ -28,14 +28,14 @@ Default value: Black.
 <li>Black: black background</li>
 <li>White: white background</li>
 Default value: Black.
- * @method integer getWidth() Obtain Canvas width, that is, the width of the output video, value range: 0~3840, unit: px. 
-Default value: 0, which means the video width is the same as the first video clip of the first video track.
- * @method void setWidth(integer $Width) Set Canvas width, that is, the width of the output video, value range: 0~3840, unit: px. 
-Default value: 0, which means the video width is the same as the first video clip of the first video track.
- * @method integer getHeight() Obtain Canvas height, that is, the height (or long side) of the output video, value range: 0~3840, unit: px. 
-Default value: 0, which means the video height is consistent with the first video clip of the first video track.
- * @method void setHeight(integer $Height) Set Canvas height, that is, the height (or long side) of the output video, value range: 0~3840, unit: px. 
-Default value: 0, which means the video height is consistent with the first video clip of the first video track.
+ * @method integer getWidth() Obtain Canvas width, i.e., the output video width. Value range: 0–3840. Unit: px.
+Default value: 0, which means the video width is the same as that of the first video clip on the first video track.
+ * @method void setWidth(integer $Width) Set Canvas width, i.e., the output video width. Value range: 0–3840. Unit: px.
+Default value: 0, which means the video width is the same as that of the first video clip on the first video track.
+ * @method integer getHeight() Obtain Canvas height, i.e. the height (or long side) of the output video. Value range: 0–3840. Unit: px.
+Default value: 0, which means the video height is the same as that of the first video clip on the first video track.
+ * @method void setHeight(integer $Height) Set Canvas height, i.e. the height (or long side) of the output video. Value range: 0–3840. Unit: px.
+Default value: 0, which means the video height is the same as that of the first video clip on the first video track.
  */
 class Canvas extends AbstractModel
 {
@@ -48,14 +48,14 @@ Default value: Black.
     public $Color;
 
     /**
-     * @var integer Canvas width, that is, the width of the output video, value range: 0~3840, unit: px. 
-Default value: 0, which means the video width is the same as the first video clip of the first video track.
+     * @var integer Canvas width, i.e., the output video width. Value range: 0–3840. Unit: px.
+Default value: 0, which means the video width is the same as that of the first video clip on the first video track.
      */
     public $Width;
 
     /**
-     * @var integer Canvas height, that is, the height (or long side) of the output video, value range: 0~3840, unit: px. 
-Default value: 0, which means the video height is consistent with the first video clip of the first video track.
+     * @var integer Canvas height, i.e. the height (or long side) of the output video. Value range: 0–3840. Unit: px.
+Default value: 0, which means the video height is the same as that of the first video clip on the first video track.
      */
     public $Height;
 
@@ -64,10 +64,10 @@ Default value: 0, which means the video height is consistent with the first vide
 <li>Black: black background</li>
 <li>White: white background</li>
 Default value: Black.
-     * @param integer $Width Canvas width, that is, the width of the output video, value range: 0~3840, unit: px. 
-Default value: 0, which means the video width is the same as the first video clip of the first video track.
-     * @param integer $Height Canvas height, that is, the height (or long side) of the output video, value range: 0~3840, unit: px. 
-Default value: 0, which means the video height is consistent with the first video clip of the first video track.
+     * @param integer $Width Canvas width, i.e., the output video width. Value range: 0–3840. Unit: px.
+Default value: 0, which means the video width is the same as that of the first video clip on the first video track.
+     * @param integer $Height Canvas height, i.e. the height (or long side) of the output video. Value range: 0–3840. Unit: px.
+Default value: 0, which means the video height is the same as that of the first video clip on the first video track.
      */
     function __construct()
     {

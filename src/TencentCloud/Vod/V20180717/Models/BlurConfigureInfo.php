@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameters for video blur detection.
+ * Control parameters for video frame blur detection.
  *
- * @method string getSwitch() Obtain Video screen blur detection switch, optional values:
-<li>ON: turn on;</li>
-<li>OFF: turn off. </li>
- * @method void setSwitch(string $Switch) Set Video screen blur detection switch, optional values:
-<li>ON: turn on;</li>
-<li>OFF: turn off. </li>
+ * @method string getSwitch() Obtain Video frame blur detection switch. Available values:
+<li>ON: enabled;</li>
+<li>OFF: disabled.</li>
+ * @method void setSwitch(string $Switch) Set Video frame blur detection switch. Available values:
+<li>ON: enabled;</li>
+<li>OFF: disabled.</li>
  */
 class BlurConfigureInfo extends AbstractModel
 {
     /**
-     * @var string Video screen blur detection switch, optional values:
-<li>ON: turn on;</li>
-<li>OFF: turn off. </li>
+     * @var string Video frame blur detection switch. Available values:
+<li>ON: enabled;</li>
+<li>OFF: disabled.</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Video screen blur detection switch, optional values:
-<li>ON: turn on;</li>
-<li>OFF: turn off. </li>
+     * @param string $Switch Video frame blur detection switch. Available values:
+<li>ON: enabled;</li>
+<li>OFF: disabled.</li>
      */
     function __construct()
     {

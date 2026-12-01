@@ -18,52 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The result of a bitrate reduction task.
+ * Bitrate reduction task result
  *
- * @method string getType() Obtain The task type. Valid values:
-<li>Transcode</li>
-<li>AdaptiveDynamicStreaming</li>
- * @method void setType(string $Type) Set The task type. Valid values:
-<li>Transcode</li>
-<li>AdaptiveDynamicStreaming</li>
- * @method ReduceMediaBitrateTranscodeResult getTranscodeTask() Obtain The result of a transcoding task. This parameter is valid if `Type` is `Transcode`.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTranscodeTask(ReduceMediaBitrateTranscodeResult $TranscodeTask) Set The result of a transcoding task. This parameter is valid if `Type` is `Transcode`.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method ReduceMediaBitrateAdaptiveDynamicStreamingResult getAdaptiveDynamicStreamingTask() Obtain The result of an adaptive bitrate task. This parameter is valid if `Type` is `AdaptiveDynamicStreaming`.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAdaptiveDynamicStreamingTask(ReduceMediaBitrateAdaptiveDynamicStreamingResult $AdaptiveDynamicStreamingTask) Set The result of an adaptive bitrate task. This parameter is valid if `Type` is `AdaptiveDynamicStreaming`.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getType() Obtain Task type. Valid values:
+<li>Transcode: transcode</li>
+<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
+ * @method void setType(string $Type) Set Task type. Valid values:
+<li>Transcode: transcode</li>
+<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
+ * @method ReduceMediaBitrateTranscodeResult getTranscodeTask() Obtain Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`.
+ * @method void setTranscodeTask(ReduceMediaBitrateTranscodeResult $TranscodeTask) Set Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`.
+ * @method ReduceMediaBitrateAdaptiveDynamicStreamingResult getAdaptiveDynamicStreamingTask() Obtain Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`.
+ * @method void setAdaptiveDynamicStreamingTask(ReduceMediaBitrateAdaptiveDynamicStreamingResult $AdaptiveDynamicStreamingTask) Set Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`.
  */
 class ReduceMediaBitrateMediaProcessTaskResult extends AbstractModel
 {
     /**
-     * @var string The task type. Valid values:
-<li>Transcode</li>
-<li>AdaptiveDynamicStreaming</li>
+     * @var string Task type. Valid values:
+<li>Transcode: transcode</li>
+<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
      */
     public $Type;
 
     /**
-     * @var ReduceMediaBitrateTranscodeResult The result of a transcoding task. This parameter is valid if `Type` is `Transcode`.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var ReduceMediaBitrateTranscodeResult Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`.
      */
     public $TranscodeTask;
 
     /**
-     * @var ReduceMediaBitrateAdaptiveDynamicStreamingResult The result of an adaptive bitrate task. This parameter is valid if `Type` is `AdaptiveDynamicStreaming`.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var ReduceMediaBitrateAdaptiveDynamicStreamingResult Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`.
      */
     public $AdaptiveDynamicStreamingTask;
 
     /**
-     * @param string $Type The task type. Valid values:
-<li>Transcode</li>
-<li>AdaptiveDynamicStreaming</li>
-     * @param ReduceMediaBitrateTranscodeResult $TranscodeTask The result of a transcoding task. This parameter is valid if `Type` is `Transcode`.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ReduceMediaBitrateAdaptiveDynamicStreamingResult $AdaptiveDynamicStreamingTask The result of an adaptive bitrate task. This parameter is valid if `Type` is `AdaptiveDynamicStreaming`.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $Type Task type. Valid values:
+<li>Transcode: transcode</li>
+<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
+     * @param ReduceMediaBitrateTranscodeResult $TranscodeTask Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`.
+     * @param ReduceMediaBitrateAdaptiveDynamicStreamingResult $AdaptiveDynamicStreamingTask Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`.
      */
     function __construct()
     {

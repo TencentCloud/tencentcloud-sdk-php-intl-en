@@ -18,200 +18,164 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The suspicious segment detected.
+ * Audio/video moderation clip.
  *
- * @method float getStartTimeOffset() Obtain The start time offset (seconds) of the segment.
- * @method void setStartTimeOffset(float $StartTimeOffset) Set The start time offset (seconds) of the segment.
- * @method float getEndTimeOffset() Obtain The end time offset (seconds) of the segment.
- * @method void setEndTimeOffset(float $EndTimeOffset) Set The end time offset (seconds) of the segment.
- * @method float getConfidence() Obtain The confidence score of the segment.
- * @method void setConfidence(float $Confidence) Set The confidence score of the segment.
- * @method string getSuggestion() Obtain The processing suggestion for the segment. Valid values:
-<li>review: The content may be non-compliant. Please review it.</li>
-<li>block: The content is non-compliant. We recommend you block it.</li>
- * @method void setSuggestion(string $Suggestion) Set The processing suggestion for the segment. Valid values:
-<li>review: The content may be non-compliant. Please review it.</li>
-<li>block: The content is non-compliant. We recommend you block it.</li>
- * @method string getLabel() Obtain The most likely label for the segment. Valid values:
-<li>Porn</li>
-<li>Terrorism</li>
- * @method void setLabel(string $Label) Set The most likely label for the segment. Valid values:
-<li>Porn</li>
-<li>Terrorism</li>
- * @method string getSubLabel() Obtain The sublabel for the segment. This parameter is valid only if `Form` is `Image` or `Voice`.
-Valid values when `Form` is `Image` and `Label` is `Porn`:
-<li>porn</li>
-<li>vulgar</li>
-
-Valid values when `Form` is `Image` and `Label` is `Terrorism`:
-<li>guns</li>
-<li>bloody</li>
-<li>banners</li>
-<li>scenario (terrorist scenes)</li>
-<li>explosion</li>
-
-Valid values when `Form` is `Voice` and `Label` is `Porn`:
-<li>moan</li>
- * @method void setSubLabel(string $SubLabel) Set The sublabel for the segment. This parameter is valid only if `Form` is `Image` or `Voice`.
-Valid values when `Form` is `Image` and `Label` is `Porn`:
-<li>porn</li>
-<li>vulgar</li>
-
-Valid values when `Form` is `Image` and `Label` is `Terrorism`:
-<li>guns</li>
-<li>bloody</li>
-<li>banners</li>
-<li>scenario (terrorist scenes)</li>
-<li>explosion</li>
-
-Valid values when `Form` is `Voice` and `Label` is `Porn`:
-<li>moan</li>
- * @method string getForm() Obtain The format of the suspicious segment detected. Valid values:
-<li>Image</li>
-<li>OCR</li>
-<li>ASR</li>
-<li>Voice</li>
- * @method void setForm(string $Form) Set The format of the suspicious segment detected. Valid values:
-<li>Image</li>
-<li>OCR</li>
-<li>ASR</li>
-<li>Voice</li>
- * @method array getAreaCoordSet() Obtain The pixel coordinates ([x1, y1, x2, y2]) of the top-left corner and bottom-right corner of the suspicious text. This parameter is valid only if `Form` is `OCR`.
-<font color=red>Note</font>: This parameter is not supported currently.
- * @method void setAreaCoordSet(array $AreaCoordSet) Set The pixel coordinates ([x1, y1, x2, y2]) of the top-left corner and bottom-right corner of the suspicious text. This parameter is valid only if `Form` is `OCR`.
-<font color=red>Note</font>: This parameter is not supported currently.
- * @method string getText() Obtain The content of the suspicious text detected. This parameter is valid only if `Form` is `OCR` or `ASR`.
- * @method void setText(string $Text) Set The content of the suspicious text detected. This parameter is valid only if `Form` is `OCR` or `ASR`.
- * @method array getKeywordSet() Obtain The keywords that match the suspicious text. This parameter is valid only if `Form` is `OCR` or `ASR`.
- * @method void setKeywordSet(array $KeywordSet) Set The keywords that match the suspicious text. This parameter is valid only if `Form` is `OCR` or `ASR`.
- * @method string getUrl() Obtain The URL of a suspected image (which will be deleted
- after `PicUrlExpireTime`).
- * @method void setUrl(string $Url) Set The URL of a suspected image (which will be deleted
- after `PicUrlExpireTime`).
- * @method string getPicUrlExpireTime() Obtain The expiration time of the suspected image URL in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setPicUrlExpireTime(string $PicUrlExpireTime) Set The expiration time of the suspected image URL in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method float getStartTimeOffset() Obtain Start time offset of a suspected segment, in seconds.
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of a suspected segment, in seconds.
+ * @method float getEndTimeOffset() Obtain End time offset of a suspected segment, in seconds.
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of a suspected segment, in seconds.
+ * @method float getConfidence() Obtain Score of offensive information involved in suspected clips.
+ * @method void setConfidence(float $Confidence) Set Score of offensive information involved in suspected clips.
+ * @method string getSuggestion() Obtain Result suggestions for identifying violations in suspected clips. Value range:
+<li>review: suspected violation, suggest re-examination;</li>
+<li>block: Confirmed violation. Suggest banning.</li>
+ * @method void setSuggestion(string $Suggestion) Set Result suggestions for identifying violations in suspected clips. Value range:
+<li>review: suspected violation, suggest re-examination;</li>
+<li>block: Confirmed violation. Suggest banning.</li>
+ * @method string getLabel() Obtain Most likely rule violation tag of the suspected segment. Value range:
+<li>Porn: Pornography;</li>
+<li>Terror: violence.</li>
+<li>Polity: inappropriate information;</li>
+<li>Ad: advertisement;</li>
+<li>Illegal: illegal activities;</li>
+<li>Abuse: abusive language;</li>
+<li>Moan: panting.</li>
+ * @method void setLabel(string $Label) Set Most likely rule violation tag of the suspected segment. Value range:
+<li>Porn: Pornography;</li>
+<li>Terror: violence.</li>
+<li>Polity: inappropriate information;</li>
+<li>Ad: advertisement;</li>
+<li>Illegal: illegal activities;</li>
+<li>Abuse: abusive language;</li>
+<li>Moan: panting.</li>
+ * @method string getSubLabel() Obtain Rule-violating subtag.
+ * @method void setSubLabel(string $SubLabel) Set Rule-violating subtag.
+ * @method string getForm() Obtain Suspected segment violation type. Value range:
+<li>Image: people or icons on the screen;</li>
+<li>OCR: text on the screen;</li>
+<li>ASR: text in speech.</li>
+<li>Voice: sound.</li>
+ * @method void setForm(string $Form) Set Suspected segment violation type. Value range:
+<li>Image: people or icons on the screen;</li>
+<li>OCR: text on the screen;</li>
+<li>ASR: text in speech.</li>
+<li>Voice: sound.</li>
+ * @method array getAreaCoordSet() Obtain Valid when Form is Image or OCR. Indicates the pixel-level coordinates of the area where the suspect, icon, or text appears, [x1, y1, x2, y2], which are the coordinates of the top-left corner and the bottom-right corner.
+ * @method void setAreaCoordSet(array $AreaCoordSet) Set Valid when Form is Image or OCR. Indicates the pixel-level coordinates of the area where the suspect, icon, or text appears, [x1, y1, x2, y2], which are the coordinates of the top-left corner and the bottom-right corner.
+ * @method string getText() Obtain Valid when Form is OCR or ASR. It indicates the recognized OCR or ASR text content.
+ * @method void setText(string $Text) Set Valid when Form is OCR or ASR. It indicates the recognized OCR or ASR text content.
+ * @method array getKeywordSet() Obtain Valid when Form is OCR or ASR. It indicates the list of violation keywords hit by suspicious fragments.
+ * @method void setKeywordSet(array $KeywordSet) Set Valid when Form is OCR or ASR. It indicates the list of violation keywords hit by suspicious fragments.
+ * @method string getUrl() Obtain Suspected image URL (images are not retained permanently and will be deleted after reaching
+Images will be deleted after the PicUrlExpireTime time point).
+ * @method void setUrl(string $Url) Set Suspected image URL (images are not retained permanently and will be deleted after reaching
+Images will be deleted after the PicUrlExpireTime time point).
+ * @method string getPicUrlExpireTime() Obtain Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setPicUrlExpireTime(string $PicUrlExpireTime) Set Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class ReviewAudioVideoSegmentItem extends AbstractModel
 {
     /**
-     * @var float The start time offset (seconds) of the segment.
+     * @var float Start time offset of a suspected segment, in seconds.
      */
     public $StartTimeOffset;
 
     /**
-     * @var float The end time offset (seconds) of the segment.
+     * @var float End time offset of a suspected segment, in seconds.
      */
     public $EndTimeOffset;
 
     /**
-     * @var float The confidence score of the segment.
+     * @var float Score of offensive information involved in suspected clips.
      */
     public $Confidence;
 
     /**
-     * @var string The processing suggestion for the segment. Valid values:
-<li>review: The content may be non-compliant. Please review it.</li>
-<li>block: The content is non-compliant. We recommend you block it.</li>
+     * @var string Result suggestions for identifying violations in suspected clips. Value range:
+<li>review: suspected violation, suggest re-examination;</li>
+<li>block: Confirmed violation. Suggest banning.</li>
      */
     public $Suggestion;
 
     /**
-     * @var string The most likely label for the segment. Valid values:
-<li>Porn</li>
-<li>Terrorism</li>
+     * @var string Most likely rule violation tag of the suspected segment. Value range:
+<li>Porn: Pornography;</li>
+<li>Terror: violence.</li>
+<li>Polity: inappropriate information;</li>
+<li>Ad: advertisement;</li>
+<li>Illegal: illegal activities;</li>
+<li>Abuse: abusive language;</li>
+<li>Moan: panting.</li>
      */
     public $Label;
 
     /**
-     * @var string The sublabel for the segment. This parameter is valid only if `Form` is `Image` or `Voice`.
-Valid values when `Form` is `Image` and `Label` is `Porn`:
-<li>porn</li>
-<li>vulgar</li>
-
-Valid values when `Form` is `Image` and `Label` is `Terrorism`:
-<li>guns</li>
-<li>bloody</li>
-<li>banners</li>
-<li>scenario (terrorist scenes)</li>
-<li>explosion</li>
-
-Valid values when `Form` is `Voice` and `Label` is `Porn`:
-<li>moan</li>
+     * @var string Rule-violating subtag.
      */
     public $SubLabel;
 
     /**
-     * @var string The format of the suspicious segment detected. Valid values:
-<li>Image</li>
-<li>OCR</li>
-<li>ASR</li>
-<li>Voice</li>
+     * @var string Suspected segment violation type. Value range:
+<li>Image: people or icons on the screen;</li>
+<li>OCR: text on the screen;</li>
+<li>ASR: text in speech.</li>
+<li>Voice: sound.</li>
      */
     public $Form;
 
     /**
-     * @var array The pixel coordinates ([x1, y1, x2, y2]) of the top-left corner and bottom-right corner of the suspicious text. This parameter is valid only if `Form` is `OCR`.
-<font color=red>Note</font>: This parameter is not supported currently.
+     * @var array Valid when Form is Image or OCR. Indicates the pixel-level coordinates of the area where the suspect, icon, or text appears, [x1, y1, x2, y2], which are the coordinates of the top-left corner and the bottom-right corner.
      */
     public $AreaCoordSet;
 
     /**
-     * @var string The content of the suspicious text detected. This parameter is valid only if `Form` is `OCR` or `ASR`.
+     * @var string Valid when Form is OCR or ASR. It indicates the recognized OCR or ASR text content.
      */
     public $Text;
 
     /**
-     * @var array The keywords that match the suspicious text. This parameter is valid only if `Form` is `OCR` or `ASR`.
+     * @var array Valid when Form is OCR or ASR. It indicates the list of violation keywords hit by suspicious fragments.
      */
     public $KeywordSet;
 
     /**
-     * @var string The URL of a suspected image (which will be deleted
- after `PicUrlExpireTime`).
+     * @var string Suspected image URL (images are not retained permanently and will be deleted after reaching
+Images will be deleted after the PicUrlExpireTime time point).
      */
     public $Url;
 
     /**
-     * @var string The expiration time of the suspected image URL in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $PicUrlExpireTime;
 
     /**
-     * @param float $StartTimeOffset The start time offset (seconds) of the segment.
-     * @param float $EndTimeOffset The end time offset (seconds) of the segment.
-     * @param float $Confidence The confidence score of the segment.
-     * @param string $Suggestion The processing suggestion for the segment. Valid values:
-<li>review: The content may be non-compliant. Please review it.</li>
-<li>block: The content is non-compliant. We recommend you block it.</li>
-     * @param string $Label The most likely label for the segment. Valid values:
-<li>Porn</li>
-<li>Terrorism</li>
-     * @param string $SubLabel The sublabel for the segment. This parameter is valid only if `Form` is `Image` or `Voice`.
-Valid values when `Form` is `Image` and `Label` is `Porn`:
-<li>porn</li>
-<li>vulgar</li>
-
-Valid values when `Form` is `Image` and `Label` is `Terrorism`:
-<li>guns</li>
-<li>bloody</li>
-<li>banners</li>
-<li>scenario (terrorist scenes)</li>
-<li>explosion</li>
-
-Valid values when `Form` is `Voice` and `Label` is `Porn`:
-<li>moan</li>
-     * @param string $Form The format of the suspicious segment detected. Valid values:
-<li>Image</li>
-<li>OCR</li>
-<li>ASR</li>
-<li>Voice</li>
-     * @param array $AreaCoordSet The pixel coordinates ([x1, y1, x2, y2]) of the top-left corner and bottom-right corner of the suspicious text. This parameter is valid only if `Form` is `OCR`.
-<font color=red>Note</font>: This parameter is not supported currently.
-     * @param string $Text The content of the suspicious text detected. This parameter is valid only if `Form` is `OCR` or `ASR`.
-     * @param array $KeywordSet The keywords that match the suspicious text. This parameter is valid only if `Form` is `OCR` or `ASR`.
-     * @param string $Url The URL of a suspected image (which will be deleted
- after `PicUrlExpireTime`).
-     * @param string $PicUrlExpireTime The expiration time of the suspected image URL in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param float $StartTimeOffset Start time offset of a suspected segment, in seconds.
+     * @param float $EndTimeOffset End time offset of a suspected segment, in seconds.
+     * @param float $Confidence Score of offensive information involved in suspected clips.
+     * @param string $Suggestion Result suggestions for identifying violations in suspected clips. Value range:
+<li>review: suspected violation, suggest re-examination;</li>
+<li>block: Confirmed violation. Suggest banning.</li>
+     * @param string $Label Most likely rule violation tag of the suspected segment. Value range:
+<li>Porn: Pornography;</li>
+<li>Terror: violence.</li>
+<li>Polity: inappropriate information;</li>
+<li>Ad: advertisement;</li>
+<li>Illegal: illegal activities;</li>
+<li>Abuse: abusive language;</li>
+<li>Moan: panting.</li>
+     * @param string $SubLabel Rule-violating subtag.
+     * @param string $Form Suspected segment violation type. Value range:
+<li>Image: people or icons on the screen;</li>
+<li>OCR: text on the screen;</li>
+<li>ASR: text in speech.</li>
+<li>Voice: sound.</li>
+     * @param array $AreaCoordSet Valid when Form is Image or OCR. Indicates the pixel-level coordinates of the area where the suspect, icon, or text appears, [x1, y1, x2, y2], which are the coordinates of the top-left corner and the bottom-right corner.
+     * @param string $Text Valid when Form is OCR or ASR. It indicates the recognized OCR or ASR text content.
+     * @param array $KeywordSet Valid when Form is OCR or ASR. It indicates the list of violation keywords hit by suspicious fragments.
+     * @param string $Url Suspected image URL (images are not retained permanently and will be deleted after reaching
+Images will be deleted after the PicUrlExpireTime time point).
+     * @param string $PicUrlExpireTime Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

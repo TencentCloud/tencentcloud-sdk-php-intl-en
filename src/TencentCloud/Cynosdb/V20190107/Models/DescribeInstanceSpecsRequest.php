@@ -20,30 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeInstanceSpecs request structure.
  *
- * @method string getDbType() Obtain Database type. Valid values: 
-<li> MYSQL </li>
- * @method void setDbType(string $DbType) Set Database type. Valid values: 
-<li> MYSQL </li>
- * @method boolean getIncludeZoneStocks() Obtain Whether to return the AZ information.
- * @method void setIncludeZoneStocks(boolean $IncludeZoneStocks) Set Whether to return the AZ information.
+ * @method string getDbType() Obtain <p>Database type. Value range: </p><li> MYSQL </li>
+ * @method void setDbType(string $DbType) Set <p>Database type. Value range: </p><li> MYSQL </li>
+ * @method boolean getIncludeZoneStocks() Obtain <p>Whether to return AZ information</p>
+ * @method void setIncludeZoneStocks(boolean $IncludeZoneStocks) Set <p>Whether to return AZ information</p>
+ * @method string getDeviceType() Obtain <p>Instance Machine Type</p>
+ * @method void setDeviceType(string $DeviceType) Set <p>Instance Machine Type</p>
+ * @method string getClusterLevel() Obtain <p>Cluster level. For example, P0, P1. If no availability zone is specified, the query for non-affinity resources will be downgraded for availability zones that do not support affinity.</p>
+ * @method void setClusterLevel(string $ClusterLevel) Set <p>Cluster level. For example, P0, P1. If no availability zone is specified, the query for non-affinity resources will be downgraded for availability zones that do not support affinity.</p>
+ * @method string getZone() Obtain <p>AZ.</p>
+ * @method void setZone(string $Zone) Set <p>AZ.</p>
  */
 class DescribeInstanceSpecsRequest extends AbstractModel
 {
     /**
-     * @var string Database type. Valid values: 
-<li> MYSQL </li>
+     * @var string <p>Database type. Value range: </p><li> MYSQL </li>
      */
     public $DbType;
 
     /**
-     * @var boolean Whether to return the AZ information.
+     * @var boolean <p>Whether to return AZ information</p>
      */
     public $IncludeZoneStocks;
 
     /**
-     * @param string $DbType Database type. Valid values: 
-<li> MYSQL </li>
-     * @param boolean $IncludeZoneStocks Whether to return the AZ information.
+     * @var string <p>Instance Machine Type</p>
+     */
+    public $DeviceType;
+
+    /**
+     * @var string <p>Cluster level. For example, P0, P1. If no availability zone is specified, the query for non-affinity resources will be downgraded for availability zones that do not support affinity.</p>
+     */
+    public $ClusterLevel;
+
+    /**
+     * @var string <p>AZ.</p>
+     */
+    public $Zone;
+
+    /**
+     * @param string $DbType <p>Database type. Value range: </p><li> MYSQL </li>
+     * @param boolean $IncludeZoneStocks <p>Whether to return AZ information</p>
+     * @param string $DeviceType <p>Instance Machine Type</p>
+     * @param string $ClusterLevel <p>Cluster level. For example, P0, P1. If no availability zone is specified, the query for non-affinity resources will be downgraded for availability zones that do not support affinity.</p>
+     * @param string $Zone <p>AZ.</p>
      */
     function __construct()
     {
@@ -64,6 +84,18 @@ class DescribeInstanceSpecsRequest extends AbstractModel
 
         if (array_key_exists("IncludeZoneStocks",$param) and $param["IncludeZoneStocks"] !== null) {
             $this->IncludeZoneStocks = $param["IncludeZoneStocks"];
+        }
+
+        if (array_key_exists("DeviceType",$param) and $param["DeviceType"] !== null) {
+            $this->DeviceType = $param["DeviceType"];
+        }
+
+        if (array_key_exists("ClusterLevel",$param) and $param["ClusterLevel"] !== null) {
+            $this->ClusterLevel = $param["ClusterLevel"];
+        }
+
+        if (array_key_exists("Zone",$param) and $param["Zone"] !== null) {
+            $this->Zone = $param["Zone"];
         }
     }
 }

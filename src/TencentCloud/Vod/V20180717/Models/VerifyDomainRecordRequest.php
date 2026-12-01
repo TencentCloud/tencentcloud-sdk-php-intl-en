@@ -20,48 +20,48 @@ use TencentCloud\Common\AbstractModel;
 /**
  * VerifyDomainRecord request structure.
  *
- * @method string getDomain() Obtain Need to access the VOD acceleration domain name.
- * @method void setDomain(string $Domain) Set Need to access the VOD acceleration domain name.
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2024, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2024, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getVerifyType() Obtain VerifyType:
-<li>dns: DNS Parse verification; </li>
-<li>fIle: Document verification.</li>
+ * @method string getDomain() Obtain Domain name for on-demand acceleration.
+ * @method void setDomain(string $Domain) Set Domain name for on-demand acceleration.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2024, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>	
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2024, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>	
+ * @method string getVerifyType() Obtain Verification method:
+<li>dns: dns resolution verification;</li>
+<li>fIle: file validation.</li>
 
 Default value: dns.
- * @method void setVerifyType(string $VerifyType) Set VerifyType:
-<li>dns: DNS Parse verification; </li>
-<li>fIle: Document verification.</li>
+ * @method void setVerifyType(string $VerifyType) Set Verification method:
+<li>dns: dns resolution verification;</li>
+<li>fIle: file validation.</li>
 
 Default value: dns.
  */
 class VerifyDomainRecordRequest extends AbstractModel
 {
     /**
-     * @var string Need to access the VOD acceleration domain name.
+     * @var string Domain name for on-demand acceleration.
      */
     public $Domain;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2024, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2024, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>	
      */
     public $SubAppId;
 
     /**
-     * @var string VerifyType:
-<li>dns: DNS Parse verification; </li>
-<li>fIle: Document verification.</li>
+     * @var string Verification method:
+<li>dns: dns resolution verification;</li>
+<li>fIle: file validation.</li>
 
 Default value: dns.
      */
     public $VerifyType;
 
     /**
-     * @param string $Domain Need to access the VOD acceleration domain name.
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2024, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $VerifyType VerifyType:
-<li>dns: DNS Parse verification; </li>
-<li>fIle: Document verification.</li>
+     * @param string $Domain Domain name for on-demand acceleration.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2024, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>	
+     * @param string $VerifyType Verification method:
+<li>dns: dns resolution verification;</li>
+<li>fIle: file validation.</li>
 
 Default value: dns.
      */

@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The QUIC configuration of a domain.
+ * QUIC configuration message of the domain name
  *
- * @method string getStatus() Obtain The QUIC status. Valid values:
-<li>`Enabled`</li>
-<li>`Disabled`</li>
- * @method void setStatus(string $Status) Set The QUIC status. Valid values:
-<li>`Enabled`</li>
-<li>`Disabled`</li>
+ * @method string getStatus() Obtain QUIC configuration status. Available values:
+<li>Enabled: enablement;</li>
+<li>Disabled: Disabled.</li>
+ * @method void setStatus(string $Status) Set QUIC configuration status. Available values:
+<li>Enabled: enablement;</li>
+<li>Disabled: Disabled.</li>
  */
 class DomainQUICConfig extends AbstractModel
 {
     /**
-     * @var string The QUIC status. Valid values:
-<li>`Enabled`</li>
-<li>`Disabled`</li>
+     * @var string QUIC configuration status. Available values:
+<li>Enabled: enablement;</li>
+<li>Disabled: Disabled.</li>
      */
     public $Status;
 
     /**
-     * @param string $Status The QUIC status. Valid values:
-<li>`Enabled`</li>
-<li>`Disabled`</li>
+     * @param string $Status QUIC configuration status. Available values:
+<li>Enabled: enablement;</li>
+<li>Disabled: Disabled.</li>
      */
     function __construct()
     {

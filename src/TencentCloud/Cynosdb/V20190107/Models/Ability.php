@@ -18,76 +18,108 @@ namespace TencentCloud\Cynosdb\V20190107\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Features supported by the cluster
+ * Functions supported by the cluster
  *
- * @method string getIsSupportSlaveZone() Obtain Whether secondary AZ is supported
- * @method void setIsSupportSlaveZone(string $IsSupportSlaveZone) Set Whether secondary AZ is supported
- * @method string getNonsupportSlaveZoneReason() Obtain The causes for no support from an availability zone.
- * @method void setNonsupportSlaveZoneReason(string $NonsupportSlaveZoneReason) Set The causes for no support from an availability zone.
- * @method string getIsSupportRo() Obtain Whether read-only instance is supported
- * @method void setIsSupportRo(string $IsSupportRo) Set Whether read-only instance is supported
- * @method string getNonsupportRoReason() Obtain Reasons why RO instances are not supported.
- * @method void setNonsupportRoReason(string $NonsupportRoReason) Set Reasons why RO instances are not supported.
- * @method string getIsSupportManualSnapshot() Obtain Whether manual snapshot backup initiation is supported.
- * @method void setIsSupportManualSnapshot(string $IsSupportManualSnapshot) Set Whether manual snapshot backup initiation is supported.
- * @method string getIsSupportTransparentDataEncryption() Obtain Whether transparent data encryption is supported.
- * @method void setIsSupportTransparentDataEncryption(string $IsSupportTransparentDataEncryption) Set Whether transparent data encryption is supported.
- * @method string getNoSupportTransparentDataEncryptionReason() Obtain Reasons for no support of transparent data encryption.
- * @method void setNoSupportTransparentDataEncryptionReason(string $NoSupportTransparentDataEncryptionReason) Set Reasons for no support of transparent data encryption.
- * @method string getIsSupportManualLogic() Obtain Whether manual initiation of logical backup is supported.
- * @method void setIsSupportManualLogic(string $IsSupportManualLogic) Set Whether manual initiation of logical backup is supported.
+ * @method string getIsSupportSlaveZone() Obtain <p>Whether a secondary AZ is supported</p>
+ * @method void setIsSupportSlaveZone(string $IsSupportSlaveZone) Set <p>Whether a secondary AZ is supported</p>
+ * @method string getNonsupportSlaveZoneReason() Obtain <p>The causes for no support from the availability zone</p>
+ * @method void setNonsupportSlaveZoneReason(string $NonsupportSlaveZoneReason) Set <p>The causes for no support from the availability zone</p>
+ * @method string getIsSupportRo() Obtain <p>Whether RO instance is supported</p>
+ * @method void setIsSupportRo(string $IsSupportRo) Set <p>Whether RO instance is supported</p>
+ * @method string getNonsupportRoReason() Obtain <p>Reasons for no support for RO instances</p>
+ * @method void setNonsupportRoReason(string $NonsupportRoReason) Set <p>Reasons for no support for RO instances</p>
+ * @method string getIsSupportManualSnapshot() Obtain <p>Whether manual snapshot backup initiation is supported</p>
+ * @method void setIsSupportManualSnapshot(string $IsSupportManualSnapshot) Set <p>Whether manual snapshot backup initiation is supported</p>
+ * @method string getIsSupportTransparentDataEncryption() Obtain <p>Whether transparent data encryption is supported.</p>
+ * @method void setIsSupportTransparentDataEncryption(string $IsSupportTransparentDataEncryption) Set <p>Whether transparent data encryption is supported.</p>
+ * @method string getNoSupportTransparentDataEncryptionReason() Obtain <p>Reasons for no support for transparent data encryption</p>
+ * @method void setNoSupportTransparentDataEncryptionReason(string $NoSupportTransparentDataEncryptionReason) Set <p>Reasons for no support for transparent data encryption</p>
+ * @method string getIsSupportManualLogic() Obtain <p>Whether manual initiation of logical backup is supported.</p>
+ * @method void setIsSupportManualLogic(string $IsSupportManualLogic) Set <p>Whether manual initiation of logical backup is supported.</p>
+ * @method string getIsSupportGlobalEncryption() Obtain <p>Whether global encryption can be enabled</p>
+ * @method void setIsSupportGlobalEncryption(string $IsSupportGlobalEncryption) Set <p>Whether global encryption can be enabled</p>
+ * @method string getNoSupportGlobalEncryptionReason() Obtain <p>The causes for no support for global encryption</p>
+ * @method void setNoSupportGlobalEncryptionReason(string $NoSupportGlobalEncryptionReason) Set <p>The causes for no support for global encryption</p>
+ * @method string getNoSupportTransparentDataEncryptionReasonCode() Obtain <p>Status code for reasons of no support for transparent encryption</p>
+ * @method void setNoSupportTransparentDataEncryptionReasonCode(string $NoSupportTransparentDataEncryptionReasonCode) Set <p>Status code for reasons of no support for transparent encryption</p>
+ * @method string getNoSupportGlobalEncryptionReasonCode() Obtain <p>Status code for the reason why global encryption is not supported</p>
+ * @method void setNoSupportGlobalEncryptionReasonCode(string $NoSupportGlobalEncryptionReasonCode) Set <p>Status code for the reason why global encryption is not supported</p>
  */
 class Ability extends AbstractModel
 {
     /**
-     * @var string Whether secondary AZ is supported
+     * @var string <p>Whether a secondary AZ is supported</p>
      */
     public $IsSupportSlaveZone;
 
     /**
-     * @var string The causes for no support from an availability zone.
+     * @var string <p>The causes for no support from the availability zone</p>
      */
     public $NonsupportSlaveZoneReason;
 
     /**
-     * @var string Whether read-only instance is supported
+     * @var string <p>Whether RO instance is supported</p>
      */
     public $IsSupportRo;
 
     /**
-     * @var string Reasons why RO instances are not supported.
+     * @var string <p>Reasons for no support for RO instances</p>
      */
     public $NonsupportRoReason;
 
     /**
-     * @var string Whether manual snapshot backup initiation is supported.
+     * @var string <p>Whether manual snapshot backup initiation is supported</p>
      */
     public $IsSupportManualSnapshot;
 
     /**
-     * @var string Whether transparent data encryption is supported.
+     * @var string <p>Whether transparent data encryption is supported.</p>
      */
     public $IsSupportTransparentDataEncryption;
 
     /**
-     * @var string Reasons for no support of transparent data encryption.
+     * @var string <p>Reasons for no support for transparent data encryption</p>
      */
     public $NoSupportTransparentDataEncryptionReason;
 
     /**
-     * @var string Whether manual initiation of logical backup is supported.
+     * @var string <p>Whether manual initiation of logical backup is supported.</p>
      */
     public $IsSupportManualLogic;
 
     /**
-     * @param string $IsSupportSlaveZone Whether secondary AZ is supported
-     * @param string $NonsupportSlaveZoneReason The causes for no support from an availability zone.
-     * @param string $IsSupportRo Whether read-only instance is supported
-     * @param string $NonsupportRoReason Reasons why RO instances are not supported.
-     * @param string $IsSupportManualSnapshot Whether manual snapshot backup initiation is supported.
-     * @param string $IsSupportTransparentDataEncryption Whether transparent data encryption is supported.
-     * @param string $NoSupportTransparentDataEncryptionReason Reasons for no support of transparent data encryption.
-     * @param string $IsSupportManualLogic Whether manual initiation of logical backup is supported.
+     * @var string <p>Whether global encryption can be enabled</p>
+     */
+    public $IsSupportGlobalEncryption;
+
+    /**
+     * @var string <p>The causes for no support for global encryption</p>
+     */
+    public $NoSupportGlobalEncryptionReason;
+
+    /**
+     * @var string <p>Status code for reasons of no support for transparent encryption</p>
+     */
+    public $NoSupportTransparentDataEncryptionReasonCode;
+
+    /**
+     * @var string <p>Status code for the reason why global encryption is not supported</p>
+     */
+    public $NoSupportGlobalEncryptionReasonCode;
+
+    /**
+     * @param string $IsSupportSlaveZone <p>Whether a secondary AZ is supported</p>
+     * @param string $NonsupportSlaveZoneReason <p>The causes for no support from the availability zone</p>
+     * @param string $IsSupportRo <p>Whether RO instance is supported</p>
+     * @param string $NonsupportRoReason <p>Reasons for no support for RO instances</p>
+     * @param string $IsSupportManualSnapshot <p>Whether manual snapshot backup initiation is supported</p>
+     * @param string $IsSupportTransparentDataEncryption <p>Whether transparent data encryption is supported.</p>
+     * @param string $NoSupportTransparentDataEncryptionReason <p>Reasons for no support for transparent data encryption</p>
+     * @param string $IsSupportManualLogic <p>Whether manual initiation of logical backup is supported.</p>
+     * @param string $IsSupportGlobalEncryption <p>Whether global encryption can be enabled</p>
+     * @param string $NoSupportGlobalEncryptionReason <p>The causes for no support for global encryption</p>
+     * @param string $NoSupportTransparentDataEncryptionReasonCode <p>Status code for reasons of no support for transparent encryption</p>
+     * @param string $NoSupportGlobalEncryptionReasonCode <p>Status code for the reason why global encryption is not supported</p>
      */
     function __construct()
     {
@@ -132,6 +164,22 @@ class Ability extends AbstractModel
 
         if (array_key_exists("IsSupportManualLogic",$param) and $param["IsSupportManualLogic"] !== null) {
             $this->IsSupportManualLogic = $param["IsSupportManualLogic"];
+        }
+
+        if (array_key_exists("IsSupportGlobalEncryption",$param) and $param["IsSupportGlobalEncryption"] !== null) {
+            $this->IsSupportGlobalEncryption = $param["IsSupportGlobalEncryption"];
+        }
+
+        if (array_key_exists("NoSupportGlobalEncryptionReason",$param) and $param["NoSupportGlobalEncryptionReason"] !== null) {
+            $this->NoSupportGlobalEncryptionReason = $param["NoSupportGlobalEncryptionReason"];
+        }
+
+        if (array_key_exists("NoSupportTransparentDataEncryptionReasonCode",$param) and $param["NoSupportTransparentDataEncryptionReasonCode"] !== null) {
+            $this->NoSupportTransparentDataEncryptionReasonCode = $param["NoSupportTransparentDataEncryptionReasonCode"];
+        }
+
+        if (array_key_exists("NoSupportGlobalEncryptionReasonCode",$param) and $param["NoSupportGlobalEncryptionReasonCode"] !== null) {
+            $this->NoSupportGlobalEncryptionReasonCode = $param["NoSupportGlobalEncryptionReasonCode"];
         }
     }
 }

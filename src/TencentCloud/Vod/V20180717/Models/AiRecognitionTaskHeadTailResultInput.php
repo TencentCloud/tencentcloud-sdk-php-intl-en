@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input of video opening and ending credits recognition.
+ * Input for video start and end recognition.
  *
- * @method integer getDefinition() Obtain Video opening and ending credits recognition template ID.
- * @method void setDefinition(integer $Definition) Set Video opening and ending credits recognition template ID.
+ * @method integer getDefinition() Obtain Opening and closing segments recognition template ID.
+ * @method void setDefinition(integer $Definition) Set Opening and closing segments recognition template ID.
  */
 class AiRecognitionTaskHeadTailResultInput extends AbstractModel
 {
     /**
-     * @var integer Video opening and ending credits recognition template ID.
+     * @var integer Opening and closing segments recognition template ID.
      */
     public $Definition;
 
     /**
-     * @param integer $Definition Video opening and ending credits recognition template ID.
+     * @param integer $Definition Opening and closing segments recognition template ID.
      */
     function __construct()
     {

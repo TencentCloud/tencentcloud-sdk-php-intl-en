@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The input of a watermark removal task.
+ * Input of the intelligent watermark removal task.
  *
- * @method string getFileId() Obtain The ID of the media file.
- * @method void setFileId(string $FileId) Set The ID of the media file.
+ * @method string getFileId() Obtain Media file ID.
+ * @method void setFileId(string $FileId) Set Media file ID.
  */
 class RemoveWaterMarkTaskInput extends AbstractModel
 {
     /**
-     * @var string The ID of the media file.
+     * @var string Media file ID.
      */
     public $FileId;
 
     /**
-     * @param string $FileId The ID of the media file.
+     * @param string $FileId Media file ID.
      */
     function __construct()
     {

@@ -18,24 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Image sprite information of VOD file
+ * Sprite image information of VOD files
  *
- * @method array getImageSpriteSet() Obtain Information set of image sprites with specified specifications. Each element represents a set of image sprites with the same specification.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setImageSpriteSet(array $ImageSpriteSet) Set Information set of image sprites with specified specifications. Each element represents a set of image sprites with the same specification.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method array getImageSpriteSet() Obtain Collection of sprite image information for a specific spec. Each element represents a set of sprite images with the same spec.
+ * @method void setImageSpriteSet(array $ImageSpriteSet) Set Collection of sprite image information for a specific spec. Each element represents a set of sprite images with the same spec.
  */
 class MediaImageSpriteInfo extends AbstractModel
 {
     /**
-     * @var array Information set of image sprites with specified specifications. Each element represents a set of image sprites with the same specification.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array Collection of sprite image information for a specific spec. Each element represents a set of sprite images with the same spec.
      */
     public $ImageSpriteSet;
 
     /**
-     * @param array $ImageSpriteSet Information set of image sprites with specified specifications. Each element represents a set of image sprites with the same specification.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param array $ImageSpriteSet Collection of sprite image information for a specific spec. Each element represents a set of sprite images with the same spec.
      */
     function __construct()
     {

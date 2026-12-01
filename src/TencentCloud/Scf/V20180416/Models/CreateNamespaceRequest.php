@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNamespace(string $Namespace) Set Namespace name
  * @method string getDescription() Obtain Namespace description
  * @method void setDescription(string $Description) Set Namespace description
+ * @method NamespaceResourceEnv getResourceEnv() Obtain Resource pool configuration
+ * @method void setResourceEnv(NamespaceResourceEnv $ResourceEnv) Set Resource pool configuration
  */
 class CreateNamespaceRequest extends AbstractModel
 {
@@ -38,8 +40,14 @@ class CreateNamespaceRequest extends AbstractModel
     public $Description;
 
     /**
+     * @var NamespaceResourceEnv Resource pool configuration
+     */
+    public $ResourceEnv;
+
+    /**
      * @param string $Namespace Namespace name
      * @param string $Description Namespace description
+     * @param NamespaceResourceEnv $ResourceEnv Resource pool configuration
      */
     function __construct()
     {
@@ -60,6 +68,11 @@ class CreateNamespaceRequest extends AbstractModel
 
         if (array_key_exists("Description",$param) and $param["Description"] !== null) {
             $this->Description = $param["Description"];
+        }
+
+        if (array_key_exists("ResourceEnv",$param) and $param["ResourceEnv"] !== null) {
+            $this->ResourceEnv = new NamespaceResourceEnv();
+            $this->ResourceEnv->deserialize($param["ResourceEnv"]);
         }
     }
 }

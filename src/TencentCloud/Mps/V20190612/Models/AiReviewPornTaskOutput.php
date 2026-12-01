@@ -18,40 +18,40 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Porn information detection result
+ * Pornographic result information
  *
- * @method float getConfidence() Obtain Score of the detected porn information in video from 0 to 100.
- * @method void setConfidence(float $Confidence) Set Score of the detected porn information in video from 0 to 100.
- * @method string getSuggestion() Obtain Suggestion for the detected porn information. Valid values:
+ * @method float getConfidence() Obtain Porn information detection score in a video. The score ranges from 0 to 100.
+ * @method void setConfidence(float $Confidence) Set Porn information detection score in a video. The score ranges from 0 to 100.
+ * @method string getSuggestion() Obtain Pornographic result suggestion. Value range:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
- * @method void setSuggestion(string $Suggestion) Set Suggestion for the detected porn information. Valid values:
+ * @method void setSuggestion(string $Suggestion) Set Pornographic result suggestion. Value range:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
- * @method string getLabel() Obtain Tag of the detected porn information in video. Valid values:
-<li>porn: Porn.</li>
-<li>sexy: Sexiness.</li>
-<li>vulgar: Vulgarity.</li>
-<li>intimacy: Intimacy.</li>
- * @method void setLabel(string $Label) Set Tag of the detected porn information in video. Valid values:
-<li>porn: Porn.</li>
-<li>sexy: Sexiness.</li>
-<li>vulgar: Vulgarity.</li>
-<li>intimacy: Intimacy.</li>
- * @method array getSegmentSet() Obtain List of video segments that contain the detected porn information.
- * @method void setSegmentSet(array $SegmentSet) Set List of video segments that contain the detected porn information.
+ * @method string getLabel() Obtain Porn information detection result tag. Value range:
+<li>porn: pornography.</li>
+<li>sexy: sexy.</li>
+<li>vulgar: vulgar.</li>
+<li>intimacy: intimate behavior.</li>
+ * @method void setLabel(string $Label) Set Porn information detection result tag. Value range:
+<li>porn: pornography.</li>
+<li>sexy: sexy.</li>
+<li>vulgar: vulgar.</li>
+<li>intimacy: intimate behavior.</li>
+ * @method array getSegmentSet() Obtain List of video segments suspected of pornography.
+ * @method void setSegmentSet(array $SegmentSet) Set List of video segments suspected of pornography.
  */
 class AiReviewPornTaskOutput extends AbstractModel
 {
     /**
-     * @var float Score of the detected porn information in video from 0 to 100.
+     * @var float Porn information detection score in a video. The score ranges from 0 to 100.
      */
     public $Confidence;
 
     /**
-     * @var string Suggestion for the detected porn information. Valid values:
+     * @var string Pornographic result suggestion. Value range:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -59,31 +59,31 @@ class AiReviewPornTaskOutput extends AbstractModel
     public $Suggestion;
 
     /**
-     * @var string Tag of the detected porn information in video. Valid values:
-<li>porn: Porn.</li>
-<li>sexy: Sexiness.</li>
-<li>vulgar: Vulgarity.</li>
-<li>intimacy: Intimacy.</li>
+     * @var string Porn information detection result tag. Value range:
+<li>porn: pornography.</li>
+<li>sexy: sexy.</li>
+<li>vulgar: vulgar.</li>
+<li>intimacy: intimate behavior.</li>
      */
     public $Label;
 
     /**
-     * @var array List of video segments that contain the detected porn information.
+     * @var array List of video segments suspected of pornography.
      */
     public $SegmentSet;
 
     /**
-     * @param float $Confidence Score of the detected porn information in video from 0 to 100.
-     * @param string $Suggestion Suggestion for the detected porn information. Valid values:
+     * @param float $Confidence Porn information detection score in a video. The score ranges from 0 to 100.
+     * @param string $Suggestion Pornographic result suggestion. Value range:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-     * @param string $Label Tag of the detected porn information in video. Valid values:
-<li>porn: Porn.</li>
-<li>sexy: Sexiness.</li>
-<li>vulgar: Vulgarity.</li>
-<li>intimacy: Intimacy.</li>
-     * @param array $SegmentSet List of video segments that contain the detected porn information.
+     * @param string $Label Porn information detection result tag. Value range:
+<li>porn: pornography.</li>
+<li>sexy: sexy.</li>
+<li>vulgar: vulgar.</li>
+<li>intimacy: intimate behavior.</li>
+     * @param array $SegmentSet List of video segments suspected of pornography.
      */
     function __construct()
     {

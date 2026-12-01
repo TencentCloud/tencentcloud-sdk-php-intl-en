@@ -18,56 +18,76 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameter type of adaptive bitrate streaming
+ * Input parameter type for video to adaptive bitrate stream
  *
- * @method integer getDefinition() Obtain Adaptive bitrate streaming template ID.
- * @method void setDefinition(integer $Definition) Set Adaptive bitrate streaming template ID.
- * @method array getWatermarkSet() Obtain List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setWatermarkSet(array $WatermarkSet) Set List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method TraceWatermarkInput getTraceWatermark() Obtain Digital watermark.
- * @method void setTraceWatermark(TraceWatermarkInput $TraceWatermark) Set Digital watermark.
- * @method CopyRightWatermarkInput getCopyRightWatermark() Obtain CopyRight Watermark.
- * @method void setCopyRightWatermark(CopyRightWatermarkInput $CopyRightWatermark) Set CopyRight Watermark.
- * @method array getSubtitleSet() Obtain List of subtitle IDs (maximum: 16)
- * @method void setSubtitleSet(array $SubtitleSet) Set List of subtitle IDs (maximum: 16)
+ * @method integer getDefinition() Obtain <p>Adaptive bitrate streaming template ID.</p>
+ * @method void setDefinition(integer $Definition) Set <p>Adaptive bitrate streaming template ID.</p>
+ * @method array getWatermarkSet() Obtain <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
+ * @method void setWatermarkSet(array $WatermarkSet) Set <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
+ * @method TraceWatermarkInput getTraceWatermark() Obtain <p>Traceable watermark.</p>
+ * @method void setTraceWatermark(TraceWatermarkInput $TraceWatermark) Set <p>Traceable watermark.</p>
+ * @method CopyRightWatermarkInput getCopyRightWatermark() Obtain <p>Copyright watermark.</p>
+ * @method void setCopyRightWatermark(CopyRightWatermarkInput $CopyRightWatermark) Set <p>Copyright watermark.</p>
+ * @method BlindWatermarkInput getBlindWatermark() Obtain <p>Digital watermark.</p>
+ * @method void setBlindWatermark(BlindWatermarkInput $BlindWatermark) Set <p>Digital watermark.</p>
+ * @method array getSubtitleSet() Obtain <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
+ * @method void setSubtitleSet(array $SubtitleSet) Set <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
+ * @method array getSubtitleInfoSet() Obtain <p>Subtitle suppression information list. Up to 2 supported.</p>
+ * @method void setSubtitleInfoSet(array $SubtitleInfoSet) Set <p>Subtitle suppression information list. Up to 2 supported.</p>
+ * @method ThirdPartyDrmInfo getDrmInfo() Obtain <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
+ * @method void setDrmInfo(ThirdPartyDrmInfo $DrmInfo) Set <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
  */
 class AdaptiveDynamicStreamingTaskInput extends AbstractModel
 {
     /**
-     * @var integer Adaptive bitrate streaming template ID.
+     * @var integer <p>Adaptive bitrate streaming template ID.</p>
      */
     public $Definition;
 
     /**
-     * @var array List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
      */
     public $WatermarkSet;
 
     /**
-     * @var TraceWatermarkInput Digital watermark.
+     * @var TraceWatermarkInput <p>Traceable watermark.</p>
      */
     public $TraceWatermark;
 
     /**
-     * @var CopyRightWatermarkInput CopyRight Watermark.
+     * @var CopyRightWatermarkInput <p>Copyright watermark.</p>
      */
     public $CopyRightWatermark;
 
     /**
-     * @var array List of subtitle IDs (maximum: 16)
+     * @var BlindWatermarkInput <p>Digital watermark.</p>
+     */
+    public $BlindWatermark;
+
+    /**
+     * @var array <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
      */
     public $SubtitleSet;
 
     /**
-     * @param integer $Definition Adaptive bitrate streaming template ID.
-     * @param array $WatermarkSet List of up to 10 image or text watermarks.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param TraceWatermarkInput $TraceWatermark Digital watermark.
-     * @param CopyRightWatermarkInput $CopyRightWatermark CopyRight Watermark.
-     * @param array $SubtitleSet List of subtitle IDs (maximum: 16)
+     * @var array <p>Subtitle suppression information list. Up to 2 supported.</p>
+     */
+    public $SubtitleInfoSet;
+
+    /**
+     * @var ThirdPartyDrmInfo <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
+     */
+    public $DrmInfo;
+
+    /**
+     * @param integer $Definition <p>Adaptive bitrate streaming template ID.</p>
+     * @param array $WatermarkSet <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
+     * @param TraceWatermarkInput $TraceWatermark <p>Traceable watermark.</p>
+     * @param CopyRightWatermarkInput $CopyRightWatermark <p>Copyright watermark.</p>
+     * @param BlindWatermarkInput $BlindWatermark <p>Digital watermark.</p>
+     * @param array $SubtitleSet <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
+     * @param array $SubtitleInfoSet <p>Subtitle suppression information list. Up to 2 supported.</p>
+     * @param ThirdPartyDrmInfo $DrmInfo <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
      */
     function __construct()
     {
@@ -105,8 +125,27 @@ Note: this field may return null, indicating that no valid values can be obtaine
             $this->CopyRightWatermark->deserialize($param["CopyRightWatermark"]);
         }
 
+        if (array_key_exists("BlindWatermark",$param) and $param["BlindWatermark"] !== null) {
+            $this->BlindWatermark = new BlindWatermarkInput();
+            $this->BlindWatermark->deserialize($param["BlindWatermark"]);
+        }
+
         if (array_key_exists("SubtitleSet",$param) and $param["SubtitleSet"] !== null) {
             $this->SubtitleSet = $param["SubtitleSet"];
+        }
+
+        if (array_key_exists("SubtitleInfoSet",$param) and $param["SubtitleInfoSet"] !== null) {
+            $this->SubtitleInfoSet = [];
+            foreach ($param["SubtitleInfoSet"] as $key => $value){
+                $obj = new SubtitleInfoInput();
+                $obj->deserialize($value);
+                array_push($this->SubtitleInfoSet, $obj);
+            }
+        }
+
+        if (array_key_exists("DrmInfo",$param) and $param["DrmInfo"] !== null) {
+            $this->DrmInfo = new ThirdPartyDrmInfo();
+            $this->DrmInfo->deserialize($param["DrmInfo"]);
         }
     }
 }

@@ -18,76 +18,76 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Referer hotlink protection configuration
+ * Referer anti-leech configuration
  *
- * @method string getStatus() Obtain [Referer hotlink protection](https://intl.cloud.tencent.com/document/product/266/33985) status. Valid values:
-<li>Enabled</li>
-<li>Disabled</li>
- * @method void setStatus(string $Status) Set [Referer hotlink protection](https://intl.cloud.tencent.com/document/product/266/33985) status. Valid values:
-<li>Enabled</li>
-<li>Disabled</li>
- * @method string getAuthType() Obtain Referer authentication method. Valid values:
-<li>`Black`: blocklist. Any HTTP request carrying a referer in the `Referers` list will be rejected. </li>
-<li>`White`: allowlist. Only HTTP requests carrying referers in the `Referers` list will be accepted.</li>
-When `Status` is set to `Enabled`, `AuthType` must be specified.
- * @method void setAuthType(string $AuthType) Set Referer authentication method. Valid values:
-<li>`Black`: blocklist. Any HTTP request carrying a referer in the `Referers` list will be rejected. </li>
-<li>`White`: allowlist. Only HTTP requests carrying referers in the `Referers` list will be accepted.</li>
-When `Status` is set to `Enabled`, `AuthType` must be specified.
- * @method array getReferers() Obtain The list of referers (up to 20). When `Status` is set to `Enabled`, `Referers` cannot be empty. Enter domain names as referers.
- * @method void setReferers(array $Referers) Set The list of referers (up to 20). When `Status` is set to `Enabled`, `Referers` cannot be empty. Enter domain names as referers.
- * @method string getBlankRefererAllowed() Obtain Whether to allow requests with empty referer to access this domain name. Valid values:
-<li>`Yes`</li>
-<li>`No`</li>
-When `Status` is set to `Enabled`, `BlankRefererAllowed` must be specified.
- * @method void setBlankRefererAllowed(string $BlankRefererAllowed) Set Whether to allow requests with empty referer to access this domain name. Valid values:
-<li>`Yes`</li>
-<li>`No`</li>
-When `Status` is set to `Enabled`, `BlankRefererAllowed` must be specified.
+ * @method string getStatus() Obtain [Referer hotlink protection](https://www.tencentcloud.com/document/product/266/14046?from_cn_redirect=1) setting status. Available values:
+<li>Enabled: enable;</li>
+<li>Disabled: Disabled.</li>
+ * @method void setStatus(string $Status) Set [Referer hotlink protection](https://www.tencentcloud.com/document/product/266/14046?from_cn_redirect=1) setting status. Available values:
+<li>Enabled: enable;</li>
+<li>Disabled: Disabled.</li>
+ * @method string getAuthType() Obtain Referer verification type. Available values:
+<li>Black: blocklist method validation. An HTTP request carrying a certain Referer in the Referers list will be rejected.</li>
+<li>White: whitelist method validation. HTTP requests are allowed only when they carry a Referer in the Referers list.</li>
+When Status is Enabled, AuthType must be assigned a value.
+ * @method void setAuthType(string $AuthType) Set Referer verification type. Available values:
+<li>Black: blocklist method validation. An HTTP request carrying a certain Referer in the Referers list will be rejected.</li>
+<li>White: whitelist method validation. HTTP requests are allowed only when they carry a Referer in the Referers list.</li>
+When Status is Enabled, AuthType must be assigned a value.
+ * @method array getReferers() Obtain List of Referer fields used for verification. Supports up to 400 Referer fields. When Status is Enabled, Referers cannot be an empty array. The format of Referer follows the reference domain format.
+ * @method void setReferers(array $Referers) Set List of Referer fields used for verification. Supports up to 400 Referer fields. When Status is Enabled, Referers cannot be an empty array. The format of Referer follows the reference domain format.
+ * @method string getBlankRefererAllowed() Obtain Whether to allow access to this domain name with a null Referer. Available values:
+<li>Yes: yes.</li>
+<li>No: no.</li>
+When Status is Enabled, BlankRefererAllowed must be assigned a value.
+ * @method void setBlankRefererAllowed(string $BlankRefererAllowed) Set Whether to allow access to this domain name with a null Referer. Available values:
+<li>Yes: yes.</li>
+<li>No: no.</li>
+When Status is Enabled, BlankRefererAllowed must be assigned a value.
  */
 class RefererAuthPolicy extends AbstractModel
 {
     /**
-     * @var string [Referer hotlink protection](https://intl.cloud.tencent.com/document/product/266/33985) status. Valid values:
-<li>Enabled</li>
-<li>Disabled</li>
+     * @var string [Referer hotlink protection](https://www.tencentcloud.com/document/product/266/14046?from_cn_redirect=1) setting status. Available values:
+<li>Enabled: enable;</li>
+<li>Disabled: Disabled.</li>
      */
     public $Status;
 
     /**
-     * @var string Referer authentication method. Valid values:
-<li>`Black`: blocklist. Any HTTP request carrying a referer in the `Referers` list will be rejected. </li>
-<li>`White`: allowlist. Only HTTP requests carrying referers in the `Referers` list will be accepted.</li>
-When `Status` is set to `Enabled`, `AuthType` must be specified.
+     * @var string Referer verification type. Available values:
+<li>Black: blocklist method validation. An HTTP request carrying a certain Referer in the Referers list will be rejected.</li>
+<li>White: whitelist method validation. HTTP requests are allowed only when they carry a Referer in the Referers list.</li>
+When Status is Enabled, AuthType must be assigned a value.
      */
     public $AuthType;
 
     /**
-     * @var array The list of referers (up to 20). When `Status` is set to `Enabled`, `Referers` cannot be empty. Enter domain names as referers.
+     * @var array List of Referer fields used for verification. Supports up to 400 Referer fields. When Status is Enabled, Referers cannot be an empty array. The format of Referer follows the reference domain format.
      */
     public $Referers;
 
     /**
-     * @var string Whether to allow requests with empty referer to access this domain name. Valid values:
-<li>`Yes`</li>
-<li>`No`</li>
-When `Status` is set to `Enabled`, `BlankRefererAllowed` must be specified.
+     * @var string Whether to allow access to this domain name with a null Referer. Available values:
+<li>Yes: yes.</li>
+<li>No: no.</li>
+When Status is Enabled, BlankRefererAllowed must be assigned a value.
      */
     public $BlankRefererAllowed;
 
     /**
-     * @param string $Status [Referer hotlink protection](https://intl.cloud.tencent.com/document/product/266/33985) status. Valid values:
-<li>Enabled</li>
-<li>Disabled</li>
-     * @param string $AuthType Referer authentication method. Valid values:
-<li>`Black`: blocklist. Any HTTP request carrying a referer in the `Referers` list will be rejected. </li>
-<li>`White`: allowlist. Only HTTP requests carrying referers in the `Referers` list will be accepted.</li>
-When `Status` is set to `Enabled`, `AuthType` must be specified.
-     * @param array $Referers The list of referers (up to 20). When `Status` is set to `Enabled`, `Referers` cannot be empty. Enter domain names as referers.
-     * @param string $BlankRefererAllowed Whether to allow requests with empty referer to access this domain name. Valid values:
-<li>`Yes`</li>
-<li>`No`</li>
-When `Status` is set to `Enabled`, `BlankRefererAllowed` must be specified.
+     * @param string $Status [Referer hotlink protection](https://www.tencentcloud.com/document/product/266/14046?from_cn_redirect=1) setting status. Available values:
+<li>Enabled: enable;</li>
+<li>Disabled: Disabled.</li>
+     * @param string $AuthType Referer verification type. Available values:
+<li>Black: blocklist method validation. An HTTP request carrying a certain Referer in the Referers list will be rejected.</li>
+<li>White: whitelist method validation. HTTP requests are allowed only when they carry a Referer in the Referers list.</li>
+When Status is Enabled, AuthType must be assigned a value.
+     * @param array $Referers List of Referer fields used for verification. Supports up to 400 Referer fields. When Status is Enabled, Referers cannot be an empty array. The format of Referer follows the reference domain format.
+     * @param string $BlankRefererAllowed Whether to allow access to this domain name with a null Referer. Available values:
+<li>Yes: yes.</li>
+<li>No: no.</li>
+When Status is Enabled, BlankRefererAllowed must be assigned a value.
      */
     function __construct()
     {

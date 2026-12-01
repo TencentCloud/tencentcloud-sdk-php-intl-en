@@ -18,12 +18,12 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input for media quality enhance task.
+ * Input of the audio and video quality regeneration task.
  *
  * @method string getFileId() Obtain Media file ID.
  * @method void setFileId(string $FileId) Set Media file ID.
- * @method integer getDefinition() Obtain Media quality enhance template ID.
- * @method void setDefinition(integer $Definition) Set Media quality enhance template ID.
+ * @method integer getDefinition() Obtain Audio-visual quality rebirth template ID.
+ * @method void setDefinition(integer $Definition) Set Audio-visual quality rebirth template ID.
  */
 class QualityEnhanceTaskInput extends AbstractModel
 {
@@ -33,13 +33,13 @@ class QualityEnhanceTaskInput extends AbstractModel
     public $FileId;
 
     /**
-     * @var integer Media quality enhance template ID.
+     * @var integer Audio-visual quality rebirth template ID.
      */
     public $Definition;
 
     /**
      * @param string $FileId Media file ID.
-     * @param integer $Definition Media quality enhance template ID.
+     * @param integer $Definition Audio-visual quality rebirth template ID.
      */
     function __construct()
     {

@@ -18,56 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Screencapturing output information (v2017)
+ * Screenshot output information (2017 version)
  *
- * @method integer getErrCode() Obtain Error code
+ * @method integer getErrCode() Obtain Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setErrCode(integer $ErrCode) Set Error code
+<li>Other value: failure.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getTimeOffset() Obtain Specific time point of screenshot in milliseconds.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setTimeOffset(integer $TimeOffset) Set Specific time point of screenshot in milliseconds.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getUrl() Obtain Address of output screenshot file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setUrl(string $Url) Set Address of output screenshot file.
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
+ * @method integer getTimeOffset() Obtain Screenshot time, in ms.
+ * @method void setTimeOffset(integer $TimeOffset) Set Screenshot time, in ms.
+ * @method string getUrl() Obtain Screenshot output file address.
+ * @method void setUrl(string $Url) Set Screenshot output file address.
  */
 class SnapshotByTimeOffset2017 extends AbstractModel
 {
     /**
-     * @var integer Error code
+     * @var integer Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
      */
     public $ErrCode;
 
     /**
-     * @var integer Specific time point of screenshot in milliseconds.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer Screenshot time, in ms.
      */
     public $TimeOffset;
 
     /**
-     * @var string Address of output screenshot file.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Screenshot output file address.
      */
     public $Url;
 
     /**
-     * @param integer $ErrCode Error code
+     * @param integer $ErrCode Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $TimeOffset Specific time point of screenshot in milliseconds.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $Url Address of output screenshot file.
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Other value: failure.</li>
+     * @param integer $TimeOffset Screenshot time, in ms.
+     * @param string $Url Screenshot output file address.
      */
     function __construct()
     {

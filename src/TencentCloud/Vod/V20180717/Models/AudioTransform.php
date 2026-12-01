@@ -21,33 +21,29 @@ use TencentCloud\Common\AbstractModel;
  * Audio operation
  *
  * @method string getType() Obtain Audio operation type. Valid values:
-<li>Volume: volume adjustment.</li>
+<li>Volume: audio volume adjustment.</li>
  * @method void setType(string $Type) Set Audio operation type. Valid values:
-<li>Volume: volume adjustment.</li>
- * @method AudioVolumeParam getVolumeParam() Obtain Volume adjustment parameter, which is valid if `Type` is `Volume`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setVolumeParam(AudioVolumeParam $VolumeParam) Set Volume adjustment parameter, which is valid if `Type` is `Volume`.
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Volume: audio volume adjustment.</li>
+ * @method AudioVolumeParam getVolumeParam() Obtain Audio volume adjustment parameter. Valid when Type is Volume.
+ * @method void setVolumeParam(AudioVolumeParam $VolumeParam) Set Audio volume adjustment parameter. Valid when Type is Volume.
  */
 class AudioTransform extends AbstractModel
 {
     /**
      * @var string Audio operation type. Valid values:
-<li>Volume: volume adjustment.</li>
+<li>Volume: audio volume adjustment.</li>
      */
     public $Type;
 
     /**
-     * @var AudioVolumeParam Volume adjustment parameter, which is valid if `Type` is `Volume`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AudioVolumeParam Audio volume adjustment parameter. Valid when Type is Volume.
      */
     public $VolumeParam;
 
     /**
      * @param string $Type Audio operation type. Valid values:
-<li>Volume: volume adjustment.</li>
-     * @param AudioVolumeParam $VolumeParam Volume adjustment parameter, which is valid if `Type` is `Volume`.
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Volume: audio volume adjustment.</li>
+     * @param AudioVolumeParam $VolumeParam Audio volume adjustment parameter. Valid when Type is Volume.
      */
     function __construct()
     {

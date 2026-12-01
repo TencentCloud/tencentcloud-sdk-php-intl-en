@@ -20,50 +20,65 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyHostsCertificate request structure.
  *
- * @method string getZoneId() Obtain ID of the site.
- * @method void setZoneId(string $ZoneId) Set ID of the site.
- * @method array getHosts() Obtain Domain names that you need to modify the certificate configuration
- * @method void setHosts(array $Hosts) Set Domain names that you need to modify the certificate configuration
- * @method string getMode() Obtain Certificate configuration mode. Values:
-<li>`disable`: (Default) Do not configure the certificate</li>
-<li>`eofreecert`: Use a free certificate provided by EdgeOne</li>
-<li>`sslcert`: Configure an SSL certificate.</li>
- * @method void setMode(string $Mode) Set Certificate configuration mode. Values:
-<li>`disable`: (Default) Do not configure the certificate</li>
-<li>`eofreecert`: Use a free certificate provided by EdgeOne</li>
-<li>`sslcert`: Configure an SSL certificate.</li>
+ * @method string getZoneId() Obtain Zone ID.
+ * @method void setZoneId(string $ZoneId) Set Zone ID.
+ * @method array getHosts() Obtain Acceleration domain name whose certificate configuration needs to be modified.
+ * @method void setHosts(array $Hosts) Set Acceleration domain name whose certificate configuration needs to be modified.
+ * @method string getMode() Obtain Mode for configuring the server certificate. Valid values:
+<ul><li>disable: without configuring server certificate;</li>
+<li>eofreecert: apply for a free certificate through automatic validation and deploy it. For verification methods, see [verification methods supported for free certificate application](https://www.tencentcloud.com/document/product/1552/90437?from_cn_redirect=1)</li>
+
+-In NS or DNSPod hosting access mode, free certificate application is only supported via automatic validation.
+- If a free certificate application fails, it will cause certificate deployment failure. You can obtain the failure reason through the <a href = 'https://www.tencentcloud.com/document/product/1552/124806?from_cn_redirect=1'>Check Free Certificate Application Result</a> API.</li>
+</ul><li>eofreecert_manual: deploy a free certificate applied through DNS delegated verification or file validation. Before deploying the free certificate, you need to trigger the <a href = 'https://www.tencentcloud.com/document/product/1552/124807?from_cn_redirect=1'>Apply for Free Certificate</a> API to apply for a free certificate. After a successful application, you can use this enumeration value to deploy the free certificate;</li>
+<ul><li>Note: When deploying a free certificate, ensure that a successfully applied free certificate already exists. You can check whether a successfully applied free certificate already exists through the <a href = 'https://www.tencentcloud.com/document/product/1552/124806?from_cn_redirect=1'>Check Free Certificate Application Result</a> API.</li>
+</ul><li>sslcert: Configure an SSL managed service side certificate.</li>
+ * @method void setMode(string $Mode) Set Mode for configuring the server certificate. Valid values:
+<ul><li>disable: without configuring server certificate;</li>
+<li>eofreecert: apply for a free certificate through automatic validation and deploy it. For verification methods, see [verification methods supported for free certificate application](https://www.tencentcloud.com/document/product/1552/90437?from_cn_redirect=1)</li>
+
+-In NS or DNSPod hosting access mode, free certificate application is only supported via automatic validation.
+- If a free certificate application fails, it will cause certificate deployment failure. You can obtain the failure reason through the <a href = 'https://www.tencentcloud.com/document/product/1552/124806?from_cn_redirect=1'>Check Free Certificate Application Result</a> API.</li>
+</ul><li>eofreecert_manual: deploy a free certificate applied through DNS delegated verification or file validation. Before deploying the free certificate, you need to trigger the <a href = 'https://www.tencentcloud.com/document/product/1552/124807?from_cn_redirect=1'>Apply for Free Certificate</a> API to apply for a free certificate. After a successful application, you can use this enumeration value to deploy the free certificate;</li>
+<ul><li>Note: When deploying a free certificate, ensure that a successfully applied free certificate already exists. You can check whether a successfully applied free certificate already exists through the <a href = 'https://www.tencentcloud.com/document/product/1552/124806?from_cn_redirect=1'>Check Free Certificate Application Result</a> API.</li>
+</ul><li>sslcert: Configure an SSL managed service side certificate.</li>
  * @method array getServerCertInfo() Obtain SSL certificate configuration. This parameter is effective only when the mode is sslcert. You only need to provide the CertId of the corresponding certificate. You can check the CertId from the [SSL Certificate List](https://console.cloud.tencent.com/ssl).
  * @method void setServerCertInfo(array $ServerCertInfo) Set SSL certificate configuration. This parameter is effective only when the mode is sslcert. You only need to provide the CertId of the corresponding certificate. You can check the CertId from the [SSL Certificate List](https://console.cloud.tencent.com/ssl).
- * @method string getApplyType() Obtain Whether the certificate is managed by EdgeOne. Values:
-<li>`none`: Not managed by EdgeOne</li>
-<li>`apply`: Managed by EdgeOne</li>
-Default value: `none`.
- * @method void setApplyType(string $ApplyType) Set Whether the certificate is managed by EdgeOne. Values:
-<li>`none`: Not managed by EdgeOne</li>
-<li>`apply`: Managed by EdgeOne</li>
-Default value: `none`.
+ * @method string getApplyType() Obtain Managed type. Valid values:
+<li>none: Do not manage EO;</li>
+<li>apply: manage EO</li>
+If this field is not specified, the default value 'none' will be used.
+ * @method void setApplyType(string $ApplyType) Set Managed type. Valid values:
+<li>none: Do not manage EO;</li>
+<li>apply: manage EO</li>
+If this field is not specified, the default value 'none' will be used.
  * @method MutualTLS getClientCertInfo() Obtain In the mutual authentication scenario, this field represents the client's CA certificate, which is deployed inside the EO node and used for the client to authenticate the EO node. By default, it is disabled. If it is left blank, it indicates retaining the original configuration.
  * @method void setClientCertInfo(MutualTLS $ClientCertInfo) Set In the mutual authentication scenario, this field represents the client's CA certificate, which is deployed inside the EO node and used for the client to authenticate the EO node. By default, it is disabled. If it is left blank, it indicates retaining the original configuration.
- * @method UpstreamCertInfo getUpstreamCertInfo() Obtain Configures the certificate presented by the EO node during origin-pull for mutual TLS authentication. Disabled by default; leaving the field blank will retain the current configuration. This feature is currently in beta testing. please [contact us](https://cloud.tencent.com/online-service) to request access.
- * @method void setUpstreamCertInfo(UpstreamCertInfo $UpstreamCertInfo) Set Configures the certificate presented by the EO node during origin-pull for mutual TLS authentication. Disabled by default; leaving the field blank will retain the current configuration. This feature is currently in beta testing. please [contact us](https://cloud.tencent.com/online-service) to request access.
+ * @method UpstreamCertInfo getUpstreamCertInfo() Obtain Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
+ * @method void setUpstreamCertInfo(UpstreamCertInfo $UpstreamCertInfo) Set Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
  */
 class ModifyHostsCertificateRequest extends AbstractModel
 {
     /**
-     * @var string ID of the site.
+     * @var string Zone ID.
      */
     public $ZoneId;
 
     /**
-     * @var array Domain names that you need to modify the certificate configuration
+     * @var array Acceleration domain name whose certificate configuration needs to be modified.
      */
     public $Hosts;
 
     /**
-     * @var string Certificate configuration mode. Values:
-<li>`disable`: (Default) Do not configure the certificate</li>
-<li>`eofreecert`: Use a free certificate provided by EdgeOne</li>
-<li>`sslcert`: Configure an SSL certificate.</li>
+     * @var string Mode for configuring the server certificate. Valid values:
+<ul><li>disable: without configuring server certificate;</li>
+<li>eofreecert: apply for a free certificate through automatic validation and deploy it. For verification methods, see [verification methods supported for free certificate application](https://www.tencentcloud.com/document/product/1552/90437?from_cn_redirect=1)</li>
+
+-In NS or DNSPod hosting access mode, free certificate application is only supported via automatic validation.
+- If a free certificate application fails, it will cause certificate deployment failure. You can obtain the failure reason through the <a href = 'https://www.tencentcloud.com/document/product/1552/124806?from_cn_redirect=1'>Check Free Certificate Application Result</a> API.</li>
+</ul><li>eofreecert_manual: deploy a free certificate applied through DNS delegated verification or file validation. Before deploying the free certificate, you need to trigger the <a href = 'https://www.tencentcloud.com/document/product/1552/124807?from_cn_redirect=1'>Apply for Free Certificate</a> API to apply for a free certificate. After a successful application, you can use this enumeration value to deploy the free certificate;</li>
+<ul><li>Note: When deploying a free certificate, ensure that a successfully applied free certificate already exists. You can check whether a successfully applied free certificate already exists through the <a href = 'https://www.tencentcloud.com/document/product/1552/124806?from_cn_redirect=1'>Check Free Certificate Application Result</a> API.</li>
+</ul><li>sslcert: Configure an SSL managed service side certificate.</li>
      */
     public $Mode;
 
@@ -73,10 +88,10 @@ class ModifyHostsCertificateRequest extends AbstractModel
     public $ServerCertInfo;
 
     /**
-     * @var string Whether the certificate is managed by EdgeOne. Values:
-<li>`none`: Not managed by EdgeOne</li>
-<li>`apply`: Managed by EdgeOne</li>
-Default value: `none`.
+     * @var string Managed type. Valid values:
+<li>none: Do not manage EO;</li>
+<li>apply: manage EO</li>
+If this field is not specified, the default value 'none' will be used.
      * @deprecated
      */
     public $ApplyType;
@@ -87,24 +102,29 @@ Default value: `none`.
     public $ClientCertInfo;
 
     /**
-     * @var UpstreamCertInfo Configures the certificate presented by the EO node during origin-pull for mutual TLS authentication. Disabled by default; leaving the field blank will retain the current configuration. This feature is currently in beta testing. please [contact us](https://cloud.tencent.com/online-service) to request access.
+     * @var UpstreamCertInfo Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
      */
     public $UpstreamCertInfo;
 
     /**
-     * @param string $ZoneId ID of the site.
-     * @param array $Hosts Domain names that you need to modify the certificate configuration
-     * @param string $Mode Certificate configuration mode. Values:
-<li>`disable`: (Default) Do not configure the certificate</li>
-<li>`eofreecert`: Use a free certificate provided by EdgeOne</li>
-<li>`sslcert`: Configure an SSL certificate.</li>
+     * @param string $ZoneId Zone ID.
+     * @param array $Hosts Acceleration domain name whose certificate configuration needs to be modified.
+     * @param string $Mode Mode for configuring the server certificate. Valid values:
+<ul><li>disable: without configuring server certificate;</li>
+<li>eofreecert: apply for a free certificate through automatic validation and deploy it. For verification methods, see [verification methods supported for free certificate application](https://www.tencentcloud.com/document/product/1552/90437?from_cn_redirect=1)</li>
+
+-In NS or DNSPod hosting access mode, free certificate application is only supported via automatic validation.
+- If a free certificate application fails, it will cause certificate deployment failure. You can obtain the failure reason through the <a href = 'https://www.tencentcloud.com/document/product/1552/124806?from_cn_redirect=1'>Check Free Certificate Application Result</a> API.</li>
+</ul><li>eofreecert_manual: deploy a free certificate applied through DNS delegated verification or file validation. Before deploying the free certificate, you need to trigger the <a href = 'https://www.tencentcloud.com/document/product/1552/124807?from_cn_redirect=1'>Apply for Free Certificate</a> API to apply for a free certificate. After a successful application, you can use this enumeration value to deploy the free certificate;</li>
+<ul><li>Note: When deploying a free certificate, ensure that a successfully applied free certificate already exists. You can check whether a successfully applied free certificate already exists through the <a href = 'https://www.tencentcloud.com/document/product/1552/124806?from_cn_redirect=1'>Check Free Certificate Application Result</a> API.</li>
+</ul><li>sslcert: Configure an SSL managed service side certificate.</li>
      * @param array $ServerCertInfo SSL certificate configuration. This parameter is effective only when the mode is sslcert. You only need to provide the CertId of the corresponding certificate. You can check the CertId from the [SSL Certificate List](https://console.cloud.tencent.com/ssl).
-     * @param string $ApplyType Whether the certificate is managed by EdgeOne. Values:
-<li>`none`: Not managed by EdgeOne</li>
-<li>`apply`: Managed by EdgeOne</li>
-Default value: `none`.
+     * @param string $ApplyType Managed type. Valid values:
+<li>none: Do not manage EO;</li>
+<li>apply: manage EO</li>
+If this field is not specified, the default value 'none' will be used.
      * @param MutualTLS $ClientCertInfo In the mutual authentication scenario, this field represents the client's CA certificate, which is deployed inside the EO node and used for the client to authenticate the EO node. By default, it is disabled. If it is left blank, it indicates retaining the original configuration.
-     * @param UpstreamCertInfo $UpstreamCertInfo Configures the certificate presented by the EO node during origin-pull for mutual TLS authentication. Disabled by default; leaving the field blank will retain the current configuration. This feature is currently in beta testing. please [contact us](https://cloud.tencent.com/online-service) to request access.
+     * @param UpstreamCertInfo $UpstreamCertInfo Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
      */
     function __construct()
     {

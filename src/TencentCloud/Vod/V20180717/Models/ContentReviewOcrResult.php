@@ -18,56 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The result for OCR-based image moderation.
+ * Task result type of the Image Ocr text identification information.
  *
- * @method float getConfidence() Obtain The confidence score for the OCR-based moderation result. Value range: 0-100.
- * @method void setConfidence(float $Confidence) Set The confidence score for the OCR-based moderation result. Value range: 0-100.
- * @method string getSuggestion() Obtain The suggestion for handling the suspicious content detected based on OCR. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
- * @method void setSuggestion(string $Suggestion) Set The suggestion for handling the suspicious content detected based on OCR. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
- * @method array getKeywordSet() Obtain The list of suspicious keywords detected based on OCR.
- * @method void setKeywordSet(array $KeywordSet) Set The list of suspicious keywords detected based on OCR.
- * @method array getAreaCoordSet() Obtain The coordinates (pixel) of the top-left and bottom-right corners of the frame where a suspicious keyword appears. Format: [x1, y1, x2, y2].
- * @method void setAreaCoordSet(array $AreaCoordSet) Set The coordinates (pixel) of the top-left and bottom-right corners of the frame where a suspicious keyword appears. Format: [x1, y1, x2, y2].
+ * @method float getConfidence() Obtain <p>Score of Ocr text identification result. Value range: 0-100.</p>
+ * @method void setConfidence(float $Confidence) Set <p>Score of Ocr text identification result. Value range: 0-100.</p>
+ * @method string getSuggestion() Obtain <p>Result suggestions for Ocr text identification. Value range:</p><li>pass;</li><li>review;</li><li>block.</li>
+ * @method void setSuggestion(string $Suggestion) Set <p>Result suggestions for Ocr text identification. Value range:</p><li>pass;</li><li>review;</li><li>block.</li>
+ * @method array getKeywordSet() Obtain <p>List of suspicious keywords for Ocr text identification.</p>
+ * @method void setKeywordSet(array $KeywordSet) Set <p>List of suspicious keywords for Ocr text identification.</p>
+ * @method array getAreaCoordSet() Obtain <p>Area coordinates (pixel level) where the suspected text appears in Ocr text identification, [x1, y1, x2, y2], which are the coordinates of the top-left corner and the bottom-right corner.</p>
+ * @method void setAreaCoordSet(array $AreaCoordSet) Set <p>Area coordinates (pixel level) where the suspected text appears in Ocr text identification, [x1, y1, x2, y2], which are the coordinates of the top-left corner and the bottom-right corner.</p>
  */
 class ContentReviewOcrResult extends AbstractModel
 {
     /**
-     * @var float The confidence score for the OCR-based moderation result. Value range: 0-100.
+     * @var float <p>Score of Ocr text identification result. Value range: 0-100.</p>
      */
     public $Confidence;
 
     /**
-     * @var string The suggestion for handling the suspicious content detected based on OCR. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
+     * @var string <p>Result suggestions for Ocr text identification. Value range:</p><li>pass;</li><li>review;</li><li>block.</li>
      */
     public $Suggestion;
 
     /**
-     * @var array The list of suspicious keywords detected based on OCR.
+     * @var array <p>List of suspicious keywords for Ocr text identification.</p>
      */
     public $KeywordSet;
 
     /**
-     * @var array The coordinates (pixel) of the top-left and bottom-right corners of the frame where a suspicious keyword appears. Format: [x1, y1, x2, y2].
+     * @var array <p>Area coordinates (pixel level) where the suspected text appears in Ocr text identification, [x1, y1, x2, y2], which are the coordinates of the top-left corner and the bottom-right corner.</p>
      */
     public $AreaCoordSet;
 
     /**
-     * @param float $Confidence The confidence score for the OCR-based moderation result. Value range: 0-100.
-     * @param string $Suggestion The suggestion for handling the suspicious content detected based on OCR. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
-     * @param array $KeywordSet The list of suspicious keywords detected based on OCR.
-     * @param array $AreaCoordSet The coordinates (pixel) of the top-left and bottom-right corners of the frame where a suspicious keyword appears. Format: [x1, y1, x2, y2].
+     * @param float $Confidence <p>Score of Ocr text identification result. Value range: 0-100.</p>
+     * @param string $Suggestion <p>Result suggestions for Ocr text identification. Value range:</p><li>pass;</li><li>review;</li><li>block.</li>
+     * @param array $KeywordSet <p>List of suspicious keywords for Ocr text identification.</p>
+     * @param array $AreaCoordSet <p>Area coordinates (pixel level) where the suspected text appears in Ocr text identification, [x1, y1, x2, y2], which are the coordinates of the top-left corner and the bottom-right corner.</p>
      */
     function __construct()
     {

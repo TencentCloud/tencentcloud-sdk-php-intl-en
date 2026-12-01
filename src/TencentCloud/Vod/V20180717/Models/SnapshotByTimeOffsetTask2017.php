@@ -18,21 +18,21 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The details of a time point screenshot task. This parameter is only valid for the v2017 time point screenshot API.
+ * Video screenshot at specified time task information. This structure is only used for tasks initiated by the 2017 SnapshotByTimeOffset API (https://www.tencentcloud.com/document/product/266/8102?from_cn_redirect=1).
  *
- * @method string getTaskId() Obtain Screencapturing task ID.
- * @method void setTaskId(string $TaskId) Set Screencapturing task ID.
+ * @method string getTaskId() Obtain Screenshot job ID.
+ * @method void setTaskId(string $TaskId) Set Screenshot job ID.
  * @method string getFileId() Obtain Screenshot file ID.
  * @method void setFileId(string $FileId) Set Screenshot file ID.
- * @method integer getDefinition() Obtain screenshot specification. For more information, please see [Parameter Template for Time Point Screencapturing](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
- * @method void setDefinition(integer $Definition) Set screenshot specification. For more information, please see [Parameter Template for Time Point Screencapturing](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
- * @method array getSnapshotInfoSet() Obtain Result information of screencapturing.
- * @method void setSnapshotInfoSet(array $SnapshotInfoSet) Set Result information of screencapturing.
+ * @method integer getDefinition() Obtain Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+ * @method void setDefinition(integer $Definition) Set Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+ * @method array getSnapshotInfoSet() Obtain Screenshot result info.
+ * @method void setSnapshotInfoSet(array $SnapshotInfoSet) Set Screenshot result info.
  */
 class SnapshotByTimeOffsetTask2017 extends AbstractModel
 {
     /**
-     * @var string Screencapturing task ID.
+     * @var string Screenshot job ID.
      */
     public $TaskId;
 
@@ -42,20 +42,20 @@ class SnapshotByTimeOffsetTask2017 extends AbstractModel
     public $FileId;
 
     /**
-     * @var integer screenshot specification. For more information, please see [Parameter Template for Time Point Screencapturing](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+     * @var integer Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
      */
     public $Definition;
 
     /**
-     * @var array Result information of screencapturing.
+     * @var array Screenshot result info.
      */
     public $SnapshotInfoSet;
 
     /**
-     * @param string $TaskId Screencapturing task ID.
+     * @param string $TaskId Screenshot job ID.
      * @param string $FileId Screenshot file ID.
-     * @param integer $Definition screenshot specification. For more information, please see [Parameter Template for Time Point Screencapturing](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-     * @param array $SnapshotInfoSet Result information of screencapturing.
+     * @param integer $Definition Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+     * @param array $SnapshotInfoSet Screenshot result info.
      */
     function __construct()
     {

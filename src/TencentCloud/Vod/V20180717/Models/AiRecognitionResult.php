@@ -18,188 +18,156 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Intelligent recognition result.
+ * Intelligent identification result.
  *
  * @method string getType() Obtain Task type. Valid values:
-<li>FaceRecognition: face recognition,</li>
-<li>AsrWordsRecognition: speech keyword recognition,</li>
-<li>OcrWordsRecognition: text keyword recognition,</li>
-<li>AsrFullTextRecognition: full speech recognition,</li>
+<li>FaceRecognition: face recognition.</li>
+<li>AsrWordsRecognition: speech keyword recognition.</li>
+<li>OcrWordsRecognition: text keyword recognition.</li>
+<li>AsrFullTextRecognition: full speech recognition.</li>
 <li>AsrTranslateRecognition: voice translation recognition,</li>
 <li>OcrFullTextRecognition: full text recognition,</li>
-<li>HeadTailRecognition: video opening and ending credits recognition,</li>
+<li>HeadTailRecognition: video start and end recognition,</li>
 <li>ObjectRecognition: object recognition.</li>
  * @method void setType(string $Type) Set Task type. Valid values:
-<li>FaceRecognition: face recognition,</li>
-<li>AsrWordsRecognition: speech keyword recognition,</li>
-<li>OcrWordsRecognition: text keyword recognition,</li>
-<li>AsrFullTextRecognition: full speech recognition,</li>
+<li>FaceRecognition: face recognition.</li>
+<li>AsrWordsRecognition: speech keyword recognition.</li>
+<li>OcrWordsRecognition: text keyword recognition.</li>
+<li>AsrFullTextRecognition: full speech recognition.</li>
 <li>AsrTranslateRecognition: voice translation recognition,</li>
 <li>OcrFullTextRecognition: full text recognition,</li>
-<li>HeadTailRecognition: video opening and ending credits recognition,</li>
+<li>HeadTailRecognition: video start and end recognition,</li>
 <li>ObjectRecognition: object recognition.</li>
- * @method AiRecognitionTaskHeadTailResult getHeadTailTask() Obtain Video opening and ending credits recognition result, which is valid when `Type` is
- `HeadTailRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setHeadTailTask(AiRecognitionTaskHeadTailResult $HeadTailTask) Set Video opening and ending credits recognition result, which is valid when `Type` is
- `HeadTailRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AiRecognitionTaskSegmentResult getSegmentTask() Obtain Video splitting recognition result, which is valid when `Type` is
- `SegmentRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setSegmentTask(AiRecognitionTaskSegmentResult $SegmentTask) Set Video splitting recognition result, which is valid when `Type` is
- `SegmentRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AiRecognitionTaskFaceResult getFaceTask() Obtain Face recognition result, which is valid when `Type` is 
- `FaceRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setFaceTask(AiRecognitionTaskFaceResult $FaceTask) Set Face recognition result, which is valid when `Type` is 
- `FaceRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AiRecognitionTaskAsrWordsResult getAsrWordsTask() Obtain Speech keyword recognition result, which is valid when `Type` is
- `AsrWordsRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAsrWordsTask(AiRecognitionTaskAsrWordsResult $AsrWordsTask) Set Speech keyword recognition result, which is valid when `Type` is
- `AsrWordsRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AiRecognitionTaskAsrFullTextResult getAsrFullTextTask() Obtain Full speech recognition result, which is valid when `Type` is
- `AsrFullTextRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAsrFullTextTask(AiRecognitionTaskAsrFullTextResult $AsrFullTextTask) Set Full speech recognition result, which is valid when `Type` is
- `AsrFullTextRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AiRecognitionTaskAsrTranslateResult getAsrTranslateTask() Obtain Voice translation result, valid when Type is AsrTranslateRecognition.
- * @method void setAsrTranslateTask(AiRecognitionTaskAsrTranslateResult $AsrTranslateTask) Set Voice translation result, valid when Type is AsrTranslateRecognition.
- * @method AiRecognitionTaskOcrWordsResult getOcrWordsTask() Obtain Text keyword recognition result, which is valid when `Type` is
- `OcrWordsRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setOcrWordsTask(AiRecognitionTaskOcrWordsResult $OcrWordsTask) Set Text keyword recognition result, which is valid when `Type` is
- `OcrWordsRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AiRecognitionTaskOcrFullTextResult getOcrFullTextTask() Obtain Full text recognition result, which is valid when `Type` is
- `OcrFullTextRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setOcrFullTextTask(AiRecognitionTaskOcrFullTextResult $OcrFullTextTask) Set Full text recognition result, which is valid when `Type` is
- `OcrFullTextRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AiRecognitionTaskObjectResult getObjectTask() Obtain Object recognition result, which is valid when `Type` is
- `ObjectRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setObjectTask(AiRecognitionTaskObjectResult $ObjectTask) Set Object recognition result, which is valid when `Type` is
- `ObjectRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method AiRecognitionTaskHeadTailResult getHeadTailTask() Obtain Video start and end recognition result when Type is
+Valid when HeadTailRecognition is used.
+ * @method void setHeadTailTask(AiRecognitionTaskHeadTailResult $HeadTailTask) Set Video start and end recognition result when Type is
+Valid when HeadTailRecognition is used.
+ * @method AiRecognitionTaskSegmentResult getSegmentTask() Obtain Video splitting recognition result, which is valid when Type is
+Valid when set to SegmentRecognition.
+ * @method void setSegmentTask(AiRecognitionTaskSegmentResult $SegmentTask) Set Video splitting recognition result, which is valid when Type is
+Valid when set to SegmentRecognition.
+ * @method AiRecognitionTaskFaceResult getFaceTask() Obtain Face recognition result, which is valid when Type is 
+Valid for FaceRecognition.
+ * @method void setFaceTask(AiRecognitionTaskFaceResult $FaceTask) Set Face recognition result, which is valid when Type is 
+Valid for FaceRecognition.
+ * @method AiRecognitionTaskAsrWordsResult getAsrWordsTask() Obtain Speech keyword recognition result. When Type is
+Valid when set to AsrWordsRecognition.
+ * @method void setAsrWordsTask(AiRecognitionTaskAsrWordsResult $AsrWordsTask) Set Speech keyword recognition result. When Type is
+Valid when set to AsrWordsRecognition.
+ * @method AiRecognitionTaskAsrFullTextResult getAsrFullTextTask() Obtain Full speech recognition result. When Type is
+Valid when set to AsrFullTextRecognition.
+ * @method void setAsrFullTextTask(AiRecognitionTaskAsrFullTextResult $AsrFullTextTask) Set Full speech recognition result. When Type is
+Valid when set to AsrFullTextRecognition.
+ * @method AiRecognitionTaskAsrTranslateResult getAsrTranslateTask() Obtain Voice translation result. Valid when Type is AsrTranslateRecognition.
+ * @method void setAsrTranslateTask(AiRecognitionTaskAsrTranslateResult $AsrTranslateTask) Set Voice translation result. Valid when Type is AsrTranslateRecognition.
+ * @method AiRecognitionTaskOcrWordsResult getOcrWordsTask() Obtain Text keyword recognition result. When Type is
+Valid when set to OcrWordsRecognition.
+ * @method void setOcrWordsTask(AiRecognitionTaskOcrWordsResult $OcrWordsTask) Set Text keyword recognition result. When Type is
+Valid when set to OcrWordsRecognition.
+ * @method AiRecognitionTaskOcrFullTextResult getOcrFullTextTask() Obtain Full text recognition result. When Type is
+Valid when set to OcrFullTextRecognition.
+ * @method void setOcrFullTextTask(AiRecognitionTaskOcrFullTextResult $OcrFullTextTask) Set Full text recognition result. When Type is
+Valid when set to OcrFullTextRecognition.
+ * @method AiRecognitionTaskObjectResult getObjectTask() Obtain Object recognition result, which is valid when Type is
+Valid when set to ObjectRecognition.
+ * @method void setObjectTask(AiRecognitionTaskObjectResult $ObjectTask) Set Object recognition result, which is valid when Type is
+Valid when set to ObjectRecognition.
  */
 class AiRecognitionResult extends AbstractModel
 {
     /**
      * @var string Task type. Valid values:
-<li>FaceRecognition: face recognition,</li>
-<li>AsrWordsRecognition: speech keyword recognition,</li>
-<li>OcrWordsRecognition: text keyword recognition,</li>
-<li>AsrFullTextRecognition: full speech recognition,</li>
+<li>FaceRecognition: face recognition.</li>
+<li>AsrWordsRecognition: speech keyword recognition.</li>
+<li>OcrWordsRecognition: text keyword recognition.</li>
+<li>AsrFullTextRecognition: full speech recognition.</li>
 <li>AsrTranslateRecognition: voice translation recognition,</li>
 <li>OcrFullTextRecognition: full text recognition,</li>
-<li>HeadTailRecognition: video opening and ending credits recognition,</li>
+<li>HeadTailRecognition: video start and end recognition,</li>
 <li>ObjectRecognition: object recognition.</li>
      */
     public $Type;
 
     /**
-     * @var AiRecognitionTaskHeadTailResult Video opening and ending credits recognition result, which is valid when `Type` is
- `HeadTailRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AiRecognitionTaskHeadTailResult Video start and end recognition result when Type is
+Valid when HeadTailRecognition is used.
      */
     public $HeadTailTask;
 
     /**
-     * @var AiRecognitionTaskSegmentResult Video splitting recognition result, which is valid when `Type` is
- `SegmentRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AiRecognitionTaskSegmentResult Video splitting recognition result, which is valid when Type is
+Valid when set to SegmentRecognition.
      */
     public $SegmentTask;
 
     /**
-     * @var AiRecognitionTaskFaceResult Face recognition result, which is valid when `Type` is 
- `FaceRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AiRecognitionTaskFaceResult Face recognition result, which is valid when Type is 
+Valid for FaceRecognition.
      */
     public $FaceTask;
 
     /**
-     * @var AiRecognitionTaskAsrWordsResult Speech keyword recognition result, which is valid when `Type` is
- `AsrWordsRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AiRecognitionTaskAsrWordsResult Speech keyword recognition result. When Type is
+Valid when set to AsrWordsRecognition.
      */
     public $AsrWordsTask;
 
     /**
-     * @var AiRecognitionTaskAsrFullTextResult Full speech recognition result, which is valid when `Type` is
- `AsrFullTextRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AiRecognitionTaskAsrFullTextResult Full speech recognition result. When Type is
+Valid when set to AsrFullTextRecognition.
      */
     public $AsrFullTextTask;
 
     /**
-     * @var AiRecognitionTaskAsrTranslateResult Voice translation result, valid when Type is AsrTranslateRecognition.
+     * @var AiRecognitionTaskAsrTranslateResult Voice translation result. Valid when Type is AsrTranslateRecognition.
      */
     public $AsrTranslateTask;
 
     /**
-     * @var AiRecognitionTaskOcrWordsResult Text keyword recognition result, which is valid when `Type` is
- `OcrWordsRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AiRecognitionTaskOcrWordsResult Text keyword recognition result. When Type is
+Valid when set to OcrWordsRecognition.
      */
     public $OcrWordsTask;
 
     /**
-     * @var AiRecognitionTaskOcrFullTextResult Full text recognition result, which is valid when `Type` is
- `OcrFullTextRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AiRecognitionTaskOcrFullTextResult Full text recognition result. When Type is
+Valid when set to OcrFullTextRecognition.
      */
     public $OcrFullTextTask;
 
     /**
-     * @var AiRecognitionTaskObjectResult Object recognition result, which is valid when `Type` is
- `ObjectRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AiRecognitionTaskObjectResult Object recognition result, which is valid when Type is
+Valid when set to ObjectRecognition.
      */
     public $ObjectTask;
 
     /**
      * @param string $Type Task type. Valid values:
-<li>FaceRecognition: face recognition,</li>
-<li>AsrWordsRecognition: speech keyword recognition,</li>
-<li>OcrWordsRecognition: text keyword recognition,</li>
-<li>AsrFullTextRecognition: full speech recognition,</li>
+<li>FaceRecognition: face recognition.</li>
+<li>AsrWordsRecognition: speech keyword recognition.</li>
+<li>OcrWordsRecognition: text keyword recognition.</li>
+<li>AsrFullTextRecognition: full speech recognition.</li>
 <li>AsrTranslateRecognition: voice translation recognition,</li>
 <li>OcrFullTextRecognition: full text recognition,</li>
-<li>HeadTailRecognition: video opening and ending credits recognition,</li>
+<li>HeadTailRecognition: video start and end recognition,</li>
 <li>ObjectRecognition: object recognition.</li>
-     * @param AiRecognitionTaskHeadTailResult $HeadTailTask Video opening and ending credits recognition result, which is valid when `Type` is
- `HeadTailRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AiRecognitionTaskSegmentResult $SegmentTask Video splitting recognition result, which is valid when `Type` is
- `SegmentRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AiRecognitionTaskFaceResult $FaceTask Face recognition result, which is valid when `Type` is 
- `FaceRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AiRecognitionTaskAsrWordsResult $AsrWordsTask Speech keyword recognition result, which is valid when `Type` is
- `AsrWordsRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AiRecognitionTaskAsrFullTextResult $AsrFullTextTask Full speech recognition result, which is valid when `Type` is
- `AsrFullTextRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AiRecognitionTaskAsrTranslateResult $AsrTranslateTask Voice translation result, valid when Type is AsrTranslateRecognition.
-     * @param AiRecognitionTaskOcrWordsResult $OcrWordsTask Text keyword recognition result, which is valid when `Type` is
- `OcrWordsRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AiRecognitionTaskOcrFullTextResult $OcrFullTextTask Full text recognition result, which is valid when `Type` is
- `OcrFullTextRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AiRecognitionTaskObjectResult $ObjectTask Object recognition result, which is valid when `Type` is
- `ObjectRecognition`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param AiRecognitionTaskHeadTailResult $HeadTailTask Video start and end recognition result when Type is
+Valid when HeadTailRecognition is used.
+     * @param AiRecognitionTaskSegmentResult $SegmentTask Video splitting recognition result, which is valid when Type is
+Valid when set to SegmentRecognition.
+     * @param AiRecognitionTaskFaceResult $FaceTask Face recognition result, which is valid when Type is 
+Valid for FaceRecognition.
+     * @param AiRecognitionTaskAsrWordsResult $AsrWordsTask Speech keyword recognition result. When Type is
+Valid when set to AsrWordsRecognition.
+     * @param AiRecognitionTaskAsrFullTextResult $AsrFullTextTask Full speech recognition result. When Type is
+Valid when set to AsrFullTextRecognition.
+     * @param AiRecognitionTaskAsrTranslateResult $AsrTranslateTask Voice translation result. Valid when Type is AsrTranslateRecognition.
+     * @param AiRecognitionTaskOcrWordsResult $OcrWordsTask Text keyword recognition result. When Type is
+Valid when set to OcrWordsRecognition.
+     * @param AiRecognitionTaskOcrFullTextResult $OcrFullTextTask Full text recognition result. When Type is
+Valid when set to OcrFullTextRecognition.
+     * @param AiRecognitionTaskObjectResult $ObjectTask Object recognition result, which is valid when Type is
+Valid when set to ObjectRecognition.
      */
     function __construct()
     {

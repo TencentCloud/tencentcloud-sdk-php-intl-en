@@ -22,14 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getName() Obtain Template name.
  * @method void setName(string $Name) Set Template name.
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
  * @method VideoConfigureInfoForUpdate getVideoConfigure() Obtain Video parameter configuration.
  * @method void setVideoConfigure(VideoConfigureInfoForUpdate $VideoConfigure) Set Video parameter configuration.
  * @method WatermarkConfigureInfoForUpdate getWatermarkConfigure() Obtain Watermark parameter configuration.
  * @method void setWatermarkConfigure(WatermarkConfigureInfoForUpdate $WatermarkConfigure) Set Watermark parameter configuration.
- * @method string getComment() Obtain Template description, the length is limited to 256 characters.
- * @method void setComment(string $Comment) Set Template description, the length is limited to 256 characters.
+ * @method string getComment() Obtain Template description. The length cannot exceed 256 characters.
+ * @method void setComment(string $Comment) Set Template description. The length cannot exceed 256 characters.
  */
 class ModifyJustInTimeTranscodeTemplateRequest extends AbstractModel
 {
@@ -39,7 +39,7 @@ class ModifyJustInTimeTranscodeTemplateRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
      */
     public $SubAppId;
 
@@ -54,16 +54,16 @@ class ModifyJustInTimeTranscodeTemplateRequest extends AbstractModel
     public $WatermarkConfigure;
 
     /**
-     * @var string Template description, the length is limited to 256 characters.
+     * @var string Template description. The length cannot exceed 256 characters.
      */
     public $Comment;
 
     /**
      * @param string $Name Template name.
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
      * @param VideoConfigureInfoForUpdate $VideoConfigure Video parameter configuration.
      * @param WatermarkConfigureInfoForUpdate $WatermarkConfigure Watermark parameter configuration.
-     * @param string $Comment Template description, the length is limited to 256 characters.
+     * @param string $Comment Template description. The length cannot exceed 256 characters.
      */
     function __construct()
     {

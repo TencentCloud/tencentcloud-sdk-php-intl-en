@@ -20,46 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Data structure returned by the pay-as-you-go instance creation API
  *
- * @method integer getFlowId() Obtain This parameter has a fixed value of 0 returned by `CreateInstancePre`. It is only used for backend data alignment  and cannot be used as the query condition for `CheckTaskStatus`. 
-Note:  This field may return null, indicating that no valid values can be obtained.
- * @method void setFlowId(integer $FlowId) Set This parameter has a fixed value of 0 returned by `CreateInstancePre`. It is only used for backend data alignment  and cannot be used as the query condition for `CheckTaskStatus`. 
-Note:  This field may return null, indicating that no valid values can be obtained.
- * @method array getDealNames() Obtain List of order IDs Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDealNames(array $DealNames) Set List of order IDs Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getInstanceId() Obtain Instance ID. When multiple instances are purchased, the ID of the first one is returned by default . Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setInstanceId(string $InstanceId) Set Instance ID. When multiple instances are purchased, the ID of the first one is returned by default . Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getDealNameInstanceIdMapping() Obtain Mapping between orders and the purchased instances.  Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDealNameInstanceIdMapping(array $DealNameInstanceIdMapping) Set Mapping between orders and the purchased instances.  Note: This field may return null, indicating that no valid values can be obtained.
+ * @method integer getFlowId() Obtain <p>CreateInstancePre returns fixed as 0 and cannot be used as a query condition for CheckTaskStatus. It is merely to ensure alignment with the backend data structure.</p>
+ * @method void setFlowId(integer $FlowId) Set <p>CreateInstancePre returns fixed as 0 and cannot be used as a query condition for CheckTaskStatus. It is merely to ensure alignment with the backend data structure.</p>
+ * @method array getDealNames() Obtain <p>Order number list</p>
+ * @method void setDealNames(array $DealNames) Set <p>Order number list</p>
+ * @method string getInstanceId() Obtain <p>Cluster instance Id of ckafka. When you purchase multiple instances, the first instance Id is returned by default.</p>
+ * @method void setInstanceId(string $InstanceId) Set <p>Cluster instance Id of ckafka. When you purchase multiple instances, the first instance Id is returned by default.</p>
+ * @method array getDealNameInstanceIdMapping() Obtain <p>Order and purchase mapping list corresponding to the instance</p>
+ * @method void setDealNameInstanceIdMapping(array $DealNameInstanceIdMapping) Set <p>Order and purchase mapping list corresponding to the instance</p>
+ * @method string getEventId() Obtain <p>Event ID returned by CAM authentication</p>
+ * @method void setEventId(string $EventId) Set <p>Event ID returned by CAM authentication</p>
  */
 class CreateInstancePostData extends AbstractModel
 {
     /**
-     * @var integer This parameter has a fixed value of 0 returned by `CreateInstancePre`. It is only used for backend data alignment  and cannot be used as the query condition for `CheckTaskStatus`. 
-Note:  This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>CreateInstancePre returns fixed as 0 and cannot be used as a query condition for CheckTaskStatus. It is merely to ensure alignment with the backend data structure.</p>
      */
     public $FlowId;
 
     /**
-     * @var array List of order IDs Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array <p>Order number list</p>
      */
     public $DealNames;
 
     /**
-     * @var string Instance ID. When multiple instances are purchased, the ID of the first one is returned by default . Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Cluster instance Id of ckafka. When you purchase multiple instances, the first instance Id is returned by default.</p>
      */
     public $InstanceId;
 
     /**
-     * @var array Mapping between orders and the purchased instances.  Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array <p>Order and purchase mapping list corresponding to the instance</p>
      */
     public $DealNameInstanceIdMapping;
 
     /**
-     * @param integer $FlowId This parameter has a fixed value of 0 returned by `CreateInstancePre`. It is only used for backend data alignment  and cannot be used as the query condition for `CheckTaskStatus`. 
-Note:  This field may return null, indicating that no valid values can be obtained.
-     * @param array $DealNames List of order IDs Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $InstanceId Instance ID. When multiple instances are purchased, the ID of the first one is returned by default . Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $DealNameInstanceIdMapping Mapping between orders and the purchased instances.  Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Event ID returned by CAM authentication</p>
+     */
+    public $EventId;
+
+    /**
+     * @param integer $FlowId <p>CreateInstancePre returns fixed as 0 and cannot be used as a query condition for CheckTaskStatus. It is merely to ensure alignment with the backend data structure.</p>
+     * @param array $DealNames <p>Order number list</p>
+     * @param string $InstanceId <p>Cluster instance Id of ckafka. When you purchase multiple instances, the first instance Id is returned by default.</p>
+     * @param array $DealNameInstanceIdMapping <p>Order and purchase mapping list corresponding to the instance</p>
+     * @param string $EventId <p>Event ID returned by CAM authentication</p>
      */
     function __construct()
     {
@@ -93,6 +97,10 @@ Note:  This field may return null, indicating that no valid values can be obtain
                 $obj->deserialize($value);
                 array_push($this->DealNameInstanceIdMapping, $obj);
             }
+        }
+
+        if (array_key_exists("EventId",$param) and $param["EventId"] !== null) {
+            $this->EventId = $param["EventId"];
         }
     }
 }

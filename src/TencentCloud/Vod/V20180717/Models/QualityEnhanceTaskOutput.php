@@ -18,27 +18,27 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Output for media quality enhance task
+ * Output of the audio and video quality regeneration task
  *
- * @method string getFileType() Obtain File types such as mp4, flv, etc.
- * @method void setFileType(string $FileType) Set File types such as mp4, flv, etc.
+ * @method string getFileType() Obtain File type, for example, mp4 or flv.
+ * @method void setFileType(string $FileType) Set File type, for example, mp4 or flv.
  * @method string getFileUrl() Obtain Media file playback address.
  * @method void setFileUrl(string $FileUrl) Set Media file playback address.
  * @method string getFileId() Obtain Media file ID.
  * @method void setFileId(string $FileId) Set Media file ID.
- * @method string getMediaName() Obtain Output file name, up to 64 characters. By default, the generated file name is specified by the system.
- * @method void setMediaName(string $MediaName) Set Output file name, up to 64 characters. By default, the generated file name is specified by the system.
- * @method integer getClassId() Obtain Classification ID is used to classify media. You can create a classification through the [Create Classification](https://intl.cloud.tencent.com/document/product/266/7812?from_cn_redirect=1) interface to obtain the classification ID. 
-<li>Default value: 0, indicating other categories. </li>
- * @method void setClassId(integer $ClassId) Set Classification ID is used to classify media. You can create a classification through the [Create Classification](https://intl.cloud.tencent.com/document/product/266/7812?from_cn_redirect=1) interface to obtain the classification ID. 
-<li>Default value: 0, indicating other categories. </li>
- * @method string getExpireTime() Obtain The expiration time of the output file. The file will be deleted after this time. The default is permanent and not expired. The format is expressed in accordance with the ISO 8601 standard. For details, see [ISO Date Format Description](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
- * @method void setExpireTime(string $ExpireTime) Set The expiration time of the output file. The file will be deleted after this time. The default is permanent and not expired. The format is expressed in accordance with the ISO 8601 standard. For details, see [ISO Date Format Description](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
+ * @method string getMediaName() Obtain Output filename, up to 64 characters. By default, the system generates the filename.
+ * @method void setMediaName(string $MediaName) Set Output filename, up to 64 characters. By default, the system generates the filename.
+ * @method integer getClassId() Obtain Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
+<li>Default value: 0, indicate other categories.</li>
+ * @method void setClassId(integer $ClassId) Set Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
+<li>Default value: 0, indicate other categories.</li>
+ * @method string getExpireTime() Obtain Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format is according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setExpireTime(string $ExpireTime) Set Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format is according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class QualityEnhanceTaskOutput extends AbstractModel
 {
     /**
-     * @var string File types such as mp4, flv, etc.
+     * @var string File type, for example, mp4 or flv.
      */
     public $FileType;
 
@@ -53,29 +53,29 @@ class QualityEnhanceTaskOutput extends AbstractModel
     public $FileId;
 
     /**
-     * @var string Output file name, up to 64 characters. By default, the generated file name is specified by the system.
+     * @var string Output filename, up to 64 characters. By default, the system generates the filename.
      */
     public $MediaName;
 
     /**
-     * @var integer Classification ID is used to classify media. You can create a classification through the [Create Classification](https://intl.cloud.tencent.com/document/product/266/7812?from_cn_redirect=1) interface to obtain the classification ID. 
-<li>Default value: 0, indicating other categories. </li>
+     * @var integer Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
+<li>Default value: 0, indicate other categories.</li>
      */
     public $ClassId;
 
     /**
-     * @var string The expiration time of the output file. The file will be deleted after this time. The default is permanent and not expired. The format is expressed in accordance with the ISO 8601 standard. For details, see [ISO Date Format Description](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
+     * @var string Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format is according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $ExpireTime;
 
     /**
-     * @param string $FileType File types such as mp4, flv, etc.
+     * @param string $FileType File type, for example, mp4 or flv.
      * @param string $FileUrl Media file playback address.
      * @param string $FileId Media file ID.
-     * @param string $MediaName Output file name, up to 64 characters. By default, the generated file name is specified by the system.
-     * @param integer $ClassId Classification ID is used to classify media. You can create a classification through the [Create Classification](https://intl.cloud.tencent.com/document/product/266/7812?from_cn_redirect=1) interface to obtain the classification ID. 
-<li>Default value: 0, indicating other categories. </li>
-     * @param string $ExpireTime The expiration time of the output file. The file will be deleted after this time. The default is permanent and not expired. The format is expressed in accordance with the ISO 8601 standard. For details, see [ISO Date Format Description](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
+     * @param string $MediaName Output filename, up to 64 characters. By default, the system generates the filename.
+     * @param integer $ClassId Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
+<li>Default value: 0, indicate other categories.</li>
+     * @param string $ExpireTime Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format is according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

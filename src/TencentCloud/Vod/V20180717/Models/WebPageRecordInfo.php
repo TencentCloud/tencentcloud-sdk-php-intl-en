@@ -18,17 +18,17 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Panoramic recording information
+ * Panoramic recording information.
  *
- * @method string getRecordUrl() Obtain Panoramic recording Url.
- * @method void setRecordUrl(string $RecordUrl) Set Panoramic recording Url.
+ * @method string getRecordUrl() Obtain Panoramic recording URL.
+ * @method void setRecordUrl(string $RecordUrl) Set Panoramic recording URL.
  * @method string getRecordTaskId() Obtain Panoramic recording task ID.
  * @method void setRecordTaskId(string $RecordTaskId) Set Panoramic recording task ID.
  */
 class WebPageRecordInfo extends AbstractModel
 {
     /**
-     * @var string Panoramic recording Url.
+     * @var string Panoramic recording URL.
      */
     public $RecordUrl;
 
@@ -38,7 +38,7 @@ class WebPageRecordInfo extends AbstractModel
     public $RecordTaskId;
 
     /**
-     * @param string $RecordUrl Panoramic recording Url.
+     * @param string $RecordUrl Panoramic recording URL.
      * @param string $RecordTaskId Panoramic recording task ID.
      */
     function __construct()

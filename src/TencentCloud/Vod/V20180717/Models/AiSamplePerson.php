@@ -18,76 +18,76 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * AI-based sample management - figure information.
+ * AI sample management, figure information.
  *
- * @method string getPersonId() Obtain Figure ID.
- * @method void setPersonId(string $PersonId) Set Figure ID.
- * @method string getName() Obtain Figure name.
- * @method void setName(string $Name) Set Figure name.
- * @method string getDescription() Obtain Figure description.
- * @method void setDescription(string $Description) Set Figure description.
- * @method array getFaceInfoSet() Obtain Face information.
- * @method void setFaceInfoSet(array $FaceInfoSet) Set Face information.
- * @method array getTagSet() Obtain Figure tag.
- * @method void setTagSet(array $TagSet) Set Figure tag.
- * @method array getUsageSet() Obtain Use case.
- * @method void setUsageSet(array $UsageSet) Set Use case.
- * @method string getCreateTime() Obtain Creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setCreateTime(string $CreateTime) Set Creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method string getUpdateTime() Obtain Last modified time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setUpdateTime(string $UpdateTime) Set Last modified time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getPersonId() Obtain <p>Figure ID.</p>
+ * @method void setPersonId(string $PersonId) Set <p>Figure ID.</p>
+ * @method string getName() Obtain <p>Figure name.</p>
+ * @method void setName(string $Name) Set <p>Figure name.</p>
+ * @method string getDescription() Obtain <p>Character description.</p>
+ * @method void setDescription(string $Description) Set <p>Character description.</p>
+ * @method array getFaceInfoSet() Obtain <p>Face information.</p>
+ * @method void setFaceInfoSet(array $FaceInfoSet) Set <p>Face information.</p>
+ * @method array getTagSet() Obtain <p>Figure tag.</p>
+ * @method void setTagSet(array $TagSet) Set <p>Figure tag.</p>
+ * @method array getUsageSet() Obtain <p>Application scenarios.</p>
+ * @method void setUsageSet(array $UsageSet) Set <p>Application scenarios.</p>
+ * @method string getCreateTime() Obtain <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+ * @method void setCreateTime(string $CreateTime) Set <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+ * @method string getUpdateTime() Obtain <p>Last modification time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+ * @method void setUpdateTime(string $UpdateTime) Set <p>Last modification time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
  */
 class AiSamplePerson extends AbstractModel
 {
     /**
-     * @var string Figure ID.
+     * @var string <p>Figure ID.</p>
      */
     public $PersonId;
 
     /**
-     * @var string Figure name.
+     * @var string <p>Figure name.</p>
      */
     public $Name;
 
     /**
-     * @var string Figure description.
+     * @var string <p>Character description.</p>
      */
     public $Description;
 
     /**
-     * @var array Face information.
+     * @var array <p>Face information.</p>
      */
     public $FaceInfoSet;
 
     /**
-     * @var array Figure tag.
+     * @var array <p>Figure tag.</p>
      */
     public $TagSet;
 
     /**
-     * @var array Use case.
+     * @var array <p>Application scenarios.</p>
      */
     public $UsageSet;
 
     /**
-     * @var string Creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     public $CreateTime;
 
     /**
-     * @var string Last modified time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string <p>Last modification time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     public $UpdateTime;
 
     /**
-     * @param string $PersonId Figure ID.
-     * @param string $Name Figure name.
-     * @param string $Description Figure description.
-     * @param array $FaceInfoSet Face information.
-     * @param array $TagSet Figure tag.
-     * @param array $UsageSet Use case.
-     * @param string $CreateTime Creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param string $UpdateTime Last modified time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $PersonId <p>Figure ID.</p>
+     * @param string $Name <p>Figure name.</p>
+     * @param string $Description <p>Character description.</p>
+     * @param array $FaceInfoSet <p>Face information.</p>
+     * @param array $TagSet <p>Figure tag.</p>
+     * @param array $UsageSet <p>Application scenarios.</p>
+     * @param string $CreateTime <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+     * @param string $UpdateTime <p>Last modification time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     function __construct()
     {

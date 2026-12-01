@@ -18,132 +18,104 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Query result type of task
+ * Task query result type.
  *
  * @method string getType() Obtain Task type. Valid values:
-<li>Transcode: transcoding</li>
-<li>AnimatedGraphics: animated image generating</li>
-<li>SnapshotByTimeOffset: time point screencapturing</li>
-<li>SampleSnapshot: sampled screencapturing</li>
-<li>ImageSprites: image sprite generating</li>
-<li>CoverBySnapshot: Screencapturing for cover image</li>
+<li>Transcode: transcode</li>
+<li>AnimatedGraphics: animated image</li>
+<li>SnapshotByTimeOffset: time point screenshot.</li>
+<li>SampleSnapshot: sampled screenshot.</li>
+<li>ImageSprites: sprite sheet</li>
+<li>CoverBySnapshot: screencapturing for cover image</li>
 <li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
  * @method void setType(string $Type) Set Task type. Valid values:
-<li>Transcode: transcoding</li>
-<li>AnimatedGraphics: animated image generating</li>
-<li>SnapshotByTimeOffset: time point screencapturing</li>
-<li>SampleSnapshot: sampled screencapturing</li>
-<li>ImageSprites: image sprite generating</li>
-<li>CoverBySnapshot: Screencapturing for cover image</li>
+<li>Transcode: transcode</li>
+<li>AnimatedGraphics: animated image</li>
+<li>SnapshotByTimeOffset: time point screenshot.</li>
+<li>SampleSnapshot: sampled screenshot.</li>
+<li>ImageSprites: sprite sheet</li>
+<li>CoverBySnapshot: screencapturing for cover image</li>
 <li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
- * @method MediaProcessTaskTranscodeResult getTranscodeTask() Obtain Query result of transcoding task, which is valid when task type is `Transcode`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setTranscodeTask(MediaProcessTaskTranscodeResult $TranscodeTask) Set Query result of transcoding task, which is valid when task type is `Transcode`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method MediaProcessTaskAnimatedGraphicResult getAnimatedGraphicTask() Obtain Query result of animated image generating task, which is valid when task type is `AnimatedGraphics`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAnimatedGraphicTask(MediaProcessTaskAnimatedGraphicResult $AnimatedGraphicTask) Set Query result of animated image generating task, which is valid when task type is `AnimatedGraphics`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method MediaProcessTaskSnapshotByTimeOffsetResult getSnapshotByTimeOffsetTask() Obtain Query result of time point screencapturing task, which is valid when task type is `SnapshotByTimeOffset`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setSnapshotByTimeOffsetTask(MediaProcessTaskSnapshotByTimeOffsetResult $SnapshotByTimeOffsetTask) Set Query result of time point screencapturing task, which is valid when task type is `SnapshotByTimeOffset`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method MediaProcessTaskSampleSnapshotResult getSampleSnapshotTask() Obtain Query result of sampled screencapturing task, which is valid when task type is `SampleSnapshot`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setSampleSnapshotTask(MediaProcessTaskSampleSnapshotResult $SampleSnapshotTask) Set Query result of sampled screencapturing task, which is valid when task type is `SampleSnapshot`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method MediaProcessTaskImageSpriteResult getImageSpriteTask() Obtain Query result of image sprite generating task, which is valid when task type is `ImageSprite`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setImageSpriteTask(MediaProcessTaskImageSpriteResult $ImageSpriteTask) Set Query result of image sprite generating task, which is valid when task type is `ImageSprite`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method MediaProcessTaskCoverBySnapshotResult getCoverBySnapshotTask() Obtain Query result of cover generating task, which is valid if task type is `CoverBySnapshot`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setCoverBySnapshotTask(MediaProcessTaskCoverBySnapshotResult $CoverBySnapshotTask) Set Query result of cover generating task, which is valid if task type is `CoverBySnapshot`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method MediaProcessTaskAdaptiveDynamicStreamingResult getAdaptiveDynamicStreamingTask() Obtain Query result of adaptive bitrate streaming, which is valid if task type is `AdaptiveDynamicStreaming`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAdaptiveDynamicStreamingTask(MediaProcessTaskAdaptiveDynamicStreamingResult $AdaptiveDynamicStreamingTask) Set Query result of adaptive bitrate streaming, which is valid if task type is `AdaptiveDynamicStreaming`.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method MediaProcessTaskTranscodeResult getTranscodeTask() Obtain Query result of a video transcoding task. Valid when the task type is Transcode.
+ * @method void setTranscodeTask(MediaProcessTaskTranscodeResult $TranscodeTask) Set Query result of a video transcoding task. Valid when the task type is Transcode.
+ * @method MediaProcessTaskAnimatedGraphicResult getAnimatedGraphicTask() Obtain Query result of a video-to-GIF task. Valid when the task type is AnimatedGraphics.
+ * @method void setAnimatedGraphicTask(MediaProcessTaskAnimatedGraphicResult $AnimatedGraphicTask) Set Query result of a video-to-GIF task. Valid when the task type is AnimatedGraphics.
+ * @method MediaProcessTaskSnapshotByTimeOffsetResult getSnapshotByTimeOffsetTask() Obtain Query result of a video time point screenshot task. Valid when the task type is `SnapshotByTimeOffset`.
+ * @method void setSnapshotByTimeOffsetTask(MediaProcessTaskSnapshotByTimeOffsetResult $SnapshotByTimeOffsetTask) Set Query result of a video time point screenshot task. Valid when the task type is `SnapshotByTimeOffset`.
+ * @method MediaProcessTaskSampleSnapshotResult getSampleSnapshotTask() Obtain Query result of the video sampling screenshot task. Valid when the task type is `SampleSnapshot`.
+ * @method void setSampleSnapshotTask(MediaProcessTaskSampleSnapshotResult $SampleSnapshotTask) Set Query result of the video sampling screenshot task. Valid when the task type is `SampleSnapshot`.
+ * @method MediaProcessTaskImageSpriteResult getImageSpriteTask() Obtain Query result of the image sprite task for a video. Valid when the task type is `ImageSprite`.
+ * @method void setImageSpriteTask(MediaProcessTaskImageSpriteResult $ImageSpriteTask) Set Query result of the image sprite task for a video. Valid when the task type is `ImageSprite`.
+ * @method MediaProcessTaskCoverBySnapshotResult getCoverBySnapshotTask() Obtain Query result of the video screencapturing for cover image task. Valid when the task type is `CoverBySnapshot`.
+ * @method void setCoverBySnapshotTask(MediaProcessTaskCoverBySnapshotResult $CoverBySnapshotTask) Set Query result of the video screencapturing for cover image task. Valid when the task type is `CoverBySnapshot`.
+ * @method MediaProcessTaskAdaptiveDynamicStreamingResult getAdaptiveDynamicStreamingTask() Obtain Query result of the video to adaptive streaming task. Valid when the task type is AdaptiveDynamicStreaming.
+ * @method void setAdaptiveDynamicStreamingTask(MediaProcessTaskAdaptiveDynamicStreamingResult $AdaptiveDynamicStreamingTask) Set Query result of the video to adaptive streaming task. Valid when the task type is AdaptiveDynamicStreaming.
  */
 class MediaProcessTaskResult extends AbstractModel
 {
     /**
      * @var string Task type. Valid values:
-<li>Transcode: transcoding</li>
-<li>AnimatedGraphics: animated image generating</li>
-<li>SnapshotByTimeOffset: time point screencapturing</li>
-<li>SampleSnapshot: sampled screencapturing</li>
-<li>ImageSprites: image sprite generating</li>
-<li>CoverBySnapshot: Screencapturing for cover image</li>
+<li>Transcode: transcode</li>
+<li>AnimatedGraphics: animated image</li>
+<li>SnapshotByTimeOffset: time point screenshot.</li>
+<li>SampleSnapshot: sampled screenshot.</li>
+<li>ImageSprites: sprite sheet</li>
+<li>CoverBySnapshot: screencapturing for cover image</li>
 <li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
      */
     public $Type;
 
     /**
-     * @var MediaProcessTaskTranscodeResult Query result of transcoding task, which is valid when task type is `Transcode`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var MediaProcessTaskTranscodeResult Query result of a video transcoding task. Valid when the task type is Transcode.
      */
     public $TranscodeTask;
 
     /**
-     * @var MediaProcessTaskAnimatedGraphicResult Query result of animated image generating task, which is valid when task type is `AnimatedGraphics`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var MediaProcessTaskAnimatedGraphicResult Query result of a video-to-GIF task. Valid when the task type is AnimatedGraphics.
      */
     public $AnimatedGraphicTask;
 
     /**
-     * @var MediaProcessTaskSnapshotByTimeOffsetResult Query result of time point screencapturing task, which is valid when task type is `SnapshotByTimeOffset`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var MediaProcessTaskSnapshotByTimeOffsetResult Query result of a video time point screenshot task. Valid when the task type is `SnapshotByTimeOffset`.
      */
     public $SnapshotByTimeOffsetTask;
 
     /**
-     * @var MediaProcessTaskSampleSnapshotResult Query result of sampled screencapturing task, which is valid when task type is `SampleSnapshot`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var MediaProcessTaskSampleSnapshotResult Query result of the video sampling screenshot task. Valid when the task type is `SampleSnapshot`.
      */
     public $SampleSnapshotTask;
 
     /**
-     * @var MediaProcessTaskImageSpriteResult Query result of image sprite generating task, which is valid when task type is `ImageSprite`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var MediaProcessTaskImageSpriteResult Query result of the image sprite task for a video. Valid when the task type is `ImageSprite`.
      */
     public $ImageSpriteTask;
 
     /**
-     * @var MediaProcessTaskCoverBySnapshotResult Query result of cover generating task, which is valid if task type is `CoverBySnapshot`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var MediaProcessTaskCoverBySnapshotResult Query result of the video screencapturing for cover image task. Valid when the task type is `CoverBySnapshot`.
      */
     public $CoverBySnapshotTask;
 
     /**
-     * @var MediaProcessTaskAdaptiveDynamicStreamingResult Query result of adaptive bitrate streaming, which is valid if task type is `AdaptiveDynamicStreaming`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var MediaProcessTaskAdaptiveDynamicStreamingResult Query result of the video to adaptive streaming task. Valid when the task type is AdaptiveDynamicStreaming.
      */
     public $AdaptiveDynamicStreamingTask;
 
     /**
      * @param string $Type Task type. Valid values:
-<li>Transcode: transcoding</li>
-<li>AnimatedGraphics: animated image generating</li>
-<li>SnapshotByTimeOffset: time point screencapturing</li>
-<li>SampleSnapshot: sampled screencapturing</li>
-<li>ImageSprites: image sprite generating</li>
-<li>CoverBySnapshot: Screencapturing for cover image</li>
+<li>Transcode: transcode</li>
+<li>AnimatedGraphics: animated image</li>
+<li>SnapshotByTimeOffset: time point screenshot.</li>
+<li>SampleSnapshot: sampled screenshot.</li>
+<li>ImageSprites: sprite sheet</li>
+<li>CoverBySnapshot: screencapturing for cover image</li>
 <li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
-     * @param MediaProcessTaskTranscodeResult $TranscodeTask Query result of transcoding task, which is valid when task type is `Transcode`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param MediaProcessTaskAnimatedGraphicResult $AnimatedGraphicTask Query result of animated image generating task, which is valid when task type is `AnimatedGraphics`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param MediaProcessTaskSnapshotByTimeOffsetResult $SnapshotByTimeOffsetTask Query result of time point screencapturing task, which is valid when task type is `SnapshotByTimeOffset`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param MediaProcessTaskSampleSnapshotResult $SampleSnapshotTask Query result of sampled screencapturing task, which is valid when task type is `SampleSnapshot`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param MediaProcessTaskImageSpriteResult $ImageSpriteTask Query result of image sprite generating task, which is valid when task type is `ImageSprite`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param MediaProcessTaskCoverBySnapshotResult $CoverBySnapshotTask Query result of cover generating task, which is valid if task type is `CoverBySnapshot`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param MediaProcessTaskAdaptiveDynamicStreamingResult $AdaptiveDynamicStreamingTask Query result of adaptive bitrate streaming, which is valid if task type is `AdaptiveDynamicStreaming`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param MediaProcessTaskTranscodeResult $TranscodeTask Query result of a video transcoding task. Valid when the task type is Transcode.
+     * @param MediaProcessTaskAnimatedGraphicResult $AnimatedGraphicTask Query result of a video-to-GIF task. Valid when the task type is AnimatedGraphics.
+     * @param MediaProcessTaskSnapshotByTimeOffsetResult $SnapshotByTimeOffsetTask Query result of a video time point screenshot task. Valid when the task type is `SnapshotByTimeOffset`.
+     * @param MediaProcessTaskSampleSnapshotResult $SampleSnapshotTask Query result of the video sampling screenshot task. Valid when the task type is `SampleSnapshot`.
+     * @param MediaProcessTaskImageSpriteResult $ImageSpriteTask Query result of the image sprite task for a video. Valid when the task type is `ImageSprite`.
+     * @param MediaProcessTaskCoverBySnapshotResult $CoverBySnapshotTask Query result of the video screencapturing for cover image task. Valid when the task type is `CoverBySnapshot`.
+     * @param MediaProcessTaskAdaptiveDynamicStreamingResult $AdaptiveDynamicStreamingTask Query result of the video to adaptive streaming task. Valid when the task type is AdaptiveDynamicStreaming.
      */
     function __construct()
     {

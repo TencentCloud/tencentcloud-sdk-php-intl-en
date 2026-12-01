@@ -18,43 +18,42 @@ namespace TencentCloud\Cwp\V20180228\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Description key-value pair filter, which is used for conditional filtering queries. For example, filter by ID, name, and status.
+ * Description key-value pair filter, which is used for conditional filtering queries. For example, filter by ID, name, status, and time.
 
 If there are multiple Filters, the logical relationship between them is AND.
-If multiple values exist in one filter, the logical relationship between these values is OR.
+If there are multiple Values in the same Filter, the logical relationship between the Values under the same Filter is OR.
 
 * A maximum of 5 filters are allowed.
-* If a single filter has multiple values, the number of values cannot exceed 5.
-
+* If multiple Values exist for the same Filter, the number of Values cannot exceed 5.
  *
- * @method string getName() Obtain Name of filter key
- * @method void setName(string $Name) Set Name of filter key
- * @method array getValues() Obtain One or more filter values
- * @method void setValues(array $Values) Set One or more filter values
- * @method boolean getExactMatch() Obtain Fuzzy search
- * @method void setExactMatch(boolean $ExactMatch) Set Fuzzy search
+ * @method string getName() Obtain <p>Name of filter key.</p>
+ * @method void setName(string $Name) Set <p>Name of filter key.</p>
+ * @method array getValues() Obtain <p>One or more filter values.</p>
+ * @method void setValues(array $Values) Set <p>One or more filter values.</p>
+ * @method boolean getExactMatch() Obtain <p>Fuzzy search</p>
+ * @method void setExactMatch(boolean $ExactMatch) Set <p>Fuzzy search</p>
  */
 class Filter extends AbstractModel
 {
     /**
-     * @var string Name of filter key
+     * @var string <p>Name of filter key.</p>
      */
     public $Name;
 
     /**
-     * @var array One or more filter values
+     * @var array <p>One or more filter values.</p>
      */
     public $Values;
 
     /**
-     * @var boolean Fuzzy search
+     * @var boolean <p>Fuzzy search</p>
      */
     public $ExactMatch;
 
     /**
-     * @param string $Name Name of filter key
-     * @param array $Values One or more filter values
-     * @param boolean $ExactMatch Fuzzy search
+     * @param string $Name <p>Name of filter key.</p>
+     * @param array $Values <p>One or more filter values.</p>
+     * @param boolean $ExactMatch <p>Fuzzy search</p>
      */
     function __construct()
     {

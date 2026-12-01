@@ -18,60 +18,60 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Animated image generating task type
+ * Rotating image task type
  *
- * @method integer getDefinition() Obtain Animated image generating template ID
- * @method void setDefinition(integer $Definition) Set Animated image generating template ID
- * @method float getStartTimeOffset() Obtain Start time offset of an animated image in the video, in seconds.
-<li>If this parameter is left empty or set to 0, the animated image will start at the same time as the video.</li>
-<li>If this parameter is set to a positive number (n for example), the animated image will start at the nth second of the video.</li>
-<li>If this parameter is set to a negative number (-n for example), the animated image will start at the nth second before the end of the video.</li>
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of an animated image in the video, in seconds.
-<li>If this parameter is left empty or set to 0, the animated image will start at the same time as the video.</li>
-<li>If this parameter is set to a positive number (n for example), the animated image will start at the nth second of the video.</li>
-<li>If this parameter is set to a negative number (-n for example), the animated image will start at the nth second before the end of the video.</li>
- * @method float getEndTimeOffset() Obtain End time offset of an animated image in the video, in seconds.
-<li>If this parameter is left empty or set to 0, the animated image will end at the same time as the video.</li>
-<li>If this parameter is set to a positive number (n for example), the animated image will end at the nth second of the video.</li>
-<li>If this parameter is set to a negative number (-n for example), the animated image will end at the nth second before the end of the video.</li>
- * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of an animated image in the video, in seconds.
-<li>If this parameter is left empty or set to 0, the animated image will end at the same time as the video.</li>
-<li>If this parameter is set to a positive number (n for example), the animated image will end at the nth second of the video.</li>
-<li>If this parameter is set to a negative number (-n for example), the animated image will end at the nth second before the end of the video.</li>
+ * @method integer getDefinition() Obtain Video-to-GIF conversion template ID.
+ * @method void setDefinition(integer $Definition) Set Video-to-GIF conversion template ID.
+ * @method float getStartTimeOffset() Obtain Start time offset of the GIF in the video, in seconds.
+<li>If not set or set to 0, it starts from the beginning of the video.</li>
+<li>When the value is greater than 0 (assuming n), it means starting from the nth second of the video;</li>
+<li>When the value is less than 0 (assuming -n), it means starting from the position n seconds before the video ends.</li>
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of the GIF in the video, in seconds.
+<li>If not set or set to 0, it starts from the beginning of the video.</li>
+<li>When the value is greater than 0 (assuming n), it means starting from the nth second of the video;</li>
+<li>When the value is less than 0 (assuming -n), it means starting from the position n seconds before the video ends.</li>
+ * @method float getEndTimeOffset() Obtain End time offset of the GIF in the video, in seconds.
+<li>If not set or set to 0, it will last until the end of a video.</li>
+<li>When the value is greater than 0 (assuming n), it means the video ends at the nth second.</li>
+<li>When the value is less than 0 (assuming -n), it means termination n seconds before the video ends.</li>
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of the GIF in the video, in seconds.
+<li>If not set or set to 0, it will last until the end of a video.</li>
+<li>When the value is greater than 0 (assuming n), it means the video ends at the nth second.</li>
+<li>When the value is less than 0 (assuming -n), it means termination n seconds before the video ends.</li>
  */
 class AnimatedGraphicTaskInput extends AbstractModel
 {
     /**
-     * @var integer Animated image generating template ID
+     * @var integer Video-to-GIF conversion template ID.
      */
     public $Definition;
 
     /**
-     * @var float Start time offset of an animated image in the video, in seconds.
-<li>If this parameter is left empty or set to 0, the animated image will start at the same time as the video.</li>
-<li>If this parameter is set to a positive number (n for example), the animated image will start at the nth second of the video.</li>
-<li>If this parameter is set to a negative number (-n for example), the animated image will start at the nth second before the end of the video.</li>
+     * @var float Start time offset of the GIF in the video, in seconds.
+<li>If not set or set to 0, it starts from the beginning of the video.</li>
+<li>When the value is greater than 0 (assuming n), it means starting from the nth second of the video;</li>
+<li>When the value is less than 0 (assuming -n), it means starting from the position n seconds before the video ends.</li>
      */
     public $StartTimeOffset;
 
     /**
-     * @var float End time offset of an animated image in the video, in seconds.
-<li>If this parameter is left empty or set to 0, the animated image will end at the same time as the video.</li>
-<li>If this parameter is set to a positive number (n for example), the animated image will end at the nth second of the video.</li>
-<li>If this parameter is set to a negative number (-n for example), the animated image will end at the nth second before the end of the video.</li>
+     * @var float End time offset of the GIF in the video, in seconds.
+<li>If not set or set to 0, it will last until the end of a video.</li>
+<li>When the value is greater than 0 (assuming n), it means the video ends at the nth second.</li>
+<li>When the value is less than 0 (assuming -n), it means termination n seconds before the video ends.</li>
      */
     public $EndTimeOffset;
 
     /**
-     * @param integer $Definition Animated image generating template ID
-     * @param float $StartTimeOffset Start time offset of an animated image in the video, in seconds.
-<li>If this parameter is left empty or set to 0, the animated image will start at the same time as the video.</li>
-<li>If this parameter is set to a positive number (n for example), the animated image will start at the nth second of the video.</li>
-<li>If this parameter is set to a negative number (-n for example), the animated image will start at the nth second before the end of the video.</li>
-     * @param float $EndTimeOffset End time offset of an animated image in the video, in seconds.
-<li>If this parameter is left empty or set to 0, the animated image will end at the same time as the video.</li>
-<li>If this parameter is set to a positive number (n for example), the animated image will end at the nth second of the video.</li>
-<li>If this parameter is set to a negative number (-n for example), the animated image will end at the nth second before the end of the video.</li>
+     * @param integer $Definition Video-to-GIF conversion template ID.
+     * @param float $StartTimeOffset Start time offset of the GIF in the video, in seconds.
+<li>If not set or set to 0, it starts from the beginning of the video.</li>
+<li>When the value is greater than 0 (assuming n), it means starting from the nth second of the video;</li>
+<li>When the value is less than 0 (assuming -n), it means starting from the position n seconds before the video ends.</li>
+     * @param float $EndTimeOffset End time offset of the GIF in the video, in seconds.
+<li>If not set or set to 0, it will last until the end of a video.</li>
+<li>When the value is greater than 0 (assuming n), it means the video ends at the nth second.</li>
+<li>When the value is less than 0 (assuming -n), it means termination n seconds before the video ends.</li>
      */
     function __construct()
     {

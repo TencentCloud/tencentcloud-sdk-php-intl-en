@@ -18,44 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The DRM key information provided by SDMC.
+ * DRM key provider information for SDMC.
  *
- * @method string getUid() Obtain The user ID assigned by SDMC, which can contain up to 128 characters.
- * @method void setUid(string $Uid) Set The user ID assigned by SDMC, which can contain up to 128 characters.
- * @method string getSecretId() Obtain The secret ID assigned by SDMC, which can contain up to 128 characters.
- * @method void setSecretId(string $SecretId) Set The secret ID assigned by SDMC, which can contain up to 128 characters.
- * @method string getSecretKey() Obtain The secret key assigned by SDMC, which can contain up to 128 characters.
- * @method void setSecretKey(string $SecretKey) Set The secret key assigned by SDMC, which can contain up to 128 characters.
- * @method string getFairPlayCertificateUrl() Obtain The URL of the FairPlay certificate issued by SDMC. It must be an HTTPS address and can contain up to 1,024 characters.
- * @method void setFairPlayCertificateUrl(string $FairPlayCertificateUrl) Set The URL of the FairPlay certificate issued by SDMC. It must be an HTTPS address and can contain up to 1,024 characters.
+ * @method string getUid() Obtain User ID assigned by SDMC, which contains up to 128 characters.
+ * @method void setUid(string $Uid) Set User ID assigned by SDMC, which contains up to 128 characters.
+ * @method string getSecretId() Obtain User secret ID assigned by Huaxida, which contains up to 128 characters.
+ * @method void setSecretId(string $SecretId) Set User secret ID assigned by Huaxida, which contains up to 128 characters.
+ * @method string getSecretKey() Obtain User key content assigned by Huaxida. Maximum length: 128 characters.
+ * @method void setSecretKey(string $SecretKey) Set User key content assigned by Huaxida. Maximum length: 128 characters.
+ * @method string getFairPlayCertificateUrl() Obtain FairPlay certificate address assigned by SDMC. This address uses the HTTPS protocol and has a maximum length of 1024 characters.
+ * @method void setFairPlayCertificateUrl(string $FairPlayCertificateUrl) Set FairPlay certificate address assigned by SDMC. This address uses the HTTPS protocol and has a maximum length of 1024 characters.
  */
 class SDMCDrmKeyProviderInfo extends AbstractModel
 {
     /**
-     * @var string The user ID assigned by SDMC, which can contain up to 128 characters.
+     * @var string User ID assigned by SDMC, which contains up to 128 characters.
      */
     public $Uid;
 
     /**
-     * @var string The secret ID assigned by SDMC, which can contain up to 128 characters.
+     * @var string User secret ID assigned by Huaxida, which contains up to 128 characters.
      */
     public $SecretId;
 
     /**
-     * @var string The secret key assigned by SDMC, which can contain up to 128 characters.
+     * @var string User key content assigned by Huaxida. Maximum length: 128 characters.
      */
     public $SecretKey;
 
     /**
-     * @var string The URL of the FairPlay certificate issued by SDMC. It must be an HTTPS address and can contain up to 1,024 characters.
+     * @var string FairPlay certificate address assigned by SDMC. This address uses the HTTPS protocol and has a maximum length of 1024 characters.
      */
     public $FairPlayCertificateUrl;
 
     /**
-     * @param string $Uid The user ID assigned by SDMC, which can contain up to 128 characters.
-     * @param string $SecretId The secret ID assigned by SDMC, which can contain up to 128 characters.
-     * @param string $SecretKey The secret key assigned by SDMC, which can contain up to 128 characters.
-     * @param string $FairPlayCertificateUrl The URL of the FairPlay certificate issued by SDMC. It must be an HTTPS address and can contain up to 1,024 characters.
+     * @param string $Uid User ID assigned by SDMC, which contains up to 128 characters.
+     * @param string $SecretId User secret ID assigned by Huaxida, which contains up to 128 characters.
+     * @param string $SecretKey User key content assigned by Huaxida. Maximum length: 128 characters.
+     * @param string $FairPlayCertificateUrl FairPlay certificate address assigned by SDMC. This address uses the HTTPS protocol and has a maximum length of 1024 characters.
      */
     function __construct()
     {

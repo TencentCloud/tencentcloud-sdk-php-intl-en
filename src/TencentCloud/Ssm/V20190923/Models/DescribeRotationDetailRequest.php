@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRotationDetail request structure.
  *
- * @method string getSecretName() Obtain Specifies the name of the credential for which to get the credential rotation details.
- * @method void setSecretName(string $SecretName) Set Specifies the name of the credential for which to get the credential rotation details.
+ * @method string getSecretName() Obtain Specifies the name of the credential whose rotation details are to be obtained.
+ * @method void setSecretName(string $SecretName) Set Specifies the name of the credential whose rotation details are to be obtained.
  */
 class DescribeRotationDetailRequest extends AbstractModel
 {
     /**
-     * @var string Specifies the name of the credential for which to get the credential rotation details.
+     * @var string Specifies the name of the credential whose rotation details are to be obtained.
      */
     public $SecretName;
 
     /**
-     * @param string $SecretName Specifies the name of the credential for which to get the credential rotation details.
+     * @param string $SecretName Specifies the name of the credential whose rotation details are to be obtained.
      */
     function __construct()
     {

@@ -20,30 +20,30 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Face recognition result
  *
- * @method string getId() Obtain Unique ID of figure.
- * @method void setId(string $Id) Set Unique ID of figure.
- * @method string getType() Obtain Figure library type, indicating to which figure library the recognized figure belongs:
+ * @method string getId() Obtain Unique identification ID of a person.
+ * @method void setId(string $Id) Set Unique identification ID of a person.
+ * @method string getType() Obtain Library type, which indicates the figure library that the recognized figure comes from:
 <li>Default: default figure library;</li>
-<li>UserDefine: custom figure library.</li>
- * @method void setType(string $Type) Set Figure library type, indicating to which figure library the recognized figure belongs:
+<li>UserDefine: user-defined character library.</li>
+ * @method void setType(string $Type) Set Library type, which indicates the figure library that the recognized figure comes from:
 <li>Default: default figure library;</li>
-<li>UserDefine: custom figure library.</li>
+<li>UserDefine: user-defined character library.</li>
  * @method string getName() Obtain Figure name.
  * @method void setName(string $Name) Set Figure name.
- * @method array getSegmentSet() Obtain Result set of segments that contain a figure.
- * @method void setSegmentSet(array $SegmentSet) Set Result set of segments that contain a figure.
+ * @method array getSegmentSet() Obtain Result set of segments where the person appears.
+ * @method void setSegmentSet(array $SegmentSet) Set Result set of segments where the person appears.
  */
 class AiRecognitionTaskFaceResultItem extends AbstractModel
 {
     /**
-     * @var string Unique ID of figure.
+     * @var string Unique identification ID of a person.
      */
     public $Id;
 
     /**
-     * @var string Figure library type, indicating to which figure library the recognized figure belongs:
+     * @var string Library type, which indicates the figure library that the recognized figure comes from:
 <li>Default: default figure library;</li>
-<li>UserDefine: custom figure library.</li>
+<li>UserDefine: user-defined character library.</li>
      */
     public $Type;
 
@@ -53,17 +53,17 @@ class AiRecognitionTaskFaceResultItem extends AbstractModel
     public $Name;
 
     /**
-     * @var array Result set of segments that contain a figure.
+     * @var array Result set of segments where the person appears.
      */
     public $SegmentSet;
 
     /**
-     * @param string $Id Unique ID of figure.
-     * @param string $Type Figure library type, indicating to which figure library the recognized figure belongs:
+     * @param string $Id Unique identification ID of a person.
+     * @param string $Type Library type, which indicates the figure library that the recognized figure comes from:
 <li>Default: default figure library;</li>
-<li>UserDefine: custom figure library.</li>
+<li>UserDefine: user-defined character library.</li>
      * @param string $Name Figure name.
-     * @param array $SegmentSet Result set of segments that contain a figure.
+     * @param array $SegmentSet Result set of segments where the person appears.
      */
     function __construct()
     {

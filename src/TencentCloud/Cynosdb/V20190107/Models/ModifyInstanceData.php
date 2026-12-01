@@ -18,100 +18,116 @@ namespace TencentCloud\Cynosdb\V20190107\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Instance configuration change task information
  *
- * @method integer getCpu() Obtain 
- * @method void setCpu(integer $Cpu) Set 
- * @method integer getMemory() Obtain 
- * @method void setMemory(integer $Memory) Set 
- * @method integer getStorageLimit() Obtain 
- * @method void setStorageLimit(integer $StorageLimit) Set 
- * @method integer getOldCpu() Obtain 
- * @method void setOldCpu(integer $OldCpu) Set 
- * @method integer getOldMemory() Obtain 
- * @method void setOldMemory(integer $OldMemory) Set 
- * @method integer getOldStorageLimit() Obtain 
- * @method void setOldStorageLimit(integer $OldStorageLimit) Set 
- * @method string getOldDeviceType() Obtain Instance machine type before scaling.
- * @method void setOldDeviceType(string $OldDeviceType) Set Instance machine type before scaling.
- * @method string getDeviceType() Obtain Instance machine type after scaling.
- * @method void setDeviceType(string $DeviceType) Set Instance machine type after scaling.
- * @method string getUpgradeType() Obtain 
- * @method void setUpgradeType(string $UpgradeType) Set 
- * @method integer getLibraNodeCount() Obtain Specifies the quantity of libra nodes.
- * @method void setLibraNodeCount(integer $LibraNodeCount) Set Specifies the quantity of libra nodes.
- * @method integer getOldLibraNodeCount() Obtain Specifies the original quantity of libra nodes.
- * @method void setOldLibraNodeCount(integer $OldLibraNodeCount) Set Specifies the original quantity of libra nodes.
+ * @method integer getCpu() Obtain CPU after configuration change
+ * @method void setCpu(integer $Cpu) Set CPU after configuration change
+ * @method integer getMemory() Obtain Memory after configuration change
+ * @method void setMemory(integer $Memory) Set Memory after configuration change
+ * @method integer getStorageLimit() Obtain Storage limit after configuration change
+ * @method void setStorageLimit(integer $StorageLimit) Set Storage limit after configuration change
+ * @method integer getOldCpu() Obtain CPU before specification adjustment
+ * @method void setOldCpu(integer $OldCpu) Set CPU before specification adjustment
+ * @method integer getOldMemory() Obtain Memory before specification modification
+ * @method void setOldMemory(integer $OldMemory) Set Memory before specification modification
+ * @method integer getOldStorageLimit() Obtain Storage limit before configuration change
+ * @method void setOldStorageLimit(integer $OldStorageLimit) Set Storage limit before configuration change
+ * @method string getOldDeviceType() Obtain Instance machine type before scaling
+1. common: universal type.
+2. exclusive: dedicated.
+ * @method void setOldDeviceType(string $OldDeviceType) Set Instance machine type before scaling
+1. common: universal type.
+2. exclusive: dedicated.
+ * @method string getDeviceType() Obtain Instance machine type after scaling
+1. common: universal type.
+2. exclusive: dedicated.
+ * @method void setDeviceType(string $DeviceType) Set Instance machine type after scaling
+1. common: universal type.
+2. exclusive: dedicated.
+ * @method string getUpgradeType() Obtain Upgrade method. Switch after the upgrade is completed or switch during the maintenance window.
+ * @method void setUpgradeType(string $UpgradeType) Set Upgrade method. Switch after the upgrade is completed or switch during the maintenance window.
+ * @method integer getLibraNodeCount() Obtain Number of libra nodes
+ * @method void setLibraNodeCount(integer $LibraNodeCount) Set Number of libra nodes
+ * @method integer getOldLibraNodeCount() Obtain Original libra node count
+ * @method void setOldLibraNodeCount(integer $OldLibraNodeCount) Set Original libra node count
  */
 class ModifyInstanceData extends AbstractModel
 {
     /**
-     * @var integer 
+     * @var integer CPU after configuration change
      */
     public $Cpu;
 
     /**
-     * @var integer 
+     * @var integer Memory after configuration change
      */
     public $Memory;
 
     /**
-     * @var integer 
+     * @var integer Storage limit after configuration change
      */
     public $StorageLimit;
 
     /**
-     * @var integer 
+     * @var integer CPU before specification adjustment
      */
     public $OldCpu;
 
     /**
-     * @var integer 
+     * @var integer Memory before specification modification
      */
     public $OldMemory;
 
     /**
-     * @var integer 
+     * @var integer Storage limit before configuration change
      */
     public $OldStorageLimit;
 
     /**
-     * @var string Instance machine type before scaling.
+     * @var string Instance machine type before scaling
+1. common: universal type.
+2. exclusive: dedicated.
      */
     public $OldDeviceType;
 
     /**
-     * @var string Instance machine type after scaling.
+     * @var string Instance machine type after scaling
+1. common: universal type.
+2. exclusive: dedicated.
      */
     public $DeviceType;
 
     /**
-     * @var string 
+     * @var string Upgrade method. Switch after the upgrade is completed or switch during the maintenance window.
      */
     public $UpgradeType;
 
     /**
-     * @var integer Specifies the quantity of libra nodes.
+     * @var integer Number of libra nodes
      */
     public $LibraNodeCount;
 
     /**
-     * @var integer Specifies the original quantity of libra nodes.
+     * @var integer Original libra node count
      */
     public $OldLibraNodeCount;
 
     /**
-     * @param integer $Cpu 
-     * @param integer $Memory 
-     * @param integer $StorageLimit 
-     * @param integer $OldCpu 
-     * @param integer $OldMemory 
-     * @param integer $OldStorageLimit 
-     * @param string $OldDeviceType Instance machine type before scaling.
-     * @param string $DeviceType Instance machine type after scaling.
-     * @param string $UpgradeType 
-     * @param integer $LibraNodeCount Specifies the quantity of libra nodes.
-     * @param integer $OldLibraNodeCount Specifies the original quantity of libra nodes.
+     * @param integer $Cpu CPU after configuration change
+     * @param integer $Memory Memory after configuration change
+     * @param integer $StorageLimit Storage limit after configuration change
+     * @param integer $OldCpu CPU before specification adjustment
+     * @param integer $OldMemory Memory before specification modification
+     * @param integer $OldStorageLimit Storage limit before configuration change
+     * @param string $OldDeviceType Instance machine type before scaling
+1. common: universal type.
+2. exclusive: dedicated.
+     * @param string $DeviceType Instance machine type after scaling
+1. common: universal type.
+2. exclusive: dedicated.
+     * @param string $UpgradeType Upgrade method. Switch after the upgrade is completed or switch during the maintenance window.
+     * @param integer $LibraNodeCount Number of libra nodes
+     * @param integer $OldLibraNodeCount Original libra node count
      */
     function __construct()
     {

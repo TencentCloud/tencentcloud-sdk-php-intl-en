@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameter of video opening and ending credits recognition task.
+ * Control parameter for video opening and closing credits recognition tasks
  *
- * @method string getSwitch() Obtain Switch of video opening and ending credits recognition task. Valid values:
-<li>ON: enables video opening and ending credits recognition task;</li>
-<li>OFF: disables video opening and ending credits recognition task.</li>
- * @method void setSwitch(string $Switch) Set Switch of video opening and ending credits recognition task. Valid values:
-<li>ON: enables video opening and ending credits recognition task;</li>
-<li>OFF: disables video opening and ending credits recognition task.</li>
+ * @method string getSwitch() Obtain Video opening and closing credits recognition task switch. Available values:
+<li>ON: Enable the intelligent video start and end recognition task;</li>
+<li>OFF: disables intelligent video opening and closing credits recognition tasks.</li>
+ * @method void setSwitch(string $Switch) Set Video opening and closing credits recognition task switch. Available values:
+<li>ON: Enable the intelligent video start and end recognition task;</li>
+<li>OFF: disables intelligent video opening and closing credits recognition tasks.</li>
  */
 class HeadTailConfigureInfo extends AbstractModel
 {
     /**
-     * @var string Switch of video opening and ending credits recognition task. Valid values:
-<li>ON: enables video opening and ending credits recognition task;</li>
-<li>OFF: disables video opening and ending credits recognition task.</li>
+     * @var string Video opening and closing credits recognition task switch. Available values:
+<li>ON: Enable the intelligent video start and end recognition task;</li>
+<li>OFF: disables intelligent video opening and closing credits recognition tasks.</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Switch of video opening and ending credits recognition task. Valid values:
-<li>ON: enables video opening and ending credits recognition task;</li>
-<li>OFF: disables video opening and ending credits recognition task.</li>
+     * @param string $Switch Video opening and closing credits recognition task switch. Available values:
+<li>ON: Enable the intelligent video start and end recognition task;</li>
+<li>OFF: disables intelligent video opening and closing credits recognition tasks.</li>
      */
     function __construct()
     {

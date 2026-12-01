@@ -20,54 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Image denoising configuration.
  *
- * @method string getSwitch() Obtain Capability configuration enabling status. Valid values:
-<li>ON: enabled.</li>
-<li>OFF: disabled.</li>
+ * @method string getSwitch() Obtain Capability configuration switch. Available values:
+<li>ON: enabled</li>
+<li>OFF: disabled</li>
 Default value: ON.
- * @method void setSwitch(string $Switch) Set Capability configuration enabling status. Valid values:
-<li>ON: enabled.</li>
-<li>OFF: disabled.</li>
+ * @method void setSwitch(string $Switch) Set Capability configuration switch. Available values:
+<li>ON: enabled</li>
+<li>OFF: disabled</li>
 Default value: ON.
- * @method string getType() Obtain Type, with valid values including:
+ * @method string getType() Obtain Type. Valid values:
 <li>weak</li>
 <li>strong</li>
 Default value: weak.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setType(string $Type) Set Type, with valid values including:
+ * @method void setType(string $Type) Set Type. Valid values:
 <li>weak</li>
 <li>strong</li>
 Default value: weak.
-Note: This field may return null, indicating that no valid value can be obtained.
  */
 class ImageDenoiseConfig extends AbstractModel
 {
     /**
-     * @var string Capability configuration enabling status. Valid values:
-<li>ON: enabled.</li>
-<li>OFF: disabled.</li>
+     * @var string Capability configuration switch. Available values:
+<li>ON: enabled</li>
+<li>OFF: disabled</li>
 Default value: ON.
      */
     public $Switch;
 
     /**
-     * @var string Type, with valid values including:
+     * @var string Type. Valid values:
 <li>weak</li>
 <li>strong</li>
 Default value: weak.
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     public $Type;
 
     /**
-     * @param string $Switch Capability configuration enabling status. Valid values:
-<li>ON: enabled.</li>
-<li>OFF: disabled.</li>
+     * @param string $Switch Capability configuration switch. Available values:
+<li>ON: enabled</li>
+<li>OFF: disabled</li>
 Default value: ON.
-     * @param string $Type Type, with valid values including:
+     * @param string $Type Type. Valid values:
 <li>weak</li>
 <li>strong</li>
 Default value: weak.
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     function __construct()
     {

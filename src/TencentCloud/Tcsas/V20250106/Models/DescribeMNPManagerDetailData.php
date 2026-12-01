@@ -18,155 +18,143 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Mini program details
+ * Mini program details.
  *
- * @method string getMNPType() Obtain Mini program type 
+ * @method string getMNPType() Obtain <p>Mini program category.</p>
+ * @method void setMNPType(string $MNPType) Set <p>Mini program category.</p>
+ * @method string getMNPId() Obtain <p>Mini program appid.</p>
+ * @method void setMNPId(string $MNPId) Set <p>Mini program appid.</p>
+ * @method string getMNPName() Obtain <p>Mini program name.</p>
+ * @method void setMNPName(string $MNPName) Set <p>Mini program name.</p>
+ * @method string getMNPIcon() Obtain <p>Mini program icon.</p>
+ * @method void setMNPIcon(string $MNPIcon) Set <p>Mini program icon.</p>
+ * @method string getMNPIntro() Obtain <p>Mini program introduction.</p>
+ * @method void setMNPIntro(string $MNPIntro) Set <p>Mini program introduction.</p>
+ * @method string getMNPDesc() Obtain <p>Mini program description.</p>
+ * @method void setMNPDesc(string $MNPDesc) Set <p>Mini program description.</p>
+ * @method string getCreateTime() Obtain <p>Creation time.</p>
+ * @method void setCreateTime(string $CreateTime) Set <p>Creation time.</p>
+ * @method string getCreateUser() Obtain <p>Creator.</p>
+ * @method void setCreateUser(string $CreateUser) Set <p>Creator.</p>
+ * @method integer getAccessStatus() Obtain <p>Access status. Valid values: 1: Not connected; 2: Connected.</p>
+ * @method void setAccessStatus(integer $AccessStatus) Set <p>Access status. Valid values: 1: Not connected; 2: Connected.</p>
+ * @method string getTeamName() Obtain <p>Team name.</p>
+ * @method void setTeamName(string $TeamName) Set <p>Team name.</p>
+ * @method string getTeamId() Obtain <p>Team ID.</p>
+ * @method void setTeamId(string $TeamId) Set <p>Team ID.</p>
+ * @method integer getStatus() Obtain <p>Mini program available status. Valid values: 1: Available; 2: Not available.</p>
+ * @method void setStatus(integer $Status) Set <p>Mini program available status. Valid values: 1: Available; 2: Not available.</p>
+ * @method array getI18nList() Obtain <p>The mini program name and description in multiple languages.</p>
+ * @method void setI18nList(array $I18nList) Set <p>The mini program name and description in multiple languages.</p>
+ * @method integer getTeamTypeId() Obtain <p>Team type ID. Valid values: 1: Mini program team; 2: Superapp team; 3: Service provider team.</p>
+ * @method void setTeamTypeId(integer $TeamTypeId) Set <p>Team type ID. Valid values: 1: Mini program team; 2: Superapp team; 3: Service provider team.</p>
+ * @method array getAgeRatings() Obtain <p>Age rating information.</p>
+ * @method void setAgeRatings(array $AgeRatings) Set <p>Age rating information.</p>
+ * @method string getMerchantId() Obtain <p>Merchant ID bound to the team to which the mini program belongs.</p>
 Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMNPType(string $MNPType) Set Mini program type 
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getMNPId() Obtain Mini program ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMNPId(string $MNPId) Set Mini program ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getMNPName() Obtain Mini program name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMNPName(string $MNPName) Set Mini program name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getMNPIcon() Obtain Mini program icon
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMNPIcon(string $MNPIcon) Set Mini program icon
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getMNPIntro() Obtain Mini program introduction
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMNPIntro(string $MNPIntro) Set Mini program introduction
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getMNPDesc() Obtain Mini program description
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMNPDesc(string $MNPDesc) Set Mini program description
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getCreateTime() Obtain Creation time, timestamp
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCreateTime(string $CreateTime) Set Creation time, timestamp
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getCreateUser() Obtain Creator
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCreateUser(string $CreateUser) Set Creator
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getAccessStatus() Obtain Connection status. 1: Not connected; 2: Connected
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAccessStatus(integer $AccessStatus) Set Connection status. 1: Not connected; 2: Connected
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getTeamName() Obtain The name of the associated team
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTeamName(string $TeamName) Set The name of the associated team
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getTeamId() Obtain Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTeamId(string $TeamId) Set Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getStatus() Obtain Mini program release status. 1: Released; 2: Removed
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setStatus(integer $Status) Set Mini program release status. 1: Released; 2: Removed
+ * @method void setMerchantId(string $MerchantId) Set <p>Merchant ID bound to the team to which the mini program belongs.</p>
 Note: This field may return null, indicating that no valid values can be obtained.
  */
 class DescribeMNPManagerDetailData extends AbstractModel
 {
     /**
-     * @var string Mini program type 
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Mini program category.</p>
      */
     public $MNPType;
 
     /**
-     * @var string Mini program ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Mini program appid.</p>
      */
     public $MNPId;
 
     /**
-     * @var string Mini program name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Mini program name.</p>
      */
     public $MNPName;
 
     /**
-     * @var string Mini program icon
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Mini program icon.</p>
      */
     public $MNPIcon;
 
     /**
-     * @var string Mini program introduction
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Mini program introduction.</p>
      */
     public $MNPIntro;
 
     /**
-     * @var string Mini program description
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Mini program description.</p>
      */
     public $MNPDesc;
 
     /**
-     * @var string Creation time, timestamp
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Creation time.</p>
      */
     public $CreateTime;
 
     /**
-     * @var string Creator
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Creator.</p>
      */
     public $CreateUser;
 
     /**
-     * @var integer Connection status. 1: Not connected; 2: Connected
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Access status. Valid values: 1: Not connected; 2: Connected.</p>
      */
     public $AccessStatus;
 
     /**
-     * @var string The name of the associated team
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Team name.</p>
      */
     public $TeamName;
 
     /**
-     * @var string Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Team ID.</p>
      */
     public $TeamId;
 
     /**
-     * @var integer Mini program release status. 1: Released; 2: Removed
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Mini program available status. Valid values: 1: Available; 2: Not available.</p>
      */
     public $Status;
 
     /**
-     * @param string $MNPType Mini program type 
+     * @var array <p>The mini program name and description in multiple languages.</p>
+     */
+    public $I18nList;
+
+    /**
+     * @var integer <p>Team type ID. Valid values: 1: Mini program team; 2: Superapp team; 3: Service provider team.</p>
+     */
+    public $TeamTypeId;
+
+    /**
+     * @var array <p>Age rating information.</p>
+     */
+    public $AgeRatings;
+
+    /**
+     * @var string <p>Merchant ID bound to the team to which the mini program belongs.</p>
 Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $MNPId Mini program ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $MNPName Mini program name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $MNPIcon Mini program icon
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $MNPIntro Mini program introduction
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $MNPDesc Mini program description
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateTime Creation time, timestamp
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateUser Creator
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $AccessStatus Connection status. 1: Not connected; 2: Connected
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $TeamName The name of the associated team
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $TeamId Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $Status Mini program release status. 1: Released; 2: Removed
+     */
+    public $MerchantId;
+
+    /**
+     * @param string $MNPType <p>Mini program category.</p>
+     * @param string $MNPId <p>Mini program appid.</p>
+     * @param string $MNPName <p>Mini program name.</p>
+     * @param string $MNPIcon <p>Mini program icon.</p>
+     * @param string $MNPIntro <p>Mini program introduction.</p>
+     * @param string $MNPDesc <p>Mini program description.</p>
+     * @param string $CreateTime <p>Creation time.</p>
+     * @param string $CreateUser <p>Creator.</p>
+     * @param integer $AccessStatus <p>Access status. Valid values: 1: Not connected; 2: Connected.</p>
+     * @param string $TeamName <p>Team name.</p>
+     * @param string $TeamId <p>Team ID.</p>
+     * @param integer $Status <p>Mini program available status. Valid values: 1: Available; 2: Not available.</p>
+     * @param array $I18nList <p>The mini program name and description in multiple languages.</p>
+     * @param integer $TeamTypeId <p>Team type ID. Valid values: 1: Mini program team; 2: Superapp team; 3: Service provider team.</p>
+     * @param array $AgeRatings <p>Age rating information.</p>
+     * @param string $MerchantId <p>Merchant ID bound to the team to which the mini program belongs.</p>
 Note: This field may return null, indicating that no valid values can be obtained.
      */
     function __construct()
@@ -228,6 +216,32 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("Status",$param) and $param["Status"] !== null) {
             $this->Status = $param["Status"];
+        }
+
+        if (array_key_exists("I18nList",$param) and $param["I18nList"] !== null) {
+            $this->I18nList = [];
+            foreach ($param["I18nList"] as $key => $value){
+                $obj = new MNPDetailI18nVO();
+                $obj->deserialize($value);
+                array_push($this->I18nList, $obj);
+            }
+        }
+
+        if (array_key_exists("TeamTypeId",$param) and $param["TeamTypeId"] !== null) {
+            $this->TeamTypeId = $param["TeamTypeId"];
+        }
+
+        if (array_key_exists("AgeRatings",$param) and $param["AgeRatings"] !== null) {
+            $this->AgeRatings = [];
+            foreach ($param["AgeRatings"] as $key => $value){
+                $obj = new AgeRatingItem();
+                $obj->deserialize($value);
+                array_push($this->AgeRatings, $obj);
+            }
+        }
+
+        if (array_key_exists("MerchantId",$param) and $param["MerchantId"] !== null) {
+            $this->MerchantId = $param["MerchantId"];
         }
     }
 }

@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Video timestamp information
  *
- * @method float getTimeOffset() Obtain Offset time of video timestamp in seconds.
- * @method void setTimeOffset(float $TimeOffset) Set Offset time of video timestamp in seconds.
- * @method string getContent() Obtain Content string of timestamp containing 1-128 characters.
- * @method void setContent(string $Content) Set Content string of timestamp containing 1-128 characters.
+ * @method float getTimeOffset() Obtain Video offset time of the timestamp, in seconds.
+ * @method void setTimeOffset(float $TimeOffset) Set Video offset time of the timestamp, in seconds.
+ * @method string getContent() Obtain Content string for marking points. Limited to 1-128 characters.
+ * @method void setContent(string $Content) Set Content string for marking points. Limited to 1-128 characters.
  */
 class MediaKeyFrameDescItem extends AbstractModel
 {
     /**
-     * @var float Offset time of video timestamp in seconds.
+     * @var float Video offset time of the timestamp, in seconds.
      */
     public $TimeOffset;
 
     /**
-     * @var string Content string of timestamp containing 1-128 characters.
+     * @var string Content string for marking points. Limited to 1-128 characters.
      */
     public $Content;
 
     /**
-     * @param float $TimeOffset Offset time of video timestamp in seconds.
-     * @param string $Content Content string of timestamp containing 1-128 characters.
+     * @param float $TimeOffset Video offset time of the timestamp, in seconds.
+     * @param string $Content Content string for marking points. Limited to 1-128 characters.
      */
     function __construct()
     {

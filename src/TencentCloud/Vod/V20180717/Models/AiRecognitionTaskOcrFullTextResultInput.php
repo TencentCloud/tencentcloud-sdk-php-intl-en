@@ -18,7 +18,7 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input of full text recognition.
+ * Full text recognition input.
  *
  * @method integer getDefinition() Obtain Full text recognition template ID.
  * @method void setDefinition(integer $Definition) Set Full text recognition template ID.

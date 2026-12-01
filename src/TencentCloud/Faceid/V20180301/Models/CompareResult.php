@@ -21,25 +21,33 @@ use TencentCloud\Common\AbstractModel;
  * The description of a single comparison result.
  *
  * @method string getErrorCode() Obtain The final verification result code.
-0: Success.
-1001: Failed to call the liveness detection engine.
+0: Succeeded.
+1001: Failed to call the liveness engine.
+1002: Suspected spoofed recording.
 1004: Face detection failed.
-2004: The uploaded face image is too large or too small.
-2012: The face is not fully exposed.
-2013: No face is detected.
-2014: The resolution of the uploaded image is too low . Please upload a new one.
+1005: Liveness detection failed.
+1201: Lighting is too dark or overexposed.
+2004: The image passed in is too large or too small.
+2012: Multiple faces detected.
+2013: No face was detected, or the face detected was incomplete.
+2014: The image resolution is too low or the quality does not meet the requirements.
 2015: Face comparison failed.
-2016: The similarity did not reach the passing standard.
+2016: The similarity did not reach the standard passing threshold.
+2017: Facial occlusion detected.
  * @method void setErrorCode(string $ErrorCode) Set The final verification result code.
-0: Success.
-1001: Failed to call the liveness detection engine.
+0: Succeeded.
+1001: Failed to call the liveness engine.
+1002: Suspected spoofed recording.
 1004: Face detection failed.
-2004: The uploaded face image is too large or too small.
-2012: The face is not fully exposed.
-2013: No face is detected.
-2014: The resolution of the uploaded image is too low . Please upload a new one.
+1005: Liveness detection failed.
+1201: Lighting is too dark or overexposed.
+2004: The image passed in is too large or too small.
+2012: Multiple faces detected.
+2013: No face was detected, or the face detected was incomplete.
+2014: The image resolution is too low or the quality does not meet the requirements.
 2015: Face comparison failed.
-2016: The similarity did not reach the passing standard.
+2016: The similarity did not reach the standard passing threshold.
+2017: Facial occlusion detected.
  * @method string getErrorMsg() Obtain The description of the final verification result.
  * @method void setErrorMsg(string $ErrorMsg) Set The description of the final verification result.
  * @method FileInfo getLiveData() Obtain The liveness algorithm package generated during this SDK-based liveness detection.
@@ -51,11 +59,19 @@ use TencentCloud\Common\AbstractModel;
  * @method string getLiveErrorCode() Obtain The liveness detection result code.
 0: Success.
 1001: Failed to call the liveness detection engine.
+1002: Suspected spoofed recording.
 1004: Face detection failed.
+1005: Liveness detection failed.
+1201: Lighting is too dark or overexposed.
+
  * @method void setLiveErrorCode(string $LiveErrorCode) Set The liveness detection result code.
 0: Success.
 1001: Failed to call the liveness detection engine.
+1002: Suspected spoofed recording.
 1004: Face detection failed.
+1005: Liveness detection failed.
+1201: Lighting is too dark or overexposed.
+
  * @method string getLiveErrorMsg() Obtain The description of the liveness detection result.
  * @method void setLiveErrorMsg(string $LiveErrorMsg) Set The description of the liveness detection result.
  * @method FileInfo getBestFrame() Obtain The download URL of the face screenshot during verification, which is valid for 10 minutes.
@@ -66,21 +82,23 @@ Note: This field may return null, indicating that no valid value can be obtained
  * @method void setProfileImage(FileInfo $ProfileImage) Set The download URL of the profile photo screenshot from the identity document, which is valid for 10 minutes.
  * @method string getCompareErrorCode() Obtain The face comparison result code.
 0: Success.
-2004: The uploaded face image is too large or too small.
-2012: The face is not fully exposed.
-2013: No face is detected.
-2014: The resolution of the uploaded image is too low . Please upload a new one.
+2004: The image passed in is too large or too small.
+2012: Multiple faces detected.
+2013: No face was detected, or the face detected was incomplete.
+2014: The image resolution is too low or the quality does not meet the requirements.
 2015: Face comparison failed.
-2016: The similarity did not reach the passing standard.
+2016: The similarity did not reach the standard passing threshold.
+2017: Facial occlusion detected.
 Note: This field may return null, indicating that no valid value can be obtained.
  * @method void setCompareErrorCode(string $CompareErrorCode) Set The face comparison result code.
 0: Success.
-2004: The uploaded face image is too large or too small.
-2012: The face is not fully exposed.
-2013: No face is detected.
-2014: The resolution of the uploaded image is too low . Please upload a new one.
+2004: The image passed in is too large or too small.
+2012: Multiple faces detected.
+2013: No face was detected, or the face detected was incomplete.
+2014: The image resolution is too low or the quality does not meet the requirements.
 2015: Face comparison failed.
-2016: The similarity did not reach the passing standard.
+2016: The similarity did not reach the standard passing threshold.
+2017: Facial occlusion detected.
 Note: This field may return null, indicating that no valid value can be obtained.
  * @method string getCompareErrorMsg() Obtain The description of the face comparison result.
 Note: This field may return null, indicating that no valid values can be obtained.
@@ -98,20 +116,52 @@ Note: This field may return null, indicating that no valid values can be obtaine
 Note: This field may return null, indicating that no valid values can be obtained.
  * @method string getRequestId() Obtain The request ID of this verification process.
  * @method void setRequestId(string $RequestId) Set The request ID of this verification process.
+ * @method array getLivenessInfoTag() Obtain Describes the detailed reason for the current liveness detection failure. Output only when SdkVersion is PLUS. Details are as follows:
+01 - User kept eyes closed throughout the process.
+02 - User failed to complete the specified action.
+03 - Suspected photo replay attack.
+04 - Suspected synthetic image.
+05 - Suspected synthetic video.
+06 - Suspected synthetic action.
+07 - Suspected fraud template.
+08 - Suspected watermark existence.
+09 - Light verification failed.
+10 - Face verification failed.
+11 - Poor face quality.
+12 - Unqualified collection quality.
+13 - Suspected adversarial sample attack.
+ * @method void setLivenessInfoTag(array $LivenessInfoTag) Set Describes the detailed reason for the current liveness detection failure. Output only when SdkVersion is PLUS. Details are as follows:
+01 - User kept eyes closed throughout the process.
+02 - User failed to complete the specified action.
+03 - Suspected photo replay attack.
+04 - Suspected synthetic image.
+05 - Suspected synthetic video.
+06 - Suspected synthetic action.
+07 - Suspected fraud template.
+08 - Suspected watermark existence.
+09 - Light verification failed.
+10 - Face verification failed.
+11 - Poor face quality.
+12 - Unqualified collection quality.
+13 - Suspected adversarial sample attack.
  */
 class CompareResult extends AbstractModel
 {
     /**
      * @var string The final verification result code.
-0: Success.
-1001: Failed to call the liveness detection engine.
+0: Succeeded.
+1001: Failed to call the liveness engine.
+1002: Suspected spoofed recording.
 1004: Face detection failed.
-2004: The uploaded face image is too large or too small.
-2012: The face is not fully exposed.
-2013: No face is detected.
-2014: The resolution of the uploaded image is too low . Please upload a new one.
+1005: Liveness detection failed.
+1201: Lighting is too dark or overexposed.
+2004: The image passed in is too large or too small.
+2012: Multiple faces detected.
+2013: No face was detected, or the face detected was incomplete.
+2014: The image resolution is too low or the quality does not meet the requirements.
 2015: Face comparison failed.
-2016: The similarity did not reach the passing standard.
+2016: The similarity did not reach the standard passing threshold.
+2017: Facial occlusion detected.
      */
     public $ErrorCode;
 
@@ -139,7 +189,11 @@ class CompareResult extends AbstractModel
      * @var string The liveness detection result code.
 0: Success.
 1001: Failed to call the liveness detection engine.
+1002: Suspected spoofed recording.
 1004: Face detection failed.
+1005: Liveness detection failed.
+1201: Lighting is too dark or overexposed.
+
      */
     public $LiveErrorCode;
 
@@ -162,12 +216,13 @@ Note: This field may return null, indicating that no valid value can be obtained
     /**
      * @var string The face comparison result code.
 0: Success.
-2004: The uploaded face image is too large or too small.
-2012: The face is not fully exposed.
-2013: No face is detected.
-2014: The resolution of the uploaded image is too low . Please upload a new one.
+2004: The image passed in is too large or too small.
+2012: Multiple faces detected.
+2013: No face was detected, or the face detected was incomplete.
+2014: The image resolution is too low or the quality does not meet the requirements.
 2015: Face comparison failed.
-2016: The similarity did not reach the passing standard.
+2016: The similarity did not reach the standard passing threshold.
+2017: Facial occlusion detected.
 Note: This field may return null, indicating that no valid value can be obtained.
      */
     public $CompareErrorCode;
@@ -201,16 +256,38 @@ Note: This field may return null, indicating that no valid values can be obtaine
     public $RequestId;
 
     /**
+     * @var array Describes the detailed reason for the current liveness detection failure. Output only when SdkVersion is PLUS. Details are as follows:
+01 - User kept eyes closed throughout the process.
+02 - User failed to complete the specified action.
+03 - Suspected photo replay attack.
+04 - Suspected synthetic image.
+05 - Suspected synthetic video.
+06 - Suspected synthetic action.
+07 - Suspected fraud template.
+08 - Suspected watermark existence.
+09 - Light verification failed.
+10 - Face verification failed.
+11 - Poor face quality.
+12 - Unqualified collection quality.
+13 - Suspected adversarial sample attack.
+     */
+    public $LivenessInfoTag;
+
+    /**
      * @param string $ErrorCode The final verification result code.
-0: Success.
-1001: Failed to call the liveness detection engine.
+0: Succeeded.
+1001: Failed to call the liveness engine.
+1002: Suspected spoofed recording.
 1004: Face detection failed.
-2004: The uploaded face image is too large or too small.
-2012: The face is not fully exposed.
-2013: No face is detected.
-2014: The resolution of the uploaded image is too low . Please upload a new one.
+1005: Liveness detection failed.
+1201: Lighting is too dark or overexposed.
+2004: The image passed in is too large or too small.
+2012: Multiple faces detected.
+2013: No face was detected, or the face detected was incomplete.
+2014: The image resolution is too low or the quality does not meet the requirements.
 2015: Face comparison failed.
-2016: The similarity did not reach the passing standard.
+2016: The similarity did not reach the standard passing threshold.
+2017: Facial occlusion detected.
      * @param string $ErrorMsg The description of the final verification result.
      * @param FileInfo $LiveData The liveness algorithm package generated during this SDK-based liveness detection.
      * @param FileInfo $LiveVideo The download URL of the video used for verification, which contains specific color reflection effects, is valid for 10 minutes.
@@ -218,19 +295,24 @@ Note: This field may return null, indicating that no valid values can be obtaine
      * @param string $LiveErrorCode The liveness detection result code.
 0: Success.
 1001: Failed to call the liveness detection engine.
+1002: Suspected spoofed recording.
 1004: Face detection failed.
+1005: Liveness detection failed.
+1201: Lighting is too dark or overexposed.
+
      * @param string $LiveErrorMsg The description of the liveness detection result.
      * @param FileInfo $BestFrame The download URL of the face screenshot during verification, which is valid for 10 minutes.
 Note: This field may return null, indicating that no valid value can be obtained.
      * @param FileInfo $ProfileImage The download URL of the profile photo screenshot from the identity document, which is valid for 10 minutes.
      * @param string $CompareErrorCode The face comparison result code.
 0: Success.
-2004: The uploaded face image is too large or too small.
-2012: The face is not fully exposed.
-2013: No face is detected.
-2014: The resolution of the uploaded image is too low . Please upload a new one.
+2004: The image passed in is too large or too small.
+2012: Multiple faces detected.
+2013: No face was detected, or the face detected was incomplete.
+2014: The image resolution is too low or the quality does not meet the requirements.
 2015: Face comparison failed.
-2016: The similarity did not reach the passing standard.
+2016: The similarity did not reach the standard passing threshold.
+2017: Facial occlusion detected.
 Note: This field may return null, indicating that no valid value can be obtained.
      * @param string $CompareErrorMsg The description of the face comparison result.
 Note: This field may return null, indicating that no valid values can be obtained.
@@ -240,6 +322,20 @@ Note: This field may return null, indicating that no valid values can be obtaine
      * @param FileInfo $CardInfoInputJson The identity document photo info edited by the user. Currently, this parameter is not applied.
 Note: This field may return null, indicating that no valid values can be obtained.
      * @param string $RequestId The request ID of this verification process.
+     * @param array $LivenessInfoTag Describes the detailed reason for the current liveness detection failure. Output only when SdkVersion is PLUS. Details are as follows:
+01 - User kept eyes closed throughout the process.
+02 - User failed to complete the specified action.
+03 - Suspected photo replay attack.
+04 - Suspected synthetic image.
+05 - Suspected synthetic video.
+06 - Suspected synthetic action.
+07 - Suspected fraud template.
+08 - Suspected watermark existence.
+09 - Light verification failed.
+10 - Face verification failed.
+11 - Poor face quality.
+12 - Unqualified collection quality.
+13 - Suspected adversarial sample attack.
      */
     function __construct()
     {
@@ -318,6 +414,10 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {
             $this->RequestId = $param["RequestId"];
+        }
+
+        if (array_key_exists("LivenessInfoTag",$param) and $param["LivenessInfoTag"] !== null) {
+            $this->LivenessInfoTag = $param["LivenessInfoTag"];
         }
     }
 }

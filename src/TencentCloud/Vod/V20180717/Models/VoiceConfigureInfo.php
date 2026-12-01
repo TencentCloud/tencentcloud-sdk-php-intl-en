@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameters for audio (silence, bass, pop) detection.
+ * Control parameters for audio (mute, bass, pop) detection.
  *
- * @method string getSwitch() Obtain Audio (mute, bass, pop) detection switch, optional values: 
-<li>ON: on; </li>
-<li>OFF: off. </li>
- * @method void setSwitch(string $Switch) Set Audio (mute, bass, pop) detection switch, optional values: 
-<li>ON: on; </li>
-<li>OFF: off. </li>
+ * @method string getSwitch() Obtain Audio (mute, bass, pop) detection switch. Available values:
+<li>ON: enabled</li>
+<li>OFF: disabled</li>
+ * @method void setSwitch(string $Switch) Set Audio (mute, bass, pop) detection switch. Available values:
+<li>ON: enabled</li>
+<li>OFF: disabled</li>
  */
 class VoiceConfigureInfo extends AbstractModel
 {
     /**
-     * @var string Audio (mute, bass, pop) detection switch, optional values: 
-<li>ON: on; </li>
-<li>OFF: off. </li>
+     * @var string Audio (mute, bass, pop) detection switch. Available values:
+<li>ON: enabled</li>
+<li>OFF: disabled</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Audio (mute, bass, pop) detection switch, optional values: 
-<li>ON: on; </li>
-<li>OFF: off. </li>
+     * @param string $Switch Audio (mute, bass, pop) detection switch. Available values:
+<li>ON: enabled</li>
+<li>OFF: disabled</li>
      */
     function __construct()
     {

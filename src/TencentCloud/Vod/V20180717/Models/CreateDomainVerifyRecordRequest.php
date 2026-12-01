@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateDomainVerifyRecord request structure.
  *
- * @method string getDomain() Obtain Need to access the VOD acceleration domain name.
- * @method void setDomain(string $Domain) Set Need to access the VOD acceleration domain name.
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2024, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2024, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+ * @method string getDomain() Obtain Domain name for on-demand acceleration.
+ * @method void setDomain(string $Domain) Set Domain name for on-demand acceleration.
+ * @method integer getSubAppId() Obtain <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2024, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b>	
+ * @method void setSubAppId(integer $SubAppId) Set <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2024, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b>	
  */
 class CreateDomainVerifyRecordRequest extends AbstractModel
 {
     /**
-     * @var string Need to access the VOD acceleration domain name.
+     * @var string Domain name for on-demand acceleration.
      */
     public $Domain;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2024, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2024, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b>	
      */
     public $SubAppId;
 
     /**
-     * @param string $Domain Need to access the VOD acceleration domain name.
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2024, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @param string $Domain Domain name for on-demand acceleration.
+     * @param integer $SubAppId <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2024, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b>	
      */
     function __construct()
     {

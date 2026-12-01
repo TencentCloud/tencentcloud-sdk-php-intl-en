@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCdnIp request structure.
  *
- * @method array getIps() Obtain List of IPs to be queried
- * @method void setIps(array $Ips) Set List of IPs to be queried
+ * @method array getIps() Obtain IP list you want to query. supports 1-20 ip inquiries at a time.
+ * @method void setIps(array $Ips) Set IP list you want to query. supports 1-20 ip inquiries at a time.
  */
 class DescribeCdnIpRequest extends AbstractModel
 {
     /**
-     * @var array List of IPs to be queried
+     * @var array IP list you want to query. supports 1-20 ip inquiries at a time.
      */
     public $Ips;
 
     /**
-     * @param array $Ips List of IPs to be queried
+     * @param array $Ips IP list you want to query. supports 1-20 ip inquiries at a time.
      */
     function __construct()
     {

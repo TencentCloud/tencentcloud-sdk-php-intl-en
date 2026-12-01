@@ -20,34 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Opening and closing segments recognition result.
  *
- * @method float getHeadTimeOffset() Obtain Opening segment PTS.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setHeadTimeOffset(float $HeadTimeOffset) Set Opening segment PTS.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method float getTailTimeOffset() Obtain Closing segment PTS.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTailTimeOffset(float $TailTimeOffset) Set Closing segment PTS.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method float getHeadTimeOffset() Obtain Opening pts.
+ * @method void setHeadTimeOffset(float $HeadTimeOffset) Set Opening pts.
+ * @method float getTailTimeOffset() Obtain Outro pts.
+ * @method void setTailTimeOffset(float $TailTimeOffset) Set Outro pts.
  */
 class AiAnalysisTaskHeadTailOutput extends AbstractModel
 {
     /**
-     * @var float Opening segment PTS.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var float Opening pts.
      */
     public $HeadTimeOffset;
 
     /**
-     * @var float Closing segment PTS.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var float Outro pts.
      */
     public $TailTimeOffset;
 
     /**
-     * @param float $HeadTimeOffset Opening segment PTS.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param float $TailTimeOffset Closing segment PTS.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param float $HeadTimeOffset Opening pts.
+     * @param float $TailTimeOffset Outro pts.
      */
     function __construct()
     {

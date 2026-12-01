@@ -20,66 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateSSHKeyPairSecret request structure.
  *
- * @method string getSecretName() Obtain Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
- * @method void setSecretName(string $SecretName) Set Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
- * @method integer getProjectId() Obtain ID of the project to which the created SSH key belongs.
- * @method void setProjectId(integer $ProjectId) Set ID of the project to which the created SSH key belongs.
- * @method string getDescription() Obtain Description, such as what it is used for. It contains up to 2,048 bytes.
- * @method void setDescription(string $Description) Set Description, such as what it is used for. It contains up to 2,048 bytes.
- * @method string getKmsKeyId() Obtain Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
- * @method void setKmsKeyId(string $KmsKeyId) Set Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
- * @method array getTags() Obtain List of tags.
- * @method void setTags(array $Tags) Set List of tags.
- * @method string getSSHKeyName() Obtain Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
- * @method void setSSHKeyName(string $SSHKeyName) Set Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
+ * @method string getSecretName() Obtain <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
+ * @method void setSecretName(string $SecretName) Set <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
+ * @method integer getProjectId() Obtain <p>ID of the project to which the SSH key pair belongs after creation.</p>
+ * @method void setProjectId(integer $ProjectId) Set <p>ID of the project to which the SSH key pair belongs after creation.</p>
+ * @method string getDescription() Obtain <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
+ * @method void setDescription(string $Description) Set <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
+ * @method string getKmsKeyId() Obtain <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
+ * @method void setKmsKeyId(string $KmsKeyId) Set <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
+ * @method array getTags() Obtain <p>Tag list.</p>
+ * @method void setTags(array $Tags) Set <p>Tag list.</p>
+ * @method string getSSHKeyName() Obtain <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
+ * @method void setSSHKeyName(string $SSHKeyName) Set <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
+ * @method string getKmsHsmClusterId() Obtain <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+ * @method void setKmsHsmClusterId(string $KmsHsmClusterId) Set <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+ * @method integer getEncryptType() Obtain <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+ * @method void setEncryptType(integer $EncryptType) Set <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
  */
 class CreateSSHKeyPairSecretRequest extends AbstractModel
 {
     /**
-     * @var string Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
+     * @var string <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
      */
     public $SecretName;
 
     /**
-     * @var integer ID of the project to which the created SSH key belongs.
+     * @var integer <p>ID of the project to which the SSH key pair belongs after creation.</p>
      */
     public $ProjectId;
 
     /**
-     * @var string Description, such as what it is used for. It contains up to 2,048 bytes.
+     * @var string <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
      */
     public $Description;
 
     /**
-     * @var string Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+     * @var string <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
      */
     public $KmsKeyId;
 
     /**
-     * @var array List of tags.
+     * @var array <p>Tag list.</p>
      */
     public $Tags;
 
     /**
-     * @var string Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
+     * @var string <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
      */
     public $SSHKeyName;
 
     /**
-     * @param string $SecretName Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
-     * @param integer $ProjectId ID of the project to which the created SSH key belongs.
-     * @param string $Description Description, such as what it is used for. It contains up to 2,048 bytes.
-     * @param string $KmsKeyId Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
-     * @param array $Tags List of tags.
-     * @param string $SSHKeyName Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
+     * @var string <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+     */
+    public $KmsHsmClusterId;
+
+    /**
+     * @var integer <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+     */
+    public $EncryptType;
+
+    /**
+     * @param string $SecretName <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
+     * @param integer $ProjectId <p>ID of the project to which the SSH key pair belongs after creation.</p>
+     * @param string $Description <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
+     * @param string $KmsKeyId <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
+     * @param array $Tags <p>Tag list.</p>
+     * @param string $SSHKeyName <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
+     * @param string $KmsHsmClusterId <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+     * @param integer $EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
      */
     function __construct()
     {
@@ -121,6 +129,14 @@ You can also specify a custom KMS CMK created in the same region for encryption.
 
         if (array_key_exists("SSHKeyName",$param) and $param["SSHKeyName"] !== null) {
             $this->SSHKeyName = $param["SSHKeyName"];
+        }
+
+        if (array_key_exists("KmsHsmClusterId",$param) and $param["KmsHsmClusterId"] !== null) {
+            $this->KmsHsmClusterId = $param["KmsHsmClusterId"];
+        }
+
+        if (array_key_exists("EncryptType",$param) and $param["EncryptType"] !== null) {
+            $this->EncryptType = $param["EncryptType"];
         }
     }
 }

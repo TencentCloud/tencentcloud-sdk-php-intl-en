@@ -18,44 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The TRTC recording information.
+ * TRTC simultaneous recording information.
  *
- * @method integer getSdkAppId() Obtain The TRTC application ID.
- * @method void setSdkAppId(integer $SdkAppId) Set The TRTC application ID.
- * @method string getRoomId() Obtain The TRTC room ID.
- * @method void setRoomId(string $RoomId) Set The TRTC room ID.
- * @method string getTaskId() Obtain The recording task ID.
- * @method void setTaskId(string $TaskId) Set The recording task ID.
- * @method array getUserIds() Obtain The IDs of users whose streams are mixed.
- * @method void setUserIds(array $UserIds) Set The IDs of users whose streams are mixed.
+ * @method integer getSdkAppId() Obtain TRTC application ID.
+ * @method void setSdkAppId(integer $SdkAppId) Set TRTC application ID.
+ * @method string getRoomId() Obtain TRTC room ID.
+ * @method void setRoomId(string $RoomId) Set TRTC room ID.
+ * @method string getTaskId() Obtain Recording task ID.
+ * @method void setTaskId(string $TaskId) Set Recording task ID.
+ * @method array getUserIds() Obtain User ID list of the recording participants.
+ * @method void setUserIds(array $UserIds) Set User ID list of the recording participants.
  */
 class TrtcRecordInfo extends AbstractModel
 {
     /**
-     * @var integer The TRTC application ID.
+     * @var integer TRTC application ID.
      */
     public $SdkAppId;
 
     /**
-     * @var string The TRTC room ID.
+     * @var string TRTC room ID.
      */
     public $RoomId;
 
     /**
-     * @var string The recording task ID.
+     * @var string Recording task ID.
      */
     public $TaskId;
 
     /**
-     * @var array The IDs of users whose streams are mixed.
+     * @var array User ID list of the recording participants.
      */
     public $UserIds;
 
     /**
-     * @param integer $SdkAppId The TRTC application ID.
-     * @param string $RoomId The TRTC room ID.
-     * @param string $TaskId The recording task ID.
-     * @param array $UserIds The IDs of users whose streams are mixed.
+     * @param integer $SdkAppId TRTC application ID.
+     * @param string $RoomId TRTC room ID.
+     * @param string $TaskId Recording task ID.
+     * @param array $UserIds User ID list of the recording participants.
      */
     function __construct()
     {

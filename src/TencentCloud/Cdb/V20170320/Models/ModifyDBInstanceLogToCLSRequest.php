@@ -20,82 +20,98 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyDBInstanceLogToCLS request structure.
  *
- * @method string getInstanceId() Obtain Instance ID.
- * @method void setInstanceId(string $InstanceId) Set Instance ID.
- * @method string getLogType() Obtain Log type. Valid values: error and slowLog.
- * @method void setLogType(string $LogType) Set Log type. Valid values: error and slowLog.
- * @method string getStatus() Obtain Enabling status. Valid values: ON and OFF.
- * @method void setStatus(string $Status) Set Enabling status. Valid values: ON and OFF.
- * @method boolean getCreateLogset() Obtain Indicates whether a log set needs to be created.
- * @method void setCreateLogset(boolean $CreateLogset) Set Indicates whether a log set needs to be created.
- * @method string getLogset() Obtain Log set name if the log set is to be created or ID of the selected existing log set.
- * @method void setLogset(string $Logset) Set Log set name if the log set is to be created or ID of the selected existing log set.
- * @method boolean getCreateLogTopic() Obtain Indicates whether a log topic needs to be created.
- * @method void setCreateLogTopic(boolean $CreateLogTopic) Set Indicates whether a log topic needs to be created.
- * @method string getLogTopic() Obtain Log topic name if the topic is to be created or ID of the selected existing topic.
- * @method void setLogTopic(string $LogTopic) Set Log topic name if the topic is to be created or ID of the selected existing topic.
- * @method integer getPeriod() Obtain Log topic validity period, which is 30 days by default if not specified.
- * @method void setPeriod(integer $Period) Set Log topic validity period, which is 30 days by default if not specified.
- * @method boolean getCreateIndex() Obtain Indicates whether to create an index when creating the log topic.
- * @method void setCreateIndex(boolean $CreateIndex) Set Indicates whether to create an index when creating the log topic.
+ * @method string getInstanceId() Obtain <p>Instance ID, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1">DescribeDBInstances</a> API.</p>
+ * @method void setInstanceId(string $InstanceId) Set <p>Instance ID, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1">DescribeDBInstances</a> API.</p>
+ * @method string getLogType() Obtain <p>Log type. Error: error log, slowlog: slow log.</p>
+ * @method void setLogType(string $LogType) Set <p>Log type. Error: error log, slowlog: slow log.</p>
+ * @method string getStatus() Obtain <p>Delivery status. ON: enabled, OFF: disabled.</p>
+ * @method void setStatus(string $Status) Set <p>Delivery status. ON: enabled, OFF: disabled.</p>
+ * @method boolean getCreateLogset() Obtain <p>Whether required to create logset. Default to false.</p>
+ * @method void setCreateLogset(boolean $CreateLogset) Set <p>Whether required to create logset. Default to false.</p>
+ * @method string getLogset() Obtain <p>Logset name when creating a logset; logset ID when selecting an existing logset. Empty by default.<br>Description: When the Status parameter is ON, either the Logset or LogTopic parameter must be filled.</p>
+ * @method void setLogset(string $Logset) Set <p>Logset name when creating a logset; logset ID when selecting an existing logset. Empty by default.<br>Description: When the Status parameter is ON, either the Logset or LogTopic parameter must be filled.</p>
+ * @method boolean getCreateLogTopic() Obtain <p>Whether required to create log topic. Default to false.</p>
+ * @method void setCreateLogTopic(boolean $CreateLogTopic) Set <p>Whether required to create log topic. Default to false.</p>
+ * @method string getLogTopic() Obtain <p>Enter a log topic name when creating a log topic, or enter a log topic ID when selecting an existing log topic. Empty by default.<br>Description: When the Status parameter is set to ON, either the Logset or LogTopic parameter must be specified.</p>
+ * @method void setLogTopic(string $LogTopic) Set <p>Enter a log topic name when creating a log topic, or enter a log topic ID when selecting an existing log topic. Empty by default.<br>Description: When the Status parameter is set to ON, either the Logset or LogTopic parameter must be specified.</p>
+ * @method integer getPeriod() Obtain <p>Valid period of the log topic. Default value: 30 days if left empty. Maximum value: 3600 days.</p>
+ * @method void setPeriod(integer $Period) Set <p>Valid period of the log topic. Default value: 30 days if left empty. Maximum value: 3600 days.</p>
+ * @method boolean getCreateIndex() Obtain <p>Whether to create an index when creating a log topic. Defaults to false.</p>
+ * @method void setCreateIndex(boolean $CreateIndex) Set <p>Whether to create an index when creating a log topic. Defaults to false.</p>
+ * @method string getClsRegion() Obtain <p>CLS region. If left empty, it defaults to the Region parameter value.</p>
+ * @method void setClsRegion(string $ClsRegion) Set <p>CLS region. If left empty, it defaults to the Region parameter value.</p>
+ * @method array getResourceTags() Obtain <p>Selectable when creating a log topic. Cannot exceed 10 tags</p>
+ * @method void setResourceTags(array $ResourceTags) Set <p>Selectable when creating a log topic. Cannot exceed 10 tags</p>
  */
 class ModifyDBInstanceLogToCLSRequest extends AbstractModel
 {
     /**
-     * @var string Instance ID.
+     * @var string <p>Instance ID, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1">DescribeDBInstances</a> API.</p>
      */
     public $InstanceId;
 
     /**
-     * @var string Log type. Valid values: error and slowLog.
+     * @var string <p>Log type. Error: error log, slowlog: slow log.</p>
      */
     public $LogType;
 
     /**
-     * @var string Enabling status. Valid values: ON and OFF.
+     * @var string <p>Delivery status. ON: enabled, OFF: disabled.</p>
      */
     public $Status;
 
     /**
-     * @var boolean Indicates whether a log set needs to be created.
+     * @var boolean <p>Whether required to create logset. Default to false.</p>
      */
     public $CreateLogset;
 
     /**
-     * @var string Log set name if the log set is to be created or ID of the selected existing log set.
+     * @var string <p>Logset name when creating a logset; logset ID when selecting an existing logset. Empty by default.<br>Description: When the Status parameter is ON, either the Logset or LogTopic parameter must be filled.</p>
      */
     public $Logset;
 
     /**
-     * @var boolean Indicates whether a log topic needs to be created.
+     * @var boolean <p>Whether required to create log topic. Default to false.</p>
      */
     public $CreateLogTopic;
 
     /**
-     * @var string Log topic name if the topic is to be created or ID of the selected existing topic.
+     * @var string <p>Enter a log topic name when creating a log topic, or enter a log topic ID when selecting an existing log topic. Empty by default.<br>Description: When the Status parameter is set to ON, either the Logset or LogTopic parameter must be specified.</p>
      */
     public $LogTopic;
 
     /**
-     * @var integer Log topic validity period, which is 30 days by default if not specified.
+     * @var integer <p>Valid period of the log topic. Default value: 30 days if left empty. Maximum value: 3600 days.</p>
      */
     public $Period;
 
     /**
-     * @var boolean Indicates whether to create an index when creating the log topic.
+     * @var boolean <p>Whether to create an index when creating a log topic. Defaults to false.</p>
      */
     public $CreateIndex;
 
     /**
-     * @param string $InstanceId Instance ID.
-     * @param string $LogType Log type. Valid values: error and slowLog.
-     * @param string $Status Enabling status. Valid values: ON and OFF.
-     * @param boolean $CreateLogset Indicates whether a log set needs to be created.
-     * @param string $Logset Log set name if the log set is to be created or ID of the selected existing log set.
-     * @param boolean $CreateLogTopic Indicates whether a log topic needs to be created.
-     * @param string $LogTopic Log topic name if the topic is to be created or ID of the selected existing topic.
-     * @param integer $Period Log topic validity period, which is 30 days by default if not specified.
-     * @param boolean $CreateIndex Indicates whether to create an index when creating the log topic.
+     * @var string <p>CLS region. If left empty, it defaults to the Region parameter value.</p>
+     */
+    public $ClsRegion;
+
+    /**
+     * @var array <p>Selectable when creating a log topic. Cannot exceed 10 tags</p>
+     */
+    public $ResourceTags;
+
+    /**
+     * @param string $InstanceId <p>Instance ID, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1">DescribeDBInstances</a> API.</p>
+     * @param string $LogType <p>Log type. Error: error log, slowlog: slow log.</p>
+     * @param string $Status <p>Delivery status. ON: enabled, OFF: disabled.</p>
+     * @param boolean $CreateLogset <p>Whether required to create logset. Default to false.</p>
+     * @param string $Logset <p>Logset name when creating a logset; logset ID when selecting an existing logset. Empty by default.<br>Description: When the Status parameter is ON, either the Logset or LogTopic parameter must be filled.</p>
+     * @param boolean $CreateLogTopic <p>Whether required to create log topic. Default to false.</p>
+     * @param string $LogTopic <p>Enter a log topic name when creating a log topic, or enter a log topic ID when selecting an existing log topic. Empty by default.<br>Description: When the Status parameter is set to ON, either the Logset or LogTopic parameter must be specified.</p>
+     * @param integer $Period <p>Valid period of the log topic. Default value: 30 days if left empty. Maximum value: 3600 days.</p>
+     * @param boolean $CreateIndex <p>Whether to create an index when creating a log topic. Defaults to false.</p>
+     * @param string $ClsRegion <p>CLS region. If left empty, it defaults to the Region parameter value.</p>
+     * @param array $ResourceTags <p>Selectable when creating a log topic. Cannot exceed 10 tags</p>
      */
     function __construct()
     {
@@ -144,6 +160,19 @@ class ModifyDBInstanceLogToCLSRequest extends AbstractModel
 
         if (array_key_exists("CreateIndex",$param) and $param["CreateIndex"] !== null) {
             $this->CreateIndex = $param["CreateIndex"];
+        }
+
+        if (array_key_exists("ClsRegion",$param) and $param["ClsRegion"] !== null) {
+            $this->ClsRegion = $param["ClsRegion"];
+        }
+
+        if (array_key_exists("ResourceTags",$param) and $param["ResourceTags"] !== null) {
+            $this->ResourceTags = [];
+            foreach ($param["ResourceTags"] as $key => $value){
+                $obj = new TagInfoItem();
+                $obj->deserialize($value);
+                array_push($this->ResourceTags, $obj);
+            }
         }
     }
 }

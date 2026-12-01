@@ -18,68 +18,56 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of the media processing output object.
+ * Media processing output object information.
  *
- * @method string getType() Obtain Specifies the type of storage location for the media processing service output object. valid values:.
-<Li>COS: cos storage.</li>.
-<Li>AWS-S3: aws storage, suitable for aws tasks only and requires the same region.</li>.
-<Li>VOD: video-on-demand (vod) pro edition</li>.
- * @method void setType(string $Type) Set Specifies the type of storage location for the media processing service output object. valid values:.
-<Li>COS: cos storage.</li>.
-<Li>AWS-S3: aws storage, suitable for aws tasks only and requires the same region.</li>.
-<Li>VOD: video-on-demand (vod) pro edition</li>.
- * @method CosOutputStorage getCosOutputStorage() Obtain The location to save the output object in COS. This parameter is valid and required when `Type` is COS.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setCosOutputStorage(CosOutputStorage $CosOutputStorage) Set The location to save the output object in COS. This parameter is valid and required when `Type` is COS.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method S3OutputStorage getS3OutputStorage() Obtain The AWS S3 bucket to save the output file. This parameter is required if `Type` is `AWS-S3`.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setS3OutputStorage(S3OutputStorage $S3OutputStorage) Set The AWS S3 bucket to save the output file. This parameter is required if `Type` is `AWS-S3`.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method VODOutputStorage getVODOutputStorage() Obtain The VOD Pro application and bucket to save the output file. This parameter is required if `Type` is `VOD`.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setVODOutputStorage(VODOutputStorage $VODOutputStorage) Set The VOD Pro application and bucket to save the output file. This parameter is required if `Type` is `VOD`.
-Note: This field may return null, indicating that no valid value can be obtained.
+ * @method string getType() Obtain Type of the storage location for MPS output objects. Supported values:
+<li>COS: COS storage</li>
+<li>AWS-S3: AWS storage, only suitable for AWS tasks and requires the same region</li>
+<li> VOD: VOD Pro Edition </li>
+ * @method void setType(string $Type) Set Type of the storage location for MPS output objects. Supported values:
+<li>COS: COS storage</li>
+<li>AWS-S3: AWS storage, only suitable for AWS tasks and requires the same region</li>
+<li> VOD: VOD Pro Edition </li>
+ * @method CosOutputStorage getCosOutputStorage() Obtain Required when `Type` is `COS`. It refers to the COS output location for media processing.
+ * @method void setCosOutputStorage(CosOutputStorage $CosOutputStorage) Set Required when `Type` is `COS`. It refers to the COS output location for media processing.
+ * @method S3OutputStorage getS3OutputStorage() Obtain Valid when Type is AWS-S3. Required. Indicates the AWS S3 output location for media processing.
+ * @method void setS3OutputStorage(S3OutputStorage $S3OutputStorage) Set Valid when Type is AWS-S3. Required. Indicates the AWS S3 output location for media processing.
+ * @method VODOutputStorage getVODOutputStorage() Obtain Valid when Type is VOD. This item is required and indicates the output location of MPS VOD Pro Edition.
+ * @method void setVODOutputStorage(VODOutputStorage $VODOutputStorage) Set Valid when Type is VOD. This item is required and indicates the output location of MPS VOD Pro Edition.
  */
 class TaskOutputStorage extends AbstractModel
 {
     /**
-     * @var string Specifies the type of storage location for the media processing service output object. valid values:.
-<Li>COS: cos storage.</li>.
-<Li>AWS-S3: aws storage, suitable for aws tasks only and requires the same region.</li>.
-<Li>VOD: video-on-demand (vod) pro edition</li>.
+     * @var string Type of the storage location for MPS output objects. Supported values:
+<li>COS: COS storage</li>
+<li>AWS-S3: AWS storage, only suitable for AWS tasks and requires the same region</li>
+<li> VOD: VOD Pro Edition </li>
      */
     public $Type;
 
     /**
-     * @var CosOutputStorage The location to save the output object in COS. This parameter is valid and required when `Type` is COS.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var CosOutputStorage Required when `Type` is `COS`. It refers to the COS output location for media processing.
      */
     public $CosOutputStorage;
 
     /**
-     * @var S3OutputStorage The AWS S3 bucket to save the output file. This parameter is required if `Type` is `AWS-S3`.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var S3OutputStorage Valid when Type is AWS-S3. Required. Indicates the AWS S3 output location for media processing.
      */
     public $S3OutputStorage;
 
     /**
-     * @var VODOutputStorage The VOD Pro application and bucket to save the output file. This parameter is required if `Type` is `VOD`.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var VODOutputStorage Valid when Type is VOD. This item is required and indicates the output location of MPS VOD Pro Edition.
      */
     public $VODOutputStorage;
 
     /**
-     * @param string $Type Specifies the type of storage location for the media processing service output object. valid values:.
-<Li>COS: cos storage.</li>.
-<Li>AWS-S3: aws storage, suitable for aws tasks only and requires the same region.</li>.
-<Li>VOD: video-on-demand (vod) pro edition</li>.
-     * @param CosOutputStorage $CosOutputStorage The location to save the output object in COS. This parameter is valid and required when `Type` is COS.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param S3OutputStorage $S3OutputStorage The AWS S3 bucket to save the output file. This parameter is required if `Type` is `AWS-S3`.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param VODOutputStorage $VODOutputStorage The VOD Pro application and bucket to save the output file. This parameter is required if `Type` is `VOD`.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @param string $Type Type of the storage location for MPS output objects. Supported values:
+<li>COS: COS storage</li>
+<li>AWS-S3: AWS storage, only suitable for AWS tasks and requires the same region</li>
+<li> VOD: VOD Pro Edition </li>
+     * @param CosOutputStorage $CosOutputStorage Required when `Type` is `COS`. It refers to the COS output location for media processing.
+     * @param S3OutputStorage $S3OutputStorage Valid when Type is AWS-S3. Required. Indicates the AWS S3 output location for media processing.
+     * @param VODOutputStorage $VODOutputStorage Valid when Type is VOD. This item is required and indicates the output location of MPS VOD Pro Edition.
      */
     function __construct()
     {

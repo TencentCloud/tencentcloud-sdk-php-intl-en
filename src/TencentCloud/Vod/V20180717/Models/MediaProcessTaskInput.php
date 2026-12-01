@@ -20,94 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Video processing task type
  *
- * @method array getTranscodeTaskSet() Obtain List of transcoding tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setTranscodeTaskSet(array $TranscodeTaskSet) Set List of transcoding tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method array getAnimatedGraphicTaskSet() Obtain List of animated image generating tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAnimatedGraphicTaskSet(array $AnimatedGraphicTaskSet) Set List of animated image generating tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method array getSnapshotByTimeOffsetTaskSet() Obtain List of time point screencapturing tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setSnapshotByTimeOffsetTaskSet(array $SnapshotByTimeOffsetTaskSet) Set List of time point screencapturing tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method array getSampleSnapshotTaskSet() Obtain List of sampled screencapturing tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setSampleSnapshotTaskSet(array $SampleSnapshotTaskSet) Set List of sampled screencapturing tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method array getImageSpriteTaskSet() Obtain List of image sprite generating tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setImageSpriteTaskSet(array $ImageSpriteTaskSet) Set List of image sprite generating tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method array getCoverBySnapshotTaskSet() Obtain List of cover generating tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setCoverBySnapshotTaskSet(array $CoverBySnapshotTaskSet) Set List of cover generating tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method array getAdaptiveDynamicStreamingTaskSet() Obtain List of adaptive bitrate streaming tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAdaptiveDynamicStreamingTaskSet(array $AdaptiveDynamicStreamingTaskSet) Set List of adaptive bitrate streaming tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method array getTranscodeTaskSet() Obtain List of video transcoding tasks.
+ * @method void setTranscodeTaskSet(array $TranscodeTaskSet) Set List of video transcoding tasks.
+ * @method array getAnimatedGraphicTaskSet() Obtain List of video-to-animated-image tasks.
+ * @method void setAnimatedGraphicTaskSet(array $AnimatedGraphicTaskSet) Set List of video-to-animated-image tasks.
+ * @method array getSnapshotByTimeOffsetTaskSet() Obtain List of time point screencapturing tasks for videos.
+ * @method void setSnapshotByTimeOffsetTaskSet(array $SnapshotByTimeOffsetTaskSet) Set List of time point screencapturing tasks for videos.
+ * @method array getSampleSnapshotTaskSet() Obtain List of sampled screenshot tasks for videos.
+ * @method void setSampleSnapshotTaskSet(array $SampleSnapshotTaskSet) Set List of sampled screenshot tasks for videos.
+ * @method array getImageSpriteTaskSet() Obtain List of image sprite tasks for videos.
+ * @method void setImageSpriteTaskSet(array $ImageSpriteTaskSet) Set List of image sprite tasks for videos.
+ * @method array getCoverBySnapshotTaskSet() Obtain Task list of screencapturing for cover images of videos.
+ * @method void setCoverBySnapshotTaskSet(array $CoverBySnapshotTaskSet) Set Task list of screencapturing for cover images of videos.
+ * @method array getAdaptiveDynamicStreamingTaskSet() Obtain List of video to adaptive streaming tasks.
+ * @method void setAdaptiveDynamicStreamingTaskSet(array $AdaptiveDynamicStreamingTaskSet) Set List of video to adaptive streaming tasks.
  */
 class MediaProcessTaskInput extends AbstractModel
 {
     /**
-     * @var array List of transcoding tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array List of video transcoding tasks.
      */
     public $TranscodeTaskSet;
 
     /**
-     * @var array List of animated image generating tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array List of video-to-animated-image tasks.
      */
     public $AnimatedGraphicTaskSet;
 
     /**
-     * @var array List of time point screencapturing tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array List of time point screencapturing tasks for videos.
      */
     public $SnapshotByTimeOffsetTaskSet;
 
     /**
-     * @var array List of sampled screencapturing tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array List of sampled screenshot tasks for videos.
      */
     public $SampleSnapshotTaskSet;
 
     /**
-     * @var array List of image sprite generating tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array List of image sprite tasks for videos.
      */
     public $ImageSpriteTaskSet;
 
     /**
-     * @var array List of cover generating tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array Task list of screencapturing for cover images of videos.
      */
     public $CoverBySnapshotTaskSet;
 
     /**
-     * @var array List of adaptive bitrate streaming tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array List of video to adaptive streaming tasks.
      */
     public $AdaptiveDynamicStreamingTaskSet;
 
     /**
-     * @param array $TranscodeTaskSet List of transcoding tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param array $AnimatedGraphicTaskSet List of animated image generating tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param array $SnapshotByTimeOffsetTaskSet List of time point screencapturing tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param array $SampleSnapshotTaskSet List of sampled screencapturing tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param array $ImageSpriteTaskSet List of image sprite generating tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param array $CoverBySnapshotTaskSet List of cover generating tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param array $AdaptiveDynamicStreamingTaskSet List of adaptive bitrate streaming tasks.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param array $TranscodeTaskSet List of video transcoding tasks.
+     * @param array $AnimatedGraphicTaskSet List of video-to-animated-image tasks.
+     * @param array $SnapshotByTimeOffsetTaskSet List of time point screencapturing tasks for videos.
+     * @param array $SampleSnapshotTaskSet List of sampled screenshot tasks for videos.
+     * @param array $ImageSpriteTaskSet List of image sprite tasks for videos.
+     * @param array $CoverBySnapshotTaskSet Task list of screencapturing for cover images of videos.
+     * @param array $AdaptiveDynamicStreamingTaskSet List of video to adaptive streaming tasks.
      */
     function __construct()
     {

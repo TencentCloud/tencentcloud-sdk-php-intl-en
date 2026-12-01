@@ -21,33 +21,25 @@ use TencentCloud\Common\AbstractModel;
  * Smart subtitle hotword parameter.
  *
  * @method string getSwitch() Obtain Hotword switch.
-Note: This field may return null, indicating that no valid value can be obtained.
  * @method void setSwitch(string $Switch) Set Hotword switch.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method string getLibraryId() Obtain Hotword lexicon ID.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setLibraryId(string $LibraryId) Set Hotword lexicon ID.
-Note: This field may return null, indicating that no valid value can be obtained.
+ * @method string getLibraryId() Obtain Hotword lexicon ID
+ * @method void setLibraryId(string $LibraryId) Set Hotword lexicon ID
  */
 class AsrHotWordsConfigure extends AbstractModel
 {
     /**
      * @var string Hotword switch.
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     public $Switch;
 
     /**
-     * @var string Hotword lexicon ID.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var string Hotword lexicon ID
      */
     public $LibraryId;
 
     /**
      * @param string $Switch Hotword switch.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param string $LibraryId Hotword lexicon ID.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @param string $LibraryId Hotword lexicon ID
      */
     function __construct()
     {

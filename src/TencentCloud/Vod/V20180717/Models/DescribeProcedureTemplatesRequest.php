@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeProcedureTemplates request structure.
  *
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method array getNames() Obtain Name filter of task flow template. Array length limit: 100.
- * @method void setNames(array $Names) Set Name filter of task flow template. Array length limit: 100.
- * @method string getType() Obtain Filter of task flow template types. Valid values:
-<li>Preset: preset task flow template;</li>
-<li>Custom: custom task flow template.</li>
- * @method void setType(string $Type) Set Filter of task flow template types. Valid values:
-<li>Preset: preset task flow template;</li>
-<li>Custom: custom task flow template.</li>
- * @method integer getOffset() Obtain Pagination offset. Default value: 0.
- * @method void setOffset(integer $Offset) Set Pagination offset. Default value: 0.
- * @method integer getLimit() Obtain Number of returned entries. Default value: 10. Maximum value: 100.
- * @method void setLimit(integer $Limit) Set Number of returned entries. Default value: 10. Maximum value: 100.
+ * @method integer getSubAppId() Obtain <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled with the app ID.</b></p>
+ * @method void setSubAppId(integer $SubAppId) Set <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled with the app ID.</b></p>
+ * @method array getNames() Obtain <p>Task flow template name filter conditions, with an array length limit of 100.</p>
+ * @method void setNames(array $Names) Set <p>Task flow template name filter conditions, with an array length limit of 100.</p>
+ * @method string getType() Obtain <p>Task flow template type filter conditions. Available values:</p><li>Preset: system preset task flow template;</li><li>Custom: user-defined task flow template.</li>
+ * @method void setType(string $Type) Set <p>Task flow template type filter conditions. Available values:</p><li>Preset: system preset task flow template;</li><li>Custom: user-defined task flow template.</li>
+ * @method integer getOffset() Obtain <p>Paging offset. Default value: 0.</p>
+ * @method void setOffset(integer $Offset) Set <p>Paging offset. Default value: 0.</p>
+ * @method integer getLimit() Obtain <p>Number of returned entries. Default value: 10. Maximum value: 100.</p>
+ * @method void setLimit(integer $Limit) Set <p>Number of returned entries. Default value: 10. Maximum value: 100.</p>
+ * @method array getSortBy() Obtain <p>Sort the returned results by the specified field in ascending or descending order. Sort.Field currently only supports CreateTime. Sort.Order is desc (in descending order) or asc (in ascending order)</p><p>Input parameter limit: currently only supports CreateTime as the sorting field</p>
+ * @method void setSortBy(array $SortBy) Set <p>Sort the returned results by the specified field in ascending or descending order. Sort.Field currently only supports CreateTime. Sort.Order is desc (in descending order) or asc (in ascending order)</p><p>Input parameter limit: currently only supports CreateTime as the sorting field</p>
  */
 class DescribeProcedureTemplatesRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled with the app ID.</b></p>
      */
     public $SubAppId;
 
     /**
-     * @var array Name filter of task flow template. Array length limit: 100.
+     * @var array <p>Task flow template name filter conditions, with an array length limit of 100.</p>
      */
     public $Names;
 
     /**
-     * @var string Filter of task flow template types. Valid values:
-<li>Preset: preset task flow template;</li>
-<li>Custom: custom task flow template.</li>
+     * @var string <p>Task flow template type filter conditions. Available values:</p><li>Preset: system preset task flow template;</li><li>Custom: user-defined task flow template.</li>
      */
     public $Type;
 
     /**
-     * @var integer Pagination offset. Default value: 0.
+     * @var integer <p>Paging offset. Default value: 0.</p>
      */
     public $Offset;
 
     /**
-     * @var integer Number of returned entries. Default value: 10. Maximum value: 100.
+     * @var integer <p>Number of returned entries. Default value: 10. Maximum value: 100.</p>
      */
     public $Limit;
 
     /**
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param array $Names Name filter of task flow template. Array length limit: 100.
-     * @param string $Type Filter of task flow template types. Valid values:
-<li>Preset: preset task flow template;</li>
-<li>Custom: custom task flow template.</li>
-     * @param integer $Offset Pagination offset. Default value: 0.
-     * @param integer $Limit Number of returned entries. Default value: 10. Maximum value: 100.
+     * @var array <p>Sort the returned results by the specified field in ascending or descending order. Sort.Field currently only supports CreateTime. Sort.Order is desc (in descending order) or asc (in ascending order)</p><p>Input parameter limit: currently only supports CreateTime as the sorting field</p>
+     */
+    public $SortBy;
+
+    /**
+     * @param integer $SubAppId <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled with the app ID.</b></p>
+     * @param array $Names <p>Task flow template name filter conditions, with an array length limit of 100.</p>
+     * @param string $Type <p>Task flow template type filter conditions. Available values:</p><li>Preset: system preset task flow template;</li><li>Custom: user-defined task flow template.</li>
+     * @param integer $Offset <p>Paging offset. Default value: 0.</p>
+     * @param integer $Limit <p>Number of returned entries. Default value: 10. Maximum value: 100.</p>
+     * @param array $SortBy <p>Sort the returned results by the specified field in ascending or descending order. Sort.Field currently only supports CreateTime. Sort.Order is desc (in descending order) or asc (in ascending order)</p><p>Input parameter limit: currently only supports CreateTime as the sorting field</p>
      */
     function __construct()
     {
@@ -104,6 +104,15 @@ class DescribeProcedureTemplatesRequest extends AbstractModel
 
         if (array_key_exists("Limit",$param) and $param["Limit"] !== null) {
             $this->Limit = $param["Limit"];
+        }
+
+        if (array_key_exists("SortBy",$param) and $param["SortBy"] !== null) {
+            $this->SortBy = [];
+            foreach ($param["SortBy"] as $key => $value){
+                $obj = new SortBy();
+                $obj->deserialize($value);
+                array_push($this->SortBy, $obj);
+            }
         }
     }
 }

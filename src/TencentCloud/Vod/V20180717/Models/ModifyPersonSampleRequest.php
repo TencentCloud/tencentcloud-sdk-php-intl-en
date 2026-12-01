@@ -20,59 +20,59 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyPersonSample request structure.
  *
- * @method string getPersonId() Obtain ID of a sample.
- * @method void setPersonId(string $PersonId) Set ID of a sample.
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getName() Obtain Name. Length limit: 128 characters.
- * @method void setName(string $Name) Set Name. Length limit: 128 characters.
- * @method string getDescription() Obtain Description. Length limit: 1,024 characters.
- * @method void setDescription(string $Description) Set Description. Length limit: 1,024 characters.
- * @method array getUsages() Obtain Sample usage. Valid values:
-1. Recognition: used for content recognition; equivalent to `Recognition.Face`
-2. Review: used for inappropriate information recognition; equivalent to `Review.Face`
-3. All: used for content recognition and inappropriate information recognition; equivalent to 1+2
- * @method void setUsages(array $Usages) Set Sample usage. Valid values:
-1. Recognition: used for content recognition; equivalent to `Recognition.Face`
-2. Review: used for inappropriate information recognition; equivalent to `Review.Face`
-3. All: used for content recognition and inappropriate information recognition; equivalent to 1+2
- * @method AiSampleFaceOperation getFaceOperationInfo() Obtain Information of operations on facial features.
- * @method void setFaceOperationInfo(AiSampleFaceOperation $FaceOperationInfo) Set Information of operations on facial features.
+ * @method string getPersonId() Obtain Material ID.
+ * @method void setPersonId(string $PersonId) Set Material ID.
+ * @method integer getSubAppId() Obtain <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b>
+ * @method string getName() Obtain Name, with a length limit of 128 characters.
+ * @method void setName(string $Name) Set Name, with a length limit of 128 characters.
+ * @method string getDescription() Obtain Description. Length limit: 1024 characters.
+ * @method void setDescription(string $Description) Set Description. Length limit: 1024 characters.
+ * @method array getUsages() Obtain Material application scenario. Available values:
+1. Recognition: for content recognition, equivalent to Recognition.Face.
+2. Review: Used for inappropriate content recognition, equivalent to Review.Face.
+3. All: used for content recognition and inappropriate content recognition, equivalent to 1+2.
+ * @method void setUsages(array $Usages) Set Material application scenario. Available values:
+1. Recognition: for content recognition, equivalent to Recognition.Face.
+2. Review: Used for inappropriate content recognition, equivalent to Review.Face.
+3. All: used for content recognition and inappropriate content recognition, equivalent to 1+2.
+ * @method AiSampleFaceOperation getFaceOperationInfo() Obtain Facial operation information.
+ * @method void setFaceOperationInfo(AiSampleFaceOperation $FaceOperationInfo) Set Facial operation information.
  * @method AiSampleTagOperation getTagOperationInfo() Obtain Tag operation information.
  * @method void setTagOperationInfo(AiSampleTagOperation $TagOperationInfo) Set Tag operation information.
  */
 class ModifyPersonSampleRequest extends AbstractModel
 {
     /**
-     * @var string ID of a sample.
+     * @var string Material ID.
      */
     public $PersonId;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b>
      */
     public $SubAppId;
 
     /**
-     * @var string Name. Length limit: 128 characters.
+     * @var string Name, with a length limit of 128 characters.
      */
     public $Name;
 
     /**
-     * @var string Description. Length limit: 1,024 characters.
+     * @var string Description. Length limit: 1024 characters.
      */
     public $Description;
 
     /**
-     * @var array Sample usage. Valid values:
-1. Recognition: used for content recognition; equivalent to `Recognition.Face`
-2. Review: used for inappropriate information recognition; equivalent to `Review.Face`
-3. All: used for content recognition and inappropriate information recognition; equivalent to 1+2
+     * @var array Material application scenario. Available values:
+1. Recognition: for content recognition, equivalent to Recognition.Face.
+2. Review: Used for inappropriate content recognition, equivalent to Review.Face.
+3. All: used for content recognition and inappropriate content recognition, equivalent to 1+2.
      */
     public $Usages;
 
     /**
-     * @var AiSampleFaceOperation Information of operations on facial features.
+     * @var AiSampleFaceOperation Facial operation information.
      */
     public $FaceOperationInfo;
 
@@ -82,15 +82,15 @@ class ModifyPersonSampleRequest extends AbstractModel
     public $TagOperationInfo;
 
     /**
-     * @param string $PersonId ID of a sample.
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $Name Name. Length limit: 128 characters.
-     * @param string $Description Description. Length limit: 1,024 characters.
-     * @param array $Usages Sample usage. Valid values:
-1. Recognition: used for content recognition; equivalent to `Recognition.Face`
-2. Review: used for inappropriate information recognition; equivalent to `Review.Face`
-3. All: used for content recognition and inappropriate information recognition; equivalent to 1+2
-     * @param AiSampleFaceOperation $FaceOperationInfo Information of operations on facial features.
+     * @param string $PersonId Material ID.
+     * @param integer $SubAppId <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b>
+     * @param string $Name Name, with a length limit of 128 characters.
+     * @param string $Description Description. Length limit: 1024 characters.
+     * @param array $Usages Material application scenario. Available values:
+1. Recognition: for content recognition, equivalent to Recognition.Face.
+2. Review: Used for inappropriate content recognition, equivalent to Review.Face.
+3. All: used for content recognition and inappropriate content recognition, equivalent to 1+2.
+     * @param AiSampleFaceOperation $FaceOperationInfo Facial operation information.
      * @param AiSampleTagOperation $TagOperationInfo Tag operation information.
      */
     function __construct()

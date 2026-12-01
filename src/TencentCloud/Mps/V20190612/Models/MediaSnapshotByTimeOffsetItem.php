@@ -18,36 +18,36 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of the time point screenshots in a VOD file
+ * Screenshot information of a VOD file at the specified time point
  *
- * @method integer getDefinition() Obtain Specification of a time point screenshot template. 
- * @method void setDefinition(integer $Definition) Set Specification of a time point screenshot template. 
- * @method array getPicInfoSet() Obtain Information set of screenshots of the same specification. Each element represents a screenshot.
- * @method void setPicInfoSet(array $PicInfoSet) Set Information set of screenshots of the same specification. Each element represents a screenshot.
- * @method TaskOutputStorage getStorage() Obtain Location of a time point screenshot file.
- * @method void setStorage(TaskOutputStorage $Storage) Set Location of a time point screenshot file.
+ * @method integer getDefinition() Obtain SnapshotByTimeOffset specification. See SnapshotByTimeOffset parameter template.
+ * @method void setDefinition(integer $Definition) Set SnapshotByTimeOffset specification. See SnapshotByTimeOffset parameter template.
+ * @method array getPicInfoSet() Obtain Screenshot information set of the same specification, where each element represents a screenshot.
+ * @method void setPicInfoSet(array $PicInfoSet) Set Screenshot information set of the same specification, where each element represents a screenshot.
+ * @method TaskOutputStorage getStorage() Obtain Storage location of the time point screenshot file.
+ * @method void setStorage(TaskOutputStorage $Storage) Set Storage location of the time point screenshot file.
  */
 class MediaSnapshotByTimeOffsetItem extends AbstractModel
 {
     /**
-     * @var integer Specification of a time point screenshot template. 
+     * @var integer SnapshotByTimeOffset specification. See SnapshotByTimeOffset parameter template.
      */
     public $Definition;
 
     /**
-     * @var array Information set of screenshots of the same specification. Each element represents a screenshot.
+     * @var array Screenshot information set of the same specification, where each element represents a screenshot.
      */
     public $PicInfoSet;
 
     /**
-     * @var TaskOutputStorage Location of a time point screenshot file.
+     * @var TaskOutputStorage Storage location of the time point screenshot file.
      */
     public $Storage;
 
     /**
-     * @param integer $Definition Specification of a time point screenshot template. 
-     * @param array $PicInfoSet Information set of screenshots of the same specification. Each element represents a screenshot.
-     * @param TaskOutputStorage $Storage Location of a time point screenshot file.
+     * @param integer $Definition SnapshotByTimeOffset specification. See SnapshotByTimeOffset parameter template.
+     * @param array $PicInfoSet Screenshot information set of the same specification, where each element represents a screenshot.
+     * @param TaskOutputStorage $Storage Storage location of the time point screenshot file.
      */
     function __construct()
     {

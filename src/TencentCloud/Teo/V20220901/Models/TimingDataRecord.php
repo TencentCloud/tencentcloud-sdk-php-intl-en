@@ -18,28 +18,36 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The time-series data
+ * Data information of time series
  *
- * @method string getTypeKey() Obtain The query dimension value.
- * @method void setTypeKey(string $TypeKey) Set The query dimension value.
- * @method array getTypeValue() Obtain Detailed time series data
- * @method void setTypeValue(array $TypeValue) Set Detailed time series data
+ * @method string getTypeKey() Obtain Query the dimension value.
+ * @method void setTypeKey(string $TypeKey) Set Query the dimension value.
+ * @method array getTypeValue() Obtain Detailed time series data of the <code>Integer</code> type. If the value type of the query metric is <code>Integer</code>, the corresponding time series data will be returned in this field.<br> **Note**: If the value type of the query metric is unclear, data will be returned in this field by default.
+ * @method void setTypeValue(array $TypeValue) Set Detailed time series data of the <code>Integer</code> type. If the value type of the query metric is <code>Integer</code>, the corresponding time series data will be returned in this field.<br> **Note**: If the value type of the query metric is unclear, data will be returned in this field by default.
+ * @method array getFloatTypeValue() Obtain Detailed time series data of <code>Float</code> type. For metrics whose query metric value type is <code>Float</code>, the corresponding time series data is returned in this field.
+ * @method void setFloatTypeValue(array $FloatTypeValue) Set Detailed time series data of <code>Float</code> type. For metrics whose query metric value type is <code>Float</code>, the corresponding time series data is returned in this field.
  */
 class TimingDataRecord extends AbstractModel
 {
     /**
-     * @var string The query dimension value.
+     * @var string Query the dimension value.
      */
     public $TypeKey;
 
     /**
-     * @var array Detailed time series data
+     * @var array Detailed time series data of the <code>Integer</code> type. If the value type of the query metric is <code>Integer</code>, the corresponding time series data will be returned in this field.<br> **Note**: If the value type of the query metric is unclear, data will be returned in this field by default.
      */
     public $TypeValue;
 
     /**
-     * @param string $TypeKey The query dimension value.
-     * @param array $TypeValue Detailed time series data
+     * @var array Detailed time series data of <code>Float</code> type. For metrics whose query metric value type is <code>Float</code>, the corresponding time series data is returned in this field.
+     */
+    public $FloatTypeValue;
+
+    /**
+     * @param string $TypeKey Query the dimension value.
+     * @param array $TypeValue Detailed time series data of the <code>Integer</code> type. If the value type of the query metric is <code>Integer</code>, the corresponding time series data will be returned in this field.<br> **Note**: If the value type of the query metric is unclear, data will be returned in this field by default.
+     * @param array $FloatTypeValue Detailed time series data of <code>Float</code> type. For metrics whose query metric value type is <code>Float</code>, the corresponding time series data is returned in this field.
      */
     function __construct()
     {
@@ -64,6 +72,15 @@ class TimingDataRecord extends AbstractModel
                 $obj = new TimingTypeValue();
                 $obj->deserialize($value);
                 array_push($this->TypeValue, $obj);
+            }
+        }
+
+        if (array_key_exists("FloatTypeValue",$param) and $param["FloatTypeValue"] !== null) {
+            $this->FloatTypeValue = [];
+            foreach ($param["FloatTypeValue"] as $key => $value){
+                $obj = new FloatTimingTypeValue();
+                $obj->deserialize($value);
+                array_push($this->FloatTypeValue, $obj);
             }
         }
     }

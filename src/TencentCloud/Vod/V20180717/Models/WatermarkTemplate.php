@@ -18,65 +18,57 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Watermarking template details
+ * Watermark template details.
  *
- * @method integer getDefinition() Obtain Unique ID of watermarking template.
- * @method void setDefinition(integer $Definition) Set Unique ID of watermarking template.
+ * @method integer getDefinition() Obtain Watermark template unique identifier.
+ * @method void setDefinition(integer $Definition) Set Watermark template unique identifier.
  * @method string getType() Obtain Watermark type. Valid values:
 <li>image: image watermark;</li>
 <li>text: text watermark.</li>
  * @method void setType(string $Type) Set Watermark type. Valid values:
 <li>image: image watermark;</li>
 <li>text: text watermark.</li>
- * @method string getName() Obtain Watermarking template name.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setName(string $Name) Set Watermarking template name.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getComment() Obtain Template description.
- * @method void setComment(string $Comment) Set Template description.
- * @method string getXPos() Obtain Horizontal position of the origin of the watermark image relative to the origin of the video.
-<li>If the string ends in %, the `Left` edge of the watermark will be at the position of the specified percentage of the video width; for example, `10%` means that the `Left` edge is at 10% of the video width;</li>
-<li>If the string ends in px, the `Left` edge of the watermark will be at the position of the specified px of the video width; for example, `100px` means that the `Left` edge is at the position of 100 px.</li>
- * @method void setXPos(string $XPos) Set Horizontal position of the origin of the watermark image relative to the origin of the video.
-<li>If the string ends in %, the `Left` edge of the watermark will be at the position of the specified percentage of the video width; for example, `10%` means that the `Left` edge is at 10% of the video width;</li>
-<li>If the string ends in px, the `Left` edge of the watermark will be at the position of the specified px of the video width; for example, `100px` means that the `Left` edge is at the position of 100 px.</li>
- * @method string getYPos() Obtain Vertical position of the origin of the watermark image relative to the origin of the video.
-<li>If the string ends in %, the `Top` edge of the watermark will beat the position of the specified percentage of the video height; for example, `10%` means that the `Top` edge is at 10% of the video height;</li>
-<li>If the string ends in px, the `Top` edge of the watermark will be at the position of the specified px of the video height; for example, `100px` means that the `Top` edge is at the position of 100 px.</li>
- * @method void setYPos(string $YPos) Set Vertical position of the origin of the watermark image relative to the origin of the video.
-<li>If the string ends in %, the `Top` edge of the watermark will beat the position of the specified percentage of the video height; for example, `10%` means that the `Top` edge is at 10% of the video height;</li>
-<li>If the string ends in px, the `Top` edge of the watermark will be at the position of the specified px of the video height; for example, `100px` means that the `Top` edge is at the position of 100 px.</li>
- * @method ImageWatermarkTemplate getImageTemplate() Obtain Image watermarking template. This field is valid only when `Type` is `image`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setImageTemplate(ImageWatermarkTemplate $ImageTemplate) Set Image watermarking template. This field is valid only when `Type` is `image`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method TextWatermarkTemplateInput getTextTemplate() Obtain Text watermarking template. This field is valid only when `Type` is `text`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setTextTemplate(TextWatermarkTemplateInput $TextTemplate) Set Text watermarking template. This field is valid only when `Type` is `text`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method SvgWatermarkInput getSvgTemplate() Obtain SVG watermarking template. This field is valid when `Type` is `svg`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setSvgTemplate(SvgWatermarkInput $SvgTemplate) Set SVG watermarking template. This field is valid when `Type` is `svg`.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getCreateTime() Obtain Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setCreateTime(string $CreateTime) Set Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method string getUpdateTime() Obtain Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setUpdateTime(string $UpdateTime) Set Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getName() Obtain Watermark template name.
+ * @method void setName(string $Name) Set Watermark template name.
+ * @method string getComment() Obtain Template description information.
+ * @method void setComment(string $Comment) Set Template description information.
+ * @method string getXPos() Obtain Horizontal position of the watermark image origin point relative to the video origin point.
+<li>If a string ends with %, it indicates that the `Left` of a watermark is a position at a specified percentage of a video's width. For example, `10%` means that `Left` is 10% of a video's width.</li>
+<li>If a string ends with px, it means the watermark Left is at the position of the specified pixel of the video width. For example, 100px means Left is 100 pixels.</li>
+ * @method void setXPos(string $XPos) Set Horizontal position of the watermark image origin point relative to the video origin point.
+<li>If a string ends with %, it indicates that the `Left` of a watermark is a position at a specified percentage of a video's width. For example, `10%` means that `Left` is 10% of a video's width.</li>
+<li>If a string ends with px, it means the watermark Left is at the position of the specified pixel of the video width. For example, 100px means Left is 100 pixels.</li>
+ * @method string getYPos() Obtain Vertical position of the watermark image origin point relative to the video image origin point.
+<li>If a string ends with %, it indicates that the `Top` of a watermark is a position at a specified percentage of a video's height. For example, `10%` means that `Top` is 10% of a video's height.</li>
+<li>If a string ends with px, it means the watermark Top is at the position specified in pixels from the video height. For example, 100px means the Top is 100 pixels.</li>
+ * @method void setYPos(string $YPos) Set Vertical position of the watermark image origin point relative to the video image origin point.
+<li>If a string ends with %, it indicates that the `Top` of a watermark is a position at a specified percentage of a video's height. For example, `10%` means that `Top` is 10% of a video's height.</li>
+<li>If a string ends with px, it means the watermark Top is at the position specified in pixels from the video height. For example, 100px means the Top is 100 pixels.</li>
+ * @method ImageWatermarkTemplate getImageTemplate() Obtain Image watermark template. This field is valid only when Type is image.
+ * @method void setImageTemplate(ImageWatermarkTemplate $ImageTemplate) Set Image watermark template. This field is valid only when Type is image.
+ * @method TextWatermarkTemplateInput getTextTemplate() Obtain Text watermarking template. This field is valid only when Type is text.
+ * @method void setTextTemplate(TextWatermarkTemplateInput $TextTemplate) Set Text watermarking template. This field is valid only when Type is text.
+ * @method SvgWatermarkInput getSvgTemplate() Obtain SVG watermark template. This field is valid when Type is `svg`.
+ * @method void setSvgTemplate(SvgWatermarkInput $SvgTemplate) Set SVG watermark template. This field is valid when Type is `svg`.
+ * @method string getCreateTime() Obtain Template creation time, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setCreateTime(string $CreateTime) Set Template creation time, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getUpdateTime() Obtain Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setUpdateTime(string $UpdateTime) Set Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  * @method string getCoordinateOrigin() Obtain Origin position. Valid values:
-<li>topLeft: the origin of coordinates is in the top-left corner of the video, and the origin of the watermark is in the top-left corner of the image or text;</li>
-<li>topRight: the origin of coordinates is in the top-right corner of the video, and the origin of the watermark is in the top-right corner of the image or text;</li>
-<li>bottomLeft: the origin of coordinates is in the bottom-left corner of the video, and the origin of the watermark is in the bottom-left corner of the image or text;</li>
-<li>bottomRight: the origin of coordinates is in the bottom-right corner of the video, and the origin of the watermark is in the bottom-right corner of the image or text.</li>
+<li>topLeft: indicates that the coordinate origin is at the top left corner of the video image and the watermark origin is at the top left corner of the image or text.</li>
+<li>topRight: indicates that the coordinate origin is at the top right corner of the video image and the watermark origin is at the top right corner of the image or text.</li>
+<li>bottomLeft: indicates that the coordinate origin is at the bottom-left corner of the video image and the watermark origin is at the bottom-left corner of the image or text.</li>
+<li>bottomRight: indicates that the coordinate origin is at the bottom right corner of the video image and the watermark origin is at the lower-right of the image or text.;</li>
  * @method void setCoordinateOrigin(string $CoordinateOrigin) Set Origin position. Valid values:
-<li>topLeft: the origin of coordinates is in the top-left corner of the video, and the origin of the watermark is in the top-left corner of the image or text;</li>
-<li>topRight: the origin of coordinates is in the top-right corner of the video, and the origin of the watermark is in the top-right corner of the image or text;</li>
-<li>bottomLeft: the origin of coordinates is in the bottom-left corner of the video, and the origin of the watermark is in the bottom-left corner of the image or text;</li>
-<li>bottomRight: the origin of coordinates is in the bottom-right corner of the video, and the origin of the watermark is in the bottom-right corner of the image or text.</li>
+<li>topLeft: indicates that the coordinate origin is at the top left corner of the video image and the watermark origin is at the top left corner of the image or text.</li>
+<li>topRight: indicates that the coordinate origin is at the top right corner of the video image and the watermark origin is at the top right corner of the image or text.</li>
+<li>bottomLeft: indicates that the coordinate origin is at the bottom-left corner of the video image and the watermark origin is at the bottom-left corner of the image or text.</li>
+<li>bottomRight: indicates that the coordinate origin is at the bottom right corner of the video image and the watermark origin is at the lower-right of the image or text.;</li>
  */
 class WatermarkTemplate extends AbstractModel
 {
     /**
-     * @var integer Unique ID of watermarking template.
+     * @var integer Watermark template unique identifier.
      */
     public $Definition;
 
@@ -88,94 +80,86 @@ class WatermarkTemplate extends AbstractModel
     public $Type;
 
     /**
-     * @var string Watermarking template name.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Watermark template name.
      */
     public $Name;
 
     /**
-     * @var string Template description.
+     * @var string Template description information.
      */
     public $Comment;
 
     /**
-     * @var string Horizontal position of the origin of the watermark image relative to the origin of the video.
-<li>If the string ends in %, the `Left` edge of the watermark will be at the position of the specified percentage of the video width; for example, `10%` means that the `Left` edge is at 10% of the video width;</li>
-<li>If the string ends in px, the `Left` edge of the watermark will be at the position of the specified px of the video width; for example, `100px` means that the `Left` edge is at the position of 100 px.</li>
+     * @var string Horizontal position of the watermark image origin point relative to the video origin point.
+<li>If a string ends with %, it indicates that the `Left` of a watermark is a position at a specified percentage of a video's width. For example, `10%` means that `Left` is 10% of a video's width.</li>
+<li>If a string ends with px, it means the watermark Left is at the position of the specified pixel of the video width. For example, 100px means Left is 100 pixels.</li>
      */
     public $XPos;
 
     /**
-     * @var string Vertical position of the origin of the watermark image relative to the origin of the video.
-<li>If the string ends in %, the `Top` edge of the watermark will beat the position of the specified percentage of the video height; for example, `10%` means that the `Top` edge is at 10% of the video height;</li>
-<li>If the string ends in px, the `Top` edge of the watermark will be at the position of the specified px of the video height; for example, `100px` means that the `Top` edge is at the position of 100 px.</li>
+     * @var string Vertical position of the watermark image origin point relative to the video image origin point.
+<li>If a string ends with %, it indicates that the `Top` of a watermark is a position at a specified percentage of a video's height. For example, `10%` means that `Top` is 10% of a video's height.</li>
+<li>If a string ends with px, it means the watermark Top is at the position specified in pixels from the video height. For example, 100px means the Top is 100 pixels.</li>
      */
     public $YPos;
 
     /**
-     * @var ImageWatermarkTemplate Image watermarking template. This field is valid only when `Type` is `image`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var ImageWatermarkTemplate Image watermark template. This field is valid only when Type is image.
      */
     public $ImageTemplate;
 
     /**
-     * @var TextWatermarkTemplateInput Text watermarking template. This field is valid only when `Type` is `text`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var TextWatermarkTemplateInput Text watermarking template. This field is valid only when Type is text.
      */
     public $TextTemplate;
 
     /**
-     * @var SvgWatermarkInput SVG watermarking template. This field is valid when `Type` is `svg`.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var SvgWatermarkInput SVG watermark template. This field is valid when Type is `svg`.
      */
     public $SvgTemplate;
 
     /**
-     * @var string Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Template creation time, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $CreateTime;
 
     /**
-     * @var string Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $UpdateTime;
 
     /**
      * @var string Origin position. Valid values:
-<li>topLeft: the origin of coordinates is in the top-left corner of the video, and the origin of the watermark is in the top-left corner of the image or text;</li>
-<li>topRight: the origin of coordinates is in the top-right corner of the video, and the origin of the watermark is in the top-right corner of the image or text;</li>
-<li>bottomLeft: the origin of coordinates is in the bottom-left corner of the video, and the origin of the watermark is in the bottom-left corner of the image or text;</li>
-<li>bottomRight: the origin of coordinates is in the bottom-right corner of the video, and the origin of the watermark is in the bottom-right corner of the image or text.</li>
+<li>topLeft: indicates that the coordinate origin is at the top left corner of the video image and the watermark origin is at the top left corner of the image or text.</li>
+<li>topRight: indicates that the coordinate origin is at the top right corner of the video image and the watermark origin is at the top right corner of the image or text.</li>
+<li>bottomLeft: indicates that the coordinate origin is at the bottom-left corner of the video image and the watermark origin is at the bottom-left corner of the image or text.</li>
+<li>bottomRight: indicates that the coordinate origin is at the bottom right corner of the video image and the watermark origin is at the lower-right of the image or text.;</li>
      */
     public $CoordinateOrigin;
 
     /**
-     * @param integer $Definition Unique ID of watermarking template.
+     * @param integer $Definition Watermark template unique identifier.
      * @param string $Type Watermark type. Valid values:
 <li>image: image watermark;</li>
 <li>text: text watermark.</li>
-     * @param string $Name Watermarking template name.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $Comment Template description.
-     * @param string $XPos Horizontal position of the origin of the watermark image relative to the origin of the video.
-<li>If the string ends in %, the `Left` edge of the watermark will be at the position of the specified percentage of the video width; for example, `10%` means that the `Left` edge is at 10% of the video width;</li>
-<li>If the string ends in px, the `Left` edge of the watermark will be at the position of the specified px of the video width; for example, `100px` means that the `Left` edge is at the position of 100 px.</li>
-     * @param string $YPos Vertical position of the origin of the watermark image relative to the origin of the video.
-<li>If the string ends in %, the `Top` edge of the watermark will beat the position of the specified percentage of the video height; for example, `10%` means that the `Top` edge is at 10% of the video height;</li>
-<li>If the string ends in px, the `Top` edge of the watermark will be at the position of the specified px of the video height; for example, `100px` means that the `Top` edge is at the position of 100 px.</li>
-     * @param ImageWatermarkTemplate $ImageTemplate Image watermarking template. This field is valid only when `Type` is `image`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param TextWatermarkTemplateInput $TextTemplate Text watermarking template. This field is valid only when `Type` is `text`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param SvgWatermarkInput $SvgTemplate SVG watermarking template. This field is valid when `Type` is `svg`.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateTime Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param string $UpdateTime Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $Name Watermark template name.
+     * @param string $Comment Template description information.
+     * @param string $XPos Horizontal position of the watermark image origin point relative to the video origin point.
+<li>If a string ends with %, it indicates that the `Left` of a watermark is a position at a specified percentage of a video's width. For example, `10%` means that `Left` is 10% of a video's width.</li>
+<li>If a string ends with px, it means the watermark Left is at the position of the specified pixel of the video width. For example, 100px means Left is 100 pixels.</li>
+     * @param string $YPos Vertical position of the watermark image origin point relative to the video image origin point.
+<li>If a string ends with %, it indicates that the `Top` of a watermark is a position at a specified percentage of a video's height. For example, `10%` means that `Top` is 10% of a video's height.</li>
+<li>If a string ends with px, it means the watermark Top is at the position specified in pixels from the video height. For example, 100px means the Top is 100 pixels.</li>
+     * @param ImageWatermarkTemplate $ImageTemplate Image watermark template. This field is valid only when Type is image.
+     * @param TextWatermarkTemplateInput $TextTemplate Text watermarking template. This field is valid only when Type is text.
+     * @param SvgWatermarkInput $SvgTemplate SVG watermark template. This field is valid when Type is `svg`.
+     * @param string $CreateTime Template creation time, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $UpdateTime Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      * @param string $CoordinateOrigin Origin position. Valid values:
-<li>topLeft: the origin of coordinates is in the top-left corner of the video, and the origin of the watermark is in the top-left corner of the image or text;</li>
-<li>topRight: the origin of coordinates is in the top-right corner of the video, and the origin of the watermark is in the top-right corner of the image or text;</li>
-<li>bottomLeft: the origin of coordinates is in the bottom-left corner of the video, and the origin of the watermark is in the bottom-left corner of the image or text;</li>
-<li>bottomRight: the origin of coordinates is in the bottom-right corner of the video, and the origin of the watermark is in the bottom-right corner of the image or text.</li>
+<li>topLeft: indicates that the coordinate origin is at the top left corner of the video image and the watermark origin is at the top left corner of the image or text.</li>
+<li>topRight: indicates that the coordinate origin is at the top right corner of the video image and the watermark origin is at the top right corner of the image or text.</li>
+<li>bottomLeft: indicates that the coordinate origin is at the bottom-left corner of the video image and the watermark origin is at the bottom-left corner of the image or text.</li>
+<li>bottomRight: indicates that the coordinate origin is at the bottom right corner of the video image and the watermark origin is at the lower-right of the image or text.;</li>
      */
     function __construct()
     {

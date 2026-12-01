@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Parameters for recognition of terrorism content
+ * Task control parameters for authentication involving unsafe information.
  *
- * @method TerrorismImgReviewTemplateInfoForUpdate getImgReviewInfo() Obtain Parameters for recognition of terrorism content in images
- * @method void setImgReviewInfo(TerrorismImgReviewTemplateInfoForUpdate $ImgReviewInfo) Set Parameters for recognition of terrorism content in images
- * @method TerrorismOcrReviewTemplateInfoForUpdate getOcrReviewInfo() Obtain Parameters for OCR-based recognition of terrorism content
- * @method void setOcrReviewInfo(TerrorismOcrReviewTemplateInfoForUpdate $OcrReviewInfo) Set Parameters for OCR-based recognition of terrorism content
+ * @method TerrorismImgReviewTemplateInfoForUpdate getImgReviewInfo() Obtain Task control parameter for image recognition involving unsafe information.
+ * @method void setImgReviewInfo(TerrorismImgReviewTemplateInfoForUpdate $ImgReviewInfo) Set Task control parameter for image recognition involving unsafe information.
+ * @method TerrorismOcrReviewTemplateInfoForUpdate getOcrReviewInfo() Obtain Task control parameter for text recognition involving unsafe information.
+ * @method void setOcrReviewInfo(TerrorismOcrReviewTemplateInfoForUpdate $OcrReviewInfo) Set Task control parameter for text recognition involving unsafe information.
  */
 class TerrorismConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var TerrorismImgReviewTemplateInfoForUpdate Parameters for recognition of terrorism content in images
+     * @var TerrorismImgReviewTemplateInfoForUpdate Task control parameter for image recognition involving unsafe information.
      */
     public $ImgReviewInfo;
 
     /**
-     * @var TerrorismOcrReviewTemplateInfoForUpdate Parameters for OCR-based recognition of terrorism content
+     * @var TerrorismOcrReviewTemplateInfoForUpdate Task control parameter for text recognition involving unsafe information.
      */
     public $OcrReviewInfo;
 
     /**
-     * @param TerrorismImgReviewTemplateInfoForUpdate $ImgReviewInfo Parameters for recognition of terrorism content in images
-     * @param TerrorismOcrReviewTemplateInfoForUpdate $OcrReviewInfo Parameters for OCR-based recognition of terrorism content
+     * @param TerrorismImgReviewTemplateInfoForUpdate $ImgReviewInfo Task control parameter for image recognition involving unsafe information.
+     * @param TerrorismOcrReviewTemplateInfoForUpdate $OcrReviewInfo Task control parameter for text recognition involving unsafe information.
      */
     function __construct()
     {

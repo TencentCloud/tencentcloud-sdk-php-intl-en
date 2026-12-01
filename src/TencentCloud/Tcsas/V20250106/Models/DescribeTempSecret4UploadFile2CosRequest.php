@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setBusinessName(string $BusinessName) Set Service name
  * @method string getSuffix() Obtain File suffix
  * @method void setSuffix(string $Suffix) Set File suffix
+ * @method string getPlatformId() Obtain Platform ID
+ * @method void setPlatformId(string $PlatformId) Set Platform ID
  */
 class DescribeTempSecret4UploadFile2CosRequest extends AbstractModel
 {
@@ -38,8 +40,14 @@ class DescribeTempSecret4UploadFile2CosRequest extends AbstractModel
     public $Suffix;
 
     /**
+     * @var string Platform ID
+     */
+    public $PlatformId;
+
+    /**
      * @param string $BusinessName Service name
      * @param string $Suffix File suffix
+     * @param string $PlatformId Platform ID
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class DescribeTempSecret4UploadFile2CosRequest extends AbstractModel
 
         if (array_key_exists("Suffix",$param) and $param["Suffix"] !== null) {
             $this->Suffix = $param["Suffix"];
+        }
+
+        if (array_key_exists("PlatformId",$param) and $param["PlatformId"] !== null) {
+            $this->PlatformId = $param["PlatformId"];
         }
     }
 }

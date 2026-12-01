@@ -20,74 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateAutoSnapshotPolicy request structure.
  *
- * @method string getAutoSnapshotPolicyId() Obtain Snapshot policy ID
- * @method void setAutoSnapshotPolicyId(string $AutoSnapshotPolicyId) Set Snapshot policy ID
- * @method string getPolicyName() Obtain Snapshot policy name
- * @method void setPolicyName(string $PolicyName) Set Snapshot policy name
- * @method string getDayOfWeek() Obtain The day of the week on which to regularly back up the snapshot
- * @method void setDayOfWeek(string $DayOfWeek) Set The day of the week on which to regularly back up the snapshot
- * @method string getHour() Obtain The hour of a day at which to regularly back up the snapshot
- * @method void setHour(string $Hour) Set The hour of a day at which to regularly back up the snapshot
- * @method integer getAliveDays() Obtain Snapshot retention period
- * @method void setAliveDays(integer $AliveDays) Set Snapshot retention period
- * @method integer getIsActivated() Obtain Whether to activate the scheduled snapshot feature
- * @method void setIsActivated(integer $IsActivated) Set Whether to activate the scheduled snapshot feature
- * @method string getDayOfMonth() Obtain The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek`.
- * @method void setDayOfMonth(string $DayOfMonth) Set The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek`.
- * @method integer getIntervalDays() Obtain The snapshot interval. This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
- * @method void setIntervalDays(integer $IntervalDays) Set The snapshot interval. This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
+ * @method string getAutoSnapshotPolicyId() Obtain ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
+ * @method void setAutoSnapshotPolicyId(string $AutoSnapshotPolicyId) Set ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
+ * @method string getPolicyName() Obtain Snapshot policy name, up to 64 characters.
+ * @method void setPolicyName(string $PolicyName) Set Snapshot policy name, up to 64 characters.
+ * @method string getDayOfWeek() Obtain Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
+ * @method void setDayOfWeek(string $DayOfWeek) Set Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
+ * @method string getHour() Obtain Hour for scheduled snapshot backups
+ * @method void setHour(string $Hour) Set Hour for scheduled snapshot backups
+ * @method integer getAliveDays() Obtain Snapshot retention period in days.
+ * @method void setAliveDays(integer $AliveDays) Set Snapshot retention period in days.
+ * @method integer getIsActivated() Obtain Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
+ * @method void setIsActivated(integer $IsActivated) Set Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
+ * @method string getDayOfMonth() Obtain Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
+ * @method void setDayOfMonth(string $DayOfMonth) Set Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
+ * @method integer getIntervalDays() Obtain Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
+ * @method void setIntervalDays(integer $IntervalDays) Set Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
  */
 class UpdateAutoSnapshotPolicyRequest extends AbstractModel
 {
     /**
-     * @var string Snapshot policy ID
+     * @var string ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
      */
     public $AutoSnapshotPolicyId;
 
     /**
-     * @var string Snapshot policy name
+     * @var string Snapshot policy name, up to 64 characters.
      */
     public $PolicyName;
 
     /**
-     * @var string The day of the week on which to regularly back up the snapshot
+     * @var string Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
      */
     public $DayOfWeek;
 
     /**
-     * @var string The hour of a day at which to regularly back up the snapshot
+     * @var string Hour for scheduled snapshot backups
      */
     public $Hour;
 
     /**
-     * @var integer Snapshot retention period
+     * @var integer Snapshot retention period in days.
      */
     public $AliveDays;
 
     /**
-     * @var integer Whether to activate the scheduled snapshot feature
+     * @var integer Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
      */
     public $IsActivated;
 
     /**
-     * @var string The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek`.
+     * @var string Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
      */
     public $DayOfMonth;
 
     /**
-     * @var integer The snapshot interval. This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
+     * @var integer Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
      */
     public $IntervalDays;
 
     /**
-     * @param string $AutoSnapshotPolicyId Snapshot policy ID
-     * @param string $PolicyName Snapshot policy name
-     * @param string $DayOfWeek The day of the week on which to regularly back up the snapshot
-     * @param string $Hour The hour of a day at which to regularly back up the snapshot
-     * @param integer $AliveDays Snapshot retention period
-     * @param integer $IsActivated Whether to activate the scheduled snapshot feature
-     * @param string $DayOfMonth The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek`.
-     * @param integer $IntervalDays The snapshot interval. This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
+     * @param string $AutoSnapshotPolicyId ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
+     * @param string $PolicyName Snapshot policy name, up to 64 characters.
+     * @param string $DayOfWeek Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
+     * @param string $Hour Hour for scheduled snapshot backups
+     * @param integer $AliveDays Snapshot retention period in days.
+     * @param integer $IsActivated Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
+     * @param string $DayOfMonth Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
+     * @param integer $IntervalDays Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
      */
     function __construct()
     {

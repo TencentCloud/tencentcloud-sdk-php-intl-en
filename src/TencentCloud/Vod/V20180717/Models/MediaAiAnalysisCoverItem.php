@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of intelligently generated cover
+ * Intelligent cover information.
  *
- * @method string getCoverUrl() Obtain Address of intelligently generated cover.
- * @method void setCoverUrl(string $CoverUrl) Set Address of intelligently generated cover.
- * @method float getConfidence() Obtain Confidence of intelligently generated cover between 0 and 100.
- * @method void setConfidence(float $Confidence) Set Confidence of intelligently generated cover between 0 and 100.
+ * @method string getCoverUrl() Obtain Intelligent cover address.
+ * @method void setCoverUrl(string $CoverUrl) Set Intelligent cover address.
+ * @method float getConfidence() Obtain Confidence of the intelligent cover, with a value range from 0 to 100.
+ * @method void setConfidence(float $Confidence) Set Confidence of the intelligent cover, with a value range from 0 to 100.
  */
 class MediaAiAnalysisCoverItem extends AbstractModel
 {
     /**
-     * @var string Address of intelligently generated cover.
+     * @var string Intelligent cover address.
      */
     public $CoverUrl;
 
     /**
-     * @var float Confidence of intelligently generated cover between 0 and 100.
+     * @var float Confidence of the intelligent cover, with a value range from 0 to 100.
      */
     public $Confidence;
 
     /**
-     * @param string $CoverUrl Address of intelligently generated cover.
-     * @param float $Confidence Confidence of intelligently generated cover between 0 and 100.
+     * @param string $CoverUrl Intelligent cover address.
+     * @param float $Confidence Confidence of the intelligent cover, with a value range from 0 to 100.
      */
     function __construct()
     {

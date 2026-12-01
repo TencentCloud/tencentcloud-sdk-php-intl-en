@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Extract copyright watermark output information
  *
- * @method string getText() Obtain Copyright information
- * @method void setText(string $Text) Set Copyright information
+ * @method string getText() Obtain Copyright information.
+ * @method void setText(string $Text) Set Copyright information.
  */
 class ExtractCopyRightWatermarkTaskOutput extends AbstractModel
 {
     /**
-     * @var string Copyright information
+     * @var string Copyright information.
      */
     public $Text;
 
     /**
-     * @param string $Text Copyright information
+     * @param string $Text Copyright information.
      */
     function __construct()
     {

@@ -18,36 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Parameters for recognition of pornographic content
+ * Task control parameters for authentication involving offensive content.
  *
- * @method PornImgReviewTemplateInfoForUpdate getImgReviewInfo() Obtain Parameters for recognition of pornographic content in images
- * @method void setImgReviewInfo(PornImgReviewTemplateInfoForUpdate $ImgReviewInfo) Set Parameters for recognition of pornographic content in images
- * @method PornAsrReviewTemplateInfoForUpdate getAsrReviewInfo() Obtain Parameters for ASR-based recognition of pornographic content
- * @method void setAsrReviewInfo(PornAsrReviewTemplateInfoForUpdate $AsrReviewInfo) Set Parameters for ASR-based recognition of pornographic content
- * @method PornOcrReviewTemplateInfoForUpdate getOcrReviewInfo() Obtain Parameters for OCR-based recognition of pornographic content
- * @method void setOcrReviewInfo(PornOcrReviewTemplateInfoForUpdate $OcrReviewInfo) Set Parameters for OCR-based recognition of pornographic content
+ * @method PornImgReviewTemplateInfoForUpdate getImgReviewInfo() Obtain Image recognition involves control parameters for offensive information.
+ * @method void setImgReviewInfo(PornImgReviewTemplateInfoForUpdate $ImgReviewInfo) Set Image recognition involves control parameters for offensive information.
+ * @method PornAsrReviewTemplateInfoForUpdate getAsrReviewInfo() Obtain Control parameters for offensive information involved in ASR-based recognition.
+ * @method void setAsrReviewInfo(PornAsrReviewTemplateInfoForUpdate $AsrReviewInfo) Set Control parameters for offensive information involved in ASR-based recognition.
+ * @method PornOcrReviewTemplateInfoForUpdate getOcrReviewInfo() Obtain Control parameters for text recognition involving offensive content.
+ * @method void setOcrReviewInfo(PornOcrReviewTemplateInfoForUpdate $OcrReviewInfo) Set Control parameters for text recognition involving offensive content.
  */
 class PornConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var PornImgReviewTemplateInfoForUpdate Parameters for recognition of pornographic content in images
+     * @var PornImgReviewTemplateInfoForUpdate Image recognition involves control parameters for offensive information.
      */
     public $ImgReviewInfo;
 
     /**
-     * @var PornAsrReviewTemplateInfoForUpdate Parameters for ASR-based recognition of pornographic content
+     * @var PornAsrReviewTemplateInfoForUpdate Control parameters for offensive information involved in ASR-based recognition.
      */
     public $AsrReviewInfo;
 
     /**
-     * @var PornOcrReviewTemplateInfoForUpdate Parameters for OCR-based recognition of pornographic content
+     * @var PornOcrReviewTemplateInfoForUpdate Control parameters for text recognition involving offensive content.
      */
     public $OcrReviewInfo;
 
     /**
-     * @param PornImgReviewTemplateInfoForUpdate $ImgReviewInfo Parameters for recognition of pornographic content in images
-     * @param PornAsrReviewTemplateInfoForUpdate $AsrReviewInfo Parameters for ASR-based recognition of pornographic content
-     * @param PornOcrReviewTemplateInfoForUpdate $OcrReviewInfo Parameters for OCR-based recognition of pornographic content
+     * @param PornImgReviewTemplateInfoForUpdate $ImgReviewInfo Image recognition involves control parameters for offensive information.
+     * @param PornAsrReviewTemplateInfoForUpdate $AsrReviewInfo Control parameters for offensive information involved in ASR-based recognition.
+     * @param PornOcrReviewTemplateInfoForUpdate $OcrReviewInfo Control parameters for text recognition involving offensive content.
      */
     function __construct()
     {

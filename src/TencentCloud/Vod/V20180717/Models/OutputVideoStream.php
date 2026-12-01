@@ -18,40 +18,40 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of output video stream
+ * Output video stream information.
  *
- * @method string getCodec() Obtain Video stream encoder. Valid values:
-<li>libx264: H.264</li>
+ * @method string getCodec() Obtain Encoding format for video streams. Optional values:
+<li>libx264: H.264 encoding.</li>
 Default value: libx264.
- * @method void setCodec(string $Codec) Set Video stream encoder. Valid values:
-<li>libx264: H.264</li>
+ * @method void setCodec(string $Codec) Set Encoding format for video streams. Optional values:
+<li>libx264: H.264 encoding.</li>
 Default value: libx264.
- * @method integer getFps() Obtain Video frame rate in Hz. Value range: [0, 60].
-Default value: 0, which means that the value is the same as the video frame rate of the first video segment in the first video track.
- * @method void setFps(integer $Fps) Set Video frame rate in Hz. Value range: [0, 60].
-Default value: 0, which means that the value is the same as the video frame rate of the first video segment in the first video track.
+ * @method integer getFps() Obtain Video frame rate. Value range: [0, 60]. Unit: Hz.
+Default value: 0, which means the frame rate is the same as that of the first video clip in the first video track.
+ * @method void setFps(integer $Fps) Set Video frame rate. Value range: [0, 60]. Unit: Hz.
+Default value: 0, which means the frame rate is the same as that of the first video clip in the first video track.
  */
 class OutputVideoStream extends AbstractModel
 {
     /**
-     * @var string Video stream encoder. Valid values:
-<li>libx264: H.264</li>
+     * @var string Encoding format for video streams. Optional values:
+<li>libx264: H.264 encoding.</li>
 Default value: libx264.
      */
     public $Codec;
 
     /**
-     * @var integer Video frame rate in Hz. Value range: [0, 60].
-Default value: 0, which means that the value is the same as the video frame rate of the first video segment in the first video track.
+     * @var integer Video frame rate. Value range: [0, 60]. Unit: Hz.
+Default value: 0, which means the frame rate is the same as that of the first video clip in the first video track.
      */
     public $Fps;
 
     /**
-     * @param string $Codec Video stream encoder. Valid values:
-<li>libx264: H.264</li>
+     * @param string $Codec Encoding format for video streams. Optional values:
+<li>libx264: H.264 encoding.</li>
 Default value: libx264.
-     * @param integer $Fps Video frame rate in Hz. Value range: [0, 60].
-Default value: 0, which means that the value is the same as the video frame rate of the first video segment in the first video track.
+     * @param integer $Fps Video frame rate. Value range: [0, 60]. Unit: Hz.
+Default value: 0, which means the frame rate is the same as that of the first video clip in the first video track.
      */
     function __construct()
     {

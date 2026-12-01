@@ -56,11 +56,13 @@ class DescribeTokenUsageGraphRequest extends AbstractModel
 
     /**
      * @var string Start timestamp, in seconds.
+     * @deprecated
      */
     public $StartTime;
 
     /**
      * @var string End timestamp, in seconds.
+     * @deprecated
      */
     public $EndTime;
 

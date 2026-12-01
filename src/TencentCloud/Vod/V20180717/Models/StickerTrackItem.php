@@ -18,168 +18,164 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of sticker on sticker track.
+ * Texture information on the texture track.
  *
- * @method string getSourceMedia() Obtain Source of media material for sticker segment, which can be:
-<li>ID of VOD media files</li>
-<li>Download URL of other media files</li>
-Note: when a download URL of other media files is used as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as hotlink protection signature).
- * @method void setSourceMedia(string $SourceMedia) Set Source of media material for sticker segment, which can be:
-<li>ID of VOD media files</li>
-<li>Download URL of other media files</li>
-Note: when a download URL of other media files is used as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as hotlink protection signature).
- * @method float getDuration() Obtain Sticker duration in seconds.
- * @method void setDuration(float $Duration) Set Sticker duration in seconds.
- * @method float getStartTime() Obtain Start time of sticker on track in seconds.
- * @method void setStartTime(float $StartTime) Set Start time of sticker on track in seconds.
+ * @method string getSourceMedia() Obtain Media material source of the texture segment, which can be:
+<li>Media file ID for VOD;</li>
+<li>Download URL of other media files.</li>
+Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+ * @method void setSourceMedia(string $SourceMedia) Set Media material source of the texture segment, which can be:
+<li>Media file ID for VOD;</li>
+<li>Download URL of other media files.</li>
+Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+ * @method float getDuration() Obtain Duration of the sticker, in seconds.
+ * @method void setDuration(float $Duration) Set Duration of the sticker, in seconds.
+ * @method float getStartTime() Obtain Start time of the sticker on the track, in seconds.
+ * @method void setStartTime(float $StartTime) Set Start time of the sticker on the track, in seconds.
  * @method string getCoordinateOrigin() Obtain Origin position. Valid values:
-<li> Center: the origin of coordinates is the center position, such as the center of canvas.</li>
-Default value: Center.
+<li>Center: The coordinate origin is the central position, such as the center of canvas.</li>
+Default: Center.
  * @method void setCoordinateOrigin(string $CoordinateOrigin) Set Origin position. Valid values:
-<li> Center: the origin of coordinates is the center position, such as the center of canvas.</li>
-Default value: Center.
- * @method string getXPos() Obtain The horizontal position of the origin of the sticker relative to the origin of the canvas. % and px formats are supported:
-<li>If the string ends in %, the `XPos` of the sticker will be at the position of the specified percentage of the canvas width; for example, `10%` means that `XPos` is 10% of the canvas width.</li><li>If the string ends in px, the `XPos` of the sticker will be in px; for example, `100px` means that `XPos` is 100 px.</li>
-Default value: 0 px.
- * @method void setXPos(string $XPos) Set The horizontal position of the origin of the sticker relative to the origin of the canvas. % and px formats are supported:
-<li>If the string ends in %, the `XPos` of the sticker will be at the position of the specified percentage of the canvas width; for example, `10%` means that `XPos` is 10% of the canvas width.</li><li>If the string ends in px, the `XPos` of the sticker will be in px; for example, `100px` means that `XPos` is 100 px.</li>
-Default value: 0 px.
- * @method string getYPos() Obtain The vertical position of the origin of the sticker relative to the origin of the canvas. % and px formats are supported:
-<li>If the string ends in %, the `YPos` of the sticker will be at the position of the specified percentage of the canvas height; for example, `10%` means that `YPos` is 10% of the canvas height.</li>
-<li>If the string ends in px, the `YPos` of the sticker will be in px; for example, `100px` means that `YPos` is 100 px.</li>
-Default value: 0 px.
- * @method void setYPos(string $YPos) Set The vertical position of the origin of the sticker relative to the origin of the canvas. % and px formats are supported:
-<li>If the string ends in %, the `YPos` of the sticker will be at the position of the specified percentage of the canvas height; for example, `10%` means that `YPos` is 10% of the canvas height.</li>
-<li>If the string ends in px, the `YPos` of the sticker will be in px; for example, `100px` means that `YPos` is 100 px.</li>
-Default value: 0 px.
- * @method string getWidth() Obtain Sticker width. % and px formats are supported:
-<li>If the string ends in %, the `Width` of the sticker will be the specified percentage of the canvas width; for example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If the string ends in px, the `Width` of the sticker will be in px; for example, `100px` means that `Width` is 100 px.</li>
-<li>If both `Width` and `Height` are empty, then they will be the `Width` and `Height` of the sticker material, respectively.</li>
-<li>If `Width` is empty (0), but `Height` is not empty, `Width` will be proportionally scaled.</li>
-<li>If `Width` is not empty, but `Height` is empty, `Height` will be proportionally scaled.</li>
- * @method void setWidth(string $Width) Set Sticker width. % and px formats are supported:
-<li>If the string ends in %, the `Width` of the sticker will be the specified percentage of the canvas width; for example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If the string ends in px, the `Width` of the sticker will be in px; for example, `100px` means that `Width` is 100 px.</li>
-<li>If both `Width` and `Height` are empty, then they will be the `Width` and `Height` of the sticker material, respectively.</li>
-<li>If `Width` is empty (0), but `Height` is not empty, `Width` will be proportionally scaled.</li>
-<li>If `Width` is not empty, but `Height` is empty, `Height` will be proportionally scaled.</li>
- * @method string getHeight() Obtain Sticker height. % and px formats are supported:
-<li>If the string ends in %, the `Height` of the sticker will be the specified percentage of the canvas height; for example, `10%` means that `Height` is 10% of the canvas height.</li>
-<li>If the string ends in px, the `Height` of the sticker will be in px; for example, `100px` means that `Height` is 100 px.</li>
-<li>If both `Width` and `Height` are empty, then they will be the `Width` and `Height` of the sticker material, respectively.</li>
-<li>If `Width` is empty, but `Height` is not empty, `Width` will be proportionally scaled.</li>
-<li>If `Width` is not empty, but `Height` is empty, `Height` will be proportionally scaled.</li>
- * @method void setHeight(string $Height) Set Sticker height. % and px formats are supported:
-<li>If the string ends in %, the `Height` of the sticker will be the specified percentage of the canvas height; for example, `10%` means that `Height` is 10% of the canvas height.</li>
-<li>If the string ends in px, the `Height` of the sticker will be in px; for example, `100px` means that `Height` is 100 px.</li>
-<li>If both `Width` and `Height` are empty, then they will be the `Width` and `Height` of the sticker material, respectively.</li>
-<li>If `Width` is empty, but `Height` is not empty, `Width` will be proportionally scaled.</li>
-<li>If `Width` is not empty, but `Height` is empty, `Height` will be proportionally scaled.</li>
- * @method array getImageOperations() Obtain Operation on sticker such as image rotation.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setImageOperations(array $ImageOperations) Set Operation on sticker such as image rotation.
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Center: The coordinate origin is the central position, such as the center of canvas.</li>
+Default: Center.
+ * @method string getXPos() Obtain Horizontal position of the texture origin relative to the canvas origin, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the texture XPos is at a specified percentage of the canvas width. For example, 10% means the XPos is at 10% of the canvas width.</li><li>If a string ends with px, it indicates that the texture XPos is in pixels. For example, 100px means the XPos is 100 pixels.</li>
+Default value: 0px.
+ * @method void setXPos(string $XPos) Set Horizontal position of the texture origin relative to the canvas origin, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the texture XPos is at a specified percentage of the canvas width. For example, 10% means the XPos is at 10% of the canvas width.</li><li>If a string ends with px, it indicates that the texture XPos is in pixels. For example, 100px means the XPos is 100 pixels.</li>
+Default value: 0px.
+ * @method string getYPos() Obtain Vertical position of the texture origin from the canvas origin. Supports two formats: % and px.
+<li>When a string ends with %, it means the texture YPos is at the specified percentage of the canvas height. For example, 10% means the YPos is 10% of the canvas height.</li>
+<li>If a string ends with px, it means the texture YPos unit is pixel. For example, 100px means YPos is 100 pixels.</li>
+Default value: 0px.
+ * @method void setYPos(string $YPos) Set Vertical position of the texture origin from the canvas origin. Supports two formats: % and px.
+<li>When a string ends with %, it means the texture YPos is at the specified percentage of the canvas height. For example, 10% means the YPos is 10% of the canvas height.</li>
+<li>If a string ends with px, it means the texture YPos unit is pixel. For example, 100px means YPos is 100 pixels.</li>
+Default value: 0px.
+ * @method string getWidth() Obtain Width of a sticker, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Width` of a sticker is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
+<li>If a string ends with px, it means the texture Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
+<li>If both Width and Height are empty, the width and height of the texture material itself will be used.</li>
+<li>If Width is 0 but Height is not, the width will be proportionally scaled.</li>
+<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+ * @method void setWidth(string $Width) Set Width of a sticker, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Width` of a sticker is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
+<li>If a string ends with px, it means the texture Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
+<li>If both Width and Height are empty, the width and height of the texture material itself will be used.</li>
+<li>If Width is 0 but Height is not, the width will be proportionally scaled.</li>
+<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+ * @method string getHeight() Obtain Height of a sticker, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Height` of a sticker is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
+<li>If a string ends with px, it means the texture Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
+<li>If both Width and Height are empty, the width and height of the texture material itself will be used.</li>
+<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
+<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+ * @method void setHeight(string $Height) Set Height of a sticker, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Height` of a sticker is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
+<li>If a string ends with px, it means the texture Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
+<li>If both Width and Height are empty, the width and height of the texture material itself will be used.</li>
+<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
+<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+ * @method array getImageOperations() Obtain Operation performed on the texture, such as image rotation.
+ * @method void setImageOperations(array $ImageOperations) Set Operation performed on the texture, such as image rotation.
  */
 class StickerTrackItem extends AbstractModel
 {
     /**
-     * @var string Source of media material for sticker segment, which can be:
-<li>ID of VOD media files</li>
-<li>Download URL of other media files</li>
-Note: when a download URL of other media files is used as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as hotlink protection signature).
+     * @var string Media material source of the texture segment, which can be:
+<li>Media file ID for VOD;</li>
+<li>Download URL of other media files.</li>
+Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
      */
     public $SourceMedia;
 
     /**
-     * @var float Sticker duration in seconds.
+     * @var float Duration of the sticker, in seconds.
      */
     public $Duration;
 
     /**
-     * @var float Start time of sticker on track in seconds.
+     * @var float Start time of the sticker on the track, in seconds.
      */
     public $StartTime;
 
     /**
      * @var string Origin position. Valid values:
-<li> Center: the origin of coordinates is the center position, such as the center of canvas.</li>
-Default value: Center.
+<li>Center: The coordinate origin is the central position, such as the center of canvas.</li>
+Default: Center.
      */
     public $CoordinateOrigin;
 
     /**
-     * @var string The horizontal position of the origin of the sticker relative to the origin of the canvas. % and px formats are supported:
-<li>If the string ends in %, the `XPos` of the sticker will be at the position of the specified percentage of the canvas width; for example, `10%` means that `XPos` is 10% of the canvas width.</li><li>If the string ends in px, the `XPos` of the sticker will be in px; for example, `100px` means that `XPos` is 100 px.</li>
-Default value: 0 px.
+     * @var string Horizontal position of the texture origin relative to the canvas origin, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the texture XPos is at a specified percentage of the canvas width. For example, 10% means the XPos is at 10% of the canvas width.</li><li>If a string ends with px, it indicates that the texture XPos is in pixels. For example, 100px means the XPos is 100 pixels.</li>
+Default value: 0px.
      */
     public $XPos;
 
     /**
-     * @var string The vertical position of the origin of the sticker relative to the origin of the canvas. % and px formats are supported:
-<li>If the string ends in %, the `YPos` of the sticker will be at the position of the specified percentage of the canvas height; for example, `10%` means that `YPos` is 10% of the canvas height.</li>
-<li>If the string ends in px, the `YPos` of the sticker will be in px; for example, `100px` means that `YPos` is 100 px.</li>
-Default value: 0 px.
+     * @var string Vertical position of the texture origin from the canvas origin. Supports two formats: % and px.
+<li>When a string ends with %, it means the texture YPos is at the specified percentage of the canvas height. For example, 10% means the YPos is 10% of the canvas height.</li>
+<li>If a string ends with px, it means the texture YPos unit is pixel. For example, 100px means YPos is 100 pixels.</li>
+Default value: 0px.
      */
     public $YPos;
 
     /**
-     * @var string Sticker width. % and px formats are supported:
-<li>If the string ends in %, the `Width` of the sticker will be the specified percentage of the canvas width; for example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If the string ends in px, the `Width` of the sticker will be in px; for example, `100px` means that `Width` is 100 px.</li>
-<li>If both `Width` and `Height` are empty, then they will be the `Width` and `Height` of the sticker material, respectively.</li>
-<li>If `Width` is empty (0), but `Height` is not empty, `Width` will be proportionally scaled.</li>
-<li>If `Width` is not empty, but `Height` is empty, `Height` will be proportionally scaled.</li>
+     * @var string Width of a sticker, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Width` of a sticker is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
+<li>If a string ends with px, it means the texture Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
+<li>If both Width and Height are empty, the width and height of the texture material itself will be used.</li>
+<li>If Width is 0 but Height is not, the width will be proportionally scaled.</li>
+<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
      */
     public $Width;
 
     /**
-     * @var string Sticker height. % and px formats are supported:
-<li>If the string ends in %, the `Height` of the sticker will be the specified percentage of the canvas height; for example, `10%` means that `Height` is 10% of the canvas height.</li>
-<li>If the string ends in px, the `Height` of the sticker will be in px; for example, `100px` means that `Height` is 100 px.</li>
-<li>If both `Width` and `Height` are empty, then they will be the `Width` and `Height` of the sticker material, respectively.</li>
-<li>If `Width` is empty, but `Height` is not empty, `Width` will be proportionally scaled.</li>
-<li>If `Width` is not empty, but `Height` is empty, `Height` will be proportionally scaled.</li>
+     * @var string Height of a sticker, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Height` of a sticker is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
+<li>If a string ends with px, it means the texture Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
+<li>If both Width and Height are empty, the width and height of the texture material itself will be used.</li>
+<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
+<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
      */
     public $Height;
 
     /**
-     * @var array Operation on sticker such as image rotation.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array Operation performed on the texture, such as image rotation.
      */
     public $ImageOperations;
 
     /**
-     * @param string $SourceMedia Source of media material for sticker segment, which can be:
-<li>ID of VOD media files</li>
-<li>Download URL of other media files</li>
-Note: when a download URL of other media files is used as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as hotlink protection signature).
-     * @param float $Duration Sticker duration in seconds.
-     * @param float $StartTime Start time of sticker on track in seconds.
+     * @param string $SourceMedia Media material source of the texture segment, which can be:
+<li>Media file ID for VOD;</li>
+<li>Download URL of other media files.</li>
+Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+     * @param float $Duration Duration of the sticker, in seconds.
+     * @param float $StartTime Start time of the sticker on the track, in seconds.
      * @param string $CoordinateOrigin Origin position. Valid values:
-<li> Center: the origin of coordinates is the center position, such as the center of canvas.</li>
-Default value: Center.
-     * @param string $XPos The horizontal position of the origin of the sticker relative to the origin of the canvas. % and px formats are supported:
-<li>If the string ends in %, the `XPos` of the sticker will be at the position of the specified percentage of the canvas width; for example, `10%` means that `XPos` is 10% of the canvas width.</li><li>If the string ends in px, the `XPos` of the sticker will be in px; for example, `100px` means that `XPos` is 100 px.</li>
-Default value: 0 px.
-     * @param string $YPos The vertical position of the origin of the sticker relative to the origin of the canvas. % and px formats are supported:
-<li>If the string ends in %, the `YPos` of the sticker will be at the position of the specified percentage of the canvas height; for example, `10%` means that `YPos` is 10% of the canvas height.</li>
-<li>If the string ends in px, the `YPos` of the sticker will be in px; for example, `100px` means that `YPos` is 100 px.</li>
-Default value: 0 px.
-     * @param string $Width Sticker width. % and px formats are supported:
-<li>If the string ends in %, the `Width` of the sticker will be the specified percentage of the canvas width; for example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If the string ends in px, the `Width` of the sticker will be in px; for example, `100px` means that `Width` is 100 px.</li>
-<li>If both `Width` and `Height` are empty, then they will be the `Width` and `Height` of the sticker material, respectively.</li>
-<li>If `Width` is empty (0), but `Height` is not empty, `Width` will be proportionally scaled.</li>
-<li>If `Width` is not empty, but `Height` is empty, `Height` will be proportionally scaled.</li>
-     * @param string $Height Sticker height. % and px formats are supported:
-<li>If the string ends in %, the `Height` of the sticker will be the specified percentage of the canvas height; for example, `10%` means that `Height` is 10% of the canvas height.</li>
-<li>If the string ends in px, the `Height` of the sticker will be in px; for example, `100px` means that `Height` is 100 px.</li>
-<li>If both `Width` and `Height` are empty, then they will be the `Width` and `Height` of the sticker material, respectively.</li>
-<li>If `Width` is empty, but `Height` is not empty, `Width` will be proportionally scaled.</li>
-<li>If `Width` is not empty, but `Height` is empty, `Height` will be proportionally scaled.</li>
-     * @param array $ImageOperations Operation on sticker such as image rotation.
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>Center: The coordinate origin is the central position, such as the center of canvas.</li>
+Default: Center.
+     * @param string $XPos Horizontal position of the texture origin relative to the canvas origin, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the texture XPos is at a specified percentage of the canvas width. For example, 10% means the XPos is at 10% of the canvas width.</li><li>If a string ends with px, it indicates that the texture XPos is in pixels. For example, 100px means the XPos is 100 pixels.</li>
+Default value: 0px.
+     * @param string $YPos Vertical position of the texture origin from the canvas origin. Supports two formats: % and px.
+<li>When a string ends with %, it means the texture YPos is at the specified percentage of the canvas height. For example, 10% means the YPos is 10% of the canvas height.</li>
+<li>If a string ends with px, it means the texture YPos unit is pixel. For example, 100px means YPos is 100 pixels.</li>
+Default value: 0px.
+     * @param string $Width Width of a sticker, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Width` of a sticker is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
+<li>If a string ends with px, it means the texture Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
+<li>If both Width and Height are empty, the width and height of the texture material itself will be used.</li>
+<li>If Width is 0 but Height is not, the width will be proportionally scaled.</li>
+<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+     * @param string $Height Height of a sticker, supporting two formats: % and px.
+<li>If a string ends with %, it indicates that the `Height` of a sticker is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
+<li>If a string ends with px, it means the texture Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
+<li>If both Width and Height are empty, the width and height of the texture material itself will be used.</li>
+<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
+<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+     * @param array $ImageOperations Operation performed on the texture, such as image rotation.
      */
     function __construct()
     {

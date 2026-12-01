@@ -20,34 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDatahubTopics request structure.
  *
- * @method string getSearchWord() Obtain Keyword for query
- * @method void setSearchWord(string $SearchWord) Set Keyword for query
- * @method integer getOffset() Obtain Query offset, which defaults to `0`.
- * @method void setOffset(integer $Offset) Set Query offset, which defaults to `0`.
- * @method integer getLimit() Obtain Maximum number of results to be returned in this request. Default value: `50`. Maximum value: `50`.
- * @method void setLimit(integer $Limit) Set Maximum number of results to be returned in this request. Default value: `50`. Maximum value: `50`.
+ * @method string getSearchWord() Obtain <p>Search term</p><p>Performs fuzzy matching on the Name, TopicName, or TopicId field.</p>
+ * @method void setSearchWord(string $SearchWord) Set <p>Search term</p><p>Performs fuzzy matching on the Name, TopicName, or TopicId field.</p>
+ * @method integer getOffset() Obtain <p>Offset position of this page, defaults to 0</p>
+ * @method void setOffset(integer $Offset) Set <p>Offset position of this page, defaults to 0</p>
+ * @method integer getLimit() Obtain <p>Maximum number of returned results this time</p><p>Value ranges from 1 to 100</p><p>Default value: 20</p>
+ * @method void setLimit(integer $Limit) Set <p>Maximum number of returned results this time</p><p>Value ranges from 1 to 100</p><p>Default value: 20</p>
+ * @method boolean getQueryFromConnectResource() Obtain <p>Whether to query the topic list from the connection query</p><p>Default value: false</p>
+ * @method void setQueryFromConnectResource(boolean $QueryFromConnectResource) Set <p>Whether to query the topic list from the connection query</p><p>Default value: false</p>
+ * @method string getConnectResourceId() Obtain <p>Connection ID.</p>
+ * @method void setConnectResourceId(string $ConnectResourceId) Set <p>Connection ID.</p>
+ * @method string getTopicRegularExpression() Obtain <p>topic resource expression</p>
+ * @method void setTopicRegularExpression(string $TopicRegularExpression) Set <p>topic resource expression</p>
  */
 class DescribeDatahubTopicsRequest extends AbstractModel
 {
     /**
-     * @var string Keyword for query
+     * @var string <p>Search term</p><p>Performs fuzzy matching on the Name, TopicName, or TopicId field.</p>
      */
     public $SearchWord;
 
     /**
-     * @var integer Query offset, which defaults to `0`.
+     * @var integer <p>Offset position of this page, defaults to 0</p>
      */
     public $Offset;
 
     /**
-     * @var integer Maximum number of results to be returned in this request. Default value: `50`. Maximum value: `50`.
+     * @var integer <p>Maximum number of returned results this time</p><p>Value ranges from 1 to 100</p><p>Default value: 20</p>
      */
     public $Limit;
 
     /**
-     * @param string $SearchWord Keyword for query
-     * @param integer $Offset Query offset, which defaults to `0`.
-     * @param integer $Limit Maximum number of results to be returned in this request. Default value: `50`. Maximum value: `50`.
+     * @var boolean <p>Whether to query the topic list from the connection query</p><p>Default value: false</p>
+     */
+    public $QueryFromConnectResource;
+
+    /**
+     * @var string <p>Connection ID.</p>
+     */
+    public $ConnectResourceId;
+
+    /**
+     * @var string <p>topic resource expression</p>
+     */
+    public $TopicRegularExpression;
+
+    /**
+     * @param string $SearchWord <p>Search term</p><p>Performs fuzzy matching on the Name, TopicName, or TopicId field.</p>
+     * @param integer $Offset <p>Offset position of this page, defaults to 0</p>
+     * @param integer $Limit <p>Maximum number of returned results this time</p><p>Value ranges from 1 to 100</p><p>Default value: 20</p>
+     * @param boolean $QueryFromConnectResource <p>Whether to query the topic list from the connection query</p><p>Default value: false</p>
+     * @param string $ConnectResourceId <p>Connection ID.</p>
+     * @param string $TopicRegularExpression <p>topic resource expression</p>
      */
     function __construct()
     {
@@ -72,6 +96,18 @@ class DescribeDatahubTopicsRequest extends AbstractModel
 
         if (array_key_exists("Limit",$param) and $param["Limit"] !== null) {
             $this->Limit = $param["Limit"];
+        }
+
+        if (array_key_exists("QueryFromConnectResource",$param) and $param["QueryFromConnectResource"] !== null) {
+            $this->QueryFromConnectResource = $param["QueryFromConnectResource"];
+        }
+
+        if (array_key_exists("ConnectResourceId",$param) and $param["ConnectResourceId"] !== null) {
+            $this->ConnectResourceId = $param["ConnectResourceId"];
+        }
+
+        if (array_key_exists("TopicRegularExpression",$param) and $param["TopicRegularExpression"] !== null) {
+            $this->TopicRegularExpression = $param["TopicRegularExpression"];
         }
     }
 }

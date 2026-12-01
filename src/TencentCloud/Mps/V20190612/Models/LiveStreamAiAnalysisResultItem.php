@@ -18,20 +18,24 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Live stream AI analysis result.
  *
  * @method string getType() Obtain Result type. Valid values:
 <li>SegmentRecognition: video splitting.</li>
 <li>Highlight: highlight.</li>
+<li>Description: summary.</li>
  * @method void setType(string $Type) Set Result type. Valid values:
 <li>SegmentRecognition: video splitting.</li>
 <li>Highlight: highlight.</li>
- * @method array getSegmentResultSet() Obtain 
- * @method void setSegmentResultSet(array $SegmentResultSet) Set 
+<li>Description: summary.</li>
+ * @method array getSegmentResultSet() Obtain Split result. When `Type` is
+Valid for SegmentRecognition.
+ * @method void setSegmentResultSet(array $SegmentResultSet) Set Split result. When `Type` is
+Valid for SegmentRecognition.
  * @method array getHighlightResultSet() Obtain Highlight result. This field is valid when Type is set to Highlight.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setHighlightResultSet(array $HighlightResultSet) Set Highlight result. This field is valid when Type is set to Highlight.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method LiveAiAnalysisDescriptionItem getDescriptionResult() Obtain Summary result. It is valid when Type is Description.
+ * @method void setDescriptionResult(LiveAiAnalysisDescriptionItem $DescriptionResult) Set Summary result. It is valid when Type is Description.
  */
 class LiveStreamAiAnalysisResultItem extends AbstractModel
 {
@@ -39,27 +43,35 @@ class LiveStreamAiAnalysisResultItem extends AbstractModel
      * @var string Result type. Valid values:
 <li>SegmentRecognition: video splitting.</li>
 <li>Highlight: highlight.</li>
+<li>Description: summary.</li>
      */
     public $Type;
 
     /**
-     * @var array 
+     * @var array Split result. When `Type` is
+Valid for SegmentRecognition.
      */
     public $SegmentResultSet;
 
     /**
      * @var array Highlight result. This field is valid when Type is set to Highlight.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $HighlightResultSet;
+
+    /**
+     * @var LiveAiAnalysisDescriptionItem Summary result. It is valid when Type is Description.
+     */
+    public $DescriptionResult;
 
     /**
      * @param string $Type Result type. Valid values:
 <li>SegmentRecognition: video splitting.</li>
 <li>Highlight: highlight.</li>
-     * @param array $SegmentResultSet 
+<li>Description: summary.</li>
+     * @param array $SegmentResultSet Split result. When `Type` is
+Valid for SegmentRecognition.
      * @param array $HighlightResultSet Highlight result. This field is valid when Type is set to Highlight.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param LiveAiAnalysisDescriptionItem $DescriptionResult Summary result. It is valid when Type is Description.
      */
     function __construct()
     {
@@ -94,6 +106,11 @@ Note: This field may return null, indicating that no valid values can be obtaine
                 $obj->deserialize($value);
                 array_push($this->HighlightResultSet, $obj);
             }
+        }
+
+        if (array_key_exists("DescriptionResult",$param) and $param["DescriptionResult"] !== null) {
+            $this->DescriptionResult = new LiveAiAnalysisDescriptionItem();
+            $this->DescriptionResult->deserialize($param["DescriptionResult"]);
         }
     }
 }

@@ -18,40 +18,40 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Image blurring parameters.
+ * Blur an image.
  *
- * @method string getType() Obtain The blur type. Valid values:
-<li>`Gaussian`</li>
- * @method void setType(string $Type) Set The blur type. Valid values:
-<li>`Gaussian`</li>
- * @method integer getRadius() Obtain The radius of the blur. Value range: 1-50. This parameter is valid if `Type` is `Gaussian`.
- * @method void setRadius(integer $Radius) Set The radius of the blur. Value range: 1-50. This parameter is valid if `Type` is `Gaussian`.
- * @method integer getSigma() Obtain The standard deviation of the Gaussian distribution, which must be greater than 0. This parameter is valid if `Type` is `Gaussian`.
- * @method void setSigma(integer $Sigma) Set The standard deviation of the Gaussian distribution, which must be greater than 0. This parameter is valid if `Type` is `Gaussian`.
+ * @method string getType() Obtain Operation type for blurry images. Optional modes:
+<li>Gaussian: Gaussian blur.</li>
+ * @method void setType(string $Type) Set Operation type for blurry images. Optional modes:
+<li>Gaussian: Gaussian blur.</li>
+ * @method integer getRadius() Obtain Blur radius. Value range: 1-50. This field is valid when Type is Gaussian.
+ * @method void setRadius(integer $Radius) Set Blur radius. Value range: 1-50. This field is valid when Type is Gaussian.
+ * @method integer getSigma() Obtain Standard deviation of the normal distribution. Must be greater than 0. This field is valid when the value of Type is Gaussian.
+ * @method void setSigma(integer $Sigma) Set Standard deviation of the normal distribution. Must be greater than 0. This field is valid when the value of Type is Gaussian.
  */
 class ImageBlur extends AbstractModel
 {
     /**
-     * @var string The blur type. Valid values:
-<li>`Gaussian`</li>
+     * @var string Operation type for blurry images. Optional modes:
+<li>Gaussian: Gaussian blur.</li>
      */
     public $Type;
 
     /**
-     * @var integer The radius of the blur. Value range: 1-50. This parameter is valid if `Type` is `Gaussian`.
+     * @var integer Blur radius. Value range: 1-50. This field is valid when Type is Gaussian.
      */
     public $Radius;
 
     /**
-     * @var integer The standard deviation of the Gaussian distribution, which must be greater than 0. This parameter is valid if `Type` is `Gaussian`.
+     * @var integer Standard deviation of the normal distribution. Must be greater than 0. This field is valid when the value of Type is Gaussian.
      */
     public $Sigma;
 
     /**
-     * @param string $Type The blur type. Valid values:
-<li>`Gaussian`</li>
-     * @param integer $Radius The radius of the blur. Value range: 1-50. This parameter is valid if `Type` is `Gaussian`.
-     * @param integer $Sigma The standard deviation of the Gaussian distribution, which must be greater than 0. This parameter is valid if `Type` is `Gaussian`.
+     * @param string $Type Operation type for blurry images. Optional modes:
+<li>Gaussian: Gaussian blur.</li>
+     * @param integer $Radius Blur radius. Value range: 1-50. This field is valid when Type is Gaussian.
+     * @param integer $Sigma Standard deviation of the normal distribution. Must be greater than 0. This field is valid when the value of Type is Gaussian.
      */
     function __construct()
     {

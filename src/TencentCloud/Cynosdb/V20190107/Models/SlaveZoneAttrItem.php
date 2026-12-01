@@ -18,12 +18,14 @@ namespace TencentCloud\Cynosdb\V20190107\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Availability zone attribute item
  *
  * @method string getZone() Obtain Availability zone
  * @method void setZone(string $Zone) Set Availability zone
- * @method string getBinlogSyncWay() Obtain binlog synchronization mode.
- * @method void setBinlogSyncWay(string $BinlogSyncWay) Set binlog synchronization mode.
+ * @method string getBinlogSyncWay() Obtain binlog synchronization mode
+ * @method void setBinlogSyncWay(string $BinlogSyncWay) Set binlog synchronization mode
+ * @method integer getSemiSyncTimeout() Obtain Semi-sync timeout period, in milliseconds.
+ * @method void setSemiSyncTimeout(integer $SemiSyncTimeout) Set Semi-sync timeout period, in milliseconds.
  */
 class SlaveZoneAttrItem extends AbstractModel
 {
@@ -33,13 +35,19 @@ class SlaveZoneAttrItem extends AbstractModel
     public $Zone;
 
     /**
-     * @var string binlog synchronization mode.
+     * @var string binlog synchronization mode
      */
     public $BinlogSyncWay;
 
     /**
+     * @var integer Semi-sync timeout period, in milliseconds.
+     */
+    public $SemiSyncTimeout;
+
+    /**
      * @param string $Zone Availability zone
-     * @param string $BinlogSyncWay binlog synchronization mode.
+     * @param string $BinlogSyncWay binlog synchronization mode
+     * @param integer $SemiSyncTimeout Semi-sync timeout period, in milliseconds.
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class SlaveZoneAttrItem extends AbstractModel
 
         if (array_key_exists("BinlogSyncWay",$param) and $param["BinlogSyncWay"] !== null) {
             $this->BinlogSyncWay = $param["BinlogSyncWay"];
+        }
+
+        if (array_key_exists("SemiSyncTimeout",$param) and $param["SemiSyncTimeout"] !== null) {
+            $this->SemiSyncTimeout = $param["SemiSyncTimeout"];
         }
     }
 }

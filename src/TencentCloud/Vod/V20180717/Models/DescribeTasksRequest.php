@@ -20,82 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeTasks request structure.
  *
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getStatus() Obtain Filter: Task status. Valid values: WAITING (waiting), PROCESSING (processing), FINISH (completed).
- * @method void setStatus(string $Status) Set Filter: Task status. Valid values: WAITING (waiting), PROCESSING (processing), FINISH (completed).
- * @method string getFileId() Obtain Filter: file ID.
- * @method void setFileId(string $FileId) Set Filter: file ID.
- * @method TimeRange getCreateTime() Obtain Filter: task creation time.
- * @method void setCreateTime(TimeRange $CreateTime) Set Filter: task creation time.
- * @method TimeRange getFinishTime() Obtain Filter: task end time.
- * @method void setFinishTime(TimeRange $FinishTime) Set Filter: task end time.
- * @method SortBy getSort() Obtain Sort field. Valid values:
-<li>`CreateTime`: task creation time</li>
-<li>`FinishTime`: task end time</li>
- * @method void setSort(SortBy $Sort) Set Sort field. Valid values:
-<li>`CreateTime`: task creation time</li>
-<li>`FinishTime`: task end time</li>
- * @method integer getLimit() Obtain Number of entries to be returned. Default value: 10. Maximum value: 100.
- * @method void setLimit(integer $Limit) Set Number of entries to be returned. Default value: 10. Maximum value: 100.
- * @method string getScrollToken() Obtain Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.
- * @method void setScrollToken(string $ScrollToken) Set Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.
+ * @method integer getSubAppId() Obtain <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled in as the application ID.</b></p>
+ * @method void setSubAppId(integer $SubAppId) Set <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled in as the application ID.</b></p>
+ * @method string getStatus() Obtain <p>Filter criteria: task status. Available values: WAITING, PROCESSING, FINISH.</p>
+ * @method void setStatus(string $Status) Set <p>Filter criteria: task status. Available values: WAITING, PROCESSING, FINISH.</p>
+ * @method string getFileId() Obtain <p>Filtering Conditions: file ID.</p>
+ * @method void setFileId(string $FileId) Set <p>Filtering Conditions: file ID.</p>
+ * @method TimeRange getCreateTime() Obtain <p>Filter condition: task creation time.</p>
+ * @method void setCreateTime(TimeRange $CreateTime) Set <p>Filter condition: task creation time.</p>
+ * @method TimeRange getFinishTime() Obtain <p>Filter condition: task end time.</p>
+ * @method void setFinishTime(TimeRange $FinishTime) Set <p>Filter condition: task end time.</p>
+ * @method SortBy getSort() Obtain <p>Sorting method. Sort.Field options:</p><li> CreateTime: task creation time.</li><li>FinishTime: task end time.</li>
+ * @method void setSort(SortBy $Sort) Set <p>Sorting method. Sort.Field options:</p><li> CreateTime: task creation time.</li><li>FinishTime: task end time.</li>
+ * @method integer getLimit() Obtain <p>Number of returned entries. Default value: 10. Maximum value: 100.</p>
+ * @method void setLimit(integer $Limit) Set <p>Number of returned entries. Default value: 10. Maximum value: 100.</p>
+ * @method string getScrollToken() Obtain <p>Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.</p>
+ * @method void setScrollToken(string $ScrollToken) Set <p>Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.</p>
  */
 class DescribeTasksRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled in as the application ID.</b></p>
      */
     public $SubAppId;
 
     /**
-     * @var string Filter: Task status. Valid values: WAITING (waiting), PROCESSING (processing), FINISH (completed).
+     * @var string <p>Filter criteria: task status. Available values: WAITING, PROCESSING, FINISH.</p>
      */
     public $Status;
 
     /**
-     * @var string Filter: file ID.
+     * @var string <p>Filtering Conditions: file ID.</p>
      */
     public $FileId;
 
     /**
-     * @var TimeRange Filter: task creation time.
+     * @var TimeRange <p>Filter condition: task creation time.</p>
      */
     public $CreateTime;
 
     /**
-     * @var TimeRange Filter: task end time.
+     * @var TimeRange <p>Filter condition: task end time.</p>
      */
     public $FinishTime;
 
     /**
-     * @var SortBy Sort field. Valid values:
-<li>`CreateTime`: task creation time</li>
-<li>`FinishTime`: task end time</li>
+     * @var SortBy <p>Sorting method. Sort.Field options:</p><li> CreateTime: task creation time.</li><li>FinishTime: task end time.</li>
      */
     public $Sort;
 
     /**
-     * @var integer Number of entries to be returned. Default value: 10. Maximum value: 100.
+     * @var integer <p>Number of returned entries. Default value: 10. Maximum value: 100.</p>
      */
     public $Limit;
 
     /**
-     * @var string Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.
+     * @var string <p>Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.</p>
      */
     public $ScrollToken;
 
     /**
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $Status Filter: Task status. Valid values: WAITING (waiting), PROCESSING (processing), FINISH (completed).
-     * @param string $FileId Filter: file ID.
-     * @param TimeRange $CreateTime Filter: task creation time.
-     * @param TimeRange $FinishTime Filter: task end time.
-     * @param SortBy $Sort Sort field. Valid values:
-<li>`CreateTime`: task creation time</li>
-<li>`FinishTime`: task end time</li>
-     * @param integer $Limit Number of entries to be returned. Default value: 10. Maximum value: 100.
-     * @param string $ScrollToken Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.
+     * @param integer $SubAppId <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled in as the application ID.</b></p>
+     * @param string $Status <p>Filter criteria: task status. Available values: WAITING, PROCESSING, FINISH.</p>
+     * @param string $FileId <p>Filtering Conditions: file ID.</p>
+     * @param TimeRange $CreateTime <p>Filter condition: task creation time.</p>
+     * @param TimeRange $FinishTime <p>Filter condition: task end time.</p>
+     * @param SortBy $Sort <p>Sorting method. Sort.Field options:</p><li> CreateTime: task creation time.</li><li>FinishTime: task end time.</li>
+     * @param integer $Limit <p>Number of returned entries. Default value: 10. Maximum value: 100.</p>
+     * @param string $ScrollToken <p>Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.</p>
      */
     function __construct()
     {

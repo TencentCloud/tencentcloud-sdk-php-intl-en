@@ -20,26 +20,30 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteCfsSnapshot request structure.
  *
- * @method string getSnapshotId() Obtain File system snapshot ID
- * @method void setSnapshotId(string $SnapshotId) Set File system snapshot ID
- * @method array getSnapshotIds() Obtain The list of the IDs of the file system snapshots to be deleted. At least one of `SnapshotId` and `SnapshotIds` must be specified.
- * @method void setSnapshotIds(array $SnapshotIds) Set The list of the IDs of the file system snapshots to be deleted. At least one of `SnapshotId` and `SnapshotIds` must be specified.
+ * @method string getSnapshotId() Obtain Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
+ * @method void setSnapshotId(string $SnapshotId) Set Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
+ * @method array getSnapshotIds() Obtain List of file system snapshot IDs to delete. Fill in at least one of the snapshot ID and ID list.
+Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
+ * @method void setSnapshotIds(array $SnapshotIds) Set List of file system snapshot IDs to delete. Fill in at least one of the snapshot ID and ID list.
+Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
  */
 class DeleteCfsSnapshotRequest extends AbstractModel
 {
     /**
-     * @var string File system snapshot ID
+     * @var string Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
      */
     public $SnapshotId;
 
     /**
-     * @var array The list of the IDs of the file system snapshots to be deleted. At least one of `SnapshotId` and `SnapshotIds` must be specified.
+     * @var array List of file system snapshot IDs to delete. Fill in at least one of the snapshot ID and ID list.
+Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
      */
     public $SnapshotIds;
 
     /**
-     * @param string $SnapshotId File system snapshot ID
-     * @param array $SnapshotIds The list of the IDs of the file system snapshots to be deleted. At least one of `SnapshotId` and `SnapshotIds` must be specified.
+     * @param string $SnapshotId Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
+     * @param array $SnapshotIds List of file system snapshot IDs to delete. Fill in at least one of the snapshot ID and ID list.
+Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
      */
     function __construct()
     {

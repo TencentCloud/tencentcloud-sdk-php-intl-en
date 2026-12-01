@@ -20,53 +20,53 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Audio gain adjustment parameter
  *
- * @method integer getMute() Obtain Whether to mute. Valid values: 0, 1.
-<li>0: not muted.</li>
-<li>1: muted.</li>
+ * @method integer getMute() Obtain Whether to mute. Value range: 0 or 1.
+<li>0 means unmuted.</li>
+<li>1 means mute.</li>
 Default value: 0.
- * @method void setMute(integer $Mute) Set Whether to mute. Valid values: 0, 1.
-<li>0: not muted.</li>
-<li>1: muted.</li>
+ * @method void setMute(integer $Mute) Set Whether to mute. Value range: 0 or 1.
+<li>0 means unmuted.</li>
+<li>1 means mute.</li>
 Default value: 0.
  * @method float getGain() Obtain Audio gain. Value range: 0-10.
-<li>If the value is greater than 1, the volume will be increased.</li>
-<li>If the value is smaller than 1, the volume will be decreased.</li>
-<li>0 and 1: no change.</li>
+<li>A value greater than 1 means volume increase.</li>
+<li>Less than 1 means low volume.</li>
+<li>0 and 1: means do not change.</li>
 Default value: 0.
  * @method void setGain(float $Gain) Set Audio gain. Value range: 0-10.
-<li>If the value is greater than 1, the volume will be increased.</li>
-<li>If the value is smaller than 1, the volume will be decreased.</li>
-<li>0 and 1: no change.</li>
+<li>A value greater than 1 means volume increase.</li>
+<li>Less than 1 means low volume.</li>
+<li>0 and 1: means do not change.</li>
 Default value: 0.
  */
 class AudioVolumeParam extends AbstractModel
 {
     /**
-     * @var integer Whether to mute. Valid values: 0, 1.
-<li>0: not muted.</li>
-<li>1: muted.</li>
+     * @var integer Whether to mute. Value range: 0 or 1.
+<li>0 means unmuted.</li>
+<li>1 means mute.</li>
 Default value: 0.
      */
     public $Mute;
 
     /**
      * @var float Audio gain. Value range: 0-10.
-<li>If the value is greater than 1, the volume will be increased.</li>
-<li>If the value is smaller than 1, the volume will be decreased.</li>
-<li>0 and 1: no change.</li>
+<li>A value greater than 1 means volume increase.</li>
+<li>Less than 1 means low volume.</li>
+<li>0 and 1: means do not change.</li>
 Default value: 0.
      */
     public $Gain;
 
     /**
-     * @param integer $Mute Whether to mute. Valid values: 0, 1.
-<li>0: not muted.</li>
-<li>1: muted.</li>
+     * @param integer $Mute Whether to mute. Value range: 0 or 1.
+<li>0 means unmuted.</li>
+<li>1 means mute.</li>
 Default value: 0.
      * @param float $Gain Audio gain. Value range: 0-10.
-<li>If the value is greater than 1, the volume will be increased.</li>
-<li>If the value is smaller than 1, the volume will be decreased.</li>
-<li>0 and 1: no change.</li>
+<li>A value greater than 1 means volume increase.</li>
+<li>Less than 1 means low volume.</li>
+<li>0 and 1: means do not change.</li>
 Default value: 0.
      */
     function __construct()

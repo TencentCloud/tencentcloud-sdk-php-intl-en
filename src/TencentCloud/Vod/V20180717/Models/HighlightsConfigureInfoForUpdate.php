@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameter of an intelligent highlight generating task
+ * Intelligent highlight task control parameters
  *
- * @method string getSwitch() Obtain Switch of an intelligent highlight generating task. Valid values:
-<li>ON: enable an intelligent highlight generating task;</li>
-<li>OFF: disable an intelligent highlight generating task.</li>
- * @method void setSwitch(string $Switch) Set Switch of an intelligent highlight generating task. Valid values:
-<li>ON: enable an intelligent highlight generating task;</li>
-<li>OFF: disable an intelligent highlight generating task.</li>
+ * @method string getSwitch() Obtain Intelligent highlight task switch. Value range:
+<li>ON: enable the intelligent highlight task;</li>
+<li>OFF: disables the intelligent highlight task.</li>
+ * @method void setSwitch(string $Switch) Set Intelligent highlight task switch. Value range:
+<li>ON: enable the intelligent highlight task;</li>
+<li>OFF: disables the intelligent highlight task.</li>
  */
 class HighlightsConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var string Switch of an intelligent highlight generating task. Valid values:
-<li>ON: enable an intelligent highlight generating task;</li>
-<li>OFF: disable an intelligent highlight generating task.</li>
+     * @var string Intelligent highlight task switch. Value range:
+<li>ON: enable the intelligent highlight task;</li>
+<li>OFF: disables the intelligent highlight task.</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Switch of an intelligent highlight generating task. Valid values:
-<li>ON: enable an intelligent highlight generating task;</li>
-<li>OFF: disable an intelligent highlight generating task.</li>
+     * @param string $Switch Intelligent highlight task switch. Value range:
+<li>ON: enable the intelligent highlight task;</li>
+<li>OFF: disables the intelligent highlight task.</li>
      */
     function __construct()
     {

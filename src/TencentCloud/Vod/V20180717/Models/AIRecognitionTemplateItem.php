@@ -18,67 +18,51 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Video content recognition template details.
+ * Description of the video content recognition template
  *
- * @method integer getDefinition() Obtain Unique ID of video content recognition template.
- * @method void setDefinition(integer $Definition) Set Unique ID of video content recognition template.
+ * @method integer getDefinition() Obtain Unique ID of the video content recognition template.
+ * @method void setDefinition(integer $Definition) Set Unique ID of the video content recognition template.
  * @method string getName() Obtain Video content recognition template name.
  * @method void setName(string $Name) Set Video content recognition template name.
- * @method string getComment() Obtain Video content recognition template description.
- * @method void setComment(string $Comment) Set Video content recognition template description.
- * @method string getType() Obtain Template type, values:
-<li>Preset: system preset template;</li>
-<li>Custom: user-defined template.</li>
- * @method void setType(string $Type) Set Template type, values:
-<li>Preset: system preset template;</li>
-<li>Custom: user-defined template.</li>
- * @method HeadTailConfigureInfo getHeadTailConfigure() Obtain Control parameter of opening and closing credits recognition.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setHeadTailConfigure(HeadTailConfigureInfo $HeadTailConfigure) Set Control parameter of opening and closing credits recognition.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method SegmentConfigureInfo getSegmentConfigure() Obtain Control parameter of splitting recognition.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setSegmentConfigure(SegmentConfigureInfo $SegmentConfigure) Set Control parameter of splitting recognition.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method string getComment() Obtain Description of the video content recognition template.
+ * @method void setComment(string $Comment) Set Description of the video content recognition template.
+ * @method string getType() Obtain Template type. Valid values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
+ * @method void setType(string $Type) Set Template type. Valid values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
+ * @method HeadTailConfigureInfo getHeadTailConfigure() Obtain Head and tail recognition control parameters.
+ * @method void setHeadTailConfigure(HeadTailConfigureInfo $HeadTailConfigure) Set Head and tail recognition control parameters.
+ * @method SegmentConfigureInfo getSegmentConfigure() Obtain Segmentation recognition control parameter.
+ * @method void setSegmentConfigure(SegmentConfigureInfo $SegmentConfigure) Set Segmentation recognition control parameter.
  * @method FaceConfigureInfo getFaceConfigure() Obtain Face recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
  * @method void setFaceConfigure(FaceConfigureInfo $FaceConfigure) Set Face recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method OcrFullTextConfigureInfo getOcrFullTextConfigure() Obtain Full text recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setOcrFullTextConfigure(OcrFullTextConfigureInfo $OcrFullTextConfigure) Set Full text recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method OcrWordsConfigureInfo getOcrWordsConfigure() Obtain Text keyword recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setOcrWordsConfigure(OcrWordsConfigureInfo $OcrWordsConfigure) Set Text keyword recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AsrFullTextConfigureInfo getAsrFullTextConfigure() Obtain Full speech recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAsrFullTextConfigure(AsrFullTextConfigureInfo $AsrFullTextConfigure) Set Full speech recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AsrWordsConfigureInfo getAsrWordsConfigure() Obtain Speech keyword recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAsrWordsConfigure(AsrWordsConfigureInfo $AsrWordsConfigure) Set Speech keyword recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AsrTranslateConfigureInfo getAsrTranslateConfigure() Obtain Voice translation control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAsrTranslateConfigure(AsrTranslateConfigureInfo $AsrTranslateConfigure) Set Voice translation control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method ObjectConfigureInfo getObjectConfigure() Obtain Control parameter of object recognition.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setObjectConfigure(ObjectConfigureInfo $ObjectConfigure) Set Control parameter of object recognition.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method float getScreenshotInterval() Obtain Screencapturing interval in seconds.
- * @method void setScreenshotInterval(float $ScreenshotInterval) Set Screencapturing interval in seconds.
- * @method string getCreateTime() Obtain Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setCreateTime(string $CreateTime) Set Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method string getUpdateTime() Obtain Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setUpdateTime(string $UpdateTime) Set Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method OcrFullTextConfigureInfo getOcrFullTextConfigure() Obtain Text full-text recognition control parameters.
+ * @method void setOcrFullTextConfigure(OcrFullTextConfigureInfo $OcrFullTextConfigure) Set Text full-text recognition control parameters.
+ * @method OcrWordsConfigureInfo getOcrWordsConfigure() Obtain Text keyword recognition control parameters.
+ * @method void setOcrWordsConfigure(OcrWordsConfigureInfo $OcrWordsConfigure) Set Text keyword recognition control parameters.
+ * @method AsrFullTextConfigureInfo getAsrFullTextConfigure() Obtain Voice full-text recognition control parameters.
+<font color=red>Note: This parameter is no longer maintained. We recommend using the AsrTranslateConfigure parameter to initiate speech translation recognition (when DstLanguage is not specified or is an empty string, no translation is performed, and the billing item is the same as full speech recognition).</font>
+ * @method void setAsrFullTextConfigure(AsrFullTextConfigureInfo $AsrFullTextConfigure) Set Voice full-text recognition control parameters.
+<font color=red>Note: This parameter is no longer maintained. We recommend using the AsrTranslateConfigure parameter to initiate speech translation recognition (when DstLanguage is not specified or is an empty string, no translation is performed, and the billing item is the same as full speech recognition).</font>
+ * @method AsrWordsConfigureInfo getAsrWordsConfigure() Obtain Voice keyword recognition control parameters.
+ * @method void setAsrWordsConfigure(AsrWordsConfigureInfo $AsrWordsConfigure) Set Voice keyword recognition control parameters.
+ * @method AsrTranslateConfigureInfo getAsrTranslateConfigure() Obtain Speech translation recognition control parameters.
+ * @method void setAsrTranslateConfigure(AsrTranslateConfigureInfo $AsrTranslateConfigure) Set Speech translation recognition control parameters.
+ * @method ObjectConfigureInfo getObjectConfigure() Obtain Object recognition control parameters.
+ * @method void setObjectConfigure(ObjectConfigureInfo $ObjectConfigure) Set Object recognition control parameters.
+ * @method float getScreenshotInterval() Obtain Screenshot time interval in seconds.
+ * @method void setScreenshotInterval(float $ScreenshotInterval) Set Screenshot time interval in seconds.
+ * @method string getCreateTime() Obtain Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setCreateTime(string $CreateTime) Set Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getUpdateTime() Obtain Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setUpdateTime(string $UpdateTime) Set Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class AIRecognitionTemplateItem extends AbstractModel
 {
     /**
-     * @var integer Unique ID of video content recognition template.
+     * @var integer Unique ID of the video content recognition template.
      */
     public $Definition;
 
@@ -88,114 +72,98 @@ class AIRecognitionTemplateItem extends AbstractModel
     public $Name;
 
     /**
-     * @var string Video content recognition template description.
+     * @var string Description of the video content recognition template.
      */
     public $Comment;
 
     /**
-     * @var string Template type, values:
-<li>Preset: system preset template;</li>
-<li>Custom: user-defined template.</li>
+     * @var string Template type. Valid values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
      */
     public $Type;
 
     /**
-     * @var HeadTailConfigureInfo Control parameter of opening and closing credits recognition.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var HeadTailConfigureInfo Head and tail recognition control parameters.
      */
     public $HeadTailConfigure;
 
     /**
-     * @var SegmentConfigureInfo Control parameter of splitting recognition.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var SegmentConfigureInfo Segmentation recognition control parameter.
      */
     public $SegmentConfigure;
 
     /**
      * @var FaceConfigureInfo Face recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     public $FaceConfigure;
 
     /**
-     * @var OcrFullTextConfigureInfo Full text recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var OcrFullTextConfigureInfo Text full-text recognition control parameters.
      */
     public $OcrFullTextConfigure;
 
     /**
-     * @var OcrWordsConfigureInfo Text keyword recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var OcrWordsConfigureInfo Text keyword recognition control parameters.
      */
     public $OcrWordsConfigure;
 
     /**
-     * @var AsrFullTextConfigureInfo Full speech recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AsrFullTextConfigureInfo Voice full-text recognition control parameters.
+<font color=red>Note: This parameter is no longer maintained. We recommend using the AsrTranslateConfigure parameter to initiate speech translation recognition (when DstLanguage is not specified or is an empty string, no translation is performed, and the billing item is the same as full speech recognition).</font>
      */
     public $AsrFullTextConfigure;
 
     /**
-     * @var AsrWordsConfigureInfo Speech keyword recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AsrWordsConfigureInfo Voice keyword recognition control parameters.
      */
     public $AsrWordsConfigure;
 
     /**
-     * @var AsrTranslateConfigureInfo Voice translation control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var AsrTranslateConfigureInfo Speech translation recognition control parameters.
      */
     public $AsrTranslateConfigure;
 
     /**
-     * @var ObjectConfigureInfo Control parameter of object recognition.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var ObjectConfigureInfo Object recognition control parameters.
      */
     public $ObjectConfigure;
 
     /**
-     * @var float Screencapturing interval in seconds.
+     * @var float Screenshot time interval in seconds.
      */
     public $ScreenshotInterval;
 
     /**
-     * @var string Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $CreateTime;
 
     /**
-     * @var string Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $UpdateTime;
 
     /**
-     * @param integer $Definition Unique ID of video content recognition template.
+     * @param integer $Definition Unique ID of the video content recognition template.
      * @param string $Name Video content recognition template name.
-     * @param string $Comment Video content recognition template description.
-     * @param string $Type Template type, values:
-<li>Preset: system preset template;</li>
-<li>Custom: user-defined template.</li>
-     * @param HeadTailConfigureInfo $HeadTailConfigure Control parameter of opening and closing credits recognition.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param SegmentConfigureInfo $SegmentConfigure Control parameter of splitting recognition.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param string $Comment Description of the video content recognition template.
+     * @param string $Type Template type. Valid values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
+     * @param HeadTailConfigureInfo $HeadTailConfigure Head and tail recognition control parameters.
+     * @param SegmentConfigureInfo $SegmentConfigure Segmentation recognition control parameter.
      * @param FaceConfigureInfo $FaceConfigure Face recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param OcrFullTextConfigureInfo $OcrFullTextConfigure Full text recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param OcrWordsConfigureInfo $OcrWordsConfigure Text keyword recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AsrFullTextConfigureInfo $AsrFullTextConfigure Full speech recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AsrWordsConfigureInfo $AsrWordsConfigure Speech keyword recognition control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AsrTranslateConfigureInfo $AsrTranslateConfigure Voice translation control parameter.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param ObjectConfigureInfo $ObjectConfigure Control parameter of object recognition.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param float $ScreenshotInterval Screencapturing interval in seconds.
-     * @param string $CreateTime Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param string $UpdateTime Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param OcrFullTextConfigureInfo $OcrFullTextConfigure Text full-text recognition control parameters.
+     * @param OcrWordsConfigureInfo $OcrWordsConfigure Text keyword recognition control parameters.
+     * @param AsrFullTextConfigureInfo $AsrFullTextConfigure Voice full-text recognition control parameters.
+<font color=red>Note: This parameter is no longer maintained. We recommend using the AsrTranslateConfigure parameter to initiate speech translation recognition (when DstLanguage is not specified or is an empty string, no translation is performed, and the billing item is the same as full speech recognition).</font>
+     * @param AsrWordsConfigureInfo $AsrWordsConfigure Voice keyword recognition control parameters.
+     * @param AsrTranslateConfigureInfo $AsrTranslateConfigure Speech translation recognition control parameters.
+     * @param ObjectConfigureInfo $ObjectConfigure Object recognition control parameters.
+     * @param float $ScreenshotInterval Screenshot time interval in seconds.
+     * @param string $CreateTime Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $UpdateTime Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

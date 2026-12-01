@@ -18,80 +18,82 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Video retrieval task information
+ * Retrieve video task information
  *
- * @method string getFileId() Obtain File ID
- * @method void setFileId(string $FileId) Set File ID
- * @method string getOriginalStorageClass() Obtain Original storage class
- * @method void setOriginalStorageClass(string $OriginalStorageClass) Set Original storage class
- * @method string getTargetStorageClass() Obtain Target storage class. For temporary retrieval, the target storage class is the same as the original.
- * @method void setTargetStorageClass(string $TargetStorageClass) Set Target storage class. For temporary retrieval, the target storage class is the same as the original.
+ * @method string getFileId() Obtain File ID.
+ * @method void setFileId(string $FileId) Set File ID.
+ * @method string getOriginalStorageClass() Obtain Original storage type of the file.
+ * @method void setOriginalStorageClass(string $OriginalStorageClass) Set Original storage type of the file.
+ * @method string getTargetStorageClass() Obtain Target storage type of the file. For temporary retrieval, the target storage class is the same as the original storage class.
+ * @method void setTargetStorageClass(string $TargetStorageClass) Set Target storage type of the file. For temporary retrieval, the target storage class is the same as the original storage class.
  * @method string getRestoreTier() Obtain Retrieval mode. Valid values:
-<li>Expedited</li>
-<li>Standard</li>
-<li>Bulk</li>
+<li>Expedited: speed mode</li>
+<li>Standard: standard mode</li>
+<li>Bulk: batch mode</li>
  * @method void setRestoreTier(string $RestoreTier) Set Retrieval mode. Valid values:
-<li>Expedited</li>
-<li>Standard</li>
-<li>Bulk</li>
- * @method integer getRestoreDay() Obtain Validity period (days) for a temporary copy. `0` indicates permanent retrieval.
- * @method void setRestoreDay(integer $RestoreDay) Set Validity period (days) for a temporary copy. `0` indicates permanent retrieval.
- * @method integer getStatus() Obtain This field has been disused.
- * @method void setStatus(integer $Status) Set This field has been disused.
- * @method string getMessage() Obtain This field has been disused.
- * @method void setMessage(string $Message) Set This field has been disused.
+<li>Expedited: speed mode</li>
+<li>Standard: standard mode</li>
+<li>Bulk: batch mode</li>
+ * @method integer getRestoreDay() Obtain Temporary retrieval replica validity period in days. For permanent retrieval, the value is 0.
+ * @method void setRestoreDay(integer $RestoreDay) Set Temporary retrieval replica validity period in days. For permanent retrieval, the value is 0.
+ * @method integer getStatus() Obtain Deprecated.
+ * @method void setStatus(integer $Status) Set Deprecated.
+ * @method string getMessage() Obtain Deprecated.
+ * @method void setMessage(string $Message) Set Deprecated.
  */
 class RestoreMediaTask extends AbstractModel
 {
     /**
-     * @var string File ID
+     * @var string File ID.
      */
     public $FileId;
 
     /**
-     * @var string Original storage class
+     * @var string Original storage type of the file.
      */
     public $OriginalStorageClass;
 
     /**
-     * @var string Target storage class. For temporary retrieval, the target storage class is the same as the original.
+     * @var string Target storage type of the file. For temporary retrieval, the target storage class is the same as the original storage class.
      */
     public $TargetStorageClass;
 
     /**
      * @var string Retrieval mode. Valid values:
-<li>Expedited</li>
-<li>Standard</li>
-<li>Bulk</li>
+<li>Expedited: speed mode</li>
+<li>Standard: standard mode</li>
+<li>Bulk: batch mode</li>
      */
     public $RestoreTier;
 
     /**
-     * @var integer Validity period (days) for a temporary copy. `0` indicates permanent retrieval.
+     * @var integer Temporary retrieval replica validity period in days. For permanent retrieval, the value is 0.
      */
     public $RestoreDay;
 
     /**
-     * @var integer This field has been disused.
+     * @var integer Deprecated.
+     * @deprecated
      */
     public $Status;
 
     /**
-     * @var string This field has been disused.
+     * @var string Deprecated.
+     * @deprecated
      */
     public $Message;
 
     /**
-     * @param string $FileId File ID
-     * @param string $OriginalStorageClass Original storage class
-     * @param string $TargetStorageClass Target storage class. For temporary retrieval, the target storage class is the same as the original.
+     * @param string $FileId File ID.
+     * @param string $OriginalStorageClass Original storage type of the file.
+     * @param string $TargetStorageClass Target storage type of the file. For temporary retrieval, the target storage class is the same as the original storage class.
      * @param string $RestoreTier Retrieval mode. Valid values:
-<li>Expedited</li>
-<li>Standard</li>
-<li>Bulk</li>
-     * @param integer $RestoreDay Validity period (days) for a temporary copy. `0` indicates permanent retrieval.
-     * @param integer $Status This field has been disused.
-     * @param string $Message This field has been disused.
+<li>Expedited: speed mode</li>
+<li>Standard: standard mode</li>
+<li>Bulk: batch mode</li>
+     * @param integer $RestoreDay Temporary retrieval replica validity period in days. For permanent retrieval, the value is 0.
+     * @param integer $Status Deprecated.
+     * @param string $Message Deprecated.
      */
     function __construct()
     {

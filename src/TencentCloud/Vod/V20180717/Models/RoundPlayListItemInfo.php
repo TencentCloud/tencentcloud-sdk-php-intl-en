@@ -18,56 +18,56 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Carousel program information
+ * Program information for carousel playback
  *
- * @method string getFileId() Obtain The file ID.
- * @method void setFileId(string $FileId) Set The file ID.
- * @method string getAudioVideoType() Obtain The type of the media played. Valid values:
-<li>`Transcode`: A transcoding output. Because a file may be bound to multiple transcoding templates, you need to specify `Definition` if the type is `Transcode`.</li>
-<li>`Original`: The original file.</li>
-The file must be in HLS format.
- * @method void setAudioVideoType(string $AudioVideoType) Set The type of the media played. Valid values:
-<li>`Transcode`: A transcoding output. Because a file may be bound to multiple transcoding templates, you need to specify `Definition` if the type is `Transcode`.</li>
-<li>`Original`: The original file.</li>
-The file must be in HLS format.
- * @method string getItemId() Obtain ID of the program to be played, assigned by the system.
- * @method void setItemId(string $ItemId) Set ID of the program to be played, assigned by the system.
- * @method integer getDefinition() Obtain The transcoding template to be played is specified. this parameter is required if `audiovideotype` is `transcode`.
- * @method void setDefinition(integer $Definition) Set The transcoding template to be played is specified. this parameter is required if `audiovideotype` is `transcode`.
+ * @method string getFileId() Obtain Media file identifier.
+ * @method void setFileId(string $FileId) Set Media file identifier.
+ * @method string getAudioVideoType() Obtain Played audio and video type. Available values:
+<li>Transcode: transcoding output. There will be multiple templates for transcoding output, and the Definition field must be specified.</li>
+<li>Original: original audio/video.</li>
+The format of Type must be HLS format.
+ * @method void setAudioVideoType(string $AudioVideoType) Set Played audio and video type. Available values:
+<li>Transcode: transcoding output. There will be multiple templates for transcoding output, and the Definition field must be specified.</li>
+<li>Original: original audio/video.</li>
+The format of Type must be HLS format.
+ * @method string getItemId() Obtain Play program ID, assigned by the system.
+ * @method void setItemId(string $ItemId) Set Play program ID, assigned by the system.
+ * @method integer getDefinition() Obtain Specify the transcoding template for playback. This parameter is required when AudioVideoType is Transcode.
+ * @method void setDefinition(integer $Definition) Set Specify the transcoding template for playback. This parameter is required when AudioVideoType is Transcode.
  */
 class RoundPlayListItemInfo extends AbstractModel
 {
     /**
-     * @var string The file ID.
+     * @var string Media file identifier.
      */
     public $FileId;
 
     /**
-     * @var string The type of the media played. Valid values:
-<li>`Transcode`: A transcoding output. Because a file may be bound to multiple transcoding templates, you need to specify `Definition` if the type is `Transcode`.</li>
-<li>`Original`: The original file.</li>
-The file must be in HLS format.
+     * @var string Played audio and video type. Available values:
+<li>Transcode: transcoding output. There will be multiple templates for transcoding output, and the Definition field must be specified.</li>
+<li>Original: original audio/video.</li>
+The format of Type must be HLS format.
      */
     public $AudioVideoType;
 
     /**
-     * @var string ID of the program to be played, assigned by the system.
+     * @var string Play program ID, assigned by the system.
      */
     public $ItemId;
 
     /**
-     * @var integer The transcoding template to be played is specified. this parameter is required if `audiovideotype` is `transcode`.
+     * @var integer Specify the transcoding template for playback. This parameter is required when AudioVideoType is Transcode.
      */
     public $Definition;
 
     /**
-     * @param string $FileId The file ID.
-     * @param string $AudioVideoType The type of the media played. Valid values:
-<li>`Transcode`: A transcoding output. Because a file may be bound to multiple transcoding templates, you need to specify `Definition` if the type is `Transcode`.</li>
-<li>`Original`: The original file.</li>
-The file must be in HLS format.
-     * @param string $ItemId ID of the program to be played, assigned by the system.
-     * @param integer $Definition The transcoding template to be played is specified. this parameter is required if `audiovideotype` is `transcode`.
+     * @param string $FileId Media file identifier.
+     * @param string $AudioVideoType Played audio and video type. Available values:
+<li>Transcode: transcoding output. There will be multiple templates for transcoding output, and the Definition field must be specified.</li>
+<li>Original: original audio/video.</li>
+The format of Type must be HLS format.
+     * @param string $ItemId Play program ID, assigned by the system.
+     * @param integer $Definition Specify the transcoding template for playback. This parameter is required when AudioVideoType is Transcode.
      */
     function __construct()
     {

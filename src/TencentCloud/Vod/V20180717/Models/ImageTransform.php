@@ -18,7 +18,7 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Operation such as image rotation and flipping
+ * Image rotation, flipping, and other operations.
  *
  * @method string getType() Obtain Type. Valid values:
 <li> Rotate: image rotation.</li>
@@ -26,16 +26,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setType(string $Type) Set Type. Valid values:
 <li> Rotate: image rotation.</li>
 <li> Flip: image flipping.</li>
- * @method float getRotateAngle() Obtain Rotation angle of image with its center point as origin. Value range: 0-360. This parameter is valid if `Type` is `Rotate`.
- * @method void setRotateAngle(float $RotateAngle) Set Rotation angle of image with its center point as origin. Value range: 0-360. This parameter is valid if `Type` is `Rotate`.
+ * @method float getRotateAngle() Obtain Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
+ * @method void setRotateAngle(float $RotateAngle) Set Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
  * @method string getFlip() Obtain Image flipping action. Valid values:
-<li>Horizental: horizontal flipping, i.e., horizontally mirrored.</li>
-<li>Vertical: vertical flipping, i.e., vertically mirrored.</li>
-This is valid if `Type` is `Flip`.
+<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
+<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
+Valid when Type is set to Flip.
  * @method void setFlip(string $Flip) Set Image flipping action. Valid values:
-<li>Horizental: horizontal flipping, i.e., horizontally mirrored.</li>
-<li>Vertical: vertical flipping, i.e., vertically mirrored.</li>
-This is valid if `Type` is `Flip`.
+<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
+<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
+Valid when Type is set to Flip.
  */
 class ImageTransform extends AbstractModel
 {
@@ -47,15 +47,15 @@ class ImageTransform extends AbstractModel
     public $Type;
 
     /**
-     * @var float Rotation angle of image with its center point as origin. Value range: 0-360. This parameter is valid if `Type` is `Rotate`.
+     * @var float Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
      */
     public $RotateAngle;
 
     /**
      * @var string Image flipping action. Valid values:
-<li>Horizental: horizontal flipping, i.e., horizontally mirrored.</li>
-<li>Vertical: vertical flipping, i.e., vertically mirrored.</li>
-This is valid if `Type` is `Flip`.
+<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
+<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
+Valid when Type is set to Flip.
      */
     public $Flip;
 
@@ -63,11 +63,11 @@ This is valid if `Type` is `Flip`.
      * @param string $Type Type. Valid values:
 <li> Rotate: image rotation.</li>
 <li> Flip: image flipping.</li>
-     * @param float $RotateAngle Rotation angle of image with its center point as origin. Value range: 0-360. This parameter is valid if `Type` is `Rotate`.
+     * @param float $RotateAngle Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
      * @param string $Flip Image flipping action. Valid values:
-<li>Horizental: horizontal flipping, i.e., horizontally mirrored.</li>
-<li>Vertical: vertical flipping, i.e., vertically mirrored.</li>
-This is valid if `Type` is `Flip`.
+<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
+<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
+Valid when Type is set to Flip.
      */
     function __construct()
     {

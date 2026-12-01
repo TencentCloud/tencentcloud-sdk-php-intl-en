@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setBusinessCodeName(string $BusinessCodeName) Set Product name: The name of a Tencent Cloud product purchased by the user, such as CVM.
  * @method string getProductCodeName() Obtain Subproduct name: The subcategory of a Tencent Cloud product purchased by the user, such as CVM - Standard S1.
  * @method void setProductCodeName(string $ProductCodeName) Set Subproduct name: The subcategory of a Tencent Cloud product purchased by the user, such as CVM - Standard S1.
- * @method string getPayModeName() Obtain Billing mode: The billing mode, which can be monthly subscription or pay-as-you-go.
- * @method void setPayModeName(string $PayModeName) Set Billing mode: The billing mode, which can be monthly subscription or pay-as-you-go.
+ * @method string getPayModeName() Obtain Billing mode: The billing mode, which can be yearly/monthly subscriptionor pay-as-you-go.
+ * @method void setPayModeName(string $PayModeName) Set Billing mode: The billing mode, which can be yearly/monthly subscriptionor pay-as-you-go.
  * @method string getProjectName() Obtain Project Name: The project to which a resource belongs, which is user-designated. If a resource has not been assigned to a project, it will automatically belong to the default project.
  * @method void setProjectName(string $ProjectName) Set Project Name: The project to which a resource belongs, which is user-designated. If a resource has not been assigned to a project, it will automatically belong to the default project.
  * @method string getRegionName() Obtain Region: The region of a resource, e.g. South China (Guangzhou).
@@ -36,10 +36,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setResourceId(string $ResourceId) Set Instance ID: The object ID of a billed resource, such as a CVM instance ID. This object ID may vary due to various forms and contents of resources in different products.
  * @method string getResourceName() Obtain Instance name: The resource name set by the user in the console. If it is not set, it will be empty by default.
  * @method void setResourceName(string $ResourceName) Set Instance name: The resource name set by the user in the console. If it is not set, it will be empty by default.
- * @method string getActionTypeName() Obtain Transaction type, which can be monthly subscription purchase, monthly subscription renewal, pay-as-you-go deduction, etc.
- * @method void setActionTypeName(string $ActionTypeName) Set Transaction type, which can be monthly subscription purchase, monthly subscription renewal, pay-as-you-go deduction, etc.
- * @method string getOrderId() Obtain Order ID: The ID of a monthly subscription order.
- * @method void setOrderId(string $OrderId) Set Order ID: The ID of a monthly subscription order.
+ * @method string getActionTypeName() Obtain Transaction type, which can be yearly/monthly subscription purchase, yearly/monthly subscription renewal, pay-as-you-go deduction, etc.
+ * @method void setActionTypeName(string $ActionTypeName) Set Transaction type, which can be yearly/monthly subscription purchase, yearly/monthly subscription renewal, pay-as-you-go deduction, etc.
+ * @method string getOrderId() Obtain Order ID: The ID of a yearly/monthly subscription order.
+ * @method void setOrderId(string $OrderId) Set Order ID: The ID of a yearly/monthly subscription order.
  * @method string getBillId() Obtain Transaction ID: The ID of a settlement bill.
  * @method void setBillId(string $BillId) Set Transaction ID: The ID of a settlement bill.
  * @method string getPayTime() Obtain Deduction time: The settlement cost deduction time.
@@ -55,47 +55,29 @@ use TencentCloud\Common\AbstractModel;
  * @method string getOperateUin() Obtain Operator account ID: The account or role ID of the operator who purchases or activates a resource.
  * @method void setOperateUin(string $OperateUin) Set Operator account ID: The account or role ID of the operator who purchases or activates a resource.
  * @method array getTags() Obtain Tag information.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setTags(array $Tags) Set Tag information.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getBusinessCode() Obtain Product code.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setBusinessCode(string $BusinessCode) Set Product code.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getProductCode() Obtain Subproduct code.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setProductCode(string $ProductCode) Set Subproduct code.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getActionType() Obtain Transaction type code.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setActionType(string $ActionType) Set Transaction type code.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getRegionId() Obtain Region ID.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setRegionId(string $RegionId) Set Region ID.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getBusinessCode() Obtain Product code
+ * @method void setBusinessCode(string $BusinessCode) Set Product code
+ * @method string getProductCode() Obtain Subproduct code
+ * @method void setProductCode(string $ProductCode) Set Subproduct code
+ * @method string getActionType() Obtain Transaction type code
+ * @method void setActionType(string $ActionType) Set Transaction type code
+ * @method string getRegionId() Obtain Region ID
+ * @method void setRegionId(string $RegionId) Set Region ID
  * @method integer getProjectId() Obtain Project ID.
  * @method void setProjectId(integer $ProjectId) Set Project ID.
- * @method array getPriceInfo() Obtain Price attribute: A set of attributes which will determine the price of a component, apart from unit price and usage duration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setPriceInfo(array $PriceInfo) Set Price attribute: A set of attributes which will determine the price of a component, apart from unit price and usage duration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method BillDetailAssociatedOrder getAssociatedOrder() Obtain Associated transaction document ID: The ID of the document associated with a transaction, such as a write-off order, the original order showing a deduction error during first settlement, a restructured order, or the original purchase order corresponding to a refund order.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAssociatedOrder(BillDetailAssociatedOrder $AssociatedOrder) Set Associated transaction document ID: The ID of the document associated with a transaction, such as a write-off order, the original order showing a deduction error during first settlement, a restructured order, or the original purchase order corresponding to a refund order.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getFormula() Obtain Calculation formula: The detailed calculation formula for a specific transaction type, such as refund or configuration change.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setFormula(string $Formula) Set Calculation formula: The detailed calculation formula for a specific transaction type, such as refund or configuration change.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getFormulaUrl() Obtain Billing rules: Official website links for detailed billing rules of each product.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setFormulaUrl(string $FormulaUrl) Set Billing rules: Official website links for detailed billing rules of each product.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getBillMonth() Obtain Billing monthNote: This field may return null, indicating that no valid values can be obtained.
- * @method void setBillMonth(string $BillMonth) Set Billing monthNote: This field may return null, indicating that no valid values can be obtained.
- * @method string getBillDay() Obtain Billing dayNote: This field may return null, indicating that no valid values can be obtained.
- * @method void setBillDay(string $BillDay) Set Billing dayNote: This field may return null, indicating that no valid values can be obtained.
+ * @method array getPriceInfo() Obtain Price attribute: Other attributes of the component that affect discount pricing besides unit price and duration
+ * @method void setPriceInfo(array $PriceInfo) Set Price attribute: Other attributes of the component that affect discount pricing besides unit price and duration
+ * @method BillDetailAssociatedOrder getAssociatedOrder() Obtain Associated transaction document ID: Document ID associated with this transaction, such as a write-off order, the original order, a resettlement order, or the original purchase order number recorded in a refund order.
+ * @method void setAssociatedOrder(BillDetailAssociatedOrder $AssociatedOrder) Set Associated transaction document ID: Document ID associated with this transaction, such as a write-off order, the original order, a resettlement order, or the original purchase order number recorded in a refund order.
+ * @method string getFormula() Obtain Calculation explanation: A detailed explanation to calculations of billing settlement for special transaction types, such as refund and configuration changes.
+ * @method void setFormula(string $Formula) Set Calculation explanation: A detailed explanation to calculations of billing settlement for special transaction types, such as refund and configuration changes.
+ * @method string getFormulaUrl() Obtain Billing Rules: The detailed billing rules for each product shown in the portal explanation link
+ * @method void setFormulaUrl(string $FormulaUrl) Set Billing Rules: The detailed billing rules for each product shown in the portal explanation link
+ * @method string getBillMonth() Obtain Billing month
+ * @method void setBillMonth(string $BillMonth) Set Billing month
+ * @method string getBillDay() Obtain Billing day
+ * @method void setBillDay(string $BillDay) Set Billing day
  */
 class DistributionBillDetail extends AbstractModel
 {
@@ -110,7 +92,7 @@ class DistributionBillDetail extends AbstractModel
     public $ProductCodeName;
 
     /**
-     * @var string Billing mode: The billing mode, which can be monthly subscription or pay-as-you-go.
+     * @var string Billing mode: The billing mode, which can be yearly/monthly subscriptionor pay-as-you-go.
      */
     public $PayModeName;
 
@@ -140,12 +122,12 @@ class DistributionBillDetail extends AbstractModel
     public $ResourceName;
 
     /**
-     * @var string Transaction type, which can be monthly subscription purchase, monthly subscription renewal, pay-as-you-go deduction, etc.
+     * @var string Transaction type, which can be yearly/monthly subscription purchase, yearly/monthly subscription renewal, pay-as-you-go deduction, etc.
      */
     public $ActionTypeName;
 
     /**
-     * @var string Order ID: The ID of a monthly subscription order.
+     * @var string Order ID: The ID of a yearly/monthly subscription order.
      */
     public $OrderId;
 
@@ -186,31 +168,26 @@ class DistributionBillDetail extends AbstractModel
 
     /**
      * @var array Tag information.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $Tags;
 
     /**
-     * @var string Product code.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Product code
      */
     public $BusinessCode;
 
     /**
-     * @var string Subproduct code.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Subproduct code
      */
     public $ProductCode;
 
     /**
-     * @var string Transaction type code.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Transaction type code
      */
     public $ActionType;
 
     /**
-     * @var string Region ID.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Region ID
      */
     public $RegionId;
 
@@ -220,50 +197,46 @@ Note: This field may return null, indicating that no valid values can be obtaine
     public $ProjectId;
 
     /**
-     * @var array Price attribute: A set of attributes which will determine the price of a component, apart from unit price and usage duration.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array Price attribute: Other attributes of the component that affect discount pricing besides unit price and duration
      */
     public $PriceInfo;
 
     /**
-     * @var BillDetailAssociatedOrder Associated transaction document ID: The ID of the document associated with a transaction, such as a write-off order, the original order showing a deduction error during first settlement, a restructured order, or the original purchase order corresponding to a refund order.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var BillDetailAssociatedOrder Associated transaction document ID: Document ID associated with this transaction, such as a write-off order, the original order, a resettlement order, or the original purchase order number recorded in a refund order.
      */
     public $AssociatedOrder;
 
     /**
-     * @var string Calculation formula: The detailed calculation formula for a specific transaction type, such as refund or configuration change.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Calculation explanation: A detailed explanation to calculations of billing settlement for special transaction types, such as refund and configuration changes.
      */
     public $Formula;
 
     /**
-     * @var string Billing rules: Official website links for detailed billing rules of each product.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Billing Rules: The detailed billing rules for each product shown in the portal explanation link
      */
     public $FormulaUrl;
 
     /**
-     * @var string Billing monthNote: This field may return null, indicating that no valid values can be obtained.
+     * @var string Billing month
      */
     public $BillMonth;
 
     /**
-     * @var string Billing dayNote: This field may return null, indicating that no valid values can be obtained.
+     * @var string Billing day
      */
     public $BillDay;
 
     /**
      * @param string $BusinessCodeName Product name: The name of a Tencent Cloud product purchased by the user, such as CVM.
      * @param string $ProductCodeName Subproduct name: The subcategory of a Tencent Cloud product purchased by the user, such as CVM - Standard S1.
-     * @param string $PayModeName Billing mode: The billing mode, which can be monthly subscription or pay-as-you-go.
+     * @param string $PayModeName Billing mode: The billing mode, which can be yearly/monthly subscriptionor pay-as-you-go.
      * @param string $ProjectName Project Name: The project to which a resource belongs, which is user-designated. If a resource has not been assigned to a project, it will automatically belong to the default project.
      * @param string $RegionName Region: The region of a resource, e.g. South China (Guangzhou).
      * @param string $ZoneName Availability zone: availability zone of a resource, e.g. Guangzhou Zone 3.
      * @param string $ResourceId Instance ID: The object ID of a billed resource, such as a CVM instance ID. This object ID may vary due to various forms and contents of resources in different products.
      * @param string $ResourceName Instance name: The resource name set by the user in the console. If it is not set, it will be empty by default.
-     * @param string $ActionTypeName Transaction type, which can be monthly subscription purchase, monthly subscription renewal, pay-as-you-go deduction, etc.
-     * @param string $OrderId Order ID: The ID of a monthly subscription order.
+     * @param string $ActionTypeName Transaction type, which can be yearly/monthly subscription purchase, yearly/monthly subscription renewal, pay-as-you-go deduction, etc.
+     * @param string $OrderId Order ID: The ID of a yearly/monthly subscription order.
      * @param string $BillId Transaction ID: The ID of a settlement bill.
      * @param string $PayTime Deduction time: The settlement cost deduction time.
      * @param string $FeeBeginTime Usage start time: The time at which product or service usage starts.
@@ -272,26 +245,17 @@ Note: This field may return null, indicating that no valid values can be obtaine
      * @param string $OwnerUin Owner account ID: The account ID of the actual resource user.
      * @param string $OperateUin Operator account ID: The account or role ID of the operator who purchases or activates a resource.
      * @param array $Tags Tag information.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $BusinessCode Product code.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $ProductCode Subproduct code.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $ActionType Transaction type code.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $RegionId Region ID.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $BusinessCode Product code
+     * @param string $ProductCode Subproduct code
+     * @param string $ActionType Transaction type code
+     * @param string $RegionId Region ID
      * @param integer $ProjectId Project ID.
-     * @param array $PriceInfo Price attribute: A set of attributes which will determine the price of a component, apart from unit price and usage duration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param BillDetailAssociatedOrder $AssociatedOrder Associated transaction document ID: The ID of the document associated with a transaction, such as a write-off order, the original order showing a deduction error during first settlement, a restructured order, or the original purchase order corresponding to a refund order.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $Formula Calculation formula: The detailed calculation formula for a specific transaction type, such as refund or configuration change.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $FormulaUrl Billing rules: Official website links for detailed billing rules of each product.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $BillMonth Billing monthNote: This field may return null, indicating that no valid values can be obtained.
-     * @param string $BillDay Billing dayNote: This field may return null, indicating that no valid values can be obtained.
+     * @param array $PriceInfo Price attribute: Other attributes of the component that affect discount pricing besides unit price and duration
+     * @param BillDetailAssociatedOrder $AssociatedOrder Associated transaction document ID: Document ID associated with this transaction, such as a write-off order, the original order, a resettlement order, or the original purchase order number recorded in a refund order.
+     * @param string $Formula Calculation explanation: A detailed explanation to calculations of billing settlement for special transaction types, such as refund and configuration changes.
+     * @param string $FormulaUrl Billing Rules: The detailed billing rules for each product shown in the portal explanation link
+     * @param string $BillMonth Billing month
+     * @param string $BillDay Billing day
      */
     function __construct()
     {

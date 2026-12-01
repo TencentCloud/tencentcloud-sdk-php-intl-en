@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input type of an intelligent highlight generating task
+ * Intelligent highlight task input type.
  *
- * @method integer getDefinition() Obtain ID of an intelligent highlight generating template.
- * @method void setDefinition(integer $Definition) Set ID of an intelligent highlight generating template.
+ * @method integer getDefinition() Obtain Intelligent highlight template ID.
+ * @method void setDefinition(integer $Definition) Set Intelligent highlight template ID.
  */
 class AiAnalysisTaskHighlightInput extends AbstractModel
 {
     /**
-     * @var integer ID of an intelligent highlight generating template.
+     * @var integer Intelligent highlight template ID.
      */
     public $Definition;
 
     /**
-     * @param integer $Definition ID of an intelligent highlight generating template.
+     * @param integer $Definition Intelligent highlight template ID.
      */
     function __construct()
     {

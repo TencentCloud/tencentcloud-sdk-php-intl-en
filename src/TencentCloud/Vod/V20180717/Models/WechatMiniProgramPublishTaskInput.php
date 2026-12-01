@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Type of a release on WeChat Mini Program task
+ * WeChat Mini Program publishing task type
  *
- * @method integer getSourceDefinition() Obtain ID of the transcoding template corresponding to the published video. 0 represents the source video.
- * @method void setSourceDefinition(integer $SourceDefinition) Set ID of the transcoding template corresponding to the published video. 0 represents the source video.
+ * @method integer getSourceDefinition() Obtain Transcoding template ID of the published video. 0 represents the original video.
+ * @method void setSourceDefinition(integer $SourceDefinition) Set Transcoding template ID of the published video. 0 represents the original video.
  */
 class WechatMiniProgramPublishTaskInput extends AbstractModel
 {
     /**
-     * @var integer ID of the transcoding template corresponding to the published video. 0 represents the source video.
+     * @var integer Transcoding template ID of the published video. 0 represents the original video.
      */
     public $SourceDefinition;
 
     /**
-     * @param integer $SourceDefinition ID of the transcoding template corresponding to the published video. 0 represents the source video.
+     * @param integer $SourceDefinition Transcoding template ID of the published video. 0 represents the original video.
      */
     function __construct()
     {

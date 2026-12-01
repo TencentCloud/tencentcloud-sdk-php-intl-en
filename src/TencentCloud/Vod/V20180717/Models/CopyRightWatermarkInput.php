@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Copyright watermark parameters
  *
- * @method string getText() Obtain Copyright information, maximum length is 200 characters.
- * @method void setText(string $Text) Set Copyright information, maximum length is 200 characters.
+ * @method string getText() Obtain Copyright information. Maximum length: 200 characters.
+ * @method void setText(string $Text) Set Copyright information. Maximum length: 200 characters.
  */
 class CopyRightWatermarkInput extends AbstractModel
 {
     /**
-     * @var string Copyright information, maximum length is 200 characters.
+     * @var string Copyright information. Maximum length: 200 characters.
      */
     public $Text;
 
     /**
-     * @param string $Text Copyright information, maximum length is 200 characters.
+     * @param string $Text Copyright information. Maximum length: 200 characters.
      */
     function __construct()
     {

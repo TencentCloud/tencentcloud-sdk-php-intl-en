@@ -18,64 +18,68 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Statistics
+ * Statistical data
  *
- * @method string getTime() Obtain Start time of data time range in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). For example, if the time granularity is 1-day, `2018-12-01T00:00:00+08:00` represents the time range between December 1, 2018 (inclusive) and December 2, 2018 (not inclusive).
-<li>For data at hourly level, `2019-08-22T00:00:00+08:00` indicates the statistics between 00:00 and 01:00 AM on August 22, 2019.</li>
-<li>For data at daily level, `2019-08-22T00:00:00+08:00` indicates statistics on August 22, 2019.</li>
- * @method void setTime(string $Time) Set Start time of data time range in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). For example, if the time granularity is 1-day, `2018-12-01T00:00:00+08:00` represents the time range between December 1, 2018 (inclusive) and December 2, 2018 (not inclusive).
-<li>For data at hourly level, `2019-08-22T00:00:00+08:00` indicates the statistics between 00:00 and 01:00 AM on August 22, 2019.</li>
-<li>For data at daily level, `2019-08-22T00:00:00+08:00` indicates statistics on August 22, 2019.</li>
- * @method integer getValue() Obtain Data size. 
-<li>The data of the storage space, the unit is bytes. </li>
-<li>Transcoding duration data, unit is seconds. </li>
-<li>Traffic data, unit is bytes. </li>
-<li>Bandwidth data, unit is bits per second. </li>
-<li>Live broadcast clip data, the unit is seconds. </li>
-<li>Carousel data, unit is seconds. </li>
-<li>The number of sub-applications, the unit is one. </li>
- * @method void setValue(integer $Value) Set Data size. 
-<li>The data of the storage space, the unit is bytes. </li>
-<li>Transcoding duration data, unit is seconds. </li>
-<li>Traffic data, unit is bytes. </li>
-<li>Bandwidth data, unit is bits per second. </li>
-<li>Live broadcast clip data, the unit is seconds. </li>
-<li>Carousel data, unit is seconds. </li>
-<li>The number of sub-applications, the unit is one. </li>
+ * @method string getTime() Obtain Start time of the time interval where the data resides, using [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). For example, when the time granularity is day, 2018-12-01T00:00:00+08:00 means the interval from December 1, 2018 (inclusive) to December 2, 2018 (exclusive).
+<li>For hour-level data, 2019-08-22T00:00:00+08:00 refers to the stats from 0:00 to 1:00 on August 22, 2019.</li>
+<li>When representing day-level data, 2019-08-22T00:00:00+08:00 refers to the stats for 2019-08-22.</li>
+ * @method void setTime(string $Time) Set Start time of the time interval where the data resides, using [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). For example, when the time granularity is day, 2018-12-01T00:00:00+08:00 means the interval from December 1, 2018 (inclusive) to December 2, 2018 (exclusive).
+<li>For hour-level data, 2019-08-22T00:00:00+08:00 refers to the stats from 0:00 to 1:00 on August 22, 2019.</li>
+<li>When representing day-level data, 2019-08-22T00:00:00+08:00 refers to the stats for 2019-08-22.</li>
+ * @method integer getValue() Obtain Data size.
+<li>Data of storage space, in bytes.</li>
+<li>Transcoding duration data, in seconds.</li>
+<li>Traffic data, in bytes.</li>
+<li>Bandwidth statistics in bit/s.</li>
+<li>Live stream editing data, in seconds.</li>
+<li>Loop banner data, in seconds.</li>
+<li>Number of sub-applications data. The unit is count.</li>
+<li>Log service usage data, in counts.</li>
+ * @method void setValue(integer $Value) Set Data size.
+<li>Data of storage space, in bytes.</li>
+<li>Transcoding duration data, in seconds.</li>
+<li>Traffic data, in bytes.</li>
+<li>Bandwidth statistics in bit/s.</li>
+<li>Live stream editing data, in seconds.</li>
+<li>Loop banner data, in seconds.</li>
+<li>Number of sub-applications data. The unit is count.</li>
+<li>Log service usage data, in counts.</li>
  */
 class StatDataItem extends AbstractModel
 {
     /**
-     * @var string Start time of data time range in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). For example, if the time granularity is 1-day, `2018-12-01T00:00:00+08:00` represents the time range between December 1, 2018 (inclusive) and December 2, 2018 (not inclusive).
-<li>For data at hourly level, `2019-08-22T00:00:00+08:00` indicates the statistics between 00:00 and 01:00 AM on August 22, 2019.</li>
-<li>For data at daily level, `2019-08-22T00:00:00+08:00` indicates statistics on August 22, 2019.</li>
+     * @var string Start time of the time interval where the data resides, using [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). For example, when the time granularity is day, 2018-12-01T00:00:00+08:00 means the interval from December 1, 2018 (inclusive) to December 2, 2018 (exclusive).
+<li>For hour-level data, 2019-08-22T00:00:00+08:00 refers to the stats from 0:00 to 1:00 on August 22, 2019.</li>
+<li>When representing day-level data, 2019-08-22T00:00:00+08:00 refers to the stats for 2019-08-22.</li>
      */
     public $Time;
 
     /**
-     * @var integer Data size. 
-<li>The data of the storage space, the unit is bytes. </li>
-<li>Transcoding duration data, unit is seconds. </li>
-<li>Traffic data, unit is bytes. </li>
-<li>Bandwidth data, unit is bits per second. </li>
-<li>Live broadcast clip data, the unit is seconds. </li>
-<li>Carousel data, unit is seconds. </li>
-<li>The number of sub-applications, the unit is one. </li>
+     * @var integer Data size.
+<li>Data of storage space, in bytes.</li>
+<li>Transcoding duration data, in seconds.</li>
+<li>Traffic data, in bytes.</li>
+<li>Bandwidth statistics in bit/s.</li>
+<li>Live stream editing data, in seconds.</li>
+<li>Loop banner data, in seconds.</li>
+<li>Number of sub-applications data. The unit is count.</li>
+<li>Log service usage data, in counts.</li>
      */
     public $Value;
 
     /**
-     * @param string $Time Start time of data time range in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). For example, if the time granularity is 1-day, `2018-12-01T00:00:00+08:00` represents the time range between December 1, 2018 (inclusive) and December 2, 2018 (not inclusive).
-<li>For data at hourly level, `2019-08-22T00:00:00+08:00` indicates the statistics between 00:00 and 01:00 AM on August 22, 2019.</li>
-<li>For data at daily level, `2019-08-22T00:00:00+08:00` indicates statistics on August 22, 2019.</li>
-     * @param integer $Value Data size. 
-<li>The data of the storage space, the unit is bytes. </li>
-<li>Transcoding duration data, unit is seconds. </li>
-<li>Traffic data, unit is bytes. </li>
-<li>Bandwidth data, unit is bits per second. </li>
-<li>Live broadcast clip data, the unit is seconds. </li>
-<li>Carousel data, unit is seconds. </li>
-<li>The number of sub-applications, the unit is one. </li>
+     * @param string $Time Start time of the time interval where the data resides, using [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). For example, when the time granularity is day, 2018-12-01T00:00:00+08:00 means the interval from December 1, 2018 (inclusive) to December 2, 2018 (exclusive).
+<li>For hour-level data, 2019-08-22T00:00:00+08:00 refers to the stats from 0:00 to 1:00 on August 22, 2019.</li>
+<li>When representing day-level data, 2019-08-22T00:00:00+08:00 refers to the stats for 2019-08-22.</li>
+     * @param integer $Value Data size.
+<li>Data of storage space, in bytes.</li>
+<li>Transcoding duration data, in seconds.</li>
+<li>Traffic data, in bytes.</li>
+<li>Bandwidth statistics in bit/s.</li>
+<li>Live stream editing data, in seconds.</li>
+<li>Loop banner data, in seconds.</li>
+<li>Number of sub-applications data. The unit is count.</li>
+<li>Log service usage data, in counts.</li>
      */
     function __construct()
     {

@@ -20,50 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * File moderation information.
  *
- * @method ReviewInfo getMediaReviewInfo() Obtain Audio/Video moderation details\*.
+ * @method ReviewInfo getMediaReviewInfo() Obtain Media review information\*.
 
-\* This parameter only contains the information of moderation tasks initiated by the [ReviewAudioVideo](https://intl.cloud.tencent.com/document/api/266/80283?from_cn_redirect=1) or [ReviewImage](https://intl.cloud.tencent.com/document/api/266/73217?from_cn_redirect=1) API.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMediaReviewInfo(ReviewInfo $MediaReviewInfo) Set Audio/Video moderation details\*.
+\* Only show the review result info initiated by [Audio/Video Moderation (ReviewAudioVideo)](https://www.tencentcloud.com/document/api/266/80283?from_cn_redirect=1) or [Image Moderation (ReviewImage)](https://www.tencentcloud.com/document/api/266/73217?from_cn_redirect=1).
+ * @method void setMediaReviewInfo(ReviewInfo $MediaReviewInfo) Set Media review information\*.
 
-\* This parameter only contains the information of moderation tasks initiated by the [ReviewAudioVideo](https://intl.cloud.tencent.com/document/api/266/80283?from_cn_redirect=1) or [ReviewImage](https://intl.cloud.tencent.com/document/api/266/73217?from_cn_redirect=1) API.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method ReviewInfo getCoverReviewInfo() Obtain Thumbnail moderation details\*.
+\* Only show the review result info initiated by [Audio/Video Moderation (ReviewAudioVideo)](https://www.tencentcloud.com/document/api/266/80283?from_cn_redirect=1) or [Image Moderation (ReviewImage)](https://www.tencentcloud.com/document/api/266/73217?from_cn_redirect=1).
+ * @method ReviewInfo getCoverReviewInfo() Obtain Media cover review info\*.
 
-\* This parameter only contains the information of moderation tasks initiated by the [ReviewAudioVideo](https://intl.cloud.tencent.com/document/api/266/80283?from_cn_redirect=1) or [ReviewImage](https://intl.cloud.tencent.com/document/api/266/73217?from_cn_redirect=1) API.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCoverReviewInfo(ReviewInfo $CoverReviewInfo) Set Thumbnail moderation details\*.
+\* Only show the review result info initiated by [Audio/Video Moderation (ReviewAudioVideo)](https://www.tencentcloud.com/document/api/266/80283?from_cn_redirect=1) or [Image Moderation (ReviewImage)](https://www.tencentcloud.com/document/api/266/73217?from_cn_redirect=1).
+ * @method void setCoverReviewInfo(ReviewInfo $CoverReviewInfo) Set Media cover review info\*.
 
-\* This parameter only contains the information of moderation tasks initiated by the [ReviewAudioVideo](https://intl.cloud.tencent.com/document/api/266/80283?from_cn_redirect=1) or [ReviewImage](https://intl.cloud.tencent.com/document/api/266/73217?from_cn_redirect=1) API.
-Note: This field may return null, indicating that no valid values can be obtained.
+\* Only show the review result info initiated by [Audio/Video Moderation (ReviewAudioVideo)](https://www.tencentcloud.com/document/api/266/80283?from_cn_redirect=1) or [Image Moderation (ReviewImage)](https://www.tencentcloud.com/document/api/266/73217?from_cn_redirect=1).
  */
 class FileReviewInfo extends AbstractModel
 {
     /**
-     * @var ReviewInfo Audio/Video moderation details\*.
+     * @var ReviewInfo Media review information\*.
 
-\* This parameter only contains the information of moderation tasks initiated by the [ReviewAudioVideo](https://intl.cloud.tencent.com/document/api/266/80283?from_cn_redirect=1) or [ReviewImage](https://intl.cloud.tencent.com/document/api/266/73217?from_cn_redirect=1) API.
-Note: This field may return null, indicating that no valid values can be obtained.
+\* Only show the review result info initiated by [Audio/Video Moderation (ReviewAudioVideo)](https://www.tencentcloud.com/document/api/266/80283?from_cn_redirect=1) or [Image Moderation (ReviewImage)](https://www.tencentcloud.com/document/api/266/73217?from_cn_redirect=1).
      */
     public $MediaReviewInfo;
 
     /**
-     * @var ReviewInfo Thumbnail moderation details\*.
+     * @var ReviewInfo Media cover review info\*.
 
-\* This parameter only contains the information of moderation tasks initiated by the [ReviewAudioVideo](https://intl.cloud.tencent.com/document/api/266/80283?from_cn_redirect=1) or [ReviewImage](https://intl.cloud.tencent.com/document/api/266/73217?from_cn_redirect=1) API.
-Note: This field may return null, indicating that no valid values can be obtained.
+\* Only show the review result info initiated by [Audio/Video Moderation (ReviewAudioVideo)](https://www.tencentcloud.com/document/api/266/80283?from_cn_redirect=1) or [Image Moderation (ReviewImage)](https://www.tencentcloud.com/document/api/266/73217?from_cn_redirect=1).
      */
     public $CoverReviewInfo;
 
     /**
-     * @param ReviewInfo $MediaReviewInfo Audio/Video moderation details\*.
+     * @param ReviewInfo $MediaReviewInfo Media review information\*.
 
-\* This parameter only contains the information of moderation tasks initiated by the [ReviewAudioVideo](https://intl.cloud.tencent.com/document/api/266/80283?from_cn_redirect=1) or [ReviewImage](https://intl.cloud.tencent.com/document/api/266/73217?from_cn_redirect=1) API.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ReviewInfo $CoverReviewInfo Thumbnail moderation details\*.
+\* Only show the review result info initiated by [Audio/Video Moderation (ReviewAudioVideo)](https://www.tencentcloud.com/document/api/266/80283?from_cn_redirect=1) or [Image Moderation (ReviewImage)](https://www.tencentcloud.com/document/api/266/73217?from_cn_redirect=1).
+     * @param ReviewInfo $CoverReviewInfo Media cover review info\*.
 
-\* This parameter only contains the information of moderation tasks initiated by the [ReviewAudioVideo](https://intl.cloud.tencent.com/document/api/266/80283?from_cn_redirect=1) or [ReviewImage](https://intl.cloud.tencent.com/document/api/266/73217?from_cn_redirect=1) API.
-Note: This field may return null, indicating that no valid values can be obtained.
+\* Only show the review result info initiated by [Audio/Video Moderation (ReviewAudioVideo)](https://www.tencentcloud.com/document/api/266/80283?from_cn_redirect=1) or [Image Moderation (ReviewImage)](https://www.tencentcloud.com/document/api/266/73217?from_cn_redirect=1).
      */
     function __construct()
     {

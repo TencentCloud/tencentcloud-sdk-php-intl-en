@@ -21,45 +21,33 @@ use TencentCloud\Common\AbstractModel;
  * Results of subtasks for a batch task.
  *
  * @method array getInputInfos() Obtain Input information for a batch task.
-Note: This field may return null, indicating that no valid value can be obtained.
  * @method void setInputInfos(array $InputInfos) Set Input information for a batch task.
-Note: This field may return null, indicating that no valid value can be obtained.
  * @method array getMetadatas() Obtain Metadata of the original video.
-Note: This field may return null, indicating that no valid value can be obtained.
  * @method void setMetadatas(array $Metadatas) Set Metadata of the original video.
-Note: This field may return null, indicating that no valid value can be obtained.
  * @method BatchSmartSubtitlesResult getSmartSubtitlesTaskResult() Obtain Execution result of the smart subtitle task.
-Note: This field may return null, indicating that no valid value can be obtained.
  * @method void setSmartSubtitlesTaskResult(BatchSmartSubtitlesResult $SmartSubtitlesTaskResult) Set Execution result of the smart subtitle task.
-Note: This field may return null, indicating that no valid value can be obtained.
  */
 class BatchSubTaskResult extends AbstractModel
 {
     /**
      * @var array Input information for a batch task.
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     public $InputInfos;
 
     /**
      * @var array Metadata of the original video.
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     public $Metadatas;
 
     /**
      * @var BatchSmartSubtitlesResult Execution result of the smart subtitle task.
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     public $SmartSubtitlesTaskResult;
 
     /**
      * @param array $InputInfos Input information for a batch task.
-Note: This field may return null, indicating that no valid value can be obtained.
      * @param array $Metadatas Metadata of the original video.
-Note: This field may return null, indicating that no valid value can be obtained.
      * @param BatchSmartSubtitlesResult $SmartSubtitlesTaskResult Execution result of the smart subtitle task.
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     function __construct()
     {

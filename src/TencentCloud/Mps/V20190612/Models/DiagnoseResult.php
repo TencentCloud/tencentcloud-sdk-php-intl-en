@@ -18,47 +18,51 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Diagnostic result item.
  *
  * @method string getCategory() Obtain Diagnosed exception category. Valid values:
 DecodeParamException: decoding parameter exception.
 TimeStampException: timestamp exception.
 FrameException: frame rate exception.
 StreamStatusException: stream status exception.
-StreamInfo: stream information exception.
-StreamAbnormalCharacteristics: stream characteristics exception.
+StreamInfo: Stream information exception
+StreamAbnormalCharacteristics: stream characteristic exception.
 DecodeException: decoding exception.
 HLSRequirements: HLS format exception.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setCategory(string $Category) Set Diagnosed exception category. Valid values:
 DecodeParamException: decoding parameter exception.
 TimeStampException: timestamp exception.
 FrameException: frame rate exception.
 StreamStatusException: stream status exception.
-StreamInfo: stream information exception.
-StreamAbnormalCharacteristics: stream characteristics exception.
+StreamInfo: Stream information exception
+StreamAbnormalCharacteristics: stream characteristic exception.
 DecodeException: decoding exception.
 HLSRequirements: HLS format exception.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method string getType() Obtain Diagnosed specific exception type. Valid values:
 
 VideoResolutionChanged: video resolution change.
 AudioSampleRateChanged: audio sample rate change.
-AudioChannelsChanged: audio channel quantity change.ParameterSetsChanged: stream parameter set information change.
+AudioChannelsChanged: audio channels changed
+ParameterSetsChanged: stream parameter set information change.
 DarOrSarInvalid: video aspect ratio exception.
-TimestampFallback: DTS timestamp rollback.DtsJitter: DTS jitter too high.
+TimestampFallback: DTS timestamp fallback
+DtsJitter: DTS jitter too high.
 PtsJitter: PTS jitter too high.
 AACDurationDeviation: improper AAC frame timestamp interval.
 AudioDroppingFrames: audio frame dropping.
 VideoDroppingFrames: video frame dropping.
 AVTimestampInterleave: improper audio-video interleaving.
-PtsLessThanDts: PTS less than DTS for media streams.
-ReceiveFpsJitter: significant jitter in the network receive frame rate.ReceiveFpsTooSmall: network receive video frame rate too low.FpsJitter: significant jitter in the stream frame rate calculated via PTS.StreamOpenFailed: stream open failure.
+PtsLessThanDts: The pts of the media stream is less than dts.
+ReceiveFpsJitter: excessive network received frame rate jitter.
+ReceiveFpsTooSmall: network received video frame rate too small.
+FpsJitter: Excessive stream frame rate jitter calculated by PTS.
+StreamOpenFailed: stream open failure.
 StreamEnd: stream end.
 StreamParseFailed: stream parsing failure.
 VideoFirstFrameNotIdr: first frame not an IDR frame.
 StreamNALUError: NALU start code error.
-TsStreamNoAud: no AUD NALU in the H26x stream of MPEG-TS.AudioStreamLack: no audio stream.
+TsStreamNoAud: The H26x stream of MPEG-TS misses AUD NALU
+AudioStreamLack: no audio stream.
 VideoStreamLack: no video stream.
 LackAudioRecover: missing audio stream recovery.
 LackVideoRecover: missing video stream recovery.
@@ -70,7 +74,8 @@ AudioOutOfPhase: opposite phase in dual-channel audio.
 VideoDuplicatedFrame: duplicate frames in video streams.
 AudioDuplicatedFrame: duplicate frames in audio streams.
 VideoRotation: video rotation.
-TsMultiPrograms: multiple programs in MPEG2-TS streams.Mp4InvalidCodecFourcc: codec FourCC in MP4 not meeting Apple HLS requirements.
+TsMultiPrograms: MPEG2-TS stream has multiple programs
+Mp4InvalidCodecFourcc: The codec fourcc in MP4 does not meet Apple HLS requirements
 HLSBadM3u8Format: invalid M3U8 file.
 HLSInvalidMasterM3u8: invalid main M3U8 file.
 HLSInvalidMediaM3u8: invalid media M3U8 file.
@@ -78,29 +83,34 @@ HLSMasterM3u8Recommended: parameters recommended by standards missing in main M3
 HLSMediaM3u8Recommended: parameters recommended by standards missing in media M3U8.
 HLSMediaM3u8DiscontinuityExist: EXT-X-DISCONTINUITY in media M3U8.
 HLSMediaSegmentsStreamNumChange: changed number of streams in segments.
-HLSMediaSegmentsPTSJitterDeviation: PTS jumps between segments without EXT-X-DISCONTINUITY.
+HLSMediaSegmentsPTSJitterDeviation: PTS jumps between slices without EXT-X-DISCONTINUITY.
 HLSMediaSegmentsDTSJitterDeviation: DTS jumps between segments without EXT-X-DISCONTINUITY.
-TimecodeTrackExist: TMCD track in MP4.
-Note: This field may return null, indicating that no valid values can be obtained.
+TimecodeTrackExist: MP4 has a tmcd track
  * @method void setType(string $Type) Set Diagnosed specific exception type. Valid values:
 
 VideoResolutionChanged: video resolution change.
 AudioSampleRateChanged: audio sample rate change.
-AudioChannelsChanged: audio channel quantity change.ParameterSetsChanged: stream parameter set information change.
+AudioChannelsChanged: audio channels changed
+ParameterSetsChanged: stream parameter set information change.
 DarOrSarInvalid: video aspect ratio exception.
-TimestampFallback: DTS timestamp rollback.DtsJitter: DTS jitter too high.
+TimestampFallback: DTS timestamp fallback
+DtsJitter: DTS jitter too high.
 PtsJitter: PTS jitter too high.
 AACDurationDeviation: improper AAC frame timestamp interval.
 AudioDroppingFrames: audio frame dropping.
 VideoDroppingFrames: video frame dropping.
 AVTimestampInterleave: improper audio-video interleaving.
-PtsLessThanDts: PTS less than DTS for media streams.
-ReceiveFpsJitter: significant jitter in the network receive frame rate.ReceiveFpsTooSmall: network receive video frame rate too low.FpsJitter: significant jitter in the stream frame rate calculated via PTS.StreamOpenFailed: stream open failure.
+PtsLessThanDts: The pts of the media stream is less than dts.
+ReceiveFpsJitter: excessive network received frame rate jitter.
+ReceiveFpsTooSmall: network received video frame rate too small.
+FpsJitter: Excessive stream frame rate jitter calculated by PTS.
+StreamOpenFailed: stream open failure.
 StreamEnd: stream end.
 StreamParseFailed: stream parsing failure.
 VideoFirstFrameNotIdr: first frame not an IDR frame.
 StreamNALUError: NALU start code error.
-TsStreamNoAud: no AUD NALU in the H26x stream of MPEG-TS.AudioStreamLack: no audio stream.
+TsStreamNoAud: The H26x stream of MPEG-TS misses AUD NALU
+AudioStreamLack: no audio stream.
 VideoStreamLack: no video stream.
 LackAudioRecover: missing audio stream recovery.
 LackVideoRecover: missing video stream recovery.
@@ -112,7 +122,8 @@ AudioOutOfPhase: opposite phase in dual-channel audio.
 VideoDuplicatedFrame: duplicate frames in video streams.
 AudioDuplicatedFrame: duplicate frames in audio streams.
 VideoRotation: video rotation.
-TsMultiPrograms: multiple programs in MPEG2-TS streams.Mp4InvalidCodecFourcc: codec FourCC in MP4 not meeting Apple HLS requirements.
+TsMultiPrograms: MPEG2-TS stream has multiple programs
+Mp4InvalidCodecFourcc: The codec fourcc in MP4 does not meet Apple HLS requirements
 HLSBadM3u8Format: invalid M3U8 file.
 HLSInvalidMasterM3u8: invalid main M3U8 file.
 HLSInvalidMediaM3u8: invalid media M3U8 file.
@@ -120,30 +131,27 @@ HLSMasterM3u8Recommended: parameters recommended by standards missing in main M3
 HLSMediaM3u8Recommended: parameters recommended by standards missing in media M3U8.
 HLSMediaM3u8DiscontinuityExist: EXT-X-DISCONTINUITY in media M3U8.
 HLSMediaSegmentsStreamNumChange: changed number of streams in segments.
-HLSMediaSegmentsPTSJitterDeviation: PTS jumps between segments without EXT-X-DISCONTINUITY.
+HLSMediaSegmentsPTSJitterDeviation: PTS jumps between slices without EXT-X-DISCONTINUITY.
 HLSMediaSegmentsDTSJitterDeviation: DTS jumps between segments without EXT-X-DISCONTINUITY.
-TimecodeTrackExist: TMCD track in MP4.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method float getTimestamp() Obtain 
- * @method void setTimestamp(float $Timestamp) Set 
- * @method string getDescription() Obtain 
- * @method void setDescription(string $Description) Set 
- * @method string getDateTime() Obtain 
- * @method void setDateTime(string $DateTime) Set 
+TimecodeTrackExist: MP4 has a tmcd track
+ * @method float getTimestamp() Obtain PTS timestamp when the anomaly is diagnosed.
+ * @method void setTimestamp(float $Timestamp) Set PTS timestamp when the anomaly is diagnosed.
+ * @method string getDescription() Obtain Exception description from diagnosis.
+ * @method void setDescription(string $Description) Set Exception description from diagnosis.
+ * @method string getDateTime() Obtain Diagnose the abnormal UTC+8 time in ISO date format.
+ * @method void setDateTime(string $DateTime) Set Diagnose the abnormal UTC+8 time in ISO date format.
  * @method string getSeverityLevel() Obtain Diagnosed exception level. Valid values:
 Fatal: affecting subsequent playback and parsing.
 Error: may affect playback.
 Warning: potential risk, which may not necessarily affect playback.
-Notice: important stream information.
+Notice: Important stream information
 Info: general stream information.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setSeverityLevel(string $SeverityLevel) Set Diagnosed exception level. Valid values:
 Fatal: affecting subsequent playback and parsing.
 Error: may affect playback.
 Warning: potential risk, which may not necessarily affect playback.
-Notice: important stream information.
+Notice: Important stream information
 Info: general stream information.
-Note: This field may return null, indicating that no valid values can be obtained.
  */
 class DiagnoseResult extends AbstractModel
 {
@@ -153,11 +161,10 @@ DecodeParamException: decoding parameter exception.
 TimeStampException: timestamp exception.
 FrameException: frame rate exception.
 StreamStatusException: stream status exception.
-StreamInfo: stream information exception.
-StreamAbnormalCharacteristics: stream characteristics exception.
+StreamInfo: Stream information exception
+StreamAbnormalCharacteristics: stream characteristic exception.
 DecodeException: decoding exception.
 HLSRequirements: HLS format exception.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $Category;
 
@@ -166,21 +173,27 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
 VideoResolutionChanged: video resolution change.
 AudioSampleRateChanged: audio sample rate change.
-AudioChannelsChanged: audio channel quantity change.ParameterSetsChanged: stream parameter set information change.
+AudioChannelsChanged: audio channels changed
+ParameterSetsChanged: stream parameter set information change.
 DarOrSarInvalid: video aspect ratio exception.
-TimestampFallback: DTS timestamp rollback.DtsJitter: DTS jitter too high.
+TimestampFallback: DTS timestamp fallback
+DtsJitter: DTS jitter too high.
 PtsJitter: PTS jitter too high.
 AACDurationDeviation: improper AAC frame timestamp interval.
 AudioDroppingFrames: audio frame dropping.
 VideoDroppingFrames: video frame dropping.
 AVTimestampInterleave: improper audio-video interleaving.
-PtsLessThanDts: PTS less than DTS for media streams.
-ReceiveFpsJitter: significant jitter in the network receive frame rate.ReceiveFpsTooSmall: network receive video frame rate too low.FpsJitter: significant jitter in the stream frame rate calculated via PTS.StreamOpenFailed: stream open failure.
+PtsLessThanDts: The pts of the media stream is less than dts.
+ReceiveFpsJitter: excessive network received frame rate jitter.
+ReceiveFpsTooSmall: network received video frame rate too small.
+FpsJitter: Excessive stream frame rate jitter calculated by PTS.
+StreamOpenFailed: stream open failure.
 StreamEnd: stream end.
 StreamParseFailed: stream parsing failure.
 VideoFirstFrameNotIdr: first frame not an IDR frame.
 StreamNALUError: NALU start code error.
-TsStreamNoAud: no AUD NALU in the H26x stream of MPEG-TS.AudioStreamLack: no audio stream.
+TsStreamNoAud: The H26x stream of MPEG-TS misses AUD NALU
+AudioStreamLack: no audio stream.
 VideoStreamLack: no video stream.
 LackAudioRecover: missing audio stream recovery.
 LackVideoRecover: missing video stream recovery.
@@ -192,7 +205,8 @@ AudioOutOfPhase: opposite phase in dual-channel audio.
 VideoDuplicatedFrame: duplicate frames in video streams.
 AudioDuplicatedFrame: duplicate frames in audio streams.
 VideoRotation: video rotation.
-TsMultiPrograms: multiple programs in MPEG2-TS streams.Mp4InvalidCodecFourcc: codec FourCC in MP4 not meeting Apple HLS requirements.
+TsMultiPrograms: MPEG2-TS stream has multiple programs
+Mp4InvalidCodecFourcc: The codec fourcc in MP4 does not meet Apple HLS requirements
 HLSBadM3u8Format: invalid M3U8 file.
 HLSInvalidMasterM3u8: invalid main M3U8 file.
 HLSInvalidMediaM3u8: invalid media M3U8 file.
@@ -200,25 +214,24 @@ HLSMasterM3u8Recommended: parameters recommended by standards missing in main M3
 HLSMediaM3u8Recommended: parameters recommended by standards missing in media M3U8.
 HLSMediaM3u8DiscontinuityExist: EXT-X-DISCONTINUITY in media M3U8.
 HLSMediaSegmentsStreamNumChange: changed number of streams in segments.
-HLSMediaSegmentsPTSJitterDeviation: PTS jumps between segments without EXT-X-DISCONTINUITY.
+HLSMediaSegmentsPTSJitterDeviation: PTS jumps between slices without EXT-X-DISCONTINUITY.
 HLSMediaSegmentsDTSJitterDeviation: DTS jumps between segments without EXT-X-DISCONTINUITY.
-TimecodeTrackExist: TMCD track in MP4.
-Note: This field may return null, indicating that no valid values can be obtained.
+TimecodeTrackExist: MP4 has a tmcd track
      */
     public $Type;
 
     /**
-     * @var float 
+     * @var float PTS timestamp when the anomaly is diagnosed.
      */
     public $Timestamp;
 
     /**
-     * @var string 
+     * @var string Exception description from diagnosis.
      */
     public $Description;
 
     /**
-     * @var string 
+     * @var string Diagnose the abnormal UTC+8 time in ISO date format.
      */
     public $DateTime;
 
@@ -227,9 +240,8 @@ Note: This field may return null, indicating that no valid values can be obtaine
 Fatal: affecting subsequent playback and parsing.
 Error: may affect playback.
 Warning: potential risk, which may not necessarily affect playback.
-Notice: important stream information.
+Notice: Important stream information
 Info: general stream information.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $SeverityLevel;
 
@@ -239,30 +251,35 @@ DecodeParamException: decoding parameter exception.
 TimeStampException: timestamp exception.
 FrameException: frame rate exception.
 StreamStatusException: stream status exception.
-StreamInfo: stream information exception.
-StreamAbnormalCharacteristics: stream characteristics exception.
+StreamInfo: Stream information exception
+StreamAbnormalCharacteristics: stream characteristic exception.
 DecodeException: decoding exception.
 HLSRequirements: HLS format exception.
-Note: This field may return null, indicating that no valid values can be obtained.
      * @param string $Type Diagnosed specific exception type. Valid values:
 
 VideoResolutionChanged: video resolution change.
 AudioSampleRateChanged: audio sample rate change.
-AudioChannelsChanged: audio channel quantity change.ParameterSetsChanged: stream parameter set information change.
+AudioChannelsChanged: audio channels changed
+ParameterSetsChanged: stream parameter set information change.
 DarOrSarInvalid: video aspect ratio exception.
-TimestampFallback: DTS timestamp rollback.DtsJitter: DTS jitter too high.
+TimestampFallback: DTS timestamp fallback
+DtsJitter: DTS jitter too high.
 PtsJitter: PTS jitter too high.
 AACDurationDeviation: improper AAC frame timestamp interval.
 AudioDroppingFrames: audio frame dropping.
 VideoDroppingFrames: video frame dropping.
 AVTimestampInterleave: improper audio-video interleaving.
-PtsLessThanDts: PTS less than DTS for media streams.
-ReceiveFpsJitter: significant jitter in the network receive frame rate.ReceiveFpsTooSmall: network receive video frame rate too low.FpsJitter: significant jitter in the stream frame rate calculated via PTS.StreamOpenFailed: stream open failure.
+PtsLessThanDts: The pts of the media stream is less than dts.
+ReceiveFpsJitter: excessive network received frame rate jitter.
+ReceiveFpsTooSmall: network received video frame rate too small.
+FpsJitter: Excessive stream frame rate jitter calculated by PTS.
+StreamOpenFailed: stream open failure.
 StreamEnd: stream end.
 StreamParseFailed: stream parsing failure.
 VideoFirstFrameNotIdr: first frame not an IDR frame.
 StreamNALUError: NALU start code error.
-TsStreamNoAud: no AUD NALU in the H26x stream of MPEG-TS.AudioStreamLack: no audio stream.
+TsStreamNoAud: The H26x stream of MPEG-TS misses AUD NALU
+AudioStreamLack: no audio stream.
 VideoStreamLack: no video stream.
 LackAudioRecover: missing audio stream recovery.
 LackVideoRecover: missing video stream recovery.
@@ -274,7 +291,8 @@ AudioOutOfPhase: opposite phase in dual-channel audio.
 VideoDuplicatedFrame: duplicate frames in video streams.
 AudioDuplicatedFrame: duplicate frames in audio streams.
 VideoRotation: video rotation.
-TsMultiPrograms: multiple programs in MPEG2-TS streams.Mp4InvalidCodecFourcc: codec FourCC in MP4 not meeting Apple HLS requirements.
+TsMultiPrograms: MPEG2-TS stream has multiple programs
+Mp4InvalidCodecFourcc: The codec fourcc in MP4 does not meet Apple HLS requirements
 HLSBadM3u8Format: invalid M3U8 file.
 HLSInvalidMasterM3u8: invalid main M3U8 file.
 HLSInvalidMediaM3u8: invalid media M3U8 file.
@@ -282,20 +300,18 @@ HLSMasterM3u8Recommended: parameters recommended by standards missing in main M3
 HLSMediaM3u8Recommended: parameters recommended by standards missing in media M3U8.
 HLSMediaM3u8DiscontinuityExist: EXT-X-DISCONTINUITY in media M3U8.
 HLSMediaSegmentsStreamNumChange: changed number of streams in segments.
-HLSMediaSegmentsPTSJitterDeviation: PTS jumps between segments without EXT-X-DISCONTINUITY.
+HLSMediaSegmentsPTSJitterDeviation: PTS jumps between slices without EXT-X-DISCONTINUITY.
 HLSMediaSegmentsDTSJitterDeviation: DTS jumps between segments without EXT-X-DISCONTINUITY.
-TimecodeTrackExist: TMCD track in MP4.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param float $Timestamp 
-     * @param string $Description 
-     * @param string $DateTime 
+TimecodeTrackExist: MP4 has a tmcd track
+     * @param float $Timestamp PTS timestamp when the anomaly is diagnosed.
+     * @param string $Description Exception description from diagnosis.
+     * @param string $DateTime Diagnose the abnormal UTC+8 time in ISO date format.
      * @param string $SeverityLevel Diagnosed exception level. Valid values:
 Fatal: affecting subsequent playback and parsing.
 Error: may affect playback.
 Warning: potential risk, which may not necessarily affect playback.
-Notice: important stream information.
+Notice: Important stream information
 Info: general stream information.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     function __construct()
     {

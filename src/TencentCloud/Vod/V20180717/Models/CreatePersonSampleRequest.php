@@ -20,82 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreatePersonSample request structure.
  *
- * @method string getName() Obtain Name of a sample. Length limit: 20 characters.
- * @method void setName(string $Name) Set Name of a sample. Length limit: 20 characters.
- * @method array getUsages() Obtain Usage of a sample. Valid values:
-1. Recognition: used for content recognition; equivalent to `Recognition.Face`
-2. Review: used for inappropriate information recognition; equivalent to `Review.Face`
-3. All: equivalent to 1+2.
- * @method void setUsages(array $Usages) Set Usage of a sample. Valid values:
-1. Recognition: used for content recognition; equivalent to `Recognition.Face`
-2. Review: used for inappropriate information recognition; equivalent to `Review.Face`
-3. All: equivalent to 1+2.
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getDescription() Obtain Description of a sample. Length limit: 1024 characters.
- * @method void setDescription(string $Description) Set Description of a sample. Length limit: 1024 characters.
- * @method array getFaceContents() Obtain String generated after the sample image is encoded by [Base64](https://tools.ietf.org/html/rfc4648). Only JPEG and PNG images are supported. Array length limit: 5 images.
-Note: the image must be a relatively clear full-face photo of a person and has a resolution of no less than 200 x 200.
- * @method void setFaceContents(array $FaceContents) Set String generated after the sample image is encoded by [Base64](https://tools.ietf.org/html/rfc4648). Only JPEG and PNG images are supported. Array length limit: 5 images.
-Note: the image must be a relatively clear full-face photo of a person and has a resolution of no less than 200 x 200.
- * @method array getTags() Obtain Tags of a sample
-<li>Array length limit: 20 tags</li>
-<li>Length limit of a tag: 128 characters</li>
- * @method void setTags(array $Tags) Set Tags of a sample
-<li>Array length limit: 20 tags</li>
-<li>Length limit of a tag: 128 characters</li>
+ * @method string getName() Obtain Material name. Length limited to 20 characters.
+ * @method void setName(string $Name) Set Material name. Length limited to 20 characters.
+ * @method array getUsages() Obtain Material application scenario. Available values:
+1. Recognition: for content recognition, equivalent to Recognition.Face.
+2. Review: for inappropriate content, equivalent to Review.Face.
+3. All: include all of the above, equivalent to 1+2.
+ * @method void setUsages(array $Usages) Set Material application scenario. Available values:
+1. Recognition: for content recognition, equivalent to Recognition.Face.
+2. Review: for inappropriate content, equivalent to Review.Face.
+3. All: include all of the above, equivalent to 1+2.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether it is the default application or a newly created one.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether it is the default application or a newly created one.</b>
+ * @method string getDescription() Obtain Material description, with a length limit of 1024 characters.
+ * @method void setDescription(string $Description) Set Material description, with a length limit of 1024 characters.
+ * @method array getFaceContents() Obtain String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
+ * @method void setFaceContents(array $FaceContents) Set String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
+ * @method array getTags() Obtain Material tag
+<li>Array length limit: 20 tags;</li>
+<li>Single tag length limit: 128 characters.</li>
+ * @method void setTags(array $Tags) Set Material tag
+<li>Array length limit: 20 tags;</li>
+<li>Single tag length limit: 128 characters.</li>
  */
 class CreatePersonSampleRequest extends AbstractModel
 {
     /**
-     * @var string Name of a sample. Length limit: 20 characters.
+     * @var string Material name. Length limited to 20 characters.
      */
     public $Name;
 
     /**
-     * @var array Usage of a sample. Valid values:
-1. Recognition: used for content recognition; equivalent to `Recognition.Face`
-2. Review: used for inappropriate information recognition; equivalent to `Review.Face`
-3. All: equivalent to 1+2.
+     * @var array Material application scenario. Available values:
+1. Recognition: for content recognition, equivalent to Recognition.Face.
+2. Review: for inappropriate content, equivalent to Review.Face.
+3. All: include all of the above, equivalent to 1+2.
      */
     public $Usages;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether it is the default application or a newly created one.</b>
      */
     public $SubAppId;
 
     /**
-     * @var string Description of a sample. Length limit: 1024 characters.
+     * @var string Material description, with a length limit of 1024 characters.
      */
     public $Description;
 
     /**
-     * @var array String generated after the sample image is encoded by [Base64](https://tools.ietf.org/html/rfc4648). Only JPEG and PNG images are supported. Array length limit: 5 images.
-Note: the image must be a relatively clear full-face photo of a person and has a resolution of no less than 200 x 200.
+     * @var array String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
      */
     public $FaceContents;
 
     /**
-     * @var array Tags of a sample
-<li>Array length limit: 20 tags</li>
-<li>Length limit of a tag: 128 characters</li>
+     * @var array Material tag
+<li>Array length limit: 20 tags;</li>
+<li>Single tag length limit: 128 characters.</li>
      */
     public $Tags;
 
     /**
-     * @param string $Name Name of a sample. Length limit: 20 characters.
-     * @param array $Usages Usage of a sample. Valid values:
-1. Recognition: used for content recognition; equivalent to `Recognition.Face`
-2. Review: used for inappropriate information recognition; equivalent to `Review.Face`
-3. All: equivalent to 1+2.
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $Description Description of a sample. Length limit: 1024 characters.
-     * @param array $FaceContents String generated after the sample image is encoded by [Base64](https://tools.ietf.org/html/rfc4648). Only JPEG and PNG images are supported. Array length limit: 5 images.
-Note: the image must be a relatively clear full-face photo of a person and has a resolution of no less than 200 x 200.
-     * @param array $Tags Tags of a sample
-<li>Array length limit: 20 tags</li>
-<li>Length limit of a tag: 128 characters</li>
+     * @param string $Name Material name. Length limited to 20 characters.
+     * @param array $Usages Material application scenario. Available values:
+1. Recognition: for content recognition, equivalent to Recognition.Face.
+2. Review: for inappropriate content, equivalent to Review.Face.
+3. All: include all of the above, equivalent to 1+2.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether it is the default application or a newly created one.</b>
+     * @param string $Description Material description, with a length limit of 1024 characters.
+     * @param array $FaceContents String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
+     * @param array $Tags Material tag
+<li>Array length limit: 20 tags;</li>
+<li>Single tag length limit: 128 characters.</li>
      */
     function __construct()
     {

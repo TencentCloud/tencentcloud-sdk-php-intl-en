@@ -18,76 +18,72 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Audio segment information of audio track.
+ * Audio segment information on the audio track.
  *
- * @method string getSourceMedia() Obtain Source of media material for audio segment, which can be:
-<li>ID of VOD media files</li>
-<li>Download URL of other media files</li>
-Note: when a download URL of other media files is used as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as hotlink protection signature).
- * @method void setSourceMedia(string $SourceMedia) Set Source of media material for audio segment, which can be:
-<li>ID of VOD media files</li>
-<li>Download URL of other media files</li>
-Note: when a download URL of other media files is used as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as hotlink protection signature).
- * @method float getSourceMediaStartTime() Obtain Start time of audio segment in material file in seconds. Default value: 0, which means to start capturing from the beginning position of the material.
- * @method void setSourceMediaStartTime(float $SourceMediaStartTime) Set Start time of audio segment in material file in seconds. Default value: 0, which means to start capturing from the beginning position of the material.
- * @method float getDuration() Obtain Audio segment duration in seconds. By default, the length of the material will be used, which means that the entire material will be captured.
- * @method void setDuration(float $Duration) Set Audio segment duration in seconds. By default, the length of the material will be used, which means that the entire material will be captured.
- * @method float getTargetDuration() Obtain The target audio duration, in seconds.
-<li>If `TargetDuration` is empty or `0`, the target duration is the same as `Duration`.</li>
-<li>If `TargetDuration` is a value greater than 0, the playback speed will be changed to make the final audio duration the same as the value of `TargetDuration`.</li>
- * @method void setTargetDuration(float $TargetDuration) Set The target audio duration, in seconds.
-<li>If `TargetDuration` is empty or `0`, the target duration is the same as `Duration`.</li>
-<li>If `TargetDuration` is a value greater than 0, the playback speed will be changed to make the final audio duration the same as the value of `TargetDuration`.</li>
- * @method array getAudioOperations() Obtain Operation on audio segment, such as volume adjustment.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAudioOperations(array $AudioOperations) Set Operation on audio segment, such as volume adjustment.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method string getSourceMedia() Obtain Media material source of the audio recording clip, which can be:
+<li>Media file ID for VOD;</li>
+<li>Download URL of other media files.</li>
+Note: When using the download URL of another media file as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+ * @method void setSourceMedia(string $SourceMedia) Set Media material source of the audio recording clip, which can be:
+<li>Media file ID for VOD;</li>
+<li>Download URL of other media files.</li>
+Note: When using the download URL of another media file as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+ * @method float getSourceMediaStartTime() Obtain Start time of the audio clip in the material file, in seconds. 0 means capturing from the start position of the material. Default value: 0.
+ * @method void setSourceMediaStartTime(float $SourceMediaStartTime) Set Start time of the audio clip in the material file, in seconds. 0 means capturing from the start position of the material. Default value: 0.
+ * @method float getDuration() Obtain Duration of the audio clip in seconds. Default: same as the material length, which means the entire material is captured.
+ * @method void setDuration(float $Duration) Set Duration of the audio clip in seconds. Default: same as the material length, which means the entire material is captured.
+ * @method float getTargetDuration() Obtain Target duration of the audio clip, in seconds.
+<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
+<li>When TargetDuration is set to a value more than 0, the audio clip will be fast-forwarded or slowed down to make the output segment duration equal to TargetDuration.</li>
+ * @method void setTargetDuration(float $TargetDuration) Set Target duration of the audio clip, in seconds.
+<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
+<li>When TargetDuration is set to a value more than 0, the audio clip will be fast-forwarded or slowed down to make the output segment duration equal to TargetDuration.</li>
+ * @method array getAudioOperations() Obtain Operation performed on the audio clip, for example, audio volume adjustment.
+ * @method void setAudioOperations(array $AudioOperations) Set Operation performed on the audio clip, for example, audio volume adjustment.
  */
 class AudioTrackItem extends AbstractModel
 {
     /**
-     * @var string Source of media material for audio segment, which can be:
-<li>ID of VOD media files</li>
-<li>Download URL of other media files</li>
-Note: when a download URL of other media files is used as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as hotlink protection signature).
+     * @var string Media material source of the audio recording clip, which can be:
+<li>Media file ID for VOD;</li>
+<li>Download URL of other media files.</li>
+Note: When using the download URL of another media file as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
      */
     public $SourceMedia;
 
     /**
-     * @var float Start time of audio segment in material file in seconds. Default value: 0, which means to start capturing from the beginning position of the material.
+     * @var float Start time of the audio clip in the material file, in seconds. 0 means capturing from the start position of the material. Default value: 0.
      */
     public $SourceMediaStartTime;
 
     /**
-     * @var float Audio segment duration in seconds. By default, the length of the material will be used, which means that the entire material will be captured.
+     * @var float Duration of the audio clip in seconds. Default: same as the material length, which means the entire material is captured.
      */
     public $Duration;
 
     /**
-     * @var float The target audio duration, in seconds.
-<li>If `TargetDuration` is empty or `0`, the target duration is the same as `Duration`.</li>
-<li>If `TargetDuration` is a value greater than 0, the playback speed will be changed to make the final audio duration the same as the value of `TargetDuration`.</li>
+     * @var float Target duration of the audio clip, in seconds.
+<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
+<li>When TargetDuration is set to a value more than 0, the audio clip will be fast-forwarded or slowed down to make the output segment duration equal to TargetDuration.</li>
      */
     public $TargetDuration;
 
     /**
-     * @var array Operation on audio segment, such as volume adjustment.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array Operation performed on the audio clip, for example, audio volume adjustment.
      */
     public $AudioOperations;
 
     /**
-     * @param string $SourceMedia Source of media material for audio segment, which can be:
-<li>ID of VOD media files</li>
-<li>Download URL of other media files</li>
-Note: when a download URL of other media files is used as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as hotlink protection signature).
-     * @param float $SourceMediaStartTime Start time of audio segment in material file in seconds. Default value: 0, which means to start capturing from the beginning position of the material.
-     * @param float $Duration Audio segment duration in seconds. By default, the length of the material will be used, which means that the entire material will be captured.
-     * @param float $TargetDuration The target audio duration, in seconds.
-<li>If `TargetDuration` is empty or `0`, the target duration is the same as `Duration`.</li>
-<li>If `TargetDuration` is a value greater than 0, the playback speed will be changed to make the final audio duration the same as the value of `TargetDuration`.</li>
-     * @param array $AudioOperations Operation on audio segment, such as volume adjustment.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param string $SourceMedia Media material source of the audio recording clip, which can be:
+<li>Media file ID for VOD;</li>
+<li>Download URL of other media files.</li>
+Note: When using the download URL of another media file as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+     * @param float $SourceMediaStartTime Start time of the audio clip in the material file, in seconds. 0 means capturing from the start position of the material. Default value: 0.
+     * @param float $Duration Duration of the audio clip in seconds. Default: same as the material length, which means the entire material is captured.
+     * @param float $TargetDuration Target duration of the audio clip, in seconds.
+<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
+<li>When TargetDuration is set to a value more than 0, the audio clip will be fast-forwarded or slowed down to make the output segment duration equal to TargetDuration.</li>
+     * @param array $AudioOperations Operation performed on the audio clip, for example, audio volume adjustment.
      */
     function __construct()
     {

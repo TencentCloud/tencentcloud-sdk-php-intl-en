@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSubAppIds request structure.
  *
- * @method string getName() Obtain Subapplication name.
- * @method void setName(string $Name) Set Subapplication name.
- * @method array getTags() Obtain Tag information. You can query the list of subapplications with specified tags.
- * @method void setTags(array $Tags) Set Tag information. You can query the list of subapplications with specified tags.
- * @method integer getOffset() Obtain Page number offset from the beginning of paginated queries. Default value: 0.
- * @method void setOffset(integer $Offset) Set Page number offset from the beginning of paginated queries. Default value: 0.
- * @method integer getLimit() Obtain Maximum return results of pulling paginated queries. Default: 200; maximum: 200.
- * @method void setLimit(integer $Limit) Set Maximum return results of pulling paginated queries. Default: 200; maximum: 200.
+ * @method string getName() Obtain Application name
+ * @method void setName(string $Name) Set Application name
+ * @method array getTags() Obtain Tag information. Query the application list of a specified tag.
+ * @method void setTags(array $Tags) Set Tag information. Query the application list of a specified tag.
+ * @method integer getOffset() Obtain Starting offset for pagination pull. Default value: 0.
+ * @method void setOffset(integer $Offset) Set Starting offset for pagination pull. Default value: 0.
+ * @method integer getLimit() Obtain Maximum number of results returned for pagination pull. Default value: 200; maximum value: 200.
+ * @method void setLimit(integer $Limit) Set Maximum number of results returned for pagination pull. Default value: 200; maximum value: 200.
  */
 class DescribeSubAppIdsRequest extends AbstractModel
 {
     /**
-     * @var string Subapplication name.
+     * @var string Application name
      */
     public $Name;
 
     /**
-     * @var array Tag information. You can query the list of subapplications with specified tags.
+     * @var array Tag information. Query the application list of a specified tag.
      */
     public $Tags;
 
     /**
-     * @var integer Page number offset from the beginning of paginated queries. Default value: 0.
+     * @var integer Starting offset for pagination pull. Default value: 0.
      */
     public $Offset;
 
     /**
-     * @var integer Maximum return results of pulling paginated queries. Default: 200; maximum: 200.
+     * @var integer Maximum number of results returned for pagination pull. Default value: 200; maximum value: 200.
      */
     public $Limit;
 
     /**
-     * @param string $Name Subapplication name.
-     * @param array $Tags Tag information. You can query the list of subapplications with specified tags.
-     * @param integer $Offset Page number offset from the beginning of paginated queries. Default value: 0.
-     * @param integer $Limit Maximum return results of pulling paginated queries. Default: 200; maximum: 200.
+     * @param string $Name Application name
+     * @param array $Tags Tag information. Query the application list of a specified tag.
+     * @param integer $Offset Starting offset for pagination pull. Default value: 0.
+     * @param integer $Limit Maximum number of results returned for pagination pull. Default value: 200; maximum value: 200.
      */
     function __construct()
     {

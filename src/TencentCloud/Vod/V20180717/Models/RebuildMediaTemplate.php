@@ -18,164 +18,148 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The details of a remaster template.
+ * Audio-visual quality rebirth template details.
  *
- * @method integer getDefinition() Obtain The remaster template ID.
- * @method void setDefinition(integer $Definition) Set The remaster template ID.
- * @method string getType() Obtain The template type. Valid values:
-<li>`Preset`</li>
-<li>`Custom`</li>
- * @method void setType(string $Type) Set The template type. Valid values:
-<li>`Preset`</li>
-<li>`Custom`</li>
- * @method string getName() Obtain The remaster template name.
- * @method void setName(string $Name) Set The remaster template name.
- * @method string getComment() Obtain The template description.
- * @method void setComment(string $Comment) Set The template description.
- * @method RebuildVideoInfo getRebuildVideoInfo() Obtain The video remaster parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setRebuildVideoInfo(RebuildVideoInfo $RebuildVideoInfo) Set The video remaster parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method RebuildAudioInfo getRebuildAudioInfo() Obtain The audio remaster parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setRebuildAudioInfo(RebuildAudioInfo $RebuildAudioInfo) Set The audio remaster parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method RebuildMediaTargetVideoStream getTargetVideoInfo() Obtain The output video parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTargetVideoInfo(RebuildMediaTargetVideoStream $TargetVideoInfo) Set The output video parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method RebuildMediaTargetAudioStream getTargetAudioInfo() Obtain The output audio parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTargetAudioInfo(RebuildMediaTargetAudioStream $TargetAudioInfo) Set The output audio parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getContainer() Obtain The output file format. Valid values: `mp4` (default), `hls`.
- * @method void setContainer(string $Container) Set The output file format. Valid values: `mp4` (default), `hls`.
- * @method integer getRemoveVideo() Obtain Whether to remove video data. Valid values:
-<li>`0`: No</li>
-<li>`1`: Yes</li>
+ * @method integer getDefinition() Obtain Audio and video quality rebirth template number.
+ * @method void setDefinition(integer $Definition) Set Audio and video quality rebirth template number.
+ * @method string getType() Obtain Template type. Available values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
+ * @method void setType(string $Type) Set Template type. Available values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
+ * @method string getName() Obtain Audio-visual quality rebirth template name.
+ * @method void setName(string $Name) Set Audio-visual quality rebirth template name.
+ * @method string getComment() Obtain Audio and video quality rebirth template description.
+ * @method void setComment(string $Comment) Set Audio and video quality rebirth template description.
+ * @method RebuildVideoInfo getRebuildVideoInfo() Obtain Audio-visual quality revival video control info.
+ * @method void setRebuildVideoInfo(RebuildVideoInfo $RebuildVideoInfo) Set Audio-visual quality revival video control info.
+ * @method RebuildAudioInfo getRebuildAudioInfo() Obtain Audio-visual quality revival audio control info.
+ * @method void setRebuildAudioInfo(RebuildAudioInfo $RebuildAudioInfo) Set Audio-visual quality revival audio control info.
+ * @method RebuildMediaTargetVideoStream getTargetVideoInfo() Obtain Output video control information.
+ * @method void setTargetVideoInfo(RebuildMediaTargetVideoStream $TargetVideoInfo) Set Output video control information.
+ * @method RebuildMediaTargetAudioStream getTargetAudioInfo() Obtain Output audio control information.
+ * @method void setTargetAudioInfo(RebuildMediaTargetAudioStream $TargetAudioInfo) Set Output audio control information.
+ * @method string getContainer() Obtain Muxing format. Available values: mp4, hls. mp4 is selected by default.
+ * @method void setContainer(string $Container) Set Muxing format. Available values: mp4, hls. mp4 is selected by default.
+ * @method integer getRemoveVideo() Obtain Indicates whether to remove video data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
- * @method void setRemoveVideo(integer $RemoveVideo) Set Whether to remove video data. Valid values:
-<li>`0`: No</li>
-<li>`1`: Yes</li>
+ * @method void setRemoveVideo(integer $RemoveVideo) Set Indicates whether to remove video data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
- * @method integer getRemoveAudio() Obtain Whether to remove audio data. Valid values:
-<li>`0`: No</li>
-<li>`1`: Yes</li>
+ * @method integer getRemoveAudio() Obtain Indicates whether to remove audio data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
- * @method void setRemoveAudio(integer $RemoveAudio) Set Whether to remove audio data. Valid values:
-<li>`0`: No</li>
-<li>`1`: Yes</li>
+ * @method void setRemoveAudio(integer $RemoveAudio) Set Indicates whether to remove audio data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
- * @method string getCreateTime() Obtain The template creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setCreateTime(string $CreateTime) Set The template creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method string getUpdateTime() Obtain The last updated time of the template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setUpdateTime(string $UpdateTime) Set The last updated time of the template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getCreateTime() Obtain Template creation time, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setCreateTime(string $CreateTime) Set Template creation time, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getUpdateTime() Obtain Template last modified time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setUpdateTime(string $UpdateTime) Set Template last modified time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class RebuildMediaTemplate extends AbstractModel
 {
     /**
-     * @var integer The remaster template ID.
+     * @var integer Audio and video quality rebirth template number.
      */
     public $Definition;
 
     /**
-     * @var string The template type. Valid values:
-<li>`Preset`</li>
-<li>`Custom`</li>
+     * @var string Template type. Available values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
      */
     public $Type;
 
     /**
-     * @var string The remaster template name.
+     * @var string Audio-visual quality rebirth template name.
      */
     public $Name;
 
     /**
-     * @var string The template description.
+     * @var string Audio and video quality rebirth template description.
      */
     public $Comment;
 
     /**
-     * @var RebuildVideoInfo The video remaster parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var RebuildVideoInfo Audio-visual quality revival video control info.
      */
     public $RebuildVideoInfo;
 
     /**
-     * @var RebuildAudioInfo The audio remaster parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var RebuildAudioInfo Audio-visual quality revival audio control info.
      */
     public $RebuildAudioInfo;
 
     /**
-     * @var RebuildMediaTargetVideoStream The output video parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var RebuildMediaTargetVideoStream Output video control information.
      */
     public $TargetVideoInfo;
 
     /**
-     * @var RebuildMediaTargetAudioStream The output audio parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var RebuildMediaTargetAudioStream Output audio control information.
      */
     public $TargetAudioInfo;
 
     /**
-     * @var string The output file format. Valid values: `mp4` (default), `hls`.
+     * @var string Muxing format. Available values: mp4, hls. mp4 is selected by default.
      */
     public $Container;
 
     /**
-     * @var integer Whether to remove video data. Valid values:
-<li>`0`: No</li>
-<li>`1`: Yes</li>
+     * @var integer Indicates whether to remove video data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
      */
     public $RemoveVideo;
 
     /**
-     * @var integer Whether to remove audio data. Valid values:
-<li>`0`: No</li>
-<li>`1`: Yes</li>
+     * @var integer Indicates whether to remove audio data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
      */
     public $RemoveAudio;
 
     /**
-     * @var string The template creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Template creation time, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $CreateTime;
 
     /**
-     * @var string The last updated time of the template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Template last modified time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $UpdateTime;
 
     /**
-     * @param integer $Definition The remaster template ID.
-     * @param string $Type The template type. Valid values:
-<li>`Preset`</li>
-<li>`Custom`</li>
-     * @param string $Name The remaster template name.
-     * @param string $Comment The template description.
-     * @param RebuildVideoInfo $RebuildVideoInfo The video remaster parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param RebuildAudioInfo $RebuildAudioInfo The audio remaster parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param RebuildMediaTargetVideoStream $TargetVideoInfo The output video parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param RebuildMediaTargetAudioStream $TargetAudioInfo The output audio parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $Container The output file format. Valid values: `mp4` (default), `hls`.
-     * @param integer $RemoveVideo Whether to remove video data. Valid values:
-<li>`0`: No</li>
-<li>`1`: Yes</li>
+     * @param integer $Definition Audio and video quality rebirth template number.
+     * @param string $Type Template type. Available values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
+     * @param string $Name Audio-visual quality rebirth template name.
+     * @param string $Comment Audio and video quality rebirth template description.
+     * @param RebuildVideoInfo $RebuildVideoInfo Audio-visual quality revival video control info.
+     * @param RebuildAudioInfo $RebuildAudioInfo Audio-visual quality revival audio control info.
+     * @param RebuildMediaTargetVideoStream $TargetVideoInfo Output video control information.
+     * @param RebuildMediaTargetAudioStream $TargetAudioInfo Output audio control information.
+     * @param string $Container Muxing format. Available values: mp4, hls. mp4 is selected by default.
+     * @param integer $RemoveVideo Indicates whether to remove video data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
-     * @param integer $RemoveAudio Whether to remove audio data. Valid values:
-<li>`0`: No</li>
-<li>`1`: Yes</li>
+     * @param integer $RemoveAudio Indicates whether to remove audio data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
-     * @param string $CreateTime The template creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param string $UpdateTime The last updated time of the template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $CreateTime Template creation time, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $UpdateTime Template last modified time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

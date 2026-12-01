@@ -18,60 +18,60 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Category information description
+ * Classification information description
  *
- * @method integer getClassId() Obtain The category ID.
- * @method void setClassId(integer $ClassId) Set The category ID.
- * @method integer getParentId() Obtain Parent category ID, which is -1 for a first-level category.
- * @method void setParentId(integer $ParentId) Set Parent category ID, which is -1 for a first-level category.
- * @method string getName() Obtain The category name.
- * @method void setName(string $Name) Set The category name.
- * @method integer getLevel() Obtain Category level. 0 for first-level category, up to 3, i.e., up to 4 levels of categories are allowed.
- * @method void setLevel(integer $Level) Set Category level. 0 for first-level category, up to 3, i.e., up to 4 levels of categories are allowed.
- * @method array getSubClassIdSet() Obtain The IDs of the immediate subcategories of the current category.
- * @method void setSubClassIdSet(array $SubClassIdSet) Set The IDs of the immediate subcategories of the current category.
- * @method string getClassName() Obtain The category name. This parameter is not recommended. Please use `Name` instead.
- * @method void setClassName(string $ClassName) Set The category name. This parameter is not recommended. Please use `Name` instead.
+ * @method integer getClassId() Obtain Category ID.
+ * @method void setClassId(integer $ClassId) Set Category ID.
+ * @method integer getParentId() Obtain Parent category ID. The parent category ID of a first-level category is -1.
+ * @method void setParentId(integer $ParentId) Set Parent category ID. The parent category ID of a first-level category is -1.
+ * @method string getName() Obtain Category name.
+ * @method void setName(string $Name) Set Category name.
+ * @method integer getLevel() Obtain Category level. The first-level category is 0, and the maximum value is 3, which allows up to 4 category levels.
+ * @method void setLevel(integer $Level) Set Category level. The first-level category is 0, and the maximum value is 3, which allows up to 4 category levels.
+ * @method array getSubClassIdSet() Obtain ID set of level-1 subcategories in the current category.
+ * @method void setSubClassIdSet(array $SubClassIdSet) Set ID set of level-1 subcategories in the current category.
+ * @method string getClassName() Obtain Category name (this field is not recommended. Use the new category name field Name instead).
+ * @method void setClassName(string $ClassName) Set Category name (this field is not recommended. Use the new category name field Name instead).
  */
 class MediaClassInfo extends AbstractModel
 {
     /**
-     * @var integer The category ID.
+     * @var integer Category ID.
      */
     public $ClassId;
 
     /**
-     * @var integer Parent category ID, which is -1 for a first-level category.
+     * @var integer Parent category ID. The parent category ID of a first-level category is -1.
      */
     public $ParentId;
 
     /**
-     * @var string The category name.
+     * @var string Category name.
      */
     public $Name;
 
     /**
-     * @var integer Category level. 0 for first-level category, up to 3, i.e., up to 4 levels of categories are allowed.
+     * @var integer Category level. The first-level category is 0, and the maximum value is 3, which allows up to 4 category levels.
      */
     public $Level;
 
     /**
-     * @var array The IDs of the immediate subcategories of the current category.
+     * @var array ID set of level-1 subcategories in the current category.
      */
     public $SubClassIdSet;
 
     /**
-     * @var string The category name. This parameter is not recommended. Please use `Name` instead.
+     * @var string Category name (this field is not recommended. Use the new category name field Name instead).
      */
     public $ClassName;
 
     /**
-     * @param integer $ClassId The category ID.
-     * @param integer $ParentId Parent category ID, which is -1 for a first-level category.
-     * @param string $Name The category name.
-     * @param integer $Level Category level. 0 for first-level category, up to 3, i.e., up to 4 levels of categories are allowed.
-     * @param array $SubClassIdSet The IDs of the immediate subcategories of the current category.
-     * @param string $ClassName The category name. This parameter is not recommended. Please use `Name` instead.
+     * @param integer $ClassId Category ID.
+     * @param integer $ParentId Parent category ID. The parent category ID of a first-level category is -1.
+     * @param string $Name Category name.
+     * @param integer $Level Category level. The first-level category is 0, and the maximum value is 3, which allows up to 4 category levels.
+     * @param array $SubClassIdSet ID set of level-1 subcategories in the current category.
+     * @param string $ClassName Category name (this field is not recommended. Use the new category name field Name instead).
      */
     function __construct()
     {

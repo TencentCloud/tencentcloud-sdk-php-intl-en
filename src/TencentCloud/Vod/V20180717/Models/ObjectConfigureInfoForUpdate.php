@@ -18,48 +18,48 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameter of object recognition task
+ * Object recognition task control parameters
  *
- * @method string getSwitch() Obtain Switch of object recognition task. Valid values:
-<li>ON: enables intelligent object recognition task;</li>
-<li>OFF: disables intelligent object recognition task.</li>
- * @method void setSwitch(string $Switch) Set Switch of object recognition task. Valid values:
-<li>ON: enables intelligent object recognition task;</li>
-<li>OFF: disables intelligent object recognition task.</li>
- * @method string getObjectLibrary() Obtain Object library. Valid values:
-<li>Default: default object library;</li>
-<li>UserDefine: custom object library.</li>
-<li>All: both default and custom object libraries will be used.</li>
- * @method void setObjectLibrary(string $ObjectLibrary) Set Object library. Valid values:
-<li>Default: default object library;</li>
-<li>UserDefine: custom object library.</li>
-<li>All: both default and custom object libraries will be used.</li>
+ * @method string getSwitch() Obtain Object recognition task switch. Available values:
+<li>ON: enable the intelligent object recognition task;</li>
+<li>OFF: Disable the intelligent object recognition task.</li>
+ * @method void setSwitch(string $Switch) Set Object recognition task switch. Available values:
+<li>ON: enable the intelligent object recognition task;</li>
+<li>OFF: Disable the intelligent object recognition task.</li>
+ * @method string getObjectLibrary() Obtain Object library selection. Valid values:
+<li>Default: use the default object library;</li>
+<li>UserDefine: Use the user-defined object library.</li>
+<li>All: use both the default object library and the user-defined object library.</li>
+ * @method void setObjectLibrary(string $ObjectLibrary) Set Object library selection. Valid values:
+<li>Default: use the default object library;</li>
+<li>UserDefine: Use the user-defined object library.</li>
+<li>All: use both the default object library and the user-defined object library.</li>
  */
 class ObjectConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var string Switch of object recognition task. Valid values:
-<li>ON: enables intelligent object recognition task;</li>
-<li>OFF: disables intelligent object recognition task.</li>
+     * @var string Object recognition task switch. Available values:
+<li>ON: enable the intelligent object recognition task;</li>
+<li>OFF: Disable the intelligent object recognition task.</li>
      */
     public $Switch;
 
     /**
-     * @var string Object library. Valid values:
-<li>Default: default object library;</li>
-<li>UserDefine: custom object library.</li>
-<li>All: both default and custom object libraries will be used.</li>
+     * @var string Object library selection. Valid values:
+<li>Default: use the default object library;</li>
+<li>UserDefine: Use the user-defined object library.</li>
+<li>All: use both the default object library and the user-defined object library.</li>
      */
     public $ObjectLibrary;
 
     /**
-     * @param string $Switch Switch of object recognition task. Valid values:
-<li>ON: enables intelligent object recognition task;</li>
-<li>OFF: disables intelligent object recognition task.</li>
-     * @param string $ObjectLibrary Object library. Valid values:
-<li>Default: default object library;</li>
-<li>UserDefine: custom object library.</li>
-<li>All: both default and custom object libraries will be used.</li>
+     * @param string $Switch Object recognition task switch. Available values:
+<li>ON: enable the intelligent object recognition task;</li>
+<li>OFF: Disable the intelligent object recognition task.</li>
+     * @param string $ObjectLibrary Object library selection. Valid values:
+<li>Default: use the default object library;</li>
+<li>UserDefine: Use the user-defined object library.</li>
+<li>All: use both the default object library and the user-defined object library.</li>
      */
     function __construct()
     {

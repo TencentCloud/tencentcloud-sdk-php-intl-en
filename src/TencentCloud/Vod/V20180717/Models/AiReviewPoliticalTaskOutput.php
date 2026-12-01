@@ -18,92 +18,92 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Output for intelligent recognition of politically sensitive content
+ * Involves inappropriate information.
  *
- * @method float getConfidence() Obtain Confidence score for the detected politically sensitive content. Value range: 0-100
- * @method void setConfidence(float $Confidence) Set Confidence score for the detected politically sensitive content. Value range: 0-100
- * @method string getSuggestion() Obtain Processing suggestion for the detected politically sensitive content
-<li>pass</li>
-<li>review</li>
-<li>block</li>
- * @method void setSuggestion(string $Suggestion) Set Processing suggestion for the detected politically sensitive content
-<li>pass</li>
-<li>review</li>
-<li>block</li>
- * @method string getLabel() Obtain Labels for the detected politically sensitive content. The relationship between the values of this parameter and those of the `LabelSet` parameter in [PoliticalImgReviewTemplateInfo](https://intl.cloud.tencent.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) is as follows:
+ * @method float getConfidence() Obtain Score of inappropriate information in the video. Value range: 0-100.
+ * @method void setConfidence(float $Confidence) Set Score of inappropriate information in the video. Value range: 0-100.
+ * @method string getSuggestion() Obtain Result suggestions involving inappropriate information. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+ * @method void setSuggestion(string $Suggestion) Set Result suggestions involving inappropriate information. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+ * @method string getLabel() Obtain Result tag for videos involving inappropriate information. Mapping between the LabelSet parameter in the screen image authentication task control parameter (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) of the audio/video moderation template and the value range of this parameter:
 violation_photo:
-<li>`violation_photo`: banned images</li>
-Other values (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>`politician`: politically sensitive people</li>
- * @method void setLabel(string $Label) Set Labels for the detected politically sensitive content. The relationship between the values of this parameter and those of the `LabelSet` parameter in [PoliticalImgReviewTemplateInfo](https://intl.cloud.tencent.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) is as follows:
+<li>violation_photo: Violation icon.</li>
+Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: relevant people.</li>
+ * @method void setLabel(string $Label) Set Result tag for videos involving inappropriate information. Mapping between the LabelSet parameter in the screen image authentication task control parameter (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) of the audio/video moderation template and the value range of this parameter:
 violation_photo:
-<li>`violation_photo`: banned images</li>
-Other values (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>`politician`: politically sensitive people</li>
- * @method array getSegmentSet() Obtain List of video segments that contain detected politically sensitive content
-<font color=red>Note</font>: This list displays the first 100 results at most. You can get all the results from the file at the URL specified by `SegmentSetFileUrl`.
- * @method void setSegmentSet(array $SegmentSet) Set List of video segments that contain detected politically sensitive content
-<font color=red>Note</font>: This list displays the first 100 results at most. You can get all the results from the file at the URL specified by `SegmentSetFileUrl`.
- * @method string getSegmentSetFileUrl() Obtain URL to the file for video segments that contain detected politically sensitive content. The file is in JSON format and has the same data structure as `SegmentSet`. Instead of being saved permanently, the file is deleted upon the expiration time specified by `SegmentSetFileUrlExpireTime`.
- * @method void setSegmentSetFileUrl(string $SegmentSetFileUrl) Set URL to the file for video segments that contain detected politically sensitive content. The file is in JSON format and has the same data structure as `SegmentSet`. Instead of being saved permanently, the file is deleted upon the expiration time specified by `SegmentSetFileUrlExpireTime`.
- * @method string getSegmentSetFileUrlExpireTime() Obtain Expiration time of the URL to the file for video segments that contain politically sensitive content, in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format)
- * @method void setSegmentSetFileUrlExpireTime(string $SegmentSetFileUrlExpireTime) Set Expiration time of the URL to the file for video segments that contain politically sensitive content, in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format)
+<li>violation_photo: Violation icon.</li>
+Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: relevant people.</li>
+ * @method array getSegmentSet() Obtain List of video segments suspected of involving inappropriate information.
+<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+ * @method void setSegmentSet(array $SegmentSet) Set List of video segments suspected of involving inappropriate information.
+<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+ * @method string getSegmentSetFileUrl() Obtain URL of the segment list file that may contain inappropriate information. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file will not be retained permanently. It will be deleted after the SegmentSetFileUrlExpireTime is reached.)
+ * @method void setSegmentSetFileUrl(string $SegmentSetFileUrl) Set URL of the segment list file that may contain inappropriate information. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file will not be retained permanently. It will be deleted after the SegmentSetFileUrlExpireTime is reached.)
+ * @method string getSegmentSetFileUrlExpireTime() Obtain Expiration time of the URL of the Segment List File of the video suspected of involving inappropriate information in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setSegmentSetFileUrlExpireTime(string $SegmentSetFileUrlExpireTime) Set Expiration time of the URL of the Segment List File of the video suspected of involving inappropriate information in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class AiReviewPoliticalTaskOutput extends AbstractModel
 {
     /**
-     * @var float Confidence score for the detected politically sensitive content. Value range: 0-100
+     * @var float Score of inappropriate information in the video. Value range: 0-100.
      */
     public $Confidence;
 
     /**
-     * @var string Processing suggestion for the detected politically sensitive content
-<li>pass</li>
-<li>review</li>
-<li>block</li>
+     * @var string Result suggestions involving inappropriate information. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
      */
     public $Suggestion;
 
     /**
-     * @var string Labels for the detected politically sensitive content. The relationship between the values of this parameter and those of the `LabelSet` parameter in [PoliticalImgReviewTemplateInfo](https://intl.cloud.tencent.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) is as follows:
+     * @var string Result tag for videos involving inappropriate information. Mapping between the LabelSet parameter in the screen image authentication task control parameter (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) of the audio/video moderation template and the value range of this parameter:
 violation_photo:
-<li>`violation_photo`: banned images</li>
-Other values (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>`politician`: politically sensitive people</li>
+<li>violation_photo: Violation icon.</li>
+Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: relevant people.</li>
      */
     public $Label;
 
     /**
-     * @var array List of video segments that contain detected politically sensitive content
-<font color=red>Note</font>: This list displays the first 100 results at most. You can get all the results from the file at the URL specified by `SegmentSetFileUrl`.
+     * @var array List of video segments suspected of involving inappropriate information.
+<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
      */
     public $SegmentSet;
 
     /**
-     * @var string URL to the file for video segments that contain detected politically sensitive content. The file is in JSON format and has the same data structure as `SegmentSet`. Instead of being saved permanently, the file is deleted upon the expiration time specified by `SegmentSetFileUrlExpireTime`.
+     * @var string URL of the segment list file that may contain inappropriate information. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file will not be retained permanently. It will be deleted after the SegmentSetFileUrlExpireTime is reached.)
      */
     public $SegmentSetFileUrl;
 
     /**
-     * @var string Expiration time of the URL to the file for video segments that contain politically sensitive content, in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format)
+     * @var string Expiration time of the URL of the Segment List File of the video suspected of involving inappropriate information in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $SegmentSetFileUrlExpireTime;
 
     /**
-     * @param float $Confidence Confidence score for the detected politically sensitive content. Value range: 0-100
-     * @param string $Suggestion Processing suggestion for the detected politically sensitive content
-<li>pass</li>
-<li>review</li>
-<li>block</li>
-     * @param string $Label Labels for the detected politically sensitive content. The relationship between the values of this parameter and those of the `LabelSet` parameter in [PoliticalImgReviewTemplateInfo](https://intl.cloud.tencent.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) is as follows:
+     * @param float $Confidence Score of inappropriate information in the video. Value range: 0-100.
+     * @param string $Suggestion Result suggestions involving inappropriate information. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+     * @param string $Label Result tag for videos involving inappropriate information. Mapping between the LabelSet parameter in the screen image authentication task control parameter (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) of the audio/video moderation template and the value range of this parameter:
 violation_photo:
-<li>`violation_photo`: banned images</li>
-Other values (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>`politician`: politically sensitive people</li>
-     * @param array $SegmentSet List of video segments that contain detected politically sensitive content
-<font color=red>Note</font>: This list displays the first 100 results at most. You can get all the results from the file at the URL specified by `SegmentSetFileUrl`.
-     * @param string $SegmentSetFileUrl URL to the file for video segments that contain detected politically sensitive content. The file is in JSON format and has the same data structure as `SegmentSet`. Instead of being saved permanently, the file is deleted upon the expiration time specified by `SegmentSetFileUrlExpireTime`.
-     * @param string $SegmentSetFileUrlExpireTime Expiration time of the URL to the file for video segments that contain politically sensitive content, in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format)
+<li>violation_photo: Violation icon.</li>
+Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: relevant people.</li>
+     * @param array $SegmentSet List of video segments suspected of involving inappropriate information.
+<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+     * @param string $SegmentSetFileUrl URL of the segment list file that may contain inappropriate information. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file will not be retained permanently. It will be deleted after the SegmentSetFileUrlExpireTime is reached.)
+     * @param string $SegmentSetFileUrlExpireTime Expiration time of the URL of the Segment List File of the video suspected of involving inappropriate information in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

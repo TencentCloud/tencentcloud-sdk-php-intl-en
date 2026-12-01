@@ -18,72 +18,72 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * An image processing template, which can contain at most three operations, for example, cropping, scaling, and cropping again.
+ * Image processing template supports up to three operations. For example: crop - thumbnail - crop.
  *
- * @method integer getDefinition() Obtain The template ID.
- * @method void setDefinition(integer $Definition) Set The template ID.
- * @method string getType() Obtain The template type. Valid values:
-<li>Preset</li>
-<li>Custom</li>
- * @method void setType(string $Type) Set The template type. Valid values:
-<li>Preset</li>
-<li>Custom</li>
- * @method string getName() Obtain The template name.
- * @method void setName(string $Name) Set The template name.
- * @method string getComment() Obtain The template description.
- * @method void setComment(string $Comment) Set The template description.
- * @method array getOperations() Obtain An array of image processing operations. The operations will be performed in the specified order.
+ * @method integer getDefinition() Obtain Unique identifier of the image processing template.
+ * @method void setDefinition(integer $Definition) Set Unique identifier of the image processing template.
+ * @method string getType() Obtain Template type. Valid values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
+ * @method void setType(string $Type) Set Template type. Valid values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
+ * @method string getName() Obtain Image processing template name.
+ * @method void setName(string $Name) Set Image processing template name.
+ * @method string getComment() Obtain Template description information.
+ * @method void setComment(string $Comment) Set Template description information.
+ * @method array getOperations() Obtain Image processing operation array. Operations are performed in array order.
 <li>Length limit: 3.</li>
- * @method void setOperations(array $Operations) Set An array of image processing operations. The operations will be performed in the specified order.
+ * @method void setOperations(array $Operations) Set Image processing operation array. Operations are performed in array order.
 <li>Length limit: 3.</li>
- * @method string getCreateTime() Obtain The template creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?lang=en&pg=#iso-date-format).
- * @method void setCreateTime(string $CreateTime) Set The template creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?lang=en&pg=#iso-date-format).
+ * @method string getCreateTime() Obtain Template creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setCreateTime(string $CreateTime) Set Template creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class ImageProcessingTemplate extends AbstractModel
 {
     /**
-     * @var integer The template ID.
+     * @var integer Unique identifier of the image processing template.
      */
     public $Definition;
 
     /**
-     * @var string The template type. Valid values:
-<li>Preset</li>
-<li>Custom</li>
+     * @var string Template type. Valid values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
      */
     public $Type;
 
     /**
-     * @var string The template name.
+     * @var string Image processing template name.
      */
     public $Name;
 
     /**
-     * @var string The template description.
+     * @var string Template description information.
      */
     public $Comment;
 
     /**
-     * @var array An array of image processing operations. The operations will be performed in the specified order.
+     * @var array Image processing operation array. Operations are performed in array order.
 <li>Length limit: 3.</li>
      */
     public $Operations;
 
     /**
-     * @var string The template creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?lang=en&pg=#iso-date-format).
+     * @var string Template creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $CreateTime;
 
     /**
-     * @param integer $Definition The template ID.
-     * @param string $Type The template type. Valid values:
-<li>Preset</li>
-<li>Custom</li>
-     * @param string $Name The template name.
-     * @param string $Comment The template description.
-     * @param array $Operations An array of image processing operations. The operations will be performed in the specified order.
+     * @param integer $Definition Unique identifier of the image processing template.
+     * @param string $Type Template type. Valid values:
+<li>Preset: system-preset template;</li>
+<li>Custom: custom template.</li>
+     * @param string $Name Image processing template name.
+     * @param string $Comment Template description information.
+     * @param array $Operations Image processing operation array. Operations are performed in array order.
 <li>Length limit: 3.</li>
-     * @param string $CreateTime The template creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?lang=en&pg=#iso-date-format).
+     * @param string $CreateTime Template creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

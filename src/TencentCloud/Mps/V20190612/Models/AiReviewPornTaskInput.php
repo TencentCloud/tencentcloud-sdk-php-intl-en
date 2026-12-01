@@ -18,24 +18,20 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameter type of a porn information detection task during content audit
+ * Task input parameter type for porn detection during content review.
  *
- * @method integer getDefinition() Obtain The ID of a porn detection template.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDefinition(integer $Definition) Set The ID of a porn detection template.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method integer getDefinition() Obtain Porn detection template ID.
+ * @method void setDefinition(integer $Definition) Set Porn detection template ID.
  */
 class AiReviewPornTaskInput extends AbstractModel
 {
     /**
-     * @var integer The ID of a porn detection template.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Porn detection template ID.
      */
     public $Definition;
 
     /**
-     * @param integer $Definition The ID of a porn detection template.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param integer $Definition Porn detection template ID.
      */
     function __construct()
     {

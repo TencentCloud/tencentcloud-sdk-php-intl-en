@@ -20,74 +20,90 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyLoadBalancerAttributes request structure.
  *
- * @method string getLoadBalancerId() Obtain Unique CLB ID
- * @method void setLoadBalancerId(string $LoadBalancerId) Set Unique CLB ID
- * @method string getLoadBalancerName() Obtain CLB instance name
- * @method void setLoadBalancerName(string $LoadBalancerName) Set CLB instance name
- * @method TargetRegionInfo getTargetRegionInfo() Obtain The backend service information of cross-region binding 1.0
- * @method void setTargetRegionInfo(TargetRegionInfo $TargetRegionInfo) Set The backend service information of cross-region binding 1.0
- * @method InternetAccessible getInternetChargeInfo() Obtain Network billing parameter
- * @method void setInternetChargeInfo(InternetAccessible $InternetChargeInfo) Set Network billing parameter
- * @method boolean getLoadBalancerPassToTarget() Obtain Whether the target opens traffic from CLB to the internet. If yes (true), only security groups on CLB will be verified; if no (false), security groups on both CLB and backend instance need to be verified.
- * @method void setLoadBalancerPassToTarget(boolean $LoadBalancerPassToTarget) Set Whether the target opens traffic from CLB to the internet. If yes (true), only security groups on CLB will be verified; if no (false), security groups on both CLB and backend instance need to be verified.
- * @method boolean getSnatPro() Obtain Whether to enable cross-region binding 2.0
- * @method void setSnatPro(boolean $SnatPro) Set Whether to enable cross-region binding 2.0
- * @method boolean getDeleteProtect() Obtain Specifies whether to enable deletion protection.
- * @method void setDeleteProtect(boolean $DeleteProtect) Set Specifies whether to enable deletion protection.
- * @method boolean getModifyClassicDomain() Obtain Modifies the second-level domain name of CLB from mycloud.com to tencentclb.com. Note that the sub-domain names will be changed as well. After the modification, mycloud.com will be invalidated. 
- * @method void setModifyClassicDomain(boolean $ModifyClassicDomain) Set Modifies the second-level domain name of CLB from mycloud.com to tencentclb.com. Note that the sub-domain names will be changed as well. After the modification, mycloud.com will be invalidated. 
+ * @method string getLoadBalancerId() Obtain <p>Unique ID of the Cloud Load Balancer (CLB). You can call the <a href="https://www.tencentcloud.com/document/product/214/30685?from_cn_redirect=1">DescribeLoadBalancers</a> API to obtain the ID.</p>
+ * @method void setLoadBalancerId(string $LoadBalancerId) Set <p>Unique ID of the Cloud Load Balancer (CLB). You can call the <a href="https://www.tencentcloud.com/document/product/214/30685?from_cn_redirect=1">DescribeLoadBalancers</a> API to obtain the ID.</p>
+ * @method string getLoadBalancerName() Obtain <p>CLB instance name. Rules: 1-80 internationally compatible characters including letters, Chinese characters, digits, "-", "_", and other common characters (Unicode supplementary characters such as emojis and rare Chinese characters are forbidden).</p>
+ * @method void setLoadBalancerName(string $LoadBalancerName) Set <p>CLB instance name. Rules: 1-80 internationally compatible characters including letters, Chinese characters, digits, "-", "_", and other common characters (Unicode supplementary characters such as emojis and rare Chinese characters are forbidden).</p>
+ * @method TargetRegionInfo getTargetRegionInfo() Obtain <p>Set the backend service information for cross-region binding 1.0 of Cloud Load Balancer.</p>
+ * @method void setTargetRegionInfo(TargetRegionInfo $TargetRegionInfo) Set <p>Set the backend service information for cross-region binding 1.0 of Cloud Load Balancer.</p>
+ * @method InternetAccessible getInternetChargeInfo() Obtain <p>Network billing related parameters</p>
+ * @method void setInternetChargeInfo(InternetAccessible $InternetChargeInfo) Set <p>Network billing related parameters</p>
+ * @method boolean getLoadBalancerPassToTarget() Obtain <p>Allow CLB traffic to the Target.<br>Enable (true): verify security groups on CLB;<br>deny CLB traffic to the Target (false): verify security groups on both CLB and backend instances.<br>Leave blank for no modification.</p>
+ * @method void setLoadBalancerPassToTarget(boolean $LoadBalancerPassToTarget) Set <p>Allow CLB traffic to the Target.<br>Enable (true): verify security groups on CLB;<br>deny CLB traffic to the Target (false): verify security groups on both CLB and backend instances.<br>Leave blank for no modification.</p>
+ * @method integer getSwitchFlag() Obtain <p>Switchover between different billing modes: 0 means no switchover, 1 means switch between prepaid and postpaid, 2 means switch between postpaid modes. Default value: 0</p>
+ * @method void setSwitchFlag(integer $SwitchFlag) Set <p>Switchover between different billing modes: 0 means no switchover, 1 means switch between prepaid and postpaid, 2 means switch between postpaid modes. Default value: 0</p>
+ * @method boolean getSnatPro() Obtain <p>Whether cross-region binding 2.0 is enabled. Leave it blank for no modification.</p>
+ * @method void setSnatPro(boolean $SnatPro) Set <p>Whether cross-region binding 2.0 is enabled. Leave it blank for no modification.</p>
+ * @method boolean getDeleteProtect() Obtain <p>Whether to enable deletion protection. Leave it empty to skip modification.</p>
+ * @method void setDeleteProtect(boolean $DeleteProtect) Set <p>Whether to enable deletion protection. Leave it empty to skip modification.</p>
+ * @method boolean getModifyClassicDomain() Obtain <p>Change the second-level domain name of Cloud Load Balancer (CLB) from mycloud.com to tencentclb.com. The subdomain will also be transformed. After modification, the mycloud.com domain name will become invalid. Leave it blank if no modification is needed.</p>
+ * @method void setModifyClassicDomain(boolean $ModifyClassicDomain) Set <p>Change the second-level domain name of Cloud Load Balancer (CLB) from mycloud.com to tencentclb.com. The subdomain will also be transformed. After modification, the mycloud.com domain name will become invalid. Leave it blank if no modification is needed.</p>
+ * @method string getAssociateEndpoint() Obtain <p>Id of the associated endpoint, which can be queried via the <a href="https://www.tencentcloud.com/document/product/215/54679?from_cn_redirect=1">DescribeVpcEndPoint</a> api. Input an empty string to unbind.</p>
+ * @method void setAssociateEndpoint(string $AssociateEndpoint) Set <p>Id of the associated endpoint, which can be queried via the <a href="https://www.tencentcloud.com/document/product/215/54679?from_cn_redirect=1">DescribeVpcEndPoint</a> api. Input an empty string to unbind.</p>
  */
 class ModifyLoadBalancerAttributesRequest extends AbstractModel
 {
     /**
-     * @var string Unique CLB ID
+     * @var string <p>Unique ID of the Cloud Load Balancer (CLB). You can call the <a href="https://www.tencentcloud.com/document/product/214/30685?from_cn_redirect=1">DescribeLoadBalancers</a> API to obtain the ID.</p>
      */
     public $LoadBalancerId;
 
     /**
-     * @var string CLB instance name
+     * @var string <p>CLB instance name. Rules: 1-80 internationally compatible characters including letters, Chinese characters, digits, "-", "_", and other common characters (Unicode supplementary characters such as emojis and rare Chinese characters are forbidden).</p>
      */
     public $LoadBalancerName;
 
     /**
-     * @var TargetRegionInfo The backend service information of cross-region binding 1.0
+     * @var TargetRegionInfo <p>Set the backend service information for cross-region binding 1.0 of Cloud Load Balancer.</p>
      */
     public $TargetRegionInfo;
 
     /**
-     * @var InternetAccessible Network billing parameter
+     * @var InternetAccessible <p>Network billing related parameters</p>
      */
     public $InternetChargeInfo;
 
     /**
-     * @var boolean Whether the target opens traffic from CLB to the internet. If yes (true), only security groups on CLB will be verified; if no (false), security groups on both CLB and backend instance need to be verified.
+     * @var boolean <p>Allow CLB traffic to the Target.<br>Enable (true): verify security groups on CLB;<br>deny CLB traffic to the Target (false): verify security groups on both CLB and backend instances.<br>Leave blank for no modification.</p>
      */
     public $LoadBalancerPassToTarget;
 
     /**
-     * @var boolean Whether to enable cross-region binding 2.0
+     * @var integer <p>Switchover between different billing modes: 0 means no switchover, 1 means switch between prepaid and postpaid, 2 means switch between postpaid modes. Default value: 0</p>
+     */
+    public $SwitchFlag;
+
+    /**
+     * @var boolean <p>Whether cross-region binding 2.0 is enabled. Leave it blank for no modification.</p>
      */
     public $SnatPro;
 
     /**
-     * @var boolean Specifies whether to enable deletion protection.
+     * @var boolean <p>Whether to enable deletion protection. Leave it empty to skip modification.</p>
      */
     public $DeleteProtect;
 
     /**
-     * @var boolean Modifies the second-level domain name of CLB from mycloud.com to tencentclb.com. Note that the sub-domain names will be changed as well. After the modification, mycloud.com will be invalidated. 
+     * @var boolean <p>Change the second-level domain name of Cloud Load Balancer (CLB) from mycloud.com to tencentclb.com. The subdomain will also be transformed. After modification, the mycloud.com domain name will become invalid. Leave it blank if no modification is needed.</p>
      */
     public $ModifyClassicDomain;
 
     /**
-     * @param string $LoadBalancerId Unique CLB ID
-     * @param string $LoadBalancerName CLB instance name
-     * @param TargetRegionInfo $TargetRegionInfo The backend service information of cross-region binding 1.0
-     * @param InternetAccessible $InternetChargeInfo Network billing parameter
-     * @param boolean $LoadBalancerPassToTarget Whether the target opens traffic from CLB to the internet. If yes (true), only security groups on CLB will be verified; if no (false), security groups on both CLB and backend instance need to be verified.
-     * @param boolean $SnatPro Whether to enable cross-region binding 2.0
-     * @param boolean $DeleteProtect Specifies whether to enable deletion protection.
-     * @param boolean $ModifyClassicDomain Modifies the second-level domain name of CLB from mycloud.com to tencentclb.com. Note that the sub-domain names will be changed as well. After the modification, mycloud.com will be invalidated. 
+     * @var string <p>Id of the associated endpoint, which can be queried via the <a href="https://www.tencentcloud.com/document/product/215/54679?from_cn_redirect=1">DescribeVpcEndPoint</a> api. Input an empty string to unbind.</p>
+     */
+    public $AssociateEndpoint;
+
+    /**
+     * @param string $LoadBalancerId <p>Unique ID of the Cloud Load Balancer (CLB). You can call the <a href="https://www.tencentcloud.com/document/product/214/30685?from_cn_redirect=1">DescribeLoadBalancers</a> API to obtain the ID.</p>
+     * @param string $LoadBalancerName <p>CLB instance name. Rules: 1-80 internationally compatible characters including letters, Chinese characters, digits, "-", "_", and other common characters (Unicode supplementary characters such as emojis and rare Chinese characters are forbidden).</p>
+     * @param TargetRegionInfo $TargetRegionInfo <p>Set the backend service information for cross-region binding 1.0 of Cloud Load Balancer.</p>
+     * @param InternetAccessible $InternetChargeInfo <p>Network billing related parameters</p>
+     * @param boolean $LoadBalancerPassToTarget <p>Allow CLB traffic to the Target.<br>Enable (true): verify security groups on CLB;<br>deny CLB traffic to the Target (false): verify security groups on both CLB and backend instances.<br>Leave blank for no modification.</p>
+     * @param integer $SwitchFlag <p>Switchover between different billing modes: 0 means no switchover, 1 means switch between prepaid and postpaid, 2 means switch between postpaid modes. Default value: 0</p>
+     * @param boolean $SnatPro <p>Whether cross-region binding 2.0 is enabled. Leave it blank for no modification.</p>
+     * @param boolean $DeleteProtect <p>Whether to enable deletion protection. Leave it empty to skip modification.</p>
+     * @param boolean $ModifyClassicDomain <p>Change the second-level domain name of Cloud Load Balancer (CLB) from mycloud.com to tencentclb.com. The subdomain will also be transformed. After modification, the mycloud.com domain name will become invalid. Leave it blank if no modification is needed.</p>
+     * @param string $AssociateEndpoint <p>Id of the associated endpoint, which can be queried via the <a href="https://www.tencentcloud.com/document/product/215/54679?from_cn_redirect=1">DescribeVpcEndPoint</a> api. Input an empty string to unbind.</p>
      */
     function __construct()
     {
@@ -124,6 +140,10 @@ class ModifyLoadBalancerAttributesRequest extends AbstractModel
             $this->LoadBalancerPassToTarget = $param["LoadBalancerPassToTarget"];
         }
 
+        if (array_key_exists("SwitchFlag",$param) and $param["SwitchFlag"] !== null) {
+            $this->SwitchFlag = $param["SwitchFlag"];
+        }
+
         if (array_key_exists("SnatPro",$param) and $param["SnatPro"] !== null) {
             $this->SnatPro = $param["SnatPro"];
         }
@@ -134,6 +154,10 @@ class ModifyLoadBalancerAttributesRequest extends AbstractModel
 
         if (array_key_exists("ModifyClassicDomain",$param) and $param["ModifyClassicDomain"] !== null) {
             $this->ModifyClassicDomain = $param["ModifyClassicDomain"];
+        }
+
+        if (array_key_exists("AssociateEndpoint",$param) and $param["AssociateEndpoint"] !== null) {
+            $this->AssociateEndpoint = $param["AssociateEndpoint"];
         }
     }
 }

@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input type of intelligent tagging task
+ * Intelligent tag task input type.
  *
- * @method integer getDefinition() Obtain Intelligent video tagging template ID.
- * @method void setDefinition(integer $Definition) Set Intelligent video tagging template ID.
+ * @method integer getDefinition() Obtain Video intelligent tag template ID.
+ * @method void setDefinition(integer $Definition) Set Video intelligent tag template ID.
  */
 class AiAnalysisTaskTagInput extends AbstractModel
 {
     /**
-     * @var integer Intelligent video tagging template ID.
+     * @var integer Video intelligent tag template ID.
      */
     public $Definition;
 
     /**
-     * @param integer $Definition Intelligent video tagging template ID.
+     * @param integer $Definition Video intelligent tag template ID.
      */
     function __construct()
     {

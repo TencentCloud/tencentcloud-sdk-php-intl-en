@@ -21,21 +21,17 @@ use TencentCloud\Common\AbstractModel;
  * Task judgment conditions.
  *
  * @method array getRules() Obtain Conditional judgment information.
-Note: This field may return null, indicating that no valid value can be obtained.
  * @method void setRules(array $Rules) Set Conditional judgment information.
-Note: This field may return null, indicating that no valid value can be obtained.
  */
 class ExecRulesTask extends AbstractModel
 {
     /**
      * @var array Conditional judgment information.
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     public $Rules;
 
     /**
      * @param array $Rules Conditional judgment information.
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     function __construct()
     {

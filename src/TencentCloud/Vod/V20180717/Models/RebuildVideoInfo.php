@@ -18,144 +18,100 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The video remaster parameters.
+ * Audio-visual quality revival video control information.
  *
- * @method RepairInfo getRepairInfo() Obtain The image restoration parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setRepairInfo(RepairInfo $RepairInfo) Set The image restoration parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method VideoFrameInterpolationInfo getVideoFrameInterpolationInfo() Obtain The smart frame interpolation parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setVideoFrameInterpolationInfo(VideoFrameInterpolationInfo $VideoFrameInterpolationInfo) Set The smart frame interpolation parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method SuperResolutionInfo getSuperResolutionInfo() Obtain The super resolution parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSuperResolutionInfo(SuperResolutionInfo $SuperResolutionInfo) Set The super resolution parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method HDRInfo getHDRInfo() Obtain The high dynamic range (HDR) configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setHDRInfo(HDRInfo $HDRInfo) Set The high dynamic range (HDR) configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method VideoDenoiseInfo getVideoDenoiseInfo() Obtain The image noise removal parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setVideoDenoiseInfo(VideoDenoiseInfo $VideoDenoiseInfo) Set The image noise removal parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method ColorEnhanceInfo getColorInfo() Obtain The color enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setColorInfo(ColorEnhanceInfo $ColorInfo) Set The color enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method SharpEnhanceInfo getSharpInfo() Obtain The detail enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSharpInfo(SharpEnhanceInfo $SharpInfo) Set The detail enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method FaceEnhanceInfo getFaceInfo() Obtain The face enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setFaceInfo(FaceEnhanceInfo $FaceInfo) Set The face enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method LowLightEnhanceInfo getLowLightInfo() Obtain The low-light enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setLowLightInfo(LowLightEnhanceInfo $LowLightInfo) Set The low-light enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method ScratchRepairInfo getScratchRepairInfo() Obtain The banding removal parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setScratchRepairInfo(ScratchRepairInfo $ScratchRepairInfo) Set The banding removal parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method ArtifactRepairInfo getArtifactRepairInfo() Obtain The artifact removal parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setArtifactRepairInfo(ArtifactRepairInfo $ArtifactRepairInfo) Set The artifact removal parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method RepairInfo getRepairInfo() Obtain Image quality restoration control parameters.
+ * @method void setRepairInfo(RepairInfo $RepairInfo) Set Image quality restoration control parameters.
+ * @method VideoFrameInterpolationInfo getVideoFrameInterpolationInfo() Obtain Intelligent frame interpolation control parameters.
+ * @method void setVideoFrameInterpolationInfo(VideoFrameInterpolationInfo $VideoFrameInterpolationInfo) Set Intelligent frame interpolation control parameters.
+ * @method SuperResolutionInfo getSuperResolutionInfo() Obtain Image super-resolution control parameters.
+ * @method void setSuperResolutionInfo(SuperResolutionInfo $SuperResolutionInfo) Set Image super-resolution control parameters.
+ * @method HDRInfo getHDRInfo() Obtain High dynamic range type control parameter.
+ * @method void setHDRInfo(HDRInfo $HDRInfo) Set High dynamic range type control parameter.
+ * @method VideoDenoiseInfo getVideoDenoiseInfo() Obtain Video noise reduction control parameters.
+ * @method void setVideoDenoiseInfo(VideoDenoiseInfo $VideoDenoiseInfo) Set Video noise reduction control parameters.
+ * @method ColorEnhanceInfo getColorInfo() Obtain Color enhancement control parameters.
+ * @method void setColorInfo(ColorEnhanceInfo $ColorInfo) Set Color enhancement control parameters.
+ * @method SharpEnhanceInfo getSharpInfo() Obtain Detail enhancement control parameters.
+ * @method void setSharpInfo(SharpEnhanceInfo $SharpInfo) Set Detail enhancement control parameters.
+ * @method FaceEnhanceInfo getFaceInfo() Obtain Face enhancement control parameters.
+ * @method void setFaceInfo(FaceEnhanceInfo $FaceInfo) Set Face enhancement control parameters.
+ * @method LowLightEnhanceInfo getLowLightInfo() Obtain Low-light control parameters.
+ * @method void setLowLightInfo(LowLightEnhanceInfo $LowLightInfo) Set Low-light control parameters.
+ * @method ScratchRepairInfo getScratchRepairInfo() Obtain Scratch removal control parameter.
+ * @method void setScratchRepairInfo(ScratchRepairInfo $ScratchRepairInfo) Set Scratch removal control parameter.
+ * @method ArtifactRepairInfo getArtifactRepairInfo() Obtain Artifact removal control parameter.
+ * @method void setArtifactRepairInfo(ArtifactRepairInfo $ArtifactRepairInfo) Set Artifact removal control parameter.
  */
 class RebuildVideoInfo extends AbstractModel
 {
     /**
-     * @var RepairInfo The image restoration parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var RepairInfo Image quality restoration control parameters.
      */
     public $RepairInfo;
 
     /**
-     * @var VideoFrameInterpolationInfo The smart frame interpolation parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var VideoFrameInterpolationInfo Intelligent frame interpolation control parameters.
      */
     public $VideoFrameInterpolationInfo;
 
     /**
-     * @var SuperResolutionInfo The super resolution parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var SuperResolutionInfo Image super-resolution control parameters.
      */
     public $SuperResolutionInfo;
 
     /**
-     * @var HDRInfo The high dynamic range (HDR) configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var HDRInfo High dynamic range type control parameter.
      */
     public $HDRInfo;
 
     /**
-     * @var VideoDenoiseInfo The image noise removal parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var VideoDenoiseInfo Video noise reduction control parameters.
      */
     public $VideoDenoiseInfo;
 
     /**
-     * @var ColorEnhanceInfo The color enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var ColorEnhanceInfo Color enhancement control parameters.
      */
     public $ColorInfo;
 
     /**
-     * @var SharpEnhanceInfo The detail enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var SharpEnhanceInfo Detail enhancement control parameters.
      */
     public $SharpInfo;
 
     /**
-     * @var FaceEnhanceInfo The face enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var FaceEnhanceInfo Face enhancement control parameters.
      */
     public $FaceInfo;
 
     /**
-     * @var LowLightEnhanceInfo The low-light enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var LowLightEnhanceInfo Low-light control parameters.
      */
     public $LowLightInfo;
 
     /**
-     * @var ScratchRepairInfo The banding removal parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var ScratchRepairInfo Scratch removal control parameter.
      */
     public $ScratchRepairInfo;
 
     /**
-     * @var ArtifactRepairInfo The artifact removal parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var ArtifactRepairInfo Artifact removal control parameter.
      */
     public $ArtifactRepairInfo;
 
     /**
-     * @param RepairInfo $RepairInfo The image restoration parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param VideoFrameInterpolationInfo $VideoFrameInterpolationInfo The smart frame interpolation parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param SuperResolutionInfo $SuperResolutionInfo The super resolution parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param HDRInfo $HDRInfo The high dynamic range (HDR) configuration.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param VideoDenoiseInfo $VideoDenoiseInfo The image noise removal parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ColorEnhanceInfo $ColorInfo The color enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param SharpEnhanceInfo $SharpInfo The detail enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param FaceEnhanceInfo $FaceInfo The face enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param LowLightEnhanceInfo $LowLightInfo The low-light enhancement parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ScratchRepairInfo $ScratchRepairInfo The banding removal parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ArtifactRepairInfo $ArtifactRepairInfo The artifact removal parameters.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param RepairInfo $RepairInfo Image quality restoration control parameters.
+     * @param VideoFrameInterpolationInfo $VideoFrameInterpolationInfo Intelligent frame interpolation control parameters.
+     * @param SuperResolutionInfo $SuperResolutionInfo Image super-resolution control parameters.
+     * @param HDRInfo $HDRInfo High dynamic range type control parameter.
+     * @param VideoDenoiseInfo $VideoDenoiseInfo Video noise reduction control parameters.
+     * @param ColorEnhanceInfo $ColorInfo Color enhancement control parameters.
+     * @param SharpEnhanceInfo $SharpInfo Detail enhancement control parameters.
+     * @param FaceEnhanceInfo $FaceInfo Face enhancement control parameters.
+     * @param LowLightEnhanceInfo $LowLightInfo Low-light control parameters.
+     * @param ScratchRepairInfo $ScratchRepairInfo Scratch removal control parameter.
+     * @param ArtifactRepairInfo $ArtifactRepairInfo Artifact removal control parameter.
      */
     function __construct()
     {

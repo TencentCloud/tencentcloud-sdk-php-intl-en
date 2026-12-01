@@ -18,188 +18,148 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Intelligent analysis results
+ * Intelligent analysis result
  *
- * @method string getType() Obtain Task type. valid values:.
-<Li>Classification: intelligent classification.</li>.
-<Li>Cover: specifies the intelligent cover.</li>.
-<Li>Tag: intelligent tagging.</li>.
-<Li>FrameTag: intelligent frame-by-frame tagging.</li>.
-<Li>Highlight: intelligent highlights</li>.
-<Li>DeLogo: intelligent removal.</li>.
-<li>Description: large model summarization.</li>
-
-<Li>Dubbing: intelligent dubbing.</li>.
-<Li>VideoRemake: specifies video deduplication.</li>.
- * @method void setType(string $Type) Set Task type. valid values:.
-<Li>Classification: intelligent classification.</li>.
-<Li>Cover: specifies the intelligent cover.</li>.
-<Li>Tag: intelligent tagging.</li>.
-<Li>FrameTag: intelligent frame-by-frame tagging.</li>.
-<Li>Highlight: intelligent highlights</li>.
-<Li>DeLogo: intelligent removal.</li>.
-<li>Description: large model summarization.</li>
-
-<Li>Dubbing: intelligent dubbing.</li>.
-<Li>VideoRemake: specifies video deduplication.</li>.
- * @method AiAnalysisTaskClassificationResult getClassificationTask() Obtain Query result of intelligent categorization task in video content analysis, which is valid if task type is `Classification`.
- * @method void setClassificationTask(AiAnalysisTaskClassificationResult $ClassificationTask) Set Query result of intelligent categorization task in video content analysis, which is valid if task type is `Classification`.
- * @method AiAnalysisTaskCoverResult getCoverTask() Obtain Query result of intelligent cover generating task in video content analysis, which is valid if task type is `Cover`.
- * @method void setCoverTask(AiAnalysisTaskCoverResult $CoverTask) Set Query result of intelligent cover generating task in video content analysis, which is valid if task type is `Cover`.
- * @method AiAnalysisTaskTagResult getTagTask() Obtain Query result of intelligent tagging task in video content analysis, which is valid if task type is `Tag`.
- * @method void setTagTask(AiAnalysisTaskTagResult $TagTask) Set Query result of intelligent tagging task in video content analysis, which is valid if task type is `Tag`.
- * @method AiAnalysisTaskFrameTagResult getFrameTagTask() Obtain Query result of intelligent frame-specific tagging task in video content analysis, which is valid if task type is `FrameTag`.
- * @method void setFrameTagTask(AiAnalysisTaskFrameTagResult $FrameTagTask) Set Query result of intelligent frame-specific tagging task in video content analysis, which is valid if task type is `FrameTag`.
- * @method AiAnalysisTaskHighlightResult getHighlightTask() Obtain The result of a highlight generation task. This parameter is valid if `Type` is `Highlight`.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setHighlightTask(AiAnalysisTaskHighlightResult $HighlightTask) Set The result of a highlight generation task. This parameter is valid if `Type` is `Highlight`.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method AiAnalysisTaskDelLogoResult getDeLogoTask() Obtain The query result of an intelligent removal task for video analysis, which is valid when the task type is DeLogo.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDeLogoTask(AiAnalysisTaskDelLogoResult $DeLogoTask) Set The query result of an intelligent removal task for video analysis, which is valid when the task type is DeLogo.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method AiAnalysisTaskSegmentResult getSegmentTask() Obtain The query result of a splitting task for video analysis, which is valid when the task type is SegmentRecognition.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSegmentTask(AiAnalysisTaskSegmentResult $SegmentTask) Set The query result of a splitting task for video analysis, which is valid when the task type is SegmentRecognition.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method AiAnalysisTaskHeadTailResult getHeadTailTask() Obtain The query result of an opening and closing segments recognition task for video analysis, which is valid when the task type is HeadTailRecognition.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setHeadTailTask(AiAnalysisTaskHeadTailResult $HeadTailTask) Set The query result of an opening and closing segments recognition task for video analysis, which is valid when the task type is HeadTailRecognition.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method AiAnalysisTaskDescriptionResult getDescriptionTask() Obtain The query result of a video analysis summarization task, which is valid when the task type is Description.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDescriptionTask(AiAnalysisTaskDescriptionResult $DescriptionTask) Set The query result of a video analysis summarization task, which is valid when the task type is Description.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method AiAnalysisTaskHorizontalToVerticalResult getHorizontalToVerticalTask() Obtain The query result of a landscape-to-portrait task for video analysis, which is valid when the task type is HorizontalToVertical.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setHorizontalToVerticalTask(AiAnalysisTaskHorizontalToVerticalResult $HorizontalToVerticalTask) Set The query result of a landscape-to-portrait task for video analysis, which is valid when the task type is HorizontalToVertical.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method AiAnalysisTaskDubbingResult getDubbingTask() Obtain The query result of a Dubbing task for video content analysis, which is valid when the task type is Dubbing.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setDubbingTask(AiAnalysisTaskDubbingResult $DubbingTask) Set The query result of a Dubbing task for video content analysis, which is valid when the task type is Dubbing.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method AiAnalysisTaskVideoRemakeResult getVideoRemakeTask() Obtain The query result of a video content deduplication task, which is valid when the task type is VideoRemake.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setVideoRemakeTask(AiAnalysisTaskVideoRemakeResult $VideoRemakeTask) Set The query result of a video content deduplication task, which is valid when the task type is VideoRemake.
-Note: This field may return null, indicating that no valid value can be obtained.
+ * @method string getType() Obtain <p>Task type. Valid values:</p><li>Classification: intelligent classification</li><li>Cover: intelligent cover</li><li>Tag: intelligent tag</li><li>FrameTag: intelligent frame tagging</li><li>Highlight: intelligent highlights</li><li>DeLogo: smart erasing</li><li>Description: LLM summarization</li><li>Dubbing: intelligent dubbing</li><li>VideoRemake: video deduplication</li><li>VideoComprehension: video (audio) understanding</li><li>Cutout: video matting</li><li>Reel: intelligent video creation</li>
+ * @method void setType(string $Type) Set <p>Task type. Valid values:</p><li>Classification: intelligent classification</li><li>Cover: intelligent cover</li><li>Tag: intelligent tag</li><li>FrameTag: intelligent frame tagging</li><li>Highlight: intelligent highlights</li><li>DeLogo: smart erasing</li><li>Description: LLM summarization</li><li>Dubbing: intelligent dubbing</li><li>VideoRemake: video deduplication</li><li>VideoComprehension: video (audio) understanding</li><li>Cutout: video matting</li><li>Reel: intelligent video creation</li>
+ * @method AiAnalysisTaskClassificationResult getClassificationTask() Obtain <p>Query result of the video content analysis intelligent categorization task. Valid when the task type is Classification.</p>
+ * @method void setClassificationTask(AiAnalysisTaskClassificationResult $ClassificationTask) Set <p>Query result of the video content analysis intelligent categorization task. Valid when the task type is Classification.</p>
+ * @method AiAnalysisTaskCoverResult getCoverTask() Obtain <p>Query result of the video content analysis Intelligent Cover Task. Valid when the task type is Cover.</p>
+ * @method void setCoverTask(AiAnalysisTaskCoverResult $CoverTask) Set <p>Query result of the video content analysis Intelligent Cover Task. Valid when the task type is Cover.</p>
+ * @method AiAnalysisTaskTagResult getTagTask() Obtain <p>Query result of the video content analysis intelligent tag task. Valid when the task type is Tag.</p>
+ * @method void setTagTask(AiAnalysisTaskTagResult $TagTask) Set <p>Query result of the video content analysis intelligent tag task. Valid when the task type is Tag.</p>
+ * @method AiAnalysisTaskFrameTagResult getFrameTagTask() Obtain <p>Query result of the intelligent frame tagging task for video content analysis. Valid when the task type is FrameTag.</p>
+ * @method void setFrameTagTask(AiAnalysisTaskFrameTagResult $FrameTagTask) Set <p>Query result of the intelligent frame tagging task for video content analysis. Valid when the task type is FrameTag.</p>
+ * @method AiAnalysisTaskHighlightResult getHighlightTask() Obtain <p>Query result of the video content analysis highlight task. Valid when the task type is Highlight.</p>
+ * @method void setHighlightTask(AiAnalysisTaskHighlightResult $HighlightTask) Set <p>Query result of the video content analysis highlight task. Valid when the task type is Highlight.</p>
+ * @method AiAnalysisTaskDelLogoResult getDeLogoTask() Obtain <p>Query result of the video content analysis smart erasing task. Valid when the task type is DeLogo.</p>
+ * @method void setDeLogoTask(AiAnalysisTaskDelLogoResult $DeLogoTask) Set <p>Query result of the video content analysis smart erasing task. Valid when the task type is DeLogo.</p>
+ * @method AiAnalysisTaskSegmentResult getSegmentTask() Obtain <p>The query result of a splitting task for video analysis, which is valid when the task type is SegmentRecognition.</p>
+ * @method void setSegmentTask(AiAnalysisTaskSegmentResult $SegmentTask) Set <p>The query result of a splitting task for video analysis, which is valid when the task type is SegmentRecognition.</p>
+ * @method AiAnalysisTaskHeadTailResult getHeadTailTask() Obtain <p>The query result of an opening and closing segments recognition task for video analysis, which is valid when the task type is HeadTailRecognition.</p>
+ * @method void setHeadTailTask(AiAnalysisTaskHeadTailResult $HeadTailTask) Set <p>The query result of an opening and closing segments recognition task for video analysis, which is valid when the task type is HeadTailRecognition.</p>
+ * @method AiAnalysisTaskDescriptionResult getDescriptionTask() Obtain <p>The query result of a video content analysis summary task, valid when the task type is Description.</p>
+ * @method void setDescriptionTask(AiAnalysisTaskDescriptionResult $DescriptionTask) Set <p>The query result of a video content analysis summary task, valid when the task type is Description.</p>
+ * @method AiAnalysisTaskHorizontalToVerticalResult getHorizontalToVerticalTask() Obtain <p>The query result of a landscape-to-portrait task for video content analysis, which is valid when the task type is HorizontalToVertical.</p>
+ * @method void setHorizontalToVerticalTask(AiAnalysisTaskHorizontalToVerticalResult $HorizontalToVerticalTask) Set <p>The query result of a landscape-to-portrait task for video content analysis, which is valid when the task type is HorizontalToVertical.</p>
+ * @method AiAnalysisTaskDubbingResult getDubbingTask() Obtain <p>Query result of the video content analysis dubbing task. Valid when the task type is Dubbing.</p>
+ * @method void setDubbingTask(AiAnalysisTaskDubbingResult $DubbingTask) Set <p>Query result of the video content analysis dubbing task. Valid when the task type is Dubbing.</p>
+ * @method AiAnalysisTaskVideoRemakeResult getVideoRemakeTask() Obtain <p>The query result of a deduplication task for video content analysis, which is valid when the task type is VideoRemake.</p>
+ * @method void setVideoRemakeTask(AiAnalysisTaskVideoRemakeResult $VideoRemakeTask) Set <p>The query result of a deduplication task for video content analysis, which is valid when the task type is VideoRemake.</p>
+ * @method AiAnalysisTaskVideoComprehensionResult getVideoComprehensionTask() Obtain <p>Query result of the video (audio) understanding task. This parameter is valid when the task type is VideoComprehension.</p>
+ * @method void setVideoComprehensionTask(AiAnalysisTaskVideoComprehensionResult $VideoComprehensionTask) Set <p>Query result of the video (audio) understanding task. This parameter is valid when the task type is VideoComprehension.</p>
+ * @method AiAnalysisTaskCutoutResult getCutoutTask() Obtain <p>Query result of the video content analysis intelligent image masking task. Valid when the task type is Cutout.</p>
+ * @method void setCutoutTask(AiAnalysisTaskCutoutResult $CutoutTask) Set <p>Query result of the video content analysis intelligent image masking task. Valid when the task type is Cutout.</p>
+ * @method AiAnalysisTaskReelResult getReelTask() Obtain <p>Query result of the video content analysis AI narration and video re-creation task. Valid when the task type is Reel.</p>
+ * @method void setReelTask(AiAnalysisTaskReelResult $ReelTask) Set <p>Query result of the video content analysis AI narration and video re-creation task. Valid when the task type is Reel.</p>
+ * @method AiAnalysisTaskGenericResult getGenericTask() Obtain <p>Query result of the intelligent analysis common task. Valid when the task type is Generic.</p>
+ * @method void setGenericTask(AiAnalysisTaskGenericResult $GenericTask) Set <p>Query result of the intelligent analysis common task. Valid when the task type is Generic.</p>
  */
 class AiAnalysisResult extends AbstractModel
 {
     /**
-     * @var string Task type. valid values:.
-<Li>Classification: intelligent classification.</li>.
-<Li>Cover: specifies the intelligent cover.</li>.
-<Li>Tag: intelligent tagging.</li>.
-<Li>FrameTag: intelligent frame-by-frame tagging.</li>.
-<Li>Highlight: intelligent highlights</li>.
-<Li>DeLogo: intelligent removal.</li>.
-<li>Description: large model summarization.</li>
-
-<Li>Dubbing: intelligent dubbing.</li>.
-<Li>VideoRemake: specifies video deduplication.</li>.
+     * @var string <p>Task type. Valid values:</p><li>Classification: intelligent classification</li><li>Cover: intelligent cover</li><li>Tag: intelligent tag</li><li>FrameTag: intelligent frame tagging</li><li>Highlight: intelligent highlights</li><li>DeLogo: smart erasing</li><li>Description: LLM summarization</li><li>Dubbing: intelligent dubbing</li><li>VideoRemake: video deduplication</li><li>VideoComprehension: video (audio) understanding</li><li>Cutout: video matting</li><li>Reel: intelligent video creation</li>
      */
     public $Type;
 
     /**
-     * @var AiAnalysisTaskClassificationResult Query result of intelligent categorization task in video content analysis, which is valid if task type is `Classification`.
+     * @var AiAnalysisTaskClassificationResult <p>Query result of the video content analysis intelligent categorization task. Valid when the task type is Classification.</p>
      */
     public $ClassificationTask;
 
     /**
-     * @var AiAnalysisTaskCoverResult Query result of intelligent cover generating task in video content analysis, which is valid if task type is `Cover`.
+     * @var AiAnalysisTaskCoverResult <p>Query result of the video content analysis Intelligent Cover Task. Valid when the task type is Cover.</p>
      */
     public $CoverTask;
 
     /**
-     * @var AiAnalysisTaskTagResult Query result of intelligent tagging task in video content analysis, which is valid if task type is `Tag`.
+     * @var AiAnalysisTaskTagResult <p>Query result of the video content analysis intelligent tag task. Valid when the task type is Tag.</p>
      */
     public $TagTask;
 
     /**
-     * @var AiAnalysisTaskFrameTagResult Query result of intelligent frame-specific tagging task in video content analysis, which is valid if task type is `FrameTag`.
+     * @var AiAnalysisTaskFrameTagResult <p>Query result of the intelligent frame tagging task for video content analysis. Valid when the task type is FrameTag.</p>
      */
     public $FrameTagTask;
 
     /**
-     * @var AiAnalysisTaskHighlightResult The result of a highlight generation task. This parameter is valid if `Type` is `Highlight`.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var AiAnalysisTaskHighlightResult <p>Query result of the video content analysis highlight task. Valid when the task type is Highlight.</p>
      */
     public $HighlightTask;
 
     /**
-     * @var AiAnalysisTaskDelLogoResult The query result of an intelligent removal task for video analysis, which is valid when the task type is DeLogo.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var AiAnalysisTaskDelLogoResult <p>Query result of the video content analysis smart erasing task. Valid when the task type is DeLogo.</p>
      */
     public $DeLogoTask;
 
     /**
-     * @var AiAnalysisTaskSegmentResult The query result of a splitting task for video analysis, which is valid when the task type is SegmentRecognition.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var AiAnalysisTaskSegmentResult <p>The query result of a splitting task for video analysis, which is valid when the task type is SegmentRecognition.</p>
      */
     public $SegmentTask;
 
     /**
-     * @var AiAnalysisTaskHeadTailResult The query result of an opening and closing segments recognition task for video analysis, which is valid when the task type is HeadTailRecognition.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var AiAnalysisTaskHeadTailResult <p>The query result of an opening and closing segments recognition task for video analysis, which is valid when the task type is HeadTailRecognition.</p>
      */
     public $HeadTailTask;
 
     /**
-     * @var AiAnalysisTaskDescriptionResult The query result of a video analysis summarization task, which is valid when the task type is Description.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var AiAnalysisTaskDescriptionResult <p>The query result of a video content analysis summary task, valid when the task type is Description.</p>
      */
     public $DescriptionTask;
 
     /**
-     * @var AiAnalysisTaskHorizontalToVerticalResult The query result of a landscape-to-portrait task for video analysis, which is valid when the task type is HorizontalToVertical.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var AiAnalysisTaskHorizontalToVerticalResult <p>The query result of a landscape-to-portrait task for video content analysis, which is valid when the task type is HorizontalToVertical.</p>
      */
     public $HorizontalToVerticalTask;
 
     /**
-     * @var AiAnalysisTaskDubbingResult The query result of a Dubbing task for video content analysis, which is valid when the task type is Dubbing.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var AiAnalysisTaskDubbingResult <p>Query result of the video content analysis dubbing task. Valid when the task type is Dubbing.</p>
      */
     public $DubbingTask;
 
     /**
-     * @var AiAnalysisTaskVideoRemakeResult The query result of a video content deduplication task, which is valid when the task type is VideoRemake.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var AiAnalysisTaskVideoRemakeResult <p>The query result of a deduplication task for video content analysis, which is valid when the task type is VideoRemake.</p>
      */
     public $VideoRemakeTask;
 
     /**
-     * @param string $Type Task type. valid values:.
-<Li>Classification: intelligent classification.</li>.
-<Li>Cover: specifies the intelligent cover.</li>.
-<Li>Tag: intelligent tagging.</li>.
-<Li>FrameTag: intelligent frame-by-frame tagging.</li>.
-<Li>Highlight: intelligent highlights</li>.
-<Li>DeLogo: intelligent removal.</li>.
-<li>Description: large model summarization.</li>
+     * @var AiAnalysisTaskVideoComprehensionResult <p>Query result of the video (audio) understanding task. This parameter is valid when the task type is VideoComprehension.</p>
+     */
+    public $VideoComprehensionTask;
 
-<Li>Dubbing: intelligent dubbing.</li>.
-<Li>VideoRemake: specifies video deduplication.</li>.
-     * @param AiAnalysisTaskClassificationResult $ClassificationTask Query result of intelligent categorization task in video content analysis, which is valid if task type is `Classification`.
-     * @param AiAnalysisTaskCoverResult $CoverTask Query result of intelligent cover generating task in video content analysis, which is valid if task type is `Cover`.
-     * @param AiAnalysisTaskTagResult $TagTask Query result of intelligent tagging task in video content analysis, which is valid if task type is `Tag`.
-     * @param AiAnalysisTaskFrameTagResult $FrameTagTask Query result of intelligent frame-specific tagging task in video content analysis, which is valid if task type is `FrameTag`.
-     * @param AiAnalysisTaskHighlightResult $HighlightTask The result of a highlight generation task. This parameter is valid if `Type` is `Highlight`.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param AiAnalysisTaskDelLogoResult $DeLogoTask The query result of an intelligent removal task for video analysis, which is valid when the task type is DeLogo.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param AiAnalysisTaskSegmentResult $SegmentTask The query result of a splitting task for video analysis, which is valid when the task type is SegmentRecognition.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param AiAnalysisTaskHeadTailResult $HeadTailTask The query result of an opening and closing segments recognition task for video analysis, which is valid when the task type is HeadTailRecognition.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param AiAnalysisTaskDescriptionResult $DescriptionTask The query result of a video analysis summarization task, which is valid when the task type is Description.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param AiAnalysisTaskHorizontalToVerticalResult $HorizontalToVerticalTask The query result of a landscape-to-portrait task for video analysis, which is valid when the task type is HorizontalToVertical.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param AiAnalysisTaskDubbingResult $DubbingTask The query result of a Dubbing task for video content analysis, which is valid when the task type is Dubbing.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param AiAnalysisTaskVideoRemakeResult $VideoRemakeTask The query result of a video content deduplication task, which is valid when the task type is VideoRemake.
-Note: This field may return null, indicating that no valid value can be obtained.
+    /**
+     * @var AiAnalysisTaskCutoutResult <p>Query result of the video content analysis intelligent image masking task. Valid when the task type is Cutout.</p>
+     */
+    public $CutoutTask;
+
+    /**
+     * @var AiAnalysisTaskReelResult <p>Query result of the video content analysis AI narration and video re-creation task. Valid when the task type is Reel.</p>
+     */
+    public $ReelTask;
+
+    /**
+     * @var AiAnalysisTaskGenericResult <p>Query result of the intelligent analysis common task. Valid when the task type is Generic.</p>
+     */
+    public $GenericTask;
+
+    /**
+     * @param string $Type <p>Task type. Valid values:</p><li>Classification: intelligent classification</li><li>Cover: intelligent cover</li><li>Tag: intelligent tag</li><li>FrameTag: intelligent frame tagging</li><li>Highlight: intelligent highlights</li><li>DeLogo: smart erasing</li><li>Description: LLM summarization</li><li>Dubbing: intelligent dubbing</li><li>VideoRemake: video deduplication</li><li>VideoComprehension: video (audio) understanding</li><li>Cutout: video matting</li><li>Reel: intelligent video creation</li>
+     * @param AiAnalysisTaskClassificationResult $ClassificationTask <p>Query result of the video content analysis intelligent categorization task. Valid when the task type is Classification.</p>
+     * @param AiAnalysisTaskCoverResult $CoverTask <p>Query result of the video content analysis Intelligent Cover Task. Valid when the task type is Cover.</p>
+     * @param AiAnalysisTaskTagResult $TagTask <p>Query result of the video content analysis intelligent tag task. Valid when the task type is Tag.</p>
+     * @param AiAnalysisTaskFrameTagResult $FrameTagTask <p>Query result of the intelligent frame tagging task for video content analysis. Valid when the task type is FrameTag.</p>
+     * @param AiAnalysisTaskHighlightResult $HighlightTask <p>Query result of the video content analysis highlight task. Valid when the task type is Highlight.</p>
+     * @param AiAnalysisTaskDelLogoResult $DeLogoTask <p>Query result of the video content analysis smart erasing task. Valid when the task type is DeLogo.</p>
+     * @param AiAnalysisTaskSegmentResult $SegmentTask <p>The query result of a splitting task for video analysis, which is valid when the task type is SegmentRecognition.</p>
+     * @param AiAnalysisTaskHeadTailResult $HeadTailTask <p>The query result of an opening and closing segments recognition task for video analysis, which is valid when the task type is HeadTailRecognition.</p>
+     * @param AiAnalysisTaskDescriptionResult $DescriptionTask <p>The query result of a video content analysis summary task, valid when the task type is Description.</p>
+     * @param AiAnalysisTaskHorizontalToVerticalResult $HorizontalToVerticalTask <p>The query result of a landscape-to-portrait task for video content analysis, which is valid when the task type is HorizontalToVertical.</p>
+     * @param AiAnalysisTaskDubbingResult $DubbingTask <p>Query result of the video content analysis dubbing task. Valid when the task type is Dubbing.</p>
+     * @param AiAnalysisTaskVideoRemakeResult $VideoRemakeTask <p>The query result of a deduplication task for video content analysis, which is valid when the task type is VideoRemake.</p>
+     * @param AiAnalysisTaskVideoComprehensionResult $VideoComprehensionTask <p>Query result of the video (audio) understanding task. This parameter is valid when the task type is VideoComprehension.</p>
+     * @param AiAnalysisTaskCutoutResult $CutoutTask <p>Query result of the video content analysis intelligent image masking task. Valid when the task type is Cutout.</p>
+     * @param AiAnalysisTaskReelResult $ReelTask <p>Query result of the video content analysis AI narration and video re-creation task. Valid when the task type is Reel.</p>
+     * @param AiAnalysisTaskGenericResult $GenericTask <p>Query result of the intelligent analysis common task. Valid when the task type is Generic.</p>
      */
     function __construct()
     {
@@ -276,6 +236,26 @@ Note: This field may return null, indicating that no valid value can be obtained
         if (array_key_exists("VideoRemakeTask",$param) and $param["VideoRemakeTask"] !== null) {
             $this->VideoRemakeTask = new AiAnalysisTaskVideoRemakeResult();
             $this->VideoRemakeTask->deserialize($param["VideoRemakeTask"]);
+        }
+
+        if (array_key_exists("VideoComprehensionTask",$param) and $param["VideoComprehensionTask"] !== null) {
+            $this->VideoComprehensionTask = new AiAnalysisTaskVideoComprehensionResult();
+            $this->VideoComprehensionTask->deserialize($param["VideoComprehensionTask"]);
+        }
+
+        if (array_key_exists("CutoutTask",$param) and $param["CutoutTask"] !== null) {
+            $this->CutoutTask = new AiAnalysisTaskCutoutResult();
+            $this->CutoutTask->deserialize($param["CutoutTask"]);
+        }
+
+        if (array_key_exists("ReelTask",$param) and $param["ReelTask"] !== null) {
+            $this->ReelTask = new AiAnalysisTaskReelResult();
+            $this->ReelTask->deserialize($param["ReelTask"]);
+        }
+
+        if (array_key_exists("GenericTask",$param) and $param["GenericTask"] !== null) {
+            $this->GenericTask = new AiAnalysisTaskGenericResult();
+            $this->GenericTask->deserialize($param["GenericTask"]);
         }
     }
 }

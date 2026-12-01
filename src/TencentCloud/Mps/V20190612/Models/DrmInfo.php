@@ -18,52 +18,66 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The DRM encryption details.
+ * Drm encryption information.
  *
  * @method string getType() Obtain Encryption type.
 
 - simpleaes
-Can only be used for HLS. format support ts and mp4.
-Only can be used in slice mode. cannot be used in singlefile mode.
+Can only be used for HLS. Format support: ts and mp4
+Only slice mode can be used. singlefile mode cannot be used.
 
 - fairplay:
-Can only be used for HLS. valid values: mp4.
-Available for use in slice mode or singlefile mode.
+Can only be used for HLS. The segment format can only be mp4.
+Slice mode or singlefile mode can be used.
 
 - widevine:
-Can be used for HLS and DASH. format can only be mp4.
-Output HLS: available for use in slice mode or singlefile mode.
-Output DASH: can only be in singlefile mode.
+Can be used for HLS and DASH. The segment format can only be mp4.
+Output HLS: The slicing or singlefile mode can be used.
+Output DASH: can only be in singlefile mode
 
 - playready:
-Can be used for HLS and DASH. format can only be mp4.
-Output HLS: available for use in slice mode or singlefile mode.
-Output DASH: can only be singlefile mode.
+Can be used for HLS and DASH. The segment format can only be mp4.
+Output HLS: The slicing or singlefile mode can be used.
+Output DASH: can only be in singlefile mode
 
+- widevine+fairplay,playready+fairplay,widevine+playready+fairplay:
+Can only be used for HLS. The segment format can only be mp4.
+Slice mode or single-file mode can be used.
+
+- widevine+playready:
+Applicable to HLS and MPEG-DASH. The segment format can only be mp4.
+For HLS format, you can use the slicing mode or singlefile mode.
+For MPEG-DASH, only can be used in singlefile mode.
  * @method void setType(string $Type) Set Encryption type.
 
 - simpleaes
-Can only be used for HLS. format support ts and mp4.
-Only can be used in slice mode. cannot be used in singlefile mode.
+Can only be used for HLS. Format support: ts and mp4
+Only slice mode can be used. singlefile mode cannot be used.
 
 - fairplay:
-Can only be used for HLS. valid values: mp4.
-Available for use in slice mode or singlefile mode.
+Can only be used for HLS. The segment format can only be mp4.
+Slice mode or singlefile mode can be used.
 
 - widevine:
-Can be used for HLS and DASH. format can only be mp4.
-Output HLS: available for use in slice mode or singlefile mode.
-Output DASH: can only be in singlefile mode.
+Can be used for HLS and DASH. The segment format can only be mp4.
+Output HLS: The slicing or singlefile mode can be used.
+Output DASH: can only be in singlefile mode
 
 - playready:
-Can be used for HLS and DASH. format can only be mp4.
-Output HLS: available for use in slice mode or singlefile mode.
-Output DASH: can only be singlefile mode.
+Can be used for HLS and DASH. The segment format can only be mp4.
+Output HLS: The slicing or singlefile mode can be used.
+Output DASH: can only be in singlefile mode
 
- * @method SimpleAesDrm getSimpleAesDrm() Obtain The AES-128 encryption details.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSimpleAesDrm(SimpleAesDrm $SimpleAesDrm) Set The AES-128 encryption details.
-Note: This field may return null, indicating that no valid values can be obtained.
+- widevine+fairplay,playready+fairplay,widevine+playready+fairplay:
+Can only be used for HLS. The segment format can only be mp4.
+Slice mode or single-file mode can be used.
+
+- widevine+playready:
+Applicable to HLS and MPEG-DASH. The segment format can only be mp4.
+For HLS format, you can use the slicing mode or singlefile mode.
+For MPEG-DASH, only can be used in singlefile mode.
+ * @method SimpleAesDrm getSimpleAesDrm() Obtain SimpleAes encryption information.
+ * @method void setSimpleAesDrm(SimpleAesDrm $SimpleAesDrm) Set SimpleAes encryption information.
  * @method SpekeDrm getSpekeDrm() Obtain Information about FairPlay, WideVine, and PlayReady encryption.
  * @method void setSpekeDrm(SpekeDrm $SpekeDrm) Set Information about FairPlay, WideVine, and PlayReady encryption.
  */
@@ -73,29 +87,36 @@ class DrmInfo extends AbstractModel
      * @var string Encryption type.
 
 - simpleaes
-Can only be used for HLS. format support ts and mp4.
-Only can be used in slice mode. cannot be used in singlefile mode.
+Can only be used for HLS. Format support: ts and mp4
+Only slice mode can be used. singlefile mode cannot be used.
 
 - fairplay:
-Can only be used for HLS. valid values: mp4.
-Available for use in slice mode or singlefile mode.
+Can only be used for HLS. The segment format can only be mp4.
+Slice mode or singlefile mode can be used.
 
 - widevine:
-Can be used for HLS and DASH. format can only be mp4.
-Output HLS: available for use in slice mode or singlefile mode.
-Output DASH: can only be in singlefile mode.
+Can be used for HLS and DASH. The segment format can only be mp4.
+Output HLS: The slicing or singlefile mode can be used.
+Output DASH: can only be in singlefile mode
 
 - playready:
-Can be used for HLS and DASH. format can only be mp4.
-Output HLS: available for use in slice mode or singlefile mode.
-Output DASH: can only be singlefile mode.
+Can be used for HLS and DASH. The segment format can only be mp4.
+Output HLS: The slicing or singlefile mode can be used.
+Output DASH: can only be in singlefile mode
 
+- widevine+fairplay,playready+fairplay,widevine+playready+fairplay:
+Can only be used for HLS. The segment format can only be mp4.
+Slice mode or single-file mode can be used.
+
+- widevine+playready:
+Applicable to HLS and MPEG-DASH. The segment format can only be mp4.
+For HLS format, you can use the slicing mode or singlefile mode.
+For MPEG-DASH, only can be used in singlefile mode.
      */
     public $Type;
 
     /**
-     * @var SimpleAesDrm The AES-128 encryption details.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var SimpleAesDrm SimpleAes encryption information.
      */
     public $SimpleAesDrm;
 
@@ -108,25 +129,32 @@ Note: This field may return null, indicating that no valid values can be obtaine
      * @param string $Type Encryption type.
 
 - simpleaes
-Can only be used for HLS. format support ts and mp4.
-Only can be used in slice mode. cannot be used in singlefile mode.
+Can only be used for HLS. Format support: ts and mp4
+Only slice mode can be used. singlefile mode cannot be used.
 
 - fairplay:
-Can only be used for HLS. valid values: mp4.
-Available for use in slice mode or singlefile mode.
+Can only be used for HLS. The segment format can only be mp4.
+Slice mode or singlefile mode can be used.
 
 - widevine:
-Can be used for HLS and DASH. format can only be mp4.
-Output HLS: available for use in slice mode or singlefile mode.
-Output DASH: can only be in singlefile mode.
+Can be used for HLS and DASH. The segment format can only be mp4.
+Output HLS: The slicing or singlefile mode can be used.
+Output DASH: can only be in singlefile mode
 
 - playready:
-Can be used for HLS and DASH. format can only be mp4.
-Output HLS: available for use in slice mode or singlefile mode.
-Output DASH: can only be singlefile mode.
+Can be used for HLS and DASH. The segment format can only be mp4.
+Output HLS: The slicing or singlefile mode can be used.
+Output DASH: can only be in singlefile mode
 
-     * @param SimpleAesDrm $SimpleAesDrm The AES-128 encryption details.
-Note: This field may return null, indicating that no valid values can be obtained.
+- widevine+fairplay,playready+fairplay,widevine+playready+fairplay:
+Can only be used for HLS. The segment format can only be mp4.
+Slice mode or single-file mode can be used.
+
+- widevine+playready:
+Applicable to HLS and MPEG-DASH. The segment format can only be mp4.
+For HLS format, you can use the slicing mode or singlefile mode.
+For MPEG-DASH, only can be used in singlefile mode.
+     * @param SimpleAesDrm $SimpleAesDrm SimpleAes encryption information.
      * @param SpekeDrm $SpekeDrm Information about FairPlay, WideVine, and PlayReady encryption.
      */
     function __construct()

@@ -20,18 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateEmailIdentity request structure.
  *
- * @method string getEmailIdentity() Obtain Domain to be verified.
- * @method void setEmailIdentity(string $EmailIdentity) Set Domain to be verified.
+ * @method string getEmailIdentity() Obtain <p>Domain name for request verification</p>
+ * @method void setEmailIdentity(string $EmailIdentity) Set <p>Domain name for request verification</p>
+ * @method boolean getNewAPI() Obtain <p>Match the new and old APIs in the console</p>
+ * @method void setNewAPI(boolean $NewAPI) Set <p>Match the new and old APIs in the console</p>
+ * @method integer getDKIMOption() Obtain <p>dkim digits</p><p>Enumeration value:</p><ul><li>0: 1024</li><li>1: 2048</li><li>2: Dual signature</li></ul>
+ * @method void setDKIMOption(integer $DKIMOption) Set <p>dkim digits</p><p>Enumeration value:</p><ul><li>0: 1024</li><li>1: 2048</li><li>2: Dual signature</li></ul>
  */
 class UpdateEmailIdentityRequest extends AbstractModel
 {
     /**
-     * @var string Domain to be verified.
+     * @var string <p>Domain name for request verification</p>
      */
     public $EmailIdentity;
 
     /**
-     * @param string $EmailIdentity Domain to be verified.
+     * @var boolean <p>Match the new and old APIs in the console</p>
+     */
+    public $NewAPI;
+
+    /**
+     * @var integer <p>dkim digits</p><p>Enumeration value:</p><ul><li>0: 1024</li><li>1: 2048</li><li>2: Dual signature</li></ul>
+     */
+    public $DKIMOption;
+
+    /**
+     * @param string $EmailIdentity <p>Domain name for request verification</p>
+     * @param boolean $NewAPI <p>Match the new and old APIs in the console</p>
+     * @param integer $DKIMOption <p>dkim digits</p><p>Enumeration value:</p><ul><li>0: 1024</li><li>1: 2048</li><li>2: Dual signature</li></ul>
      */
     function __construct()
     {
@@ -48,6 +64,14 @@ class UpdateEmailIdentityRequest extends AbstractModel
         }
         if (array_key_exists("EmailIdentity",$param) and $param["EmailIdentity"] !== null) {
             $this->EmailIdentity = $param["EmailIdentity"];
+        }
+
+        if (array_key_exists("NewAPI",$param) and $param["NewAPI"] !== null) {
+            $this->NewAPI = $param["NewAPI"];
+        }
+
+        if (array_key_exists("DKIMOption",$param) and $param["DKIMOption"] !== null) {
+            $this->DKIMOption = $param["DKIMOption"];
         }
     }
 }

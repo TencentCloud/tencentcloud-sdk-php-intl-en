@@ -20,82 +20,98 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateSecret request structure.
  *
- * @method string getSecretName() Obtain Secret name, which must be unique in the same region. It can contain 128 bytes ([a-z], [A-Z], [0-9], [-_]). It must begin with a letter or digit. Note that it cannot be modified once created. 
- * @method void setSecretName(string $SecretName) Set Secret name, which must be unique in the same region. It can contain 128 bytes ([a-z], [A-Z], [0-9], [-_]). It must begin with a letter or digit. Note that it cannot be modified once created. 
- * @method string getVersionId() Obtain Secret version. It can contain up to 64 bytes ([a-z], [A-Z], [0-9], [-_.]). It must begin with a letter or digit. `SecretName` and `VersionId` are used to query the Secret information. If it is left empty, the initial Secret version number is used by default.
- * @method void setVersionId(string $VersionId) Set Secret version. It can contain up to 64 bytes ([a-z], [A-Z], [0-9], [-_.]). It must begin with a letter or digit. `SecretName` and `VersionId` are used to query the Secret information. If it is left empty, the initial Secret version number is used by default.
- * @method string getDescription() Obtain Description information, such as the detailed use cases. It can be up to 2048 bytes.
- * @method void setDescription(string $Description) Set Description information, such as the detailed use cases. It can be up to 2048 bytes.
- * @method string getKmsKeyId() Obtain KMS CMK used for Secret encryption. If this parameter is left empty, SecretsManager will create a CMK by default. You can also specify a KMS CMK that is created in the same region.
- * @method void setKmsKeyId(string $KmsKeyId) Set KMS CMK used for Secret encryption. If this parameter is left empty, SecretsManager will create a CMK by default. You can also specify a KMS CMK that is created in the same region.
- * @method integer getSecretType() Obtain Secret type. It defaults to `custom`.
- * @method void setSecretType(integer $SecretType) Set Secret type. It defaults to `custom`.
- * @method string getSecretBinary() Obtain Base64-encoded plaintext of a binary Secret. Either `SecretBinary` or `SecretString` must be set. A maximum of 4096 bytes is supported.
- * @method void setSecretBinary(string $SecretBinary) Set Base64-encoded plaintext of a binary Secret. Either `SecretBinary` or `SecretString` must be set. A maximum of 4096 bytes is supported.
- * @method string getSecretString() Obtain Plaintext of a Secret, in text format. Base64 encoding is not required. Either `SecretBinary` or `SecretString` must be set. A maximum of 4096 bytes is supported.
- * @method void setSecretString(string $SecretString) Set Plaintext of a Secret, in text format. Base64 encoding is not required. Either `SecretBinary` or `SecretString` must be set. A maximum of 4096 bytes is supported.
- * @method string getAdditionalConfig() Obtain Additional configuration of the Secret in JSON format
- * @method void setAdditionalConfig(string $AdditionalConfig) Set Additional configuration of the Secret in JSON format
- * @method array getTags() Obtain List of tags.
- * @method void setTags(array $Tags) Set List of tags.
+ * @method string getSecretName() Obtain <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and the first character must be a letter or digit. Once created, it cannot be modified.</p>
+ * @method void setSecretName(string $SecretName) Set <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and the first character must be a letter or digit. Once created, it cannot be modified.</p>
+ * @method string getVersionId() Obtain <p>Credential version, which is used together with SecretName to query credential information. It can contain up to 64 bytes and can contain only letters, digits, hyphens (-), underscores (_), and periods (.), and must start with a letter or digit. If it is empty, the default initial credential version is used. This parameter is optional. If it is empty or the credential is a cloud product credential, the version defaults to SSM_Current.</p>
+ * @method void setVersionId(string $VersionId) Set <p>Credential version, which is used together with SecretName to query credential information. It can contain up to 64 bytes and can contain only letters, digits, hyphens (-), underscores (_), and periods (.), and must start with a letter or digit. If it is empty, the default initial credential version is used. This parameter is optional. If it is empty or the credential is a cloud product credential, the version defaults to SSM_Current.</p>
+ * @method string getDescription() Obtain <p>Description, which is used to describe the purpose in detail. It can contain up to 2048 bytes.</p>
+ * @method void setDescription(string $Description) Set <p>Description, which is used to describe the purpose in detail. It can contain up to 2048 bytes.</p>
+ * @method string getKmsKeyId() Obtain <p>Specifies the KMS CMK used to encrypt the credential. If it is empty, the CMK created by Secrets Manager by default is used for encryption. You can also specify a KMS CMK created by yourself in the same region for encryption.</p>
+ * @method void setKmsKeyId(string $KmsKeyId) Set <p>Specifies the KMS CMK used to encrypt the credential. If it is empty, the CMK created by Secrets Manager by default is used for encryption. You can also specify a KMS CMK created by yourself in the same region for encryption.</p>
+ * @method integer getSecretType() Obtain <p>Credential type. The default value is 0, which indicates a custom credential.</p>
+ * @method void setSecretType(integer $SecretType) Set <p>Credential type. The default value is 0, which indicates a custom credential.</p>
+ * @method string getSecretBinary() Obtain <p>Plaintext of the binary credential after base64 encoding. You must set either SecretBinary or SecretString, but not both. The maximum size is 32 KB.</p>
+ * @method void setSecretBinary(string $SecretBinary) Set <p>Plaintext of the binary credential after base64 encoding. You must set either SecretBinary or SecretString, but not both. The maximum size is 32 KB.</p>
+ * @method string getSecretString() Obtain <p>Plaintext of the text credential, which does not need to be base64 encoded. You must set either SecretBinary or SecretString, but not both. The maximum size is 32 KB.</p>
+ * @method void setSecretString(string $SecretString) Set <p>Plaintext of the text credential, which does not need to be base64 encoded. You must set either SecretBinary or SecretString, but not both. The maximum size is 32 KB.</p>
+ * @method string getAdditionalConfig() Obtain <p>JSON string used to specify additional configuration for a specific credential type.</p>
+ * @method void setAdditionalConfig(string $AdditionalConfig) Set <p>JSON string used to specify additional configuration for a specific credential type.</p>
+ * @method array getTags() Obtain <p>Tag list.</p>
+ * @method void setTags(array $Tags) Set <p>Tag list.</p>
+ * @method string getKmsHsmClusterId() Obtain <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and the user's KMS has a valid HsmClusterId.</p>
+ * @method void setKmsHsmClusterId(string $KmsHsmClusterId) Set <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and the user's KMS has a valid HsmClusterId.</p>
+ * @method integer getEncryptType() Obtain <p>Credential encryption type.</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Software key encryption</li></ul>
+ * @method void setEncryptType(integer $EncryptType) Set <p>Credential encryption type.</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Software key encryption</li></ul>
  */
 class CreateSecretRequest extends AbstractModel
 {
     /**
-     * @var string Secret name, which must be unique in the same region. It can contain 128 bytes ([a-z], [A-Z], [0-9], [-_]). It must begin with a letter or digit. Note that it cannot be modified once created. 
+     * @var string <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and the first character must be a letter or digit. Once created, it cannot be modified.</p>
      */
     public $SecretName;
 
     /**
-     * @var string Secret version. It can contain up to 64 bytes ([a-z], [A-Z], [0-9], [-_.]). It must begin with a letter or digit. `SecretName` and `VersionId` are used to query the Secret information. If it is left empty, the initial Secret version number is used by default.
+     * @var string <p>Credential version, which is used together with SecretName to query credential information. It can contain up to 64 bytes and can contain only letters, digits, hyphens (-), underscores (_), and periods (.), and must start with a letter or digit. If it is empty, the default initial credential version is used. This parameter is optional. If it is empty or the credential is a cloud product credential, the version defaults to SSM_Current.</p>
      */
     public $VersionId;
 
     /**
-     * @var string Description information, such as the detailed use cases. It can be up to 2048 bytes.
+     * @var string <p>Description, which is used to describe the purpose in detail. It can contain up to 2048 bytes.</p>
      */
     public $Description;
 
     /**
-     * @var string KMS CMK used for Secret encryption. If this parameter is left empty, SecretsManager will create a CMK by default. You can also specify a KMS CMK that is created in the same region.
+     * @var string <p>Specifies the KMS CMK used to encrypt the credential. If it is empty, the CMK created by Secrets Manager by default is used for encryption. You can also specify a KMS CMK created by yourself in the same region for encryption.</p>
      */
     public $KmsKeyId;
 
     /**
-     * @var integer Secret type. It defaults to `custom`.
+     * @var integer <p>Credential type. The default value is 0, which indicates a custom credential.</p>
      */
     public $SecretType;
 
     /**
-     * @var string Base64-encoded plaintext of a binary Secret. Either `SecretBinary` or `SecretString` must be set. A maximum of 4096 bytes is supported.
+     * @var string <p>Plaintext of the binary credential after base64 encoding. You must set either SecretBinary or SecretString, but not both. The maximum size is 32 KB.</p>
      */
     public $SecretBinary;
 
     /**
-     * @var string Plaintext of a Secret, in text format. Base64 encoding is not required. Either `SecretBinary` or `SecretString` must be set. A maximum of 4096 bytes is supported.
+     * @var string <p>Plaintext of the text credential, which does not need to be base64 encoded. You must set either SecretBinary or SecretString, but not both. The maximum size is 32 KB.</p>
      */
     public $SecretString;
 
     /**
-     * @var string Additional configuration of the Secret in JSON format
+     * @var string <p>JSON string used to specify additional configuration for a specific credential type.</p>
      */
     public $AdditionalConfig;
 
     /**
-     * @var array List of tags.
+     * @var array <p>Tag list.</p>
      */
     public $Tags;
 
     /**
-     * @param string $SecretName Secret name, which must be unique in the same region. It can contain 128 bytes ([a-z], [A-Z], [0-9], [-_]). It must begin with a letter or digit. Note that it cannot be modified once created. 
-     * @param string $VersionId Secret version. It can contain up to 64 bytes ([a-z], [A-Z], [0-9], [-_.]). It must begin with a letter or digit. `SecretName` and `VersionId` are used to query the Secret information. If it is left empty, the initial Secret version number is used by default.
-     * @param string $Description Description information, such as the detailed use cases. It can be up to 2048 bytes.
-     * @param string $KmsKeyId KMS CMK used for Secret encryption. If this parameter is left empty, SecretsManager will create a CMK by default. You can also specify a KMS CMK that is created in the same region.
-     * @param integer $SecretType Secret type. It defaults to `custom`.
-     * @param string $SecretBinary Base64-encoded plaintext of a binary Secret. Either `SecretBinary` or `SecretString` must be set. A maximum of 4096 bytes is supported.
-     * @param string $SecretString Plaintext of a Secret, in text format. Base64 encoding is not required. Either `SecretBinary` or `SecretString` must be set. A maximum of 4096 bytes is supported.
-     * @param string $AdditionalConfig Additional configuration of the Secret in JSON format
-     * @param array $Tags List of tags.
+     * @var string <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and the user's KMS has a valid HsmClusterId.</p>
+     */
+    public $KmsHsmClusterId;
+
+    /**
+     * @var integer <p>Credential encryption type.</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Software key encryption</li></ul>
+     */
+    public $EncryptType;
+
+    /**
+     * @param string $SecretName <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and the first character must be a letter or digit. Once created, it cannot be modified.</p>
+     * @param string $VersionId <p>Credential version, which is used together with SecretName to query credential information. It can contain up to 64 bytes and can contain only letters, digits, hyphens (-), underscores (_), and periods (.), and must start with a letter or digit. If it is empty, the default initial credential version is used. This parameter is optional. If it is empty or the credential is a cloud product credential, the version defaults to SSM_Current.</p>
+     * @param string $Description <p>Description, which is used to describe the purpose in detail. It can contain up to 2048 bytes.</p>
+     * @param string $KmsKeyId <p>Specifies the KMS CMK used to encrypt the credential. If it is empty, the CMK created by Secrets Manager by default is used for encryption. You can also specify a KMS CMK created by yourself in the same region for encryption.</p>
+     * @param integer $SecretType <p>Credential type. The default value is 0, which indicates a custom credential.</p>
+     * @param string $SecretBinary <p>Plaintext of the binary credential after base64 encoding. You must set either SecretBinary or SecretString, but not both. The maximum size is 32 KB.</p>
+     * @param string $SecretString <p>Plaintext of the text credential, which does not need to be base64 encoded. You must set either SecretBinary or SecretString, but not both. The maximum size is 32 KB.</p>
+     * @param string $AdditionalConfig <p>JSON string used to specify additional configuration for a specific credential type.</p>
+     * @param array $Tags <p>Tag list.</p>
+     * @param string $KmsHsmClusterId <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and the user's KMS has a valid HsmClusterId.</p>
+     * @param integer $EncryptType <p>Credential encryption type.</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Software key encryption</li></ul>
      */
     function __construct()
     {
@@ -149,6 +165,14 @@ class CreateSecretRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Tags, $obj);
             }
+        }
+
+        if (array_key_exists("KmsHsmClusterId",$param) and $param["KmsHsmClusterId"] !== null) {
+            $this->KmsHsmClusterId = $param["KmsHsmClusterId"];
+        }
+
+        if (array_key_exists("EncryptType",$param) and $param["EncryptType"] !== null) {
+            $this->EncryptType = $param["EncryptType"];
         }
     }
 }

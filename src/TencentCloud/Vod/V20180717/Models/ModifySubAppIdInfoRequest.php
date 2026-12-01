@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifySubAppIdInfo request structure.
  *
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getName() Obtain Subapplication name. Length limit: 40 characters.
- * @method void setName(string $Name) Set Subapplication name. Length limit: 40 characters.
- * @method string getDescription() Obtain Subapplication overview. Length limit: 300 characters.
- * @method void setDescription(string $Description) Set Subapplication overview. Length limit: 300 characters.
+ * @method integer getSubAppId() Obtain <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</b>
+ * @method string getName() Obtain Application name, which contains up to 40 characters.
+ * @method void setName(string $Name) Set Application name, which contains up to 40 characters.
+ * @method string getDescription() Obtain Application description. Length limited to 300 characters.
+ * @method void setDescription(string $Description) Set Application description. Length limited to 300 characters.
  */
 class ModifySubAppIdInfoRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</b>
      */
     public $SubAppId;
 
     /**
-     * @var string Subapplication name. Length limit: 40 characters.
+     * @var string Application name, which contains up to 40 characters.
      */
     public $Name;
 
     /**
-     * @var string Subapplication overview. Length limit: 300 characters.
+     * @var string Application description. Length limited to 300 characters.
      */
     public $Description;
 
     /**
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $Name Subapplication name. Length limit: 40 characters.
-     * @param string $Description Subapplication overview. Length limit: 300 characters.
+     * @param integer $SubAppId <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</b>
+     * @param string $Name Application name, which contains up to 40 characters.
+     * @param string $Description Application description. Length limited to 300 characters.
      */
     function __construct()
     {

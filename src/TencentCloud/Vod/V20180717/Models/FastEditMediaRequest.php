@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * FastEditMedia request structure.
  *
- * @method array getFileInfos() Obtain Input media file information. Support for up to 100 media inputs.
- * @method void setFileInfos(array $FileInfos) Set Input media file information. Support for up to 100 media inputs.
- * @method string getClipMode() Obtain ClipMode is used to indicate whether to include this segment when the clipping time point falls in the middle of a TS segment. There are two values:<li>StartInclusiveEndInclusive: When the clip start time point and end time point fall in the middle of a segment, this segment will be included; </li> <li>StartInclusiveEndExclusive: When the starting time point falls in the middle of a segment, the segment will be included; when the end time point falls in the middle of a segment, the segment will not be included.</li> If not specified, the default is StartInclusiveEndInclusive.
- * @method void setClipMode(string $ClipMode) Set ClipMode is used to indicate whether to include this segment when the clipping time point falls in the middle of a TS segment. There are two values:<li>StartInclusiveEndInclusive: When the clip start time point and end time point fall in the middle of a segment, this segment will be included; </li> <li>StartInclusiveEndExclusive: When the starting time point falls in the middle of a segment, the segment will be included; when the end time point falls in the middle of a segment, the segment will not be included.</li> If not specified, the default is StartInclusiveEndInclusive.
- * @method integer getSubAppId() Obtain <b> VOD [Application](/document/product/266/14574) ID. Customers who activate VOD services from December 25, 2023, if they access resources in VOD applications (whether it is a default application or a newly created application), must fill in this field as the application ID. </b>
- * @method void setSubAppId(integer $SubAppId) Set <b> VOD [Application](/document/product/266/14574) ID. Customers who activate VOD services from December 25, 2023, if they access resources in VOD applications (whether it is a default application or a newly created application), must fill in this field as the application ID. </b>
+ * @method array getFileInfos() Obtain Input media file information. Supports up to 100 media inputs.
+ * @method void setFileInfos(array $FileInfos) Set Input media file information. Supports up to 100 media inputs.
+ * @method string getClipMode() Obtain ClipMode indicates whether to include a TS shard when the editing time point falls in the middle of it. There are two values: <li>StartInclusiveEndInclusive: When both the start time point and end time point fall in the middle of a shard, the shard is included.</li> <li>StartInclusiveEndExclusive: When the start time point falls in the middle of a shard, the shard is included; when the end time point falls in the middle of a shard, the shard is not included.</li> If not specified, it defaults to StartInclusiveEndInclusive.
+ * @method void setClipMode(string $ClipMode) Set ClipMode indicates whether to include a TS shard when the editing time point falls in the middle of it. There are two values: <li>StartInclusiveEndInclusive: When both the start time point and end time point fall in the middle of a shard, the shard is included.</li> <li>StartInclusiveEndExclusive: When the start time point falls in the middle of a shard, the shard is included; when the end time point falls in the middle of a shard, the shard is not included.</li> If not specified, it defaults to StartInclusiveEndInclusive.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
  */
 class FastEditMediaRequest extends AbstractModel
 {
     /**
-     * @var array Input media file information. Support for up to 100 media inputs.
+     * @var array Input media file information. Supports up to 100 media inputs.
      */
     public $FileInfos;
 
     /**
-     * @var string ClipMode is used to indicate whether to include this segment when the clipping time point falls in the middle of a TS segment. There are two values:<li>StartInclusiveEndInclusive: When the clip start time point and end time point fall in the middle of a segment, this segment will be included; </li> <li>StartInclusiveEndExclusive: When the starting time point falls in the middle of a segment, the segment will be included; when the end time point falls in the middle of a segment, the segment will not be included.</li> If not specified, the default is StartInclusiveEndInclusive.
+     * @var string ClipMode indicates whether to include a TS shard when the editing time point falls in the middle of it. There are two values: <li>StartInclusiveEndInclusive: When both the start time point and end time point fall in the middle of a shard, the shard is included.</li> <li>StartInclusiveEndExclusive: When the start time point falls in the middle of a shard, the shard is included; when the end time point falls in the middle of a shard, the shard is not included.</li> If not specified, it defaults to StartInclusiveEndInclusive.
      */
     public $ClipMode;
 
     /**
-     * @var integer <b> VOD [Application](/document/product/266/14574) ID. Customers who activate VOD services from December 25, 2023, if they access resources in VOD applications (whether it is a default application or a newly created application), must fill in this field as the application ID. </b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
      */
     public $SubAppId;
 
     /**
-     * @param array $FileInfos Input media file information. Support for up to 100 media inputs.
-     * @param string $ClipMode ClipMode is used to indicate whether to include this segment when the clipping time point falls in the middle of a TS segment. There are two values:<li>StartInclusiveEndInclusive: When the clip start time point and end time point fall in the middle of a segment, this segment will be included; </li> <li>StartInclusiveEndExclusive: When the starting time point falls in the middle of a segment, the segment will be included; when the end time point falls in the middle of a segment, the segment will not be included.</li> If not specified, the default is StartInclusiveEndInclusive.
-     * @param integer $SubAppId <b> VOD [Application](/document/product/266/14574) ID. Customers who activate VOD services from December 25, 2023, if they access resources in VOD applications (whether it is a default application or a newly created application), must fill in this field as the application ID. </b>
+     * @param array $FileInfos Input media file information. Supports up to 100 media inputs.
+     * @param string $ClipMode ClipMode indicates whether to include a TS shard when the editing time point falls in the middle of it. There are two values: <li>StartInclusiveEndInclusive: When both the start time point and end time point fall in the middle of a shard, the shard is included.</li> <li>StartInclusiveEndExclusive: When the start time point falls in the middle of a shard, the shard is included; when the end time point falls in the middle of a shard, the shard is not included.</li> If not specified, it defaults to StartInclusiveEndInclusive.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
      */
     function __construct()
     {

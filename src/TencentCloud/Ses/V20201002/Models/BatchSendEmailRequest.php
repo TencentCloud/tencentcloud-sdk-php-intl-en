@@ -20,114 +20,106 @@ use TencentCloud\Common\AbstractModel;
 /**
  * BatchSendEmail request structure.
  *
- * @method string getFromEmailAddress() Obtain Sender address. Enter a sender address such as `noreply@mail.qcloud.com`. To display the sender name, enter the address in the following format:
-sender &lt;email address&gt;. For example:
-Tencent Cloud team &lt;noreply@mail.qcloud.com&gt;
- * @method void setFromEmailAddress(string $FromEmailAddress) Set Sender address. Enter a sender address such as `noreply@mail.qcloud.com`. To display the sender name, enter the address in the following format:
-sender &lt;email address&gt;. For example:
-Tencent Cloud team &lt;noreply@mail.qcloud.com&gt;
- * @method integer getReceiverId() Obtain Recipient group ID
- * @method void setReceiverId(integer $ReceiverId) Set Recipient group ID
- * @method string getSubject() Obtain Email subject
- * @method void setSubject(string $Subject) Set Email subject
- * @method integer getTaskType() Obtain Task type. `1`: immediate; `2`: scheduled; `3`: recurring
- * @method void setTaskType(integer $TaskType) Set Task type. `1`: immediate; `2`: scheduled; `3`: recurring
- * @method string getReplyToAddresses() Obtain Reply-to address. You can enter a valid personal email address that can receive emails. If this parameter is left empty, reply emails will fail to be sent.
- * @method void setReplyToAddresses(string $ReplyToAddresses) Set Reply-to address. You can enter a valid personal email address that can receive emails. If this parameter is left empty, reply emails will fail to be sent.
- * @method Template getTemplate() Obtain Template when emails are sent using a template
- * @method void setTemplate(Template $Template) Set Template when emails are sent using a template
- * @method Simple getSimple() Obtain Disused
- * @method void setSimple(Simple $Simple) Set Disused
- * @method array getAttachments() Obtain Attachment parameters to set when you need to send attachments. This parameter is currently unavailable.
- * @method void setAttachments(array $Attachments) Set Attachment parameters to set when you need to send attachments. This parameter is currently unavailable.
- * @method CycleEmailParam getCycleParam() Obtain Parameter required for a recurring sending task
- * @method void setCycleParam(CycleEmailParam $CycleParam) Set Parameter required for a recurring sending task
- * @method TimedEmailParam getTimedParam() Obtain Parameter required for a scheduled sending task
- * @method void setTimedParam(TimedEmailParam $TimedParam) Set Parameter required for a scheduled sending task
- * @method string getUnsubscribe() Obtain Unsubscribe link option. `0`: Do not add unsubscribe link; `1`: English `2`: Simplified Chinese; `3`: Traditional Chinese; `4`: Spanish; `5`: French; `6`: German; `7`: Japanese; `8`: Korean; `9`: Arabic; `10`: Thai
- * @method void setUnsubscribe(string $Unsubscribe) Set Unsubscribe link option. `0`: Do not add unsubscribe link; `1`: English `2`: Simplified Chinese; `3`: Traditional Chinese; `4`: Spanish; `5`: French; `6`: German; `7`: Japanese; `8`: Korean; `9`: Arabic; `10`: Thai
- * @method integer getADLocation() Obtain Whether to add an ad tag. `0`: Add no tag; `1`: Add before the subject; `2`: Add after the subject.
- * @method void setADLocation(integer $ADLocation) Set Whether to add an ad tag. `0`: Add no tag; `1`: Add before the subject; `2`: Add after the subject.
+ * @method string getFromEmailAddress() Obtain <p>Sender's email address. Please fill in the sender's email address, for example: noreply@mail.qcloud.com. If you need to fill in the sender description, please enter it via<br>sender &lt;email address&gt;, for example:<br>Tencent Cloud team &lt;noreply@mail.qcloud.com&gt;</p>
+ * @method void setFromEmailAddress(string $FromEmailAddress) Set <p>Sender's email address. Please fill in the sender's email address, for example: noreply@mail.qcloud.com. If you need to fill in the sender description, please enter it via<br>sender &lt;email address&gt;, for example:<br>Tencent Cloud team &lt;noreply@mail.qcloud.com&gt;</p>
+ * @method integer getReceiverId() Obtain <p>Recipient list ID</p>
+ * @method void setReceiverId(integer $ReceiverId) Set <p>Recipient list ID</p>
+ * @method string getSubject() Obtain <p>Email Subject</p><p>When sending with templates, supports the use of template variable parameters for fill</p>
+ * @method void setSubject(string $Subject) Set <p>Email Subject</p><p>When sending with templates, supports the use of template variable parameters for fill</p>
+ * @method integer getTaskType() Obtain <p>Task type 1: Send now 2: Scheduled sending 3: Cycle (frequency) sending</p>
+ * @method void setTaskType(integer $TaskType) Set <p>Task type 1: Send now 2: Scheduled sending 3: Cycle (frequency) sending</p>
+ * @method string getReplyToAddresses() Obtain <p>The "reply" email address of the mail. Can be filled with an email address you can receive mail, can be a personal mailbox. If left empty, the recipient's reply mail will fail to send.</p>
+ * @method void setReplyToAddresses(string $ReplyToAddresses) Set <p>The "reply" email address of the mail. Can be filled with an email address you can receive mail, can be a personal mailbox. If left empty, the recipient's reply mail will fail to send.</p>
+ * @method Template getTemplate() Obtain <p>Template-related parameters to fill in when sending with a template</p><blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Note</div>        <div class="rno-document-tip-desc"><p>This field must be specified if you have not applied for special configuration</p></div>    </div></blockquote>
+ * @method void setTemplate(Template $Template) Set <p>Template-related parameters to fill in when sending with a template</p><blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Note</div>        <div class="rno-document-tip-desc"><p>This field must be specified if you have not applied for special configuration</p></div>    </div></blockquote>
+ * @method Simple getSimple() Obtain <p>Abandoned<blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Description</div>        <div class="rno-document-tip-desc"><p>Only customers who historically applied for special configuration need to use this. If you have not applied for special configuration, this field does not exist.</p></div>    </div></blockquote></p>
+ * @method void setSimple(Simple $Simple) Set <p>Abandoned<blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Description</div>        <div class="rno-document-tip-desc"><p>Only customers who historically applied for special configuration need to use this. If you have not applied for special configuration, this field does not exist.</p></div>    </div></blockquote></p>
+ * @method array getAttachments() Obtain <p>When you need to send an attachment, fill in the related parameters (not supported).</p>
+ * @method void setAttachments(array $Attachments) Set <p>When you need to send an attachment, fill in the related parameters (not supported).</p>
+ * @method CycleEmailParam getCycleParam() Obtain <p>Required parameter for sending tasks periodically</p>
+ * @method void setCycleParam(CycleEmailParam $CycleParam) Set <p>Required parameter for sending tasks periodically</p>
+ * @method TimedEmailParam getTimedParam() Obtain <p>Required parameter of scheduled task assignment</p>
+ * @method void setTimedParam(TimedEmailParam $TimedParam) Set <p>Required parameter of scheduled task assignment</p>
+ * @method string getUnsubscribe() Obtain Unsubscription link options 0: do not add 1: english 2: simplified chinese 3: traditional chinese 4: spanish 5: french 6: german 7: japanese 8: korean 9: arabic 10: thai. 11: indonesian.
+ * @method void setUnsubscribe(string $Unsubscribe) Set Unsubscription link options 0: do not add 1: english 2: simplified chinese 3: traditional chinese 4: spanish 5: french 6: german 7: japanese 8: korean 9: arabic 10: thai. 11: indonesian.
+ * @method integer getADLocation() Obtain <p>Whether to add an ad flag 0: do not add 1: add to the previous subject 2: add to the following subject</p>
+ * @method void setADLocation(integer $ADLocation) Set <p>Whether to add an ad flag 0: do not add 1: add to the previous subject 2: add to the following subject</p>
  */
 class BatchSendEmailRequest extends AbstractModel
 {
     /**
-     * @var string Sender address. Enter a sender address such as `noreply@mail.qcloud.com`. To display the sender name, enter the address in the following format:
-sender &lt;email address&gt;. For example:
-Tencent Cloud team &lt;noreply@mail.qcloud.com&gt;
+     * @var string <p>Sender's email address. Please fill in the sender's email address, for example: noreply@mail.qcloud.com. If you need to fill in the sender description, please enter it via<br>sender &lt;email address&gt;, for example:<br>Tencent Cloud team &lt;noreply@mail.qcloud.com&gt;</p>
      */
     public $FromEmailAddress;
 
     /**
-     * @var integer Recipient group ID
+     * @var integer <p>Recipient list ID</p>
      */
     public $ReceiverId;
 
     /**
-     * @var string Email subject
+     * @var string <p>Email Subject</p><p>When sending with templates, supports the use of template variable parameters for fill</p>
      */
     public $Subject;
 
     /**
-     * @var integer Task type. `1`: immediate; `2`: scheduled; `3`: recurring
+     * @var integer <p>Task type 1: Send now 2: Scheduled sending 3: Cycle (frequency) sending</p>
      */
     public $TaskType;
 
     /**
-     * @var string Reply-to address. You can enter a valid personal email address that can receive emails. If this parameter is left empty, reply emails will fail to be sent.
+     * @var string <p>The "reply" email address of the mail. Can be filled with an email address you can receive mail, can be a personal mailbox. If left empty, the recipient's reply mail will fail to send.</p>
      */
     public $ReplyToAddresses;
 
     /**
-     * @var Template Template when emails are sent using a template
+     * @var Template <p>Template-related parameters to fill in when sending with a template</p><blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Note</div>        <div class="rno-document-tip-desc"><p>This field must be specified if you have not applied for special configuration</p></div>    </div></blockquote>
      */
     public $Template;
 
     /**
-     * @var Simple Disused
+     * @var Simple <p>Abandoned<blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Description</div>        <div class="rno-document-tip-desc"><p>Only customers who historically applied for special configuration need to use this. If you have not applied for special configuration, this field does not exist.</p></div>    </div></blockquote></p>
      */
     public $Simple;
 
     /**
-     * @var array Attachment parameters to set when you need to send attachments. This parameter is currently unavailable.
+     * @var array <p>When you need to send an attachment, fill in the related parameters (not supported).</p>
      */
     public $Attachments;
 
     /**
-     * @var CycleEmailParam Parameter required for a recurring sending task
+     * @var CycleEmailParam <p>Required parameter for sending tasks periodically</p>
      */
     public $CycleParam;
 
     /**
-     * @var TimedEmailParam Parameter required for a scheduled sending task
+     * @var TimedEmailParam <p>Required parameter of scheduled task assignment</p>
      */
     public $TimedParam;
 
     /**
-     * @var string Unsubscribe link option. `0`: Do not add unsubscribe link; `1`: English `2`: Simplified Chinese; `3`: Traditional Chinese; `4`: Spanish; `5`: French; `6`: German; `7`: Japanese; `8`: Korean; `9`: Arabic; `10`: Thai
+     * @var string Unsubscription link options 0: do not add 1: english 2: simplified chinese 3: traditional chinese 4: spanish 5: french 6: german 7: japanese 8: korean 9: arabic 10: thai. 11: indonesian.
      */
     public $Unsubscribe;
 
     /**
-     * @var integer Whether to add an ad tag. `0`: Add no tag; `1`: Add before the subject; `2`: Add after the subject.
+     * @var integer <p>Whether to add an ad flag 0: do not add 1: add to the previous subject 2: add to the following subject</p>
      */
     public $ADLocation;
 
     /**
-     * @param string $FromEmailAddress Sender address. Enter a sender address such as `noreply@mail.qcloud.com`. To display the sender name, enter the address in the following format:
-sender &lt;email address&gt;. For example:
-Tencent Cloud team &lt;noreply@mail.qcloud.com&gt;
-     * @param integer $ReceiverId Recipient group ID
-     * @param string $Subject Email subject
-     * @param integer $TaskType Task type. `1`: immediate; `2`: scheduled; `3`: recurring
-     * @param string $ReplyToAddresses Reply-to address. You can enter a valid personal email address that can receive emails. If this parameter is left empty, reply emails will fail to be sent.
-     * @param Template $Template Template when emails are sent using a template
-     * @param Simple $Simple Disused
-     * @param array $Attachments Attachment parameters to set when you need to send attachments. This parameter is currently unavailable.
-     * @param CycleEmailParam $CycleParam Parameter required for a recurring sending task
-     * @param TimedEmailParam $TimedParam Parameter required for a scheduled sending task
-     * @param string $Unsubscribe Unsubscribe link option. `0`: Do not add unsubscribe link; `1`: English `2`: Simplified Chinese; `3`: Traditional Chinese; `4`: Spanish; `5`: French; `6`: German; `7`: Japanese; `8`: Korean; `9`: Arabic; `10`: Thai
-     * @param integer $ADLocation Whether to add an ad tag. `0`: Add no tag; `1`: Add before the subject; `2`: Add after the subject.
+     * @param string $FromEmailAddress <p>Sender's email address. Please fill in the sender's email address, for example: noreply@mail.qcloud.com. If you need to fill in the sender description, please enter it via<br>sender &lt;email address&gt;, for example:<br>Tencent Cloud team &lt;noreply@mail.qcloud.com&gt;</p>
+     * @param integer $ReceiverId <p>Recipient list ID</p>
+     * @param string $Subject <p>Email Subject</p><p>When sending with templates, supports the use of template variable parameters for fill</p>
+     * @param integer $TaskType <p>Task type 1: Send now 2: Scheduled sending 3: Cycle (frequency) sending</p>
+     * @param string $ReplyToAddresses <p>The "reply" email address of the mail. Can be filled with an email address you can receive mail, can be a personal mailbox. If left empty, the recipient's reply mail will fail to send.</p>
+     * @param Template $Template <p>Template-related parameters to fill in when sending with a template</p><blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Note</div>        <div class="rno-document-tip-desc"><p>This field must be specified if you have not applied for special configuration</p></div>    </div></blockquote>
+     * @param Simple $Simple <p>Abandoned<blockquote class="rno-document-tips rno-document-tips-notice">    <div class="rno-document-tips-body">        <i class="rno-document-tip-icon"></i>        <div class="rno-document-tip-title">Description</div>        <div class="rno-document-tip-desc"><p>Only customers who historically applied for special configuration need to use this. If you have not applied for special configuration, this field does not exist.</p></div>    </div></blockquote></p>
+     * @param array $Attachments <p>When you need to send an attachment, fill in the related parameters (not supported).</p>
+     * @param CycleEmailParam $CycleParam <p>Required parameter for sending tasks periodically</p>
+     * @param TimedEmailParam $TimedParam <p>Required parameter of scheduled task assignment</p>
+     * @param string $Unsubscribe Unsubscription link options 0: do not add 1: english 2: simplified chinese 3: traditional chinese 4: spanish 5: french 6: german 7: japanese 8: korean 9: arabic 10: thai. 11: indonesian.
+     * @param integer $ADLocation <p>Whether to add an ad flag 0: do not add 1: add to the previous subject 2: add to the following subject</p>
      */
     function __construct()
     {

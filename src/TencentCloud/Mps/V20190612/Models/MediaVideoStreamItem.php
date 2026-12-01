@@ -18,152 +18,108 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of the video stream in a VOD file
+ * Video stream information of VOD files
  *
- * @method integer getBitrate() Obtain Bitrate of a video stream in bps.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setBitrate(integer $Bitrate) Set Bitrate of a video stream in bps.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getHeight() Obtain Height of a video stream in px.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setHeight(integer $Height) Set Height of a video stream in px.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getWidth() Obtain Width of a video stream in px.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setWidth(integer $Width) Set Width of a video stream in px.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getCodec() Obtain Video stream codec, such as h264.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCodec(string $Codec) Set Video stream codec, such as h264.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getFps() Obtain Frame rate in Hz.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setFps(integer $Fps) Set Frame rate in Hz.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getColorPrimaries() Obtain Color primaries
-Note: this field may return `null`, indicating that no valid value was found.
- * @method void setColorPrimaries(string $ColorPrimaries) Set Color primaries
-Note: this field may return `null`, indicating that no valid value was found.
- * @method string getColorSpace() Obtain Color space
-Note: this field may return `null`, indicating that no valid value was found.
- * @method void setColorSpace(string $ColorSpace) Set Color space
-Note: this field may return `null`, indicating that no valid value was found.
- * @method string getColorTransfer() Obtain Color transfer
-Note: this field may return `null`, indicating that no valid value was found.
- * @method void setColorTransfer(string $ColorTransfer) Set Color transfer
-Note: this field may return `null`, indicating that no valid value was found.
- * @method string getHdrType() Obtain HDR type
-Note: This field may return `null`, indicating that no valid value was found.
- * @method void setHdrType(string $HdrType) Set HDR type
-Note: This field may return `null`, indicating that no valid value was found.
- * @method string getCodecs() Obtain 
- * @method void setCodecs(string $Codecs) Set 
+ * @method integer getBitrate() Obtain Bitrate of the video stream. Unit: bps.
+ * @method void setBitrate(integer $Bitrate) Set Bitrate of the video stream. Unit: bps.
+ * @method integer getHeight() Obtain Height of the video stream. Unit: px.
+ * @method void setHeight(integer $Height) Set Height of the video stream. Unit: px.
+ * @method integer getWidth() Obtain Video stream width. Unit: px.
+ * @method void setWidth(integer $Width) Set Video stream width. Unit: px.
+ * @method string getCodec() Obtain Video stream encoding format, for example, h264.
+ * @method void setCodec(string $Codec) Set Video stream encoding format, for example, h264.
+ * @method integer getFps() Obtain Frame rate. Measurement unit: hz.
+ * @method void setFps(integer $Fps) Set Frame rate. Measurement unit: hz.
+ * @method string getColorPrimaries() Obtain Colorspace.
+ * @method void setColorPrimaries(string $ColorPrimaries) Set Colorspace.
+ * @method string getColorSpace() Obtain Colorspace.
+ * @method void setColorSpace(string $ColorSpace) Set Colorspace.
+ * @method string getColorTransfer() Obtain Colorspace.
+ * @method void setColorTransfer(string $ColorTransfer) Set Colorspace.
+ * @method string getHdrType() Obtain HDR type.
+ * @method void setHdrType(string $HdrType) Set HDR type.
+ * @method string getCodecs() Obtain Video Codecs.
+ * @method void setCodecs(string $Codecs) Set Video Codecs.
  * @method integer getFpsNumerator() Obtain Numerator of the frame rate.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setFpsNumerator(integer $FpsNumerator) Set Numerator of the frame rate.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method integer getFpsDenominator() Obtain Denominator of the frame rate.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setFpsDenominator(integer $FpsDenominator) Set Denominator of the frame rate.
-Note: This field may return null, indicating that no valid values can be obtained.
  */
 class MediaVideoStreamItem extends AbstractModel
 {
     /**
-     * @var integer Bitrate of a video stream in bps.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Bitrate of the video stream. Unit: bps.
      */
     public $Bitrate;
 
     /**
-     * @var integer Height of a video stream in px.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Height of the video stream. Unit: px.
      */
     public $Height;
 
     /**
-     * @var integer Width of a video stream in px.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Video stream width. Unit: px.
      */
     public $Width;
 
     /**
-     * @var string Video stream codec, such as h264.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Video stream encoding format, for example, h264.
      */
     public $Codec;
 
     /**
-     * @var integer Frame rate in Hz.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Frame rate. Measurement unit: hz.
      */
     public $Fps;
 
     /**
-     * @var string Color primaries
-Note: this field may return `null`, indicating that no valid value was found.
+     * @var string Colorspace.
      */
     public $ColorPrimaries;
 
     /**
-     * @var string Color space
-Note: this field may return `null`, indicating that no valid value was found.
+     * @var string Colorspace.
      */
     public $ColorSpace;
 
     /**
-     * @var string Color transfer
-Note: this field may return `null`, indicating that no valid value was found.
+     * @var string Colorspace.
      */
     public $ColorTransfer;
 
     /**
-     * @var string HDR type
-Note: This field may return `null`, indicating that no valid value was found.
+     * @var string HDR type.
      */
     public $HdrType;
 
     /**
-     * @var string 
+     * @var string Video Codecs.
      */
     public $Codecs;
 
     /**
      * @var integer Numerator of the frame rate.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $FpsNumerator;
 
     /**
      * @var integer Denominator of the frame rate.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $FpsDenominator;
 
     /**
-     * @param integer $Bitrate Bitrate of a video stream in bps.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $Height Height of a video stream in px.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $Width Width of a video stream in px.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $Codec Video stream codec, such as h264.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $Fps Frame rate in Hz.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $ColorPrimaries Color primaries
-Note: this field may return `null`, indicating that no valid value was found.
-     * @param string $ColorSpace Color space
-Note: this field may return `null`, indicating that no valid value was found.
-     * @param string $ColorTransfer Color transfer
-Note: this field may return `null`, indicating that no valid value was found.
-     * @param string $HdrType HDR type
-Note: This field may return `null`, indicating that no valid value was found.
-     * @param string $Codecs 
+     * @param integer $Bitrate Bitrate of the video stream. Unit: bps.
+     * @param integer $Height Height of the video stream. Unit: px.
+     * @param integer $Width Video stream width. Unit: px.
+     * @param string $Codec Video stream encoding format, for example, h264.
+     * @param integer $Fps Frame rate. Measurement unit: hz.
+     * @param string $ColorPrimaries Colorspace.
+     * @param string $ColorSpace Colorspace.
+     * @param string $ColorTransfer Colorspace.
+     * @param string $HdrType HDR type.
+     * @param string $Codecs Video Codecs.
      * @param integer $FpsNumerator Numerator of the frame rate.
-Note: This field may return null, indicating that no valid values can be obtained.
      * @param integer $FpsDenominator Denominator of the frame rate.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     function __construct()
     {

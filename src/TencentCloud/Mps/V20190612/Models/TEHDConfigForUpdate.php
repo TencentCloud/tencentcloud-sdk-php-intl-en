@@ -18,48 +18,40 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * TESHD parameter configuration.
+ * Top Speed Codec parameter configuration.
  *
- * @method string getType() Obtain The TSC type. Valid values:
-<li>`TEHD-100`: TSC-100 (video TSC). </li>
-<li>`TEHD-200`: TSC-200 (audio TSC). </li>
-If this parameter is left blank, no modification will be made.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setType(string $Type) Set The TSC type. Valid values:
-<li>`TEHD-100`: TSC-100 (video TSC). </li>
-<li>`TEHD-200`: TSC-200 (audio TSC). </li>
-If this parameter is left blank, no modification will be made.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getMaxVideoBitrate() Obtain The maximum video bitrate. If this parameter is not specified, no modifications will be made.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMaxVideoBitrate(integer $MaxVideoBitrate) Set The maximum video bitrate. If this parameter is not specified, no modifications will be made.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getType() Obtain Top Speed Codec type. Available values:
+<li>TEHD-100: Top Speed Codec-100 (video top speed codec).</li>
+<li>TEHD-200: Top Speed Codec-200 (audio TSC).</li>
+Leave it blank to indicate no modification.
+ * @method void setType(string $Type) Set Top Speed Codec type. Available values:
+<li>TEHD-100: Top Speed Codec-100 (video top speed codec).</li>
+<li>TEHD-200: Top Speed Codec-200 (audio TSC).</li>
+Leave it blank to indicate no modification.
+ * @method integer getMaxVideoBitrate() Obtain Maximum video bitrate. If this parameter is left empty, no modification is made.
+ * @method void setMaxVideoBitrate(integer $MaxVideoBitrate) Set Maximum video bitrate. If this parameter is left empty, no modification is made.
  */
 class TEHDConfigForUpdate extends AbstractModel
 {
     /**
-     * @var string The TSC type. Valid values:
-<li>`TEHD-100`: TSC-100 (video TSC). </li>
-<li>`TEHD-200`: TSC-200 (audio TSC). </li>
-If this parameter is left blank, no modification will be made.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Top Speed Codec type. Available values:
+<li>TEHD-100: Top Speed Codec-100 (video top speed codec).</li>
+<li>TEHD-200: Top Speed Codec-200 (audio TSC).</li>
+Leave it blank to indicate no modification.
      */
     public $Type;
 
     /**
-     * @var integer The maximum video bitrate. If this parameter is not specified, no modifications will be made.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Maximum video bitrate. If this parameter is left empty, no modification is made.
      */
     public $MaxVideoBitrate;
 
     /**
-     * @param string $Type The TSC type. Valid values:
-<li>`TEHD-100`: TSC-100 (video TSC). </li>
-<li>`TEHD-200`: TSC-200 (audio TSC). </li>
-If this parameter is left blank, no modification will be made.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $MaxVideoBitrate The maximum video bitrate. If this parameter is not specified, no modifications will be made.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $Type Top Speed Codec type. Available values:
+<li>TEHD-100: Top Speed Codec-100 (video top speed codec).</li>
+<li>TEHD-200: Top Speed Codec-200 (audio TSC).</li>
+Leave it blank to indicate no modification.
+     * @param integer $MaxVideoBitrate Maximum video bitrate. If this parameter is left empty, no modification is made.
      */
     function __construct()
     {

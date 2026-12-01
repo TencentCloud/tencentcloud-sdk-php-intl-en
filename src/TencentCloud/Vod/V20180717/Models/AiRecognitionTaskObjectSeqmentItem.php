@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Object recognition result segment.
  *
- * @method float getStartTimeOffset() Obtain Start time offset of recognized segment in seconds.
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of recognized segment in seconds.
- * @method float getEndTimeOffset() Obtain End time offset of recognition segment in seconds.
- * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of recognition segment in seconds.
- * @method float getConfidence() Obtain Confidence of recognized segment. Value range: 0-100.
- * @method void setConfidence(float $Confidence) Set Confidence of recognized segment. Value range: 0-100.
- * @method array getAreaCoordSet() Obtain Zone coordinates of recognition result. The array contains four elements: [x1,y1,x2,y2], i.e., the horizontal and vertical coordinates of the top-left and bottom-right corners.
- * @method void setAreaCoordSet(array $AreaCoordSet) Set Zone coordinates of recognition result. The array contains four elements: [x1,y1,x2,y2], i.e., the horizontal and vertical coordinates of the top-left and bottom-right corners.
+ * @method float getStartTimeOffset() Obtain <p>Start time offset of the recognized segment, in seconds.</p>
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set <p>Start time offset of the recognized segment, in seconds.</p>
+ * @method float getEndTimeOffset() Obtain <p>End time offset of the recognized segment, in seconds.</p>
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set <p>End time offset of the recognized segment, in seconds.</p>
+ * @method float getConfidence() Obtain <p>Confidence of the recognized segment. Value range: 0–100.</p>
+ * @method void setConfidence(float $Confidence) Set <p>Confidence of the recognized segment. Value range: 0–100.</p>
+ * @method array getAreaCoordSet() Obtain <p>Area coordinates of the recognition result. The array contains 4 elements [x1,y1,x2,y2], representing the horizontal and vertical coordinates of the top-left corner and bottom-right corner.</p>
+ * @method void setAreaCoordSet(array $AreaCoordSet) Set <p>Area coordinates of the recognition result. The array contains 4 elements [x1,y1,x2,y2], representing the horizontal and vertical coordinates of the top-left corner and bottom-right corner.</p>
  */
 class AiRecognitionTaskObjectSeqmentItem extends AbstractModel
 {
     /**
-     * @var float Start time offset of recognized segment in seconds.
+     * @var float <p>Start time offset of the recognized segment, in seconds.</p>
      */
     public $StartTimeOffset;
 
     /**
-     * @var float End time offset of recognition segment in seconds.
+     * @var float <p>End time offset of the recognized segment, in seconds.</p>
      */
     public $EndTimeOffset;
 
     /**
-     * @var float Confidence of recognized segment. Value range: 0-100.
+     * @var float <p>Confidence of the recognized segment. Value range: 0–100.</p>
      */
     public $Confidence;
 
     /**
-     * @var array Zone coordinates of recognition result. The array contains four elements: [x1,y1,x2,y2], i.e., the horizontal and vertical coordinates of the top-left and bottom-right corners.
+     * @var array <p>Area coordinates of the recognition result. The array contains 4 elements [x1,y1,x2,y2], representing the horizontal and vertical coordinates of the top-left corner and bottom-right corner.</p>
      */
     public $AreaCoordSet;
 
     /**
-     * @param float $StartTimeOffset Start time offset of recognized segment in seconds.
-     * @param float $EndTimeOffset End time offset of recognition segment in seconds.
-     * @param float $Confidence Confidence of recognized segment. Value range: 0-100.
-     * @param array $AreaCoordSet Zone coordinates of recognition result. The array contains four elements: [x1,y1,x2,y2], i.e., the horizontal and vertical coordinates of the top-left and bottom-right corners.
+     * @param float $StartTimeOffset <p>Start time offset of the recognized segment, in seconds.</p>
+     * @param float $EndTimeOffset <p>End time offset of the recognized segment, in seconds.</p>
+     * @param float $Confidence <p>Confidence of the recognized segment. Value range: 0–100.</p>
+     * @param array $AreaCoordSet <p>Area coordinates of the recognition result. The array contains 4 elements [x1,y1,x2,y2], representing the horizontal and vertical coordinates of the top-left corner and bottom-right corner.</p>
      */
     function __construct()
     {

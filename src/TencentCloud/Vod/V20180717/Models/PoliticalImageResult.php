@@ -18,56 +18,56 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The moderation result for politically sensitive content in an image.
+ * Task result type of image moderation involving inappropriate information.
  *
- * @method float getConfidence() Obtain The confidence score for the moderation result. Value range: 0-100.
- * @method void setConfidence(float $Confidence) Set The confidence score for the moderation result. Value range: 0-100.
- * @method string getSuggestion() Obtain The suggestion for handling the detected politically sensitive content. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
- * @method void setSuggestion(string $Suggestion) Set The suggestion for handling the detected politically sensitive content. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
- * @method string getName() Obtain The name of the politically sensitive content or banned icon detected.
- * @method void setName(string $Name) Set The name of the politically sensitive content or banned icon detected.
- * @method array getAreaCoordSet() Obtain The coordinates (pixel) of the top-left and bottom-right corners of the frame where the politically sensitive content or banned icon appears. Format: [x1, y1, x2, y2].
- * @method void setAreaCoordSet(array $AreaCoordSet) Set The coordinates (pixel) of the top-left and bottom-right corners of the frame where the politically sensitive content or banned icon appears. Format: [x1, y1, x2, y2].
+ * @method float getConfidence() Obtain Authentication involves scoring inappropriate information, with a score from 0 to 100.
+ * @method void setConfidence(float $Confidence) Set Authentication involves scoring inappropriate information, with a score from 0 to 100.
+ * @method string getSuggestion() Obtain Result suggestions for authentication involving inappropriate information, value ranges from...to...
+<li>pass;</li>
+<li>review;</li>
+<li>block.</li>
+ * @method void setSuggestion(string $Suggestion) Set Result suggestions for authentication involving inappropriate information, value ranges from...to...
+<li>pass;</li>
+<li>review;</li>
+<li>block.</li>
+ * @method string getName() Obtain Involves inappropriate information and violative icon names.
+ * @method void setName(string $Name) Set Involves inappropriate information and violative icon names.
+ * @method array getAreaCoordSet() Obtain Coordinates of the area where inappropriate information or violation icons appear (pixel level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
+ * @method void setAreaCoordSet(array $AreaCoordSet) Set Coordinates of the area where inappropriate information or violation icons appear (pixel level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
  */
 class PoliticalImageResult extends AbstractModel
 {
     /**
-     * @var float The confidence score for the moderation result. Value range: 0-100.
+     * @var float Authentication involves scoring inappropriate information, with a score from 0 to 100.
      */
     public $Confidence;
 
     /**
-     * @var string The suggestion for handling the detected politically sensitive content. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
+     * @var string Result suggestions for authentication involving inappropriate information, value ranges from...to...
+<li>pass;</li>
+<li>review;</li>
+<li>block.</li>
      */
     public $Suggestion;
 
     /**
-     * @var string The name of the politically sensitive content or banned icon detected.
+     * @var string Involves inappropriate information and violative icon names.
      */
     public $Name;
 
     /**
-     * @var array The coordinates (pixel) of the top-left and bottom-right corners of the frame where the politically sensitive content or banned icon appears. Format: [x1, y1, x2, y2].
+     * @var array Coordinates of the area where inappropriate information or violation icons appear (pixel level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
      */
     public $AreaCoordSet;
 
     /**
-     * @param float $Confidence The confidence score for the moderation result. Value range: 0-100.
-     * @param string $Suggestion The suggestion for handling the detected politically sensitive content. Valid values:
-<li>pass/li>
-<li>review</li>
-<li>block</li>
-     * @param string $Name The name of the politically sensitive content or banned icon detected.
-     * @param array $AreaCoordSet The coordinates (pixel) of the top-left and bottom-right corners of the frame where the politically sensitive content or banned icon appears. Format: [x1, y1, x2, y2].
+     * @param float $Confidence Authentication involves scoring inappropriate information, with a score from 0 to 100.
+     * @param string $Suggestion Result suggestions for authentication involving inappropriate information, value ranges from...to...
+<li>pass;</li>
+<li>review;</li>
+<li>block.</li>
+     * @param string $Name Involves inappropriate information and violative icon names.
+     * @param array $AreaCoordSet Coordinates of the area where inappropriate information or violation icons appear (pixel level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
      */
     function __construct()
     {

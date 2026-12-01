@@ -18,88 +18,68 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Sampled screenshot information
+ * Sampling screenshot information
  *
- * @method integer getDefinition() Obtain Sampled screenshot specification ID. For more information, please see [Sampled Screencapturing Parameter Template](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setDefinition(integer $Definition) Set Sampled screenshot specification ID. For more information, please see [Sampled Screencapturing Parameter Template](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getSampleType() Obtain Sample type. Valid values:
-<li>Percent: samples at a specified percentage interval.</li>
-<li>Time: samples at a specified time interval.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setSampleType(string $SampleType) Set Sample type. Valid values:
-<li>Percent: samples at a specified percentage interval.</li>
-<li>Time: samples at a specified time interval.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method integer getDefinition() Obtain Sampling screenshot specification ID. See [Sampling Screenshot Parameter Template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+ * @method void setDefinition(integer $Definition) Set Sampling screenshot specification ID. See [Sampling Screenshot Parameter Template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+ * @method string getSampleType() Obtain Sampling method. Valid value:
+<li>Percent: interval sampling based on percentage.</li>
+<li>Time: sampling based on time interval.</li>
+ * @method void setSampleType(string $SampleType) Set Sampling method. Valid value:
+<li>Percent: interval sampling based on percentage.</li>
+<li>Time: sampling based on time interval.</li>
  * @method integer getInterval() Obtain Sampling interval
-<li>If `SampleType` is `Percent`, this value means taking a screenshot at an interval of the specified percentage.</li>
-<li>If `SampleType` is `Time`, this value means taking a screenshot at an interval of the specified time (in seconds). The first screenshot is always the first video frame.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>When SampleType is Percent, this value indicates the percentage of images.</li>
+<li>When SampleType is Time, this value indicates how many time intervals between images, in seconds. The first image is always the first video frame.</li>
  * @method void setInterval(integer $Interval) Set Sampling interval
-<li>If `SampleType` is `Percent`, this value means taking a screenshot at an interval of the specified percentage.</li>
-<li>If `SampleType` is `Time`, this value means taking a screenshot at an interval of the specified time (in seconds). The first screenshot is always the first video frame.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method array getImageUrlSet() Obtain List of URLs of generated screenshots.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setImageUrlSet(array $ImageUrlSet) Set List of URLs of generated screenshots.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method array getWaterMarkDefinition() Obtain List of watermarking template IDs if the screenshots are watermarked.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setWaterMarkDefinition(array $WaterMarkDefinition) Set List of watermarking template IDs if the screenshots are watermarked.
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>When SampleType is Percent, this value indicates the percentage of images.</li>
+<li>When SampleType is Time, this value indicates how many time intervals between images, in seconds. The first image is always the first video frame.</li>
+ * @method array getImageUrlSet() Obtain List of generated screenshot URLs.
+ * @method void setImageUrlSet(array $ImageUrlSet) Set List of generated screenshot URLs.
+ * @method array getWaterMarkDefinition() Obtain List of template IDs if the screenshot is watermarked.
+ * @method void setWaterMarkDefinition(array $WaterMarkDefinition) Set List of template IDs if the screenshot is watermarked.
  */
 class MediaSampleSnapshotItem extends AbstractModel
 {
     /**
-     * @var integer Sampled screenshot specification ID. For more information, please see [Sampled Screencapturing Parameter Template](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer Sampling screenshot specification ID. See [Sampling Screenshot Parameter Template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
      */
     public $Definition;
 
     /**
-     * @var string Sample type. Valid values:
-<li>Percent: samples at a specified percentage interval.</li>
-<li>Time: samples at a specified time interval.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Sampling method. Valid value:
+<li>Percent: interval sampling based on percentage.</li>
+<li>Time: sampling based on time interval.</li>
      */
     public $SampleType;
 
     /**
      * @var integer Sampling interval
-<li>If `SampleType` is `Percent`, this value means taking a screenshot at an interval of the specified percentage.</li>
-<li>If `SampleType` is `Time`, this value means taking a screenshot at an interval of the specified time (in seconds). The first screenshot is always the first video frame.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>When SampleType is Percent, this value indicates the percentage of images.</li>
+<li>When SampleType is Time, this value indicates how many time intervals between images, in seconds. The first image is always the first video frame.</li>
      */
     public $Interval;
 
     /**
-     * @var array List of URLs of generated screenshots.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array List of generated screenshot URLs.
      */
     public $ImageUrlSet;
 
     /**
-     * @var array List of watermarking template IDs if the screenshots are watermarked.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array List of template IDs if the screenshot is watermarked.
      */
     public $WaterMarkDefinition;
 
     /**
-     * @param integer $Definition Sampled screenshot specification ID. For more information, please see [Sampled Screencapturing Parameter Template](https://intl.cloud.tencent.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $SampleType Sample type. Valid values:
-<li>Percent: samples at a specified percentage interval.</li>
-<li>Time: samples at a specified time interval.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param integer $Definition Sampling screenshot specification ID. See [Sampling Screenshot Parameter Template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+     * @param string $SampleType Sampling method. Valid value:
+<li>Percent: interval sampling based on percentage.</li>
+<li>Time: sampling based on time interval.</li>
      * @param integer $Interval Sampling interval
-<li>If `SampleType` is `Percent`, this value means taking a screenshot at an interval of the specified percentage.</li>
-<li>If `SampleType` is `Time`, this value means taking a screenshot at an interval of the specified time (in seconds). The first screenshot is always the first video frame.</li>
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param array $ImageUrlSet List of URLs of generated screenshots.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param array $WaterMarkDefinition List of watermarking template IDs if the screenshots are watermarked.
-Note: this field may return null, indicating that no valid values can be obtained.
+<li>When SampleType is Percent, this value indicates the percentage of images.</li>
+<li>When SampleType is Time, this value indicates how many time intervals between images, in seconds. The first image is always the first video frame.</li>
+     * @param array $ImageUrlSet List of generated screenshot URLs.
+     * @param array $WaterMarkDefinition List of template IDs if the screenshot is watermarked.
      */
     function __construct()
     {

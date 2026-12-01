@@ -20,86 +20,86 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyMediaStorageClass request structure.
  *
- * @method array getFileIds() Obtain Media file unique identifier list, maximum length: 100.
- * @method void setFileIds(array $FileIds) Set Media file unique identifier list, maximum length: 100.
- * @method string getStorageClass() Obtain The target storage class. Valid values:
-<li>STANDARD</li>
-<li>STANDARD_IA</li>
-<li>ARCHIVE</li>
-<li>DEEP_ARCHIVE</li>
- * @method void setStorageClass(string $StorageClass) Set The target storage class. Valid values:
-<li>STANDARD</li>
-<li>STANDARD_IA</li>
-<li>ARCHIVE</li>
-<li>DEEP_ARCHIVE</li>
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getRestoreTier() Obtain The retrieval mode. When switching files from DEEP ARCHIVE or ARCHIVE to STANDARD, you need to specify the retrieval mode. For details, see [Data retrieval and retrieval mode](https://intl.cloud.tencent.com/document/product/266/43051#data-retrieval-and-retrieval-mode.3Ca-id.3D.22retake.22.3E.3C.2Fa.3E).
-If the current storage class is ARCHIVE, the valid values for this parameter are as follows:
-<li>Expedited</li>
-<li>Standard</li>
-<li>Bulk</li>
-If the current storage class is DEEP ARCHIVE, the valid values for this parameter are as follows:
-<li>Standard</li>
-<li>Bulk</li>
- * @method void setRestoreTier(string $RestoreTier) Set The retrieval mode. When switching files from DEEP ARCHIVE or ARCHIVE to STANDARD, you need to specify the retrieval mode. For details, see [Data retrieval and retrieval mode](https://intl.cloud.tencent.com/document/product/266/43051#data-retrieval-and-retrieval-mode.3Ca-id.3D.22retake.22.3E.3C.2Fa.3E).
-If the current storage class is ARCHIVE, the valid values for this parameter are as follows:
-<li>Expedited</li>
-<li>Standard</li>
-<li>Bulk</li>
-If the current storage class is DEEP ARCHIVE, the valid values for this parameter are as follows:
-<li>Standard</li>
-<li>Bulk</li>
+ * @method array getFileIds() Obtain Unique identifier list of media files. Maximum length: 100.
+ * @method void setFileIds(array $FileIds) Set Unique identifier list of media files. Maximum length: 100.
+ * @method string getStorageClass() Obtain Destination storage class. Optional values:
+<li> STANDARD: standard storage.</li>
+<li> STANDARD_IA: Infrequent storage.</li>
+<li> ARCHIVE: Archive storage.</li>
+<li> DEEP_ARCHIVE: deep archive storage.</li>
+ * @method void setStorageClass(string $StorageClass) Set Destination storage class. Optional values:
+<li> STANDARD: standard storage.</li>
+<li> STANDARD_IA: Infrequent storage.</li>
+<li> ARCHIVE: Archive storage.</li>
+<li> DEEP_ARCHIVE: deep archive storage.</li>
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be set to the app ID.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be set to the app ID.</b>
+ * @method string getRestoreTier() Obtain Retrieval mode. When converting the file storage type from archive or deep archive to standard storage, you need to specify the mode of the retrieval (also known as unfreezing) operation. For details, see [Data Retrieval and Retrieval Mode](https://www.tencentcloud.com/document/product/266/56196?from_cn_redirect=1#retake).
+When the current storage type of a media file is archive storage, the following values are available:
+<li>Expedited: speed mode.</li>
+<li>Standard: standard mode.</li>
+<li>Bulk: batch mode.</li>
+When the current storage type of the media file is DEEP_ARCHIVE, the parameter values are as follows:
+<li>Standard: standard mode.</li>
+<li>Bulk: batch mode.</li>
+ * @method void setRestoreTier(string $RestoreTier) Set Retrieval mode. When converting the file storage type from archive or deep archive to standard storage, you need to specify the mode of the retrieval (also known as unfreezing) operation. For details, see [Data Retrieval and Retrieval Mode](https://www.tencentcloud.com/document/product/266/56196?from_cn_redirect=1#retake).
+When the current storage type of a media file is archive storage, the following values are available:
+<li>Expedited: speed mode.</li>
+<li>Standard: standard mode.</li>
+<li>Bulk: batch mode.</li>
+When the current storage type of the media file is DEEP_ARCHIVE, the parameter values are as follows:
+<li>Standard: standard mode.</li>
+<li>Bulk: batch mode.</li>
  */
 class ModifyMediaStorageClassRequest extends AbstractModel
 {
     /**
-     * @var array Media file unique identifier list, maximum length: 100.
+     * @var array Unique identifier list of media files. Maximum length: 100.
      */
     public $FileIds;
 
     /**
-     * @var string The target storage class. Valid values:
-<li>STANDARD</li>
-<li>STANDARD_IA</li>
-<li>ARCHIVE</li>
-<li>DEEP_ARCHIVE</li>
+     * @var string Destination storage class. Optional values:
+<li> STANDARD: standard storage.</li>
+<li> STANDARD_IA: Infrequent storage.</li>
+<li> ARCHIVE: Archive storage.</li>
+<li> DEEP_ARCHIVE: deep archive storage.</li>
      */
     public $StorageClass;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be set to the app ID.</b>
      */
     public $SubAppId;
 
     /**
-     * @var string The retrieval mode. When switching files from DEEP ARCHIVE or ARCHIVE to STANDARD, you need to specify the retrieval mode. For details, see [Data retrieval and retrieval mode](https://intl.cloud.tencent.com/document/product/266/43051#data-retrieval-and-retrieval-mode.3Ca-id.3D.22retake.22.3E.3C.2Fa.3E).
-If the current storage class is ARCHIVE, the valid values for this parameter are as follows:
-<li>Expedited</li>
-<li>Standard</li>
-<li>Bulk</li>
-If the current storage class is DEEP ARCHIVE, the valid values for this parameter are as follows:
-<li>Standard</li>
-<li>Bulk</li>
+     * @var string Retrieval mode. When converting the file storage type from archive or deep archive to standard storage, you need to specify the mode of the retrieval (also known as unfreezing) operation. For details, see [Data Retrieval and Retrieval Mode](https://www.tencentcloud.com/document/product/266/56196?from_cn_redirect=1#retake).
+When the current storage type of a media file is archive storage, the following values are available:
+<li>Expedited: speed mode.</li>
+<li>Standard: standard mode.</li>
+<li>Bulk: batch mode.</li>
+When the current storage type of the media file is DEEP_ARCHIVE, the parameter values are as follows:
+<li>Standard: standard mode.</li>
+<li>Bulk: batch mode.</li>
      */
     public $RestoreTier;
 
     /**
-     * @param array $FileIds Media file unique identifier list, maximum length: 100.
-     * @param string $StorageClass The target storage class. Valid values:
-<li>STANDARD</li>
-<li>STANDARD_IA</li>
-<li>ARCHIVE</li>
-<li>DEEP_ARCHIVE</li>
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $RestoreTier The retrieval mode. When switching files from DEEP ARCHIVE or ARCHIVE to STANDARD, you need to specify the retrieval mode. For details, see [Data retrieval and retrieval mode](https://intl.cloud.tencent.com/document/product/266/43051#data-retrieval-and-retrieval-mode.3Ca-id.3D.22retake.22.3E.3C.2Fa.3E).
-If the current storage class is ARCHIVE, the valid values for this parameter are as follows:
-<li>Expedited</li>
-<li>Standard</li>
-<li>Bulk</li>
-If the current storage class is DEEP ARCHIVE, the valid values for this parameter are as follows:
-<li>Standard</li>
-<li>Bulk</li>
+     * @param array $FileIds Unique identifier list of media files. Maximum length: 100.
+     * @param string $StorageClass Destination storage class. Optional values:
+<li> STANDARD: standard storage.</li>
+<li> STANDARD_IA: Infrequent storage.</li>
+<li> ARCHIVE: Archive storage.</li>
+<li> DEEP_ARCHIVE: deep archive storage.</li>
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be set to the app ID.</b>
+     * @param string $RestoreTier Retrieval mode. When converting the file storage type from archive or deep archive to standard storage, you need to specify the mode of the retrieval (also known as unfreezing) operation. For details, see [Data Retrieval and Retrieval Mode](https://www.tencentcloud.com/document/product/266/56196?from_cn_redirect=1#retake).
+When the current storage type of a media file is archive storage, the following values are available:
+<li>Expedited: speed mode.</li>
+<li>Standard: standard mode.</li>
+<li>Bulk: batch mode.</li>
+When the current storage type of the media file is DEEP_ARCHIVE, the parameter values are as follows:
+<li>Standard: standard mode.</li>
+<li>Bulk: batch mode.</li>
      */
     function __construct()
     {

@@ -20,86 +20,62 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Audio track information.
  *
- * @method integer getChannelsRemix() Obtain Whether to enable the feature of multi-audio track mixing. Valid values:
-<li>0: To disable the multi-audio track mixing feature.
-<li>1: To enable the multi-audio track mixing feature. 
-<li>Default value: 0.
-
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setChannelsRemix(integer $ChannelsRemix) Set Whether to enable the feature of multi-audio track mixing. Valid values:
-<li>0: To disable the multi-audio track mixing feature.
-<li>1: To enable the multi-audio track mixing feature. 
-<li>Default value: 0.
-
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method string getSelectType() Obtain Set the selector type for the input audio track. Valid values:
-<li>track: indicates the usage of audio track id to identify the track to be used.
-<li>track_channel: indicates the usage of both the audio track id and sound channel id to identify the track and channel to be used.
-<li>Default value: track.
-If the original audio track has multiple sound channels, please use track_channel.
-
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setSelectType(string $SelectType) Set Set the selector type for the input audio track. Valid values:
-<li>track: indicates the usage of audio track id to identify the track to be used.
-<li>track_channel: indicates the usage of both the audio track id and sound channel id to identify the track and channel to be used.
-<li>Default value: track.
-If the original audio track has multiple sound channels, please use track_channel.
-
-Note: This field may return null, indicating that no valid value can be obtained.
+ * @method integer getChannelsRemix() Obtain Whether to enable audio mixing. Available values:
+0: audio mixing disabled
+1: Whether to enable audio mixing
+Default value: 0
+ * @method void setChannelsRemix(integer $ChannelsRemix) Set Whether to enable audio mixing. Available values:
+0: audio mixing disabled
+1: Whether to enable audio mixing
+Default value: 0
+ * @method string getSelectType() Obtain Merge audio track input type. Available values:
+track: indicates usage of the audio track id.
+track_channel: indicates usage of the audio track id and sound channel id.
+Default value: track.
+Note: If the original video is multichannel, recommend using track_channel.
+ * @method void setSelectType(string $SelectType) Set Merge audio track input type. Available values:
+track: indicates usage of the audio track id.
+track_channel: indicates usage of the audio track id and sound channel id.
+Default value: track.
+Note: If the original video is multichannel, recommend using track_channel.
  * @method array getInputTrackInfo() Obtain Audio track information.
-
-Note: This field may return null, indicating that no valid value can be obtained.
  * @method void setInputTrackInfo(array $InputTrackInfo) Set Audio track information.
-
-Note: This field may return null, indicating that no valid value can be obtained.
  */
 class AudioTrackChannelInfo extends AbstractModel
 {
     /**
-     * @var integer Whether to enable the feature of multi-audio track mixing. Valid values:
-<li>0: To disable the multi-audio track mixing feature.
-<li>1: To enable the multi-audio track mixing feature. 
-<li>Default value: 0.
-
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var integer Whether to enable audio mixing. Available values:
+0: audio mixing disabled
+1: Whether to enable audio mixing
+Default value: 0
      */
     public $ChannelsRemix;
 
     /**
-     * @var string Set the selector type for the input audio track. Valid values:
-<li>track: indicates the usage of audio track id to identify the track to be used.
-<li>track_channel: indicates the usage of both the audio track id and sound channel id to identify the track and channel to be used.
-<li>Default value: track.
-If the original audio track has multiple sound channels, please use track_channel.
-
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var string Merge audio track input type. Available values:
+track: indicates usage of the audio track id.
+track_channel: indicates usage of the audio track id and sound channel id.
+Default value: track.
+Note: If the original video is multichannel, recommend using track_channel.
      */
     public $SelectType;
 
     /**
      * @var array Audio track information.
-
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     public $InputTrackInfo;
 
     /**
-     * @param integer $ChannelsRemix Whether to enable the feature of multi-audio track mixing. Valid values:
-<li>0: To disable the multi-audio track mixing feature.
-<li>1: To enable the multi-audio track mixing feature. 
-<li>Default value: 0.
-
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param string $SelectType Set the selector type for the input audio track. Valid values:
-<li>track: indicates the usage of audio track id to identify the track to be used.
-<li>track_channel: indicates the usage of both the audio track id and sound channel id to identify the track and channel to be used.
-<li>Default value: track.
-If the original audio track has multiple sound channels, please use track_channel.
-
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @param integer $ChannelsRemix Whether to enable audio mixing. Available values:
+0: audio mixing disabled
+1: Whether to enable audio mixing
+Default value: 0
+     * @param string $SelectType Merge audio track input type. Available values:
+track: indicates usage of the audio track id.
+track_channel: indicates usage of the audio track id and sound channel id.
+Default value: track.
+Note: If the original video is multichannel, recommend using track_channel.
      * @param array $InputTrackInfo Audio track information.
-
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     function __construct()
     {

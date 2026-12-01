@@ -18,66 +18,60 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Quality Enhance Task
+ * Audio and video quality regeneration task
  *
- * @method string getTaskId() Obtain Task Id.
- * @method void setTaskId(string $TaskId) Set Task Id.
- * @method string getStatus() Obtain Task flow status, values:
+ * @method string getTaskId() Obtain Task ID.
+ * @method void setTaskId(string $TaskId) Set Task ID.
+ * @method string getStatus() Obtain Task stream status. Valid values:
 <li>PROCESSING: Processing;</li>
-<li>FINISH: Completed. </li>
- * @method void setStatus(string $Status) Set Task flow status, values:
+<li>FINISH: completed</li>
+ * @method void setStatus(string $Status) Set Task stream status. Valid values:
 <li>PROCESSING: Processing;</li>
-<li>FINISH: Completed. </li>
- * @method integer getErrCode() Obtain Error code, 0 means success, other values u200bu200bmean failure:
-<li>40000: The input parameters are illegal, please check the input parameters;</li>
-<li>60000: Source file error (such as video data damage), Please confirm whether the source file is normal;</li>
-<li>70000: Internal service error, it is recommended to try again. </li>
- * @method void setErrCode(integer $ErrCode) Set Error code, 0 means success, other values u200bu200bmean failure:
-<li>40000: The input parameters are illegal, please check the input parameters;</li>
-<li>60000: Source file error (such as video data damage), Please confirm whether the source file is normal;</li>
-<li>70000: Internal service error, it is recommended to try again. </li>
+<li>FINISH: completed</li>
+ * @method integer getErrCode() Obtain Error code. 0 indicates success, and other values indicate failure:
+<li>40000: invalid parameters. Check the input parameters;</li>
+<li>60000: Source file error (for example, video data corruption). Confirm whether the source file is normal;</li>
+<li>70000: internal service error. Retry is recommended.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates success, and other values indicate failure:
+<li>40000: invalid parameters. Check the input parameters;</li>
+<li>60000: Source file error (for example, video data corruption). Confirm whether the source file is normal;</li>
+<li>70000: internal service error. Retry is recommended.</li>
  * @method string getMessage() Obtain Error message.
  * @method void setMessage(string $Message) Set Error message.
- * @method string getErrCodeExt() Obtain Error code. An empty string indicates success. Other values u200bu200bindicate failure. For values, please refer to [Video Processing Error Code](https://www.tencentcloud.com/document/product/266/39145) list.
- * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success. Other values u200bu200bindicate failure. For values, please refer to [Video Processing Error Code](https://www.tencentcloud.com/document/product/266/39145) list.
- * @method integer getProgress() Obtain Media quality enhance task progress, value range [0-100].
- * @method void setProgress(integer $Progress) Set Media quality enhance task progress, value range [0-100].
- * @method QualityEnhanceTaskInput getInput() Obtain Input for media quality enhance task.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setInput(QualityEnhanceTaskInput $Input) Set Input for media quality enhance task.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method QualityEnhanceTaskOutput getOutput() Obtain Output of the media quality enhance task.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setOutput(QualityEnhanceTaskOutput $Output) Set Output of the media quality enhance task.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method MediaMetaData getMetaData() Obtain Media quality enhance outputs meta-information of the video.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setMetaData(MediaMetaData $MetaData) Set Media quality enhance outputs meta-information of the video.
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method string getSessionId() Obtain Identification code used for deduplication. If there is a request for the same identification code within seven days, this request will return an error. The maximum length is 50 characters, without or with an empty string to indicate no deduplication.
- * @method void setSessionId(string $SessionId) Set Identification code used for deduplication. If there is a request for the same identification code within seven days, this request will return an error. The maximum length is 50 characters, without or with an empty string to indicate no deduplication.
- * @method string getSessionContext() Obtain Source context, used to transparently transmit user request information. The task flow status change callback will return the value of this field, which can be up to 1000 characters.
- * @method void setSessionContext(string $SessionContext) Set Source context, used to transparently transmit user request information. The task flow status change callback will return the value of this field, which can be up to 1000 characters.
+ * @method string getErrCodeExt() Obtain Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method integer getProgress() Obtain Audio and video quality regeneration task progress. Value range: [0-100].
+ * @method void setProgress(integer $Progress) Set Audio and video quality regeneration task progress. Value range: [0-100].
+ * @method QualityEnhanceTaskInput getInput() Obtain Input of the audio and video quality regeneration task.
+ * @method void setInput(QualityEnhanceTaskInput $Input) Set Input of the audio and video quality regeneration task.
+ * @method QualityEnhanceTaskOutput getOutput() Obtain Output of the audio and video quality regeneration task.
+ * @method void setOutput(QualityEnhanceTaskOutput $Output) Set Output of the audio and video quality regeneration task.
+ * @method MediaMetaData getMetaData() Obtain Meta-information of the output video after audio and video quality revival.
+ * @method void setMetaData(MediaMetaData $MetaData) Set Meta-information of the output video after audio and video quality revival.
+ * @method string getSessionId() Obtain An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+ * @method void setSessionId(string $SessionId) Set An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+ * @method string getSessionContext() Obtain Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
+ * @method void setSessionContext(string $SessionContext) Set Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
  */
 class QualityEnhanceTask extends AbstractModel
 {
     /**
-     * @var string Task Id.
+     * @var string Task ID.
      */
     public $TaskId;
 
     /**
-     * @var string Task flow status, values:
+     * @var string Task stream status. Valid values:
 <li>PROCESSING: Processing;</li>
-<li>FINISH: Completed. </li>
+<li>FINISH: completed</li>
      */
     public $Status;
 
     /**
-     * @var integer Error code, 0 means success, other values u200bu200bmean failure:
-<li>40000: The input parameters are illegal, please check the input parameters;</li>
-<li>60000: Source file error (such as video data damage), Please confirm whether the source file is normal;</li>
-<li>70000: Internal service error, it is recommended to try again. </li>
+     * @var integer Error code. 0 indicates success, and other values indicate failure:
+<li>40000: invalid parameters. Check the input parameters;</li>
+<li>60000: Source file error (for example, video data corruption). Confirm whether the source file is normal;</li>
+<li>70000: internal service error. Retry is recommended.</li>
      */
     public $ErrCode;
 
@@ -87,63 +81,57 @@ class QualityEnhanceTask extends AbstractModel
     public $Message;
 
     /**
-     * @var string Error code. An empty string indicates success. Other values u200bu200bindicate failure. For values, please refer to [Video Processing Error Code](https://www.tencentcloud.com/document/product/266/39145) list.
+     * @var string Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public $ErrCodeExt;
 
     /**
-     * @var integer Media quality enhance task progress, value range [0-100].
+     * @var integer Audio and video quality regeneration task progress. Value range: [0-100].
      */
     public $Progress;
 
     /**
-     * @var QualityEnhanceTaskInput Input for media quality enhance task.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var QualityEnhanceTaskInput Input of the audio and video quality regeneration task.
      */
     public $Input;
 
     /**
-     * @var QualityEnhanceTaskOutput Output of the media quality enhance task.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var QualityEnhanceTaskOutput Output of the audio and video quality regeneration task.
      */
     public $Output;
 
     /**
-     * @var MediaMetaData Media quality enhance outputs meta-information of the video.
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var MediaMetaData Meta-information of the output video after audio and video quality revival.
      */
     public $MetaData;
 
     /**
-     * @var string Identification code used for deduplication. If there is a request for the same identification code within seven days, this request will return an error. The maximum length is 50 characters, without or with an empty string to indicate no deduplication.
+     * @var string An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
      */
     public $SessionId;
 
     /**
-     * @var string Source context, used to transparently transmit user request information. The task flow status change callback will return the value of this field, which can be up to 1000 characters.
+     * @var string Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
      */
     public $SessionContext;
 
     /**
-     * @param string $TaskId Task Id.
-     * @param string $Status Task flow status, values:
+     * @param string $TaskId Task ID.
+     * @param string $Status Task stream status. Valid values:
 <li>PROCESSING: Processing;</li>
-<li>FINISH: Completed. </li>
-     * @param integer $ErrCode Error code, 0 means success, other values u200bu200bmean failure:
-<li>40000: The input parameters are illegal, please check the input parameters;</li>
-<li>60000: Source file error (such as video data damage), Please confirm whether the source file is normal;</li>
-<li>70000: Internal service error, it is recommended to try again. </li>
+<li>FINISH: completed</li>
+     * @param integer $ErrCode Error code. 0 indicates success, and other values indicate failure:
+<li>40000: invalid parameters. Check the input parameters;</li>
+<li>60000: Source file error (for example, video data corruption). Confirm whether the source file is normal;</li>
+<li>70000: internal service error. Retry is recommended.</li>
      * @param string $Message Error message.
-     * @param string $ErrCodeExt Error code. An empty string indicates success. Other values u200bu200bindicate failure. For values, please refer to [Video Processing Error Code](https://www.tencentcloud.com/document/product/266/39145) list.
-     * @param integer $Progress Media quality enhance task progress, value range [0-100].
-     * @param QualityEnhanceTaskInput $Input Input for media quality enhance task.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param QualityEnhanceTaskOutput $Output Output of the media quality enhance task.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param MediaMetaData $MetaData Media quality enhance outputs meta-information of the video.
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param string $SessionId Identification code used for deduplication. If there is a request for the same identification code within seven days, this request will return an error. The maximum length is 50 characters, without or with an empty string to indicate no deduplication.
-     * @param string $SessionContext Source context, used to transparently transmit user request information. The task flow status change callback will return the value of this field, which can be up to 1000 characters.
+     * @param string $ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @param integer $Progress Audio and video quality regeneration task progress. Value range: [0-100].
+     * @param QualityEnhanceTaskInput $Input Input of the audio and video quality regeneration task.
+     * @param QualityEnhanceTaskOutput $Output Output of the audio and video quality regeneration task.
+     * @param MediaMetaData $MetaData Meta-information of the output video after audio and video quality revival.
+     * @param string $SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * @param string $SessionContext Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
      */
     function __construct()
     {

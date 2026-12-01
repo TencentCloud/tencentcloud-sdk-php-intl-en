@@ -18,60 +18,60 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * High dynamic range (HDR) configuration.
+ * High dynamic range type control parameter.
  *
- * @method string getSwitch() Obtain Whether to enable HDR. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
- * @method void setSwitch(string $Switch) Set Whether to enable HDR. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
- * @method string getType() Obtain The HDR type. Valid values:
-<li>`hdr10`</li>
-<li>`hlg`</li>
+ * @method string getSwitch() Obtain HDR type control switch. Available values:
+<li>ON: enable high dynamic range type conversion;</li>
+<li>OFF: Disable high dynamic range type switch.</li>
+ * @method void setSwitch(string $Switch) Set HDR type control switch. Available values:
+<li>ON: enable high dynamic range type conversion;</li>
+<li>OFF: Disable high dynamic range type switch.</li>
+ * @method string getType() Obtain High dynamic range type. Valid values:
+<li>hdr10: refers to the hdr10 standard;</li>
+<li>hlg: refers to the hlg standard.</li>
 
 Note:
-<li>This parameter is valid only if `Switch` is `ON`.</li>
-<li>For audio/video remastering, this parameter is valid only if the output video codec is `libx265`.</li>
- * @method void setType(string $Type) Set The HDR type. Valid values:
-<li>`hdr10`</li>
-<li>`hlg`</li>
+<li> Valid only when the high dynamic range type control switch is ON;</li>
+<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
+ * @method void setType(string $Type) Set High dynamic range type. Valid values:
+<li>hdr10: refers to the hdr10 standard;</li>
+<li>hlg: refers to the hlg standard.</li>
 
 Note:
-<li>This parameter is valid only if `Switch` is `ON`.</li>
-<li>For audio/video remastering, this parameter is valid only if the output video codec is `libx265`.</li>
+<li> Valid only when the high dynamic range type control switch is ON;</li>
+<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
  */
 class HDRInfo extends AbstractModel
 {
     /**
-     * @var string Whether to enable HDR. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
+     * @var string HDR type control switch. Available values:
+<li>ON: enable high dynamic range type conversion;</li>
+<li>OFF: Disable high dynamic range type switch.</li>
      */
     public $Switch;
 
     /**
-     * @var string The HDR type. Valid values:
-<li>`hdr10`</li>
-<li>`hlg`</li>
+     * @var string High dynamic range type. Valid values:
+<li>hdr10: refers to the hdr10 standard;</li>
+<li>hlg: refers to the hlg standard.</li>
 
 Note:
-<li>This parameter is valid only if `Switch` is `ON`.</li>
-<li>For audio/video remastering, this parameter is valid only if the output video codec is `libx265`.</li>
+<li> Valid only when the high dynamic range type control switch is ON;</li>
+<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
      */
     public $Type;
 
     /**
-     * @param string $Switch Whether to enable HDR. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
-     * @param string $Type The HDR type. Valid values:
-<li>`hdr10`</li>
-<li>`hlg`</li>
+     * @param string $Switch HDR type control switch. Available values:
+<li>ON: enable high dynamic range type conversion;</li>
+<li>OFF: Disable high dynamic range type switch.</li>
+     * @param string $Type High dynamic range type. Valid values:
+<li>hdr10: refers to the hdr10 standard;</li>
+<li>hlg: refers to the hlg standard.</li>
 
 Note:
-<li>This parameter is valid only if `Switch` is `ON`.</li>
-<li>For audio/video remastering, this parameter is valid only if the output video codec is `libx265`.</li>
+<li> Valid only when the high dynamic range type control switch is ON;</li>
+<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
      */
     function __construct()
     {

@@ -18,36 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Parameters for custom recognition
+ * User-customized audio/video moderation task control parameters.
  *
- * @method UserDefineFaceReviewTemplateInfoForUpdate getFaceReviewInfo() Obtain Parameters for custom facial recognition
- * @method void setFaceReviewInfo(UserDefineFaceReviewTemplateInfoForUpdate $FaceReviewInfo) Set Parameters for custom facial recognition
- * @method UserDefineAsrTextReviewTemplateInfoForUpdate getAsrReviewInfo() Obtain Parameters for custom ASR-based recognition
- * @method void setAsrReviewInfo(UserDefineAsrTextReviewTemplateInfoForUpdate $AsrReviewInfo) Set Parameters for custom ASR-based recognition
- * @method UserDefineOcrTextReviewTemplateInfoForUpdate getOcrReviewInfo() Obtain Parameters for custom OCR-based recognition
- * @method void setOcrReviewInfo(UserDefineOcrTextReviewTemplateInfoForUpdate $OcrReviewInfo) Set Parameters for custom OCR-based recognition
+ * @method UserDefineFaceReviewTemplateInfoForUpdate getFaceReviewInfo() Obtain Control parameter for user-defined character audio/video moderation.
+ * @method void setFaceReviewInfo(UserDefineFaceReviewTemplateInfoForUpdate $FaceReviewInfo) Set Control parameter for user-defined character audio/video moderation.
+ * @method UserDefineAsrTextReviewTemplateInfoForUpdate getAsrReviewInfo() Obtain User-customized voice audio and video review control parameter.
+ * @method void setAsrReviewInfo(UserDefineAsrTextReviewTemplateInfoForUpdate $AsrReviewInfo) Set User-customized voice audio and video review control parameter.
+ * @method UserDefineOcrTextReviewTemplateInfoForUpdate getOcrReviewInfo() Obtain User-customized control parameters for text, audio, and video moderation.
+ * @method void setOcrReviewInfo(UserDefineOcrTextReviewTemplateInfoForUpdate $OcrReviewInfo) Set User-customized control parameters for text, audio, and video moderation.
  */
 class UserDefineConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var UserDefineFaceReviewTemplateInfoForUpdate Parameters for custom facial recognition
+     * @var UserDefineFaceReviewTemplateInfoForUpdate Control parameter for user-defined character audio/video moderation.
      */
     public $FaceReviewInfo;
 
     /**
-     * @var UserDefineAsrTextReviewTemplateInfoForUpdate Parameters for custom ASR-based recognition
+     * @var UserDefineAsrTextReviewTemplateInfoForUpdate User-customized voice audio and video review control parameter.
      */
     public $AsrReviewInfo;
 
     /**
-     * @var UserDefineOcrTextReviewTemplateInfoForUpdate Parameters for custom OCR-based recognition
+     * @var UserDefineOcrTextReviewTemplateInfoForUpdate User-customized control parameters for text, audio, and video moderation.
      */
     public $OcrReviewInfo;
 
     /**
-     * @param UserDefineFaceReviewTemplateInfoForUpdate $FaceReviewInfo Parameters for custom facial recognition
-     * @param UserDefineAsrTextReviewTemplateInfoForUpdate $AsrReviewInfo Parameters for custom ASR-based recognition
-     * @param UserDefineOcrTextReviewTemplateInfoForUpdate $OcrReviewInfo Parameters for custom OCR-based recognition
+     * @param UserDefineFaceReviewTemplateInfoForUpdate $FaceReviewInfo Control parameter for user-defined character audio/video moderation.
+     * @param UserDefineAsrTextReviewTemplateInfoForUpdate $AsrReviewInfo User-customized voice audio and video review control parameter.
+     * @param UserDefineOcrTextReviewTemplateInfoForUpdate $OcrReviewInfo User-customized control parameters for text, audio, and video moderation.
      */
     function __construct()
     {

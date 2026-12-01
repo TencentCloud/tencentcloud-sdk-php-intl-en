@@ -18,68 +18,92 @@ namespace TencentCloud\Cynosdb\V20190107\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * CLS log shipping configuration
  *
- * @method string getTopicOperation() Obtain 
- * @method void setTopicOperation(string $TopicOperation) Set 
- * @method string getGroupOperation() Obtain 
- * @method void setGroupOperation(string $GroupOperation) Set 
- * @method string getRegion() Obtain 
- * @method void setRegion(string $Region) Set 
- * @method string getTopicId() Obtain 
- * @method void setTopicId(string $TopicId) Set 
- * @method string getTopicName() Obtain 
- * @method void setTopicName(string $TopicName) Set 
- * @method string getGroupId() Obtain 
- * @method void setGroupId(string $GroupId) Set 
- * @method string getGroupName() Obtain 
- * @method void setGroupName(string $GroupName) Set 
+ * @method string getTopicOperation() Obtain Log topic operation. Options: create, reuse.
+Create: Add a log topic. Use TopicName to create a log topic.
+reuse: Use an existing log topic and specify it by TopicId.
+It is not allowed to use a combination of an existing log topic and a new log set.
+ * @method void setTopicOperation(string $TopicOperation) Set Log topic operation. Options: create, reuse.
+Create: Add a log topic. Use TopicName to create a log topic.
+reuse: Use an existing log topic and specify it by TopicId.
+It is not allowed to use a combination of an existing log topic and a new log set.
+ * @method string getGroupOperation() Obtain Logset operation. Options: create, reuse.
+create: add a new log set using GroupName.
+reuse: utilize an existing logset and specify the logset by GroupId.
+It is not allowed to use a combination of an existing log topic and a new log set.
+ * @method void setGroupOperation(string $GroupOperation) Set Logset operation. Options: create, reuse.
+create: add a new log set using GroupName.
+reuse: utilize an existing logset and specify the logset by GroupId.
+It is not allowed to use a combination of an existing log topic and a new log set.
+ * @method string getRegion() Obtain Log delivery region
+ * @method void setRegion(string $Region) Set Log delivery region
+ * @method string getTopicId() Obtain Log topic id
+ * @method void setTopicId(string $TopicId) Set Log topic id
+ * @method string getTopicName() Obtain Log topic name
+ * @method void setTopicName(string $TopicName) Set Log topic name
+ * @method string getGroupId() Obtain Logset id
+ * @method void setGroupId(string $GroupId) Set Logset id
+ * @method string getGroupName() Obtain Log set name.
+ * @method void setGroupName(string $GroupName) Set Log set name.
  */
 class CLSInfo extends AbstractModel
 {
     /**
-     * @var string 
+     * @var string Log topic operation. Options: create, reuse.
+Create: Add a log topic. Use TopicName to create a log topic.
+reuse: Use an existing log topic and specify it by TopicId.
+It is not allowed to use a combination of an existing log topic and a new log set.
      */
     public $TopicOperation;
 
     /**
-     * @var string 
+     * @var string Logset operation. Options: create, reuse.
+create: add a new log set using GroupName.
+reuse: utilize an existing logset and specify the logset by GroupId.
+It is not allowed to use a combination of an existing log topic and a new log set.
      */
     public $GroupOperation;
 
     /**
-     * @var string 
+     * @var string Log delivery region
      */
     public $Region;
 
     /**
-     * @var string 
+     * @var string Log topic id
      */
     public $TopicId;
 
     /**
-     * @var string 
+     * @var string Log topic name
      */
     public $TopicName;
 
     /**
-     * @var string 
+     * @var string Logset id
      */
     public $GroupId;
 
     /**
-     * @var string 
+     * @var string Log set name.
      */
     public $GroupName;
 
     /**
-     * @param string $TopicOperation 
-     * @param string $GroupOperation 
-     * @param string $Region 
-     * @param string $TopicId 
-     * @param string $TopicName 
-     * @param string $GroupId 
-     * @param string $GroupName 
+     * @param string $TopicOperation Log topic operation. Options: create, reuse.
+Create: Add a log topic. Use TopicName to create a log topic.
+reuse: Use an existing log topic and specify it by TopicId.
+It is not allowed to use a combination of an existing log topic and a new log set.
+     * @param string $GroupOperation Logset operation. Options: create, reuse.
+create: add a new log set using GroupName.
+reuse: utilize an existing logset and specify the logset by GroupId.
+It is not allowed to use a combination of an existing log topic and a new log set.
+     * @param string $Region Log delivery region
+     * @param string $TopicId Log topic id
+     * @param string $TopicName Log topic name
+     * @param string $GroupId Logset id
+     * @param string $GroupName Log set name.
      */
     function __construct()
     {

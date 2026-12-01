@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameters for QR code detection in video.
+ * Control parameters for video frame QR code detection.
  *
- * @method string getSwitch() Obtain QR code inspection switch, optional values:
+ * @method string getSwitch() Obtain QR code detection switch for video frames. Available values:
 <li>ON: enabled;</li>
-<li>OFF: disabled.</li>
- * @method void setSwitch(string $Switch) Set QR code inspection switch, optional values:
+<li>OFF: disabled</li>
+ * @method void setSwitch(string $Switch) Set QR code detection switch for video frames. Available values:
 <li>ON: enabled;</li>
-<li>OFF: disabled.</li>
+<li>OFF: disabled</li>
  */
 class QRCodeConfigureInfo extends AbstractModel
 {
     /**
-     * @var string QR code inspection switch, optional values:
+     * @var string QR code detection switch for video frames. Available values:
 <li>ON: enabled;</li>
-<li>OFF: disabled.</li>
+<li>OFF: disabled</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch QR code inspection switch, optional values:
+     * @param string $Switch QR code detection switch for video frames. Available values:
 <li>ON: enabled;</li>
-<li>OFF: disabled.</li>
+<li>OFF: disabled</li>
      */
     function __construct()
     {

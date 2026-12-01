@@ -18,172 +18,156 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Mini program list
+ * Mini program list data.
  *
- * @method string getMNPId() Obtain Mini program ID
- * @method void setMNPId(string $MNPId) Set Mini program ID
- * @method string getMNPIcon() Obtain Mini program icon
- * @method void setMNPIcon(string $MNPIcon) Set Mini program icon
- * @method string getMNPName() Obtain Mini program name
- * @method void setMNPName(string $MNPName) Set Mini program name
- * @method string getTeamName() Obtain Name of the associated team
- * @method void setTeamName(string $TeamName) Set Name of the associated team
- * @method string getMNPType() Obtain Mini program type
- * @method void setMNPType(string $MNPType) Set Mini program type
- * @method integer getStatus() Obtain Whether the mini program is released. 1: Released; 2: Removed
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setStatus(integer $Status) Set Whether the mini program is released. 1: Released; 2: Removed
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getMNPIntro() Obtain Mini program introduction
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setMNPIntro(string $MNPIntro) Set Mini program introduction
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getCreateUser() Obtain Creator
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCreateUser(string $CreateUser) Set Creator
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getCreateTime() Obtain Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCreateTime(string $CreateTime) Set Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getUpdateUser() Obtain Updater
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUpdateUser(string $UpdateUser) Set Updater
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getUpdateTime() Obtain Update time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUpdateTime(string $UpdateTime) Set Update time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getApplicationName() Obtain Application name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setApplicationName(string $ApplicationName) Set Application name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getEffectStatus() Obtain Effective status of the bound application. 1: Not effective; 2: Effective
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setEffectStatus(integer $EffectStatus) Set Effective status of the bound application. 1: Not effective; 2: Effective
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getEffectMNPVersionId() Obtain ID of the application bound with the mini program
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setEffectMNPVersionId(integer $EffectMNPVersionId) Set ID of the application bound with the mini program
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getEffectMNPVersion() Obtain Effective version number of the application that bound with the mini program
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setEffectMNPVersion(string $EffectMNPVersion) Set Effective version number of the application that bound with the mini program
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getMNPId() Obtain <p>Mini game appid.</p>
+ * @method void setMNPId(string $MNPId) Set <p>Mini game appid.</p>
+ * @method string getMNPIcon() Obtain <p>Mini game icon.</p>
+ * @method void setMNPIcon(string $MNPIcon) Set <p>Mini game icon.</p>
+ * @method string getMNPName() Obtain <p>Mini game name.</p>
+ * @method void setMNPName(string $MNPName) Set <p>Mini game name.</p>
+ * @method string getTeamName() Obtain <p>Team name.</p>
+ * @method void setTeamName(string $TeamName) Set <p>Team name.</p>
+ * @method string getMNPType() Obtain <p>Mini game category.</p>
+ * @method void setMNPType(string $MNPType) Set <p>Mini game category.</p>
+ * @method integer getStatus() Obtain <p>Mini game available status. Valid values: 1: Available; 2: Not available.</p>
+ * @method void setStatus(integer $Status) Set <p>Mini game available status. Valid values: 1: Available; 2: Not available.</p>
+ * @method string getMNPIntro() Obtain <p>Mini game introduction.</p>
+ * @method void setMNPIntro(string $MNPIntro) Set <p>Mini game introduction.</p>
+ * @method string getCreateUser() Obtain <p>Creator.</p>
+ * @method void setCreateUser(string $CreateUser) Set <p>Creator.</p>
+ * @method string getCreateTime() Obtain <p>Creation time.</p>
+ * @method void setCreateTime(string $CreateTime) Set <p>Creation time.</p>
+ * @method string getUpdateUser() Obtain <p>Last modifier.</p>
+ * @method void setUpdateUser(string $UpdateUser) Set <p>Last modifier.</p>
+ * @method string getUpdateTime() Obtain <p>Last modified time.</p>
+ * @method void setUpdateTime(string $UpdateTime) Set <p>Last modified time.</p>
+ * @method string getApplicationName() Obtain <p>Superapp name.</p>
+ * @method void setApplicationName(string $ApplicationName) Set <p>Superapp name.</p>
+ * @method integer getEffectStatus() Obtain <p>Binding effective status for the superapp. Valid values: 1: Not effective; 2: Effective.</p>
+ * @method void setEffectStatus(integer $EffectStatus) Set <p>Binding effective status for the superapp. Valid values: 1: Not effective; 2: Effective.</p>
+ * @method integer getEffectMNPVersionId() Obtain <p>Effective mini program version ID bound to the superapp.</p>
+ * @method void setEffectMNPVersionId(integer $EffectMNPVersionId) Set <p>Effective mini program version ID bound to the superapp.</p>
+ * @method string getEffectMNPVersion() Obtain <p>Effective mini program version number bound to the superapp.</p>
+ * @method void setEffectMNPVersion(string $EffectMNPVersion) Set <p>Effective mini program version number bound to the superapp.</p>
+ * @method string getTeamId() Obtain <p>Team ID.</p>
+ * @method void setTeamId(string $TeamId) Set <p>Team ID.</p>
+ * @method integer getTeamTypeId() Obtain <p>Team type ID. Valid values: 1: Mini program team; 2: Superapp team; 3: Service provider team.</p>
+ * @method void setTeamTypeId(integer $TeamTypeId) Set <p>Team type ID. Valid values: 1: Mini program team; 2: Superapp team; 3: Service provider team.</p>
+ * @method array getAgeRatings() Obtain <p>Age rating information.</p>
+ * @method void setAgeRatings(array $AgeRatings) Set <p>Age rating information.</p>
  */
 class DescribeMNPListData extends AbstractModel
 {
     /**
-     * @var string Mini program ID
+     * @var string <p>Mini game appid.</p>
      */
     public $MNPId;
 
     /**
-     * @var string Mini program icon
+     * @var string <p>Mini game icon.</p>
      */
     public $MNPIcon;
 
     /**
-     * @var string Mini program name
+     * @var string <p>Mini game name.</p>
      */
     public $MNPName;
 
     /**
-     * @var string Name of the associated team
+     * @var string <p>Team name.</p>
      */
     public $TeamName;
 
     /**
-     * @var string Mini program type
+     * @var string <p>Mini game category.</p>
      */
     public $MNPType;
 
     /**
-     * @var integer Whether the mini program is released. 1: Released; 2: Removed
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Mini game available status. Valid values: 1: Available; 2: Not available.</p>
      */
     public $Status;
 
     /**
-     * @var string Mini program introduction
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Mini game introduction.</p>
      */
     public $MNPIntro;
 
     /**
-     * @var string Creator
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Creator.</p>
      */
     public $CreateUser;
 
     /**
-     * @var string Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Creation time.</p>
      */
     public $CreateTime;
 
     /**
-     * @var string Updater
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Last modifier.</p>
      */
     public $UpdateUser;
 
     /**
-     * @var string Update time
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Last modified time.</p>
      */
     public $UpdateTime;
 
     /**
-     * @var string Application name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Superapp name.</p>
      */
     public $ApplicationName;
 
     /**
-     * @var integer Effective status of the bound application. 1: Not effective; 2: Effective
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Binding effective status for the superapp. Valid values: 1: Not effective; 2: Effective.</p>
      */
     public $EffectStatus;
 
     /**
-     * @var integer ID of the application bound with the mini program
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Effective mini program version ID bound to the superapp.</p>
      */
     public $EffectMNPVersionId;
 
     /**
-     * @var string Effective version number of the application that bound with the mini program
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Effective mini program version number bound to the superapp.</p>
      */
     public $EffectMNPVersion;
 
     /**
-     * @param string $MNPId Mini program ID
-     * @param string $MNPIcon Mini program icon
-     * @param string $MNPName Mini program name
-     * @param string $TeamName Name of the associated team
-     * @param string $MNPType Mini program type
-     * @param integer $Status Whether the mini program is released. 1: Released; 2: Removed
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $MNPIntro Mini program introduction
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateUser Creator
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateTime Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $UpdateUser Updater
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $UpdateTime Update time
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $ApplicationName Application name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $EffectStatus Effective status of the bound application. 1: Not effective; 2: Effective
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $EffectMNPVersionId ID of the application bound with the mini program
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $EffectMNPVersion Effective version number of the application that bound with the mini program
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Team ID.</p>
+     */
+    public $TeamId;
+
+    /**
+     * @var integer <p>Team type ID. Valid values: 1: Mini program team; 2: Superapp team; 3: Service provider team.</p>
+     */
+    public $TeamTypeId;
+
+    /**
+     * @var array <p>Age rating information.</p>
+     */
+    public $AgeRatings;
+
+    /**
+     * @param string $MNPId <p>Mini game appid.</p>
+     * @param string $MNPIcon <p>Mini game icon.</p>
+     * @param string $MNPName <p>Mini game name.</p>
+     * @param string $TeamName <p>Team name.</p>
+     * @param string $MNPType <p>Mini game category.</p>
+     * @param integer $Status <p>Mini game available status. Valid values: 1: Available; 2: Not available.</p>
+     * @param string $MNPIntro <p>Mini game introduction.</p>
+     * @param string $CreateUser <p>Creator.</p>
+     * @param string $CreateTime <p>Creation time.</p>
+     * @param string $UpdateUser <p>Last modifier.</p>
+     * @param string $UpdateTime <p>Last modified time.</p>
+     * @param string $ApplicationName <p>Superapp name.</p>
+     * @param integer $EffectStatus <p>Binding effective status for the superapp. Valid values: 1: Not effective; 2: Effective.</p>
+     * @param integer $EffectMNPVersionId <p>Effective mini program version ID bound to the superapp.</p>
+     * @param string $EffectMNPVersion <p>Effective mini program version number bound to the superapp.</p>
+     * @param string $TeamId <p>Team ID.</p>
+     * @param integer $TeamTypeId <p>Team type ID. Valid values: 1: Mini program team; 2: Superapp team; 3: Service provider team.</p>
+     * @param array $AgeRatings <p>Age rating information.</p>
      */
     function __construct()
     {
@@ -256,6 +240,23 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("EffectMNPVersion",$param) and $param["EffectMNPVersion"] !== null) {
             $this->EffectMNPVersion = $param["EffectMNPVersion"];
+        }
+
+        if (array_key_exists("TeamId",$param) and $param["TeamId"] !== null) {
+            $this->TeamId = $param["TeamId"];
+        }
+
+        if (array_key_exists("TeamTypeId",$param) and $param["TeamTypeId"] !== null) {
+            $this->TeamTypeId = $param["TeamTypeId"];
+        }
+
+        if (array_key_exists("AgeRatings",$param) and $param["AgeRatings"] !== null) {
+            $this->AgeRatings = [];
+            foreach ($param["AgeRatings"] as $key => $value){
+                $obj = new AgeRatingItem();
+                $obj->deserialize($value);
+                array_push($this->AgeRatings, $obj);
+            }
         }
     }
 }

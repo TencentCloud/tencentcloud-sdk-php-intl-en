@@ -21,55 +21,43 @@ use TencentCloud\Common\AbstractModel;
  * Live stream media quality inspection result.
  *
  * @method array getQualityControlResults() Obtain Content quality inspection result list.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setQualityControlResults(array $QualityControlResults) Set Content quality inspection result list.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method array getDiagnoseResults() Obtain 
- * @method void setDiagnoseResults(array $DiagnoseResults) Set 
+ * @method array getDiagnoseResults() Obtain Format diagnostic result list.
+ * @method void setDiagnoseResults(array $DiagnoseResults) Set Format diagnostic result list.
  * @method array getQualityControlResultSet() Obtain Content quality inspection result list.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setQualityControlResultSet(array $QualityControlResultSet) Set Content quality inspection result list.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method array getDiagnoseResultSet() Obtain Format diagnostic result list.
-Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setDiagnoseResultSet(array $DiagnoseResultSet) Set Format diagnostic result list.
-Note: This field may return null, indicating that no valid values can be obtained.
  */
 class LiveStreamAiQualityControlResultInfo extends AbstractModel
 {
     /**
      * @var array Content quality inspection result list.
-Note: This field may return null, indicating that no valid values can be obtained.
      * @deprecated
      */
     public $QualityControlResults;
 
     /**
-     * @var array 
+     * @var array Format diagnostic result list.
      * @deprecated
      */
     public $DiagnoseResults;
 
     /**
      * @var array Content quality inspection result list.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $QualityControlResultSet;
 
     /**
      * @var array Format diagnostic result list.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $DiagnoseResultSet;
 
     /**
      * @param array $QualityControlResults Content quality inspection result list.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param array $DiagnoseResults 
+     * @param array $DiagnoseResults Format diagnostic result list.
      * @param array $QualityControlResultSet Content quality inspection result list.
-Note: This field may return null, indicating that no valid values can be obtained.
      * @param array $DiagnoseResultSet Format diagnostic result list.
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     function __construct()
     {

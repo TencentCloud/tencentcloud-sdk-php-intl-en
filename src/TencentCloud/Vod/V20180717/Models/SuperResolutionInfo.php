@@ -18,64 +18,60 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Super resolution configuration.
+ * Image super-resolution control parameters.
  *
- * @method string getSwitch() Obtain Whether to enable super resolution. Valid values:
-<li>ON</li>
-<li>`OFF`</li>
-If super resolution is enabled, the output resolution will double.
- * @method void setSwitch(string $Switch) Set Whether to enable super resolution. Valid values:
-<li>ON</li>
-<li>`OFF`</li>
-If super resolution is enabled, the output resolution will double.
- * @method string getType() Obtain The super resolution type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`lq`: For low-resolution videos with obvious noise</li>
-<li>`hq`: For high-resolution videos</li>
-Default value: `lq`.
- * @method void setType(string $Type) Set The super resolution type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`lq`: For low-resolution videos with obvious noise</li>
-<li>`hq`: For high-resolution videos</li>
-Default value: `lq`.
- * @method integer getSize() Obtain The ratio of the target resolution to the original resolution. Valid values: `2`.
-Default value: `2`.
- * @method void setSize(integer $Size) Set The ratio of the target resolution to the original resolution. Valid values: `2`.
-Default value: `2`.
+ * @method string getSwitch() Obtain Super resolution control switch. Optional values:
+<li>ON: Turn on super resolution;</li>
+<li>OFF: Disable super resolution.</li>
+ * @method void setSwitch(string $Switch) Set Super resolution control switch. Optional values:
+<li>ON: Turn on super resolution;</li>
+<li>OFF: Disable super resolution.</li>
+ * @method string getType() Obtain Super resolution type. It is valid only when the super resolution control switch is ON. Available values:
+<li>lq: super resolution for low-resolution videos with considerable noise;</li>
+<li>hq: for high resolution video super-resolution.</li>
+Default value: lq.
+ * @method void setType(string $Type) Set Super resolution type. It is valid only when the super resolution control switch is ON. Available values:
+<li>lq: super resolution for low-resolution videos with considerable noise;</li>
+<li>hq: for high resolution video super-resolution.</li>
+Default value: lq.
+ * @method integer getSize() Obtain Super resolution multiple. Available value: 2.
+Default value: 2.
+ * @method void setSize(integer $Size) Set Super resolution multiple. Available value: 2.
+Default value: 2.
  */
 class SuperResolutionInfo extends AbstractModel
 {
     /**
-     * @var string Whether to enable super resolution. Valid values:
-<li>ON</li>
-<li>`OFF`</li>
-If super resolution is enabled, the output resolution will double.
+     * @var string Super resolution control switch. Optional values:
+<li>ON: Turn on super resolution;</li>
+<li>OFF: Disable super resolution.</li>
      */
     public $Switch;
 
     /**
-     * @var string The super resolution type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`lq`: For low-resolution videos with obvious noise</li>
-<li>`hq`: For high-resolution videos</li>
-Default value: `lq`.
+     * @var string Super resolution type. It is valid only when the super resolution control switch is ON. Available values:
+<li>lq: super resolution for low-resolution videos with considerable noise;</li>
+<li>hq: for high resolution video super-resolution.</li>
+Default value: lq.
      */
     public $Type;
 
     /**
-     * @var integer The ratio of the target resolution to the original resolution. Valid values: `2`.
-Default value: `2`.
+     * @var integer Super resolution multiple. Available value: 2.
+Default value: 2.
      */
     public $Size;
 
     /**
-     * @param string $Switch Whether to enable super resolution. Valid values:
-<li>ON</li>
-<li>`OFF`</li>
-If super resolution is enabled, the output resolution will double.
-     * @param string $Type The super resolution type. This parameter is valid only if `Switch` is `ON`. Valid values:
-<li>`lq`: For low-resolution videos with obvious noise</li>
-<li>`hq`: For high-resolution videos</li>
-Default value: `lq`.
-     * @param integer $Size The ratio of the target resolution to the original resolution. Valid values: `2`.
-Default value: `2`.
+     * @param string $Switch Super resolution control switch. Optional values:
+<li>ON: Turn on super resolution;</li>
+<li>OFF: Disable super resolution.</li>
+     * @param string $Type Super resolution type. It is valid only when the super resolution control switch is ON. Available values:
+<li>lq: super resolution for low-resolution videos with considerable noise;</li>
+<li>hq: for high resolution video super-resolution.</li>
+Default value: lq.
+     * @param integer $Size Super resolution multiple. Available value: 2.
+Default value: 2.
      */
     function __construct()
     {

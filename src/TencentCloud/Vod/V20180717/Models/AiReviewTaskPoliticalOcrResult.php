@@ -18,76 +18,68 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Result for OCR-based recognition of politically sensitive content
+ * Result type for tasks involving inappropriate information or rule violations in Ocr text in audio/video moderation
  *
- * @method string getStatus() Obtain Task status. Valid values: PROCESSING, SUCCESS, FAIL.
- * @method void setStatus(string $Status) Set Task status. Valid values: PROCESSING, SUCCESS, FAIL.
- * @method string getErrCodeExt() Obtain Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video Processing Error Codes](https://intl.cloud.tencent.com/zh/document/product/266/39145).
- * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video Processing Error Codes](https://intl.cloud.tencent.com/zh/document/product/266/39145).
- * @method integer getErrCode() Obtain Error code. 0 indicates the task is successful; other values indicate failure. You’re not recommended to use this parameter, but to use the new parameter `ErrCodeExt`.
- * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates the task is successful; other values indicate failure. You’re not recommended to use this parameter, but to use the new parameter `ErrCodeExt`.
+ * @method string getStatus() Obtain Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
+ * @method void setStatus(string $Status) Set Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
+ * @method string getErrCodeExt() Obtain Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method integer getErrCode() Obtain Error code. 0 indicates that the task is successful, and other values indicate that the task has failed. (This field is not recommended. Use the new error code field ErrCodeExt instead.)
+ * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates that the task is successful, and other values indicate that the task has failed. (This field is not recommended. Use the new error code field ErrCodeExt instead.)
  * @method string getMessage() Obtain Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
  * @method void setMessage(string $Message) Set Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method AiReviewPoliticalOcrTaskInput getInput() Obtain Input for OCR-based recognition of politically sensitive content
- * @method void setInput(AiReviewPoliticalOcrTaskInput $Input) Set Input for OCR-based recognition of politically sensitive content
- * @method AiReviewPoliticalOcrTaskOutput getOutput() Obtain Output for OCR-based recognition of politically sensitive content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setOutput(AiReviewPoliticalOcrTaskOutput $Output) Set Output for OCR-based recognition of politically sensitive content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method integer getProgress() Obtain Audio and video review OCR text involves the task progress of inappropriate information, the value range is [0-100].
- * @method void setProgress(integer $Progress) Set Audio and video review OCR text involves the task progress of inappropriate information, the value range is [0-100].
+ * @method AiReviewPoliticalOcrTaskInput getInput() Obtain Task input for tasks involving inappropriate information in Ocr text in audio/video moderation.
+ * @method void setInput(AiReviewPoliticalOcrTaskInput $Input) Set Task input for tasks involving inappropriate information in Ocr text in audio/video moderation.
+ * @method AiReviewPoliticalOcrTaskOutput getOutput() Obtain Task output of audio/video moderation involving inappropriate information in Ocr text.
+ * @method void setOutput(AiReviewPoliticalOcrTaskOutput $Output) Set Task output of audio/video moderation involving inappropriate information in Ocr text.
+ * @method integer getProgress() Obtain Progress of the Ocr text task involving inappropriate information in audio/video moderation. Value range: 0-100.
+ * @method void setProgress(integer $Progress) Set Progress of the Ocr text task involving inappropriate information in audio/video moderation. Value range: 0-100.
  */
 class AiReviewTaskPoliticalOcrResult extends AbstractModel
 {
     /**
-     * @var string Task status. Valid values: PROCESSING, SUCCESS, FAIL.
+     * @var string Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
      */
     public $Status;
 
     /**
-     * @var string Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video Processing Error Codes](https://intl.cloud.tencent.com/zh/document/product/266/39145).
+     * @var string Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public $ErrCodeExt;
 
     /**
-     * @var integer Error code. 0 indicates the task is successful; other values indicate failure. You’re not recommended to use this parameter, but to use the new parameter `ErrCodeExt`.
+     * @var integer Error code. 0 indicates that the task is successful, and other values indicate that the task has failed. (This field is not recommended. Use the new error code field ErrCodeExt instead.)
      */
     public $ErrCode;
 
     /**
      * @var string Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     public $Message;
 
     /**
-     * @var AiReviewPoliticalOcrTaskInput Input for OCR-based recognition of politically sensitive content
+     * @var AiReviewPoliticalOcrTaskInput Task input for tasks involving inappropriate information in Ocr text in audio/video moderation.
      */
     public $Input;
 
     /**
-     * @var AiReviewPoliticalOcrTaskOutput Output for OCR-based recognition of politically sensitive content
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var AiReviewPoliticalOcrTaskOutput Task output of audio/video moderation involving inappropriate information in Ocr text.
      */
     public $Output;
 
     /**
-     * @var integer Audio and video review OCR text involves the task progress of inappropriate information, the value range is [0-100].
+     * @var integer Progress of the Ocr text task involving inappropriate information in audio/video moderation. Value range: 0-100.
      */
     public $Progress;
 
     /**
-     * @param string $Status Task status. Valid values: PROCESSING, SUCCESS, FAIL.
-     * @param string $ErrCodeExt Error code. An empty string indicates the task is successful; other values indicate failure. For details, see [Video Processing Error Codes](https://intl.cloud.tencent.com/zh/document/product/266/39145).
-     * @param integer $ErrCode Error code. 0 indicates the task is successful; other values indicate failure. You’re not recommended to use this parameter, but to use the new parameter `ErrCodeExt`.
+     * @param string $Status Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
+     * @param string $ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @param integer $ErrCode Error code. 0 indicates that the task is successful, and other values indicate that the task has failed. (This field is not recommended. Use the new error code field ErrCodeExt instead.)
      * @param string $Message Error message.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param AiReviewPoliticalOcrTaskInput $Input Input for OCR-based recognition of politically sensitive content
-     * @param AiReviewPoliticalOcrTaskOutput $Output Output for OCR-based recognition of politically sensitive content
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param integer $Progress Audio and video review OCR text involves the task progress of inappropriate information, the value range is [0-100].
+     * @param AiReviewPoliticalOcrTaskInput $Input Task input for tasks involving inappropriate information in Ocr text in audio/video moderation.
+     * @param AiReviewPoliticalOcrTaskOutput $Output Task output of audio/video moderation involving inappropriate information in Ocr text.
+     * @param integer $Progress Progress of the Ocr text task involving inappropriate information in audio/video moderation. Value range: 0-100.
      */
     function __construct()
     {

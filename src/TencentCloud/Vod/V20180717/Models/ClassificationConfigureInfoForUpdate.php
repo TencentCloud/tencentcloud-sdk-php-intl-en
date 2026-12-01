@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameter of intelligent categorization task
+ * Control parameters of intelligent classification tasks
  *
- * @method string getSwitch() Obtain Switch of intelligent categorization task. Valid values:
-<li>ON: enables intelligent categorization task;</li>
-<li>OFF: disables intelligent categorization task.</li>
- * @method void setSwitch(string $Switch) Set Switch of intelligent categorization task. Valid values:
-<li>ON: enables intelligent categorization task;</li>
-<li>OFF: disables intelligent categorization task.</li>
+ * @method string getSwitch() Obtain Intelligent classification task switch. Valid values:
+<li>ON: enable the intelligent classification task;</li>
+<li>OFF: Disable the intelligent categorization task.</li>
+ * @method void setSwitch(string $Switch) Set Intelligent classification task switch. Valid values:
+<li>ON: enable the intelligent classification task;</li>
+<li>OFF: Disable the intelligent categorization task.</li>
  */
 class ClassificationConfigureInfoForUpdate extends AbstractModel
 {
     /**
-     * @var string Switch of intelligent categorization task. Valid values:
-<li>ON: enables intelligent categorization task;</li>
-<li>OFF: disables intelligent categorization task.</li>
+     * @var string Intelligent classification task switch. Valid values:
+<li>ON: enable the intelligent classification task;</li>
+<li>OFF: Disable the intelligent categorization task.</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Switch of intelligent categorization task. Valid values:
-<li>ON: enables intelligent categorization task;</li>
-<li>OFF: disables intelligent categorization task.</li>
+     * @param string $Switch Intelligent classification task switch. Valid values:
+<li>ON: enable the intelligent classification task;</li>
+<li>OFF: Disable the intelligent categorization task.</li>
      */
     function __construct()
     {

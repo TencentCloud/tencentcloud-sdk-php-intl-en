@@ -20,18 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSubnetAssets request structure.
  *
- * @method Filter getFilter() Obtain Filter parameters
- * @method void setFilter(Filter $Filter) Set Filter parameters
+ * @method array getMemberId() Obtain Group Account Member ID
+ * @method void setMemberId(array $MemberId) Set Group Account Member ID
+ * @method Filter getFilter() Obtain Filter parameters.
+ * @method void setFilter(Filter $Filter) Set Filter parameters.
  */
 class DescribeSubnetAssetsRequest extends AbstractModel
 {
     /**
-     * @var Filter Filter parameters
+     * @var array Group Account Member ID
+     */
+    public $MemberId;
+
+    /**
+     * @var Filter Filter parameters.
      */
     public $Filter;
 
     /**
-     * @param Filter $Filter Filter parameters
+     * @param array $MemberId Group Account Member ID
+     * @param Filter $Filter Filter parameters.
      */
     function __construct()
     {
@@ -46,6 +54,10 @@ class DescribeSubnetAssetsRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
+        }
+
         if (array_key_exists("Filter",$param) and $param["Filter"] !== null) {
             $this->Filter = new Filter();
             $this->Filter->deserialize($param["Filter"]);

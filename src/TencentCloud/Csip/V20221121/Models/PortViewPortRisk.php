@@ -18,148 +18,140 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Port risk details
+ * Port Risk Objects from Port's Perspective
  *
- * @method integer getNoHandleCount() Obtain Affected assets
- * @method void setNoHandleCount(integer $NoHandleCount) Set Affected assets
- * @method string getLevel() Obtain Risk level
- * @method void setLevel(string $Level) Set Risk level
- * @method string getProtocol() Obtain Network protocol
- * @method void setProtocol(string $Protocol) Set Network protocol
- * @method string getComponent() Obtain Components
- * @method void setComponent(string $Component) Set Components
- * @method integer getPort() Obtain Port
- * @method void setPort(integer $Port) Set Port
- * @method string getRecentTime() Obtain Last detected 
- * @method void setRecentTime(string $RecentTime) Set Last detected 
- * @method string getFirstTime() Obtain First detected
- * @method void setFirstTime(string $FirstTime) Set First detected
- * @method integer getSuggestion() Obtain Suggested action. `0`: Keep as it is; `1`: Block access requests; `2`: Block the port
- * @method void setSuggestion(integer $Suggestion) Set Suggested action. `0`: Keep as it is; `1`: Block access requests; `2`: Block the port
- * @method string getAffectAssetCount() Obtain Status of the risk. `0`: Not handled, `1`: Handled; `2`: Ignored
- * @method void setAffectAssetCount(string $AffectAssetCount) Set Status of the risk. `0`: Not handled, `1`: Handled; `2`: Ignored
- * @method string getId() Obtain Unique ID of the asset
- * @method void setId(string $Id) Set Unique ID of the asset
- * @method string getFrom() Obtain Asset sub-category
- * @method void setFrom(string $From) Set Asset sub-category
- * @method string getIndex() Obtain Data entry key
- * @method void setIndex(string $Index) Set Data entry key
- * @method string getAppId() Obtain User AppId
- * @method void setAppId(string $AppId) Set User AppId
- * @method string getNick() Obtain User name.
-Note: This field may return·null, indicating that no valid values can be obtained.
- * @method void setNick(string $Nick) Set User name.
-Note: This field may return·null, indicating that no valid values can be obtained.
- * @method string getUin() Obtain User `uin`
-Note: This field may return·null, indicating that no valid values can be obtained.
- * @method void setUin(string $Uin) Set User `uin`
-Note: This field may return·null, indicating that no valid values can be obtained.
- * @method string getService() Obtain Service
- * @method void setService(string $Service) Set Service
+ * @method integer getNoHandleCount() Obtain Unprocessed quantity.
+ * @method void setNoHandleCount(integer $NoHandleCount) Set Unprocessed quantity.
+ * @method string getLevel() Obtain Risk level. low: low risk, high: high risk, middle: medium risk, info: notification, extreme: severe.
+ * @method void setLevel(string $Level) Set Risk level. low: low risk, high: high risk, middle: medium risk, info: notification, extreme: severe.
+ * @method string getProtocol() Obtain Protocol
+ * @method void setProtocol(string $Protocol) Set Protocol
+ * @method string getComponent() Obtain Component
+ * @method void setComponent(string $Component) Set Component
+ * @method integer getPort() Obtain Port.
+ * @method void setPort(integer $Port) Set Port.
+ * @method string getRecentTime() Obtain Latest Recognition Time
+ * @method void setRecentTime(string $RecentTime) Set Latest Recognition Time
+ * @method string getFirstTime() Obtain First Recognition Time
+ * @method void setFirstTime(string $FirstTime) Set First Recognition Time
+ * @method integer getSuggestion() Obtain Disposal Suggestions. 0: Maintain Status Quo; 1: Restrict Access; 2: Block Port.
+ * @method void setSuggestion(integer $Suggestion) Set Disposal Suggestions. 0: Maintain Status Quo; 1: Restrict Access; 2: Block Port.
+ * @method string getAffectAssetCount() Obtain Number of Affected Assets
+ * @method void setAffectAssetCount(string $AffectAssetCount) Set Number of Affected Assets
+ * @method string getId() Obtain ID
+ * @method void setId(string $Id) Set ID
+ * @method string getFrom() Obtain Source recognition
+ * @method void setFrom(string $From) Set Source recognition
+ * @method string getIndex() Obtain Front-end Index
+ * @method void setIndex(string $Index) Set Front-end Index
+ * @method string getAppId() Obtain User appid.
+ * @method void setAppId(string $AppId) Set User appid.
+ * @method string getNick() Obtain User Nickname
+ * @method void setNick(string $Nick) Set User Nickname
+ * @method string getUin() Obtain User UIN
+ * @method void setUin(string $Uin) Set User UIN
+ * @method string getService() Obtain Service.
+ * @method void setService(string $Service) Set Service.
  */
 class PortViewPortRisk extends AbstractModel
 {
     /**
-     * @var integer Affected assets
+     * @var integer Unprocessed quantity.
      */
     public $NoHandleCount;
 
     /**
-     * @var string Risk level
+     * @var string Risk level. low: low risk, high: high risk, middle: medium risk, info: notification, extreme: severe.
      */
     public $Level;
 
     /**
-     * @var string Network protocol
+     * @var string Protocol
      */
     public $Protocol;
 
     /**
-     * @var string Components
+     * @var string Component
      */
     public $Component;
 
     /**
-     * @var integer Port
+     * @var integer Port.
      */
     public $Port;
 
     /**
-     * @var string Last detected 
+     * @var string Latest Recognition Time
      */
     public $RecentTime;
 
     /**
-     * @var string First detected
+     * @var string First Recognition Time
      */
     public $FirstTime;
 
     /**
-     * @var integer Suggested action. `0`: Keep as it is; `1`: Block access requests; `2`: Block the port
+     * @var integer Disposal Suggestions. 0: Maintain Status Quo; 1: Restrict Access; 2: Block Port.
      */
     public $Suggestion;
 
     /**
-     * @var string Status of the risk. `0`: Not handled, `1`: Handled; `2`: Ignored
+     * @var string Number of Affected Assets
      */
     public $AffectAssetCount;
 
     /**
-     * @var string Unique ID of the asset
+     * @var string ID
      */
     public $Id;
 
     /**
-     * @var string Asset sub-category
+     * @var string Source recognition
      */
     public $From;
 
     /**
-     * @var string Data entry key
+     * @var string Front-end Index
      */
     public $Index;
 
     /**
-     * @var string User AppId
+     * @var string User appid.
      */
     public $AppId;
 
     /**
-     * @var string User name.
-Note: This field may return·null, indicating that no valid values can be obtained.
+     * @var string User Nickname
      */
     public $Nick;
 
     /**
-     * @var string User `uin`
-Note: This field may return·null, indicating that no valid values can be obtained.
+     * @var string User UIN
      */
     public $Uin;
 
     /**
-     * @var string Service
+     * @var string Service.
      */
     public $Service;
 
     /**
-     * @param integer $NoHandleCount Affected assets
-     * @param string $Level Risk level
-     * @param string $Protocol Network protocol
-     * @param string $Component Components
-     * @param integer $Port Port
-     * @param string $RecentTime Last detected 
-     * @param string $FirstTime First detected
-     * @param integer $Suggestion Suggested action. `0`: Keep as it is; `1`: Block access requests; `2`: Block the port
-     * @param string $AffectAssetCount Status of the risk. `0`: Not handled, `1`: Handled; `2`: Ignored
-     * @param string $Id Unique ID of the asset
-     * @param string $From Asset sub-category
-     * @param string $Index Data entry key
-     * @param string $AppId User AppId
-     * @param string $Nick User name.
-Note: This field may return·null, indicating that no valid values can be obtained.
-     * @param string $Uin User `uin`
-Note: This field may return·null, indicating that no valid values can be obtained.
-     * @param string $Service Service
+     * @param integer $NoHandleCount Unprocessed quantity.
+     * @param string $Level Risk level. low: low risk, high: high risk, middle: medium risk, info: notification, extreme: severe.
+     * @param string $Protocol Protocol
+     * @param string $Component Component
+     * @param integer $Port Port.
+     * @param string $RecentTime Latest Recognition Time
+     * @param string $FirstTime First Recognition Time
+     * @param integer $Suggestion Disposal Suggestions. 0: Maintain Status Quo; 1: Restrict Access; 2: Block Port.
+     * @param string $AffectAssetCount Number of Affected Assets
+     * @param string $Id ID
+     * @param string $From Source recognition
+     * @param string $Index Front-end Index
+     * @param string $AppId User appid.
+     * @param string $Nick User Nickname
+     * @param string $Uin User UIN
+     * @param string $Service Service.
      */
     function __construct()
     {

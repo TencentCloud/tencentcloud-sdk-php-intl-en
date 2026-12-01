@@ -20,22 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Video timestamp information
  *
- * @method array getKeyFrameDescSet() Obtain Information array of video timestamps.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setKeyFrameDescSet(array $KeyFrameDescSet) Set Information array of video timestamps.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method array getKeyFrameDescSet() Obtain Array of video timestamp information.
+ * @method void setKeyFrameDescSet(array $KeyFrameDescSet) Set Array of video timestamp information.
  */
 class MediaKeyFrameDescInfo extends AbstractModel
 {
     /**
-     * @var array Information array of video timestamps.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var array Array of video timestamp information.
      */
     public $KeyFrameDescSet;
 
     /**
-     * @param array $KeyFrameDescSet Information array of video timestamps.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param array $KeyFrameDescSet Array of video timestamp information.
      */
     function __construct()
     {

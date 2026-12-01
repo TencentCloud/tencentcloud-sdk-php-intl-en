@@ -18,43 +18,43 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Result file output of edited video.
+ * Output of the result file of video editing.
  *
- * @method string getMediaName() Obtain Output file name, up to 64 characters. By default, the generated file name is specified by the system.
- * @method void setMediaName(string $MediaName) Set Output file name, up to 64 characters. By default, the generated file name is specified by the system.
- * @method string getType() Obtain Output file format, optional values: mp4, hls. The default is mp4.
- * @method void setType(string $Type) Set Output file format, optional values: mp4, hls. The default is mp4.
- * @method integer getClassId() Obtain Classification ID is used to classify media. You can create a classification through the Create Classification interface to obtain the classification ID. 
-<li>Default value: 0, indicating other categories. </li>
- * @method void setClassId(integer $ClassId) Set Classification ID is used to classify media. You can create a classification through the Create Classification interface to obtain the classification ID. 
-<li>Default value: 0, indicating other categories. </li>
- * @method string getExpireTime() Obtain The expiration time of the output file. The file will be deleted after this time. The default is permanent and not expired. The format is expressed in accordance with the ISO 8601 standard. For details, see [ISO Date Format Description](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
- * @method void setExpireTime(string $ExpireTime) Set The expiration time of the output file. The file will be deleted after this time. The default is permanent and not expired. The format is expressed in accordance with the ISO 8601 standard. For details, see [ISO Date Format Description](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
+ * @method string getMediaName() Obtain Output filename, up to 64 characters. By default, the system generates the filename.
+ * @method void setMediaName(string $MediaName) Set Output filename, up to 64 characters. By default, the system generates the filename.
+ * @method string getType() Obtain Output file format. Available values: mp4, hls. mp4 is selected by default.
+ * @method void setType(string $Type) Set Output file format. Available values: mp4, hls. mp4 is selected by default.
+ * @method integer getClassId() Obtain Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
+<li>Default value: 0, indicate other categories.</li>
+ * @method void setClassId(integer $ClassId) Set Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
+<li>Default value: 0, indicate other categories.</li>
+ * @method string getExpireTime() Obtain Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format is according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setExpireTime(string $ExpireTime) Set Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format is according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  * @method EditMediaVideoStream getVideoStream() Obtain Output video information.
  * @method void setVideoStream(EditMediaVideoStream $VideoStream) Set Output video information.
- * @method EditMediaTEHDConfig getTEHDConfig() Obtain TSC Transcoding Config.
- * @method void setTEHDConfig(EditMediaTEHDConfig $TEHDConfig) Set TSC Transcoding Config.
+ * @method EditMediaTEHDConfig getTEHDConfig() Obtain TSC transcoding parameters.
+ * @method void setTEHDConfig(EditMediaTEHDConfig $TEHDConfig) Set TSC transcoding parameters.
  */
 class EditMediaOutputConfig extends AbstractModel
 {
     /**
-     * @var string Output file name, up to 64 characters. By default, the generated file name is specified by the system.
+     * @var string Output filename, up to 64 characters. By default, the system generates the filename.
      */
     public $MediaName;
 
     /**
-     * @var string Output file format, optional values: mp4, hls. The default is mp4.
+     * @var string Output file format. Available values: mp4, hls. mp4 is selected by default.
      */
     public $Type;
 
     /**
-     * @var integer Classification ID is used to classify media. You can create a classification through the Create Classification interface to obtain the classification ID. 
-<li>Default value: 0, indicating other categories. </li>
+     * @var integer Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
+<li>Default value: 0, indicate other categories.</li>
      */
     public $ClassId;
 
     /**
-     * @var string The expiration time of the output file. The file will be deleted after this time. The default is permanent and not expired. The format is expressed in accordance with the ISO 8601 standard. For details, see [ISO Date Format Description](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
+     * @var string Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format is according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $ExpireTime;
 
@@ -64,18 +64,18 @@ class EditMediaOutputConfig extends AbstractModel
     public $VideoStream;
 
     /**
-     * @var EditMediaTEHDConfig TSC Transcoding Config.
+     * @var EditMediaTEHDConfig TSC transcoding parameters.
      */
     public $TEHDConfig;
 
     /**
-     * @param string $MediaName Output file name, up to 64 characters. By default, the generated file name is specified by the system.
-     * @param string $Type Output file format, optional values: mp4, hls. The default is mp4.
-     * @param integer $ClassId Classification ID is used to classify media. You can create a classification through the Create Classification interface to obtain the classification ID. 
-<li>Default value: 0, indicating other categories. </li>
-     * @param string $ExpireTime The expiration time of the output file. The file will be deleted after this time. The default is permanent and not expired. The format is expressed in accordance with the ISO 8601 standard. For details, see [ISO Date Format Description](https://www.tencentcloud.com/document/product/266/11732#iso-date-format).
+     * @param string $MediaName Output filename, up to 64 characters. By default, the system generates the filename.
+     * @param string $Type Output file format. Available values: mp4, hls. mp4 is selected by default.
+     * @param integer $ClassId Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
+<li>Default value: 0, indicate other categories.</li>
+     * @param string $ExpireTime Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format is according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      * @param EditMediaVideoStream $VideoStream Output video information.
-     * @param EditMediaTEHDConfig $TEHDConfig TSC Transcoding Config.
+     * @param EditMediaTEHDConfig $TEHDConfig TSC transcoding parameters.
      */
     function __construct()
     {

@@ -18,46 +18,46 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Result of porn information detection in speech in AI-based live stream content audit
+ * Live stream AI content moderation pornographic result of sound
  *
- * @method float getStartPtsTime() Obtain Start PTS time of a suspected segment in seconds.
- * @method void setStartPtsTime(float $StartPtsTime) Set Start PTS time of a suspected segment in seconds.
- * @method float getEndPtsTime() Obtain End PTS time of a suspected segment in seconds.
- * @method void setEndPtsTime(float $EndPtsTime) Set End PTS time of a suspected segment in seconds.
- * @method float getConfidence() Obtain Score of a suspected porn segment.
- * @method void setConfidence(float $Confidence) Set Score of a suspected porn segment.
- * @method string getSuggestion() Obtain Suggestion for porn information detection of a suspected segment. Valid values:
+ * @method float getStartPtsTime() Obtain Start PTS time of a suspected segment, in seconds.
+ * @method void setStartPtsTime(float $StartPtsTime) Set Start PTS time of a suspected segment, in seconds.
+ * @method float getEndPtsTime() Obtain End PTS time of a suspected segment, in seconds.
+ * @method void setEndPtsTime(float $EndPtsTime) Set End PTS time of a suspected segment, in seconds.
+ * @method float getConfidence() Obtain Porn score of the suspected segment.
+ * @method void setConfidence(float $Confidence) Set Porn score of the suspected segment.
+ * @method string getSuggestion() Obtain Porn detection result suggestion for the suspected segment. Value range:
 <li>pass</li>
 <li>review</li>
 <li>block</li>
- * @method void setSuggestion(string $Suggestion) Set Suggestion for porn information detection of a suspected segment. Valid values:
+ * @method void setSuggestion(string $Suggestion) Set Porn detection result suggestion for the suspected segment. Value range:
 <li>pass</li>
 <li>review</li>
 <li>block</li>
- * @method string getLabel() Obtain Tag of the detected porn information in video. Valid values:
-<li>sexual_moan: Sexual moans.</li>
- * @method void setLabel(string $Label) Set Tag of the detected porn information in video. Valid values:
-<li>sexual_moan: Sexual moans.</li>
+ * @method string getLabel() Obtain Porn information detection result tag. Value range:
+<li>sexual_moan: moan.</li>
+ * @method void setLabel(string $Label) Set Porn information detection result tag. Value range:
+<li>sexual_moan: moan.</li>
  */
 class LiveStreamAiReviewVoicePornResult extends AbstractModel
 {
     /**
-     * @var float Start PTS time of a suspected segment in seconds.
+     * @var float Start PTS time of a suspected segment, in seconds.
      */
     public $StartPtsTime;
 
     /**
-     * @var float End PTS time of a suspected segment in seconds.
+     * @var float End PTS time of a suspected segment, in seconds.
      */
     public $EndPtsTime;
 
     /**
-     * @var float Score of a suspected porn segment.
+     * @var float Porn score of the suspected segment.
      */
     public $Confidence;
 
     /**
-     * @var string Suggestion for porn information detection of a suspected segment. Valid values:
+     * @var string Porn detection result suggestion for the suspected segment. Value range:
 <li>pass</li>
 <li>review</li>
 <li>block</li>
@@ -65,21 +65,21 @@ class LiveStreamAiReviewVoicePornResult extends AbstractModel
     public $Suggestion;
 
     /**
-     * @var string Tag of the detected porn information in video. Valid values:
-<li>sexual_moan: Sexual moans.</li>
+     * @var string Porn information detection result tag. Value range:
+<li>sexual_moan: moan.</li>
      */
     public $Label;
 
     /**
-     * @param float $StartPtsTime Start PTS time of a suspected segment in seconds.
-     * @param float $EndPtsTime End PTS time of a suspected segment in seconds.
-     * @param float $Confidence Score of a suspected porn segment.
-     * @param string $Suggestion Suggestion for porn information detection of a suspected segment. Valid values:
+     * @param float $StartPtsTime Start PTS time of a suspected segment, in seconds.
+     * @param float $EndPtsTime End PTS time of a suspected segment, in seconds.
+     * @param float $Confidence Porn score of the suspected segment.
+     * @param string $Suggestion Porn detection result suggestion for the suspected segment. Value range:
 <li>pass</li>
 <li>review</li>
 <li>block</li>
-     * @param string $Label Tag of the detected porn information in video. Valid values:
-<li>sexual_moan: Sexual moans.</li>
+     * @param string $Label Porn information detection result tag. Value range:
+<li>sexual_moan: moan.</li>
      */
     function __construct()
     {

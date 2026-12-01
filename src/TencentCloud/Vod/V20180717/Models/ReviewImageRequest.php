@@ -20,34 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ReviewImage request structure.
  *
- * @method string getFileId() Obtain The unique ID of the media file. For this API to work, the file must be an image.
- * @method void setFileId(string $FileId) Set The unique ID of the media file. For this API to work, the file must be an image.
- * @method integer getDefinition() Obtain The image moderation template ID. Valid values: <li>10: The preset template, whose violation labels are `Porn` and `Terror`.</li>
- * @method void setDefinition(integer $Definition) Set The image moderation template ID. Valid values: <li>10: The preset template, whose violation labels are `Porn` and `Terror`.</li>
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+ * @method integer getDefinition() Obtain Image content review template ID. Valid values:
+<li>10: Pre-set template. Supported violation labels for detection include Porn, Terror, and Polity.</li>
+ * @method void setDefinition(integer $Definition) Set Image content review template ID. Valid values:
+<li>10: Pre-set template. Supported violation labels for detection include Porn, Terror, and Polity.</li>
+ * @method string getFileId() Obtain Media file ID, which is the globally unique identifier of the file in VOD. This interface requires that the media file must be in an image format.
+Either FileId or MediaStoragePath must be provided.
+ * @method void setFileId(string $FileId) Set Media file ID, which is the globally unique identifier of the file in VOD. This interface requires that the media file must be in an image format.
+Either FileId or MediaStoragePath must be provided.
+ * @method string getMediaStoragePath() Obtain Media storage path.
+Only sub-apps in [FileID + Path mode](https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1) can initiate tasks through MediaStoragePath.
+Either FileId or MediaStoragePath must be provided.
+ * @method void setMediaStoragePath(string $MediaStoragePath) Set Media storage path.
+Only sub-apps in [FileID + Path mode](https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1) can initiate tasks through MediaStoragePath.
+Either FileId or MediaStoragePath must be provided.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services from December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services from December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
  */
 class ReviewImageRequest extends AbstractModel
 {
     /**
-     * @var string The unique ID of the media file. For this API to work, the file must be an image.
-     */
-    public $FileId;
-
-    /**
-     * @var integer The image moderation template ID. Valid values: <li>10: The preset template, whose violation labels are `Porn` and `Terror`.</li>
+     * @var integer Image content review template ID. Valid values:
+<li>10: Pre-set template. Supported violation labels for detection include Porn, Terror, and Polity.</li>
      */
     public $Definition;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var string Media file ID, which is the globally unique identifier of the file in VOD. This interface requires that the media file must be in an image format.
+Either FileId or MediaStoragePath must be provided.
+     */
+    public $FileId;
+
+    /**
+     * @var string Media storage path.
+Only sub-apps in [FileID + Path mode](https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1) can initiate tasks through MediaStoragePath.
+Either FileId or MediaStoragePath must be provided.
+     */
+    public $MediaStoragePath;
+
+    /**
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services from December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
      */
     public $SubAppId;
 
     /**
-     * @param string $FileId The unique ID of the media file. For this API to work, the file must be an image.
-     * @param integer $Definition The image moderation template ID. Valid values: <li>10: The preset template, whose violation labels are `Porn` and `Terror`.</li>
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @param integer $Definition Image content review template ID. Valid values:
+<li>10: Pre-set template. Supported violation labels for detection include Porn, Terror, and Polity.</li>
+     * @param string $FileId Media file ID, which is the globally unique identifier of the file in VOD. This interface requires that the media file must be in an image format.
+Either FileId or MediaStoragePath must be provided.
+     * @param string $MediaStoragePath Media storage path.
+Only sub-apps in [FileID + Path mode](https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1) can initiate tasks through MediaStoragePath.
+Either FileId or MediaStoragePath must be provided.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services from December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
      */
     function __construct()
     {
@@ -62,12 +86,16 @@ class ReviewImageRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("Definition",$param) and $param["Definition"] !== null) {
+            $this->Definition = $param["Definition"];
+        }
+
         if (array_key_exists("FileId",$param) and $param["FileId"] !== null) {
             $this->FileId = $param["FileId"];
         }
 
-        if (array_key_exists("Definition",$param) and $param["Definition"] !== null) {
-            $this->Definition = $param["Definition"];
+        if (array_key_exists("MediaStoragePath",$param) and $param["MediaStoragePath"] !== null) {
+            $this->MediaStoragePath = $param["MediaStoragePath"];
         }
 
         if (array_key_exists("SubAppId",$param) and $param["SubAppId"] !== null) {

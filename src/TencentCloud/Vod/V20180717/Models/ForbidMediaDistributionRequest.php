@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ForbidMediaDistribution request structure.
  *
- * @method array getFileIds() Obtain List of media files. Up to 20 ones can be submitted at a time.
- * @method void setFileIds(array $FileIds) Set List of media files. Up to 20 ones can be submitted at a time.
- * @method string getOperation() Obtain forbid: forbids, recover: unblocks.
- * @method void setOperation(string $Operation) Set forbid: forbids, recover: unblocks.
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+ * @method array getFileIds() Obtain Media file list. A maximum of 20 entries can be submitted each time.
+ * @method void setFileIds(array $FileIds) Set Media file list. A maximum of 20 entries can be submitted each time.
+ * @method string getOperation() Obtain forbid: forbid. recover: unblock.
+ * @method void setOperation(string $Operation) Set forbid: forbid. recover: unblock.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
  */
 class ForbidMediaDistributionRequest extends AbstractModel
 {
     /**
-     * @var array List of media files. Up to 20 ones can be submitted at a time.
+     * @var array Media file list. A maximum of 20 entries can be submitted each time.
      */
     public $FileIds;
 
     /**
-     * @var string forbid: forbids, recover: unblocks.
+     * @var string forbid: forbid. recover: unblock.
      */
     public $Operation;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
      */
     public $SubAppId;
 
     /**
-     * @param array $FileIds List of media files. Up to 20 ones can be submitted at a time.
-     * @param string $Operation forbid: forbids, recover: unblocks.
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @param array $FileIds Media file list. A maximum of 20 entries can be submitted each time.
+     * @param string $Operation forbid: forbid. recover: unblock.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
      */
     function __construct()
     {

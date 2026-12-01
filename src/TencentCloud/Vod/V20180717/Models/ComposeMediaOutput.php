@@ -18,119 +18,111 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of output media file.
+ * Output media file information.
  *
- * @method string getFileName() Obtain Filename of up to 64 characters.
- * @method void setFileName(string $FileName) Set Filename of up to 64 characters.
- * @method string getDescription() Obtain Description, which can contain up to 128 characters.
- * @method void setDescription(string $Description) Set Description, which can contain up to 128 characters.
- * @method integer getClassId() Obtain Category ID, which is used to categorize the media for management. A category can be created and its ID can be obtained by using the [category creating](https://intl.cloud.tencent.com/document/product/266/7812?from_cn_redirect=1) API.
-<li>Default value: 0, which means "Other".</li>
- * @method void setClassId(integer $ClassId) Set Category ID, which is used to categorize the media for management. A category can be created and its ID can be obtained by using the [category creating](https://intl.cloud.tencent.com/document/product/266/7812?from_cn_redirect=1) API.
-<li>Default value: 0, which means "Other".</li>
- * @method string getExpireTime() Obtain Expiration time of output media file in ISO 8601 format, after which the file will be deleted. Files will never expire by default. For more information, please see [Notes on ISO Date Format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setExpireTime(string $ExpireTime) Set Expiration time of output media file in ISO 8601 format, after which the file will be deleted. Files will never expire by default. For more information, please see [Notes on ISO Date Format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method string getContainer() Obtain Container. Valid values: mp4, mp3. mp3 is for audio files.
- * @method void setContainer(string $Container) Set Container. Valid values: mp4, mp3. mp3 is for audio files.
- * @method OutputVideoStream getVideoStream() Obtain Information of output video.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setVideoStream(OutputVideoStream $VideoStream) Set Information of output video.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method OutputAudioStream getAudioStream() Obtain Information of output audio.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setAudioStream(OutputAudioStream $AudioStream) Set Information of output audio.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getRemoveVideo() Obtain Whether to remove video data. Valid values:
-<li>0: retain</li>
-<li>1: remove</li>
+ * @method string getFileName() Obtain Filename, up to 64 characters.
+ * @method void setFileName(string $FileName) Set Filename, up to 64 characters.
+ * @method string getDescription() Obtain Description. The maximum length is 128 characters.
+ * @method void setDescription(string $Description) Set Description. The maximum length is 128 characters.
+ * @method integer getClassId() Obtain Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
+<li>Default value: 0, indicate other categories.</li>
+ * @method void setClassId(integer $ClassId) Set Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
+<li>Default value: 0, indicate other categories.</li>
+ * @method string getExpireTime() Obtain Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setExpireTime(string $ExpireTime) Set Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getContainer() Obtain Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
+ * @method void setContainer(string $Container) Set Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
+ * @method OutputVideoStream getVideoStream() Obtain Output video information.
+ * @method void setVideoStream(OutputVideoStream $VideoStream) Set Output video information.
+ * @method OutputAudioStream getAudioStream() Obtain Output audio content.
+ * @method void setAudioStream(OutputAudioStream $AudioStream) Set Output audio content.
+ * @method integer getRemoveVideo() Obtain Indicates whether to remove video data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
- * @method void setRemoveVideo(integer $RemoveVideo) Set Whether to remove video data. Valid values:
-<li>0: retain</li>
-<li>1: remove</li>
+ * @method void setRemoveVideo(integer $RemoveVideo) Set Indicates whether to remove video data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
- * @method integer getRemoveAudio() Obtain Whether to remove audio data. Valid values:
-<li>0: retain</li>
-<li>1: remove</li>
+ * @method integer getRemoveAudio() Obtain Indicates whether to remove audio data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
- * @method void setRemoveAudio(integer $RemoveAudio) Set Whether to remove audio data. Valid values:
-<li>0: retain</li>
-<li>1: remove</li>
+ * @method void setRemoveAudio(integer $RemoveAudio) Set Indicates whether to remove audio data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
  */
 class ComposeMediaOutput extends AbstractModel
 {
     /**
-     * @var string Filename of up to 64 characters.
+     * @var string Filename, up to 64 characters.
      */
     public $FileName;
 
     /**
-     * @var string Description, which can contain up to 128 characters.
+     * @var string Description. The maximum length is 128 characters.
      */
     public $Description;
 
     /**
-     * @var integer Category ID, which is used to categorize the media for management. A category can be created and its ID can be obtained by using the [category creating](https://intl.cloud.tencent.com/document/product/266/7812?from_cn_redirect=1) API.
-<li>Default value: 0, which means "Other".</li>
+     * @var integer Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
+<li>Default value: 0, indicate other categories.</li>
      */
     public $ClassId;
 
     /**
-     * @var string Expiration time of output media file in ISO 8601 format, after which the file will be deleted. Files will never expire by default. For more information, please see [Notes on ISO Date Format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $ExpireTime;
 
     /**
-     * @var string Container. Valid values: mp4, mp3. mp3 is for audio files.
+     * @var string Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
      */
     public $Container;
 
     /**
-     * @var OutputVideoStream Information of output video.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var OutputVideoStream Output video information.
      */
     public $VideoStream;
 
     /**
-     * @var OutputAudioStream Information of output audio.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var OutputAudioStream Output audio content.
      */
     public $AudioStream;
 
     /**
-     * @var integer Whether to remove video data. Valid values:
-<li>0: retain</li>
-<li>1: remove</li>
+     * @var integer Indicates whether to remove video data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
      */
     public $RemoveVideo;
 
     /**
-     * @var integer Whether to remove audio data. Valid values:
-<li>0: retain</li>
-<li>1: remove</li>
+     * @var integer Indicates whether to remove audio data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
      */
     public $RemoveAudio;
 
     /**
-     * @param string $FileName Filename of up to 64 characters.
-     * @param string $Description Description, which can contain up to 128 characters.
-     * @param integer $ClassId Category ID, which is used to categorize the media for management. A category can be created and its ID can be obtained by using the [category creating](https://intl.cloud.tencent.com/document/product/266/7812?from_cn_redirect=1) API.
-<li>Default value: 0, which means "Other".</li>
-     * @param string $ExpireTime Expiration time of output media file in ISO 8601 format, after which the file will be deleted. Files will never expire by default. For more information, please see [Notes on ISO Date Format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param string $Container Container. Valid values: mp4, mp3. mp3 is for audio files.
-     * @param OutputVideoStream $VideoStream Information of output video.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param OutputAudioStream $AudioStream Information of output audio.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $RemoveVideo Whether to remove video data. Valid values:
-<li>0: retain</li>
-<li>1: remove</li>
+     * @param string $FileName Filename, up to 64 characters.
+     * @param string $Description Description. The maximum length is 128 characters.
+     * @param integer $ClassId Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
+<li>Default value: 0, indicate other categories.</li>
+     * @param string $ExpireTime Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $Container Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
+     * @param OutputVideoStream $VideoStream Output video information.
+     * @param OutputAudioStream $AudioStream Output audio content.
+     * @param integer $RemoveVideo Indicates whether to remove video data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
-     * @param integer $RemoveAudio Whether to remove audio data. Valid values:
-<li>0: retain</li>
-<li>1: remove</li>
+     * @param integer $RemoveAudio Indicates whether to remove audio data. Available values:
+<li>`0`: reserved</li>
+<li>1: Remove</li>
 Default value: 0.
      */
     function __construct()

@@ -18,48 +18,48 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information about the sensitive content detected based on OCR.
+ * Ocr text sensitive information
  *
- * @method float getConfidence() Obtain The confidence score for the OCR-based detection of sensitive information. Value range: 1-100.
- * @method void setConfidence(float $Confidence) Set The confidence score for the OCR-based detection of sensitive information. Value range: 1-100.
- * @method string getSuggestion() Obtain The suggestion for handling the sensitive information detected based on OCR. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
- * @method void setSuggestion(string $Suggestion) Set The suggestion for handling the sensitive information detected based on OCR. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
- * @method array getSegmentSet() Obtain The video segments that contain sensitive information detected based on OCR.
- * @method void setSegmentSet(array $SegmentSet) Set The video segments that contain sensitive information detected based on OCR.
+ * @method float getConfidence() Obtain Sensitive score of the Ocr text. The score ranges from 0 to 100.
+ * @method void setConfidence(float $Confidence) Set Sensitive score of the Ocr text. The score ranges from 0 to 100.
+ * @method string getSuggestion() Obtain Sensitive data detection result suggestion for Ocr text. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+ * @method void setSuggestion(string $Suggestion) Set Sensitive data detection result suggestion for Ocr text. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+ * @method array getSegmentSet() Obtain List of video segments whose Ocr text is suspected of containing sensitive content.
+ * @method void setSegmentSet(array $SegmentSet) Set List of video segments whose Ocr text is suspected of containing sensitive content.
  */
 class AiReviewTerrorismOcrTaskOutput extends AbstractModel
 {
     /**
-     * @var float The confidence score for the OCR-based detection of sensitive information. Value range: 1-100.
+     * @var float Sensitive score of the Ocr text. The score ranges from 0 to 100.
      */
     public $Confidence;
 
     /**
-     * @var string The suggestion for handling the sensitive information detected based on OCR. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
+     * @var string Sensitive data detection result suggestion for Ocr text. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
      */
     public $Suggestion;
 
     /**
-     * @var array The video segments that contain sensitive information detected based on OCR.
+     * @var array List of video segments whose Ocr text is suspected of containing sensitive content.
      */
     public $SegmentSet;
 
     /**
-     * @param float $Confidence The confidence score for the OCR-based detection of sensitive information. Value range: 1-100.
-     * @param string $Suggestion The suggestion for handling the sensitive information detected based on OCR. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
-     * @param array $SegmentSet The video segments that contain sensitive information detected based on OCR.
+     * @param float $Confidence Sensitive score of the Ocr text. The score ranges from 0 to 100.
+     * @param string $Suggestion Sensitive data detection result suggestion for Ocr text. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+     * @param array $SegmentSet List of video segments whose Ocr text is suspected of containing sensitive content.
      */
     function __construct()
     {

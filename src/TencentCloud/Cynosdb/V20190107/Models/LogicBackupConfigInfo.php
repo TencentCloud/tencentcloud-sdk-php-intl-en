@@ -18,60 +18,76 @@ namespace TencentCloud\Cynosdb\V20190107\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Logical backup configuration information
  *
- * @method string getLogicBackupEnable() Obtain Whether automatic logical backup is enabled.
- * @method void setLogicBackupEnable(string $LogicBackupEnable) Set Whether automatic logical backup is enabled.
- * @method integer getLogicBackupTimeBeg() Obtain Specifies the automatic logic backup start time.
- * @method void setLogicBackupTimeBeg(integer $LogicBackupTimeBeg) Set Specifies the automatic logic backup start time.
- * @method integer getLogicBackupTimeEnd() Obtain Specifies the termination time of automatic logical backup.
- * @method void setLogicBackupTimeEnd(integer $LogicBackupTimeEnd) Set Specifies the termination time of automatic logical backup.
- * @method integer getLogicReserveDuration() Obtain Specifies the retention time for automatic logical backup.
- * @method void setLogicReserveDuration(integer $LogicReserveDuration) Set Specifies the retention time for automatic logical backup.
- * @method string getLogicCrossRegionsEnable() Obtain Whether cross-regional logical backup is enabled.
- * @method void setLogicCrossRegionsEnable(string $LogicCrossRegionsEnable) Set Whether cross-regional logical backup is enabled.
- * @method array getLogicCrossRegions() Obtain 
- * @method void setLogicCrossRegions(array $LogicCrossRegions) Set 
+ * @method string getLogicBackupEnable() Obtain <p>Whether automatic logical backup is enabled</p>
+ * @method void setLogicBackupEnable(string $LogicBackupEnable) Set <p>Whether automatic logical backup is enabled</p>
+ * @method integer getLogicBackupTimeBeg() Obtain <p>Start time of automatic logical backup</p>
+ * @method void setLogicBackupTimeBeg(integer $LogicBackupTimeBeg) Set <p>Start time of automatic logical backup</p>
+ * @method integer getLogicBackupTimeEnd() Obtain <p>Auto logic backup end time</p>
+ * @method void setLogicBackupTimeEnd(integer $LogicBackupTimeEnd) Set <p>Auto logic backup end time</p>
+ * @method integer getLogicReserveDuration() Obtain <p>Automated logic backup retention time<br>Unit: seconds</p>
+ * @method void setLogicReserveDuration(integer $LogicReserveDuration) Set <p>Automated logic backup retention time<br>Unit: seconds</p>
+ * @method string getLogicCrossRegionsEnable() Obtain <p>Whether cross-regional logical backup is enabled<br>Available values: ON/OFF</p>
+ * @method void setLogicCrossRegionsEnable(string $LogicCrossRegionsEnable) Set <p>Whether cross-regional logical backup is enabled<br>Available values: ON/OFF</p>
+ * @method array getLogicCrossRegions() Obtain <p>Cross-regional logical backup</p>
+ * @method void setLogicCrossRegions(array $LogicCrossRegions) Set <p>Cross-regional logical backup</p>
+ * @method array getAutoCopyVaults() Obtain <p>Backup delivery relationship</p>
+ * @method void setAutoCopyVaults(array $AutoCopyVaults) Set <p>Backup delivery relationship</p>
+ * @method integer getLogicCrossRegionSaveDays() Obtain <p>Day</p><p>Unit: cross-regional logical backup retention time</p>
+ * @method void setLogicCrossRegionSaveDays(integer $LogicCrossRegionSaveDays) Set <p>Day</p><p>Unit: cross-regional logical backup retention time</p>
  */
 class LogicBackupConfigInfo extends AbstractModel
 {
     /**
-     * @var string Whether automatic logical backup is enabled.
+     * @var string <p>Whether automatic logical backup is enabled</p>
      */
     public $LogicBackupEnable;
 
     /**
-     * @var integer Specifies the automatic logic backup start time.
+     * @var integer <p>Start time of automatic logical backup</p>
      */
     public $LogicBackupTimeBeg;
 
     /**
-     * @var integer Specifies the termination time of automatic logical backup.
+     * @var integer <p>Auto logic backup end time</p>
      */
     public $LogicBackupTimeEnd;
 
     /**
-     * @var integer Specifies the retention time for automatic logical backup.
+     * @var integer <p>Automated logic backup retention time<br>Unit: seconds</p>
      */
     public $LogicReserveDuration;
 
     /**
-     * @var string Whether cross-regional logical backup is enabled.
+     * @var string <p>Whether cross-regional logical backup is enabled<br>Available values: ON/OFF</p>
      */
     public $LogicCrossRegionsEnable;
 
     /**
-     * @var array 
+     * @var array <p>Cross-regional logical backup</p>
      */
     public $LogicCrossRegions;
 
     /**
-     * @param string $LogicBackupEnable Whether automatic logical backup is enabled.
-     * @param integer $LogicBackupTimeBeg Specifies the automatic logic backup start time.
-     * @param integer $LogicBackupTimeEnd Specifies the termination time of automatic logical backup.
-     * @param integer $LogicReserveDuration Specifies the retention time for automatic logical backup.
-     * @param string $LogicCrossRegionsEnable Whether cross-regional logical backup is enabled.
-     * @param array $LogicCrossRegions 
+     * @var array <p>Backup delivery relationship</p>
+     */
+    public $AutoCopyVaults;
+
+    /**
+     * @var integer <p>Day</p><p>Unit: cross-regional logical backup retention time</p>
+     */
+    public $LogicCrossRegionSaveDays;
+
+    /**
+     * @param string $LogicBackupEnable <p>Whether automatic logical backup is enabled</p>
+     * @param integer $LogicBackupTimeBeg <p>Start time of automatic logical backup</p>
+     * @param integer $LogicBackupTimeEnd <p>Auto logic backup end time</p>
+     * @param integer $LogicReserveDuration <p>Automated logic backup retention time<br>Unit: seconds</p>
+     * @param string $LogicCrossRegionsEnable <p>Whether cross-regional logical backup is enabled<br>Available values: ON/OFF</p>
+     * @param array $LogicCrossRegions <p>Cross-regional logical backup</p>
+     * @param array $AutoCopyVaults <p>Backup delivery relationship</p>
+     * @param integer $LogicCrossRegionSaveDays <p>Day</p><p>Unit: cross-regional logical backup retention time</p>
      */
     function __construct()
     {
@@ -108,6 +124,19 @@ class LogicBackupConfigInfo extends AbstractModel
 
         if (array_key_exists("LogicCrossRegions",$param) and $param["LogicCrossRegions"] !== null) {
             $this->LogicCrossRegions = $param["LogicCrossRegions"];
+        }
+
+        if (array_key_exists("AutoCopyVaults",$param) and $param["AutoCopyVaults"] !== null) {
+            $this->AutoCopyVaults = [];
+            foreach ($param["AutoCopyVaults"] as $key => $value){
+                $obj = new CreateBackupVaultItem();
+                $obj->deserialize($value);
+                array_push($this->AutoCopyVaults, $obj);
+            }
+        }
+
+        if (array_key_exists("LogicCrossRegionSaveDays",$param) and $param["LogicCrossRegionSaveDays"] !== null) {
+            $this->LogicCrossRegionSaveDays = $param["LogicCrossRegionSaveDays"];
         }
     }
 }

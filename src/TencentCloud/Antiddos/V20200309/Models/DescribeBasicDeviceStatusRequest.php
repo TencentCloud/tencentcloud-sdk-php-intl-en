@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeBasicDeviceStatus request structure.
  *
- * @method array getIpList() Obtain List of IP resources
- * @method void setIpList(array $IpList) Set List of IP resources
- * @method array getIdList() Obtain 
- * @method void setIdList(array $IdList) Set 
- * @method integer getFilterRegion() Obtain 
- * @method void setFilterRegion(integer $FilterRegion) Set 
- * @method array getCnameWafIdList() Obtain 
- * @method void setCnameWafIdList(array $CnameWafIdList) Set 
+ * @method array getIpList() Obtain List of IP resources.
+ * @method void setIpList(array $IpList) Set List of IP resources.
+ * @method array getIdList() Obtain List of domain asset IDs.
+ * @method void setIdList(array $IdList) Set List of domain asset IDs.
+ * @method integer getFilterRegion() Obtain Region name for filtering.
+ * @method void setFilterRegion(integer $FilterRegion) Set Region name for filtering.
+ * @method array getCnameWafIdList() Obtain List of CNAME WAF resource IDs.
+ * @method void setCnameWafIdList(array $CnameWafIdList) Set List of CNAME WAF resource IDs.
  */
 class DescribeBasicDeviceStatusRequest extends AbstractModel
 {
     /**
-     * @var array List of IP resources
+     * @var array List of IP resources.
      */
     public $IpList;
 
     /**
-     * @var array 
+     * @var array List of domain asset IDs.
      */
     public $IdList;
 
     /**
-     * @var integer 
+     * @var integer Region name for filtering.
      */
     public $FilterRegion;
 
     /**
-     * @var array 
+     * @var array List of CNAME WAF resource IDs.
      */
     public $CnameWafIdList;
 
     /**
-     * @param array $IpList List of IP resources
-     * @param array $IdList 
-     * @param integer $FilterRegion 
-     * @param array $CnameWafIdList 
+     * @param array $IpList List of IP resources.
+     * @param array $IdList List of domain asset IDs.
+     * @param integer $FilterRegion Region name for filtering.
+     * @param array $CnameWafIdList List of CNAME WAF resource IDs.
      */
     function __construct()
     {

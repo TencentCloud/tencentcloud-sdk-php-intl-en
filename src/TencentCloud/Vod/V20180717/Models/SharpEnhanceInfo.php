@@ -18,40 +18,40 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Detail enhancement configuration.
+ * Detail enhancement control
  *
- * @method string getSwitch() Obtain Whether to enable detail enhancement. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
- * @method void setSwitch(string $Switch) Set Whether to enable detail enhancement. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
- * @method float getIntensity() Obtain The detail enhancement strength. Value range: 0.0 – 1.0. This parameter is valid only if `Switch` is `ON`.
-Default value: `0.0`.
- * @method void setIntensity(float $Intensity) Set The detail enhancement strength. Value range: 0.0 – 1.0. This parameter is valid only if `Switch` is `ON`.
-Default value: `0.0`.
+ * @method string getSwitch() Obtain Detail enhancement control switch. Valid values:
+<li>ON: enable detail enhancement;</li>
+<li>OFF: disables detail enhancement</li>
+ * @method void setSwitch(string $Switch) Set Detail enhancement control switch. Valid values:
+<li>ON: enable detail enhancement;</li>
+<li>OFF: disables detail enhancement</li>
+ * @method float getIntensity() Obtain Detail enhancement intensity. Valid only when the detail enhancement control switch is ON. Value range: 0.0–1.0.
+Default: 0.0.
+ * @method void setIntensity(float $Intensity) Set Detail enhancement intensity. Valid only when the detail enhancement control switch is ON. Value range: 0.0–1.0.
+Default: 0.0.
  */
 class SharpEnhanceInfo extends AbstractModel
 {
     /**
-     * @var string Whether to enable detail enhancement. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
+     * @var string Detail enhancement control switch. Valid values:
+<li>ON: enable detail enhancement;</li>
+<li>OFF: disables detail enhancement</li>
      */
     public $Switch;
 
     /**
-     * @var float The detail enhancement strength. Value range: 0.0 – 1.0. This parameter is valid only if `Switch` is `ON`.
-Default value: `0.0`.
+     * @var float Detail enhancement intensity. Valid only when the detail enhancement control switch is ON. Value range: 0.0–1.0.
+Default: 0.0.
      */
     public $Intensity;
 
     /**
-     * @param string $Switch Whether to enable detail enhancement. Valid values:
-<li>`ON`</li>
-<li>`OFF`</li>
-     * @param float $Intensity The detail enhancement strength. Value range: 0.0 – 1.0. This parameter is valid only if `Switch` is `ON`.
-Default value: `0.0`.
+     * @param string $Switch Detail enhancement control switch. Valid values:
+<li>ON: enable detail enhancement;</li>
+<li>OFF: disables detail enhancement</li>
+     * @param float $Intensity Detail enhancement intensity. Valid only when the detail enhancement control switch is ON. Value range: 0.0–1.0.
+Default: 0.0.
      */
     function __construct()
     {

@@ -18,24 +18,20 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Response of creating a mini program version
+ * Response for creating a mini program version.
  *
- * @method string getTaskId() Obtain ID of the task to create a mini program version
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTaskId(string $TaskId) Set ID of the task to create a mini program version
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getTaskId() Obtain Mini program version compilation task ID.
+ * @method void setTaskId(string $TaskId) Set Mini program version compilation task ID.
  */
 class CreateMNPVersionResp extends AbstractModel
 {
     /**
-     * @var string ID of the task to create a mini program version
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Mini program version compilation task ID.
      */
     public $TaskId;
 
     /**
-     * @param string $TaskId ID of the task to create a mini program version
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $TaskId Mini program version compilation task ID.
      */
     function __construct()
     {

@@ -18,64 +18,40 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Basic information of VOD media file
+ * Basic information of an on-demand media file
  *
- * @method string getName() Obtain Media filename.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setName(string $Name) Set Media filename.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method string getName() Obtain Media file name.
+ * @method void setName(string $Name) Set Media file name.
  * @method string getDescription() Obtain Media file description.
-Note: this field may return null, indicating that no valid values can be obtained.
  * @method void setDescription(string $Description) Set Media file description.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getCreateTime() Obtain Creation time of media file in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setCreateTime(string $CreateTime) Set Creation time of media file in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getUpdateTime() Obtain Last update time of media file (by an operation that triggers updating of media file information such as modifying video attributes or initiating video processing) in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setUpdateTime(string $UpdateTime) Set Last update time of media file (by an operation that triggers updating of media file information such as modifying video attributes or initiating video processing) in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getExpireTime() Obtain Expiration time of media file in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). After the expiration, the media file and its related resources (such as transcoding results and image sprites) will be permanently deleted. `9999-12-31T23:59:59Z` means "never expire".
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setExpireTime(string $ExpireTime) Set Expiration time of media file in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). After the expiration, the media file and its related resources (such as transcoding results and image sprites) will be permanently deleted. `9999-12-31T23:59:59Z` means "never expire".
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getClassId() Obtain Category ID of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setClassId(integer $ClassId) Set Category ID of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getClassName() Obtain Category name of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setClassName(string $ClassName) Set Category name of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getClassPath() Obtain Category path to media file separated by "-", such as "new first-level category - new second-level category".
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setClassPath(string $ClassPath) Set Category path to media file separated by "-", such as "new first-level category - new second-level category".
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getCoverUrl() Obtain Cover image address of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setCoverUrl(string $CoverUrl) Set Cover image address of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getType() Obtain Media file container, such as mp4 and flv.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setType(string $Type) Set Media file container, such as mp4 and flv.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getMediaUrl() Obtain URL of source media file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setMediaUrl(string $MediaUrl) Set URL of source media file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method MediaSourceData getSourceInfo() Obtain Source information of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setSourceInfo(MediaSourceData $SourceInfo) Set Source information of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getStorageRegion() Obtain Regions where media files are stored, such as `ap-chongqing`. For more regions, see [Storage Region](https://intl.cloud.tencent.com/document/product/266/9760).
- * @method void setStorageRegion(string $StorageRegion) Set Regions where media files are stored, such as `ap-chongqing`. For more regions, see [Storage Region](https://intl.cloud.tencent.com/document/product/266/9760).
- * @method array getTagSet() Obtain Tag information of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setTagSet(array $TagSet) Set Tag information of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getVid() Obtain Unique ID of an LVB recording file.
- * @method void setVid(string $Vid) Set Unique ID of an LVB recording file.
+ * @method string getCreateTime() Obtain Media file creation time. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setCreateTime(string $CreateTime) Set Media file creation time. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getUpdateTime() Obtain Latest update time of the media file (operations such as modifying video attributes and initiating video processing will trigger updates to the media file information), in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setUpdateTime(string $UpdateTime) Set Latest update time of the media file (operations such as modifying video attributes and initiating video processing will trigger updates to the media file information), in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getExpireTime() Obtain Expiry date of the media file in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). After expiry, the media file and its related resources (transcoding results, sprites) will be permanently deleted. "9999-12-31T23:59:59Z" means it never expires.
+ * @method void setExpireTime(string $ExpireTime) Set Expiry date of the media file in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). After expiry, the media file and its related resources (transcoding results, sprites) will be permanently deleted. "9999-12-31T23:59:59Z" means it never expires.
+ * @method integer getClassId() Obtain Category ID of the media file.
+ * @method void setClassId(integer $ClassId) Set Category ID of the media file.
+ * @method string getClassName() Obtain Category name of the media file.
+ * @method void setClassName(string $ClassName) Set Category name of the media file.
+ * @method string getClassPath() Obtain Category path of the media file. Categories are separated by "-", for example "new first-level category - new sub-category".
+ * @method void setClassPath(string $ClassPath) Set Category path of the media file. Categories are separated by "-", for example "new first-level category - new sub-category".
+ * @method string getCoverUrl() Obtain Thumbnail URL of the media file.
+ * @method void setCoverUrl(string $CoverUrl) Set Thumbnail URL of the media file.
+ * @method string getType() Obtain Muxing format of the media file, for example, mp4 and flv.
+ * @method void setType(string $Type) Set Muxing format of the media file, for example, mp4 and flv.
+ * @method string getMediaUrl() Obtain URL address of the original media file.
+ * @method void setMediaUrl(string $MediaUrl) Set URL address of the original media file.
+ * @method MediaSourceData getSourceInfo() Obtain Source information of the media file.
+ * @method void setSourceInfo(MediaSourceData $SourceInfo) Set Source information of the media file.
+ * @method string getStorageRegion() Obtain Media file storage region, such as ap-chongqing. See region list (https://www.tencentcloud.com/document/product/266/9760?from_cn_redirect=1#.E5.B7.B2.E6.94.AF.E6.8C.81.E5.9C.B0.E5.9F.9F.E5.88.97.E8.A1.A8).
+ * @method void setStorageRegion(string $StorageRegion) Set Media file storage region, such as ap-chongqing. See region list (https://www.tencentcloud.com/document/product/266/9760?from_cn_redirect=1#.E5.B7.B2.E6.94.AF.E6.8C.81.E5.9C.B0.E5.9F.9F.E5.88.97.E8.A1.A8).
+ * @method string getStoragePath() Obtain Media storage path.
+ * @method void setStoragePath(string $StoragePath) Set Media storage path.
+ * @method array getTagSet() Obtain Tag information of the media file.
+ * @method void setTagSet(array $TagSet) Set Tag information of the media file.
+ * @method string getVid() Obtain Unique identifier of the live streaming recording file.
+ * @method void setVid(string $Vid) Set Unique identifier of the live streaming recording file.
  * @method string getCategory() Obtain File type:
 <li>Video: video file</li>
 <li>Audio: audio file</li>
@@ -84,106 +60,98 @@ Note: this field may return null, indicating that no valid values can be obtaine
 <li>Video: video file</li>
 <li>Audio: audio file</li>
 <li>Image: image file</li>
- * @method string getStatus() Obtain File status: Normal: normal, Forbidden: banned.
- * @method void setStatus(string $Status) Set File status: Normal: normal, Forbidden: banned.
- * @method string getStorageClass() Obtain Storage class of a media file:
-<li>STANDARD</li>
-<li>STANDARD_IA</li>
-<li>ARCHIVE</li>
-<li>DEEP_ARCHIVE</li>
- * @method void setStorageClass(string $StorageClass) Set Storage class of a media file:
-<li>STANDARD</li>
-<li>STANDARD_IA</li>
-<li>ARCHIVE</li>
-<li>DEEP_ARCHIVE</li>
+ * @method string getStatus() Obtain File status: Normal: normal, Forbidden: blocked.
+ * @method void setStatus(string $Status) Set File status: Normal: normal, Forbidden: blocked.
+ * @method string getStorageClass() Obtain Storage class of a media file
+<li> STANDARD: standard storage.</li>
+<li> STANDARD_IA: Infrequent storage.</li>
+<li> ARCHIVE: Archive storage.</li>
+<li> DEEP_ARCHIVE: deep archive storage.</li>
+ * @method void setStorageClass(string $StorageClass) Set Storage class of a media file
+<li> STANDARD: standard storage.</li>
+<li> STANDARD_IA: Infrequent storage.</li>
+<li> ARCHIVE: Archive storage.</li>
+<li> DEEP_ARCHIVE: deep archive storage.</li>
  */
 class MediaBasicInfo extends AbstractModel
 {
     /**
-     * @var string Media filename.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Media file name.
      */
     public $Name;
 
     /**
      * @var string Media file description.
-Note: this field may return null, indicating that no valid values can be obtained.
      */
     public $Description;
 
     /**
-     * @var string Creation time of media file in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Media file creation time. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $CreateTime;
 
     /**
-     * @var string Last update time of media file (by an operation that triggers updating of media file information such as modifying video attributes or initiating video processing) in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Latest update time of the media file (operations such as modifying video attributes and initiating video processing will trigger updates to the media file information), in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $UpdateTime;
 
     /**
-     * @var string Expiration time of media file in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). After the expiration, the media file and its related resources (such as transcoding results and image sprites) will be permanently deleted. `9999-12-31T23:59:59Z` means "never expire".
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Expiry date of the media file in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). After expiry, the media file and its related resources (transcoding results, sprites) will be permanently deleted. "9999-12-31T23:59:59Z" means it never expires.
      */
     public $ExpireTime;
 
     /**
-     * @var integer Category ID of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer Category ID of the media file.
      */
     public $ClassId;
 
     /**
-     * @var string Category name of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Category name of the media file.
      */
     public $ClassName;
 
     /**
-     * @var string Category path to media file separated by "-", such as "new first-level category - new second-level category".
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Category path of the media file. Categories are separated by "-", for example "new first-level category - new sub-category".
      */
     public $ClassPath;
 
     /**
-     * @var string Cover image address of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Thumbnail URL of the media file.
      */
     public $CoverUrl;
 
     /**
-     * @var string Media file container, such as mp4 and flv.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Muxing format of the media file, for example, mp4 and flv.
      */
     public $Type;
 
     /**
-     * @var string URL of source media file.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string URL address of the original media file.
      */
     public $MediaUrl;
 
     /**
-     * @var MediaSourceData Source information of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var MediaSourceData Source information of the media file.
      */
     public $SourceInfo;
 
     /**
-     * @var string Regions where media files are stored, such as `ap-chongqing`. For more regions, see [Storage Region](https://intl.cloud.tencent.com/document/product/266/9760).
+     * @var string Media file storage region, such as ap-chongqing. See region list (https://www.tencentcloud.com/document/product/266/9760?from_cn_redirect=1#.E5.B7.B2.E6.94.AF.E6.8C.81.E5.9C.B0.E5.9F.9F.E5.88.97.E8.A1.A8).
      */
     public $StorageRegion;
 
     /**
-     * @var array Tag information of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Media storage path.
+     */
+    public $StoragePath;
+
+    /**
+     * @var array Tag information of the media file.
      */
     public $TagSet;
 
     /**
-     * @var string Unique ID of an LVB recording file.
+     * @var string Unique identifier of the live streaming recording file.
      */
     public $Vid;
 
@@ -196,58 +164,46 @@ Note: this field may return null, indicating that no valid values can be obtaine
     public $Category;
 
     /**
-     * @var string File status: Normal: normal, Forbidden: banned.
+     * @var string File status: Normal: normal, Forbidden: blocked.
      */
     public $Status;
 
     /**
-     * @var string Storage class of a media file:
-<li>STANDARD</li>
-<li>STANDARD_IA</li>
-<li>ARCHIVE</li>
-<li>DEEP_ARCHIVE</li>
+     * @var string Storage class of a media file
+<li> STANDARD: standard storage.</li>
+<li> STANDARD_IA: Infrequent storage.</li>
+<li> ARCHIVE: Archive storage.</li>
+<li> DEEP_ARCHIVE: deep archive storage.</li>
      */
     public $StorageClass;
 
     /**
-     * @param string $Name Media filename.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param string $Name Media file name.
      * @param string $Description Media file description.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateTime Creation time of media file in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $UpdateTime Last update time of media file (by an operation that triggers updating of media file information such as modifying video attributes or initiating video processing) in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $ExpireTime Expiration time of media file in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I). After the expiration, the media file and its related resources (such as transcoding results and image sprites) will be permanently deleted. `9999-12-31T23:59:59Z` means "never expire".
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $ClassId Category ID of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $ClassName Category name of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $ClassPath Category path to media file separated by "-", such as "new first-level category - new second-level category".
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $CoverUrl Cover image address of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $Type Media file container, such as mp4 and flv.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $MediaUrl URL of source media file.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param MediaSourceData $SourceInfo Source information of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $StorageRegion Regions where media files are stored, such as `ap-chongqing`. For more regions, see [Storage Region](https://intl.cloud.tencent.com/document/product/266/9760).
-     * @param array $TagSet Tag information of media file.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $Vid Unique ID of an LVB recording file.
+     * @param string $CreateTime Media file creation time. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $UpdateTime Latest update time of the media file (operations such as modifying video attributes and initiating video processing will trigger updates to the media file information), in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $ExpireTime Expiry date of the media file in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). After expiry, the media file and its related resources (transcoding results, sprites) will be permanently deleted. "9999-12-31T23:59:59Z" means it never expires.
+     * @param integer $ClassId Category ID of the media file.
+     * @param string $ClassName Category name of the media file.
+     * @param string $ClassPath Category path of the media file. Categories are separated by "-", for example "new first-level category - new sub-category".
+     * @param string $CoverUrl Thumbnail URL of the media file.
+     * @param string $Type Muxing format of the media file, for example, mp4 and flv.
+     * @param string $MediaUrl URL address of the original media file.
+     * @param MediaSourceData $SourceInfo Source information of the media file.
+     * @param string $StorageRegion Media file storage region, such as ap-chongqing. See region list (https://www.tencentcloud.com/document/product/266/9760?from_cn_redirect=1#.E5.B7.B2.E6.94.AF.E6.8C.81.E5.9C.B0.E5.9F.9F.E5.88.97.E8.A1.A8).
+     * @param string $StoragePath Media storage path.
+     * @param array $TagSet Tag information of the media file.
+     * @param string $Vid Unique identifier of the live streaming recording file.
      * @param string $Category File type:
 <li>Video: video file</li>
 <li>Audio: audio file</li>
 <li>Image: image file</li>
-     * @param string $Status File status: Normal: normal, Forbidden: banned.
-     * @param string $StorageClass Storage class of a media file:
-<li>STANDARD</li>
-<li>STANDARD_IA</li>
-<li>ARCHIVE</li>
-<li>DEEP_ARCHIVE</li>
+     * @param string $Status File status: Normal: normal, Forbidden: blocked.
+     * @param string $StorageClass Storage class of a media file
+<li> STANDARD: standard storage.</li>
+<li> STANDARD_IA: Infrequent storage.</li>
+<li> ARCHIVE: Archive storage.</li>
+<li> DEEP_ARCHIVE: deep archive storage.</li>
      */
     function __construct()
     {
@@ -313,6 +269,10 @@ Note: this field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("StorageRegion",$param) and $param["StorageRegion"] !== null) {
             $this->StorageRegion = $param["StorageRegion"];
+        }
+
+        if (array_key_exists("StoragePath",$param) and $param["StoragePath"] !== null) {
+            $this->StoragePath = $param["StoragePath"];
         }
 
         if (array_key_exists("TagSet",$param) and $param["TagSet"] !== null) {

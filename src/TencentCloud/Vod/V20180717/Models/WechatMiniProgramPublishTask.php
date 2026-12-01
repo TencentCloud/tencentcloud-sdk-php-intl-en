@@ -18,38 +18,38 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Release on WeChat Mini Program task information
+ * WeChat Mini Program publishing task information
  *
  * @method string getTaskId() Obtain Task ID.
  * @method void setTaskId(string $TaskId) Set Task ID.
  * @method string getStatus() Obtain Task status. Valid values:
-WAITING: waiting;
-PROCESSING: processing;
+WAITING
+PROCESSING: Processing;
 FINISH: completed.
  * @method void setStatus(string $Status) Set Task status. Valid values:
-WAITING: waiting;
-PROCESSING: processing;
+WAITING
+PROCESSING: Processing;
 FINISH: completed.
- * @method integer getErrCode() Obtain Error code
+ * @method integer getErrCode() Obtain Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
- * @method void setErrCode(integer $ErrCode) Set Error code
+<li>Other value: failure.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
+<li>Other value: failure.</li>
  * @method string getMessage() Obtain Error message.
  * @method void setMessage(string $Message) Set Error message.
- * @method string getFileId() Obtain ID of published video file.
- * @method void setFileId(string $FileId) Set ID of published video file.
- * @method integer getSourceDefinition() Obtain ID of the transcoding template corresponding to the published video. 0 represents the source video.
- * @method void setSourceDefinition(integer $SourceDefinition) Set ID of the transcoding template corresponding to the published video. 0 represents the source video.
- * @method string getPublishResult() Obtain Status of video release on WeChat Mini Program. Valid values:
-<li>Pass: successfully published;</li>
-<li>Failed: failed to publish;</li>
-<li>Rejected: rejected.</li>
- * @method void setPublishResult(string $PublishResult) Set Status of video release on WeChat Mini Program. Valid values:
-<li>Pass: successfully published;</li>
-<li>Failed: failed to publish;</li>
-<li>Rejected: rejected.</li>
+ * @method string getFileId() Obtain Publish the video file ID.
+ * @method void setFileId(string $FileId) Set Publish the video file ID.
+ * @method integer getSourceDefinition() Obtain Transcoding template ID of the published video. 0 represents the original video.
+ * @method void setSourceDefinition(integer $SourceDefinition) Set Transcoding template ID of the published video. 0 represents the original video.
+ * @method string getPublishResult() Obtain WeChat Mini Program Video Publishing status. Parameter Value:
+<li>Pass: published successfully;</li>
+<li>Failed: Release failure;</li>
+<li>Rejected: The audio and video moderation failed to pass.</li>
+ * @method void setPublishResult(string $PublishResult) Set WeChat Mini Program Video Publishing status. Parameter Value:
+<li>Pass: published successfully;</li>
+<li>Failed: Release failure;</li>
+<li>Rejected: The audio and video moderation failed to pass.</li>
  */
 class WechatMiniProgramPublishTask extends AbstractModel
 {
@@ -60,16 +60,16 @@ class WechatMiniProgramPublishTask extends AbstractModel
 
     /**
      * @var string Task status. Valid values:
-WAITING: waiting;
-PROCESSING: processing;
+WAITING
+PROCESSING: Processing;
 FINISH: completed.
      */
     public $Status;
 
     /**
-     * @var integer Error code
+     * @var integer Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
+<li>Other value: failure.</li>
      */
     public $ErrCode;
 
@@ -79,39 +79,39 @@ FINISH: completed.
     public $Message;
 
     /**
-     * @var string ID of published video file.
+     * @var string Publish the video file ID.
      */
     public $FileId;
 
     /**
-     * @var integer ID of the transcoding template corresponding to the published video. 0 represents the source video.
+     * @var integer Transcoding template ID of the published video. 0 represents the original video.
      */
     public $SourceDefinition;
 
     /**
-     * @var string Status of video release on WeChat Mini Program. Valid values:
-<li>Pass: successfully published;</li>
-<li>Failed: failed to publish;</li>
-<li>Rejected: rejected.</li>
+     * @var string WeChat Mini Program Video Publishing status. Parameter Value:
+<li>Pass: published successfully;</li>
+<li>Failed: Release failure;</li>
+<li>Rejected: The audio and video moderation failed to pass.</li>
      */
     public $PublishResult;
 
     /**
      * @param string $TaskId Task ID.
      * @param string $Status Task status. Valid values:
-WAITING: waiting;
-PROCESSING: processing;
+WAITING
+PROCESSING: Processing;
 FINISH: completed.
-     * @param integer $ErrCode Error code
+     * @param integer $ErrCode Error code.
 <li>0: success;</li>
-<li>Other values: failure.</li>
+<li>Other value: failure.</li>
      * @param string $Message Error message.
-     * @param string $FileId ID of published video file.
-     * @param integer $SourceDefinition ID of the transcoding template corresponding to the published video. 0 represents the source video.
-     * @param string $PublishResult Status of video release on WeChat Mini Program. Valid values:
-<li>Pass: successfully published;</li>
-<li>Failed: failed to publish;</li>
-<li>Rejected: rejected.</li>
+     * @param string $FileId Publish the video file ID.
+     * @param integer $SourceDefinition Transcoding template ID of the published video. 0 represents the original video.
+     * @param string $PublishResult WeChat Mini Program Video Publishing status. Parameter Value:
+<li>Pass: published successfully;</li>
+<li>Failed: Release failure;</li>
+<li>Rejected: The audio and video moderation failed to pass.</li>
      */
     function __construct()
     {

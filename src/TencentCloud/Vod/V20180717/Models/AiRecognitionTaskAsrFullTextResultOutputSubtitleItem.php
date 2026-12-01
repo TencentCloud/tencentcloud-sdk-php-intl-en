@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Subtitle information.
  *
- * @method string getId() Obtain Media asset subtitle ID, used for media asset subtitle management, only valid when Format is vtt.
-<font color=red>Note:</font> Tasks before 2024-11-01T10:00:00Z return this field as invalid.
- * @method void setId(string $Id) Set Media asset subtitle ID, used for media asset subtitle management, only valid when Format is vtt.
-<font color=red>Note:</font> Tasks before 2024-11-01T10:00:00Z return this field as invalid.
- * @method string getName() Obtain Media asset subtitle name, used for player display, only valid when Format is vtt.
-<font color=red>Note:</font> Tasks before 2024-11-01T10:00:00Z return this field as invalid.
- * @method void setName(string $Name) Set Media asset subtitle name, used for player display, only valid when Format is vtt.
-<font color=red>Note:</font> Tasks before 2024-11-01T10:00:00Z return this field as invalid.
- * @method string getLanguage() Obtain Subtitle Language.
- * @method void setLanguage(string $Language) Set Subtitle Language.
- * @method string getFormat() Obtain The format of the subtitle files. Valid values:
-<li>vtt</li>
-<li>srt</li>
- * @method void setFormat(string $Format) Set The format of the subtitle files. Valid values:
-<li>vtt</li>
-<li>srt</li>
- * @method string getUrl() Obtain The URL of a subtitle file.
- * @method void setUrl(string $Url) Set The URL of a subtitle file.
+ * @method string getId() Obtain Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
+<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+ * @method void setId(string $Id) Set Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
+<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+ * @method string getName() Obtain Media asset subtitle name for player display. Valid only when Format is vtt.
+<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+ * @method void setName(string $Name) Set Media asset subtitle name for player display. Valid only when Format is vtt.
+<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+ * @method string getLanguage() Obtain Subtitle language.
+ * @method void setLanguage(string $Language) Set Subtitle language.
+ * @method string getFormat() Obtain Subtitle file format. Valid values:
+<li>vtt: WebVTT subtitle file;</li>
+<li>srt: SRT Subtitle File.</li>
+ * @method void setFormat(string $Format) Set Subtitle file format. Valid values:
+<li>vtt: WebVTT subtitle file;</li>
+<li>srt: SRT Subtitle File.</li>
+ * @method string getUrl() Obtain Subtitle file Url.
+ * @method void setUrl(string $Url) Set Subtitle file Url.
  */
 class AiRecognitionTaskAsrFullTextResultOutputSubtitleItem extends AbstractModel
 {
     /**
-     * @var string Media asset subtitle ID, used for media asset subtitle management, only valid when Format is vtt.
-<font color=red>Note:</font> Tasks before 2024-11-01T10:00:00Z return this field as invalid.
+     * @var string Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
+<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
      */
     public $Id;
 
     /**
-     * @var string Media asset subtitle name, used for player display, only valid when Format is vtt.
-<font color=red>Note:</font> Tasks before 2024-11-01T10:00:00Z return this field as invalid.
+     * @var string Media asset subtitle name for player display. Valid only when Format is vtt.
+<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
      */
     public $Name;
 
     /**
-     * @var string Subtitle Language.
+     * @var string Subtitle language.
      */
     public $Language;
 
     /**
-     * @var string The format of the subtitle files. Valid values:
-<li>vtt</li>
-<li>srt</li>
+     * @var string Subtitle file format. Valid values:
+<li>vtt: WebVTT subtitle file;</li>
+<li>srt: SRT Subtitle File.</li>
      */
     public $Format;
 
     /**
-     * @var string The URL of a subtitle file.
+     * @var string Subtitle file Url.
      */
     public $Url;
 
     /**
-     * @param string $Id Media asset subtitle ID, used for media asset subtitle management, only valid when Format is vtt.
-<font color=red>Note:</font> Tasks before 2024-11-01T10:00:00Z return this field as invalid.
-     * @param string $Name Media asset subtitle name, used for player display, only valid when Format is vtt.
-<font color=red>Note:</font> Tasks before 2024-11-01T10:00:00Z return this field as invalid.
-     * @param string $Language Subtitle Language.
-     * @param string $Format The format of the subtitle files. Valid values:
-<li>vtt</li>
-<li>srt</li>
-     * @param string $Url The URL of a subtitle file.
+     * @param string $Id Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
+<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+     * @param string $Name Media asset subtitle name for player display. Valid only when Format is vtt.
+<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+     * @param string $Language Subtitle language.
+     * @param string $Format Subtitle file format. Valid values:
+<li>vtt: WebVTT subtitle file;</li>
+<li>srt: SRT Subtitle File.</li>
+     * @param string $Url Subtitle file Url.
      */
     function __construct()
     {

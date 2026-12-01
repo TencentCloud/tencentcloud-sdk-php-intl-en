@@ -18,26 +18,26 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameters for detecting video noise.
+ * Control parameters for video frame noise detection.
  *
- * @method string getSwitch() Obtain Video noise inspection switch, optional values:
+ * @method string getSwitch() Obtain Video frame noise detection switch. Available values:
 <li>ON: enabled;</li>
 <li>OFF: disabled.</li>
- * @method void setSwitch(string $Switch) Set Video noise inspection switch, optional values:
+ * @method void setSwitch(string $Switch) Set Video frame noise detection switch. Available values:
 <li>ON: enabled;</li>
 <li>OFF: disabled.</li>
  */
 class NoiseConfigureInfo extends AbstractModel
 {
     /**
-     * @var string Video noise inspection switch, optional values:
+     * @var string Video frame noise detection switch. Available values:
 <li>ON: enabled;</li>
 <li>OFF: disabled.</li>
      */
     public $Switch;
 
     /**
-     * @param string $Switch Video noise inspection switch, optional values:
+     * @param string $Switch Video frame noise detection switch. Available values:
 <li>ON: enabled;</li>
 <li>OFF: disabled.</li>
      */

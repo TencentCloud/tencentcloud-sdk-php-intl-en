@@ -18,105 +18,85 @@ namespace TencentCloud\Faceid\V20180301\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Mainland (China) ID Card OCR
+ * Mainland ID card recognition result
  *
- * @method string getFullName() Obtain Chinese name
-Note: This field may return null, indicating that no valid values can be obtained.
-
- * @method void setFullName(string $FullName) Set Chinese name
-Note: This field may return null, indicating that no valid values can be obtained.
-
- * @method string getSex() Obtain Sex
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setSex(string $Sex) Set Sex
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getNation() Obtain Nation
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setNation(string $Nation) Set Nation
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getBirthday() Obtain Birthday
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setBirthday(string $Birthday) Set Birthday
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getAddress() Obtain Address
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setAddress(string $Address) Set Address
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getLicenseNumber() Obtain License number
-Note: This field may return null, indicating that no valid values can be obtained.
-
- * @method void setLicenseNumber(string $LicenseNumber) Set License number
-Note: This field may return null, indicating that no valid values can be obtained.
-
- * @method string getFormattedAddress() Obtain Address
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setFormattedAddress(string $FormattedAddress) Set Address
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getFullName() Obtain <p>Name</p>
+ * @method void setFullName(string $FullName) Set <p>Name</p>
+ * @method string getSex() Obtain <p>Gender</p>
+ * @method void setSex(string $Sex) Set <p>Gender</p>
+ * @method string getNation() Obtain <p>Ethnicity</p>
+ * @method void setNation(string $Nation) Set <p>Ethnicity</p>
+ * @method string getBirthday() Obtain <p>Birthday</p>
+ * @method void setBirthday(string $Birthday) Set <p>Birthday</p>
+ * @method string getAddress() Obtain <p>Address</p>
+ * @method void setAddress(string $Address) Set <p>Address</p>
+ * @method string getLicenseNumber() Obtain <p>Identity card number</p>
+ * @method void setLicenseNumber(string $LicenseNumber) Set <p>Identity card number</p>
+ * @method string getFormattedAddress() Obtain <p>Address</p>
+ * @method void setFormattedAddress(string $FormattedAddress) Set <p>Address</p>
+ * @method string getAuthority() Obtain <p>Issuing authority</p>
+ * @method void setAuthority(string $Authority) Set <p>Issuing authority</p>
+ * @method string getValidDate() Obtain <p>Validity period</p>
+ * @method void setValidDate(string $ValidDate) Set <p>Validity period</p>
  */
 class MainlandIDCard extends AbstractModel
 {
     /**
-     * @var string Chinese name
-Note: This field may return null, indicating that no valid values can be obtained.
-
+     * @var string <p>Name</p>
      */
     public $FullName;
 
     /**
-     * @var string Sex
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Gender</p>
      */
     public $Sex;
 
     /**
-     * @var string Nation
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Ethnicity</p>
      */
     public $Nation;
 
     /**
-     * @var string Birthday
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Birthday</p>
      */
     public $Birthday;
 
     /**
-     * @var string Address
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Address</p>
      * @deprecated
      */
     public $Address;
 
     /**
-     * @var string License number
-Note: This field may return null, indicating that no valid values can be obtained.
-
+     * @var string <p>Identity card number</p>
      */
     public $LicenseNumber;
 
     /**
-     * @var string Address
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Address</p>
      */
     public $FormattedAddress;
 
     /**
-     * @param string $FullName Chinese name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Issuing authority</p>
+     */
+    public $Authority;
 
-     * @param string $Sex Sex
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $Nation Nation
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $Birthday Birthday
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $Address Address
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $LicenseNumber License number
-Note: This field may return null, indicating that no valid values can be obtained.
+    /**
+     * @var string <p>Validity period</p>
+     */
+    public $ValidDate;
 
-     * @param string $FormattedAddress Address
-Note: This field may return null, indicating that no valid values can be obtained.
+    /**
+     * @param string $FullName <p>Name</p>
+     * @param string $Sex <p>Gender</p>
+     * @param string $Nation <p>Ethnicity</p>
+     * @param string $Birthday <p>Birthday</p>
+     * @param string $Address <p>Address</p>
+     * @param string $LicenseNumber <p>Identity card number</p>
+     * @param string $FormattedAddress <p>Address</p>
+     * @param string $Authority <p>Issuing authority</p>
+     * @param string $ValidDate <p>Validity period</p>
      */
     function __construct()
     {
@@ -157,6 +137,14 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("FormattedAddress",$param) and $param["FormattedAddress"] !== null) {
             $this->FormattedAddress = $param["FormattedAddress"];
+        }
+
+        if (array_key_exists("Authority",$param) and $param["Authority"] !== null) {
+            $this->Authority = $param["Authority"];
+        }
+
+        if (array_key_exists("ValidDate",$param) and $param["ValidDate"] !== null) {
+            $this->ValidDate = $param["ValidDate"];
         }
     }
 }

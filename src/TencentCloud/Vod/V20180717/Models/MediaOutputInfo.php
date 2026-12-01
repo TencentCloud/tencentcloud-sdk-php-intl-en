@@ -18,36 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information parameter of file output by video processing
+ * Output file information parameters for video processing.
  *
- * @method string getRegion() Obtain Region of the bucket where an output file is stored, such as ap-guangzhou.
- * @method void setRegion(string $Region) Set Region of the bucket where an output file is stored, such as ap-guangzhou.
- * @method string getBucket() Obtain Bucket of output file.
- * @method void setBucket(string $Bucket) Set Bucket of output file.
- * @method string getDir() Obtain Path to output file, which must end in "/".
- * @method void setDir(string $Dir) Set Path to output file, which must end in "/".
+ * @method string getRegion() Obtain Region of the output file Bucket, for example, ap-guangzhou.
+ * @method void setRegion(string $Region) Set Region of the output file Bucket, for example, ap-guangzhou.
+ * @method string getBucket() Obtain Output file Bucket.
+ * @method void setBucket(string $Bucket) Set Output file Bucket.
+ * @method string getDir() Obtain Output file directory. The directory name must end with "/".
+ * @method void setDir(string $Dir) Set Output file directory. The directory name must end with "/".
  */
 class MediaOutputInfo extends AbstractModel
 {
     /**
-     * @var string Region of the bucket where an output file is stored, such as ap-guangzhou.
+     * @var string Region of the output file Bucket, for example, ap-guangzhou.
      */
     public $Region;
 
     /**
-     * @var string Bucket of output file.
+     * @var string Output file Bucket.
      */
     public $Bucket;
 
     /**
-     * @var string Path to output file, which must end in "/".
+     * @var string Output file directory. The directory name must end with "/".
      */
     public $Dir;
 
     /**
-     * @param string $Region Region of the bucket where an output file is stored, such as ap-guangzhou.
-     * @param string $Bucket Bucket of output file.
-     * @param string $Dir Path to output file, which must end in "/".
+     * @param string $Region Region of the output file Bucket, for example, ap-guangzhou.
+     * @param string $Bucket Output file Bucket.
+     * @param string $Dir Output file directory. The directory name must end with "/".
      */
     function __construct()
     {

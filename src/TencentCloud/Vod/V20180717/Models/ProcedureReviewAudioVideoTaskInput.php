@@ -18,40 +18,40 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The moderation task details of a task flow template.
+ * Input parameter type for audio/video moderation in a task flow template.
  *
- * @method integer getDefinition() Obtain The moderation template ID.
- * @method void setDefinition(integer $Definition) Set The moderation template ID.
- * @method array getReviewContents() Obtain The type of moderated content. Valid values:
-<li>`Media`: The original audio/video.</li>
-<li>`Cover`: Thumbnails.</li>
-If this parameter is not specified or an empty array is passed in, `Media` will be used.
- * @method void setReviewContents(array $ReviewContents) Set The type of moderated content. Valid values:
-<li>`Media`: The original audio/video.</li>
-<li>`Cover`: Thumbnails.</li>
-If this parameter is not specified or an empty array is passed in, `Media` will be used.
+ * @method integer getDefinition() Obtain Moderation template.
+ * @method void setDefinition(integer $Definition) Set Moderation template.
+ * @method array getReviewContents() Obtain Content for review. Available values:
+<li>Media: original audio/video;</li>
+<li>Cover: cover.</li>
+If this parameter is not specified or is set to an empty array, Media is used for review by default.
+ * @method void setReviewContents(array $ReviewContents) Set Content for review. Available values:
+<li>Media: original audio/video;</li>
+<li>Cover: cover.</li>
+If this parameter is not specified or is set to an empty array, Media is used for review by default.
  */
 class ProcedureReviewAudioVideoTaskInput extends AbstractModel
 {
     /**
-     * @var integer The moderation template ID.
+     * @var integer Moderation template.
      */
     public $Definition;
 
     /**
-     * @var array The type of moderated content. Valid values:
-<li>`Media`: The original audio/video.</li>
-<li>`Cover`: Thumbnails.</li>
-If this parameter is not specified or an empty array is passed in, `Media` will be used.
+     * @var array Content for review. Available values:
+<li>Media: original audio/video;</li>
+<li>Cover: cover.</li>
+If this parameter is not specified or is set to an empty array, Media is used for review by default.
      */
     public $ReviewContents;
 
     /**
-     * @param integer $Definition The moderation template ID.
-     * @param array $ReviewContents The type of moderated content. Valid values:
-<li>`Media`: The original audio/video.</li>
-<li>`Cover`: Thumbnails.</li>
-If this parameter is not specified or an empty array is passed in, `Media` will be used.
+     * @param integer $Definition Moderation template.
+     * @param array $ReviewContents Content for review. Available values:
+<li>Media: original audio/video;</li>
+<li>Cover: cover.</li>
+If this parameter is not specified or is set to an empty array, Media is used for review by default.
      */
     function __construct()
     {

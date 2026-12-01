@@ -18,28 +18,44 @@ namespace TencentCloud\Trtc\V20190722\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Render the mobile mode parameter. do not set this parameter when not rendering mobile mode.
  *
- * @method integer getMobileDeviceType() Obtain 
- * @method void setMobileDeviceType(integer $MobileDeviceType) Set 
- * @method integer getScreenOrientation() Obtain 
- * @method void setScreenOrientation(integer $ScreenOrientation) Set 
+ * @method integer getMobileDeviceType() Obtain Mobile device type.
+Mobile phone.
+Tablet.
+ * @method void setMobileDeviceType(integer $MobileDeviceType) Set Mobile device type.
+Mobile phone.
+Tablet.
+ * @method integer getScreenOrientation() Obtain Screen orientation.
+Portrait mode.
+Landscape mode.
+ * @method void setScreenOrientation(integer $ScreenOrientation) Set Screen orientation.
+Portrait mode.
+Landscape mode.
  */
 class EmulateMobileParams extends AbstractModel
 {
     /**
-     * @var integer 
+     * @var integer Mobile device type.
+Mobile phone.
+Tablet.
      */
     public $MobileDeviceType;
 
     /**
-     * @var integer 
+     * @var integer Screen orientation.
+Portrait mode.
+Landscape mode.
      */
     public $ScreenOrientation;
 
     /**
-     * @param integer $MobileDeviceType 
-     * @param integer $ScreenOrientation 
+     * @param integer $MobileDeviceType Mobile device type.
+Mobile phone.
+Tablet.
+     * @param integer $ScreenOrientation Screen orientation.
+Portrait mode.
+Landscape mode.
      */
     function __construct()
     {

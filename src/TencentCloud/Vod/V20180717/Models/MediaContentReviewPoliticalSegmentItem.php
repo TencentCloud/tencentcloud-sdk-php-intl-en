@@ -18,201 +18,201 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Video segment containing detected politically sensitive content
+ * Suspected segments involving inappropriate information in video moderation
  *
- * @method float getStartTimeOffset() Obtain Start time offset of a suspected segment in seconds.
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of a suspected segment in seconds.
- * @method float getEndTimeOffset() Obtain End time offset of a suspected segment in seconds.
- * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of a suspected segment in seconds.
- * @method float getConfidence() Obtain Confidence score for the detected politically sensitive content
- * @method void setConfidence(float $Confidence) Set Confidence score for the detected politically sensitive content
- * @method string getSuggestion() Obtain Processing suggestion for the detected politically sensitive content. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
- * @method void setSuggestion(string $Suggestion) Set Processing suggestion for the detected politically sensitive content. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
- * @method string getName() Obtain Name of the politically sensitive content or banned images
- * @method void setName(string $Name) Set Name of the politically sensitive content or banned images
- * @method string getLabel() Obtain Labels for the detected politically sensitive content. The relationship between the values of this parameter and those of the `LabelSet` parameter in [PoliticalImgReviewTemplateInfo](https://intl.cloud.tencent.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) is as follows:
+ * @method float getStartTimeOffset() Obtain Time offset of the start of the suspected segment. Unit: second.
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Time offset of the start of the suspected segment. Unit: second.
+ * @method float getEndTimeOffset() Obtain End time offset of the suspected segment, in seconds.
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of the suspected segment, in seconds.
+ * @method float getConfidence() Obtain Suspected segment score.
+ * @method void setConfidence(float $Confidence) Set Suspected segment score.
+ * @method string getSuggestion() Obtain Result suggestions for suspected segments involving inappropriate information. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+ * @method void setSuggestion(string $Suggestion) Set Result suggestions for suspected segments involving inappropriate information. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+ * @method string getName() Obtain Involves inappropriate information and violative icon names.
+ * @method void setName(string $Name) Set Involves inappropriate information and violative icon names.
+ * @method string getLabel() Obtain Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
 violation_photo:
-<li>`violation_photo`: banned images</li>
+<li>violation_photo: Violation icon.</li>
 politician:
-<li>`nation_politician`: state leader of China</li>
-<li>`province_politician`: provincial officials</li>
-<li>`bureau_politician`: bureau-level officials</li>
-<li>`county_politician`: county-level officials</li>
-<li>`rural_politician`: township-level officials</li>
-<li>`sensitive_politician`: politically sensitive people</li>
-<li>`foreign_politician`: state leaders of other countries</li>
+<li>nation_politician: State leaders;</li>
+<li>province_politician: provincial and ministerial leaders;</li>
+<li>bureau_politician: bureau-level official;</li>
+<li>county_politician: county-level official;</li>
+<li>rural_politician: township-level official;</li>
+<li>sensitive_politician: relevant people involved in rule violations;</li>
+<li>foreign_politician: state leaders of other countries.</li>
 entertainment:
-<li>`sensitive_entertainment`: banned people in the entertainment industry</li>
+<li>sensitive_entertainment: banned people in the entertainment industry.</li>
 sport:
-<li>`sensitive_sport`: banned sports celebrities</li>
+<li>sensitive_sport: sports celebrity involved in rule violations.</li>
 entrepreneur:
-<li>`sensitive_entrepreneur`: banned businesspeople</li>
+<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
 scholar:
-<li>sensitive_scholar: banned scholars</li>
+<li>sensitive_scholar: Educational scholar with rule violation.</li>
 celebrity:
-<li>sensitive_celebrity: banned celebrities</li>
-<li>historical_celebrity: banned historical figures</li>
+<li>sensitive_celebrity: rule-violating celebrity;</li>
+<li>historical_celebrity: historic celebrity.</li>
 military:
-<li>sensitive_military: banned people in military</li>
- * @method void setLabel(string $Label) Set Labels for the detected politically sensitive content. The relationship between the values of this parameter and those of the `LabelSet` parameter in [PoliticalImgReviewTemplateInfo](https://intl.cloud.tencent.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) is as follows:
+<li>sensitive_military: relevant people involved in rule violation.</li>
+ * @method void setLabel(string $Label) Set Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
 violation_photo:
-<li>`violation_photo`: banned images</li>
+<li>violation_photo: Violation icon.</li>
 politician:
-<li>`nation_politician`: state leader of China</li>
-<li>`province_politician`: provincial officials</li>
-<li>`bureau_politician`: bureau-level officials</li>
-<li>`county_politician`: county-level officials</li>
-<li>`rural_politician`: township-level officials</li>
-<li>`sensitive_politician`: politically sensitive people</li>
-<li>`foreign_politician`: state leaders of other countries</li>
+<li>nation_politician: State leaders;</li>
+<li>province_politician: provincial and ministerial leaders;</li>
+<li>bureau_politician: bureau-level official;</li>
+<li>county_politician: county-level official;</li>
+<li>rural_politician: township-level official;</li>
+<li>sensitive_politician: relevant people involved in rule violations;</li>
+<li>foreign_politician: state leaders of other countries.</li>
 entertainment:
-<li>`sensitive_entertainment`: banned people in the entertainment industry</li>
+<li>sensitive_entertainment: banned people in the entertainment industry.</li>
 sport:
-<li>`sensitive_sport`: banned sports celebrities</li>
+<li>sensitive_sport: sports celebrity involved in rule violations.</li>
 entrepreneur:
-<li>`sensitive_entrepreneur`: banned businesspeople</li>
+<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
 scholar:
-<li>sensitive_scholar: banned scholars</li>
+<li>sensitive_scholar: Educational scholar with rule violation.</li>
 celebrity:
-<li>sensitive_celebrity: banned celebrities</li>
-<li>historical_celebrity: banned historical figures</li>
+<li>sensitive_celebrity: rule-violating celebrity;</li>
+<li>historical_celebrity: historic celebrity.</li>
 military:
-<li>sensitive_military: banned people in military</li>
- * @method string getUrl() Obtain URL of a suspected image (which will not be permanently stored
- and will be deleted after `PicUrlExpireTime`).
- * @method void setUrl(string $Url) Set URL of a suspected image (which will not be permanently stored
- and will be deleted after `PicUrlExpireTime`).
- * @method array getAreaCoordSet() Obtain Coordinates (pixel) of the detected politically sensitive content or banned icons. The format is [x1, y1, x2, y2], which indicates the coordinates of the top-left and bottom-right corners.
- * @method void setAreaCoordSet(array $AreaCoordSet) Set Coordinates (pixel) of the detected politically sensitive content or banned icons. The format is [x1, y1, x2, y2], which indicates the coordinates of the top-left and bottom-right corners.
- * @method integer getPicUrlExpireTimeStamp() Obtain This field has been disused. Please use `PicUrlExpireTime`.
- * @method void setPicUrlExpireTimeStamp(integer $PicUrlExpireTimeStamp) Set This field has been disused. Please use `PicUrlExpireTime`.
- * @method string getPicUrlExpireTime() Obtain Expiration time of suspected image URL in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setPicUrlExpireTime(string $PicUrlExpireTime) Set Expiration time of suspected image URL in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+<li>sensitive_military: relevant people involved in rule violation.</li>
+ * @method string getUrl() Obtain Suspected image URL (images are not retained permanently and will reach
+Images will be deleted after the PicUrlExpireTime time point).
+ * @method void setUrl(string $Url) Set Suspected image URL (images are not retained permanently and will reach
+Images will be deleted after the PicUrlExpireTime time point).
+ * @method array getAreaCoordSet() Obtain Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
+ * @method void setAreaCoordSet(array $AreaCoordSet) Set Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
+ * @method integer getPicUrlExpireTimeStamp() Obtain Deprecated. Please use PicUrlExpireTime.
+ * @method void setPicUrlExpireTimeStamp(integer $PicUrlExpireTimeStamp) Set Deprecated. Please use PicUrlExpireTime.
+ * @method string getPicUrlExpireTime() Obtain Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setPicUrlExpireTime(string $PicUrlExpireTime) Set Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class MediaContentReviewPoliticalSegmentItem extends AbstractModel
 {
     /**
-     * @var float Start time offset of a suspected segment in seconds.
+     * @var float Time offset of the start of the suspected segment. Unit: second.
      */
     public $StartTimeOffset;
 
     /**
-     * @var float End time offset of a suspected segment in seconds.
+     * @var float End time offset of the suspected segment, in seconds.
      */
     public $EndTimeOffset;
 
     /**
-     * @var float Confidence score for the detected politically sensitive content
+     * @var float Suspected segment score.
      */
     public $Confidence;
 
     /**
-     * @var string Processing suggestion for the detected politically sensitive content. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
+     * @var string Result suggestions for suspected segments involving inappropriate information. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
      */
     public $Suggestion;
 
     /**
-     * @var string Name of the politically sensitive content or banned images
+     * @var string Involves inappropriate information and violative icon names.
      */
     public $Name;
 
     /**
-     * @var string Labels for the detected politically sensitive content. The relationship between the values of this parameter and those of the `LabelSet` parameter in [PoliticalImgReviewTemplateInfo](https://intl.cloud.tencent.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) is as follows:
+     * @var string Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
 violation_photo:
-<li>`violation_photo`: banned images</li>
+<li>violation_photo: Violation icon.</li>
 politician:
-<li>`nation_politician`: state leader of China</li>
-<li>`province_politician`: provincial officials</li>
-<li>`bureau_politician`: bureau-level officials</li>
-<li>`county_politician`: county-level officials</li>
-<li>`rural_politician`: township-level officials</li>
-<li>`sensitive_politician`: politically sensitive people</li>
-<li>`foreign_politician`: state leaders of other countries</li>
+<li>nation_politician: State leaders;</li>
+<li>province_politician: provincial and ministerial leaders;</li>
+<li>bureau_politician: bureau-level official;</li>
+<li>county_politician: county-level official;</li>
+<li>rural_politician: township-level official;</li>
+<li>sensitive_politician: relevant people involved in rule violations;</li>
+<li>foreign_politician: state leaders of other countries.</li>
 entertainment:
-<li>`sensitive_entertainment`: banned people in the entertainment industry</li>
+<li>sensitive_entertainment: banned people in the entertainment industry.</li>
 sport:
-<li>`sensitive_sport`: banned sports celebrities</li>
+<li>sensitive_sport: sports celebrity involved in rule violations.</li>
 entrepreneur:
-<li>`sensitive_entrepreneur`: banned businesspeople</li>
+<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
 scholar:
-<li>sensitive_scholar: banned scholars</li>
+<li>sensitive_scholar: Educational scholar with rule violation.</li>
 celebrity:
-<li>sensitive_celebrity: banned celebrities</li>
-<li>historical_celebrity: banned historical figures</li>
+<li>sensitive_celebrity: rule-violating celebrity;</li>
+<li>historical_celebrity: historic celebrity.</li>
 military:
-<li>sensitive_military: banned people in military</li>
+<li>sensitive_military: relevant people involved in rule violation.</li>
      */
     public $Label;
 
     /**
-     * @var string URL of a suspected image (which will not be permanently stored
- and will be deleted after `PicUrlExpireTime`).
+     * @var string Suspected image URL (images are not retained permanently and will reach
+Images will be deleted after the PicUrlExpireTime time point).
      */
     public $Url;
 
     /**
-     * @var array Coordinates (pixel) of the detected politically sensitive content or banned icons. The format is [x1, y1, x2, y2], which indicates the coordinates of the top-left and bottom-right corners.
+     * @var array Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
      */
     public $AreaCoordSet;
 
     /**
-     * @var integer This field has been disused. Please use `PicUrlExpireTime`.
+     * @var integer Deprecated. Please use PicUrlExpireTime.
      * @deprecated
      */
     public $PicUrlExpireTimeStamp;
 
     /**
-     * @var string Expiration time of suspected image URL in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $PicUrlExpireTime;
 
     /**
-     * @param float $StartTimeOffset Start time offset of a suspected segment in seconds.
-     * @param float $EndTimeOffset End time offset of a suspected segment in seconds.
-     * @param float $Confidence Confidence score for the detected politically sensitive content
-     * @param string $Suggestion Processing suggestion for the detected politically sensitive content. Valid values:
-<li>pass</li>
-<li>review</li>
-<li>block</li>
-     * @param string $Name Name of the politically sensitive content or banned images
-     * @param string $Label Labels for the detected politically sensitive content. The relationship between the values of this parameter and those of the `LabelSet` parameter in [PoliticalImgReviewTemplateInfo](https://intl.cloud.tencent.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) is as follows:
+     * @param float $StartTimeOffset Time offset of the start of the suspected segment. Unit: second.
+     * @param float $EndTimeOffset End time offset of the suspected segment, in seconds.
+     * @param float $Confidence Suspected segment score.
+     * @param string $Suggestion Result suggestions for suspected segments involving inappropriate information. Value range:
+<li>pass.</li>
+<li>review.</li>
+<li>block.</li>
+     * @param string $Name Involves inappropriate information and violative icon names.
+     * @param string $Label Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
 violation_photo:
-<li>`violation_photo`: banned images</li>
+<li>violation_photo: Violation icon.</li>
 politician:
-<li>`nation_politician`: state leader of China</li>
-<li>`province_politician`: provincial officials</li>
-<li>`bureau_politician`: bureau-level officials</li>
-<li>`county_politician`: county-level officials</li>
-<li>`rural_politician`: township-level officials</li>
-<li>`sensitive_politician`: politically sensitive people</li>
-<li>`foreign_politician`: state leaders of other countries</li>
+<li>nation_politician: State leaders;</li>
+<li>province_politician: provincial and ministerial leaders;</li>
+<li>bureau_politician: bureau-level official;</li>
+<li>county_politician: county-level official;</li>
+<li>rural_politician: township-level official;</li>
+<li>sensitive_politician: relevant people involved in rule violations;</li>
+<li>foreign_politician: state leaders of other countries.</li>
 entertainment:
-<li>`sensitive_entertainment`: banned people in the entertainment industry</li>
+<li>sensitive_entertainment: banned people in the entertainment industry.</li>
 sport:
-<li>`sensitive_sport`: banned sports celebrities</li>
+<li>sensitive_sport: sports celebrity involved in rule violations.</li>
 entrepreneur:
-<li>`sensitive_entrepreneur`: banned businesspeople</li>
+<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
 scholar:
-<li>sensitive_scholar: banned scholars</li>
+<li>sensitive_scholar: Educational scholar with rule violation.</li>
 celebrity:
-<li>sensitive_celebrity: banned celebrities</li>
-<li>historical_celebrity: banned historical figures</li>
+<li>sensitive_celebrity: rule-violating celebrity;</li>
+<li>historical_celebrity: historic celebrity.</li>
 military:
-<li>sensitive_military: banned people in military</li>
-     * @param string $Url URL of a suspected image (which will not be permanently stored
- and will be deleted after `PicUrlExpireTime`).
-     * @param array $AreaCoordSet Coordinates (pixel) of the detected politically sensitive content or banned icons. The format is [x1, y1, x2, y2], which indicates the coordinates of the top-left and bottom-right corners.
-     * @param integer $PicUrlExpireTimeStamp This field has been disused. Please use `PicUrlExpireTime`.
-     * @param string $PicUrlExpireTime Expiration time of suspected image URL in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
+<li>sensitive_military: relevant people involved in rule violation.</li>
+     * @param string $Url Suspected image URL (images are not retained permanently and will reach
+Images will be deleted after the PicUrlExpireTime time point).
+     * @param array $AreaCoordSet Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
+     * @param integer $PicUrlExpireTimeStamp Deprecated. Please use PicUrlExpireTime.
+     * @param string $PicUrlExpireTime Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

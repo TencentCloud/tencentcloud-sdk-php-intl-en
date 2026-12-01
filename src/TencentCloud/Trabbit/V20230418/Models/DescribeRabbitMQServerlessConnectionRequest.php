@@ -24,6 +24,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInstanceId(string $InstanceId) Set instance ID		
  * @method string getVirtualHost() Obtain Specifies the vhost name.
  * @method void setVirtualHost(string $VirtualHost) Set Specifies the vhost name.
+ * @method string getSortElement() Obtain Sort by which field. Supported values: channel (number of channels), incoming_bytes (inbound traffic volume), outgoing_bytes (outbound traffic volume).
+ * @method void setSortElement(string $SortElement) Set Sort by which field. Supported values: channel (number of channels), incoming_bytes (inbound traffic volume), outgoing_bytes (outbound traffic volume).
+ * @method string getSortType() Obtain Sorting method: ASC, DESC
+ * @method void setSortType(string $SortType) Set Sorting method: ASC, DESC
+ * @method integer getOffset() Obtain Pagination parameters, started from which data entry
+ * @method void setOffset(integer $Offset) Set Pagination parameters, started from which data entry
+ * @method integer getLimit() Obtain Page size.
+ * @method void setLimit(integer $Limit) Set Page size.
+ * @method string getName() Obtain Connection name fuzzy search
+ * @method void setName(string $Name) Set Connection name fuzzy search
  */
 class DescribeRabbitMQServerlessConnectionRequest extends AbstractModel
 {
@@ -38,8 +48,38 @@ class DescribeRabbitMQServerlessConnectionRequest extends AbstractModel
     public $VirtualHost;
 
     /**
+     * @var string Sort by which field. Supported values: channel (number of channels), incoming_bytes (inbound traffic volume), outgoing_bytes (outbound traffic volume).
+     */
+    public $SortElement;
+
+    /**
+     * @var string Sorting method: ASC, DESC
+     */
+    public $SortType;
+
+    /**
+     * @var integer Pagination parameters, started from which data entry
+     */
+    public $Offset;
+
+    /**
+     * @var integer Page size.
+     */
+    public $Limit;
+
+    /**
+     * @var string Connection name fuzzy search
+     */
+    public $Name;
+
+    /**
      * @param string $InstanceId instance ID		
      * @param string $VirtualHost Specifies the vhost name.
+     * @param string $SortElement Sort by which field. Supported values: channel (number of channels), incoming_bytes (inbound traffic volume), outgoing_bytes (outbound traffic volume).
+     * @param string $SortType Sorting method: ASC, DESC
+     * @param integer $Offset Pagination parameters, started from which data entry
+     * @param integer $Limit Page size.
+     * @param string $Name Connection name fuzzy search
      */
     function __construct()
     {
@@ -60,6 +100,26 @@ class DescribeRabbitMQServerlessConnectionRequest extends AbstractModel
 
         if (array_key_exists("VirtualHost",$param) and $param["VirtualHost"] !== null) {
             $this->VirtualHost = $param["VirtualHost"];
+        }
+
+        if (array_key_exists("SortElement",$param) and $param["SortElement"] !== null) {
+            $this->SortElement = $param["SortElement"];
+        }
+
+        if (array_key_exists("SortType",$param) and $param["SortType"] !== null) {
+            $this->SortType = $param["SortType"];
+        }
+
+        if (array_key_exists("Offset",$param) and $param["Offset"] !== null) {
+            $this->Offset = $param["Offset"];
+        }
+
+        if (array_key_exists("Limit",$param) and $param["Limit"] !== null) {
+            $this->Limit = $param["Limit"];
+        }
+
+        if (array_key_exists("Name",$param) and $param["Name"] !== null) {
+            $this->Name = $param["Name"];
         }
     }
 }

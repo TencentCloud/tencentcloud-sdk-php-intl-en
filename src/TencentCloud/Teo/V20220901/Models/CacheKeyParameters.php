@@ -18,160 +18,84 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Custom Cache Key configuration parameters. The FullURLCache and QueryString parameters are combined. For specific examples, refer to:
-- Retain all query strings. Enable ignore case.
-```
-{
-  "CacheKey": {
-    "FullURLCache": "on",
-    "QueryString": {
-      "Switch": "off"
-    },
-    "IgnoreCase": "on"
-  }
-}
-```
-- Ignore all query strings. Enable ignore case.
-```
-{
-  "CacheKey": {
-    "FullURLCache": "off",
-    "QueryString": {
-      "Switch": "off"
-    },
-    "IgnoreCase": "on"
-  }
-}
-```
-- Retain specified query string parameters. Disable ignore case.
-```
-{
-  "CacheKey": {
-    "FullURLCache": "off",
-    "QueryString": {
-        "Switch": "on",
-        "Action": "includeCustom",
-        "Values": ["name1","name2","name3"]
-    },
-    "IgnoreCase": "off"
-  }
-}
-```
--Query string ignore specified parameters. Disable ignore case.
-```
-{
-  "CacheKey": {
-    "FullURLCache": "off",
-    "QueryString": {
-        "Switch": "on",
-        "Action": "excludeCustom",
-        "Values": ["name1","name2","name3"]
-    },
-    "IgnoreCase": "off"
-  }
-}
-```
+ * Custom Cache Key configuration parameters.
  *
- * @method string getFullURLCache() Obtain Switch for retaining the complete query string. values:.
-<Li>`On`: enable;</li>
-.
-<Li>Off: disable.</li> note: at least one of fullurlcache, ignorecase, header, scheme, or cookie must be configured. this field and querystring.switch must be set simultaneously, but cannot both be on.
- * @method void setFullURLCache(string $FullURLCache) Set Switch for retaining the complete query string. values:.
-<Li>`On`: enable;</li>
-.
-<Li>Off: disable.</li> note: at least one of fullurlcache, ignorecase, header, scheme, or cookie must be configured. this field and querystring.switch must be set simultaneously, but cannot both be on.
- * @method CacheKeyQueryString getQueryString() Obtain Configuration parameter for retaining the query string. this field and fullurlcache must be set simultaneously, but cannot both be on.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setQueryString(CacheKeyQueryString $QueryString) Set Configuration parameter for retaining the query string. this field and fullurlcache must be set simultaneously, but cannot both be on.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method string getIgnoreCase() Obtain Switch for ignoring case. values:.
-<Li>`On`: enable;</li>
-.
-<Li>Off: disable.</li> note: at least one of fullurlcache, ignorecase, header, scheme, or cookie must be configured.
- * @method void setIgnoreCase(string $IgnoreCase) Set Switch for ignoring case. values:.
-<Li>`On`: enable;</li>
-.
-<Li>Off: disable.</li> note: at least one of fullurlcache, ignorecase, header, scheme, or cookie must be configured.
- * @method CacheKeyHeader getHeader() Obtain HTTP request header configuration parameters. at least one of the following configurations must be set: fullurlcache, ignorecase, header, scheme, cookie.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setHeader(CacheKeyHeader $Header) Set HTTP request header configuration parameters. at least one of the following configurations must be set: fullurlcache, ignorecase, header, scheme, cookie.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method string getScheme() Obtain Request protocol switch. valid values:.
-<Li>`On`: enable;</li>
-.
-<Li>Off: disable.</li> note: at least one of fullurlcache, ignorecase, header, scheme, or cookie must be configured.
- * @method void setScheme(string $Scheme) Set Request protocol switch. valid values:.
-<Li>`On`: enable;</li>
-.
-<Li>Off: disable.</li> note: at least one of fullurlcache, ignorecase, header, scheme, or cookie must be configured.
- * @method CacheKeyCookie getCookie() Obtain Cookie configuration parameters. at least one of the following configurations must be set: fullurlcache, ignorecase, header, scheme, cookie.
-Note: this field may return null, which indicates a failure to obtain a valid value.
- * @method void setCookie(CacheKeyCookie $Cookie) Set Cookie configuration parameters. at least one of the following configurations must be set: fullurlcache, ignorecase, header, scheme, cookie.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+ * @method string getFullURLCache() Obtain Switch to retain all query strings. Valid values:
+<li>`on`: Enable;</li>
+<li>off: disabled.</li>Note: At least one configuration must be set for FullURLCache, IgnoreCase, Header, Scheme, and Cookie. This field and QueryString.Switch must be set both at the same time, but they cannot both be on.
+ * @method void setFullURLCache(string $FullURLCache) Set Switch to retain all query strings. Valid values:
+<li>`on`: Enable;</li>
+<li>off: disabled.</li>Note: At least one configuration must be set for FullURLCache, IgnoreCase, Header, Scheme, and Cookie. This field and QueryString.Switch must be set both at the same time, but they cannot both be on.
+ * @method CacheKeyQueryString getQueryString() Obtain Query string reserved configuration parameter. This field and FullURLCache must be set simultaneously, but cannot both be on.
+ * @method void setQueryString(CacheKeyQueryString $QueryString) Set Query string reserved configuration parameter. This field and FullURLCache must be set simultaneously, but cannot both be on.
+ * @method string getIgnoreCase() Obtain Case-insensitive switch. Valid values:
+<li>`on`: Enable;</li>
+<li>off: disabled.</li>Note: Configure at least one of FullURLCache, IgnoreCase, Header, Scheme, and Cookie.
+ * @method void setIgnoreCase(string $IgnoreCase) Set Case-insensitive switch. Valid values:
+<li>`on`: Enable;</li>
+<li>off: disabled.</li>Note: Configure at least one of FullURLCache, IgnoreCase, Header, Scheme, and Cookie.
+ * @method CacheKeyHeader getHeader() Obtain HTTP request header configuration parameters. Set at least one configuration for FullURLCache, IgnoreCase, Header, Scheme, or Cookie.
+ * @method void setHeader(CacheKeyHeader $Header) Set HTTP request header configuration parameters. Set at least one configuration for FullURLCache, IgnoreCase, Header, Scheme, or Cookie.
+ * @method string getScheme() Obtain Request protocol switch. Valid values:
+<li>`on`: Enable;</li>
+<li>off: disabled.</li>Note: Configure at least one of FullURLCache, IgnoreCase, Header, Scheme, and Cookie.
+ * @method void setScheme(string $Scheme) Set Request protocol switch. Valid values:
+<li>`on`: Enable;</li>
+<li>off: disabled.</li>Note: Configure at least one of FullURLCache, IgnoreCase, Header, Scheme, and Cookie.
+ * @method CacheKeyCookie getCookie() Obtain Cookie configuration parameters. Set at least one configuration for FullURLCache, IgnoreCase, Header, Scheme, or Cookie.
+ * @method void setCookie(CacheKeyCookie $Cookie) Set Cookie configuration parameters. Set at least one configuration for FullURLCache, IgnoreCase, Header, Scheme, or Cookie.
  */
 class CacheKeyParameters extends AbstractModel
 {
     /**
-     * @var string Switch for retaining the complete query string. values:.
-<Li>`On`: enable;</li>
-.
-<Li>Off: disable.</li> note: at least one of fullurlcache, ignorecase, header, scheme, or cookie must be configured. this field and querystring.switch must be set simultaneously, but cannot both be on.
+     * @var string Switch to retain all query strings. Valid values:
+<li>`on`: Enable;</li>
+<li>off: disabled.</li>Note: At least one configuration must be set for FullURLCache, IgnoreCase, Header, Scheme, and Cookie. This field and QueryString.Switch must be set both at the same time, but they cannot both be on.
      */
     public $FullURLCache;
 
     /**
-     * @var CacheKeyQueryString Configuration parameter for retaining the query string. this field and fullurlcache must be set simultaneously, but cannot both be on.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var CacheKeyQueryString Query string reserved configuration parameter. This field and FullURLCache must be set simultaneously, but cannot both be on.
      */
     public $QueryString;
 
     /**
-     * @var string Switch for ignoring case. values:.
-<Li>`On`: enable;</li>
-.
-<Li>Off: disable.</li> note: at least one of fullurlcache, ignorecase, header, scheme, or cookie must be configured.
+     * @var string Case-insensitive switch. Valid values:
+<li>`on`: Enable;</li>
+<li>off: disabled.</li>Note: Configure at least one of FullURLCache, IgnoreCase, Header, Scheme, and Cookie.
      */
     public $IgnoreCase;
 
     /**
-     * @var CacheKeyHeader HTTP request header configuration parameters. at least one of the following configurations must be set: fullurlcache, ignorecase, header, scheme, cookie.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var CacheKeyHeader HTTP request header configuration parameters. Set at least one configuration for FullURLCache, IgnoreCase, Header, Scheme, or Cookie.
      */
     public $Header;
 
     /**
-     * @var string Request protocol switch. valid values:.
-<Li>`On`: enable;</li>
-.
-<Li>Off: disable.</li> note: at least one of fullurlcache, ignorecase, header, scheme, or cookie must be configured.
+     * @var string Request protocol switch. Valid values:
+<li>`on`: Enable;</li>
+<li>off: disabled.</li>Note: Configure at least one of FullURLCache, IgnoreCase, Header, Scheme, and Cookie.
      */
     public $Scheme;
 
     /**
-     * @var CacheKeyCookie Cookie configuration parameters. at least one of the following configurations must be set: fullurlcache, ignorecase, header, scheme, cookie.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @var CacheKeyCookie Cookie configuration parameters. Set at least one configuration for FullURLCache, IgnoreCase, Header, Scheme, or Cookie.
      */
     public $Cookie;
 
     /**
-     * @param string $FullURLCache Switch for retaining the complete query string. values:.
-<Li>`On`: enable;</li>
-.
-<Li>Off: disable.</li> note: at least one of fullurlcache, ignorecase, header, scheme, or cookie must be configured. this field and querystring.switch must be set simultaneously, but cannot both be on.
-     * @param CacheKeyQueryString $QueryString Configuration parameter for retaining the query string. this field and fullurlcache must be set simultaneously, but cannot both be on.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param string $IgnoreCase Switch for ignoring case. values:.
-<Li>`On`: enable;</li>
-.
-<Li>Off: disable.</li> note: at least one of fullurlcache, ignorecase, header, scheme, or cookie must be configured.
-     * @param CacheKeyHeader $Header HTTP request header configuration parameters. at least one of the following configurations must be set: fullurlcache, ignorecase, header, scheme, cookie.
-Note: this field may return null, which indicates a failure to obtain a valid value.
-     * @param string $Scheme Request protocol switch. valid values:.
-<Li>`On`: enable;</li>
-.
-<Li>Off: disable.</li> note: at least one of fullurlcache, ignorecase, header, scheme, or cookie must be configured.
-     * @param CacheKeyCookie $Cookie Cookie configuration parameters. at least one of the following configurations must be set: fullurlcache, ignorecase, header, scheme, cookie.
-Note: this field may return null, which indicates a failure to obtain a valid value.
+     * @param string $FullURLCache Switch to retain all query strings. Valid values:
+<li>`on`: Enable;</li>
+<li>off: disabled.</li>Note: At least one configuration must be set for FullURLCache, IgnoreCase, Header, Scheme, and Cookie. This field and QueryString.Switch must be set both at the same time, but they cannot both be on.
+     * @param CacheKeyQueryString $QueryString Query string reserved configuration parameter. This field and FullURLCache must be set simultaneously, but cannot both be on.
+     * @param string $IgnoreCase Case-insensitive switch. Valid values:
+<li>`on`: Enable;</li>
+<li>off: disabled.</li>Note: Configure at least one of FullURLCache, IgnoreCase, Header, Scheme, and Cookie.
+     * @param CacheKeyHeader $Header HTTP request header configuration parameters. Set at least one configuration for FullURLCache, IgnoreCase, Header, Scheme, or Cookie.
+     * @param string $Scheme Request protocol switch. Valid values:
+<li>`on`: Enable;</li>
+<li>off: disabled.</li>Note: Configure at least one of FullURLCache, IgnoreCase, Header, Scheme, and Cookie.
+     * @param CacheKeyCookie $Cookie Cookie configuration parameters. Set at least one configuration for FullURLCache, IgnoreCase, Header, Scheme, or Cookie.
      */
     function __construct()
     {

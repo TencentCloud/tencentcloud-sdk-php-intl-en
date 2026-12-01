@@ -18,40 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input of media file composing task.
+ * Input of a media file creation task.
  *
- * @method array getTracks() Obtain List of input media tracks, i.e., information of multiple tracks composed of video, audio, image, and other materials.
- * @method void setTracks(array $Tracks) Set List of input media tracks, i.e., information of multiple tracks composed of video, audio, image, and other materials.
- * @method Canvas getCanvas() Obtain Canvas used for composing video file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setCanvas(Canvas $Canvas) Set Canvas used for composing video file.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method ComposeMediaOutput getOutput() Obtain Information of output media file.
- * @method void setOutput(ComposeMediaOutput $Output) Set Information of output media file.
+ * @method array getTracks() Obtain Input media track list, including multiple track information composed of materials such as video, audio, and image.
+ * @method void setTracks(array $Tracks) Set Input media track list, including multiple track information composed of materials such as video, audio, and image.
+ * @method Canvas getCanvas() Obtain Canvas used when making video files.
+ * @method void setCanvas(Canvas $Canvas) Set Canvas used when making video files.
+ * @method ComposeMediaOutput getOutput() Obtain Output media file information.
+ * @method void setOutput(ComposeMediaOutput $Output) Set Output media file information.
  */
 class ComposeMediaTaskInput extends AbstractModel
 {
     /**
-     * @var array List of input media tracks, i.e., information of multiple tracks composed of video, audio, image, and other materials.
+     * @var array Input media track list, including multiple track information composed of materials such as video, audio, and image.
      */
     public $Tracks;
 
     /**
-     * @var Canvas Canvas used for composing video file.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var Canvas Canvas used when making video files.
      */
     public $Canvas;
 
     /**
-     * @var ComposeMediaOutput Information of output media file.
+     * @var ComposeMediaOutput Output media file information.
      */
     public $Output;
 
     /**
-     * @param array $Tracks List of input media tracks, i.e., information of multiple tracks composed of video, audio, image, and other materials.
-     * @param Canvas $Canvas Canvas used for composing video file.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param ComposeMediaOutput $Output Information of output media file.
+     * @param array $Tracks Input media track list, including multiple track information composed of materials such as video, audio, and image.
+     * @param Canvas $Canvas Canvas used when making video files.
+     * @param ComposeMediaOutput $Output Output media file information.
      */
     function __construct()
     {

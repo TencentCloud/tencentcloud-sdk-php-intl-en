@@ -18,44 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * AI-based sample management - face information failed to be processed.
+ * AI sample management, face information that failed processing
  *
- * @method integer getIndex() Obtain It corresponds to incorrect image subscripts in the `FaceContents` input parameter, starting from 0.
- * @method void setIndex(integer $Index) Set It corresponds to incorrect image subscripts in the `FaceContents` input parameter, starting from 0.
- * @method integer getErrCode() Obtain Error code. Valid values:
+ * @method integer getIndex() Obtain Incorrect image subscript in the input parameter FaceContents, starting from 0.
+ * @method void setIndex(integer $Index) Set Incorrect image subscript in the input parameter FaceContents, starting from 0.
+ * @method integer getErrCode() Obtain Error code. Value:
 <li>0: success;</li>
-<li>Other values: failure.</li>
- * @method void setErrCode(integer $ErrCode) Set Error code. Valid values:
+<li>Other: failure.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code. Value:
 <li>0: success;</li>
-<li>Other values: failure.</li>
- * @method string getMessage() Obtain Error message.
- * @method void setMessage(string $Message) Set Error message.
+<li>Other: failure.</li>
+ * @method string getMessage() Obtain Error description.
+ * @method void setMessage(string $Message) Set Error description.
  */
 class AiSampleFailFaceInfo extends AbstractModel
 {
     /**
-     * @var integer It corresponds to incorrect image subscripts in the `FaceContents` input parameter, starting from 0.
+     * @var integer Incorrect image subscript in the input parameter FaceContents, starting from 0.
      */
     public $Index;
 
     /**
-     * @var integer Error code. Valid values:
+     * @var integer Error code. Value:
 <li>0: success;</li>
-<li>Other values: failure.</li>
+<li>Other: failure.</li>
      */
     public $ErrCode;
 
     /**
-     * @var string Error message.
+     * @var string Error description.
      */
     public $Message;
 
     /**
-     * @param integer $Index It corresponds to incorrect image subscripts in the `FaceContents` input parameter, starting from 0.
-     * @param integer $ErrCode Error code. Valid values:
+     * @param integer $Index Incorrect image subscript in the input parameter FaceContents, starting from 0.
+     * @param integer $ErrCode Error code. Value:
 <li>0: success;</li>
-<li>Other values: failure.</li>
-     * @param string $Message Error message.
+<li>Other: failure.</li>
+     * @param string $Message Error description.
      */
     function __construct()
     {

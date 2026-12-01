@@ -20,50 +20,68 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateCfsRule request structure.
  *
- * @method string getPGroupId() Obtain Permission group ID
- * @method void setPGroupId(string $PGroupId) Set Permission group ID
- * @method string getAuthClientIp() Obtain You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
- * @method void setAuthClientIp(string $AuthClientIp) Set You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
- * @method integer getPriority() Obtain Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
- * @method void setPriority(integer $Priority) Set Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
- * @method string getRWPermission() Obtain Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
- * @method void setRWPermission(string $RWPermission) Set Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
- * @method string getUserPermission() Obtain User permission. Valid values: all_squash, no_all_squash, root_squash, no_root_squash. Specifically, all_squash: any visiting user will be mapped to an anonymous user or user group; no_all_squash: a visiting user will be first matched with a local user, and if the match fails, it will be mapped to an anonymous user or user group; root_squash: a visiting root user will be mapped to an anonymous user or user group; no_root_squash: a visiting root user will be allowed to maintain root account permissions. Default value: root_squash.
- * @method void setUserPermission(string $UserPermission) Set User permission. Valid values: all_squash, no_all_squash, root_squash, no_root_squash. Specifically, all_squash: any visiting user will be mapped to an anonymous user or user group; no_all_squash: a visiting user will be first matched with a local user, and if the match fails, it will be mapped to an anonymous user or user group; root_squash: a visiting root user will be mapped to an anonymous user or user group; no_root_squash: a visiting root user will be allowed to maintain root account permissions. Default value: root_squash.
+ * @method string getPGroupId() Obtain Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+ * @method void setPGroupId(string $PGroupId) Set Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+ * @method string getAuthClientIp() Obtain Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
+ * @method void setAuthClientIp(string $AuthClientIp) Set Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
+ * @method integer getPriority() Obtain Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
+ * @method void setPriority(integer $Priority) Set Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
+ * @method string getRWPermission() Obtain Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
+ * @method void setRWPermission(string $RWPermission) Set Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
+ * @method string getUserPermission() Obtain User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root) are mapped to anonymous users or user groups.
+no_all_squash: All access users (including root) retain their original UID/GID information.
+root_squash: Maps the root user to an anonymous user or user group, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as no_all_squash. All access users (including root) retain their original UID/GID information.
+
+ * @method void setUserPermission(string $UserPermission) Set User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root) are mapped to anonymous users or user groups.
+no_all_squash: All access users (including root) retain their original UID/GID information.
+root_squash: Maps the root user to an anonymous user or user group, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as no_all_squash. All access users (including root) retain their original UID/GID information.
  */
 class CreateCfsRuleRequest extends AbstractModel
 {
     /**
-     * @var string Permission group ID
+     * @var string Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
      */
     public $PGroupId;
 
     /**
-     * @var string You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
+     * @var string Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
      */
     public $AuthClientIp;
 
     /**
-     * @var integer Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+     * @var integer Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
      */
     public $Priority;
 
     /**
-     * @var string Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
+     * @var string Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
      */
     public $RWPermission;
 
     /**
-     * @var string User permission. Valid values: all_squash, no_all_squash, root_squash, no_root_squash. Specifically, all_squash: any visiting user will be mapped to an anonymous user or user group; no_all_squash: a visiting user will be first matched with a local user, and if the match fails, it will be mapped to an anonymous user or user group; root_squash: a visiting root user will be mapped to an anonymous user or user group; no_root_squash: a visiting root user will be allowed to maintain root account permissions. Default value: root_squash.
+     * @var string User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root) are mapped to anonymous users or user groups.
+no_all_squash: All access users (including root) retain their original UID/GID information.
+root_squash: Maps the root user to an anonymous user or user group, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as no_all_squash. All access users (including root) retain their original UID/GID information.
+
      */
     public $UserPermission;
 
     /**
-     * @param string $PGroupId Permission group ID
-     * @param string $AuthClientIp You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
-     * @param integer $Priority Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
-     * @param string $RWPermission Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
-     * @param string $UserPermission User permission. Valid values: all_squash, no_all_squash, root_squash, no_root_squash. Specifically, all_squash: any visiting user will be mapped to an anonymous user or user group; no_all_squash: a visiting user will be first matched with a local user, and if the match fails, it will be mapped to an anonymous user or user group; root_squash: a visiting root user will be mapped to an anonymous user or user group; no_root_squash: a visiting root user will be allowed to maintain root account permissions. Default value: root_squash.
+     * @param string $PGroupId Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+     * @param string $AuthClientIp Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
+     * @param integer $Priority Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
+     * @param string $RWPermission Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
+     * @param string $UserPermission User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root) are mapped to anonymous users or user groups.
+no_all_squash: All access users (including root) retain their original UID/GID information.
+root_squash: Maps the root user to an anonymous user or user group, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as no_all_squash. All access users (including root) retain their original UID/GID information.
      */
     function __construct()
     {

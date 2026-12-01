@@ -18,84 +18,28 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The execution result of a scheme.
+ * Output of the orchestration task
  *
- * @method string getActivityType() Obtain Atomic task type.
-<Li>Transcode: transcoding.</li>.
-<Li>SampleSnapshot: specifies sampled screenshot taking.</li>.
-<Li>AnimatedGraphics: specifies the animated image.</li>.
-<Li>SnapshotByTimeOffset: specifies time point screenshot taking.</li>.
-<Li>ImageSprites: specifies the sprite sheet.</li>.
-<Li>AdaptiveDynamicStreaming: adaptive bitrate streaming.</li>.
-<Li>AiContentReview: specifies content moderation.</li>.
-<Li>AIRecognition: intelligent identification.</li>.
-<Li>AIAnalysis: specifies ai analysis.</li>.
-<li>AiQualityControl: media quality inspection</li>
-
-<Li>SmartSubtitles: smart subtitle</li>
-
-<Li>SmartErase: smart erasure.</li>.
- * @method void setActivityType(string $ActivityType) Set Atomic task type.
-<Li>Transcode: transcoding.</li>.
-<Li>SampleSnapshot: specifies sampled screenshot taking.</li>.
-<Li>AnimatedGraphics: specifies the animated image.</li>.
-<Li>SnapshotByTimeOffset: specifies time point screenshot taking.</li>.
-<Li>ImageSprites: specifies the sprite sheet.</li>.
-<Li>AdaptiveDynamicStreaming: adaptive bitrate streaming.</li>.
-<Li>AiContentReview: specifies content moderation.</li>.
-<Li>AIRecognition: intelligent identification.</li>.
-<Li>AIAnalysis: specifies ai analysis.</li>.
-<li>AiQualityControl: media quality inspection</li>
-
-<Li>SmartSubtitles: smart subtitle</li>
-
-<Li>SmartErase: smart erasure.</li>.
- * @method ActivityResItem getActivityResItem() Obtain The execution results of the subtasks of the scheme.
- * @method void setActivityResItem(ActivityResItem $ActivityResItem) Set The execution results of the subtasks of the scheme.
+ * @method string getActivityType() Obtain <p>Atomic task type.</p><li>Transcode: Transcoding.</li><li>SampleSnapshot: Sampled screenshot.</li><li>AnimatedGraphics: Animated image.</li><li>SnapshotByTimeOffset: Time point screenshot.</li><li>ImageSprites: Sprite sheet.</li><li>AdaptiveDynamicStreaming: Adaptive bitrate stream.</li><li>AiContentReview: Content review.</li><li>AIRecognition: Intelligent recognition.</li><li>AIAnalysis: Intelligent analysis.</li><li>AiQualityControl: Media quality inspection.</li><li>SmartSubtitles: Smart subtitle.</li><li>SmartErase: Smart erasing.</li><li>Dubbing: AI dubbing.</li>
+ * @method void setActivityType(string $ActivityType) Set <p>Atomic task type.</p><li>Transcode: Transcoding.</li><li>SampleSnapshot: Sampled screenshot.</li><li>AnimatedGraphics: Animated image.</li><li>SnapshotByTimeOffset: Time point screenshot.</li><li>ImageSprites: Sprite sheet.</li><li>AdaptiveDynamicStreaming: Adaptive bitrate stream.</li><li>AiContentReview: Content review.</li><li>AIRecognition: Intelligent recognition.</li><li>AIAnalysis: Intelligent analysis.</li><li>AiQualityControl: Media quality inspection.</li><li>SmartSubtitles: Smart subtitle.</li><li>SmartErase: Smart erasing.</li><li>Dubbing: AI dubbing.</li>
+ * @method ActivityResItem getActivityResItem() Obtain <p>Output of the atomic task.</p>
+ * @method void setActivityResItem(ActivityResItem $ActivityResItem) Set <p>Output of the atomic task.</p>
  */
 class ActivityResult extends AbstractModel
 {
     /**
-     * @var string Atomic task type.
-<Li>Transcode: transcoding.</li>.
-<Li>SampleSnapshot: specifies sampled screenshot taking.</li>.
-<Li>AnimatedGraphics: specifies the animated image.</li>.
-<Li>SnapshotByTimeOffset: specifies time point screenshot taking.</li>.
-<Li>ImageSprites: specifies the sprite sheet.</li>.
-<Li>AdaptiveDynamicStreaming: adaptive bitrate streaming.</li>.
-<Li>AiContentReview: specifies content moderation.</li>.
-<Li>AIRecognition: intelligent identification.</li>.
-<Li>AIAnalysis: specifies ai analysis.</li>.
-<li>AiQualityControl: media quality inspection</li>
-
-<Li>SmartSubtitles: smart subtitle</li>
-
-<Li>SmartErase: smart erasure.</li>.
+     * @var string <p>Atomic task type.</p><li>Transcode: Transcoding.</li><li>SampleSnapshot: Sampled screenshot.</li><li>AnimatedGraphics: Animated image.</li><li>SnapshotByTimeOffset: Time point screenshot.</li><li>ImageSprites: Sprite sheet.</li><li>AdaptiveDynamicStreaming: Adaptive bitrate stream.</li><li>AiContentReview: Content review.</li><li>AIRecognition: Intelligent recognition.</li><li>AIAnalysis: Intelligent analysis.</li><li>AiQualityControl: Media quality inspection.</li><li>SmartSubtitles: Smart subtitle.</li><li>SmartErase: Smart erasing.</li><li>Dubbing: AI dubbing.</li>
      */
     public $ActivityType;
 
     /**
-     * @var ActivityResItem The execution results of the subtasks of the scheme.
+     * @var ActivityResItem <p>Output of the atomic task.</p>
      */
     public $ActivityResItem;
 
     /**
-     * @param string $ActivityType Atomic task type.
-<Li>Transcode: transcoding.</li>.
-<Li>SampleSnapshot: specifies sampled screenshot taking.</li>.
-<Li>AnimatedGraphics: specifies the animated image.</li>.
-<Li>SnapshotByTimeOffset: specifies time point screenshot taking.</li>.
-<Li>ImageSprites: specifies the sprite sheet.</li>.
-<Li>AdaptiveDynamicStreaming: adaptive bitrate streaming.</li>.
-<Li>AiContentReview: specifies content moderation.</li>.
-<Li>AIRecognition: intelligent identification.</li>.
-<Li>AIAnalysis: specifies ai analysis.</li>.
-<li>AiQualityControl: media quality inspection</li>
-
-<Li>SmartSubtitles: smart subtitle</li>
-
-<Li>SmartErase: smart erasure.</li>.
-     * @param ActivityResItem $ActivityResItem The execution results of the subtasks of the scheme.
+     * @param string $ActivityType <p>Atomic task type.</p><li>Transcode: Transcoding.</li><li>SampleSnapshot: Sampled screenshot.</li><li>AnimatedGraphics: Animated image.</li><li>SnapshotByTimeOffset: Time point screenshot.</li><li>ImageSprites: Sprite sheet.</li><li>AdaptiveDynamicStreaming: Adaptive bitrate stream.</li><li>AiContentReview: Content review.</li><li>AIRecognition: Intelligent recognition.</li><li>AIAnalysis: Intelligent analysis.</li><li>AiQualityControl: Media quality inspection.</li><li>SmartSubtitles: Smart subtitle.</li><li>SmartErase: Smart erasing.</li><li>Dubbing: AI dubbing.</li>
+     * @param ActivityResItem $ActivityResItem <p>Output of the atomic task.</p>
      */
     function __construct()
     {

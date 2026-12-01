@@ -18,156 +18,164 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Sub-account details
  *
- * @method integer getID() Obtain 
- * @method void setID(integer $ID) Set 
- * @method string getAppID() Obtain 
- * @method void setAppID(string $AppID) Set 
- * @method string getUin() Obtain 
- * @method void setUin(string $Uin) Set 
- * @method string getNickName() Obtain 
- * @method void setNickName(string $NickName) Set 
- * @method string getOwnerAppID() Obtain 
- * @method void setOwnerAppID(string $OwnerAppID) Set 
- * @method string getOwnerUin() Obtain 
- * @method void setOwnerUin(string $OwnerUin) Set 
- * @method string getOwnerNickName() Obtain 
- * @method void setOwnerNickName(string $OwnerNickName) Set 
- * @method string getOwnerMemberID() Obtain 
- * @method void setOwnerMemberID(string $OwnerMemberID) Set 
- * @method integer getCloudType() Obtain 
- * @method void setCloudType(integer $CloudType) Set 
- * @method integer getServiceCount() Obtain 
- * @method void setServiceCount(integer $ServiceCount) Set 
- * @method integer getInterfaceCount() Obtain 
- * @method void setInterfaceCount(integer $InterfaceCount) Set 
- * @method integer getAssetCount() Obtain 
- * @method void setAssetCount(integer $AssetCount) Set 
- * @method integer getLogCount() Obtain 
- * @method void setLogCount(integer $LogCount) Set 
- * @method integer getConfigRiskCount() Obtain 
- * @method void setConfigRiskCount(integer $ConfigRiskCount) Set 
- * @method integer getActionRiskCount() Obtain 
- * @method void setActionRiskCount(integer $ActionRiskCount) Set 
- * @method boolean getIsAccessCloudAudit() Obtain 
- * @method void setIsAccessCloudAudit(boolean $IsAccessCloudAudit) Set 
- * @method boolean getIsAccessCheck() Obtain 
- * @method void setIsAccessCheck(boolean $IsAccessCheck) Set 
- * @method boolean getIsAccessUeba() Obtain 
- * @method void setIsAccessUeba(boolean $IsAccessUeba) Set 
+ * @method integer getID() Obtain <p>Primary key ID, no business significance, used only as a unique key</p>
+ * @method void setID(integer $ID) Set <p>Primary key ID, no business significance, used only as a unique key</p>
+ * @method string getAppID() Obtain <p>Sub-account Appid</p>
+ * @method void setAppID(string $AppID) Set <p>Sub-account Appid</p>
+ * @method string getUin() Obtain <p>Sub-account UIn</p>
+ * @method void setUin(string $Uin) Set <p>Sub-account UIn</p>
+ * @method string getNickName() Obtain <p>Sub-account name</p>
+ * @method void setNickName(string $NickName) Set <p>Sub-account name</p>
+ * @method string getOwnerAppID() Obtain <p>Root Account Appid</p>
+ * @method void setOwnerAppID(string $OwnerAppID) Set <p>Root Account Appid</p>
+ * @method string getOwnerUin() Obtain <p>Root account Uin</p>
+ * @method void setOwnerUin(string $OwnerUin) Set <p>Root account Uin</p>
+ * @method string getOwnerNickName() Obtain <p>Root account name</p>
+ * @method void setOwnerNickName(string $OwnerNickName) Set <p>Root account name</p>
+ * @method string getOwnerMemberID() Obtain <p>memberId information belonging to main account</p>
+ * @method void setOwnerMemberID(string $OwnerMemberID) Set <p>memberId information belonging to main account</p>
+ * @method integer getCloudType() Obtain <p>Account type. 0: Tencent Cloud account; 1: AWS account</p>
+ * @method void setCloudType(integer $CloudType) Set <p>Account type. 0: Tencent Cloud account; 1: AWS account</p>
+ * @method integer getServiceCount() Obtain <p>Number of accessible services</p>
+ * @method void setServiceCount(integer $ServiceCount) Set <p>Number of accessible services</p>
+ * @method integer getInterfaceCount() Obtain <p>Number of accessible APIs</p>
+ * @method void setInterfaceCount(integer $InterfaceCount) Set <p>Number of accessible APIs</p>
+ * @method integer getAssetCount() Obtain <p>Number of accessible resources</p>
+ * @method void setAssetCount(integer $AssetCount) Set <p>Number of accessible resources</p>
+ * @method integer getLogCount() Obtain <p>Number of access/behavior logs</p>
+ * @method void setLogCount(integer $LogCount) Set <p>Number of access/behavior logs</p>
+ * @method integer getConfigRiskCount() Obtain <p>Permission configuration risk</p>
+ * @method void setConfigRiskCount(integer $ConfigRiskCount) Set <p>Permission configuration risk</p>
+ * @method integer getActionRiskCount() Obtain <p>Dangerous behavior alarm</p>
+ * @method void setActionRiskCount(integer $ActionRiskCount) Set <p>Dangerous behavior alarm</p>
+ * @method boolean getIsAccessCloudAudit() Obtain <p>Whether to access operation audit log</p>
+ * @method void setIsAccessCloudAudit(boolean $IsAccessCloudAudit) Set <p>Whether to access operation audit log</p>
+ * @method boolean getIsAccessCheck() Obtain <p>Whether to configure a security check for risks</p>
+ * @method void setIsAccessCheck(boolean $IsAccessCheck) Set <p>Whether to configure a security check for risks</p>
+ * @method boolean getIsAccessUeba() Obtain <p>Whether to configure a user behavior management policy</p>
+ * @method void setIsAccessUeba(boolean $IsAccessUeba) Set <p>Whether to configure a user behavior management policy</p>
+ * @method integer getCreateTime() Obtain <p>Creation time (Unix timestamp).</p>
+ * @method void setCreateTime(integer $CreateTime) Set <p>Creation time (Unix timestamp).</p>
  */
 class SubUserInfo extends AbstractModel
 {
     /**
-     * @var integer 
+     * @var integer <p>Primary key ID, no business significance, used only as a unique key</p>
      */
     public $ID;
 
     /**
-     * @var string 
+     * @var string <p>Sub-account Appid</p>
      */
     public $AppID;
 
     /**
-     * @var string 
+     * @var string <p>Sub-account UIn</p>
      */
     public $Uin;
 
     /**
-     * @var string 
+     * @var string <p>Sub-account name</p>
      */
     public $NickName;
 
     /**
-     * @var string 
+     * @var string <p>Root Account Appid</p>
      */
     public $OwnerAppID;
 
     /**
-     * @var string 
+     * @var string <p>Root account Uin</p>
      */
     public $OwnerUin;
 
     /**
-     * @var string 
+     * @var string <p>Root account name</p>
      */
     public $OwnerNickName;
 
     /**
-     * @var string 
+     * @var string <p>memberId information belonging to main account</p>
      */
     public $OwnerMemberID;
 
     /**
-     * @var integer 
+     * @var integer <p>Account type. 0: Tencent Cloud account; 1: AWS account</p>
      */
     public $CloudType;
 
     /**
-     * @var integer 
+     * @var integer <p>Number of accessible services</p>
      */
     public $ServiceCount;
 
     /**
-     * @var integer 
+     * @var integer <p>Number of accessible APIs</p>
      */
     public $InterfaceCount;
 
     /**
-     * @var integer 
+     * @var integer <p>Number of accessible resources</p>
      */
     public $AssetCount;
 
     /**
-     * @var integer 
+     * @var integer <p>Number of access/behavior logs</p>
      */
     public $LogCount;
 
     /**
-     * @var integer 
+     * @var integer <p>Permission configuration risk</p>
      */
     public $ConfigRiskCount;
 
     /**
-     * @var integer 
+     * @var integer <p>Dangerous behavior alarm</p>
      */
     public $ActionRiskCount;
 
     /**
-     * @var boolean 
+     * @var boolean <p>Whether to access operation audit log</p>
      */
     public $IsAccessCloudAudit;
 
     /**
-     * @var boolean 
+     * @var boolean <p>Whether to configure a security check for risks</p>
      */
     public $IsAccessCheck;
 
     /**
-     * @var boolean 
+     * @var boolean <p>Whether to configure a user behavior management policy</p>
      */
     public $IsAccessUeba;
 
     /**
-     * @param integer $ID 
-     * @param string $AppID 
-     * @param string $Uin 
-     * @param string $NickName 
-     * @param string $OwnerAppID 
-     * @param string $OwnerUin 
-     * @param string $OwnerNickName 
-     * @param string $OwnerMemberID 
-     * @param integer $CloudType 
-     * @param integer $ServiceCount 
-     * @param integer $InterfaceCount 
-     * @param integer $AssetCount 
-     * @param integer $LogCount 
-     * @param integer $ConfigRiskCount 
-     * @param integer $ActionRiskCount 
-     * @param boolean $IsAccessCloudAudit 
-     * @param boolean $IsAccessCheck 
-     * @param boolean $IsAccessUeba 
+     * @var integer <p>Creation time (Unix timestamp).</p>
+     */
+    public $CreateTime;
+
+    /**
+     * @param integer $ID <p>Primary key ID, no business significance, used only as a unique key</p>
+     * @param string $AppID <p>Sub-account Appid</p>
+     * @param string $Uin <p>Sub-account UIn</p>
+     * @param string $NickName <p>Sub-account name</p>
+     * @param string $OwnerAppID <p>Root Account Appid</p>
+     * @param string $OwnerUin <p>Root account Uin</p>
+     * @param string $OwnerNickName <p>Root account name</p>
+     * @param string $OwnerMemberID <p>memberId information belonging to main account</p>
+     * @param integer $CloudType <p>Account type. 0: Tencent Cloud account; 1: AWS account</p>
+     * @param integer $ServiceCount <p>Number of accessible services</p>
+     * @param integer $InterfaceCount <p>Number of accessible APIs</p>
+     * @param integer $AssetCount <p>Number of accessible resources</p>
+     * @param integer $LogCount <p>Number of access/behavior logs</p>
+     * @param integer $ConfigRiskCount <p>Permission configuration risk</p>
+     * @param integer $ActionRiskCount <p>Dangerous behavior alarm</p>
+     * @param boolean $IsAccessCloudAudit <p>Whether to access operation audit log</p>
+     * @param boolean $IsAccessCheck <p>Whether to configure a security check for risks</p>
+     * @param boolean $IsAccessUeba <p>Whether to configure a user behavior management policy</p>
+     * @param integer $CreateTime <p>Creation time (Unix timestamp).</p>
      */
     function __construct()
     {
@@ -252,6 +260,10 @@ class SubUserInfo extends AbstractModel
 
         if (array_key_exists("IsAccessUeba",$param) and $param["IsAccessUeba"] !== null) {
             $this->IsAccessUeba = $param["IsAccessUeba"];
+        }
+
+        if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {
+            $this->CreateTime = $param["CreateTime"];
         }
     }
 }

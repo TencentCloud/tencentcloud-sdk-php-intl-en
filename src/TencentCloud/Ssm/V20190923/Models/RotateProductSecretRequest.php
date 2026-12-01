@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RotateProductSecret request structure.
  *
- * @method string getSecretName() Obtain Name of the credential to be rotated.
- * @method void setSecretName(string $SecretName) Set Name of the credential to be rotated.
+ * @method string getSecretName() Obtain Name of the credential to rotate.
+ * @method void setSecretName(string $SecretName) Set Name of the credential to rotate.
  */
 class RotateProductSecretRequest extends AbstractModel
 {
     /**
-     * @var string Name of the credential to be rotated.
+     * @var string Name of the credential to rotate.
      */
     public $SecretName;
 
     /**
-     * @param string $SecretName Name of the credential to be rotated.
+     * @param string $SecretName Name of the credential to rotate.
      */
     function __construct()
     {

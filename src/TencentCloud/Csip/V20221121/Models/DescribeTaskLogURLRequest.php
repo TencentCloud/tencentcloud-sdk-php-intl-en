@@ -20,34 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeTaskLogURL request structure.
  *
- * @method integer getType() Obtain Type of the task. `0`: Preview; `1`: Download
- * @method void setType(integer $Type) Set Type of the task. `0`: Preview; `1`: Download
- * @method array getReportItemKeyList() Obtain List of task report IDs
- * @method void setReportItemKeyList(array $ReportItemKeyList) Set List of task report IDs
- * @method array getReportTaskIdList() Obtain List of task IDs in the report
- * @method void setReportTaskIdList(array $ReportTaskIdList) Set List of task IDs in the report
+ * @method integer getType() Obtain 0: Preview; 1: Download
+ * @method void setType(integer $Type) Set 0: Preview; 1: Download
+ * @method array getMemberId() Obtain Group Account Member ID
+ * @method void setMemberId(array $MemberId) Set Group Account Member ID
+ * @method array getReportItemKeyList() Obtain Task Report ID List
+ * @method void setReportItemKeyList(array $ReportItemKeyList) Set Task Report ID List
+ * @method array getReportTaskIdList() Obtain List of Task IDs in the Report
+ * @method void setReportTaskIdList(array $ReportTaskIdList) Set List of Task IDs in the Report
  */
 class DescribeTaskLogURLRequest extends AbstractModel
 {
     /**
-     * @var integer Type of the task. `0`: Preview; `1`: Download
+     * @var integer 0: Preview; 1: Download
      */
     public $Type;
 
     /**
-     * @var array List of task report IDs
+     * @var array Group Account Member ID
+     */
+    public $MemberId;
+
+    /**
+     * @var array Task Report ID List
      */
     public $ReportItemKeyList;
 
     /**
-     * @var array List of task IDs in the report
+     * @var array List of Task IDs in the Report
      */
     public $ReportTaskIdList;
 
     /**
-     * @param integer $Type Type of the task. `0`: Preview; `1`: Download
-     * @param array $ReportItemKeyList List of task report IDs
-     * @param array $ReportTaskIdList List of task IDs in the report
+     * @param integer $Type 0: Preview; 1: Download
+     * @param array $MemberId Group Account Member ID
+     * @param array $ReportItemKeyList Task Report ID List
+     * @param array $ReportTaskIdList List of Task IDs in the Report
      */
     function __construct()
     {
@@ -64,6 +72,10 @@ class DescribeTaskLogURLRequest extends AbstractModel
         }
         if (array_key_exists("Type",$param) and $param["Type"] !== null) {
             $this->Type = $param["Type"];
+        }
+
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
         }
 
         if (array_key_exists("ReportItemKeyList",$param) and $param["ReportItemKeyList"] !== null) {

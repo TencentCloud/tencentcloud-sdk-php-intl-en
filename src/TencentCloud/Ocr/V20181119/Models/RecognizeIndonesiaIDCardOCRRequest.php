@@ -20,80 +20,81 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RecognizeIndonesiaIDCardOCR request structure.
  *
- * @method string getImageBase64() Obtain The Base64-encoded value of an image.
-Supported image formats: PNG, JPG, and JPEG. GIF is currently not supported.
-Supported image size: The downloaded image after Base64 encoding can be up to 7 MB. The download time of the image cannot exceed 3s.
-Either the `ImageUrl` or `ImageBase64` of the image must be provided. If both are provided, only `ImageUrl` will be used.
- * @method void setImageBase64(string $ImageBase64) Set The Base64-encoded value of an image.
-Supported image formats: PNG, JPG, and JPEG. GIF is currently not supported.
-Supported image size: The downloaded image after Base64 encoding can be up to 7 MB. The download time of the image cannot exceed 3s.
-Either the `ImageUrl` or `ImageBase64` of the image must be provided. If both are provided, only `ImageUrl` will be used.
- * @method string getImageUrl() Obtain The URL of the image.
-Supported image formats: PNG, JPG, and JPEG. GIF is currently not supported.
-Supported image size: The downloaded image after Base64 encoding can be up to 7 MB. The download time of the image cannot exceed 3s.
+ * @method string getImageBase64() Obtain The Base64 value of the image. Supported image formats: PNG, JPG, JPEG. GIF format is not currently supported. Supported image size: the downloaded image after Base64 encoding is no more than 2M. Image download time is not more than 3 seconds. Either ImageUrl or ImageBase64 must be provided. If both are provided, only use ImageUrl.
+ * @method void setImageBase64(string $ImageBase64) Set The Base64 value of the image. Supported image formats: PNG, JPG, JPEG. GIF format is not currently supported. Supported image size: the downloaded image after Base64 encoding is no more than 2M. Image download time is not more than 3 seconds. Either ImageUrl or ImageBase64 must be provided. If both are provided, only use ImageUrl.
+ * @method string getImageUrl() Obtain The Url address of the image. 
+Supported image formats: PNG, JPG, JPEG. GIF format is not currently supported. 
+Supported image size: the downloaded image after Base64 encoding is no more than 2M. Image download time is no more than 3 seconds. 
 We recommend that you store the image in Tencent Cloud for higher download speed and stability.
 For a non-Tencent Cloud URL, the download speed and stability may be affected.
- * @method void setImageUrl(string $ImageUrl) Set The URL of the image.
-Supported image formats: PNG, JPG, and JPEG. GIF is currently not supported.
-Supported image size: The downloaded image after Base64 encoding can be up to 7 MB. The download time of the image cannot exceed 3s.
+ * @method void setImageUrl(string $ImageUrl) Set The Url address of the image. 
+Supported image formats: PNG, JPG, JPEG. GIF format is not currently supported. 
+Supported image size: the downloaded image after Base64 encoding is no more than 2M. Image download time is no more than 3 seconds. 
 We recommend that you store the image in Tencent Cloud for higher download speed and stability.
 For a non-Tencent Cloud URL, the download speed and stability may be affected.
- * @method boolean getReturnHeadImage() Obtain Whether to return the identity photo.
- * @method void setReturnHeadImage(boolean $ReturnHeadImage) Set Whether to return the identity photo.
- * @method string getScene() Obtain The scene, which defaults to `V1`.
-Valid values:
+ * @method boolean getReturnHeadImage() Obtain Whether to return the portrait photo.
+If selected true, image restrictions are: Image size after encoding must not exceed 2M, jpg format long side pixel cannot exceed 4000, other formats image long edge pixel maximum of 2000. Short side pixel of all format images not less than 64.
+Support PNG, jpg, JPEG, BMP, no support for GIF images.
+If portrait matting fails, return an empty string.
+ * @method void setReturnHeadImage(boolean $ReturnHeadImage) Set Whether to return the portrait photo.
+If selected true, image restrictions are: Image size after encoding must not exceed 2M, jpg format long side pixel cannot exceed 4000, other formats image long edge pixel maximum of 2000. Short side pixel of all format images not less than 64.
+Support PNG, jpg, JPEG, BMP, no support for GIF images.
+If portrait matting fails, return an empty string.
+ * @method string getScene() Obtain Scene parameter, default value is V1
+Available values:
 V1
 V2
- * @method void setScene(string $Scene) Set The scene, which defaults to `V1`.
-Valid values:
+ * @method void setScene(string $Scene) Set Scene parameter, default value is V1
+Available values:
 V1
 V2
  */
 class RecognizeIndonesiaIDCardOCRRequest extends AbstractModel
 {
     /**
-     * @var string The Base64-encoded value of an image.
-Supported image formats: PNG, JPG, and JPEG. GIF is currently not supported.
-Supported image size: The downloaded image after Base64 encoding can be up to 7 MB. The download time of the image cannot exceed 3s.
-Either the `ImageUrl` or `ImageBase64` of the image must be provided. If both are provided, only `ImageUrl` will be used.
+     * @var string The Base64 value of the image. Supported image formats: PNG, JPG, JPEG. GIF format is not currently supported. Supported image size: the downloaded image after Base64 encoding is no more than 2M. Image download time is not more than 3 seconds. Either ImageUrl or ImageBase64 must be provided. If both are provided, only use ImageUrl.
      */
     public $ImageBase64;
 
     /**
-     * @var string The URL of the image.
-Supported image formats: PNG, JPG, and JPEG. GIF is currently not supported.
-Supported image size: The downloaded image after Base64 encoding can be up to 7 MB. The download time of the image cannot exceed 3s.
+     * @var string The Url address of the image. 
+Supported image formats: PNG, JPG, JPEG. GIF format is not currently supported. 
+Supported image size: the downloaded image after Base64 encoding is no more than 2M. Image download time is no more than 3 seconds. 
 We recommend that you store the image in Tencent Cloud for higher download speed and stability.
 For a non-Tencent Cloud URL, the download speed and stability may be affected.
      */
     public $ImageUrl;
 
     /**
-     * @var boolean Whether to return the identity photo.
+     * @var boolean Whether to return the portrait photo.
+If selected true, image restrictions are: Image size after encoding must not exceed 2M, jpg format long side pixel cannot exceed 4000, other formats image long edge pixel maximum of 2000. Short side pixel of all format images not less than 64.
+Support PNG, jpg, JPEG, BMP, no support for GIF images.
+If portrait matting fails, return an empty string.
      */
     public $ReturnHeadImage;
 
     /**
-     * @var string The scene, which defaults to `V1`.
-Valid values:
+     * @var string Scene parameter, default value is V1
+Available values:
 V1
 V2
+     * @deprecated
      */
     public $Scene;
 
     /**
-     * @param string $ImageBase64 The Base64-encoded value of an image.
-Supported image formats: PNG, JPG, and JPEG. GIF is currently not supported.
-Supported image size: The downloaded image after Base64 encoding can be up to 7 MB. The download time of the image cannot exceed 3s.
-Either the `ImageUrl` or `ImageBase64` of the image must be provided. If both are provided, only `ImageUrl` will be used.
-     * @param string $ImageUrl The URL of the image.
-Supported image formats: PNG, JPG, and JPEG. GIF is currently not supported.
-Supported image size: The downloaded image after Base64 encoding can be up to 7 MB. The download time of the image cannot exceed 3s.
+     * @param string $ImageBase64 The Base64 value of the image. Supported image formats: PNG, JPG, JPEG. GIF format is not currently supported. Supported image size: the downloaded image after Base64 encoding is no more than 2M. Image download time is not more than 3 seconds. Either ImageUrl or ImageBase64 must be provided. If both are provided, only use ImageUrl.
+     * @param string $ImageUrl The Url address of the image. 
+Supported image formats: PNG, JPG, JPEG. GIF format is not currently supported. 
+Supported image size: the downloaded image after Base64 encoding is no more than 2M. Image download time is no more than 3 seconds. 
 We recommend that you store the image in Tencent Cloud for higher download speed and stability.
 For a non-Tencent Cloud URL, the download speed and stability may be affected.
-     * @param boolean $ReturnHeadImage Whether to return the identity photo.
-     * @param string $Scene The scene, which defaults to `V1`.
-Valid values:
+     * @param boolean $ReturnHeadImage Whether to return the portrait photo.
+If selected true, image restrictions are: Image size after encoding must not exceed 2M, jpg format long side pixel cannot exceed 4000, other formats image long edge pixel maximum of 2000. Short side pixel of all format images not less than 64.
+Support PNG, jpg, JPEG, BMP, no support for GIF images.
+If portrait matting fails, return an empty string.
+     * @param string $Scene Scene parameter, default value is V1
+Available values:
 V1
 V2
      */

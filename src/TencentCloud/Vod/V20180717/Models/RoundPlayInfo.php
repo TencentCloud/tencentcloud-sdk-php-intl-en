@@ -18,82 +18,82 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The information of a playlist.
+ * Carousel task information
  *
- * @method string getRoundPlayId() Obtain The playlist ID.
- * @method void setRoundPlayId(string $RoundPlayId) Set The playlist ID.
- * @method string getStartTime() Obtain The playback start time, in [ISO 8601 date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
- * @method void setStartTime(string $StartTime) Set The playback start time, in [ISO 8601 date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
- * @method array getRoundPlaylist() Obtain The files on the list.
- * @method void setRoundPlaylist(array $RoundPlaylist) Set The files on the list.
- * @method string getName() Obtain The playlist name (not longer than 64 characters).
- * @method void setName(string $Name) Set The playlist name (not longer than 64 characters).
- * @method string getDesc() Obtain The playlist description (not longer than 256 characters).
- * @method void setDesc(string $Desc) Set The playlist description (not longer than 256 characters).
- * @method string getStatus() Obtain Playback status, optional values:
+ * @method string getRoundPlayId() Obtain Carousel playlist identifier.
+ * @method void setRoundPlayId(string $RoundPlayId) Set Carousel playlist identifier.
+ * @method string getStartTime() Obtain Playback start time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+ * @method void setStartTime(string $StartTime) Set Playback start time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+ * @method array getRoundPlaylist() Obtain Carousel list.
+ * @method void setRoundPlaylist(array $RoundPlaylist) Set Carousel list.
+ * @method string getName() Obtain Carousel playbill name. Length limit: 64 characters.
+ * @method void setName(string $Name) Set Carousel playbill name. Length limit: 64 characters.
+ * @method string getDesc() Obtain Carousel playlist description. Length limit: 256 characters.
+ * @method void setDesc(string $Desc) Set Carousel playlist description. Length limit: 256 characters.
+ * @method string getStatus() Obtain Playback status. Available values:
 <li>Enabled: startup status;</li>
-<li>Disabled: stop status. </li>
+<li>Disabled: stopped.</li>
 Default value: Enabled.
- * @method void setStatus(string $Status) Set Playback status, optional values:
+ * @method void setStatus(string $Status) Set Playback status. Available values:
 <li>Enabled: startup status;</li>
-<li>Disabled: stop status. </li>
+<li>Disabled: stopped.</li>
 Default value: Enabled.
- * @method string getPlayBackMode() Obtain Play mode, optional values:
-<li>Loop: Play the playlist in a loop;</li>
-<li>Linear: Play once, stop playing after the playlist is played. </li>
+ * @method string getPlayBackMode() Obtain Playback mode. Optional values:
+<li>Loop: loop playback playlist;</li>
+<li>Linear: single play, stop playback after playlist finishes.</li>
 Default value: Loop.
- * @method void setPlayBackMode(string $PlayBackMode) Set Play mode, optional values:
-<li>Loop: Play the playlist in a loop;</li>
-<li>Linear: Play once, stop playing after the playlist is played. </li>
+ * @method void setPlayBackMode(string $PlayBackMode) Set Playback mode. Optional values:
+<li>Loop: loop playback playlist;</li>
+<li>Linear: single play, stop playback after playlist finishes.</li>
 Default value: Loop.
  * @method string getUrl() Obtain Carousel playback address.
  * @method void setUrl(string $Url) Set Carousel playback address.
- * @method string getCreateTime() Obtain Creation time, in iso 8601 format. for details, see [iso date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
- * @method void setCreateTime(string $CreateTime) Set Creation time, in iso 8601 format. for details, see [iso date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
- * @method string getUpdateTime() Obtain Update time, in iso 8601 format. for details, see [iso date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
- * @method void setUpdateTime(string $UpdateTime) Set Update time, in iso 8601 format. for details, see [iso date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
- * @method string getExpiredTime() Obtain Expiration time, in iso 8601 format. for details, see [iso date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format). the playback of the playlist will stop after expiration. "9999-12-31t23:59:59+08:00" means never expire.
- * @method void setExpiredTime(string $ExpiredTime) Set Expiration time, in iso 8601 format. for details, see [iso date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format). the playback of the playlist will stop after expiration. "9999-12-31t23:59:59+08:00" means never expire.
+ * @method string getCreateTime() Obtain Creation time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+ * @method void setCreateTime(string $CreateTime) Set Creation time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+ * @method string getUpdateTime() Obtain Update time, formatted according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+ * @method void setUpdateTime(string $UpdateTime) Set Update time, formatted according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+ * @method string getExpiredTime() Obtain Expiration time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52). Playback of the playlist stops after expiry. "9999-12-31T23:59:59+08:00" means it never expires.
+ * @method void setExpiredTime(string $ExpiredTime) Set Expiration time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52). Playback of the playlist stops after expiry. "9999-12-31T23:59:59+08:00" means it never expires.
  */
 class RoundPlayInfo extends AbstractModel
 {
     /**
-     * @var string The playlist ID.
+     * @var string Carousel playlist identifier.
      */
     public $RoundPlayId;
 
     /**
-     * @var string The playback start time, in [ISO 8601 date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
+     * @var string Playback start time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
      */
     public $StartTime;
 
     /**
-     * @var array The files on the list.
+     * @var array Carousel list.
      */
     public $RoundPlaylist;
 
     /**
-     * @var string The playlist name (not longer than 64 characters).
+     * @var string Carousel playbill name. Length limit: 64 characters.
      */
     public $Name;
 
     /**
-     * @var string The playlist description (not longer than 256 characters).
+     * @var string Carousel playlist description. Length limit: 256 characters.
      */
     public $Desc;
 
     /**
-     * @var string Playback status, optional values:
+     * @var string Playback status. Available values:
 <li>Enabled: startup status;</li>
-<li>Disabled: stop status. </li>
+<li>Disabled: stopped.</li>
 Default value: Enabled.
      */
     public $Status;
 
     /**
-     * @var string Play mode, optional values:
-<li>Loop: Play the playlist in a loop;</li>
-<li>Linear: Play once, stop playing after the playlist is played. </li>
+     * @var string Playback mode. Optional values:
+<li>Loop: loop playback playlist;</li>
+<li>Linear: single play, stop playback after playlist finishes.</li>
 Default value: Loop.
      */
     public $PlayBackMode;
@@ -104,38 +104,38 @@ Default value: Loop.
     public $Url;
 
     /**
-     * @var string Creation time, in iso 8601 format. for details, see [iso date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
+     * @var string Creation time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
      */
     public $CreateTime;
 
     /**
-     * @var string Update time, in iso 8601 format. for details, see [iso date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
+     * @var string Update time, formatted according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
      */
     public $UpdateTime;
 
     /**
-     * @var string Expiration time, in iso 8601 format. for details, see [iso date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format). the playback of the playlist will stop after expiration. "9999-12-31t23:59:59+08:00" means never expire.
+     * @var string Expiration time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52). Playback of the playlist stops after expiry. "9999-12-31T23:59:59+08:00" means it never expires.
      */
     public $ExpiredTime;
 
     /**
-     * @param string $RoundPlayId The playlist ID.
-     * @param string $StartTime The playback start time, in [ISO 8601 date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
-     * @param array $RoundPlaylist The files on the list.
-     * @param string $Name The playlist name (not longer than 64 characters).
-     * @param string $Desc The playlist description (not longer than 256 characters).
-     * @param string $Status Playback status, optional values:
+     * @param string $RoundPlayId Carousel playlist identifier.
+     * @param string $StartTime Playback start time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+     * @param array $RoundPlaylist Carousel list.
+     * @param string $Name Carousel playbill name. Length limit: 64 characters.
+     * @param string $Desc Carousel playlist description. Length limit: 256 characters.
+     * @param string $Status Playback status. Available values:
 <li>Enabled: startup status;</li>
-<li>Disabled: stop status. </li>
+<li>Disabled: stopped.</li>
 Default value: Enabled.
-     * @param string $PlayBackMode Play mode, optional values:
-<li>Loop: Play the playlist in a loop;</li>
-<li>Linear: Play once, stop playing after the playlist is played. </li>
+     * @param string $PlayBackMode Playback mode. Optional values:
+<li>Loop: loop playback playlist;</li>
+<li>Linear: single play, stop playback after playlist finishes.</li>
 Default value: Loop.
      * @param string $Url Carousel playback address.
-     * @param string $CreateTime Creation time, in iso 8601 format. for details, see [iso date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
-     * @param string $UpdateTime Update time, in iso 8601 format. for details, see [iso date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format).
-     * @param string $ExpiredTime Expiration time, in iso 8601 format. for details, see [iso date format](https://www.tencentcloud.com/document/product/266/11732?has_map=2#iso-date-format). the playback of the playlist will stop after expiration. "9999-12-31t23:59:59+08:00" means never expire.
+     * @param string $CreateTime Creation time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+     * @param string $UpdateTime Update time, formatted according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52).
+     * @param string $ExpiredTime Expiration time in ISO 8601 format. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#52). Playback of the playlist stops after expiry. "9999-12-31T23:59:59+08:00" means it never expires.
      */
     function __construct()
     {

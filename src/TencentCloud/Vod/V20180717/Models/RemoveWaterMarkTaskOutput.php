@@ -18,52 +18,52 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The output of a watermark removal task.
+ * Output of the intelligent watermark removal task.
  *
- * @method string getFileId() Obtain The file ID.
- * @method void setFileId(string $FileId) Set The file ID.
- * @method string getFileType() Obtain The file type, such as MP4 or MP3.
- * @method void setFileType(string $FileType) Set The file type, such as MP4 or MP3.
- * @method string getFileUrl() Obtain The playback URL of the output file.
- * @method void setFileUrl(string $FileUrl) Set The playback URL of the output file.
- * @method string getMediaName() Obtain The filename, which can be up to 64 characters long.
- * @method void setMediaName(string $MediaName) Set The filename, which can be up to 64 characters long.
- * @method MediaMetaData getMetaData() Obtain The metadata of the video, including size, duration, video stream information, and audio stream information.
- * @method void setMetaData(MediaMetaData $MetaData) Set The metadata of the video, including size, duration, video stream information, and audio stream information.
+ * @method string getFileId() Obtain Media file ID.
+ * @method void setFileId(string $FileId) Set Media file ID.
+ * @method string getFileType() Obtain File type, such as mp4 and mp3.
+ * @method void setFileType(string $FileType) Set File type, such as mp4 and mp3.
+ * @method string getFileUrl() Obtain Media file playback address.
+ * @method void setFileUrl(string $FileUrl) Set Media file playback address.
+ * @method string getMediaName() Obtain Filename. It can contain up to 64 characters.
+ * @method void setMediaName(string $MediaName) Set Filename. It can contain up to 64 characters.
+ * @method MediaMetaData getMetaData() Obtain Meta information, including size, duration, video stream information, and audio stream information.
+ * @method void setMetaData(MediaMetaData $MetaData) Set Meta information, including size, duration, video stream information, and audio stream information.
  */
 class RemoveWaterMarkTaskOutput extends AbstractModel
 {
     /**
-     * @var string The file ID.
+     * @var string Media file ID.
      */
     public $FileId;
 
     /**
-     * @var string The file type, such as MP4 or MP3.
+     * @var string File type, such as mp4 and mp3.
      */
     public $FileType;
 
     /**
-     * @var string The playback URL of the output file.
+     * @var string Media file playback address.
      */
     public $FileUrl;
 
     /**
-     * @var string The filename, which can be up to 64 characters long.
+     * @var string Filename. It can contain up to 64 characters.
      */
     public $MediaName;
 
     /**
-     * @var MediaMetaData The metadata of the video, including size, duration, video stream information, and audio stream information.
+     * @var MediaMetaData Meta information, including size, duration, video stream information, and audio stream information.
      */
     public $MetaData;
 
     /**
-     * @param string $FileId The file ID.
-     * @param string $FileType The file type, such as MP4 or MP3.
-     * @param string $FileUrl The playback URL of the output file.
-     * @param string $MediaName The filename, which can be up to 64 characters long.
-     * @param MediaMetaData $MetaData The metadata of the video, including size, duration, video stream information, and audio stream information.
+     * @param string $FileId Media file ID.
+     * @param string $FileType File type, such as mp4 and mp3.
+     * @param string $FileUrl Media file playback address.
+     * @param string $MediaName Filename. It can contain up to 64 characters.
+     * @param MediaMetaData $MetaData Meta information, including size, duration, video stream information, and audio stream information.
      */
     function __construct()
     {

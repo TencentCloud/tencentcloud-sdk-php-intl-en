@@ -18,48 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Parameters for recognition of pornographic content
+ * Task control parameter for authentication involving offensive content
  *
- * @method PornImgReviewTemplateInfo getImgReviewInfo() Obtain Parameters for recognition of pornographic content in images
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setImgReviewInfo(PornImgReviewTemplateInfo $ImgReviewInfo) Set Parameters for recognition of pornographic content in images
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method PornAsrReviewTemplateInfo getAsrReviewInfo() Obtain Parameters for ASR-based recognition of pornographic content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setAsrReviewInfo(PornAsrReviewTemplateInfo $AsrReviewInfo) Set Parameters for ASR-based recognition of pornographic content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method PornOcrReviewTemplateInfo getOcrReviewInfo() Obtain Parameters for OCR-based recognition of pornographic content
-Note: This field may return `null`, indicating that no valid value can be found.
- * @method void setOcrReviewInfo(PornOcrReviewTemplateInfo $OcrReviewInfo) Set Parameters for OCR-based recognition of pornographic content
-Note: This field may return `null`, indicating that no valid value can be found.
+ * @method PornImgReviewTemplateInfo getImgReviewInfo() Obtain Image recognition involves control parameters for offensive information.
+ * @method void setImgReviewInfo(PornImgReviewTemplateInfo $ImgReviewInfo) Set Image recognition involves control parameters for offensive information.
+ * @method PornAsrReviewTemplateInfo getAsrReviewInfo() Obtain Control parameters for offensive information involved in ASR-based recognition.
+ * @method void setAsrReviewInfo(PornAsrReviewTemplateInfo $AsrReviewInfo) Set Control parameters for offensive information involved in ASR-based recognition.
+ * @method PornOcrReviewTemplateInfo getOcrReviewInfo() Obtain Control parameters for text recognition involving offensive information.
+ * @method void setOcrReviewInfo(PornOcrReviewTemplateInfo $OcrReviewInfo) Set Control parameters for text recognition involving offensive information.
  */
 class PornConfigureInfo extends AbstractModel
 {
     /**
-     * @var PornImgReviewTemplateInfo Parameters for recognition of pornographic content in images
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var PornImgReviewTemplateInfo Image recognition involves control parameters for offensive information.
      */
     public $ImgReviewInfo;
 
     /**
-     * @var PornAsrReviewTemplateInfo Parameters for ASR-based recognition of pornographic content
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var PornAsrReviewTemplateInfo Control parameters for offensive information involved in ASR-based recognition.
      */
     public $AsrReviewInfo;
 
     /**
-     * @var PornOcrReviewTemplateInfo Parameters for OCR-based recognition of pornographic content
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @var PornOcrReviewTemplateInfo Control parameters for text recognition involving offensive information.
      */
     public $OcrReviewInfo;
 
     /**
-     * @param PornImgReviewTemplateInfo $ImgReviewInfo Parameters for recognition of pornographic content in images
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param PornAsrReviewTemplateInfo $AsrReviewInfo Parameters for ASR-based recognition of pornographic content
-Note: This field may return `null`, indicating that no valid value can be found.
-     * @param PornOcrReviewTemplateInfo $OcrReviewInfo Parameters for OCR-based recognition of pornographic content
-Note: This field may return `null`, indicating that no valid value can be found.
+     * @param PornImgReviewTemplateInfo $ImgReviewInfo Image recognition involves control parameters for offensive information.
+     * @param PornAsrReviewTemplateInfo $AsrReviewInfo Control parameters for offensive information involved in ASR-based recognition.
+     * @param PornOcrReviewTemplateInfo $OcrReviewInfo Control parameters for text recognition involving offensive information.
      */
     function __construct()
     {

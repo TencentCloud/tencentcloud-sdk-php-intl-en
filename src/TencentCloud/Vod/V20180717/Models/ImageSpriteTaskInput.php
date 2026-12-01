@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameter type of image sprite generating task
+ * Task input parameter type for generating a sprite sheet from a video
  *
- * @method integer getDefinition() Obtain Image sprite generating template ID.
- * @method void setDefinition(integer $Definition) Set Image sprite generating template ID.
+ * @method integer getDefinition() Obtain Sprite screenshot template ID.
+ * @method void setDefinition(integer $Definition) Set Sprite screenshot template ID.
  */
 class ImageSpriteTaskInput extends AbstractModel
 {
     /**
-     * @var integer Image sprite generating template ID.
+     * @var integer Sprite screenshot template ID.
      */
     public $Definition;
 
     /**
-     * @param integer $Definition Image sprite generating template ID.
+     * @param integer $Definition Sprite screenshot template ID.
      */
     function __construct()
     {

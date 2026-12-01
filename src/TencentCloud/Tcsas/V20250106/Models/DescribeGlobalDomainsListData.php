@@ -18,96 +18,68 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * List of global domain names
+ * Global domain list information.
  *
- * @method integer getDomainId() Obtain Domain ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDomainId(integer $DomainId) Set Domain ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getDomainUrl() Obtain Domain name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDomainUrl(string $DomainUrl) Set Domain name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getDomainType() Obtain Type. 1: Allowed; 2: Blocked
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDomainType(integer $DomainType) Set Type. 1: Allowed; 2: Blocked
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getCreateUser() Obtain Creator
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCreateUser(string $CreateUser) Set Creator
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getCreateTime() Obtain Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCreateTime(string $CreateTime) Set Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getUpdateUser() Obtain Updater
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUpdateUser(string $UpdateUser) Set Updater
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getUpdateTime() Obtain Update time
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUpdateTime(string $UpdateTime) Set Update time
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method integer getDomainId() Obtain Domain ID.
+ * @method void setDomainId(integer $DomainId) Set Domain ID.
+ * @method string getDomainUrl() Obtain Domain name.
+ * @method void setDomainUrl(string $DomainUrl) Set Domain name.
+ * @method integer getDomainType() Obtain Domain type. Valid value: 1: Allowed; 2: Blocked.
+ * @method void setDomainType(integer $DomainType) Set Domain type. Valid value: 1: Allowed; 2: Blocked.
+ * @method string getCreateUser() Obtain Creator.
+ * @method void setCreateUser(string $CreateUser) Set Creator.
+ * @method string getCreateTime() Obtain Creation time.
+ * @method void setCreateTime(string $CreateTime) Set Creation time.
+ * @method string getUpdateUser() Obtain Last modifier.
+ * @method void setUpdateUser(string $UpdateUser) Set Last modifier.
+ * @method string getUpdateTime() Obtain Last modified time.
+ * @method void setUpdateTime(string $UpdateTime) Set Last modified time.
  */
 class DescribeGlobalDomainsListData extends AbstractModel
 {
     /**
-     * @var integer Domain ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Domain ID.
      */
     public $DomainId;
 
     /**
-     * @var string Domain name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Domain name.
      */
     public $DomainUrl;
 
     /**
-     * @var integer Type. 1: Allowed; 2: Blocked
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Domain type. Valid value: 1: Allowed; 2: Blocked.
      */
     public $DomainType;
 
     /**
-     * @var string Creator
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Creator.
      */
     public $CreateUser;
 
     /**
-     * @var string Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Creation time.
      */
     public $CreateTime;
 
     /**
-     * @var string Updater
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Last modifier.
      */
     public $UpdateUser;
 
     /**
-     * @var string Update time
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Last modified time.
      */
     public $UpdateTime;
 
     /**
-     * @param integer $DomainId Domain ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $DomainUrl Domain name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $DomainType Type. 1: Allowed; 2: Blocked
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateUser Creator
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $CreateTime Creation time
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $UpdateUser Updater
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $UpdateTime Update time
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param integer $DomainId Domain ID.
+     * @param string $DomainUrl Domain name.
+     * @param integer $DomainType Domain type. Valid value: 1: Allowed; 2: Blocked.
+     * @param string $CreateUser Creator.
+     * @param string $CreateTime Creation time.
+     * @param string $UpdateUser Last modifier.
+     * @param string $UpdateTime Last modified time.
      */
     function __construct()
     {

@@ -18,132 +18,92 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Result information of animated image generating task
+ * Video motion graphic result information
  *
- * @method string getUrl() Obtain Address of generated animated image.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setUrl(string $Url) Set Address of generated animated image.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getDefinition() Obtain Animated image generating template ID. For more information, please see [Animated Image Generating Parameter Template](https://intl.cloud.tencent.com/document/product/266/33481?from_cn_redirect=1#.3Cspan-id-.3D-.22zdt.22.3E.3C.2Fspan.3E.E8.BD.AC.E5.8A.A8.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setDefinition(integer $Definition) Set Animated image generating template ID. For more information, please see [Animated Image Generating Parameter Template](https://intl.cloud.tencent.com/document/product/266/33481?from_cn_redirect=1#.3Cspan-id-.3D-.22zdt.22.3E.3C.2Fspan.3E.E8.BD.AC.E5.8A.A8.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getContainer() Obtain Animated image format, such as gif.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setContainer(string $Container) Set Animated image format, such as gif.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getHeight() Obtain Height of animated image in px.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setHeight(integer $Height) Set Height of animated image in px.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getWidth() Obtain Width of animated image in px.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setWidth(integer $Width) Set Width of animated image in px.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getBitrate() Obtain Bitrate of animated image in bps.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setBitrate(integer $Bitrate) Set Bitrate of animated image in bps.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method integer getSize() Obtain Size of animated image in bytes.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setSize(integer $Size) Set Size of animated image in bytes.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method string getMd5() Obtain MD5 value of an animated image.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setMd5(string $Md5) Set MD5 value of an animated image.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method float getStartTimeOffset() Obtain Start time offset of animated image in video in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of animated image in video in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method float getEndTimeOffset() Obtain End time offset of animated image in video in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
- * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of animated image in video in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
+ * @method string getUrl() Obtain File address of the animated image.
+ * @method void setUrl(string $Url) Set File address of the animated image.
+ * @method integer getDefinition() Obtain Rotating image template ID. See [video-to-animated image conversion parameter template](https://www.tencentcloud.com/document/product/266/33481?from_cn_redirect=1#.3Cspan-id-.3D-.22zdt.22.3E.3C.2Fspan.3E.E8.BD.AC.E5.8A.A8.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+ * @method void setDefinition(integer $Definition) Set Rotating image template ID. See [video-to-animated image conversion parameter template](https://www.tencentcloud.com/document/product/266/33481?from_cn_redirect=1#.3Cspan-id-.3D-.22zdt.22.3E.3C.2Fspan.3E.E8.BD.AC.E5.8A.A8.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+ * @method string getContainer() Obtain Animated image file format, for example, gif.
+ * @method void setContainer(string $Container) Set Animated image file format, for example, gif.
+ * @method integer getHeight() Obtain Height of the animated image. Measurement unit: px.
+ * @method void setHeight(integer $Height) Set Height of the animated image. Measurement unit: px.
+ * @method integer getWidth() Obtain Width of the animated image. Unit: px.
+ * @method void setWidth(integer $Width) Set Width of the animated image. Unit: px.
+ * @method integer getBitrate() Obtain Animated image bitrate in bps.
+ * @method void setBitrate(integer $Bitrate) Set Animated image bitrate in bps.
+ * @method integer getSize() Obtain Animated image size. Unit: byte.
+ * @method void setSize(integer $Size) Set Animated image size. Unit: byte.
+ * @method string getMd5() Obtain md5 value of the animated image.
+ * @method void setMd5(string $Md5) Set md5 value of the animated image.
+ * @method float getStartTimeOffset() Obtain Start time offset of the GIF in the video, in seconds.
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of the GIF in the video, in seconds.
+ * @method float getEndTimeOffset() Obtain End time offset of an animated image in the video, in seconds.
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of an animated image in the video, in seconds.
  */
 class MediaAnimatedGraphicsItem extends AbstractModel
 {
     /**
-     * @var string Address of generated animated image.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string File address of the animated image.
      */
     public $Url;
 
     /**
-     * @var integer Animated image generating template ID. For more information, please see [Animated Image Generating Parameter Template](https://intl.cloud.tencent.com/document/product/266/33481?from_cn_redirect=1#.3Cspan-id-.3D-.22zdt.22.3E.3C.2Fspan.3E.E8.BD.AC.E5.8A.A8.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer Rotating image template ID. See [video-to-animated image conversion parameter template](https://www.tencentcloud.com/document/product/266/33481?from_cn_redirect=1#.3Cspan-id-.3D-.22zdt.22.3E.3C.2Fspan.3E.E8.BD.AC.E5.8A.A8.E5.9B.BE.E6.A8.A1.E6.9D.BF).
      */
     public $Definition;
 
     /**
-     * @var string Animated image format, such as gif.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string Animated image file format, for example, gif.
      */
     public $Container;
 
     /**
-     * @var integer Height of animated image in px.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer Height of the animated image. Measurement unit: px.
      */
     public $Height;
 
     /**
-     * @var integer Width of animated image in px.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer Width of the animated image. Unit: px.
      */
     public $Width;
 
     /**
-     * @var integer Bitrate of animated image in bps.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer Animated image bitrate in bps.
      */
     public $Bitrate;
 
     /**
-     * @var integer Size of animated image in bytes.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var integer Animated image size. Unit: byte.
      */
     public $Size;
 
     /**
-     * @var string MD5 value of an animated image.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var string md5 value of the animated image.
      */
     public $Md5;
 
     /**
-     * @var float Start time offset of animated image in video in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var float Start time offset of the GIF in the video, in seconds.
      */
     public $StartTimeOffset;
 
     /**
-     * @var float End time offset of animated image in video in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @var float End time offset of an animated image in the video, in seconds.
      */
     public $EndTimeOffset;
 
     /**
-     * @param string $Url Address of generated animated image.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $Definition Animated image generating template ID. For more information, please see [Animated Image Generating Parameter Template](https://intl.cloud.tencent.com/document/product/266/33481?from_cn_redirect=1#.3Cspan-id-.3D-.22zdt.22.3E.3C.2Fspan.3E.E8.BD.AC.E5.8A.A8.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $Container Animated image format, such as gif.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $Height Height of animated image in px.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $Width Width of animated image in px.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $Bitrate Bitrate of animated image in bps.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param integer $Size Size of animated image in bytes.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param string $Md5 MD5 value of an animated image.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param float $StartTimeOffset Start time offset of animated image in video in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param float $EndTimeOffset End time offset of animated image in video in seconds.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * @param string $Url File address of the animated image.
+     * @param integer $Definition Rotating image template ID. See [video-to-animated image conversion parameter template](https://www.tencentcloud.com/document/product/266/33481?from_cn_redirect=1#.3Cspan-id-.3D-.22zdt.22.3E.3C.2Fspan.3E.E8.BD.AC.E5.8A.A8.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+     * @param string $Container Animated image file format, for example, gif.
+     * @param integer $Height Height of the animated image. Measurement unit: px.
+     * @param integer $Width Width of the animated image. Unit: px.
+     * @param integer $Bitrate Animated image bitrate in bps.
+     * @param integer $Size Animated image size. Unit: byte.
+     * @param string $Md5 md5 value of the animated image.
+     * @param float $StartTimeOffset Start time offset of the GIF in the video, in seconds.
+     * @param float $EndTimeOffset End time offset of an animated image in the video, in seconds.
      */
     function __construct()
     {

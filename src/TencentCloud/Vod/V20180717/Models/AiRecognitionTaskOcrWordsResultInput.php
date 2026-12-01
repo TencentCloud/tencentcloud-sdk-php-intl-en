@@ -18,7 +18,7 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input of text keyword recognition.
+ * Text keyword recognition input.
  *
  * @method integer getDefinition() Obtain Text keyword recognition template ID.
  * @method void setDefinition(integer $Definition) Set Text keyword recognition template ID.

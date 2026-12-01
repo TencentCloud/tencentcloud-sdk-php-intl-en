@@ -21,33 +21,25 @@ use TencentCloud\Common\AbstractModel;
  * Smart subtitle task result.
  *
  * @method SmartSubtitleTaskResultInput getInput() Obtain Input information for smart subtitle tasks.
-Note: This field may return null, indicating that no valid value can be obtained.
  * @method void setInput(SmartSubtitleTaskResultInput $Input) Set Input information for smart subtitle tasks.
-Note: This field may return null, indicating that no valid value can be obtained.
  * @method array getOutputs() Obtain Output information for smart subtitle tasks.
-Note: This field may return null, indicating that no valid value can be obtained.
  * @method void setOutputs(array $Outputs) Set Output information for smart subtitle tasks.
-Note: This field may return null, indicating that no valid value can be obtained.
  */
 class BatchSmartSubtitlesResult extends AbstractModel
 {
     /**
      * @var SmartSubtitleTaskResultInput Input information for smart subtitle tasks.
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     public $Input;
 
     /**
      * @var array Output information for smart subtitle tasks.
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     public $Outputs;
 
     /**
      * @param SmartSubtitleTaskResultInput $Input Input information for smart subtitle tasks.
-Note: This field may return null, indicating that no valid value can be obtained.
      * @param array $Outputs Output information for smart subtitle tasks.
-Note: This field may return null, indicating that no valid value can be obtained.
      */
     function __construct()
     {

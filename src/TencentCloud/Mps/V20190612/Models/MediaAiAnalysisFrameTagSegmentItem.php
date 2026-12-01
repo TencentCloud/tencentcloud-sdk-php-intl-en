@@ -18,36 +18,36 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * List of frame-specific tag segments
+ * Segments for frame tagging
  *
- * @method float getStartTimeOffset() Obtain Start time offset of frame-specific tag.
- * @method void setStartTimeOffset(float $StartTimeOffset) Set Start time offset of frame-specific tag.
- * @method float getEndTimeOffset() Obtain End time offset of frame-specific tag.
- * @method void setEndTimeOffset(float $EndTimeOffset) Set End time offset of frame-specific tag.
- * @method array getTagSet() Obtain List of tags in time period.
- * @method void setTagSet(array $TagSet) Set List of tags in time period.
+ * @method float getStartTimeOffset() Obtain Time offset starting from the frame tag.
+ * @method void setStartTimeOffset(float $StartTimeOffset) Set Time offset starting from the frame tag.
+ * @method float getEndTimeOffset() Obtain Offset time for frame tagging to end.
+ * @method void setEndTimeOffset(float $EndTimeOffset) Set Offset time for frame tagging to end.
+ * @method array getTagSet() Obtain Tag list in the time segment.
+ * @method void setTagSet(array $TagSet) Set Tag list in the time segment.
  */
 class MediaAiAnalysisFrameTagSegmentItem extends AbstractModel
 {
     /**
-     * @var float Start time offset of frame-specific tag.
+     * @var float Time offset starting from the frame tag.
      */
     public $StartTimeOffset;
 
     /**
-     * @var float End time offset of frame-specific tag.
+     * @var float Offset time for frame tagging to end.
      */
     public $EndTimeOffset;
 
     /**
-     * @var array List of tags in time period.
+     * @var array Tag list in the time segment.
      */
     public $TagSet;
 
     /**
-     * @param float $StartTimeOffset Start time offset of frame-specific tag.
-     * @param float $EndTimeOffset End time offset of frame-specific tag.
-     * @param array $TagSet List of tags in time period.
+     * @param float $StartTimeOffset Time offset starting from the frame tag.
+     * @param float $EndTimeOffset Offset time for frame tagging to end.
+     * @param array $TagSet Tag list in the time segment.
      */
     function __construct()
     {

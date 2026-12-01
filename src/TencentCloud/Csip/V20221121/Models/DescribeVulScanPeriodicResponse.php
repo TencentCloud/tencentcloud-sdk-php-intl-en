@@ -1,0 +1,246 @@
+<?php
+/*
+ * Copyright (c) 2017-2025 Tencent. All Rights Reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+namespace TencentCloud\Csip\V20221121\Models;
+use TencentCloud\Common\AbstractModel;
+
+/**
+ * DescribeVulScanPeriodic response structure.
+ *
+ * @method integer getStatus() Obtain <p>Periodic scan switch (0-Disable, 1-Enable)</p>
+ * @method void setStatus(integer $Status) Set <p>Periodic scan switch (0-Disable, 1-Enable)</p>
+ * @method array getVulCategory() Obtain <p>Vulnerability type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+ * @method void setVulCategory(array $VulCategory) Set <p>Vulnerability type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+ * @method array getLevel() Obtain <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
+ * @method void setLevel(array $Level) Set <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
+ * @method string getMethod() Obtain <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+ * @method void setMethod(string $Method) Set <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+ * @method integer getCycleType() Obtain <p>Periodic scan type</p><p>Enumeration values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
+ * @method void setCycleType(integer $CycleType) Set <p>Periodic scan type</p><p>Enumeration values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
+ * @method string getStartTime() Obtain <p>Start time (09:00:00)</p>
+ * @method void setStartTime(string $StartTime) Set <p>Start time (09:00:00)</p>
+ * @method string getEndTime() Obtain <p>End time (18:00:00)</p>
+ * @method void setEndTime(string $EndTime) Set <p>End time (18:00:00)</p>
+ * @method integer getAssetRange() Obtain <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset)</p>
+ * @method void setAssetRange(integer $AssetRange) Set <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset)</p>
+ * @method array getAssetList() Obtain <p>Asset list (instance_id list)</p>
+ * @method void setAssetList(array $AssetList) Set <p>Asset list (instance_id list)</p>
+ * @method array getCycleValue() Obtain <p>Cycle value</p><p>Unit: day of the week or day per month</p>
+ * @method void setCycleValue(array $CycleValue) Set <p>Cycle value</p><p>Unit: day of the week or day per month</p>
+ * @method integer getTimeout() Obtain <p>Timeout duration</p><p>Unit: seconds</p>
+ * @method void setTimeout(integer $Timeout) Set <p>Timeout duration</p><p>Unit: seconds</p>
+ * @method integer getAllowSync() Obtain <p>Whether to run the synchronized configuration. 0: not allowed, 1: allowed</p>
+ * @method void setAllowSync(integer $AllowSync) Set <p>Whether to run the synchronized configuration. 0: not allowed, 1: allowed</p>
+ * @method integer getEnableSync() Obtain <p>Whether automatic synchronization is enabled for the admin account. 0: disabled, 1: enabled</p>
+ * @method void setEnableSync(integer $EnableSync) Set <p>Whether automatic synchronization is enabled for the admin account. 0: disabled, 1: enabled</p>
+ * @method AccountBriefInfo getAdminInfo() Obtain <p>Which account the configuration message comes from. Being empty indicates it is set by oneself.</p>
+ * @method void setAdminInfo(AccountBriefInfo $AdminInfo) Set <p>Which account the configuration message comes from. Being empty indicates it is set by oneself.</p>
+ * @method array getTagIds() Obtain <p>Tag id</p>
+ * @method void setTagIds(array $TagIds) Set <p>Tag id</p>
+ * @method boolean getPreferCloudSource() Obtain <p>Whether to prefer Tencent Cloud software sources</p>
+ * @method void setPreferCloudSource(boolean $PreferCloudSource) Set <p>Whether to prefer Tencent Cloud software sources</p>
+ * @method string getRequestId() Obtain The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
+ * @method void setRequestId(string $RequestId) Set The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
+ */
+class DescribeVulScanPeriodicResponse extends AbstractModel
+{
+    /**
+     * @var integer <p>Periodic scan switch (0-Disable, 1-Enable)</p>
+     */
+    public $Status;
+
+    /**
+     * @var array <p>Vulnerability type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+     */
+    public $VulCategory;
+
+    /**
+     * @var array <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
+     */
+    public $Level;
+
+    /**
+     * @var string <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+     */
+    public $Method;
+
+    /**
+     * @var integer <p>Periodic scan type</p><p>Enumeration values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
+     */
+    public $CycleType;
+
+    /**
+     * @var string <p>Start time (09:00:00)</p>
+     */
+    public $StartTime;
+
+    /**
+     * @var string <p>End time (18:00:00)</p>
+     */
+    public $EndTime;
+
+    /**
+     * @var integer <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset)</p>
+     */
+    public $AssetRange;
+
+    /**
+     * @var array <p>Asset list (instance_id list)</p>
+     */
+    public $AssetList;
+
+    /**
+     * @var array <p>Cycle value</p><p>Unit: day of the week or day per month</p>
+     */
+    public $CycleValue;
+
+    /**
+     * @var integer <p>Timeout duration</p><p>Unit: seconds</p>
+     */
+    public $Timeout;
+
+    /**
+     * @var integer <p>Whether to run the synchronized configuration. 0: not allowed, 1: allowed</p>
+     */
+    public $AllowSync;
+
+    /**
+     * @var integer <p>Whether automatic synchronization is enabled for the admin account. 0: disabled, 1: enabled</p>
+     */
+    public $EnableSync;
+
+    /**
+     * @var AccountBriefInfo <p>Which account the configuration message comes from. Being empty indicates it is set by oneself.</p>
+     */
+    public $AdminInfo;
+
+    /**
+     * @var array <p>Tag id</p>
+     */
+    public $TagIds;
+
+    /**
+     * @var boolean <p>Whether to prefer Tencent Cloud software sources</p>
+     */
+    public $PreferCloudSource;
+
+    /**
+     * @var string The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
+     */
+    public $RequestId;
+
+    /**
+     * @param integer $Status <p>Periodic scan switch (0-Disable, 1-Enable)</p>
+     * @param array $VulCategory <p>Vulnerability type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+     * @param array $Level <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
+     * @param string $Method <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+     * @param integer $CycleType <p>Periodic scan type</p><p>Enumeration values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
+     * @param string $StartTime <p>Start time (09:00:00)</p>
+     * @param string $EndTime <p>End time (18:00:00)</p>
+     * @param integer $AssetRange <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset)</p>
+     * @param array $AssetList <p>Asset list (instance_id list)</p>
+     * @param array $CycleValue <p>Cycle value</p><p>Unit: day of the week or day per month</p>
+     * @param integer $Timeout <p>Timeout duration</p><p>Unit: seconds</p>
+     * @param integer $AllowSync <p>Whether to run the synchronized configuration. 0: not allowed, 1: allowed</p>
+     * @param integer $EnableSync <p>Whether automatic synchronization is enabled for the admin account. 0: disabled, 1: enabled</p>
+     * @param AccountBriefInfo $AdminInfo <p>Which account the configuration message comes from. Being empty indicates it is set by oneself.</p>
+     * @param array $TagIds <p>Tag id</p>
+     * @param boolean $PreferCloudSource <p>Whether to prefer Tencent Cloud software sources</p>
+     * @param string $RequestId The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
+     */
+    function __construct()
+    {
+
+    }
+
+    /**
+     * For internal only. DO NOT USE IT.
+     */
+    public function deserialize($param)
+    {
+        if ($param === null) {
+            return;
+        }
+        if (array_key_exists("Status",$param) and $param["Status"] !== null) {
+            $this->Status = $param["Status"];
+        }
+
+        if (array_key_exists("VulCategory",$param) and $param["VulCategory"] !== null) {
+            $this->VulCategory = $param["VulCategory"];
+        }
+
+        if (array_key_exists("Level",$param) and $param["Level"] !== null) {
+            $this->Level = $param["Level"];
+        }
+
+        if (array_key_exists("Method",$param) and $param["Method"] !== null) {
+            $this->Method = $param["Method"];
+        }
+
+        if (array_key_exists("CycleType",$param) and $param["CycleType"] !== null) {
+            $this->CycleType = $param["CycleType"];
+        }
+
+        if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
+            $this->StartTime = $param["StartTime"];
+        }
+
+        if (array_key_exists("EndTime",$param) and $param["EndTime"] !== null) {
+            $this->EndTime = $param["EndTime"];
+        }
+
+        if (array_key_exists("AssetRange",$param) and $param["AssetRange"] !== null) {
+            $this->AssetRange = $param["AssetRange"];
+        }
+
+        if (array_key_exists("AssetList",$param) and $param["AssetList"] !== null) {
+            $this->AssetList = $param["AssetList"];
+        }
+
+        if (array_key_exists("CycleValue",$param) and $param["CycleValue"] !== null) {
+            $this->CycleValue = $param["CycleValue"];
+        }
+
+        if (array_key_exists("Timeout",$param) and $param["Timeout"] !== null) {
+            $this->Timeout = $param["Timeout"];
+        }
+
+        if (array_key_exists("AllowSync",$param) and $param["AllowSync"] !== null) {
+            $this->AllowSync = $param["AllowSync"];
+        }
+
+        if (array_key_exists("EnableSync",$param) and $param["EnableSync"] !== null) {
+            $this->EnableSync = $param["EnableSync"];
+        }
+
+        if (array_key_exists("AdminInfo",$param) and $param["AdminInfo"] !== null) {
+            $this->AdminInfo = new AccountBriefInfo();
+            $this->AdminInfo->deserialize($param["AdminInfo"]);
+        }
+
+        if (array_key_exists("TagIds",$param) and $param["TagIds"] !== null) {
+            $this->TagIds = $param["TagIds"];
+        }
+
+        if (array_key_exists("PreferCloudSource",$param) and $param["PreferCloudSource"] !== null) {
+            $this->PreferCloudSource = $param["PreferCloudSource"];
+        }
+
+        if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {
+            $this->RequestId = $param["RequestId"];
+        }
+    }
+}

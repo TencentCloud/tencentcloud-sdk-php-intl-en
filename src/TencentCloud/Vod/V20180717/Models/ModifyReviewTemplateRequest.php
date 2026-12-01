@@ -20,50 +20,86 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyReviewTemplate request structure.
  *
- * @method integer getDefinition() Obtain 
- * @method void setDefinition(integer $Definition) Set 
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getName() Obtain 
- * @method void setName(string $Name) Set 
- * @method string getComment() Obtain 
- * @method void setComment(string $Comment) Set 
- * @method array getLabels() Obtain The violation labels to use. Valid values: <li>`Porn`: Pornographic content</li> <li>`Terror`: Terrorist content</li> <li>`Moan`: Moaning</li>
- * @method void setLabels(array $Labels) Set The violation labels to use. Valid values: <li>`Porn`: Pornographic content</li> <li>`Terror`: Terrorist content</li> <li>`Moan`: Moaning</li>
+ * @method integer getDefinition() Obtain Review template unique identifier.
+ * @method void setDefinition(integer $Definition) Set Review template unique identifier.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD from December 25, 2023, if they access resources in VOD applications (whether the default application or a newly created application), they must fill in this field with the application ID.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD from December 25, 2023, if they access resources in VOD applications (whether the default application or a newly created application), they must fill in this field with the application ID.</b>
+ * @method string getName() Obtain Review template name, with a length limit of 64 characters.
+ * @method void setName(string $Name) Set Review template name, with a length limit of 64 characters.
+ * @method string getComment() Obtain Review template description information, with a length limit of 256 characters.
+ * @method void setComment(string $Comment) Set Review template description information, with a length limit of 256 characters.
+ * @method array getLabels() Obtain List of rule violation tags to return. Optional values:
+<li>Porn: pornography;</li>
+<li>Terror: violence.</li>
+<li>Polity: inappropriate information;</li>
+<li>Illegal: illegal activities;</li>
+<li>Abuse: abusive language;</li>
+<li>Ad: advertisement;</li>
+<li>Moan: panting.</li>
+
+Note: Leaving it blank means it does not update.
+ * @method void setLabels(array $Labels) Set List of rule violation tags to return. Optional values:
+<li>Porn: pornography;</li>
+<li>Terror: violence.</li>
+<li>Polity: inappropriate information;</li>
+<li>Illegal: illegal activities;</li>
+<li>Abuse: abusive language;</li>
+<li>Ad: advertisement;</li>
+<li>Moan: panting.</li>
+
+Note: Leaving it blank means it does not update.
  */
 class ModifyReviewTemplateRequest extends AbstractModel
 {
     /**
-     * @var integer 
+     * @var integer Review template unique identifier.
      */
     public $Definition;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD from December 25, 2023, if they access resources in VOD applications (whether the default application or a newly created application), they must fill in this field with the application ID.</b>
      */
     public $SubAppId;
 
     /**
-     * @var string 
+     * @var string Review template name, with a length limit of 64 characters.
      */
     public $Name;
 
     /**
-     * @var string 
+     * @var string Review template description information, with a length limit of 256 characters.
      */
     public $Comment;
 
     /**
-     * @var array The violation labels to use. Valid values: <li>`Porn`: Pornographic content</li> <li>`Terror`: Terrorist content</li> <li>`Moan`: Moaning</li>
+     * @var array List of rule violation tags to return. Optional values:
+<li>Porn: pornography;</li>
+<li>Terror: violence.</li>
+<li>Polity: inappropriate information;</li>
+<li>Illegal: illegal activities;</li>
+<li>Abuse: abusive language;</li>
+<li>Ad: advertisement;</li>
+<li>Moan: panting.</li>
+
+Note: Leaving it blank means it does not update.
      */
     public $Labels;
 
     /**
-     * @param integer $Definition 
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $Name 
-     * @param string $Comment 
-     * @param array $Labels The violation labels to use. Valid values: <li>`Porn`: Pornographic content</li> <li>`Terror`: Terrorist content</li> <li>`Moan`: Moaning</li>
+     * @param integer $Definition Review template unique identifier.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD from December 25, 2023, if they access resources in VOD applications (whether the default application or a newly created application), they must fill in this field with the application ID.</b>
+     * @param string $Name Review template name, with a length limit of 64 characters.
+     * @param string $Comment Review template description information, with a length limit of 256 characters.
+     * @param array $Labels List of rule violation tags to return. Optional values:
+<li>Porn: pornography;</li>
+<li>Terror: violence.</li>
+<li>Polity: inappropriate information;</li>
+<li>Illegal: illegal activities;</li>
+<li>Abuse: abusive language;</li>
+<li>Ad: advertisement;</li>
+<li>Moan: panting.</li>
+
+Note: Leaving it blank means it does not update.
      */
     function __construct()
     {

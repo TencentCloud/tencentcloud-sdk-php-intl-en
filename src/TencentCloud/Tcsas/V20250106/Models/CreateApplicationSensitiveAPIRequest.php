@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateApplicationSensitiveAPI request structure.
  *
- * @method string getApplicationId() Obtain Application ID
- * @method void setApplicationId(string $ApplicationId) Set Application ID
- * @method array getAPIList() Obtain List of newly-added APIs
- * @method void setAPIList(array $APIList) Set List of newly-added APIs
- * @method string getPlatformId() Obtain Platform ID
- * @method void setPlatformId(string $PlatformId) Set Platform ID
+ * @method string getApplicationId() Obtain Superapp ID.
+ * @method void setApplicationId(string $ApplicationId) Set Superapp ID.
+ * @method array getAPIList() Obtain List of newly-added APIs.
+ * @method void setAPIList(array $APIList) Set List of newly-added APIs.
+ * @method string getPlatformId() Obtain Platform ID.
+ * @method void setPlatformId(string $PlatformId) Set Platform ID.
  */
 class CreateApplicationSensitiveAPIRequest extends AbstractModel
 {
     /**
-     * @var string Application ID
+     * @var string Superapp ID.
      */
     public $ApplicationId;
 
     /**
-     * @var array List of newly-added APIs
+     * @var array List of newly-added APIs.
      */
     public $APIList;
 
     /**
-     * @var string Platform ID
+     * @var string Platform ID.
      */
     public $PlatformId;
 
     /**
-     * @param string $ApplicationId Application ID
-     * @param array $APIList List of newly-added APIs
-     * @param string $PlatformId Platform ID
+     * @param string $ApplicationId Superapp ID.
+     * @param array $APIList List of newly-added APIs.
+     * @param string $PlatformId Platform ID.
      */
     function __construct()
     {

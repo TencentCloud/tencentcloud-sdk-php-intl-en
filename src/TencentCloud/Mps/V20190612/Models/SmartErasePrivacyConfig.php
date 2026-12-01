@@ -18,44 +18,44 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Intelligent erasure template privacy protection configuration.
+ * Privacy protection configuration for the smart erasing template.
  *
- * @method string getPrivacyModel() Obtain Specifies the privacy protection removal method.
--Blur: specifies the blur detection.
--Specifies the mosaic.
- * @method void setPrivacyModel(string $PrivacyModel) Set Specifies the privacy protection removal method.
--Blur: specifies the blur detection.
--Specifies the mosaic.
- * @method array getPrivacyTargets() Obtain Privacy protection objective. no need to import an array when in use on API Explorer. just add the corresponding item and fill in the value.
--Human face.
--License plate.
- * @method void setPrivacyTargets(array $PrivacyTargets) Set Privacy protection objective. no need to import an array when in use on API Explorer. just add the corresponding item and fill in the value.
--Human face.
--License plate.
+ * @method string getPrivacyModel() Obtain Erasing method of privacy protection.
+- Blur: blur.
+- mosaic
+ * @method void setPrivacyModel(string $PrivacyModel) Set Erasing method of privacy protection.
+- Blur: blur.
+- mosaic
+ * @method array getPrivacyTargets() Obtain Privacy protection target. (When API Explorer is used, it is not required to specify an array. Add the corresponding items and enter the corresponding values.)
+- face Human face
+- plate: license plate.
+ * @method void setPrivacyTargets(array $PrivacyTargets) Set Privacy protection target. (When API Explorer is used, it is not required to specify an array. Add the corresponding items and enter the corresponding values.)
+- face Human face
+- plate: license plate.
  */
 class SmartErasePrivacyConfig extends AbstractModel
 {
     /**
-     * @var string Specifies the privacy protection removal method.
--Blur: specifies the blur detection.
--Specifies the mosaic.
+     * @var string Erasing method of privacy protection.
+- Blur: blur.
+- mosaic
      */
     public $PrivacyModel;
 
     /**
-     * @var array Privacy protection objective. no need to import an array when in use on API Explorer. just add the corresponding item and fill in the value.
--Human face.
--License plate.
+     * @var array Privacy protection target. (When API Explorer is used, it is not required to specify an array. Add the corresponding items and enter the corresponding values.)
+- face Human face
+- plate: license plate.
      */
     public $PrivacyTargets;
 
     /**
-     * @param string $PrivacyModel Specifies the privacy protection removal method.
--Blur: specifies the blur detection.
--Specifies the mosaic.
-     * @param array $PrivacyTargets Privacy protection objective. no need to import an array when in use on API Explorer. just add the corresponding item and fill in the value.
--Human face.
--License plate.
+     * @param string $PrivacyModel Erasing method of privacy protection.
+- Blur: blur.
+- mosaic
+     * @param array $PrivacyTargets Privacy protection target. (When API Explorer is used, it is not required to specify an array. Add the corresponding items and enter the corresponding values.)
+- face Human face
+- plate: license plate.
      */
     function __construct()
     {

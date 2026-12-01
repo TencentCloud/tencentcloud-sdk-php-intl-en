@@ -20,114 +20,170 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RecognizePhilippinesDrivingLicenseOCR response structure.
  *
- * @method TextDetectionResult getHeadPortrait() Obtain The Base64-encoded identity photo.
- * @method void setHeadPortrait(TextDetectionResult $HeadPortrait) Set The Base64-encoded identity photo.
- * @method TextDetectionResult getName() Obtain The full name.
- * @method void setName(TextDetectionResult $Name) Set The full name.
- * @method TextDetectionResult getLastName() Obtain The last name.
- * @method void setLastName(TextDetectionResult $LastName) Set The last name.
- * @method TextDetectionResult getFirstName() Obtain The first name.
- * @method void setFirstName(TextDetectionResult $FirstName) Set The first name.
- * @method TextDetectionResult getMiddleName() Obtain The middle name.
- * @method void setMiddleName(TextDetectionResult $MiddleName) Set The middle name.
- * @method TextDetectionResult getNationality() Obtain The nationality.
- * @method void setNationality(TextDetectionResult $Nationality) Set The nationality.
- * @method TextDetectionResult getSex() Obtain The gender.
- * @method void setSex(TextDetectionResult $Sex) Set The gender.
- * @method TextDetectionResult getAddress() Obtain The address.
- * @method void setAddress(TextDetectionResult $Address) Set The address.
- * @method TextDetectionResult getLicenseNo() Obtain The license No.
- * @method void setLicenseNo(TextDetectionResult $LicenseNo) Set The license No.
- * @method TextDetectionResult getExpiresDate() Obtain The expiration date.
- * @method void setExpiresDate(TextDetectionResult $ExpiresDate) Set The expiration date.
- * @method TextDetectionResult getAgencyCode() Obtain The agency code.
- * @method void setAgencyCode(TextDetectionResult $AgencyCode) Set The agency code.
- * @method TextDetectionResult getBirthday() Obtain The date of birth.
- * @method void setBirthday(TextDetectionResult $Birthday) Set The date of birth.
- * @method string getRequestId() Obtain The unique request ID, which is returned for each request. RequestId is required for locating a problem.
- * @method void setRequestId(string $RequestId) Set The unique request ID, which is returned for each request. RequestId is required for locating a problem.
+ * @method TextDetectionResult getHeadPortrait() Obtain Base64 encoded result of portrait photo.
+ * @method void setHeadPortrait(TextDetectionResult $HeadPortrait) Set Base64 encoded result of portrait photo.
+ * @method TextDetectionResult getName() Obtain Full name of the license holder.
+ * @method void setName(TextDetectionResult $Name) Set Full name of the license holder.
+ * @method TextDetectionResult getLastName() Obtain Last name / surname of the license holder.
+ * @method void setLastName(TextDetectionResult $LastName) Set Last name / surname of the license holder.
+ * @method TextDetectionResult getFirstName() Obtain First name of the license holder.
+ * @method void setFirstName(TextDetectionResult $FirstName) Set First name of the license holder.
+ * @method TextDetectionResult getMiddleName() Obtain Middle name of the license holder.
+ * @method void setMiddleName(TextDetectionResult $MiddleName) Set Middle name of the license holder.
+ * @method TextDetectionResult getNationality() Obtain Nationality of the license holder.
+ * @method void setNationality(TextDetectionResult $Nationality) Set Nationality of the license holder.
+ * @method TextDetectionResult getSex() Obtain Gender.
+ * @method void setSex(TextDetectionResult $Sex) Set Gender.
+ * @method TextDetectionResult getAddress() Obtain Address of the license holder.
+ * @method void setAddress(TextDetectionResult $Address) Set Address of the license holder.
+ * @method TextDetectionResult getLicenseNo() Obtain Driver's license number.
+ * @method void setLicenseNo(TextDetectionResult $LicenseNo) Set Driver's license number.
+ * @method TextDetectionResult getExpiresDate() Obtain Expiration date of the driver's license.
+ * @method void setExpiresDate(TextDetectionResult $ExpiresDate) Set Expiration date of the driver's license.
+ * @method TextDetectionResult getAgencyCode() Obtain Code of the issuing agency.
+ * @method void setAgencyCode(TextDetectionResult $AgencyCode) Set Code of the issuing agency.
+ * @method TextDetectionResult getBirthday() Obtain Date of birth of the license holder.
+ * @method void setBirthday(TextDetectionResult $Birthday) Set Date of birth of the license holder.
+ * @method TextDetectionResult getBloodType() Obtain Blood type of the  license holder.
+ * @method void setBloodType(TextDetectionResult $BloodType) Set Blood type of the  license holder.
+ * @method TextDetectionResult getHeight() Obtain Height of the license holder, in metres as printed on the card (e.g. 1.69).
+ * @method void setHeight(TextDetectionResult $Height) Set Height of the license holder, in metres as printed on the card (e.g. 1.69).
+ * @method TextDetectionResult getWeight() Obtain Weight of the license holder, in kilograms (e.g. 65).
+ * @method void setWeight(TextDetectionResult $Weight) Set Weight of the license holder, in kilograms (e.g. 65).
+ * @method TextDetectionResult getEyeColor() Obtain Eye color of the license holder (e.g. BLACK).
+ * @method void setEyeColor(TextDetectionResult $EyeColor) Set Eye color of the license holder (e.g. BLACK).
+ * @method TextDetectionResult getDLCodes() Obtain Driver's license codes indicating the vehicle categories the license holder is authorized to operate (e.g. A, A1, B, B1, B2, C, D, BE, CE).
+ * @method void setDLCodes(TextDetectionResult $DLCodes) Set Driver's license codes indicating the vehicle categories the license holder is authorized to operate (e.g. A, A1, B, B1, B2, C, D, BE, CE).
+ * @method TextDetectionResult getRestrictions() Obtain Restrictions that limit the license holder's driving privileges, such as transmission type (AT / MT) or vehicle-class limits.
+ * @method void setRestrictions(TextDetectionResult $Restrictions) Set Restrictions that limit the license holder's driving privileges, such as transmission type (AT / MT) or vehicle-class limits.
+ * @method TextDetectionResult getConditions() Obtain Driving conditions of the license holder (e.g. A = must wear glasses, D = daytime driving only).
+ * @method void setConditions(TextDetectionResult $Conditions) Set Driving conditions of the license holder (e.g. A = must wear glasses, D = daytime driving only).
+ * @method string getRequestId() Obtain The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
+ * @method void setRequestId(string $RequestId) Set The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  */
 class RecognizePhilippinesDrivingLicenseOCRResponse extends AbstractModel
 {
     /**
-     * @var TextDetectionResult The Base64-encoded identity photo.
+     * @var TextDetectionResult Base64 encoded result of portrait photo.
      */
     public $HeadPortrait;
 
     /**
-     * @var TextDetectionResult The full name.
+     * @var TextDetectionResult Full name of the license holder.
      */
     public $Name;
 
     /**
-     * @var TextDetectionResult The last name.
+     * @var TextDetectionResult Last name / surname of the license holder.
      */
     public $LastName;
 
     /**
-     * @var TextDetectionResult The first name.
+     * @var TextDetectionResult First name of the license holder.
      */
     public $FirstName;
 
     /**
-     * @var TextDetectionResult The middle name.
+     * @var TextDetectionResult Middle name of the license holder.
      */
     public $MiddleName;
 
     /**
-     * @var TextDetectionResult The nationality.
+     * @var TextDetectionResult Nationality of the license holder.
      */
     public $Nationality;
 
     /**
-     * @var TextDetectionResult The gender.
+     * @var TextDetectionResult Gender.
      */
     public $Sex;
 
     /**
-     * @var TextDetectionResult The address.
+     * @var TextDetectionResult Address of the license holder.
      */
     public $Address;
 
     /**
-     * @var TextDetectionResult The license No.
+     * @var TextDetectionResult Driver's license number.
      */
     public $LicenseNo;
 
     /**
-     * @var TextDetectionResult The expiration date.
+     * @var TextDetectionResult Expiration date of the driver's license.
      */
     public $ExpiresDate;
 
     /**
-     * @var TextDetectionResult The agency code.
+     * @var TextDetectionResult Code of the issuing agency.
      */
     public $AgencyCode;
 
     /**
-     * @var TextDetectionResult The date of birth.
+     * @var TextDetectionResult Date of birth of the license holder.
      */
     public $Birthday;
 
     /**
-     * @var string The unique request ID, which is returned for each request. RequestId is required for locating a problem.
+     * @var TextDetectionResult Blood type of the  license holder.
+     */
+    public $BloodType;
+
+    /**
+     * @var TextDetectionResult Height of the license holder, in metres as printed on the card (e.g. 1.69).
+     */
+    public $Height;
+
+    /**
+     * @var TextDetectionResult Weight of the license holder, in kilograms (e.g. 65).
+     */
+    public $Weight;
+
+    /**
+     * @var TextDetectionResult Eye color of the license holder (e.g. BLACK).
+     */
+    public $EyeColor;
+
+    /**
+     * @var TextDetectionResult Driver's license codes indicating the vehicle categories the license holder is authorized to operate (e.g. A, A1, B, B1, B2, C, D, BE, CE).
+     */
+    public $DLCodes;
+
+    /**
+     * @var TextDetectionResult Restrictions that limit the license holder's driving privileges, such as transmission type (AT / MT) or vehicle-class limits.
+     */
+    public $Restrictions;
+
+    /**
+     * @var TextDetectionResult Driving conditions of the license holder (e.g. A = must wear glasses, D = daytime driving only).
+     */
+    public $Conditions;
+
+    /**
+     * @var string The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
      */
     public $RequestId;
 
     /**
-     * @param TextDetectionResult $HeadPortrait The Base64-encoded identity photo.
-     * @param TextDetectionResult $Name The full name.
-     * @param TextDetectionResult $LastName The last name.
-     * @param TextDetectionResult $FirstName The first name.
-     * @param TextDetectionResult $MiddleName The middle name.
-     * @param TextDetectionResult $Nationality The nationality.
-     * @param TextDetectionResult $Sex The gender.
-     * @param TextDetectionResult $Address The address.
-     * @param TextDetectionResult $LicenseNo The license No.
-     * @param TextDetectionResult $ExpiresDate The expiration date.
-     * @param TextDetectionResult $AgencyCode The agency code.
-     * @param TextDetectionResult $Birthday The date of birth.
-     * @param string $RequestId The unique request ID, which is returned for each request. RequestId is required for locating a problem.
+     * @param TextDetectionResult $HeadPortrait Base64 encoded result of portrait photo.
+     * @param TextDetectionResult $Name Full name of the license holder.
+     * @param TextDetectionResult $LastName Last name / surname of the license holder.
+     * @param TextDetectionResult $FirstName First name of the license holder.
+     * @param TextDetectionResult $MiddleName Middle name of the license holder.
+     * @param TextDetectionResult $Nationality Nationality of the license holder.
+     * @param TextDetectionResult $Sex Gender.
+     * @param TextDetectionResult $Address Address of the license holder.
+     * @param TextDetectionResult $LicenseNo Driver's license number.
+     * @param TextDetectionResult $ExpiresDate Expiration date of the driver's license.
+     * @param TextDetectionResult $AgencyCode Code of the issuing agency.
+     * @param TextDetectionResult $Birthday Date of birth of the license holder.
+     * @param TextDetectionResult $BloodType Blood type of the  license holder.
+     * @param TextDetectionResult $Height Height of the license holder, in metres as printed on the card (e.g. 1.69).
+     * @param TextDetectionResult $Weight Weight of the license holder, in kilograms (e.g. 65).
+     * @param TextDetectionResult $EyeColor Eye color of the license holder (e.g. BLACK).
+     * @param TextDetectionResult $DLCodes Driver's license codes indicating the vehicle categories the license holder is authorized to operate (e.g. A, A1, B, B1, B2, C, D, BE, CE).
+     * @param TextDetectionResult $Restrictions Restrictions that limit the license holder's driving privileges, such as transmission type (AT / MT) or vehicle-class limits.
+     * @param TextDetectionResult $Conditions Driving conditions of the license holder (e.g. A = must wear glasses, D = daytime driving only).
+     * @param string $RequestId The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
      */
     function __construct()
     {
@@ -200,6 +256,41 @@ class RecognizePhilippinesDrivingLicenseOCRResponse extends AbstractModel
         if (array_key_exists("Birthday",$param) and $param["Birthday"] !== null) {
             $this->Birthday = new TextDetectionResult();
             $this->Birthday->deserialize($param["Birthday"]);
+        }
+
+        if (array_key_exists("BloodType",$param) and $param["BloodType"] !== null) {
+            $this->BloodType = new TextDetectionResult();
+            $this->BloodType->deserialize($param["BloodType"]);
+        }
+
+        if (array_key_exists("Height",$param) and $param["Height"] !== null) {
+            $this->Height = new TextDetectionResult();
+            $this->Height->deserialize($param["Height"]);
+        }
+
+        if (array_key_exists("Weight",$param) and $param["Weight"] !== null) {
+            $this->Weight = new TextDetectionResult();
+            $this->Weight->deserialize($param["Weight"]);
+        }
+
+        if (array_key_exists("EyeColor",$param) and $param["EyeColor"] !== null) {
+            $this->EyeColor = new TextDetectionResult();
+            $this->EyeColor->deserialize($param["EyeColor"]);
+        }
+
+        if (array_key_exists("DLCodes",$param) and $param["DLCodes"] !== null) {
+            $this->DLCodes = new TextDetectionResult();
+            $this->DLCodes->deserialize($param["DLCodes"]);
+        }
+
+        if (array_key_exists("Restrictions",$param) and $param["Restrictions"] !== null) {
+            $this->Restrictions = new TextDetectionResult();
+            $this->Restrictions->deserialize($param["Restrictions"]);
+        }
+
+        if (array_key_exists("Conditions",$param) and $param["Conditions"] !== null) {
+            $this->Conditions = new TextDetectionResult();
+            $this->Conditions->deserialize($param["Conditions"]);
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

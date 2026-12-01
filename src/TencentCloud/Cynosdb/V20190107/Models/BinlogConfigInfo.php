@@ -18,40 +18,52 @@ namespace TencentCloud\Cynosdb\V20190107\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Specifies the binlog configuration message.
+ * Binlog configuration information.
  *
- * @method integer getBinlogSaveDays() Obtain Specifies the retention time of binlogs.
- * @method void setBinlogSaveDays(integer $BinlogSaveDays) Set Specifies the retention time of binlogs.
- * @method string getBinlogCrossRegionsEnable() Obtain Whether binlog cross-region backup is enabled.
- * @method void setBinlogCrossRegionsEnable(string $BinlogCrossRegionsEnable) Set Whether binlog cross-region backup is enabled.
- * @method array getBinlogCrossRegions() Obtain binlog in a different region.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setBinlogCrossRegions(array $BinlogCrossRegions) Set binlog in a different region.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method integer getBinlogSaveDays() Obtain <p>binlog retention time</p>
+ * @method void setBinlogSaveDays(integer $BinlogSaveDays) Set <p>binlog retention time</p>
+ * @method string getBinlogCrossRegionsEnable() Obtain <p>Whether binlog cross-region backup is enabled</p>
+ * @method void setBinlogCrossRegionsEnable(string $BinlogCrossRegionsEnable) Set <p>Whether binlog cross-region backup is enabled</p>
+ * @method array getBinlogCrossRegions() Obtain <p>Cross-region binlog</p>
+ * @method void setBinlogCrossRegions(array $BinlogCrossRegions) Set <p>Cross-region binlog</p>
+ * @method integer getBinlogCrossRegionSaveDays() Obtain <p>Cross-region backup retention period</p><p>Unit: day</p>
+ * @method void setBinlogCrossRegionSaveDays(integer $BinlogCrossRegionSaveDays) Set <p>Cross-region backup retention period</p><p>Unit: day</p>
+ * @method array getAutoCopyVaults() Obtain <p>Safe information</p>
+ * @method void setAutoCopyVaults(array $AutoCopyVaults) Set <p>Safe information</p>
  */
 class BinlogConfigInfo extends AbstractModel
 {
     /**
-     * @var integer Specifies the retention time of binlogs.
+     * @var integer <p>binlog retention time</p>
      */
     public $BinlogSaveDays;
 
     /**
-     * @var string Whether binlog cross-region backup is enabled.
+     * @var string <p>Whether binlog cross-region backup is enabled</p>
      */
     public $BinlogCrossRegionsEnable;
 
     /**
-     * @var array binlog in a different region.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var array <p>Cross-region binlog</p>
      */
     public $BinlogCrossRegions;
 
     /**
-     * @param integer $BinlogSaveDays Specifies the retention time of binlogs.
-     * @param string $BinlogCrossRegionsEnable Whether binlog cross-region backup is enabled.
-     * @param array $BinlogCrossRegions binlog in a different region.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Cross-region backup retention period</p><p>Unit: day</p>
+     */
+    public $BinlogCrossRegionSaveDays;
+
+    /**
+     * @var array <p>Safe information</p>
+     */
+    public $AutoCopyVaults;
+
+    /**
+     * @param integer $BinlogSaveDays <p>binlog retention time</p>
+     * @param string $BinlogCrossRegionsEnable <p>Whether binlog cross-region backup is enabled</p>
+     * @param array $BinlogCrossRegions <p>Cross-region binlog</p>
+     * @param integer $BinlogCrossRegionSaveDays <p>Cross-region backup retention period</p><p>Unit: day</p>
+     * @param array $AutoCopyVaults <p>Safe information</p>
      */
     function __construct()
     {
@@ -76,6 +88,19 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("BinlogCrossRegions",$param) and $param["BinlogCrossRegions"] !== null) {
             $this->BinlogCrossRegions = $param["BinlogCrossRegions"];
+        }
+
+        if (array_key_exists("BinlogCrossRegionSaveDays",$param) and $param["BinlogCrossRegionSaveDays"] !== null) {
+            $this->BinlogCrossRegionSaveDays = $param["BinlogCrossRegionSaveDays"];
+        }
+
+        if (array_key_exists("AutoCopyVaults",$param) and $param["AutoCopyVaults"] !== null) {
+            $this->AutoCopyVaults = [];
+            foreach ($param["AutoCopyVaults"] as $key => $value){
+                $obj = new CreateBackupVaultItem();
+                $obj->deserialize($value);
+                array_push($this->AutoCopyVaults, $obj);
+            }
         }
     }
 }

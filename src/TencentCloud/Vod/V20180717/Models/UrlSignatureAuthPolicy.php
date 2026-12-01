@@ -18,40 +18,40 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Key hotlink protection information for generating the signature
+ * Signature-based Key anti-leech information
  *
- * @method string getStatus() Obtain Whether to enable or disable [key hotlink protection](https://intl.cloud.tencent.com/document/product/266/33986). Valid values:
-<li>`Enabled`: enable</li>
-<li>`Disabled`: disable</li>
- * @method void setStatus(string $Status) Set Whether to enable or disable [key hotlink protection](https://intl.cloud.tencent.com/document/product/266/33986). Valid values:
-<li>`Enabled`: enable</li>
-<li>`Disabled`: disable</li>
- * @method string getEncryptedKey() Obtain The key for generating the signature of [key hotlink protection](https://intl.cloud.tencent.com/document/product/266/33986).
-`EncryptedKey` can contain 8-40 bytes, and cannot contain non-printable characters.
- * @method void setEncryptedKey(string $EncryptedKey) Set The key for generating the signature of [key hotlink protection](https://intl.cloud.tencent.com/document/product/266/33986).
-`EncryptedKey` can contain 8-40 bytes, and cannot contain non-printable characters.
+ * @method string getStatus() Obtain [Key hotlink protection](https://www.tencentcloud.com/document/product/266/14047?from_cn_redirect=1) setting status. Available values:
+<li>Enabled: enablement.</li>
+<li>Disabled: disabled.</li>
+ * @method void setStatus(string $Status) Set [Key hotlink protection](https://www.tencentcloud.com/document/product/266/14047?from_cn_redirect=1) setting status. Available values:
+<li>Enabled: enablement.</li>
+<li>Disabled: disabled.</li>
+ * @method string getEncryptedKey() Obtain Key used for generating signature in [Key hotlink protection](https://www.tencentcloud.com/document/product/266/14047?from_cn_redirect=1).
+The length of the EncryptedKey string is 8–40 bytes. It cannot contain invisible characters.
+ * @method void setEncryptedKey(string $EncryptedKey) Set Key used for generating signature in [Key hotlink protection](https://www.tencentcloud.com/document/product/266/14047?from_cn_redirect=1).
+The length of the EncryptedKey string is 8–40 bytes. It cannot contain invisible characters.
  */
 class UrlSignatureAuthPolicy extends AbstractModel
 {
     /**
-     * @var string Whether to enable or disable [key hotlink protection](https://intl.cloud.tencent.com/document/product/266/33986). Valid values:
-<li>`Enabled`: enable</li>
-<li>`Disabled`: disable</li>
+     * @var string [Key hotlink protection](https://www.tencentcloud.com/document/product/266/14047?from_cn_redirect=1) setting status. Available values:
+<li>Enabled: enablement.</li>
+<li>Disabled: disabled.</li>
      */
     public $Status;
 
     /**
-     * @var string The key for generating the signature of [key hotlink protection](https://intl.cloud.tencent.com/document/product/266/33986).
-`EncryptedKey` can contain 8-40 bytes, and cannot contain non-printable characters.
+     * @var string Key used for generating signature in [Key hotlink protection](https://www.tencentcloud.com/document/product/266/14047?from_cn_redirect=1).
+The length of the EncryptedKey string is 8–40 bytes. It cannot contain invisible characters.
      */
     public $EncryptedKey;
 
     /**
-     * @param string $Status Whether to enable or disable [key hotlink protection](https://intl.cloud.tencent.com/document/product/266/33986). Valid values:
-<li>`Enabled`: enable</li>
-<li>`Disabled`: disable</li>
-     * @param string $EncryptedKey The key for generating the signature of [key hotlink protection](https://intl.cloud.tencent.com/document/product/266/33986).
-`EncryptedKey` can contain 8-40 bytes, and cannot contain non-printable characters.
+     * @param string $Status [Key hotlink protection](https://www.tencentcloud.com/document/product/266/14047?from_cn_redirect=1) setting status. Available values:
+<li>Enabled: enablement.</li>
+<li>Disabled: disabled.</li>
+     * @param string $EncryptedKey Key used for generating signature in [Key hotlink protection](https://www.tencentcloud.com/document/product/266/14047?from_cn_redirect=1).
+The length of the EncryptedKey string is 8–40 bytes. It cannot contain invisible characters.
      */
     function __construct()
     {

@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSearchBugInfo request structure.
  *
- * @method string getId() Obtain Type of the query action. `1`: Query emergency vulnerabilities; `2`: Query all vulnerabilities; `3`: Query a specific vulnerability. When `Id=3`, `CVEId` is required. 
- * @method void setId(string $Id) Set Type of the query action. `1`: Query emergency vulnerabilities; `2`: Query all vulnerabilities; `3`: Query a specific vulnerability. When `Id=3`, `CVEId` is required. 
- * @method string getCVEId() Obtain CVE number of the vulnerability. It's required when `Id=3`.
- * @method void setCVEId(string $CVEId) Set CVE number of the vulnerability. It's required when `Id=3`.
+ * @method string getId() Obtain Return urgent vulnerabilities when the value is 1, return the emergency vulnerability list when the value is 2, and use with the CVEId field as input to display the vulnerability data when the value is 3.
+ * @method void setId(string $Id) Set Return urgent vulnerabilities when the value is 1, return the emergency vulnerability list when the value is 2, and use with the CVEId field as input to display the vulnerability data when the value is 3.
+ * @method string getCVEId() Obtain Pass in this parameter when id=3.
+ * @method void setCVEId(string $CVEId) Set Pass in this parameter when id=3.
  */
 class DescribeSearchBugInfoRequest extends AbstractModel
 {
     /**
-     * @var string Type of the query action. `1`: Query emergency vulnerabilities; `2`: Query all vulnerabilities; `3`: Query a specific vulnerability. When `Id=3`, `CVEId` is required. 
+     * @var string Return urgent vulnerabilities when the value is 1, return the emergency vulnerability list when the value is 2, and use with the CVEId field as input to display the vulnerability data when the value is 3.
      */
     public $Id;
 
     /**
-     * @var string CVE number of the vulnerability. It's required when `Id=3`.
+     * @var string Pass in this parameter when id=3.
      */
     public $CVEId;
 
     /**
-     * @param string $Id Type of the query action. `1`: Query emergency vulnerabilities; `2`: Query all vulnerabilities; `3`: Query a specific vulnerability. When `Id=3`, `CVEId` is required. 
-     * @param string $CVEId CVE number of the vulnerability. It's required when `Id=3`.
+     * @param string $Id Return urgent vulnerabilities when the value is 1, return the emergency vulnerability list when the value is 2, and use with the CVEId field as input to display the vulnerability data when the value is 3.
+     * @param string $CVEId Pass in this parameter when id=3.
      */
     function __construct()
     {

@@ -20,25 +20,39 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCfsSnapshots request structure.
  *
- * @method string getFileSystemId() Obtain File system ID
- * @method void setFileSystemId(string $FileSystemId) Set File system ID
+ * @method string getFileSystemId() Obtain File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+ * @method void setFileSystemId(string $FileSystemId) Set File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
  * @method string getSnapshotId() Obtain Snapshot ID
  * @method void setSnapshotId(string $SnapshotId) Set Snapshot ID
- * @method integer getOffset() Obtain The starting position of paging
- * @method void setOffset(integer $Offset) Set The starting position of paging
- * @method integer getLimit() Obtain Page length
- * @method void setLimit(integer $Limit) Set Page length
- * @method array getFilters() Obtain Filters
- * @method void setFilters(array $Filters) Set Filters
- * @method string getOrderField() Obtain Order field
- * @method void setOrderField(string $OrderField) Set Order field
- * @method string getOrder() Obtain Sorting order (ascending or descending)
- * @method void setOrder(string $Order) Set Sorting order (ascending or descending)
+ * @method integer getOffset() Obtain Pagination offset. Default value: 0.
+ * @method void setOffset(integer $Offset) Set Pagination offset. Default value: 0.
+ * @method integer getLimit() Obtain Page size. Default value: 20.
+ * @method void setLimit(integer $Limit) Set Page size. Default value: 20.
+ * @method array getFilters() Obtain Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
+ * @method void setFilters(array $Filters) Set Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
+ * @method string getOrderField() Obtain Sort by creation time.
+ * @method void setOrderField(string $OrderField) Set Sort by creation time.
+ * @method string getOrder() Obtain Sort order: ascending or descending.
+ * @method void setOrder(string $Order) Set Sort order: ascending or descending.
  */
 class DescribeCfsSnapshotsRequest extends AbstractModel
 {
     /**
-     * @var string File system ID
+     * @var string File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public $FileSystemId;
 
@@ -48,38 +62,52 @@ class DescribeCfsSnapshotsRequest extends AbstractModel
     public $SnapshotId;
 
     /**
-     * @var integer The starting position of paging
+     * @var integer Pagination offset. Default value: 0.
      */
     public $Offset;
 
     /**
-     * @var integer Page length
+     * @var integer Page size. Default value: 20.
      */
     public $Limit;
 
     /**
-     * @var array Filters
+     * @var array Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
      */
     public $Filters;
 
     /**
-     * @var string Order field
+     * @var string Sort by creation time.
      */
     public $OrderField;
 
     /**
-     * @var string Sorting order (ascending or descending)
+     * @var string Sort order: ascending or descending.
      */
     public $Order;
 
     /**
-     * @param string $FileSystemId File system ID
+     * @param string $FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      * @param string $SnapshotId Snapshot ID
-     * @param integer $Offset The starting position of paging
-     * @param integer $Limit Page length
-     * @param array $Filters Filters
-     * @param string $OrderField Order field
-     * @param string $Order Sorting order (ascending or descending)
+     * @param integer $Offset Pagination offset. Default value: 0.
+     * @param integer $Limit Page size. Default value: 20.
+     * @param array $Filters Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
+     * @param string $OrderField Sort by creation time.
+     * @param string $Order Sort order: ascending or descending.
      */
     function __construct()
     {

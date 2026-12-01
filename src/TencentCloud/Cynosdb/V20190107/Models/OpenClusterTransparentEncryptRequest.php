@@ -20,42 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * OpenClusterTransparentEncrypt request structure.
  *
- * @method string getClusterId() Obtain Cluster ID
- * @method void setClusterId(string $ClusterId) Set Cluster ID
- * @method string getKeyType() Obtain Key type (cloud, custom).
- * @method void setKeyType(string $KeyType) Set Key type (cloud, custom).
- * @method string getKeyId() Obtain Key Id.
- * @method void setKeyId(string $KeyId) Set Key Id.
- * @method string getKeyRegion() Obtain Key region.
- * @method void setKeyRegion(string $KeyRegion) Set Key region.
+ * @method string getClusterId() Obtain Cluster ID.
+ * @method void setClusterId(string $ClusterId) Set Cluster ID.
+ * @method string getKeyType() Obtain Key type (cloud, custom)
+ * @method void setKeyType(string $KeyType) Set Key type (cloud, custom)
+ * @method string getKeyId() Obtain Secret Id
+ * @method void setKeyId(string $KeyId) Set Secret Id
+ * @method string getKeyRegion() Obtain Key region
+ * @method void setKeyRegion(string $KeyRegion) Set Key region
+ * @method boolean getIsOpenGlobalEncryption() Obtain Whether global encryption is enabled
+ * @method void setIsOpenGlobalEncryption(boolean $IsOpenGlobalEncryption) Set Whether global encryption is enabled
  */
 class OpenClusterTransparentEncryptRequest extends AbstractModel
 {
     /**
-     * @var string Cluster ID
+     * @var string Cluster ID.
      */
     public $ClusterId;
 
     /**
-     * @var string Key type (cloud, custom).
+     * @var string Key type (cloud, custom)
      */
     public $KeyType;
 
     /**
-     * @var string Key Id.
+     * @var string Secret Id
      */
     public $KeyId;
 
     /**
-     * @var string Key region.
+     * @var string Key region
      */
     public $KeyRegion;
 
     /**
-     * @param string $ClusterId Cluster ID
-     * @param string $KeyType Key type (cloud, custom).
-     * @param string $KeyId Key Id.
-     * @param string $KeyRegion Key region.
+     * @var boolean Whether global encryption is enabled
+     */
+    public $IsOpenGlobalEncryption;
+
+    /**
+     * @param string $ClusterId Cluster ID.
+     * @param string $KeyType Key type (cloud, custom)
+     * @param string $KeyId Secret Id
+     * @param string $KeyRegion Key region
+     * @param boolean $IsOpenGlobalEncryption Whether global encryption is enabled
      */
     function __construct()
     {
@@ -84,6 +92,10 @@ class OpenClusterTransparentEncryptRequest extends AbstractModel
 
         if (array_key_exists("KeyRegion",$param) and $param["KeyRegion"] !== null) {
             $this->KeyRegion = $param["KeyRegion"];
+        }
+
+        if (array_key_exists("IsOpenGlobalEncryption",$param) and $param["IsOpenGlobalEncryption"] !== null) {
+            $this->IsOpenGlobalEncryption = $param["IsOpenGlobalEncryption"];
         }
     }
 }

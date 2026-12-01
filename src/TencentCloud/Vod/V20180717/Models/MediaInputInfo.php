@@ -18,14 +18,14 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information, name, and customer ID of the source video to be processed
+ * Source video information to be processed, including video name and custom video ID.
  *
  * @method string getUrl() Obtain Video URL.
  * @method void setUrl(string $Url) Set Video URL.
  * @method string getName() Obtain Video name.
  * @method void setName(string $Name) Set Video name.
- * @method string getId() Obtain Custom video ID.
- * @method void setId(string $Id) Set Custom video ID.
+ * @method string getId() Obtain Video custom ID.
+ * @method void setId(string $Id) Set Video custom ID.
  */
 class MediaInputInfo extends AbstractModel
 {
@@ -40,14 +40,14 @@ class MediaInputInfo extends AbstractModel
     public $Name;
 
     /**
-     * @var string Custom video ID.
+     * @var string Video custom ID.
      */
     public $Id;
 
     /**
      * @param string $Url Video URL.
      * @param string $Name Video name.
-     * @param string $Id Custom video ID.
+     * @param string $Id Video custom ID.
      */
     function __construct()
     {

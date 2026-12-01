@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCurrentPlaylist request structure.
  *
- * @method integer getSubAppId() Obtain <B>VOD [subapplication](https://intl.cloud.tencent.com/document/product/266/14574?from_cn_redirect=1) id.</b>.
- * @method void setSubAppId(integer $SubAppId) Set <B>VOD [subapplication](https://intl.cloud.tencent.com/document/product/266/14574?from_cn_redirect=1) id.</b>.
- * @method string getRoundPlayId() Obtain The unique identifier of the playlist.
- * @method void setRoundPlayId(string $RoundPlayId) Set The unique identifier of the playlist.
- * @method integer getLimit() Obtain The length of the returned playlist. maximum is 10, default value is 5.
- * @method void setLimit(integer $Limit) Set The length of the returned playlist. maximum is 10, default value is 5.
+ * @method integer getSubAppId() Obtain <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID.</b></p>
+ * @method void setSubAppId(integer $SubAppId) Set <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID.</b></p>
+ * @method string getRoundPlayId() Obtain <p>Carousel playlist unique identifier.</p>
+ * @method void setRoundPlayId(string $RoundPlayId) Set <p>Carousel playlist unique identifier.</p>
+ * @method integer getLimit() Obtain <p>Length of the returned playlist. Maximum: 10. Default value: 5.</p>
+ * @method void setLimit(integer $Limit) Set <p>Length of the returned playlist. Maximum: 10. Default value: 5.</p>
  */
 class DescribeCurrentPlaylistRequest extends AbstractModel
 {
     /**
-     * @var integer <B>VOD [subapplication](https://intl.cloud.tencent.com/document/product/266/14574?from_cn_redirect=1) id.</b>.
+     * @var integer <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID.</b></p>
      */
     public $SubAppId;
 
     /**
-     * @var string The unique identifier of the playlist.
+     * @var string <p>Carousel playlist unique identifier.</p>
      */
     public $RoundPlayId;
 
     /**
-     * @var integer The length of the returned playlist. maximum is 10, default value is 5.
+     * @var integer <p>Length of the returned playlist. Maximum: 10. Default value: 5.</p>
      */
     public $Limit;
 
     /**
-     * @param integer $SubAppId <B>VOD [subapplication](https://intl.cloud.tencent.com/document/product/266/14574?from_cn_redirect=1) id.</b>.
-     * @param string $RoundPlayId The unique identifier of the playlist.
-     * @param integer $Limit The length of the returned playlist. maximum is 10, default value is 5.
+     * @param integer $SubAppId <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID.</b></p>
+     * @param string $RoundPlayId <p>Carousel playlist unique identifier.</p>
+     * @param integer $Limit <p>Length of the returned playlist. Maximum: 10. Default value: 5.</p>
      */
     function __construct()
     {

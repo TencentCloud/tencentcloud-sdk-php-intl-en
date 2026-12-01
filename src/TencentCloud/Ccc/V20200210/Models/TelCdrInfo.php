@@ -40,112 +40,158 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSeatUser(SeatUserInfo $SeatUser) Set Agent information.
  * @method integer getEndStatus() Obtain EndStatus corresponds one-to-one with EndStatusString. the specific enumeration is as follows:.
 
-**Scenario         EndStatus         EndStatusString         status description**.
+**Scenario**  **EndStatus**  **EndStatusString**  **status description**.
 
-Incoming and outgoing calls.
+Call in & out    1        ok                        **normal call**.
 
-Incoming and outgoing calls	0	error	exception termination.
+Inbound call    102    ivrGiveUp    **user give up during IVR period**.
 
-Inbound call 102 ivrGiveUp user hang up during IVR.
+Inbound call 103 waitingGiveUp **user give up in queue**.
 
-Inbound call 103 waitingGiveUp user gives up while queuing.
+Inbound call 104 ringingGiveUp **user gives up during ring**.
 
-Inbound call 104 ringingGiveUp user give up during ringing.
+Inbound call	105	noSeatOnline	**no agent online**.
 
-Inbound call 105 no agent online.
+Inbound call              106	       notWorkTime	       **off hours**.   
 
-Inbound call 106 notWorkTime outside working hours.   
+Inbound call    107    ivrEnd    **IVR ends automatically (no manual intervention)**.
 
-Inbound call 107 ivrEnd ends after IVR.
+Inbound calls    100    blocklist (system side).
 
-Inbound call 100 blackList. 
+Outgoing call              108        restrictedCallee        **global outbound call risk number blocklist (system side)**.
 
-Outbound call 2 unconnected unanswered.
+Outgoing call     109        tooManyRequest    **outbound call frequency control block (system side)**.
 
-Outgoing call        108        restrictedCallee    the callee is restricted due to high risk.
+Outbound call  110  restrictedArea  **outgoing call region block (system side)**.
 
-Outbound call 109 too many requests outbound over-frequency limit.
-
-Outgoing call             110	        restrictedArea	    valid values for the area where outgoing calls are restricted.
-
-Outbound call 111 restrictedTime outgoing call time limit.
+Outgoing call 111 restrictedTime **outbound call interception (system side)**.
                          
-Outbound call 201 unknown unknown status.
+Outgoing call             202            notAnswer	 **callee unanswered**.
 
-Outgoing call 202 not answered the callee did not answer.
+Outgoing call            203	    userReject	**callee reject hangup**.
 
-Outgoing call            203	    userReject	callee rejects and hangs up.
+Outgoing call    204    powerOff    **callee shutdown**.
 
-Outbound call 204 powerOff callee is powered off.
+Outgoing call           205            numberNotExist	**called nonexistent number**.
 
-Outbound call 205 number does not exist the callee's number is non - existent.
+Outbound call    206    busy    **callee busy**.
 
-Outbound call 206 busy callee is busy.
+Outbound call    207    outOfCredit    **callee in arrears**.
 
-Outbound call 207 arrears callee in arrears.
+208    operatorError    **operator channel exception**.
 
-Outbound call 208 operator channel exception.
+Outgoing call          209           callerCancel          **call cancellation by the caller**.
 
-Outbound call 209 callerCancel call cancellation by the caller.
+Outgoing call 210 notInService **callee out of service area**.
 
-Outgoing call 210 notInService callee out of service area.
+Phone call in & out 211 clientError **agent client error**.
 
-Incoming and outgoing calls 211 clientError client errors.
-Outbound call 212 carrier blocked.
+Outgoing call    212     carrierBlocked      **isp blocked**.
+
+Outgoing call 213 callReminder **note: call reminder**.
+
+Outbound call 215 numberInvalid **called number invalid**.
+
+Outgoing call 216 callRestricted **note: call restricted**.
+
+Outgoing call 217 calleeRestricted **callee blocklist restricted**.
+
+Outbound call 218 areaRestricted **callee area restricted**.
+
+Outbound call    219     promptCallForwarding      **note call transfer**.
+
+Outbound call 220 callerCancelWhileRing **caller cancellation while ringing**.
+
+Outgoing call 221 callerCancelWithoutRing **called number anomaly without ring**.
+
+Outgoing call  222  voiceMailReached  **voice mail hangup**.
+
+Audio inbound 501 callConflict **VoIP user call conflict termination**.
+
+Audio dial-in 502 clientTimeout **VoIP user client timeout**.
+
+Audio inbound 503 voipClientError **VoIP client error**.
+
+For chinese description, see [https://www.tencentcloud.com/zh/document/product/1229/71847](https://www.tencentcloud.com/zh/document/product/1229/71847).
+
+For english details, see [reference](https://www.tencentcloud.com/document/product/1229/71847?lang=en).
  * @method void setEndStatus(integer $EndStatus) Set EndStatus corresponds one-to-one with EndStatusString. the specific enumeration is as follows:.
 
-**Scenario         EndStatus         EndStatusString         status description**.
+**Scenario**  **EndStatus**  **EndStatusString**  **status description**.
 
-Incoming and outgoing calls.
+Call in & out    1        ok                        **normal call**.
 
-Incoming and outgoing calls	0	error	exception termination.
+Inbound call    102    ivrGiveUp    **user give up during IVR period**.
 
-Inbound call 102 ivrGiveUp user hang up during IVR.
+Inbound call 103 waitingGiveUp **user give up in queue**.
 
-Inbound call 103 waitingGiveUp user gives up while queuing.
+Inbound call 104 ringingGiveUp **user gives up during ring**.
 
-Inbound call 104 ringingGiveUp user give up during ringing.
+Inbound call	105	noSeatOnline	**no agent online**.
 
-Inbound call 105 no agent online.
+Inbound call              106	       notWorkTime	       **off hours**.   
 
-Inbound call 106 notWorkTime outside working hours.   
+Inbound call    107    ivrEnd    **IVR ends automatically (no manual intervention)**.
 
-Inbound call 107 ivrEnd ends after IVR.
+Inbound calls    100    blocklist (system side).
 
-Inbound call 100 blackList. 
+Outgoing call              108        restrictedCallee        **global outbound call risk number blocklist (system side)**.
 
-Outbound call 2 unconnected unanswered.
+Outgoing call     109        tooManyRequest    **outbound call frequency control block (system side)**.
 
-Outgoing call        108        restrictedCallee    the callee is restricted due to high risk.
+Outbound call  110  restrictedArea  **outgoing call region block (system side)**.
 
-Outbound call 109 too many requests outbound over-frequency limit.
-
-Outgoing call             110	        restrictedArea	    valid values for the area where outgoing calls are restricted.
-
-Outbound call 111 restrictedTime outgoing call time limit.
+Outgoing call 111 restrictedTime **outbound call interception (system side)**.
                          
-Outbound call 201 unknown unknown status.
+Outgoing call             202            notAnswer	 **callee unanswered**.
 
-Outgoing call 202 not answered the callee did not answer.
+Outgoing call            203	    userReject	**callee reject hangup**.
 
-Outgoing call            203	    userReject	callee rejects and hangs up.
+Outgoing call    204    powerOff    **callee shutdown**.
 
-Outbound call 204 powerOff callee is powered off.
+Outgoing call           205            numberNotExist	**called nonexistent number**.
 
-Outbound call 205 number does not exist the callee's number is non - existent.
+Outbound call    206    busy    **callee busy**.
 
-Outbound call 206 busy callee is busy.
+Outbound call    207    outOfCredit    **callee in arrears**.
 
-Outbound call 207 arrears callee in arrears.
+208    operatorError    **operator channel exception**.
 
-Outbound call 208 operator channel exception.
+Outgoing call          209           callerCancel          **call cancellation by the caller**.
 
-Outbound call 209 callerCancel call cancellation by the caller.
+Outgoing call 210 notInService **callee out of service area**.
 
-Outgoing call 210 notInService callee out of service area.
+Phone call in & out 211 clientError **agent client error**.
 
-Incoming and outgoing calls 211 clientError client errors.
-Outbound call 212 carrier blocked.
+Outgoing call    212     carrierBlocked      **isp blocked**.
+
+Outgoing call 213 callReminder **note: call reminder**.
+
+Outbound call 215 numberInvalid **called number invalid**.
+
+Outgoing call 216 callRestricted **note: call restricted**.
+
+Outgoing call 217 calleeRestricted **callee blocklist restricted**.
+
+Outbound call 218 areaRestricted **callee area restricted**.
+
+Outbound call    219     promptCallForwarding      **note call transfer**.
+
+Outbound call 220 callerCancelWhileRing **caller cancellation while ringing**.
+
+Outgoing call 221 callerCancelWithoutRing **called number anomaly without ring**.
+
+Outgoing call  222  voiceMailReached  **voice mail hangup**.
+
+Audio inbound 501 callConflict **VoIP user call conflict termination**.
+
+Audio dial-in 502 clientTimeout **VoIP user client timeout**.
+
+Audio inbound 503 voipClientError **VoIP client error**.
+
+For chinese description, see [https://www.tencentcloud.com/zh/document/product/1229/71847](https://www.tencentcloud.com/zh/document/product/1229/71847).
+
+For english details, see [reference](https://www.tencentcloud.com/document/product/1229/71847?lang=en).
  * @method string getSkillGroup() Obtain Skill group name.
  * @method void setSkillGroup(string $SkillGroup) Set Skill group name.
  * @method string getCallerLocation() Obtain Caller'S location.
@@ -166,114 +212,8 @@ Outbound call 212 carrier blocked.
  * @method void setServeParticipants(array $ServeParticipants) Set Service participant list.
  * @method integer getSkillGroupId() Obtain Skill group id.
  * @method void setSkillGroupId(integer $SkillGroupId) Set Skill group id.
- * @method string getEndStatusString() Obtain EndStatus corresponds one-to-one with EndStatusString. the specific enumeration is as follows:.
-
-**Scenario         EndStatus         EndStatusString         status description**.
-
-Incoming and outgoing calls.
-
-Incoming and outgoing calls	0	error	exception termination.
-
-Inbound call 102 ivrGiveUp user hang up during IVR.
-
-Inbound call 103 waitingGiveUp user gives up while queuing.
-
-Inbound call 104 ringingGiveUp user give up during ringing.
-
-Inbound call 105 no agent online.
-
-Inbound call 106 notWorkTime outside working hours.   
-
-Inbound call 107 ivrEnd ends after IVR.
-
-Inbound call 100 blackList. 
-
-Outbound call 2 unconnected unanswered.
-
-Outgoing call        108        restrictedCallee    the callee is restricted due to high risk.
-
-Outbound call 109 too many requests outbound over-frequency limit.
-
-Outgoing call             110	        restrictedArea	    valid values for the area where outgoing calls are restricted.
-
-Outbound call 111 restrictedTime outgoing call time limit.
-                         
-Outgoing call 201 unknown unknown status.
-
-Outgoing call 202 notAnswer callee not answered.
-
-Outgoing call            203	    userReject	callee rejects and hangs up.
-
-Outbound call 204 powerOff callee is powered off.
-
-Outbound call 205 number does not exist the callee's number is non - existent.
-
-Outgoing call 206 busy callee is busy.
-
-Outbound call 207 out of credit callee in arrears.
-
-Outbound call 208 operator channel exception.
-
-Outgoing call 209 callerCancel call cancellation by the caller.
-
-Outgoing call 210 notInService callee out of service area.
-
-Incoming and outgoing calls 211 clientError client errors.
-Outbound call 212 carrier blocked.
- * @method void setEndStatusString(string $EndStatusString) Set EndStatus corresponds one-to-one with EndStatusString. the specific enumeration is as follows:.
-
-**Scenario         EndStatus         EndStatusString         status description**.
-
-Incoming and outgoing calls.
-
-Incoming and outgoing calls	0	error	exception termination.
-
-Inbound call 102 ivrGiveUp user hang up during IVR.
-
-Inbound call 103 waitingGiveUp user gives up while queuing.
-
-Inbound call 104 ringingGiveUp user give up during ringing.
-
-Inbound call 105 no agent online.
-
-Inbound call 106 notWorkTime outside working hours.   
-
-Inbound call 107 ivrEnd ends after IVR.
-
-Inbound call 100 blackList. 
-
-Outbound call 2 unconnected unanswered.
-
-Outgoing call        108        restrictedCallee    the callee is restricted due to high risk.
-
-Outbound call 109 too many requests outbound over-frequency limit.
-
-Outgoing call             110	        restrictedArea	    valid values for the area where outgoing calls are restricted.
-
-Outbound call 111 restrictedTime outgoing call time limit.
-                         
-Outgoing call 201 unknown unknown status.
-
-Outgoing call 202 notAnswer callee not answered.
-
-Outgoing call            203	    userReject	callee rejects and hangs up.
-
-Outbound call 204 powerOff callee is powered off.
-
-Outbound call 205 number does not exist the callee's number is non - existent.
-
-Outgoing call 206 busy callee is busy.
-
-Outbound call 207 out of credit callee in arrears.
-
-Outbound call 208 operator channel exception.
-
-Outgoing call 209 callerCancel call cancellation by the caller.
-
-Outgoing call 210 notInService callee out of service area.
-
-Incoming and outgoing calls 211 clientError client errors.
-Outbound call 212 carrier blocked.
+ * @method string getEndStatusString() Obtain Refers to the EndStatus field.
+ * @method void setEndStatusString(string $EndStatusString) Set Refers to the EndStatus field.
  * @method integer getStartTimestamp() Obtain Session start timestamp. unix second-level timestamp.
  * @method void setStartTimestamp(integer $StartTimestamp) Set Session start timestamp. unix second-level timestamp.
  * @method integer getQueuedTimestamp() Obtain Queue entry time. unix second-level timestamp.
@@ -320,6 +260,14 @@ No record (offline asr generation is not enabled or no package is available).
  * @method void setVoicemailRecordURL(array $VoicemailRecordURL) Set Audio message recording url during call.
  * @method array getVoicemailAsrURL() Obtain Text information address of asr audio message during a call.
  * @method void setVoicemailAsrURL(array $VoicemailAsrURL) Set Text information address of asr audio message during a call.
+ * @method integer getAIAgentId() Obtain If it is a call related to intelligent agent, this is the intelligent agent ID.
+ * @method void setAIAgentId(integer $AIAgentId) Set If it is a call related to intelligent agent, this is the intelligent agent ID.
+ * @method string getAIAgentName() Obtain If it is a call related to intelligent agent, this is the intelligent agent name.
+ * @method void setAIAgentName(string $AIAgentName) Set If it is a call related to intelligent agent, this is the intelligent agent name.
+ * @method integer getSysHangupReason() Obtain Reasons for system hang-up after connection, enumeration class.
+ * @method void setSysHangupReason(integer $SysHangupReason) Set Reasons for system hang-up after connection, enumeration class.
+ * @method string getSysHangupReasonString() Obtain Reason for hang-up after connect, text description.
+ * @method void setSysHangupReasonString(string $SysHangupReasonString) Set Reason for hang-up after connect, text description.
  */
 class TelCdrInfo extends AbstractModel
 {
@@ -371,58 +319,81 @@ class TelCdrInfo extends AbstractModel
     /**
      * @var integer EndStatus corresponds one-to-one with EndStatusString. the specific enumeration is as follows:.
 
-**Scenario         EndStatus         EndStatusString         status description**.
+**Scenario**  **EndStatus**  **EndStatusString**  **status description**.
 
-Incoming and outgoing calls.
+Call in & out    1        ok                        **normal call**.
 
-Incoming and outgoing calls	0	error	exception termination.
+Inbound call    102    ivrGiveUp    **user give up during IVR period**.
 
-Inbound call 102 ivrGiveUp user hang up during IVR.
+Inbound call 103 waitingGiveUp **user give up in queue**.
 
-Inbound call 103 waitingGiveUp user gives up while queuing.
+Inbound call 104 ringingGiveUp **user gives up during ring**.
 
-Inbound call 104 ringingGiveUp user give up during ringing.
+Inbound call	105	noSeatOnline	**no agent online**.
 
-Inbound call 105 no agent online.
+Inbound call              106	       notWorkTime	       **off hours**.   
 
-Inbound call 106 notWorkTime outside working hours.   
+Inbound call    107    ivrEnd    **IVR ends automatically (no manual intervention)**.
 
-Inbound call 107 ivrEnd ends after IVR.
+Inbound calls    100    blocklist (system side).
 
-Inbound call 100 blackList. 
+Outgoing call              108        restrictedCallee        **global outbound call risk number blocklist (system side)**.
 
-Outbound call 2 unconnected unanswered.
+Outgoing call     109        tooManyRequest    **outbound call frequency control block (system side)**.
 
-Outgoing call        108        restrictedCallee    the callee is restricted due to high risk.
+Outbound call  110  restrictedArea  **outgoing call region block (system side)**.
 
-Outbound call 109 too many requests outbound over-frequency limit.
-
-Outgoing call             110	        restrictedArea	    valid values for the area where outgoing calls are restricted.
-
-Outbound call 111 restrictedTime outgoing call time limit.
+Outgoing call 111 restrictedTime **outbound call interception (system side)**.
                          
-Outbound call 201 unknown unknown status.
+Outgoing call             202            notAnswer	 **callee unanswered**.
 
-Outgoing call 202 not answered the callee did not answer.
+Outgoing call            203	    userReject	**callee reject hangup**.
 
-Outgoing call            203	    userReject	callee rejects and hangs up.
+Outgoing call    204    powerOff    **callee shutdown**.
 
-Outbound call 204 powerOff callee is powered off.
+Outgoing call           205            numberNotExist	**called nonexistent number**.
 
-Outbound call 205 number does not exist the callee's number is non - existent.
+Outbound call    206    busy    **callee busy**.
 
-Outbound call 206 busy callee is busy.
+Outbound call    207    outOfCredit    **callee in arrears**.
 
-Outbound call 207 arrears callee in arrears.
+208    operatorError    **operator channel exception**.
 
-Outbound call 208 operator channel exception.
+Outgoing call          209           callerCancel          **call cancellation by the caller**.
 
-Outbound call 209 callerCancel call cancellation by the caller.
+Outgoing call 210 notInService **callee out of service area**.
 
-Outgoing call 210 notInService callee out of service area.
+Phone call in & out 211 clientError **agent client error**.
 
-Incoming and outgoing calls 211 clientError client errors.
-Outbound call 212 carrier blocked.
+Outgoing call    212     carrierBlocked      **isp blocked**.
+
+Outgoing call 213 callReminder **note: call reminder**.
+
+Outbound call 215 numberInvalid **called number invalid**.
+
+Outgoing call 216 callRestricted **note: call restricted**.
+
+Outgoing call 217 calleeRestricted **callee blocklist restricted**.
+
+Outbound call 218 areaRestricted **callee area restricted**.
+
+Outbound call    219     promptCallForwarding      **note call transfer**.
+
+Outbound call 220 callerCancelWhileRing **caller cancellation while ringing**.
+
+Outgoing call 221 callerCancelWithoutRing **called number anomaly without ring**.
+
+Outgoing call  222  voiceMailReached  **voice mail hangup**.
+
+Audio inbound 501 callConflict **VoIP user call conflict termination**.
+
+Audio dial-in 502 clientTimeout **VoIP user client timeout**.
+
+Audio inbound 503 voipClientError **VoIP client error**.
+
+For chinese description, see [https://www.tencentcloud.com/zh/document/product/1229/71847](https://www.tencentcloud.com/zh/document/product/1229/71847).
+
+For english details, see [reference](https://www.tencentcloud.com/document/product/1229/71847?lang=en).
      */
     public $EndStatus;
 
@@ -477,60 +448,7 @@ Outbound call 212 carrier blocked.
     public $SkillGroupId;
 
     /**
-     * @var string EndStatus corresponds one-to-one with EndStatusString. the specific enumeration is as follows:.
-
-**Scenario         EndStatus         EndStatusString         status description**.
-
-Incoming and outgoing calls.
-
-Incoming and outgoing calls	0	error	exception termination.
-
-Inbound call 102 ivrGiveUp user hang up during IVR.
-
-Inbound call 103 waitingGiveUp user gives up while queuing.
-
-Inbound call 104 ringingGiveUp user give up during ringing.
-
-Inbound call 105 no agent online.
-
-Inbound call 106 notWorkTime outside working hours.   
-
-Inbound call 107 ivrEnd ends after IVR.
-
-Inbound call 100 blackList. 
-
-Outbound call 2 unconnected unanswered.
-
-Outgoing call        108        restrictedCallee    the callee is restricted due to high risk.
-
-Outbound call 109 too many requests outbound over-frequency limit.
-
-Outgoing call             110	        restrictedArea	    valid values for the area where outgoing calls are restricted.
-
-Outbound call 111 restrictedTime outgoing call time limit.
-                         
-Outgoing call 201 unknown unknown status.
-
-Outgoing call 202 notAnswer callee not answered.
-
-Outgoing call            203	    userReject	callee rejects and hangs up.
-
-Outbound call 204 powerOff callee is powered off.
-
-Outbound call 205 number does not exist the callee's number is non - existent.
-
-Outgoing call 206 busy callee is busy.
-
-Outbound call 207 out of credit callee in arrears.
-
-Outbound call 208 operator channel exception.
-
-Outgoing call 209 callerCancel call cancellation by the caller.
-
-Outgoing call 210 notInService callee out of service area.
-
-Incoming and outgoing calls 211 clientError client errors.
-Outbound call 212 carrier blocked.
+     * @var string Refers to the EndStatus field.
      */
     public $EndStatusString;
 
@@ -627,6 +545,26 @@ No record (offline asr generation is not enabled or no package is available).
     public $VoicemailAsrURL;
 
     /**
+     * @var integer If it is a call related to intelligent agent, this is the intelligent agent ID.
+     */
+    public $AIAgentId;
+
+    /**
+     * @var string If it is a call related to intelligent agent, this is the intelligent agent name.
+     */
+    public $AIAgentName;
+
+    /**
+     * @var integer Reasons for system hang-up after connection, enumeration class.
+     */
+    public $SysHangupReason;
+
+    /**
+     * @var string Reason for hang-up after connect, text description.
+     */
+    public $SysHangupReasonString;
+
+    /**
      * @param string $Caller Caller number.
      * @param string $Callee Called number.
      * @param integer $Time Call initiation timestamp, unix timestamp.
@@ -638,58 +576,81 @@ No record (offline asr generation is not enabled or no package is available).
      * @param SeatUserInfo $SeatUser Agent information.
      * @param integer $EndStatus EndStatus corresponds one-to-one with EndStatusString. the specific enumeration is as follows:.
 
-**Scenario         EndStatus         EndStatusString         status description**.
+**Scenario**  **EndStatus**  **EndStatusString**  **status description**.
 
-Incoming and outgoing calls.
+Call in & out    1        ok                        **normal call**.
 
-Incoming and outgoing calls	0	error	exception termination.
+Inbound call    102    ivrGiveUp    **user give up during IVR period**.
 
-Inbound call 102 ivrGiveUp user hang up during IVR.
+Inbound call 103 waitingGiveUp **user give up in queue**.
 
-Inbound call 103 waitingGiveUp user gives up while queuing.
+Inbound call 104 ringingGiveUp **user gives up during ring**.
 
-Inbound call 104 ringingGiveUp user give up during ringing.
+Inbound call	105	noSeatOnline	**no agent online**.
 
-Inbound call 105 no agent online.
+Inbound call              106	       notWorkTime	       **off hours**.   
 
-Inbound call 106 notWorkTime outside working hours.   
+Inbound call    107    ivrEnd    **IVR ends automatically (no manual intervention)**.
 
-Inbound call 107 ivrEnd ends after IVR.
+Inbound calls    100    blocklist (system side).
 
-Inbound call 100 blackList. 
+Outgoing call              108        restrictedCallee        **global outbound call risk number blocklist (system side)**.
 
-Outbound call 2 unconnected unanswered.
+Outgoing call     109        tooManyRequest    **outbound call frequency control block (system side)**.
 
-Outgoing call        108        restrictedCallee    the callee is restricted due to high risk.
+Outbound call  110  restrictedArea  **outgoing call region block (system side)**.
 
-Outbound call 109 too many requests outbound over-frequency limit.
-
-Outgoing call             110	        restrictedArea	    valid values for the area where outgoing calls are restricted.
-
-Outbound call 111 restrictedTime outgoing call time limit.
+Outgoing call 111 restrictedTime **outbound call interception (system side)**.
                          
-Outbound call 201 unknown unknown status.
+Outgoing call             202            notAnswer	 **callee unanswered**.
 
-Outgoing call 202 not answered the callee did not answer.
+Outgoing call            203	    userReject	**callee reject hangup**.
 
-Outgoing call            203	    userReject	callee rejects and hangs up.
+Outgoing call    204    powerOff    **callee shutdown**.
 
-Outbound call 204 powerOff callee is powered off.
+Outgoing call           205            numberNotExist	**called nonexistent number**.
 
-Outbound call 205 number does not exist the callee's number is non - existent.
+Outbound call    206    busy    **callee busy**.
 
-Outbound call 206 busy callee is busy.
+Outbound call    207    outOfCredit    **callee in arrears**.
 
-Outbound call 207 arrears callee in arrears.
+208    operatorError    **operator channel exception**.
 
-Outbound call 208 operator channel exception.
+Outgoing call          209           callerCancel          **call cancellation by the caller**.
 
-Outbound call 209 callerCancel call cancellation by the caller.
+Outgoing call 210 notInService **callee out of service area**.
 
-Outgoing call 210 notInService callee out of service area.
+Phone call in & out 211 clientError **agent client error**.
 
-Incoming and outgoing calls 211 clientError client errors.
-Outbound call 212 carrier blocked.
+Outgoing call    212     carrierBlocked      **isp blocked**.
+
+Outgoing call 213 callReminder **note: call reminder**.
+
+Outbound call 215 numberInvalid **called number invalid**.
+
+Outgoing call 216 callRestricted **note: call restricted**.
+
+Outgoing call 217 calleeRestricted **callee blocklist restricted**.
+
+Outbound call 218 areaRestricted **callee area restricted**.
+
+Outbound call    219     promptCallForwarding      **note call transfer**.
+
+Outbound call 220 callerCancelWhileRing **caller cancellation while ringing**.
+
+Outgoing call 221 callerCancelWithoutRing **called number anomaly without ring**.
+
+Outgoing call  222  voiceMailReached  **voice mail hangup**.
+
+Audio inbound 501 callConflict **VoIP user call conflict termination**.
+
+Audio dial-in 502 clientTimeout **VoIP user client timeout**.
+
+Audio inbound 503 voipClientError **VoIP client error**.
+
+For chinese description, see [https://www.tencentcloud.com/zh/document/product/1229/71847](https://www.tencentcloud.com/zh/document/product/1229/71847).
+
+For english details, see [reference](https://www.tencentcloud.com/document/product/1229/71847?lang=en).
      * @param string $SkillGroup Skill group name.
      * @param string $CallerLocation Caller'S location.
      * @param integer $IVRDuration Time spent in ivr stage.
@@ -700,60 +661,7 @@ Outbound call 212 carrier blocked.
      * @param string $HungUpSide Hang-Up side, seat, user, system.
      * @param array $ServeParticipants Service participant list.
      * @param integer $SkillGroupId Skill group id.
-     * @param string $EndStatusString EndStatus corresponds one-to-one with EndStatusString. the specific enumeration is as follows:.
-
-**Scenario         EndStatus         EndStatusString         status description**.
-
-Incoming and outgoing calls.
-
-Incoming and outgoing calls	0	error	exception termination.
-
-Inbound call 102 ivrGiveUp user hang up during IVR.
-
-Inbound call 103 waitingGiveUp user gives up while queuing.
-
-Inbound call 104 ringingGiveUp user give up during ringing.
-
-Inbound call 105 no agent online.
-
-Inbound call 106 notWorkTime outside working hours.   
-
-Inbound call 107 ivrEnd ends after IVR.
-
-Inbound call 100 blackList. 
-
-Outbound call 2 unconnected unanswered.
-
-Outgoing call        108        restrictedCallee    the callee is restricted due to high risk.
-
-Outbound call 109 too many requests outbound over-frequency limit.
-
-Outgoing call             110	        restrictedArea	    valid values for the area where outgoing calls are restricted.
-
-Outbound call 111 restrictedTime outgoing call time limit.
-                         
-Outgoing call 201 unknown unknown status.
-
-Outgoing call 202 notAnswer callee not answered.
-
-Outgoing call            203	    userReject	callee rejects and hangs up.
-
-Outbound call 204 powerOff callee is powered off.
-
-Outbound call 205 number does not exist the callee's number is non - existent.
-
-Outgoing call 206 busy callee is busy.
-
-Outbound call 207 out of credit callee in arrears.
-
-Outbound call 208 operator channel exception.
-
-Outgoing call 209 callerCancel call cancellation by the caller.
-
-Outgoing call 210 notInService callee out of service area.
-
-Incoming and outgoing calls 211 clientError client errors.
-Outbound call 212 carrier blocked.
+     * @param string $EndStatusString Refers to the EndStatus field.
      * @param integer $StartTimestamp Session start timestamp. unix second-level timestamp.
      * @param integer $QueuedTimestamp Queue entry time. unix second-level timestamp.
      * @param array $PostIVRKeyPressed Post-IVR key information (e.g. [{"key":"1","label":"very satisfied"}]).
@@ -777,6 +685,10 @@ No record (offline asr generation is not enabled or no package is available).
      * @param string $QueuedSkillGroupName Queue skill group name.
      * @param array $VoicemailRecordURL Audio message recording url during call.
      * @param array $VoicemailAsrURL Text information address of asr audio message during a call.
+     * @param integer $AIAgentId If it is a call related to intelligent agent, this is the intelligent agent ID.
+     * @param string $AIAgentName If it is a call related to intelligent agent, this is the intelligent agent name.
+     * @param integer $SysHangupReason Reasons for system hang-up after connection, enumeration class.
+     * @param string $SysHangupReasonString Reason for hang-up after connect, text description.
      */
     function __construct()
     {
@@ -957,6 +869,22 @@ No record (offline asr generation is not enabled or no package is available).
 
         if (array_key_exists("VoicemailAsrURL",$param) and $param["VoicemailAsrURL"] !== null) {
             $this->VoicemailAsrURL = $param["VoicemailAsrURL"];
+        }
+
+        if (array_key_exists("AIAgentId",$param) and $param["AIAgentId"] !== null) {
+            $this->AIAgentId = $param["AIAgentId"];
+        }
+
+        if (array_key_exists("AIAgentName",$param) and $param["AIAgentName"] !== null) {
+            $this->AIAgentName = $param["AIAgentName"];
+        }
+
+        if (array_key_exists("SysHangupReason",$param) and $param["SysHangupReason"] !== null) {
+            $this->SysHangupReason = $param["SysHangupReason"];
+        }
+
+        if (array_key_exists("SysHangupReasonString",$param) and $param["SysHangupReasonString"] !== null) {
+            $this->SysHangupReasonString = $param["SysHangupReasonString"];
         }
     }
 }

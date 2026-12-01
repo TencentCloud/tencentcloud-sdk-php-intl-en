@@ -18,17 +18,23 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Heuristic cache configuration
+ * Heuristic custom time cache configuration
  *
- * @method string getHeuristicCacheTimeSwitch() Obtain Heuristic custom time cache configuration switch, the values u200bu200bare: <li>on: on; </li> <li>off: off. </li>
- * @method void setHeuristicCacheTimeSwitch(string $HeuristicCacheTimeSwitch) Set Heuristic custom time cache configuration switch, the values u200bu200bare: <li>on: on; </li> <li>off: off. </li>
+ * @method string getHeuristicCacheTimeSwitch() Obtain Heuristic custom time cache configuration switch. Valid values:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
+ * @method void setHeuristicCacheTimeSwitch(string $HeuristicCacheTimeSwitch) Set Heuristic custom time cache configuration switch. Valid values:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
  * @method integer getHeuristicCacheTime() Obtain Unit: seconds.
  * @method void setHeuristicCacheTime(integer $HeuristicCacheTime) Set Unit: seconds.
  */
 class HeuristicCacheConfig extends AbstractModel
 {
     /**
-     * @var string Heuristic custom time cache configuration switch, the values u200bu200bare: <li>on: on; </li> <li>off: off. </li>
+     * @var string Heuristic custom time cache configuration switch. Valid values:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
      */
     public $HeuristicCacheTimeSwitch;
 
@@ -38,7 +44,9 @@ class HeuristicCacheConfig extends AbstractModel
     public $HeuristicCacheTime;
 
     /**
-     * @param string $HeuristicCacheTimeSwitch Heuristic custom time cache configuration switch, the values u200bu200bare: <li>on: on; </li> <li>off: off. </li>
+     * @param string $HeuristicCacheTimeSwitch Heuristic custom time cache configuration switch. Valid values:
+<li>`on`: Enable;</li>
+<li>`off`: Cache.</li>
      * @param integer $HeuristicCacheTime Unit: seconds.
      */
     function __construct()

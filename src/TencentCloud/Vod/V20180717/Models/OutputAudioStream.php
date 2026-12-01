@@ -18,92 +18,92 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of output audio stream
+ * Output audio stream information
  *
- * @method string getCodec() Obtain Audio stream encoder. Valid values:
+ * @method string getCodec() Obtain Encoding format for audio streams. Optional values:
 <li>libfdk_aac: suitable for mp4 files.</li>
 Default value: libfdk_aac.
- * @method void setCodec(string $Codec) Set Audio stream encoder. Valid values:
+ * @method void setCodec(string $Codec) Set Encoding format for audio streams. Optional values:
 <li>libfdk_aac: suitable for mp4 files.</li>
 Default value: libfdk_aac.
- * @method integer getSampleRate() Obtain Audio stream sample rate. Valid values:
-<li>16,000</li>
-<li>32,000</li>
-<li>44,100</li>
-<li>48,000</li>
-In Hz.
-Default value: 16,000.
- * @method void setSampleRate(integer $SampleRate) Set Audio stream sample rate. Valid values:
-<li>16,000</li>
-<li>32,000</li>
-<li>44,100</li>
-<li>48,000</li>
-In Hz.
-Default value: 16,000.
- * @method integer getAudioChannel() Obtain Number of sound channels. Valid values:
+ * @method integer getSampleRate() Obtain Sampling rate of the audio stream. Available values:
+<li>16000</li>
+<li>32000</li>
+<li>44100</li>
+<li>48000</li>
+Unit: Hz.
+Default value: 16000.
+ * @method void setSampleRate(integer $SampleRate) Set Sampling rate of the audio stream. Available values:
+<li>16000</li>
+<li>32000</li>
+<li>44100</li>
+<li>48000</li>
+Unit: Hz.
+Default value: 16000.
+ * @method integer getAudioChannel() Obtain Number of audio channels. Available values:
 <li>1: mono.</li>
-<li>2: dual</li>
+<li>2: stereo</li>
 Default value: 2.
- * @method void setAudioChannel(integer $AudioChannel) Set Number of sound channels. Valid values:
+ * @method void setAudioChannel(integer $AudioChannel) Set Number of audio channels. Available values:
 <li>1: mono.</li>
-<li>2: dual</li>
+<li>2: stereo</li>
 Default value: 2.
- * @method integer getBitrate() Obtain The bit rate of the audio stream, value range: 0 and [26, 256], unit: kbps. 
-When the value is 0, the audio bitrate will be automatically set.
- * @method void setBitrate(integer $Bitrate) Set The bit rate of the audio stream, value range: 0 and [26, 256], unit: kbps. 
-When the value is 0, the audio bitrate will be automatically set.
+ * @method integer getBitrate() Obtain Bitrate of the audio stream. Value range: 0 and [26, 256]. Unit: kbps.
+When the value is 0, the audio bitrate is set automatically.
+ * @method void setBitrate(integer $Bitrate) Set Bitrate of the audio stream. Value range: 0 and [26, 256]. Unit: kbps.
+When the value is 0, the audio bitrate is set automatically.
  */
 class OutputAudioStream extends AbstractModel
 {
     /**
-     * @var string Audio stream encoder. Valid values:
+     * @var string Encoding format for audio streams. Optional values:
 <li>libfdk_aac: suitable for mp4 files.</li>
 Default value: libfdk_aac.
      */
     public $Codec;
 
     /**
-     * @var integer Audio stream sample rate. Valid values:
-<li>16,000</li>
-<li>32,000</li>
-<li>44,100</li>
-<li>48,000</li>
-In Hz.
-Default value: 16,000.
+     * @var integer Sampling rate of the audio stream. Available values:
+<li>16000</li>
+<li>32000</li>
+<li>44100</li>
+<li>48000</li>
+Unit: Hz.
+Default value: 16000.
      */
     public $SampleRate;
 
     /**
-     * @var integer Number of sound channels. Valid values:
+     * @var integer Number of audio channels. Available values:
 <li>1: mono.</li>
-<li>2: dual</li>
+<li>2: stereo</li>
 Default value: 2.
      */
     public $AudioChannel;
 
     /**
-     * @var integer The bit rate of the audio stream, value range: 0 and [26, 256], unit: kbps. 
-When the value is 0, the audio bitrate will be automatically set.
+     * @var integer Bitrate of the audio stream. Value range: 0 and [26, 256]. Unit: kbps.
+When the value is 0, the audio bitrate is set automatically.
      */
     public $Bitrate;
 
     /**
-     * @param string $Codec Audio stream encoder. Valid values:
+     * @param string $Codec Encoding format for audio streams. Optional values:
 <li>libfdk_aac: suitable for mp4 files.</li>
 Default value: libfdk_aac.
-     * @param integer $SampleRate Audio stream sample rate. Valid values:
-<li>16,000</li>
-<li>32,000</li>
-<li>44,100</li>
-<li>48,000</li>
-In Hz.
-Default value: 16,000.
-     * @param integer $AudioChannel Number of sound channels. Valid values:
+     * @param integer $SampleRate Sampling rate of the audio stream. Available values:
+<li>16000</li>
+<li>32000</li>
+<li>44100</li>
+<li>48000</li>
+Unit: Hz.
+Default value: 16000.
+     * @param integer $AudioChannel Number of audio channels. Available values:
 <li>1: mono.</li>
-<li>2: dual</li>
+<li>2: stereo</li>
 Default value: 2.
-     * @param integer $Bitrate The bit rate of the audio stream, value range: 0 and [26, 256], unit: kbps. 
-When the value is 0, the audio bitrate will be automatically set.
+     * @param integer $Bitrate Bitrate of the audio stream. Value range: 0 and [26, 256]. Unit: kbps.
+When the value is 0, the audio bitrate is set automatically.
      */
     function __construct()
     {

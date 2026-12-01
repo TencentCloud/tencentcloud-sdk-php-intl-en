@@ -18,484 +18,462 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Control parameters of voice translation recognition task.
+ * Speech translation recognition task control parameter
  *
- * @method string getSwitch() Obtain Voice translation task switch, optional values:
-<li>ON: switch on;</li>
-<li>OFF: switch off.</li><font color=red>Note:</font> The task results of voice translation include asr full text recognition result. To avoid duplicate charges, simultaneous activation of voice translation and asr full text recognition features is prohibited.
+ * @method string getSwitch() Obtain Task switch for speech translation recognition. Available values:
+<li>ON: enabled</li>
+<li>OFF: disable.</li><font color=red>Note:</font> The voice translation recognition task itself will return ASR full text recognition results. To avoid duplicate charges, enabling voice translation recognition and ASR full text recognition feature items simultaneously is forbidden.
 
- * @method void setSwitch(string $Switch) Set Voice translation task switch, optional values:
-<li>ON: switch on;</li>
-<li>OFF: switch off.</li><font color=red>Note:</font> The task results of voice translation include asr full text recognition result. To avoid duplicate charges, simultaneous activation of voice translation and asr full text recognition features is prohibited.
+ * @method void setSwitch(string $Switch) Set Task switch for speech translation recognition. Available values:
+<li>ON: enabled</li>
+<li>OFF: disable.</li><font color=red>Note:</font> The voice translation recognition task itself will return ASR full text recognition results. To avoid duplicate charges, enabling voice translation recognition and ASR full text recognition feature items simultaneously is forbidden.
 
- * @method string getSrcLanguage() Obtain Media source language. When the Switch is ON, this parameter is mandatory. Value range:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`ja`: Japanese;</li>
-<li>`ko`: Korean;</li>
-<li>`vi`: Vietnamese;</li>
-<li>`ms`: Malay;</li>
-<li>`th`: Thai;</li>
-<li>`pt`: Portuguese;</li>
-<li>`tr`: Turkish;</li>
-<li>`ar`: Arabic;</li>
-<li>`es`: Spanish;</li>
-<li>`hi`: Hindi;</li>
-<li>`fr`: French.</li>
- * @method void setSrcLanguage(string $SrcLanguage) Set Media source language. When the Switch is ON, this parameter is mandatory. Value range:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`ja`: Japanese;</li>
-<li>`ko`: Korean;</li>
-<li>`vi`: Vietnamese;</li>
-<li>`ms`: Malay;</li>
-<li>`th`: Thai;</li>
-<li>`pt`: Portuguese;</li>
-<li>`tr`: Turkish;</li>
-<li>`ar`: Arabic;</li>
-<li>`es`: Spanish;</li>
-<li>`hi`: Hindi;</li>
-<li>`fr`: French.</li>
- * @method string getDstLanguage() Obtain Translation target language. When the Switch is ON, this parameter is mandatory.
-When SrcLanguage is zh (Chinese), the value range:
-<li>`en`: English;</li>
-<li>`ja`: Japanese;</li>
-<li>`ko`: Korean;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese;</li>
-<li>`vi`: Vietnamese;</li>
-<li>`id`: Indonesian;</li>
-<li>`th`: Thai;</li>
-<li>`ms`: Malay.</li>
+ * @method string getSrcLanguage() Obtain Media source language. This parameter is required when Switch is ON. Value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>ja: Japanese;</li>
+<li>ko: Korean;</li>
+<li>vi: Vietnamese;</li>
+<li>ms: Malay;</li>
+<li>th: Thai;</li>
+<li>pt: Portuguese;</li>
+<li>tr: Turkish;</li>
+<li>ar: Arabic;</li>
+<li>es: Spanish;</li>
+<li>hi: Hindi;</li>
+<li>fr: French.</li>
+ * @method void setSrcLanguage(string $SrcLanguage) Set Media source language. This parameter is required when Switch is ON. Value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>ja: Japanese;</li>
+<li>ko: Korean;</li>
+<li>vi: Vietnamese;</li>
+<li>ms: Malay;</li>
+<li>th: Thai;</li>
+<li>pt: Portuguese;</li>
+<li>tr: Turkish;</li>
+<li>ar: Arabic;</li>
+<li>es: Spanish;</li>
+<li>hi: Hindi;</li>
+<li>fr: French.</li>
+ * @method string getDstLanguage() Obtain Translation target language. This parameter is valid when Switch is ON.
+If this parameter is not specified or an empty string is entered, it means that only full text recognition is performed without translation. The billing item is the same as that of full text recognition in AsrFullTextConfigure.
+Otherwise, the parameter value range is divided into the following cases:
+When SrcLanguage is zh (Chinese), value range:
+<li>en: English;</li>
+<li>ja: Japanese;</li>
+<li>ko: Korean;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese;</li>
+<li>vi: Vietnamese;</li>
+<li>id: Indonesian;</li>
+<li>th: Thai;</li>
+<li>ms: Malay.</li>
+When SrcLanguage is en, value range:
+<li>zh: Chinese;</li>
+<li>ja: Japanese;</li>
+<li>ko: Korean;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese;</li>
+<li>vi: Vietnamese;</li>
+<li>id: Indonesian;</li>
+<li>th: Thai;</li>
+<li>ms: Malay;</li>
+<li>ar: Arabic;</li>
+<li>hi: Hindi.</li>
+When SrcLanguage is ja (Japanese), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>ko: Korean.</li>
+When `SrcLanguage` is `ko` (Korean), the value range is:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>ja: Japanese.</li>
+When SrcLanguage is vi (Vietnamese), ms (Malay), or th (Thai), the value range is:
+<li>zh: Chinese;</li>
+<li>en: English.</li>
+When SrcLanguage is pt (Portuguese), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian.</li>
+When SrcLanguage is tr (Turkish), the value ranges from...to...
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese.</li>
+When SrcLanguage is es (Spanish), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>fr: French;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese.</li>
+When SrcLanguage is ar (Arabic) or hi (Hindi), value range:
+<li>en: English.</li>
+When SrcLanguage is fr (French), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese.</li>
+ * @method void setDstLanguage(string $DstLanguage) Set Translation target language. This parameter is valid when Switch is ON.
+If this parameter is not specified or an empty string is entered, it means that only full text recognition is performed without translation. The billing item is the same as that of full text recognition in AsrFullTextConfigure.
+Otherwise, the parameter value range is divided into the following cases:
+When SrcLanguage is zh (Chinese), value range:
+<li>en: English;</li>
+<li>ja: Japanese;</li>
+<li>ko: Korean;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese;</li>
+<li>vi: Vietnamese;</li>
+<li>id: Indonesian;</li>
+<li>th: Thai;</li>
+<li>ms: Malay.</li>
+When SrcLanguage is en, value range:
+<li>zh: Chinese;</li>
+<li>ja: Japanese;</li>
+<li>ko: Korean;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese;</li>
+<li>vi: Vietnamese;</li>
+<li>id: Indonesian;</li>
+<li>th: Thai;</li>
+<li>ms: Malay;</li>
+<li>ar: Arabic;</li>
+<li>hi: Hindi.</li>
+When SrcLanguage is ja (Japanese), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>ko: Korean.</li>
+When `SrcLanguage` is `ko` (Korean), the value range is:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>ja: Japanese.</li>
+When SrcLanguage is vi (Vietnamese), ms (Malay), or th (Thai), the value range is:
+<li>zh: Chinese;</li>
+<li>en: English.</li>
+When SrcLanguage is pt (Portuguese), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian.</li>
+When SrcLanguage is tr (Turkish), the value ranges from...to...
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese.</li>
+When SrcLanguage is es (Spanish), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>fr: French;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese.</li>
+When SrcLanguage is ar (Arabic) or hi (Hindi), value range:
+<li>en: English.</li>
+When SrcLanguage is fr (French), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese.</li>
+ * @method array getSubtitleFormats() Obtain Generated subtitle file format list. Leaving it empty or as an empty array means no subtitle file will be generated. Valid values:
+<li>vtt: Generate a WebVTT subtitle file;</li>
+<li>srt: generate SRT subtitle file.</li><font color=red>Note:</font> VOD media asset information only supports adding vtt subtitles. Therefore, when and only when SubtitleFormats includes vtt, VOD will add the generated subtitles to media assets.
+ * @method void setSubtitleFormats(array $SubtitleFormats) Set Generated subtitle file format list. Leaving it empty or as an empty array means no subtitle file will be generated. Valid values:
+<li>vtt: Generate a WebVTT subtitle file;</li>
+<li>srt: generate SRT subtitle file.</li><font color=red>Note:</font> VOD media asset information only supports adding vtt subtitles. Therefore, when and only when SubtitleFormats includes vtt, VOD will add the generated subtitles to media assets.
+ * @method string getSubtitleName() Obtain Specify subtitle name. Length limited to 64 characters. This value will be used for player display. If left blank, VOD will automatically generate it.
+<font color=red>Note:</font> This field is valid only when SubtitleFormats includes vtt.
 
-When SrcLanguage is en (English), the value range:
-<li>`zh`: Chinese;</li>
-<li>`ja`: Japanese;</li>
-<li>`ko`: Korean;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese;</li>
-<li>`vi`: Vietnamese;</li>
-<li>`id`: Indonesian;</li>
-<li>`th`: Thai;</li>
-<li>`ms`: Malay;</li>
-<li>`ar`: Arabic;</li>
-<li>`hi`: Hindi.</li>
-
-When SrcLanguage is ja (Japanese), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`ko`: Korean.</li>
-
-When SrcLanguage is ko (Korean), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`ja`: Japanese.</li>
-
-When SrcLanguage is vi (Vietnamese), ms (Malay), or th (Thai), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English.</li>
-
-When SrcLanguage is pt (Portuguese), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian.</li>
-
-When SrcLanguage is tr (Turkish), the value range is:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese.</li>
-
-When SrcLanguage is es (Spanish), the value range is:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`fr`: French;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese.</li>
-
-When SrcLanguage is ar (Arabic) or hi (Hindi), the value range is:
-<li>`en`: English.</li>
-
-When SrcLanguage is fr (French), the value range is:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese.</li>
- * @method void setDstLanguage(string $DstLanguage) Set Translation target language. When the Switch is ON, this parameter is mandatory.
-When SrcLanguage is zh (Chinese), the value range:
-<li>`en`: English;</li>
-<li>`ja`: Japanese;</li>
-<li>`ko`: Korean;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese;</li>
-<li>`vi`: Vietnamese;</li>
-<li>`id`: Indonesian;</li>
-<li>`th`: Thai;</li>
-<li>`ms`: Malay.</li>
-
-When SrcLanguage is en (English), the value range:
-<li>`zh`: Chinese;</li>
-<li>`ja`: Japanese;</li>
-<li>`ko`: Korean;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese;</li>
-<li>`vi`: Vietnamese;</li>
-<li>`id`: Indonesian;</li>
-<li>`th`: Thai;</li>
-<li>`ms`: Malay;</li>
-<li>`ar`: Arabic;</li>
-<li>`hi`: Hindi.</li>
-
-When SrcLanguage is ja (Japanese), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`ko`: Korean.</li>
-
-When SrcLanguage is ko (Korean), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`ja`: Japanese.</li>
-
-When SrcLanguage is vi (Vietnamese), ms (Malay), or th (Thai), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English.</li>
-
-When SrcLanguage is pt (Portuguese), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian.</li>
-
-When SrcLanguage is tr (Turkish), the value range is:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese.</li>
-
-When SrcLanguage is es (Spanish), the value range is:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`fr`: French;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese.</li>
-
-When SrcLanguage is ar (Arabic) or hi (Hindi), the value range is:
-<li>`en`: English.</li>
-
-When SrcLanguage is fr (French), the value range is:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese.</li>
- * @method array getSubtitleFormats() Obtain Generated subtitle file format list. If not filled or an empty array is provided, no subtitle file will be generated. Optional values:
-<li>vtt: generate WebVTT subtitle file;</li>
-<li>srt: generate SRT subtitle files.</li><font color=red>Note:</font> VOD media assets only support adding vtt subtitles. Therefore, VOD will add generated subtitles to media assets only when SubtitleFormats includes vtt.
- * @method void setSubtitleFormats(array $SubtitleFormats) Set Generated subtitle file format list. If not filled or an empty array is provided, no subtitle file will be generated. Optional values:
-<li>vtt: generate WebVTT subtitle file;</li>
-<li>srt: generate SRT subtitle files.</li><font color=red>Note:</font> VOD media assets only support adding vtt subtitles. Therefore, VOD will add generated subtitles to media assets only when SubtitleFormats includes vtt.
- * @method string getSubtitleName() Obtain Specify subtitle name, length limit: 64 characters. This value will be displayed by the player. If not provided, VOD will automatically generate it.
- * @method void setSubtitleName(string $SubtitleName) Set Specify subtitle name, length limit: 64 characters. This value will be displayed by the player. If not provided, VOD will automatically generate it.
+ * @method void setSubtitleName(string $SubtitleName) Set Specify subtitle name. Length limited to 64 characters. This value will be used for player display. If left blank, VOD will automatically generate it.
+<font color=red>Note:</font> This field is valid only when SubtitleFormats includes vtt.
  */
 class AsrTranslateConfigureInfo extends AbstractModel
 {
     /**
-     * @var string Voice translation task switch, optional values:
-<li>ON: switch on;</li>
-<li>OFF: switch off.</li><font color=red>Note:</font> The task results of voice translation include asr full text recognition result. To avoid duplicate charges, simultaneous activation of voice translation and asr full text recognition features is prohibited.
+     * @var string Task switch for speech translation recognition. Available values:
+<li>ON: enabled</li>
+<li>OFF: disable.</li><font color=red>Note:</font> The voice translation recognition task itself will return ASR full text recognition results. To avoid duplicate charges, enabling voice translation recognition and ASR full text recognition feature items simultaneously is forbidden.
 
      */
     public $Switch;
 
     /**
-     * @var string Media source language. When the Switch is ON, this parameter is mandatory. Value range:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`ja`: Japanese;</li>
-<li>`ko`: Korean;</li>
-<li>`vi`: Vietnamese;</li>
-<li>`ms`: Malay;</li>
-<li>`th`: Thai;</li>
-<li>`pt`: Portuguese;</li>
-<li>`tr`: Turkish;</li>
-<li>`ar`: Arabic;</li>
-<li>`es`: Spanish;</li>
-<li>`hi`: Hindi;</li>
-<li>`fr`: French.</li>
+     * @var string Media source language. This parameter is required when Switch is ON. Value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>ja: Japanese;</li>
+<li>ko: Korean;</li>
+<li>vi: Vietnamese;</li>
+<li>ms: Malay;</li>
+<li>th: Thai;</li>
+<li>pt: Portuguese;</li>
+<li>tr: Turkish;</li>
+<li>ar: Arabic;</li>
+<li>es: Spanish;</li>
+<li>hi: Hindi;</li>
+<li>fr: French.</li>
      */
     public $SrcLanguage;
 
     /**
-     * @var string Translation target language. When the Switch is ON, this parameter is mandatory.
-When SrcLanguage is zh (Chinese), the value range:
-<li>`en`: English;</li>
-<li>`ja`: Japanese;</li>
-<li>`ko`: Korean;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese;</li>
-<li>`vi`: Vietnamese;</li>
-<li>`id`: Indonesian;</li>
-<li>`th`: Thai;</li>
-<li>`ms`: Malay.</li>
-
-When SrcLanguage is en (English), the value range:
-<li>`zh`: Chinese;</li>
-<li>`ja`: Japanese;</li>
-<li>`ko`: Korean;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese;</li>
-<li>`vi`: Vietnamese;</li>
-<li>`id`: Indonesian;</li>
-<li>`th`: Thai;</li>
-<li>`ms`: Malay;</li>
-<li>`ar`: Arabic;</li>
-<li>`hi`: Hindi.</li>
-
-When SrcLanguage is ja (Japanese), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`ko`: Korean.</li>
-
-When SrcLanguage is ko (Korean), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`ja`: Japanese.</li>
-
-When SrcLanguage is vi (Vietnamese), ms (Malay), or th (Thai), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English.</li>
-
-When SrcLanguage is pt (Portuguese), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian.</li>
-
-When SrcLanguage is tr (Turkish), the value range is:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese.</li>
-
-When SrcLanguage is es (Spanish), the value range is:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`fr`: French;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese.</li>
-
-When SrcLanguage is ar (Arabic) or hi (Hindi), the value range is:
-<li>`en`: English.</li>
-
-When SrcLanguage is fr (French), the value range is:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese.</li>
+     * @var string Translation target language. This parameter is valid when Switch is ON.
+If this parameter is not specified or an empty string is entered, it means that only full text recognition is performed without translation. The billing item is the same as that of full text recognition in AsrFullTextConfigure.
+Otherwise, the parameter value range is divided into the following cases:
+When SrcLanguage is zh (Chinese), value range:
+<li>en: English;</li>
+<li>ja: Japanese;</li>
+<li>ko: Korean;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese;</li>
+<li>vi: Vietnamese;</li>
+<li>id: Indonesian;</li>
+<li>th: Thai;</li>
+<li>ms: Malay.</li>
+When SrcLanguage is en, value range:
+<li>zh: Chinese;</li>
+<li>ja: Japanese;</li>
+<li>ko: Korean;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese;</li>
+<li>vi: Vietnamese;</li>
+<li>id: Indonesian;</li>
+<li>th: Thai;</li>
+<li>ms: Malay;</li>
+<li>ar: Arabic;</li>
+<li>hi: Hindi.</li>
+When SrcLanguage is ja (Japanese), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>ko: Korean.</li>
+When `SrcLanguage` is `ko` (Korean), the value range is:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>ja: Japanese.</li>
+When SrcLanguage is vi (Vietnamese), ms (Malay), or th (Thai), the value range is:
+<li>zh: Chinese;</li>
+<li>en: English.</li>
+When SrcLanguage is pt (Portuguese), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian.</li>
+When SrcLanguage is tr (Turkish), the value ranges from...to...
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese.</li>
+When SrcLanguage is es (Spanish), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>fr: French;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese.</li>
+When SrcLanguage is ar (Arabic) or hi (Hindi), value range:
+<li>en: English.</li>
+When SrcLanguage is fr (French), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese.</li>
      */
     public $DstLanguage;
 
     /**
-     * @var array Generated subtitle file format list. If not filled or an empty array is provided, no subtitle file will be generated. Optional values:
-<li>vtt: generate WebVTT subtitle file;</li>
-<li>srt: generate SRT subtitle files.</li><font color=red>Note:</font> VOD media assets only support adding vtt subtitles. Therefore, VOD will add generated subtitles to media assets only when SubtitleFormats includes vtt.
+     * @var array Generated subtitle file format list. Leaving it empty or as an empty array means no subtitle file will be generated. Valid values:
+<li>vtt: Generate a WebVTT subtitle file;</li>
+<li>srt: generate SRT subtitle file.</li><font color=red>Note:</font> VOD media asset information only supports adding vtt subtitles. Therefore, when and only when SubtitleFormats includes vtt, VOD will add the generated subtitles to media assets.
      */
     public $SubtitleFormats;
 
     /**
-     * @var string Specify subtitle name, length limit: 64 characters. This value will be displayed by the player. If not provided, VOD will automatically generate it.
+     * @var string Specify subtitle name. Length limited to 64 characters. This value will be used for player display. If left blank, VOD will automatically generate it.
+<font color=red>Note:</font> This field is valid only when SubtitleFormats includes vtt.
+
      */
     public $SubtitleName;
 
     /**
-     * @param string $Switch Voice translation task switch, optional values:
-<li>ON: switch on;</li>
-<li>OFF: switch off.</li><font color=red>Note:</font> The task results of voice translation include asr full text recognition result. To avoid duplicate charges, simultaneous activation of voice translation and asr full text recognition features is prohibited.
+     * @param string $Switch Task switch for speech translation recognition. Available values:
+<li>ON: enabled</li>
+<li>OFF: disable.</li><font color=red>Note:</font> The voice translation recognition task itself will return ASR full text recognition results. To avoid duplicate charges, enabling voice translation recognition and ASR full text recognition feature items simultaneously is forbidden.
 
-     * @param string $SrcLanguage Media source language. When the Switch is ON, this parameter is mandatory. Value range:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`ja`: Japanese;</li>
-<li>`ko`: Korean;</li>
-<li>`vi`: Vietnamese;</li>
-<li>`ms`: Malay;</li>
-<li>`th`: Thai;</li>
-<li>`pt`: Portuguese;</li>
-<li>`tr`: Turkish;</li>
-<li>`ar`: Arabic;</li>
-<li>`es`: Spanish;</li>
-<li>`hi`: Hindi;</li>
-<li>`fr`: French.</li>
-     * @param string $DstLanguage Translation target language. When the Switch is ON, this parameter is mandatory.
-When SrcLanguage is zh (Chinese), the value range:
-<li>`en`: English;</li>
-<li>`ja`: Japanese;</li>
-<li>`ko`: Korean;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese;</li>
-<li>`vi`: Vietnamese;</li>
-<li>`id`: Indonesian;</li>
-<li>`th`: Thai;</li>
-<li>`ms`: Malay.</li>
-
-When SrcLanguage is en (English), the value range:
-<li>`zh`: Chinese;</li>
-<li>`ja`: Japanese;</li>
-<li>`ko`: Korean;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese;</li>
-<li>`vi`: Vietnamese;</li>
-<li>`id`: Indonesian;</li>
-<li>`th`: Thai;</li>
-<li>`ms`: Malay;</li>
-<li>`ar`: Arabic;</li>
-<li>`hi`: Hindi.</li>
-
-When SrcLanguage is ja (Japanese), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`ko`: Korean.</li>
-
-When SrcLanguage is ko (Korean), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`ja`: Japanese.</li>
-
-When SrcLanguage is vi (Vietnamese), ms (Malay), or th (Thai), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English.</li>
-
-When SrcLanguage is pt (Portuguese), the valid options are:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian.</li>
-
-When SrcLanguage is tr (Turkish), the value range is:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`fr`: French;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese.</li>
-
-When SrcLanguage is es (Spanish), the value range is:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`fr`: French;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese.</li>
-
-When SrcLanguage is ar (Arabic) or hi (Hindi), the value range is:
-<li>`en`: English.</li>
-
-When SrcLanguage is fr (French), the value range is:
-<li>`zh`: Chinese;</li>
-<li>`en`: English;</li>
-<li>`es`: Spanish;</li>
-<li>`it`: Italian;</li>
-<li>`de`: German;</li>
-<li>`tr`: Turkish;</li>
-<li>`ru`: Russian;</li>
-<li>`pt`: Portuguese.</li>
-     * @param array $SubtitleFormats Generated subtitle file format list. If not filled or an empty array is provided, no subtitle file will be generated. Optional values:
-<li>vtt: generate WebVTT subtitle file;</li>
-<li>srt: generate SRT subtitle files.</li><font color=red>Note:</font> VOD media assets only support adding vtt subtitles. Therefore, VOD will add generated subtitles to media assets only when SubtitleFormats includes vtt.
-     * @param string $SubtitleName Specify subtitle name, length limit: 64 characters. This value will be displayed by the player. If not provided, VOD will automatically generate it.
+     * @param string $SrcLanguage Media source language. This parameter is required when Switch is ON. Value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>ja: Japanese;</li>
+<li>ko: Korean;</li>
+<li>vi: Vietnamese;</li>
+<li>ms: Malay;</li>
+<li>th: Thai;</li>
+<li>pt: Portuguese;</li>
+<li>tr: Turkish;</li>
+<li>ar: Arabic;</li>
+<li>es: Spanish;</li>
+<li>hi: Hindi;</li>
+<li>fr: French.</li>
+     * @param string $DstLanguage Translation target language. This parameter is valid when Switch is ON.
+If this parameter is not specified or an empty string is entered, it means that only full text recognition is performed without translation. The billing item is the same as that of full text recognition in AsrFullTextConfigure.
+Otherwise, the parameter value range is divided into the following cases:
+When SrcLanguage is zh (Chinese), value range:
+<li>en: English;</li>
+<li>ja: Japanese;</li>
+<li>ko: Korean;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese;</li>
+<li>vi: Vietnamese;</li>
+<li>id: Indonesian;</li>
+<li>th: Thai;</li>
+<li>ms: Malay.</li>
+When SrcLanguage is en, value range:
+<li>zh: Chinese;</li>
+<li>ja: Japanese;</li>
+<li>ko: Korean;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese;</li>
+<li>vi: Vietnamese;</li>
+<li>id: Indonesian;</li>
+<li>th: Thai;</li>
+<li>ms: Malay;</li>
+<li>ar: Arabic;</li>
+<li>hi: Hindi.</li>
+When SrcLanguage is ja (Japanese), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>ko: Korean.</li>
+When `SrcLanguage` is `ko` (Korean), the value range is:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>ja: Japanese.</li>
+When SrcLanguage is vi (Vietnamese), ms (Malay), or th (Thai), the value range is:
+<li>zh: Chinese;</li>
+<li>en: English.</li>
+When SrcLanguage is pt (Portuguese), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian.</li>
+When SrcLanguage is tr (Turkish), the value ranges from...to...
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>fr: French;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese.</li>
+When SrcLanguage is es (Spanish), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>fr: French;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese.</li>
+When SrcLanguage is ar (Arabic) or hi (Hindi), value range:
+<li>en: English.</li>
+When SrcLanguage is fr (French), value range:
+<li>zh: Chinese;</li>
+<li>en: English;</li>
+<li>es: Spanish;</li>
+<li>it: Italian;</li>
+<li>de: German;</li>
+<li>tr: Turkish;</li>
+<li>ru: Russian;</li>
+<li>pt: Portuguese.</li>
+     * @param array $SubtitleFormats Generated subtitle file format list. Leaving it empty or as an empty array means no subtitle file will be generated. Valid values:
+<li>vtt: Generate a WebVTT subtitle file;</li>
+<li>srt: generate SRT subtitle file.</li><font color=red>Note:</font> VOD media asset information only supports adding vtt subtitles. Therefore, when and only when SubtitleFormats includes vtt, VOD will add the generated subtitles to media assets.
+     * @param string $SubtitleName Specify subtitle name. Length limited to 64 characters. This value will be used for player display. If left blank, VOD will automatically generate it.
+<font color=red>Note:</font> This field is valid only when SubtitleFormats includes vtt.
      */
     function __construct()
     {

@@ -18,36 +18,40 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Multi-Cloud Account Statistics
  *
- * @method integer getCloudType() Obtain 
- * @method void setCloudType(integer $CloudType) Set 
- * @method integer getCloudCount() Obtain 
- * @method void setCloudCount(integer $CloudCount) Set 
- * @method string getCloudDesc() Obtain 
- * @method void setCloudDesc(string $CloudDesc) Set 
+ * @method integer getCloudType() Obtain 0 indicates Tencent Cloud
+1 indicates AWS
+ * @method void setCloudType(integer $CloudType) Set 0 indicates Tencent Cloud
+1 indicates AWS
+ * @method integer getCloudCount() Obtain Account Quantity
+ * @method void setCloudCount(integer $CloudCount) Set Account Quantity
+ * @method string getCloudDesc() Obtain Description of The Cloud Account Type
+ * @method void setCloudDesc(string $CloudDesc) Set Description of The Cloud Account Type
  */
 class CloudCountDesc extends AbstractModel
 {
     /**
-     * @var integer 
+     * @var integer 0 indicates Tencent Cloud
+1 indicates AWS
      */
     public $CloudType;
 
     /**
-     * @var integer 
+     * @var integer Account Quantity
      */
     public $CloudCount;
 
     /**
-     * @var string 
+     * @var string Description of The Cloud Account Type
      */
     public $CloudDesc;
 
     /**
-     * @param integer $CloudType 
-     * @param integer $CloudCount 
-     * @param string $CloudDesc 
+     * @param integer $CloudType 0 indicates Tencent Cloud
+1 indicates AWS
+     * @param integer $CloudCount Account Quantity
+     * @param string $CloudDesc Description of The Cloud Account Type
      */
     function __construct()
     {

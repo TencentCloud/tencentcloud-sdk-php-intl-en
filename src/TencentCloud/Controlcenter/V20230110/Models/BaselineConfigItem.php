@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Account Factory baseline configuration item.
  *
- * @method string getIdentifier() Obtain A unique identifier for an Account Factory baseline item, which can only contain English letters, digits, and @,._[]-:()+=. It must be 2-128 characters long.Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setIdentifier(string $Identifier) Set A unique identifier for an Account Factory baseline item, which can only contain English letters, digits, and @,._[]-:()+=. It must be 2-128 characters long.Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getConfiguration() Obtain Account Factory baseline item configuration. Different items have different parameters.Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setConfiguration(string $Configuration) Set Account Factory baseline item configuration. Different items have different parameters.Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getIdentifier() Obtain Specifies the unique identifier for account factory baseline item, can only contain english letters, digits, and @, ,._[]-:()()[]+=., with a length of 2-128 characters.
+ * @method void setIdentifier(string $Identifier) Set Specifies the unique identifier for account factory baseline item, can only contain english letters, digits, and @, ,._[]-:()()[]+=., with a length of 2-128 characters.
+ * @method string getConfiguration() Obtain Account factory baseline item configuration. different baseline item configuration parameters.
+ * @method void setConfiguration(string $Configuration) Set Account factory baseline item configuration. different baseline item configuration parameters.
  */
 class BaselineConfigItem extends AbstractModel
 {
     /**
-     * @var string A unique identifier for an Account Factory baseline item, which can only contain English letters, digits, and @,._[]-:()+=. It must be 2-128 characters long.Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Specifies the unique identifier for account factory baseline item, can only contain english letters, digits, and @, ,._[]-:()()[]+=., with a length of 2-128 characters.
      */
     public $Identifier;
 
     /**
-     * @var string Account Factory baseline item configuration. Different items have different parameters.Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Account factory baseline item configuration. different baseline item configuration parameters.
      */
     public $Configuration;
 
     /**
-     * @param string $Identifier A unique identifier for an Account Factory baseline item, which can only contain English letters, digits, and @,._[]-:()+=. It must be 2-128 characters long.Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $Configuration Account Factory baseline item configuration. Different items have different parameters.Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $Identifier Specifies the unique identifier for account factory baseline item, can only contain english letters, digits, and @, ,._[]-:()()[]+=., with a length of 2-128 characters.
+     * @param string $Configuration Account factory baseline item configuration. different baseline item configuration parameters.
      */
     function __construct()
     {

@@ -18,48 +18,48 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The modification of the subtitle format list.
+ * Subtitle format list operations.
  *
- * @method string getType() Obtain The modification type. Valid values:
-<li>add: Add the formats specified by `Formats`.</li>
-<li>delete: Delete the formats specified by `Formats`.<l/i>
-<li>reset: Reset the format list to formats specified by `Formats`.</li>
- * @method void setType(string $Type) Set The modification type. Valid values:
-<li>add: Add the formats specified by `Formats`.</li>
-<li>delete: Delete the formats specified by `Formats`.<l/i>
-<li>reset: Reset the format list to formats specified by `Formats`.</li>
- * @method array getFormats() Obtain The subtitle format list. Valid values:
-<li>vtt</li>
-<li>srt</li>
- * @method void setFormats(array $Formats) Set The subtitle format list. Valid values:
-<li>vtt</li>
-<li>srt</li>
+ * @method string getType() Obtain Operation type. Value range:
+<li>add: add the format list specified by Formats;</li>
+<li>delete: delete the format list specified by Formats;<l/i>
+<li>reset: Reset the configured format list to the format list specified by Formats.</li>
+ * @method void setType(string $Type) Set Operation type. Value range:
+<li>add: add the format list specified by Formats;</li>
+<li>delete: delete the format list specified by Formats;<l/i>
+<li>reset: Reset the configured format list to the format list specified by Formats.</li>
+ * @method array getFormats() Obtain Subtitle format list. Value range:
+<li>vtt: Generate a WebVTT subtitle file;</li>
+<li>srt: generate SRT subtitle file.</li>
+ * @method void setFormats(array $Formats) Set Subtitle format list. Value range:
+<li>vtt: Generate a WebVTT subtitle file;</li>
+<li>srt: generate SRT subtitle file.</li>
  */
 class SubtitleFormatsOperation extends AbstractModel
 {
     /**
-     * @var string The modification type. Valid values:
-<li>add: Add the formats specified by `Formats`.</li>
-<li>delete: Delete the formats specified by `Formats`.<l/i>
-<li>reset: Reset the format list to formats specified by `Formats`.</li>
+     * @var string Operation type. Value range:
+<li>add: add the format list specified by Formats;</li>
+<li>delete: delete the format list specified by Formats;<l/i>
+<li>reset: Reset the configured format list to the format list specified by Formats.</li>
      */
     public $Type;
 
     /**
-     * @var array The subtitle format list. Valid values:
-<li>vtt</li>
-<li>srt</li>
+     * @var array Subtitle format list. Value range:
+<li>vtt: Generate a WebVTT subtitle file;</li>
+<li>srt: generate SRT subtitle file.</li>
      */
     public $Formats;
 
     /**
-     * @param string $Type The modification type. Valid values:
-<li>add: Add the formats specified by `Formats`.</li>
-<li>delete: Delete the formats specified by `Formats`.<l/i>
-<li>reset: Reset the format list to formats specified by `Formats`.</li>
-     * @param array $Formats The subtitle format list. Valid values:
-<li>vtt</li>
-<li>srt</li>
+     * @param string $Type Operation type. Value range:
+<li>add: add the format list specified by Formats;</li>
+<li>delete: delete the format list specified by Formats;<l/i>
+<li>reset: Reset the configured format list to the format list specified by Formats.</li>
+     * @param array $Formats Subtitle format list. Value range:
+<li>vtt: Generate a WebVTT subtitle file;</li>
+<li>srt: generate SRT subtitle file.</li>
      */
     function __construct()
     {

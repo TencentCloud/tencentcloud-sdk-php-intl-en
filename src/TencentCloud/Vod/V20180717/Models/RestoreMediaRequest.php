@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RestoreMedia request structure.
  *
- * @method array getFileIds() Obtain Media file unique identifier list, maximum length: 100.
- * @method void setFileIds(array $FileIds) Set Media file unique identifier list, maximum length: 100.
- * @method integer getRestoreDay() Obtain The accessible duration of the unfrozen temporary media files must be greater than 0, and the unit is "days".
- * @method void setRestoreDay(integer $RestoreDay) Set The accessible duration of the unfrozen temporary media files must be greater than 0, and the unit is "days".
- * @method integer getSubAppId() Obtain <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
- * @method string getRestoreTier() Obtain The retrieval mode. If the current storage class is ARCHIVE, the valid values for this parameter are as follows:
-<li>Expedited: The files are made available in five minutes.</li>
-<li>Standard: The files are made available in five hours.</li>
-<li>Bulk: The files are made available in 12 hours.</li>
-If the current storage class is DEEP ARCHIVE, the valid values for this parameter are as follows:
-<li>Standard: The files are made available in 24 hours.</li>
-<li>Bulk: The files are made available in 48 hours.</li>
- * @method void setRestoreTier(string $RestoreTier) Set The retrieval mode. If the current storage class is ARCHIVE, the valid values for this parameter are as follows:
-<li>Expedited: The files are made available in five minutes.</li>
-<li>Standard: The files are made available in five hours.</li>
-<li>Bulk: The files are made available in 12 hours.</li>
-If the current storage class is DEEP ARCHIVE, the valid values for this parameter are as follows:
-<li>Standard: The files are made available in 24 hours.</li>
-<li>Bulk: The files are made available in 48 hours.</li>
+ * @method array getFileIds() Obtain Unique identifier list of media files. Maximum length: 100.
+ * @method void setFileIds(array $FileIds) Set Unique identifier list of media files. Maximum length: 100.
+ * @method integer getRestoreDay() Obtain Accessible duration of thawed temporary media files. Must be greater than 0. Unit: day.
+ * @method void setRestoreDay(integer $RestoreDay) Set Accessible duration of thawed temporary media files. Must be greater than 0. Unit: day.
+ * @method integer getSubAppId() Obtain <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services on or after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services on or after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
+ * @method string getRestoreTier() Obtain Thawing mode. If the current storage type of the media file is archive storage, the following values can be taken:
+<li>Speed mode: Expedited. The unfreeze task is completed in 5 minutes.</li>
+<li>Standard mode: Standard. The unfreeze task is completed after 5 hours.</li>
+<li>Batch mode: Bulk. The unfreeze task is completed after 12 hours.</li>
+When the storage type of a media file is DEEP_ARCHIVE, the parameter values are as follows:
+<li>Standard mode: Standard. The unfreeze task is completed after 24 hours.</li>
+<li>Batch mode: Bulk. The unfreeze task will be completed after 48 hours.</li>
+ * @method void setRestoreTier(string $RestoreTier) Set Thawing mode. If the current storage type of the media file is archive storage, the following values can be taken:
+<li>Speed mode: Expedited. The unfreeze task is completed in 5 minutes.</li>
+<li>Standard mode: Standard. The unfreeze task is completed after 5 hours.</li>
+<li>Batch mode: Bulk. The unfreeze task is completed after 12 hours.</li>
+When the storage type of a media file is DEEP_ARCHIVE, the parameter values are as follows:
+<li>Standard mode: Standard. The unfreeze task is completed after 24 hours.</li>
+<li>Batch mode: Bulk. The unfreeze task will be completed after 48 hours.</li>
  */
 class RestoreMediaRequest extends AbstractModel
 {
     /**
-     * @var array Media file unique identifier list, maximum length: 100.
+     * @var array Unique identifier list of media files. Maximum length: 100.
      */
     public $FileIds;
 
     /**
-     * @var integer The accessible duration of the unfrozen temporary media files must be greater than 0, and the unit is "days".
+     * @var integer Accessible duration of thawed temporary media files. Must be greater than 0. Unit: day.
      */
     public $RestoreDay;
 
     /**
-     * @var integer <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
+     * @var integer <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services on or after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
      */
     public $SubAppId;
 
     /**
-     * @var string The retrieval mode. If the current storage class is ARCHIVE, the valid values for this parameter are as follows:
-<li>Expedited: The files are made available in five minutes.</li>
-<li>Standard: The files are made available in five hours.</li>
-<li>Bulk: The files are made available in 12 hours.</li>
-If the current storage class is DEEP ARCHIVE, the valid values for this parameter are as follows:
-<li>Standard: The files are made available in 24 hours.</li>
-<li>Bulk: The files are made available in 48 hours.</li>
+     * @var string Thawing mode. If the current storage type of the media file is archive storage, the following values can be taken:
+<li>Speed mode: Expedited. The unfreeze task is completed in 5 minutes.</li>
+<li>Standard mode: Standard. The unfreeze task is completed after 5 hours.</li>
+<li>Batch mode: Bulk. The unfreeze task is completed after 12 hours.</li>
+When the storage type of a media file is DEEP_ARCHIVE, the parameter values are as follows:
+<li>Standard mode: Standard. The unfreeze task is completed after 24 hours.</li>
+<li>Batch mode: Bulk. The unfreeze task will be completed after 48 hours.</li>
      */
     public $RestoreTier;
 
     /**
-     * @param array $FileIds Media file unique identifier list, maximum length: 100.
-     * @param integer $RestoreDay The accessible duration of the unfrozen temporary media files must be greater than 0, and the unit is "days".
-     * @param integer $SubAppId <b>The VOD [application](https://intl.cloud.tencent.com/document/product/266/14574) ID. For customers who activate VOD service from December 25, 2023, if they want to access resources in a VOD application (whether it's the default application or a newly created one), they must fill in this field with the application ID.</b>
-     * @param string $RestoreTier The retrieval mode. If the current storage class is ARCHIVE, the valid values for this parameter are as follows:
-<li>Expedited: The files are made available in five minutes.</li>
-<li>Standard: The files are made available in five hours.</li>
-<li>Bulk: The files are made available in 12 hours.</li>
-If the current storage class is DEEP ARCHIVE, the valid values for this parameter are as follows:
-<li>Standard: The files are made available in 24 hours.</li>
-<li>Bulk: The files are made available in 48 hours.</li>
+     * @param array $FileIds Unique identifier list of media files. Maximum length: 100.
+     * @param integer $RestoreDay Accessible duration of thawed temporary media files. Must be greater than 0. Unit: day.
+     * @param integer $SubAppId <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services on or after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
+     * @param string $RestoreTier Thawing mode. If the current storage type of the media file is archive storage, the following values can be taken:
+<li>Speed mode: Expedited. The unfreeze task is completed in 5 minutes.</li>
+<li>Standard mode: Standard. The unfreeze task is completed after 5 hours.</li>
+<li>Batch mode: Bulk. The unfreeze task is completed after 12 hours.</li>
+When the storage type of a media file is DEEP_ARCHIVE, the parameter values are as follows:
+<li>Standard mode: Standard. The unfreeze task is completed after 24 hours.</li>
+<li>Batch mode: Bulk. The unfreeze task will be completed after 48 hours.</li>
      */
     function __construct()
     {

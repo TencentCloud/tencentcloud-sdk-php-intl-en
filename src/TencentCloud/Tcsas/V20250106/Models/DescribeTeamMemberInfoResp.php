@@ -18,108 +18,76 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Team member information
+ * Team member information.
  *
- * @method string getUserId() Obtain User ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUserId(string $UserId) Set User ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getUserAccount() Obtain User account
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUserAccount(string $UserAccount) Set User account
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getUserName() Obtain User name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setUserName(string $UserName) Set User name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getTeamId() Obtain Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTeamId(string $TeamId) Set Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getTeamName() Obtain Team name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTeamName(string $TeamName) Set Team name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getTeamRoleName() Obtain Team role name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTeamRoleName(string $TeamRoleName) Set Team role name
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getTeamRoleId() Obtain Team role ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setTeamRoleId(integer $TeamRoleId) Set Team role ID
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method boolean getCanEdit() Obtain Editable or not
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCanEdit(boolean $CanEdit) Set Editable or not
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getUserId() Obtain User ID.
+ * @method void setUserId(string $UserId) Set User ID.
+ * @method string getUserAccount() Obtain User account.
+ * @method void setUserAccount(string $UserAccount) Set User account.
+ * @method string getUserName() Obtain User name.
+ * @method void setUserName(string $UserName) Set User name.
+ * @method string getTeamId() Obtain Team ID.
+ * @method void setTeamId(string $TeamId) Set Team ID.
+ * @method string getTeamName() Obtain Team name.
+ * @method void setTeamName(string $TeamName) Set Team name.
+ * @method string getTeamRoleName() Obtain Team role name.
+ * @method void setTeamRoleName(string $TeamRoleName) Set Team role name.
+ * @method integer getTeamRoleId() Obtain Team role ID.
+ * @method void setTeamRoleId(integer $TeamRoleId) Set Team role ID.
+ * @method boolean getCanEdit() Obtain Whether it can be edited.
+ * @method void setCanEdit(boolean $CanEdit) Set Whether it can be edited.
  */
 class DescribeTeamMemberInfoResp extends AbstractModel
 {
     /**
-     * @var string User ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string User ID.
      */
     public $UserId;
 
     /**
-     * @var string User account
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string User account.
      */
     public $UserAccount;
 
     /**
-     * @var string User name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string User name.
      */
     public $UserName;
 
     /**
-     * @var string Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Team ID.
      */
     public $TeamId;
 
     /**
-     * @var string Team name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Team name.
      */
     public $TeamName;
 
     /**
-     * @var string Team role name
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Team role name.
      */
     public $TeamRoleName;
 
     /**
-     * @var integer Team role ID
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer Team role ID.
      */
     public $TeamRoleId;
 
     /**
-     * @var boolean Editable or not
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var boolean Whether it can be edited.
      */
     public $CanEdit;
 
     /**
-     * @param string $UserId User ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $UserAccount User account
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $UserName User name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $TeamId Team ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $TeamName Team name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $TeamRoleName Team role name
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $TeamRoleId Team role ID
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param boolean $CanEdit Editable or not
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $UserId User ID.
+     * @param string $UserAccount User account.
+     * @param string $UserName User name.
+     * @param string $TeamId Team ID.
+     * @param string $TeamName Team name.
+     * @param string $TeamRoleName Team role name.
+     * @param integer $TeamRoleId Team role ID.
+     * @param boolean $CanEdit Whether it can be edited.
      */
     function __construct()
     {
