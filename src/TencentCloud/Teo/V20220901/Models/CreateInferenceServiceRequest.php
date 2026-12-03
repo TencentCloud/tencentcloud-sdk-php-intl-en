@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) Set <p>Zone ID.</p>
  * @method string getName() Obtain <p>Name of the reasoning service. Length limited to 30 characters. Only lowercase letters, digits, and hyphens are supported. It must start with a letter and end with a number or letter. Repetition is not supported.</p>
  * @method void setName(string $Name) Set <p>Name of the reasoning service. Length limited to 30 characters. Only lowercase letters, digits, and hyphens are supported. It must start with a letter and end with a number or letter. Repetition is not supported.</p>
- * @method integer getListenPort() Obtain <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
- * @method void setListenPort(integer $ListenPort) Set <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+ * @method integer getListenPort() Obtain <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
+ * @method void setListenPort(integer $ListenPort) Set <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
  * @method array getContainers() Obtain <p>Container configuration for the inference service. Currently, only support setting 1 container.</p>
  * @method void setContainers(array $Containers) Set <p>Container configuration for the inference service. Currently, only support setting 1 container.</p>
  * @method InferenceResourceConfig getResourceConfig() Obtain <p>Resource configuration of the inference service.</p>
@@ -50,7 +50,7 @@ class CreateInferenceServiceRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var integer <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+     * @var integer <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
      */
     public $ListenPort;
 
@@ -82,7 +82,7 @@ class CreateInferenceServiceRequest extends AbstractModel
     /**
      * @param string $ZoneId <p>Zone ID.</p>
      * @param string $Name <p>Name of the reasoning service. Length limited to 30 characters. Only lowercase letters, digits, and hyphens are supported. It must start with a letter and end with a number or letter. Repetition is not supported.</p>
-     * @param integer $ListenPort <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+     * @param integer $ListenPort <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
      * @param array $Containers <p>Container configuration for the inference service. Currently, only support setting 1 container.</p>
      * @param InferenceResourceConfig $ResourceConfig <p>Resource configuration of the inference service.</p>
      * @param InferenceAffinityConfig $AffinityConfig <p>Inference service affinity configuration.</p>

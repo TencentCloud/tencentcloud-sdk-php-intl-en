@@ -28,6 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setStartupCommand(string $StartupCommand) Set <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p>
  * @method array getEnvironmentVariables() Obtain <p>Environment variables for the container runtime. Supports up to 10 variables.</p>
  * @method void setEnvironmentVariables(array $EnvironmentVariables) Set <p>Environment variables for the container runtime. Supports up to 10 variables.</p>
+ * @method InferenceHealthCheckConfig getHealthCheckConfig() Obtain <p>Container health check configuration.</p>
+ * @method void setHealthCheckConfig(InferenceHealthCheckConfig $HealthCheckConfig) Set <p>Container health check configuration.</p>
  */
 class InferenceContainerConfig extends AbstractModel
 {
@@ -52,10 +54,16 @@ class InferenceContainerConfig extends AbstractModel
     public $EnvironmentVariables;
 
     /**
+     * @var InferenceHealthCheckConfig <p>Container health check configuration.</p>
+     */
+    public $HealthCheckConfig;
+
+    /**
      * @param string $ImageType <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud container mirroring service.</li></p>
      * @param InferenceTCRRepositoryConfig $TcrRepositoryConfig <p>TCR image repository info. Required when ImageType is TCR.</p>
      * @param string $StartupCommand <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p>
      * @param array $EnvironmentVariables <p>Environment variables for the container runtime. Supports up to 10 variables.</p>
+     * @param InferenceHealthCheckConfig $HealthCheckConfig <p>Container health check configuration.</p>
      */
     function __construct()
     {
@@ -90,6 +98,11 @@ class InferenceContainerConfig extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->EnvironmentVariables, $obj);
             }
+        }
+
+        if (array_key_exists("HealthCheckConfig",$param) and $param["HealthCheckConfig"] !== null) {
+            $this->HealthCheckConfig = new InferenceHealthCheckConfig();
+            $this->HealthCheckConfig->deserialize($param["HealthCheckConfig"]);
         }
     }
 }

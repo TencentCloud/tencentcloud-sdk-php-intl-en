@@ -18,36 +18,36 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Parameter modification for the configured resource hardware of the inference service.
+ * Modification parameters for the inference service resource hardware configuration.
  *
- * @method float getCPUNum() Obtain <p>CPU cores per instance allocation for the inference service. Currently only support integer values.</p><p>If left blank, no modification will be made.</p>
- * @method void setCPUNum(float $CPUNum) Set <p>CPU cores per instance allocation for the inference service. Currently only support integer values.</p><p>If left blank, no modification will be made.</p>
- * @method integer getMemSize() Obtain <p>Memory size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If left blank, no modification is made; if filled, it must be an integral multiple of <code>1024</code>.</p>
- * @method void setMemSize(integer $MemSize) Set <p>Memory size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If left blank, no modification is made; if filled, it must be an integral multiple of <code>1024</code>.</p>
- * @method integer getDiskSize() Obtain <p>Temporary disk space allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If left blank, no modification is made; if filled, it must be an integral multiple of <code>1024</code>.</p>
- * @method void setDiskSize(integer $DiskSize) Set <p>Temporary disk space allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If left blank, no modification is made; if filled, it must be an integral multiple of <code>1024</code>.</p>
+ * @method float getCPUNum() Obtain <p>Number of CPU cores allocated to a single instance of the inference service. Currently, only integer values are supported.</p><p>If not specified, no modification is made.</p>
+ * @method void setCPUNum(float $CPUNum) Set <p>Number of CPU cores allocated to a single instance of the inference service. Currently, only integer values are supported.</p><p>If not specified, no modification is made.</p>
+ * @method integer getMemSize() Obtain <p>Memory size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If not specified, no modification is made. If specified, it must be an integer multiple of <code>1024</code>.</p>
+ * @method void setMemSize(integer $MemSize) Set <p>Memory size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If not specified, no modification is made. If specified, it must be an integer multiple of <code>1024</code>.</p>
+ * @method integer getDiskSize() Obtain <p>Ephemeral disk size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If not specified, no modification is made. If specified, it must be an integer multiple of <code>1024</code>.</p>
+ * @method void setDiskSize(integer $DiskSize) Set <p>Ephemeral disk size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If not specified, no modification is made. If specified, it must be an integer multiple of <code>1024</code>.</p>
  */
 class InferenceHardwareConfigForModify extends AbstractModel
 {
     /**
-     * @var float <p>CPU cores per instance allocation for the inference service. Currently only support integer values.</p><p>If left blank, no modification will be made.</p>
+     * @var float <p>Number of CPU cores allocated to a single instance of the inference service. Currently, only integer values are supported.</p><p>If not specified, no modification is made.</p>
      */
     public $CPUNum;
 
     /**
-     * @var integer <p>Memory size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If left blank, no modification is made; if filled, it must be an integral multiple of <code>1024</code>.</p>
+     * @var integer <p>Memory size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If not specified, no modification is made. If specified, it must be an integer multiple of <code>1024</code>.</p>
      */
     public $MemSize;
 
     /**
-     * @var integer <p>Temporary disk space allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If left blank, no modification is made; if filled, it must be an integral multiple of <code>1024</code>.</p>
+     * @var integer <p>Ephemeral disk size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If not specified, no modification is made. If specified, it must be an integer multiple of <code>1024</code>.</p>
      */
     public $DiskSize;
 
     /**
-     * @param float $CPUNum <p>CPU cores per instance allocation for the inference service. Currently only support integer values.</p><p>If left blank, no modification will be made.</p>
-     * @param integer $MemSize <p>Memory size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If left blank, no modification is made; if filled, it must be an integral multiple of <code>1024</code>.</p>
-     * @param integer $DiskSize <p>Temporary disk space allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If left blank, no modification is made; if filled, it must be an integral multiple of <code>1024</code>.</p>
+     * @param float $CPUNum <p>Number of CPU cores allocated to a single instance of the inference service. Currently, only integer values are supported.</p><p>If not specified, no modification is made.</p>
+     * @param integer $MemSize <p>Memory size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If not specified, no modification is made. If specified, it must be an integer multiple of <code>1024</code>.</p>
+     * @param integer $DiskSize <p>Ephemeral disk size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If not specified, no modification is made. If specified, it must be an integer multiple of <code>1024</code>.</p>
      */
     function __construct()
     {

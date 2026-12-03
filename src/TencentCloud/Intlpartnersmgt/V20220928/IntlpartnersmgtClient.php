@@ -72,6 +72,8 @@ Invocation Role: first-level reseller, second-level reseller, reseller.
  * @method Models\DescribeCustomerBillSummaryResponse DescribeCustomerBillSummary(Models\DescribeCustomerBillSummaryRequest $req) Query the aggregate value of a sub-client bill
  * @method Models\DescribeCustomerInfoResponse DescribeCustomerInfo(Models\DescribeCustomerInfoRequest $req) This API is used to query sub-customer information.
 Invocation roles: reseller, first-level distributor.
+ * @method Models\DescribeCustomerOrderResponse DescribeCustomerOrder(Models\DescribeCustomerOrderRequest $req) This API is used to query the order list of sub-customers.
+Data before November 20, 2026 does not support querying indirect sub-customer data. When querying direct sub-customer data, the data of both direct and indirect sub-customers is included. Second-level resellers are not supported to query sub-customer data.
  * @method Models\DescribeCustomerOwnCostExplorerFilterResponse DescribeCustomerOwnCostExplorerFilter(Models\DescribeCustomerOwnCostExplorerFilterRequest $req) Cost analysis API advanced filtering
  * @method Models\DescribeCustomerOwnCostExplorerSummaryResponse DescribeCustomerOwnCostExplorerSummary(Models\DescribeCustomerOwnCostExplorerSummaryRequest $req) Cost analysis API
  * @method Models\DescribeCustomerOwnVoucherListResponse DescribeCustomerOwnVoucherList(Models\DescribeCustomerOwnVoucherListRequest $req) This API is used to query the voucher list by Customer. 

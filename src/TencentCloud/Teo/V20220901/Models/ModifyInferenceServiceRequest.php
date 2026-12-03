@@ -20,27 +20,27 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyInferenceService request structure.
  *
- * @method string getZoneId() Obtain <p>Zone ID.</p>
- * @method void setZoneId(string $ZoneId) Set <p>Zone ID.</p>
+ * @method string getZoneId() Obtain <p>Site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Site ID.</p>
  * @method string getServiceId() Obtain <p>Inference service ID.</p>
  * @method void setServiceId(string $ServiceId) Set <p>Inference service ID.</p>
- * @method integer getListenPort() Obtain <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
- * @method void setListenPort(integer $ListenPort) Set <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
- * @method array getRequestPaths() Obtain <p>Request path list for the inference service. Supports up to 20 paths.</p>
- * @method void setRequestPaths(array $RequestPaths) Set <p>Request path list for the inference service. Supports up to 20 paths.</p>
- * @method array getContainers() Obtain <p>Container configuration for the inference service. Currently only support setting 1 container.</p>
- * @method void setContainers(array $Containers) Set <p>Container configuration for the inference service. Currently only support setting 1 container.</p>
- * @method InferenceResourceConfigForModify getResourceConfig() Obtain <p>Resource configuration of the inference service.</p>
- * @method void setResourceConfig(InferenceResourceConfigForModify $ResourceConfig) Set <p>Resource configuration of the inference service.</p>
- * @method InferenceAffinityConfig getAffinityConfig() Obtain <p>Inference service affinity configuration</p>
- * @method void setAffinityConfig(InferenceAffinityConfig $AffinityConfig) Set <p>Inference service affinity configuration</p>
- * @method string getDescription() Obtain <p>Description. Length limit: no more than 60 characters.</p>
- * @method void setDescription(string $Description) Set <p>Description. Length limit: no more than 60 characters.</p>
+ * @method integer getListenPort() Obtain <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
+ * @method void setListenPort(integer $ListenPort) Set <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
+ * @method array getRequestPaths() Obtain <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
+ * @method void setRequestPaths(array $RequestPaths) Set <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
+ * @method array getContainers() Obtain <p>Container configuration for the inference service. Currently, only one container can be configured.</p>
+ * @method void setContainers(array $Containers) Set <p>Container configuration for the inference service. Currently, only one container can be configured.</p>
+ * @method InferenceResourceConfigForModify getResourceConfig() Obtain <p>Resource configuration for the inference service.</p>
+ * @method void setResourceConfig(InferenceResourceConfigForModify $ResourceConfig) Set <p>Resource configuration for the inference service.</p>
+ * @method InferenceAffinityConfig getAffinityConfig() Obtain <p>Affinity configuration for the inference service</p>
+ * @method void setAffinityConfig(InferenceAffinityConfig $AffinityConfig) Set <p>Affinity configuration for the inference service</p>
+ * @method string getDescription() Obtain <p>Description. The maximum length is 60 characters.</p>
+ * @method void setDescription(string $Description) Set <p>Description. The maximum length is 60 characters.</p>
  */
 class ModifyInferenceServiceRequest extends AbstractModel
 {
     /**
-     * @var string <p>Zone ID.</p>
+     * @var string <p>Site ID.</p>
      */
     public $ZoneId;
 
@@ -50,44 +50,44 @@ class ModifyInferenceServiceRequest extends AbstractModel
     public $ServiceId;
 
     /**
-     * @var integer <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+     * @var integer <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
      */
     public $ListenPort;
 
     /**
-     * @var array <p>Request path list for the inference service. Supports up to 20 paths.</p>
+     * @var array <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
      */
     public $RequestPaths;
 
     /**
-     * @var array <p>Container configuration for the inference service. Currently only support setting 1 container.</p>
+     * @var array <p>Container configuration for the inference service. Currently, only one container can be configured.</p>
      */
     public $Containers;
 
     /**
-     * @var InferenceResourceConfigForModify <p>Resource configuration of the inference service.</p>
+     * @var InferenceResourceConfigForModify <p>Resource configuration for the inference service.</p>
      */
     public $ResourceConfig;
 
     /**
-     * @var InferenceAffinityConfig <p>Inference service affinity configuration</p>
+     * @var InferenceAffinityConfig <p>Affinity configuration for the inference service</p>
      */
     public $AffinityConfig;
 
     /**
-     * @var string <p>Description. Length limit: no more than 60 characters.</p>
+     * @var string <p>Description. The maximum length is 60 characters.</p>
      */
     public $Description;
 
     /**
-     * @param string $ZoneId <p>Zone ID.</p>
+     * @param string $ZoneId <p>Site ID.</p>
      * @param string $ServiceId <p>Inference service ID.</p>
-     * @param integer $ListenPort <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
-     * @param array $RequestPaths <p>Request path list for the inference service. Supports up to 20 paths.</p>
-     * @param array $Containers <p>Container configuration for the inference service. Currently only support setting 1 container.</p>
-     * @param InferenceResourceConfigForModify $ResourceConfig <p>Resource configuration of the inference service.</p>
-     * @param InferenceAffinityConfig $AffinityConfig <p>Inference service affinity configuration</p>
-     * @param string $Description <p>Description. Length limit: no more than 60 characters.</p>
+     * @param integer $ListenPort <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
+     * @param array $RequestPaths <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
+     * @param array $Containers <p>Container configuration for the inference service. Currently, only one container can be configured.</p>
+     * @param InferenceResourceConfigForModify $ResourceConfig <p>Resource configuration for the inference service.</p>
+     * @param InferenceAffinityConfig $AffinityConfig <p>Affinity configuration for the inference service</p>
+     * @param string $Description <p>Description. The maximum length is 60 characters.</p>
      */
     function __construct()
     {

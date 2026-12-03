@@ -18,116 +18,124 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Inference service information.
+ * Information about the inference service.
  *
- * @method string getServiceId() Obtain Inference service ID.
- * @method void setServiceId(string $ServiceId) Set Inference service ID.
- * @method string getName() Obtain Name of the inference service.
- * @method void setName(string $Name) Set Name of the inference service.
- * @method string getDescription() Obtain Description information.
- * @method void setDescription(string $Description) Set Description information.
- * @method integer getListenPort() Obtain Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
- * @method void setListenPort(integer $ListenPort) Set Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
- * @method array getRequestPaths() Obtain Request path list for the inference service. Supports up to 20 paths.
- * @method void setRequestPaths(array $RequestPaths) Set Request path list for the inference service. Supports up to 20 paths.
- * @method array getContainers() Obtain Container configuration of the inference service.
- * @method void setContainers(array $Containers) Set Container configuration of the inference service.
- * @method InferenceResourceConfig getResourceConfig() Obtain Resource configuration of the inference service.
- * @method void setResourceConfig(InferenceResourceConfig $ResourceConfig) Set Resource configuration of the inference service.
- * @method string getStatus() Obtain Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
- * @method void setStatus(string $Status) Set Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
- * @method string getScalingStatus() Obtain Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
- * @method void setScalingStatus(string $ScalingStatus) Set Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
- * @method integer getCurrentInstanceCount() Obtain Number of currently running instances.
- * @method void setCurrentInstanceCount(integer $CurrentInstanceCount) Set Number of currently running instances.
- * @method string getInferenceURL() Obtain Inference access address. You can access the underlying model for reasoning via links.
- * @method void setInferenceURL(string $InferenceURL) Set Inference access address. You can access the underlying model for reasoning via links.
- * @method string getCreateTime() Obtain Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setCreateTime(string $CreateTime) Set Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method string getUpdateTime() Obtain Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setUpdateTime(string $UpdateTime) Set Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method string getServiceId() Obtain <p>Inference service ID.</p>
+ * @method void setServiceId(string $ServiceId) Set <p>Inference service ID.</p>
+ * @method string getName() Obtain <p>Inference service name.</p>
+ * @method void setName(string $Name) Set <p>Inference service name.</p>
+ * @method string getDescription() Obtain <p>Description.</p>
+ * @method void setDescription(string $Description) Set <p>Description.</p>
+ * @method integer getListenPort() Obtain <p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
+ * @method void setListenPort(integer $ListenPort) Set <p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
+ * @method array getRequestPaths() Obtain <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
+ * @method void setRequestPaths(array $RequestPaths) Set <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
+ * @method array getContainers() Obtain <p>Container configuration of the inference service.</p>
+ * @method void setContainers(array $Containers) Set <p>Container configuration of the inference service.</p>
+ * @method InferenceResourceConfig getResourceConfig() Obtain <p>Resource configuration of the inference service.</p>
+ * @method void setResourceConfig(InferenceResourceConfig $ResourceConfig) Set <p>Resource configuration of the inference service.</p>
+ * @method InferenceAffinityConfig getAffinityConfig() Obtain <p>Affinity configuration of the inference service.</p>
+ * @method void setAffinityConfig(InferenceAffinityConfig $AffinityConfig) Set <p>Affinity configuration of the inference service.</p>
+ * @method string getStatus() Obtain <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
+ * @method void setStatus(string $Status) Set <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
+ * @method string getScalingStatus() Obtain <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
+ * @method void setScalingStatus(string $ScalingStatus) Set <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
+ * @method integer getCurrentInstanceCount() Obtain <p>Number of currently running instances.</p>
+ * @method void setCurrentInstanceCount(integer $CurrentInstanceCount) Set <p>Number of currently running instances.</p>
+ * @method string getInferenceURL() Obtain <p>Inference access address. You can access the underlying model for inference through this link.</p>
+ * @method void setInferenceURL(string $InferenceURL) Set <p>Inference access address. You can access the underlying model for inference through this link.</p>
+ * @method string getCreateTime() Obtain <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+ * @method void setCreateTime(string $CreateTime) Set <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+ * @method string getUpdateTime() Obtain <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+ * @method void setUpdateTime(string $UpdateTime) Set <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
  */
 class InferenceService extends AbstractModel
 {
     /**
-     * @var string Inference service ID.
+     * @var string <p>Inference service ID.</p>
      */
     public $ServiceId;
 
     /**
-     * @var string Name of the inference service.
+     * @var string <p>Inference service name.</p>
      */
     public $Name;
 
     /**
-     * @var string Description information.
+     * @var string <p>Description.</p>
      */
     public $Description;
 
     /**
-     * @var integer Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
+     * @var integer <p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
      */
     public $ListenPort;
 
     /**
-     * @var array Request path list for the inference service. Supports up to 20 paths.
+     * @var array <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
      */
     public $RequestPaths;
 
     /**
-     * @var array Container configuration of the inference service.
+     * @var array <p>Container configuration of the inference service.</p>
      */
     public $Containers;
 
     /**
-     * @var InferenceResourceConfig Resource configuration of the inference service.
+     * @var InferenceResourceConfig <p>Resource configuration of the inference service.</p>
      */
     public $ResourceConfig;
 
     /**
-     * @var string Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
+     * @var InferenceAffinityConfig <p>Affinity configuration of the inference service.</p>
+     */
+    public $AffinityConfig;
+
+    /**
+     * @var string <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
      */
     public $Status;
 
     /**
-     * @var string Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
+     * @var string <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
      */
     public $ScalingStatus;
 
     /**
-     * @var integer Number of currently running instances.
+     * @var integer <p>Number of currently running instances.</p>
      */
     public $CurrentInstanceCount;
 
     /**
-     * @var string Inference access address. You can access the underlying model for reasoning via links.
+     * @var string <p>Inference access address. You can access the underlying model for inference through this link.</p>
      */
     public $InferenceURL;
 
     /**
-     * @var string Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     public $CreateTime;
 
     /**
-     * @var string Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     public $UpdateTime;
 
     /**
-     * @param string $ServiceId Inference service ID.
-     * @param string $Name Name of the inference service.
-     * @param string $Description Description information.
-     * @param integer $ListenPort Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
-     * @param array $RequestPaths Request path list for the inference service. Supports up to 20 paths.
-     * @param array $Containers Container configuration of the inference service.
-     * @param InferenceResourceConfig $ResourceConfig Resource configuration of the inference service.
-     * @param string $Status Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
-     * @param string $ScalingStatus Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
-     * @param integer $CurrentInstanceCount Number of currently running instances.
-     * @param string $InferenceURL Inference access address. You can access the underlying model for reasoning via links.
-     * @param string $CreateTime Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param string $UpdateTime Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param string $ServiceId <p>Inference service ID.</p>
+     * @param string $Name <p>Inference service name.</p>
+     * @param string $Description <p>Description.</p>
+     * @param integer $ListenPort <p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
+     * @param array $RequestPaths <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
+     * @param array $Containers <p>Container configuration of the inference service.</p>
+     * @param InferenceResourceConfig $ResourceConfig <p>Resource configuration of the inference service.</p>
+     * @param InferenceAffinityConfig $AffinityConfig <p>Affinity configuration of the inference service.</p>
+     * @param string $Status <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
+     * @param string $ScalingStatus <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
+     * @param integer $CurrentInstanceCount <p>Number of currently running instances.</p>
+     * @param string $InferenceURL <p>Inference access address. You can access the underlying model for inference through this link.</p>
+     * @param string $CreateTime <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+     * @param string $UpdateTime <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     function __construct()
     {
@@ -174,6 +182,11 @@ class InferenceService extends AbstractModel
         if (array_key_exists("ResourceConfig",$param) and $param["ResourceConfig"] !== null) {
             $this->ResourceConfig = new InferenceResourceConfig();
             $this->ResourceConfig->deserialize($param["ResourceConfig"]);
+        }
+
+        if (array_key_exists("AffinityConfig",$param) and $param["AffinityConfig"] !== null) {
+            $this->AffinityConfig = new InferenceAffinityConfig();
+            $this->AffinityConfig->deserialize($param["AffinityConfig"]);
         }
 
         if (array_key_exists("Status",$param) and $param["Status"] !== null) {

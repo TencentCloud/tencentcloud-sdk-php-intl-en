@@ -20,194 +20,202 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Site acceleration configuration.
  *
- * @method SmartRoutingParameters getSmartRouting() Obtain Intelligent acceleration configuration.
- * @method void setSmartRouting(SmartRoutingParameters $SmartRouting) Set Intelligent acceleration configuration.
- * @method CacheConfigParameters getCache() Obtain Cache expiration time configuration.
- * @method void setCache(CacheConfigParameters $Cache) Set Cache expiration time configuration.
- * @method MaxAgeParameters getMaxAge() Obtain Browser cache configuration.
- * @method void setMaxAge(MaxAgeParameters $MaxAge) Set Browser cache configuration.
- * @method CacheKeyConfigParameters getCacheKey() Obtain Node cache key configuration.
- * @method void setCacheKey(CacheKeyConfigParameters $CacheKey) Set Node cache key configuration.
- * @method CachePrefreshParameters getCachePrefresh() Obtain Cache pre-refresh configuration.
- * @method void setCachePrefresh(CachePrefreshParameters $CachePrefresh) Set Cache pre-refresh configuration.
- * @method OfflineCacheParameters getOfflineCache() Obtain Offline cache configuration.
- * @method void setOfflineCache(OfflineCacheParameters $OfflineCache) Set Offline cache configuration.
- * @method CompressionParameters getCompression() Obtain Intelligent compression configuration.
- * @method void setCompression(CompressionParameters $Compression) Set Intelligent compression configuration.
- * @method ForceRedirectHTTPSParameters getForceRedirectHTTPS() Obtain Forced HTTPS redirect configuration for access protocols.
- * @method void setForceRedirectHTTPS(ForceRedirectHTTPSParameters $ForceRedirectHTTPS) Set Forced HTTPS redirect configuration for access protocols.
- * @method HSTSParameters getHSTS() Obtain HSTS configuration.
- * @method void setHSTS(HSTSParameters $HSTS) Set HSTS configuration.
- * @method TLSConfigParameters getTLSConfig() Obtain TLS configuration.
- * @method void setTLSConfig(TLSConfigParameters $TLSConfig) Set TLS configuration.
- * @method OCSPStaplingParameters getOCSPStapling() Obtain OCSP stapling configuration.
- * @method void setOCSPStapling(OCSPStaplingParameters $OCSPStapling) Set OCSP stapling configuration.
- * @method HTTP2Parameters getHTTP2() Obtain HTTP/2 configuration.
- * @method void setHTTP2(HTTP2Parameters $HTTP2) Set HTTP/2 configuration.
- * @method QUICParameters getQUIC() Obtain QUIC access configuration.
- * @method void setQUIC(QUICParameters $QUIC) Set QUIC access configuration.
- * @method UpstreamHTTP2Parameters getUpstreamHTTP2() Obtain HTTP/2 origin-pull configuration.
- * @method void setUpstreamHTTP2(UpstreamHTTP2Parameters $UpstreamHTTP2) Set HTTP/2 origin-pull configuration.
- * @method IPv6Parameters getIPv6() Obtain IPv6 access configuration.
- * @method void setIPv6(IPv6Parameters $IPv6) Set IPv6 access configuration.
- * @method WebSocketParameters getWebSocket() Obtain WebSocket configuration.
- * @method void setWebSocket(WebSocketParameters $WebSocket) Set WebSocket configuration.
- * @method PostMaxSizeParameters getPostMaxSize() Obtain Configuration for POST request transmission.
- * @method void setPostMaxSize(PostMaxSizeParameters $PostMaxSize) Set Configuration for POST request transmission.
- * @method ClientIPHeaderParameters getClientIPHeader() Obtain Client IP origin-pull request header configuration.
- * @method void setClientIPHeader(ClientIPHeaderParameters $ClientIPHeader) Set Client IP origin-pull request header configuration.
- * @method ClientIPCountryParameters getClientIPCountry() Obtain Configuration of whether to carry the regional information of the client IP during origin-pull.
- * @method void setClientIPCountry(ClientIPCountryParameters $ClientIPCountry) Set Configuration of whether to carry the regional information of the client IP during origin-pull.
- * @method GrpcParameters getGrpc() Obtain The gRPC protocol supports configuration.
- * @method void setGrpc(GrpcParameters $Grpc) Set The gRPC protocol supports configuration.
- * @method NetworkErrorLoggingParameters getNetworkErrorLogging() Obtain Network error log configuration.
- * @method void setNetworkErrorLogging(NetworkErrorLoggingParameters $NetworkErrorLogging) Set Network error log configuration.
- * @method AccelerateMainlandParameters getAccelerateMainland() Obtain Acceleration optimization configuration in the Chinese mainland.
- * @method void setAccelerateMainland(AccelerateMainlandParameters $AccelerateMainland) Set Acceleration optimization configuration in the Chinese mainland.
- * @method StandardDebugParameters getStandardDebug() Obtain Standard Debug configuration.
- * @method void setStandardDebug(StandardDebugParameters $StandardDebug) Set Standard Debug configuration.
+ * @method SmartRoutingParameters getSmartRouting() Obtain <p>Intelligent acceleration configuration.</p>
+ * @method void setSmartRouting(SmartRoutingParameters $SmartRouting) Set <p>Intelligent acceleration configuration.</p>
+ * @method CacheConfigParameters getCache() Obtain <p>Cache expiration time configuration.</p>
+ * @method void setCache(CacheConfigParameters $Cache) Set <p>Cache expiration time configuration.</p>
+ * @method MaxAgeParameters getMaxAge() Obtain <p>Browser cache configuration.</p>
+ * @method void setMaxAge(MaxAgeParameters $MaxAge) Set <p>Browser cache configuration.</p>
+ * @method CacheKeyConfigParameters getCacheKey() Obtain <p>Node cache key configuration.</p>
+ * @method void setCacheKey(CacheKeyConfigParameters $CacheKey) Set <p>Node cache key configuration.</p>
+ * @method CachePrefreshParameters getCachePrefresh() Obtain <p>Cache prefresh configuration.</p>
+ * @method void setCachePrefresh(CachePrefreshParameters $CachePrefresh) Set <p>Cache prefresh configuration.</p>
+ * @method OfflineCacheParameters getOfflineCache() Obtain <p>Offline cache configuration.</p>
+ * @method void setOfflineCache(OfflineCacheParameters $OfflineCache) Set <p>Offline cache configuration.</p>
+ * @method CompressionParameters getCompression() Obtain <p>Intelligent compression configuration.</p>
+ * @method void setCompression(CompressionParameters $Compression) Set <p>Intelligent compression configuration.</p>
+ * @method ForceRedirectHTTPSParameters getForceRedirectHTTPS() Obtain <p>Forced HTTPS redirect configuration for access protocols.</p>
+ * @method void setForceRedirectHTTPS(ForceRedirectHTTPSParameters $ForceRedirectHTTPS) Set <p>Forced HTTPS redirect configuration for access protocols.</p>
+ * @method HSTSParameters getHSTS() Obtain <p>HSTS-related configuration.</p>
+ * @method void setHSTS(HSTSParameters $HSTS) Set <p>HSTS-related configuration.</p>
+ * @method TLSConfigParameters getTLSConfig() Obtain <p>TLS-related configuration.</p>
+ * @method void setTLSConfig(TLSConfigParameters $TLSConfig) Set <p>TLS-related configuration.</p>
+ * @method OCSPStaplingParameters getOCSPStapling() Obtain <p>OCSP stapling configuration.</p>
+ * @method void setOCSPStapling(OCSPStaplingParameters $OCSPStapling) Set <p>OCSP stapling configuration.</p>
+ * @method HTTP2Parameters getHTTP2() Obtain <p>HTTP/2-related configuration.</p>
+ * @method void setHTTP2(HTTP2Parameters $HTTP2) Set <p>HTTP/2-related configuration.</p>
+ * @method QUICParameters getQUIC() Obtain <p>QUIC access configuration.</p>
+ * @method void setQUIC(QUICParameters $QUIC) Set <p>QUIC access configuration.</p>
+ * @method UpstreamHTTP2Parameters getUpstreamHTTP2() Obtain <p>HTTP/2 origin-pull configuration.</p>
+ * @method void setUpstreamHTTP2(UpstreamHTTP2Parameters $UpstreamHTTP2) Set <p>HTTP/2 origin-pull configuration.</p>
+ * @method IPv6Parameters getIPv6() Obtain <p>IPv6 access configuration.</p>
+ * @method void setIPv6(IPv6Parameters $IPv6) Set <p>IPv6 access configuration.</p>
+ * @method WebSocketParameters getWebSocket() Obtain <p>WebSocket configuration.</p>
+ * @method void setWebSocket(WebSocketParameters $WebSocket) Set <p>WebSocket configuration.</p>
+ * @method PostMaxSizeParameters getPostMaxSize() Obtain <p>POST request transmission configuration.</p>
+ * @method void setPostMaxSize(PostMaxSizeParameters $PostMaxSize) Set <p>POST request transmission configuration.</p>
+ * @method ClientIPHeaderParameters getClientIPHeader() Obtain <p>Client IP origin-pull request header configuration.</p>
+ * @method void setClientIPHeader(ClientIPHeaderParameters $ClientIPHeader) Set <p>Client IP origin-pull request header configuration.</p>
+ * @method ClientIPCountryParameters getClientIPCountry() Obtain <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
+ * @method void setClientIPCountry(ClientIPCountryParameters $ClientIPCountry) Set <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
+ * @method GrpcParameters getGrpc() Obtain <p>gRPC protocol support configuration.</p>
+ * @method void setGrpc(GrpcParameters $Grpc) Set <p>gRPC protocol support configuration.</p>
+ * @method NetworkErrorLoggingParameters getNetworkErrorLogging() Obtain <p>Network error logging configuration.</p>
+ * @method void setNetworkErrorLogging(NetworkErrorLoggingParameters $NetworkErrorLogging) Set <p>Network error logging configuration.</p>
+ * @method AccelerateMainlandParameters getAccelerateMainland() Obtain <p>Acceleration optimization configuration for the Chinese mainland.</p>
+ * @method void setAccelerateMainland(AccelerateMainlandParameters $AccelerateMainland) Set <p>Acceleration optimization configuration for the Chinese mainland.</p>
+ * @method StandardDebugParameters getStandardDebug() Obtain <p>Standard Debug configuration.</p>
+ * @method void setStandardDebug(StandardDebugParameters $StandardDebug) Set <p>Standard Debug configuration.</p>
+ * @method URLNormalizationParameters getURLNormalization() Obtain <p>URL normalization configuration.</p>
+ * @method void setURLNormalization(URLNormalizationParameters $URLNormalization) Set <p>URL normalization configuration.</p>
  */
 class ZoneConfig extends AbstractModel
 {
     /**
-     * @var SmartRoutingParameters Intelligent acceleration configuration.
+     * @var SmartRoutingParameters <p>Intelligent acceleration configuration.</p>
      */
     public $SmartRouting;
 
     /**
-     * @var CacheConfigParameters Cache expiration time configuration.
+     * @var CacheConfigParameters <p>Cache expiration time configuration.</p>
      */
     public $Cache;
 
     /**
-     * @var MaxAgeParameters Browser cache configuration.
+     * @var MaxAgeParameters <p>Browser cache configuration.</p>
      */
     public $MaxAge;
 
     /**
-     * @var CacheKeyConfigParameters Node cache key configuration.
+     * @var CacheKeyConfigParameters <p>Node cache key configuration.</p>
      */
     public $CacheKey;
 
     /**
-     * @var CachePrefreshParameters Cache pre-refresh configuration.
+     * @var CachePrefreshParameters <p>Cache prefresh configuration.</p>
      */
     public $CachePrefresh;
 
     /**
-     * @var OfflineCacheParameters Offline cache configuration.
+     * @var OfflineCacheParameters <p>Offline cache configuration.</p>
      */
     public $OfflineCache;
 
     /**
-     * @var CompressionParameters Intelligent compression configuration.
+     * @var CompressionParameters <p>Intelligent compression configuration.</p>
      */
     public $Compression;
 
     /**
-     * @var ForceRedirectHTTPSParameters Forced HTTPS redirect configuration for access protocols.
+     * @var ForceRedirectHTTPSParameters <p>Forced HTTPS redirect configuration for access protocols.</p>
      */
     public $ForceRedirectHTTPS;
 
     /**
-     * @var HSTSParameters HSTS configuration.
+     * @var HSTSParameters <p>HSTS-related configuration.</p>
      */
     public $HSTS;
 
     /**
-     * @var TLSConfigParameters TLS configuration.
+     * @var TLSConfigParameters <p>TLS-related configuration.</p>
      */
     public $TLSConfig;
 
     /**
-     * @var OCSPStaplingParameters OCSP stapling configuration.
+     * @var OCSPStaplingParameters <p>OCSP stapling configuration.</p>
      */
     public $OCSPStapling;
 
     /**
-     * @var HTTP2Parameters HTTP/2 configuration.
+     * @var HTTP2Parameters <p>HTTP/2-related configuration.</p>
      */
     public $HTTP2;
 
     /**
-     * @var QUICParameters QUIC access configuration.
+     * @var QUICParameters <p>QUIC access configuration.</p>
      */
     public $QUIC;
 
     /**
-     * @var UpstreamHTTP2Parameters HTTP/2 origin-pull configuration.
+     * @var UpstreamHTTP2Parameters <p>HTTP/2 origin-pull configuration.</p>
      */
     public $UpstreamHTTP2;
 
     /**
-     * @var IPv6Parameters IPv6 access configuration.
+     * @var IPv6Parameters <p>IPv6 access configuration.</p>
      */
     public $IPv6;
 
     /**
-     * @var WebSocketParameters WebSocket configuration.
+     * @var WebSocketParameters <p>WebSocket configuration.</p>
      */
     public $WebSocket;
 
     /**
-     * @var PostMaxSizeParameters Configuration for POST request transmission.
+     * @var PostMaxSizeParameters <p>POST request transmission configuration.</p>
      */
     public $PostMaxSize;
 
     /**
-     * @var ClientIPHeaderParameters Client IP origin-pull request header configuration.
+     * @var ClientIPHeaderParameters <p>Client IP origin-pull request header configuration.</p>
      */
     public $ClientIPHeader;
 
     /**
-     * @var ClientIPCountryParameters Configuration of whether to carry the regional information of the client IP during origin-pull.
+     * @var ClientIPCountryParameters <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
      */
     public $ClientIPCountry;
 
     /**
-     * @var GrpcParameters The gRPC protocol supports configuration.
+     * @var GrpcParameters <p>gRPC protocol support configuration.</p>
      */
     public $Grpc;
 
     /**
-     * @var NetworkErrorLoggingParameters Network error log configuration.
+     * @var NetworkErrorLoggingParameters <p>Network error logging configuration.</p>
      */
     public $NetworkErrorLogging;
 
     /**
-     * @var AccelerateMainlandParameters Acceleration optimization configuration in the Chinese mainland.
+     * @var AccelerateMainlandParameters <p>Acceleration optimization configuration for the Chinese mainland.</p>
      */
     public $AccelerateMainland;
 
     /**
-     * @var StandardDebugParameters Standard Debug configuration.
+     * @var StandardDebugParameters <p>Standard Debug configuration.</p>
      */
     public $StandardDebug;
 
     /**
-     * @param SmartRoutingParameters $SmartRouting Intelligent acceleration configuration.
-     * @param CacheConfigParameters $Cache Cache expiration time configuration.
-     * @param MaxAgeParameters $MaxAge Browser cache configuration.
-     * @param CacheKeyConfigParameters $CacheKey Node cache key configuration.
-     * @param CachePrefreshParameters $CachePrefresh Cache pre-refresh configuration.
-     * @param OfflineCacheParameters $OfflineCache Offline cache configuration.
-     * @param CompressionParameters $Compression Intelligent compression configuration.
-     * @param ForceRedirectHTTPSParameters $ForceRedirectHTTPS Forced HTTPS redirect configuration for access protocols.
-     * @param HSTSParameters $HSTS HSTS configuration.
-     * @param TLSConfigParameters $TLSConfig TLS configuration.
-     * @param OCSPStaplingParameters $OCSPStapling OCSP stapling configuration.
-     * @param HTTP2Parameters $HTTP2 HTTP/2 configuration.
-     * @param QUICParameters $QUIC QUIC access configuration.
-     * @param UpstreamHTTP2Parameters $UpstreamHTTP2 HTTP/2 origin-pull configuration.
-     * @param IPv6Parameters $IPv6 IPv6 access configuration.
-     * @param WebSocketParameters $WebSocket WebSocket configuration.
-     * @param PostMaxSizeParameters $PostMaxSize Configuration for POST request transmission.
-     * @param ClientIPHeaderParameters $ClientIPHeader Client IP origin-pull request header configuration.
-     * @param ClientIPCountryParameters $ClientIPCountry Configuration of whether to carry the regional information of the client IP during origin-pull.
-     * @param GrpcParameters $Grpc The gRPC protocol supports configuration.
-     * @param NetworkErrorLoggingParameters $NetworkErrorLogging Network error log configuration.
-     * @param AccelerateMainlandParameters $AccelerateMainland Acceleration optimization configuration in the Chinese mainland.
-     * @param StandardDebugParameters $StandardDebug Standard Debug configuration.
+     * @var URLNormalizationParameters <p>URL normalization configuration.</p>
+     */
+    public $URLNormalization;
+
+    /**
+     * @param SmartRoutingParameters $SmartRouting <p>Intelligent acceleration configuration.</p>
+     * @param CacheConfigParameters $Cache <p>Cache expiration time configuration.</p>
+     * @param MaxAgeParameters $MaxAge <p>Browser cache configuration.</p>
+     * @param CacheKeyConfigParameters $CacheKey <p>Node cache key configuration.</p>
+     * @param CachePrefreshParameters $CachePrefresh <p>Cache prefresh configuration.</p>
+     * @param OfflineCacheParameters $OfflineCache <p>Offline cache configuration.</p>
+     * @param CompressionParameters $Compression <p>Intelligent compression configuration.</p>
+     * @param ForceRedirectHTTPSParameters $ForceRedirectHTTPS <p>Forced HTTPS redirect configuration for access protocols.</p>
+     * @param HSTSParameters $HSTS <p>HSTS-related configuration.</p>
+     * @param TLSConfigParameters $TLSConfig <p>TLS-related configuration.</p>
+     * @param OCSPStaplingParameters $OCSPStapling <p>OCSP stapling configuration.</p>
+     * @param HTTP2Parameters $HTTP2 <p>HTTP/2-related configuration.</p>
+     * @param QUICParameters $QUIC <p>QUIC access configuration.</p>
+     * @param UpstreamHTTP2Parameters $UpstreamHTTP2 <p>HTTP/2 origin-pull configuration.</p>
+     * @param IPv6Parameters $IPv6 <p>IPv6 access configuration.</p>
+     * @param WebSocketParameters $WebSocket <p>WebSocket configuration.</p>
+     * @param PostMaxSizeParameters $PostMaxSize <p>POST request transmission configuration.</p>
+     * @param ClientIPHeaderParameters $ClientIPHeader <p>Client IP origin-pull request header configuration.</p>
+     * @param ClientIPCountryParameters $ClientIPCountry <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
+     * @param GrpcParameters $Grpc <p>gRPC protocol support configuration.</p>
+     * @param NetworkErrorLoggingParameters $NetworkErrorLogging <p>Network error logging configuration.</p>
+     * @param AccelerateMainlandParameters $AccelerateMainland <p>Acceleration optimization configuration for the Chinese mainland.</p>
+     * @param StandardDebugParameters $StandardDebug <p>Standard Debug configuration.</p>
+     * @param URLNormalizationParameters $URLNormalization <p>URL normalization configuration.</p>
      */
     function __construct()
     {
@@ -335,6 +343,11 @@ class ZoneConfig extends AbstractModel
         if (array_key_exists("StandardDebug",$param) and $param["StandardDebug"] !== null) {
             $this->StandardDebug = new StandardDebugParameters();
             $this->StandardDebug->deserialize($param["StandardDebug"]);
+        }
+
+        if (array_key_exists("URLNormalization",$param) and $param["URLNormalization"] !== null) {
+            $this->URLNormalization = new URLNormalizationParameters();
+            $this->URLNormalization->deserialize($param["URLNormalization"]);
         }
     }
 }

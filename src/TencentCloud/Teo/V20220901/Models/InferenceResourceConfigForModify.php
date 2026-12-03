@@ -18,52 +18,52 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Parameter modification for inference service resource configuration.
+ * Modification parameters for the inference service resource configuration.
  *
- * @method string getScalingMode() Obtain <p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
- * @method void setScalingMode(string $ScalingMode) Set <p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
- * @method InferenceAutoScalingConfig getAutoScalingConfig() Obtain <p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
- * @method void setAutoScalingConfig(InferenceAutoScalingConfig $AutoScalingConfig) Set <p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
- * @method InferenceManualInstanceConfig getManualInstanceConfig() Obtain <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
- * @method void setManualInstanceConfig(InferenceManualInstanceConfig $ManualInstanceConfig) Set <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
- * @method integer getConcurrency() Obtain <p>Concurrency of a single instance. Default value: 1.</p>
- * @method void setConcurrency(integer $Concurrency) Set <p>Concurrency of a single instance. Default value: 1.</p>
- * @method InferenceHardwareConfigForModify getHardwareConfig() Obtain <p>Hardware resource configuration of the inference service.</p>
- * @method void setHardwareConfig(InferenceHardwareConfigForModify $HardwareConfig) Set <p>Hardware resource configuration of the inference service.</p>
+ * @method string getScalingMode() Obtain <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
+ * @method void setScalingMode(string $ScalingMode) Set <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
+ * @method InferenceAutoScalingConfig getAutoScalingConfig() Obtain <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+ * @method void setAutoScalingConfig(InferenceAutoScalingConfig $AutoScalingConfig) Set <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+ * @method InferenceManualInstanceConfig getManualInstanceConfig() Obtain <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
+ * @method void setManualInstanceConfig(InferenceManualInstanceConfig $ManualInstanceConfig) Set <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
+ * @method integer getConcurrency() Obtain <p>Number of concurrent requests per instance. Default value: 1.</p>
+ * @method void setConcurrency(integer $Concurrency) Set <p>Number of concurrent requests per instance. Default value: 1.</p>
+ * @method InferenceHardwareConfigForModify getHardwareConfig() Obtain <p>Hardware resource configuration for the inference service.</p>
+ * @method void setHardwareConfig(InferenceHardwareConfigForModify $HardwareConfig) Set <p>Hardware resource configuration for the inference service.</p>
  */
 class InferenceResourceConfigForModify extends AbstractModel
 {
     /**
-     * @var string <p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
+     * @var string <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
      */
     public $ScalingMode;
 
     /**
-     * @var InferenceAutoScalingConfig <p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+     * @var InferenceAutoScalingConfig <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
      */
     public $AutoScalingConfig;
 
     /**
-     * @var InferenceManualInstanceConfig <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
+     * @var InferenceManualInstanceConfig <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
      */
     public $ManualInstanceConfig;
 
     /**
-     * @var integer <p>Concurrency of a single instance. Default value: 1.</p>
+     * @var integer <p>Number of concurrent requests per instance. Default value: 1.</p>
      */
     public $Concurrency;
 
     /**
-     * @var InferenceHardwareConfigForModify <p>Hardware resource configuration of the inference service.</p>
+     * @var InferenceHardwareConfigForModify <p>Hardware resource configuration for the inference service.</p>
      */
     public $HardwareConfig;
 
     /**
-     * @param string $ScalingMode <p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
-     * @param InferenceAutoScalingConfig $AutoScalingConfig <p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
-     * @param InferenceManualInstanceConfig $ManualInstanceConfig <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
-     * @param integer $Concurrency <p>Concurrency of a single instance. Default value: 1.</p>
-     * @param InferenceHardwareConfigForModify $HardwareConfig <p>Hardware resource configuration of the inference service.</p>
+     * @param string $ScalingMode <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
+     * @param InferenceAutoScalingConfig $AutoScalingConfig <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+     * @param InferenceManualInstanceConfig $ManualInstanceConfig <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
+     * @param integer $Concurrency <p>Number of concurrent requests per instance. Default value: 1.</p>
+     * @param InferenceHardwareConfigForModify $HardwareConfig <p>Hardware resource configuration for the inference service.</p>
      */
     function __construct()
     {

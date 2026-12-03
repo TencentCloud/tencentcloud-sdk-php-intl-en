@@ -18,44 +18,52 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Parameter modification for the inference service container configuration.
+ * Modification parameters for the inference service container configuration.
  *
- * @method string getImageType() Obtain <p>Image type. Valid values: <li>TCR: an image from Tencent Cloud container mirroring service.</li></p>
- * @method void setImageType(string $ImageType) Set <p>Image type. Valid values: <li>TCR: an image from Tencent Cloud container mirroring service.</li></p>
- * @method InferenceTCRRepositoryConfig getTcrRepositoryConfig() Obtain <p>TCR image repository info. Required when ImageType is TCR.</p>
- * @method void setTcrRepositoryConfig(InferenceTCRRepositoryConfig $TcrRepositoryConfig) Set <p>TCR image repository info. Required when ImageType is TCR.</p>
- * @method string getStartupCommand() Obtain <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p>
- * @method void setStartupCommand(string $StartupCommand) Set <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p>
- * @method array getEnvironmentVariables() Obtain <p>Environment variables of the container runtime. Supports up to 10 variables.</p>
- * @method void setEnvironmentVariables(array $EnvironmentVariables) Set <p>Environment variables of the container runtime. Supports up to 10 variables.</p>
+ * @method string getImageType() Obtain <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud Container Registry.</li></p>
+ * @method void setImageType(string $ImageType) Set <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud Container Registry.</li></p>
+ * @method InferenceTCRRepositoryConfig getTcrRepositoryConfig() Obtain <p>TCR image repository information. Required when ImageType is TCR.</p>
+ * @method void setTcrRepositoryConfig(InferenceTCRRepositoryConfig $TcrRepositoryConfig) Set <p>TCR image repository information. Required when ImageType is TCR.</p>
+ * @method string getStartupCommand() Obtain <p>Command executed at container startup. If not specified, the Entrypoint/CMD of the image is used by default. A maximum of 1024 characters is supported.</p>
+ * @method void setStartupCommand(string $StartupCommand) Set <p>Command executed at container startup. If not specified, the Entrypoint/CMD of the image is used by default. A maximum of 1024 characters is supported.</p>
+ * @method array getEnvironmentVariables() Obtain <p>Environment variables for the container runtime. A maximum of 50 variables is supported.</p>
+ * @method void setEnvironmentVariables(array $EnvironmentVariables) Set <p>Environment variables for the container runtime. A maximum of 50 variables is supported.</p>
+ * @method InferenceHealthCheckConfig getHealthCheckConfig() Obtain <p>Container health check configuration.</p>
+ * @method void setHealthCheckConfig(InferenceHealthCheckConfig $HealthCheckConfig) Set <p>Container health check configuration.</p>
  */
 class InferenceContainerConfigForModify extends AbstractModel
 {
     /**
-     * @var string <p>Image type. Valid values: <li>TCR: an image from Tencent Cloud container mirroring service.</li></p>
+     * @var string <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud Container Registry.</li></p>
      */
     public $ImageType;
 
     /**
-     * @var InferenceTCRRepositoryConfig <p>TCR image repository info. Required when ImageType is TCR.</p>
+     * @var InferenceTCRRepositoryConfig <p>TCR image repository information. Required when ImageType is TCR.</p>
      */
     public $TcrRepositoryConfig;
 
     /**
-     * @var string <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p>
+     * @var string <p>Command executed at container startup. If not specified, the Entrypoint/CMD of the image is used by default. A maximum of 1024 characters is supported.</p>
      */
     public $StartupCommand;
 
     /**
-     * @var array <p>Environment variables of the container runtime. Supports up to 10 variables.</p>
+     * @var array <p>Environment variables for the container runtime. A maximum of 50 variables is supported.</p>
      */
     public $EnvironmentVariables;
 
     /**
-     * @param string $ImageType <p>Image type. Valid values: <li>TCR: an image from Tencent Cloud container mirroring service.</li></p>
-     * @param InferenceTCRRepositoryConfig $TcrRepositoryConfig <p>TCR image repository info. Required when ImageType is TCR.</p>
-     * @param string $StartupCommand <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p>
-     * @param array $EnvironmentVariables <p>Environment variables of the container runtime. Supports up to 10 variables.</p>
+     * @var InferenceHealthCheckConfig <p>Container health check configuration.</p>
+     */
+    public $HealthCheckConfig;
+
+    /**
+     * @param string $ImageType <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud Container Registry.</li></p>
+     * @param InferenceTCRRepositoryConfig $TcrRepositoryConfig <p>TCR image repository information. Required when ImageType is TCR.</p>
+     * @param string $StartupCommand <p>Command executed at container startup. If not specified, the Entrypoint/CMD of the image is used by default. A maximum of 1024 characters is supported.</p>
+     * @param array $EnvironmentVariables <p>Environment variables for the container runtime. A maximum of 50 variables is supported.</p>
+     * @param InferenceHealthCheckConfig $HealthCheckConfig <p>Container health check configuration.</p>
      */
     function __construct()
     {
@@ -90,6 +98,11 @@ class InferenceContainerConfigForModify extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->EnvironmentVariables, $obj);
             }
+        }
+
+        if (array_key_exists("HealthCheckConfig",$param) and $param["HealthCheckConfig"] !== null) {
+            $this->HealthCheckConfig = new InferenceHealthCheckConfig();
+            $this->HealthCheckConfig->deserialize($param["HealthCheckConfig"]);
         }
     }
 }
