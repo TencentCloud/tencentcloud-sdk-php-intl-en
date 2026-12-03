@@ -54,8 +54,8 @@ If this field is not specified, the default value 'none' will be used.
 If this field is not specified, the default value 'none' will be used.
  * @method MutualTLS getClientCertInfo() Obtain In the mutual authentication scenario, this field represents the client's CA certificate, which is deployed inside the EO node and used for the client to authenticate the EO node. By default, it is disabled. If it is left blank, it indicates retaining the original configuration.
  * @method void setClientCertInfo(MutualTLS $ClientCertInfo) Set In the mutual authentication scenario, this field represents the client's CA certificate, which is deployed inside the EO node and used for the client to authenticate the EO node. By default, it is disabled. If it is left blank, it indicates retaining the original configuration.
- * @method UpstreamCertInfo getUpstreamCertInfo() Obtain Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
- * @method void setUpstreamCertInfo(UpstreamCertInfo $UpstreamCertInfo) Set Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
+ * @method UpstreamCertInfo getUpstreamCertInfo() Obtain Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, [contact us](https://www.tencentcloud.com/contact-us).
+ * @method void setUpstreamCertInfo(UpstreamCertInfo $UpstreamCertInfo) Set Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, [contact us](https://www.tencentcloud.com/contact-us).
  */
 class ModifyHostsCertificateRequest extends AbstractModel
 {
@@ -102,7 +102,7 @@ If this field is not specified, the default value 'none' will be used.
     public $ClientCertInfo;
 
     /**
-     * @var UpstreamCertInfo Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
+     * @var UpstreamCertInfo Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, [contact us](https://www.tencentcloud.com/contact-us).
      */
     public $UpstreamCertInfo;
 
@@ -124,7 +124,7 @@ If this field is not specified, the default value 'none' will be used.
 <li>apply: manage EO</li>
 If this field is not specified, the default value 'none' will be used.
      * @param MutualTLS $ClientCertInfo In the mutual authentication scenario, this field represents the client's CA certificate, which is deployed inside the EO node and used for the client to authenticate the EO node. By default, it is disabled. If it is left blank, it indicates retaining the original configuration.
-     * @param UpstreamCertInfo $UpstreamCertInfo Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
+     * @param UpstreamCertInfo $UpstreamCertInfo Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, [contact us](https://www.tencentcloud.com/contact-us).
      */
     function __construct()
     {

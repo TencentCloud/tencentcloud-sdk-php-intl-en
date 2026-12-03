@@ -296,6 +296,7 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
  * @method Models\DescribeCWPLicenseBindScheduleResponse DescribeCWPLicenseBindSchedule(Models\DescribeCWPLicenseBindScheduleRequest $req) This API is used to query the binding task progress of the authorization.
  * @method Models\DescribeCWPMachineDetailResponse DescribeCWPMachineDetail(Models\DescribeCWPMachineDetailRequest $req) Host details
  * @method Models\DescribeCWPMachineOsListResponse DescribeCWPMachineOsList(Models\DescribeCWPMachineOsListRequest $req) This API is used to query the machine operating system list.
+ * @method Models\DescribeCWPMachinePortsResponse DescribeCWPMachinePorts(Models\DescribeCWPMachinePortsRequest $req) Host asset fingerprint - port
  * @method Models\DescribeCWPMachinesResponse DescribeCWPMachines(Models\DescribeCWPMachinesRequest $req) Host list
  * @method Models\DescribeCWPOrderListResponse DescribeCWPOrderList(Models\DescribeCWPOrderListRequest $req) Query the resource order list.
  * @method Models\DescribeCWPScanIpInfoResponse DescribeCWPScanIpInfo(Models\DescribeCWPScanIpInfoRequest $req) Query Tencent Cloud scan IP information
