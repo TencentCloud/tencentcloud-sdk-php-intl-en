@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCloudTranscription response structure.
  *
- * @method integer getStartTime() Obtain Time of starting the transcription task.
- * @method void setStartTime(integer $StartTime) Set Time of starting the transcription task.
+ * @method integer getStartTime() Obtain The time when the transcription task starts.
+ * @method void setStartTime(integer $StartTime) Set The time when the transcription task starts.
  * @method string getStatus() Obtain Transcription task status. 
 
 - Idle: Indicates the current transcription task is idle. 
@@ -40,7 +40,7 @@ use TencentCloud\Common\AbstractModel;
 class DescribeCloudTranscriptionResponse extends AbstractModel
 {
     /**
-     * @var integer Time of starting the transcription task.
+     * @var integer The time when the transcription task starts.
      */
     public $StartTime;
 
@@ -64,7 +64,7 @@ class DescribeCloudTranscriptionResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $StartTime Time of starting the transcription task.
+     * @param integer $StartTime The time when the transcription task starts.
      * @param string $Status Transcription task status. 
 
 - Idle: Indicates the current transcription task is idle. 

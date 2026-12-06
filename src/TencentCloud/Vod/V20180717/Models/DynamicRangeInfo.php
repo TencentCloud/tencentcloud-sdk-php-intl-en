@@ -18,44 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Visual dynamic range information.
+ * Dynamic range information of the image.
  *
- * @method string getType() Obtain Frame dynamic range information. Valid values:
-<li>SDR: Standard Dynamic Range;</li>
-<li>HDR: High Dynamic Range.</li>
- * @method void setType(string $Type) Set Frame dynamic range information. Valid values:
-<li>SDR: Standard Dynamic Range;</li>
-<li>HDR: High Dynamic Range.</li>
- * @method string getHDRType() Obtain High dynamic range type. Valid when Type is HDR. Currently supports the following valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
- * @method void setHDRType(string $HDRType) Set High dynamic range type. Valid when Type is HDR. Currently supports the following valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+ * @method string getType() Obtain <p>Dynamic range information of the image.</p><p>Valid values:</p><ul><li>SDR: Standard Dynamic Range</li><li>HDR: High Dynamic Range</li><li>Unknown: The dynamic range of the video cannot be determined, for example, no recognizable HDR/SDR attributes are detected or detection fails.</li></ul>
+ * @method void setType(string $Type) Set <p>Dynamic range information of the image.</p><p>Valid values:</p><ul><li>SDR: Standard Dynamic Range</li><li>HDR: High Dynamic Range</li><li>Unknown: The dynamic range of the video cannot be determined, for example, no recognizable HDR/SDR attributes are detected or detection fails.</li></ul>
+ * @method string getHDRType() Obtain <p>High dynamic range type. This parameter is valid only when Type is HDR. Currently supported values:</p><li>hdr10: hdr10 standard</li><li>hlg: hlg standard</li>
+ * @method void setHDRType(string $HDRType) Set <p>High dynamic range type. This parameter is valid only when Type is HDR. Currently supported values:</p><li>hdr10: hdr10 standard</li><li>hlg: hlg standard</li>
  */
 class DynamicRangeInfo extends AbstractModel
 {
     /**
-     * @var string Frame dynamic range information. Valid values:
-<li>SDR: Standard Dynamic Range;</li>
-<li>HDR: High Dynamic Range.</li>
+     * @var string <p>Dynamic range information of the image.</p><p>Valid values:</p><ul><li>SDR: Standard Dynamic Range</li><li>HDR: High Dynamic Range</li><li>Unknown: The dynamic range of the video cannot be determined, for example, no recognizable HDR/SDR attributes are detected or detection fails.</li></ul>
      */
     public $Type;
 
     /**
-     * @var string High dynamic range type. Valid when Type is HDR. Currently supports the following valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+     * @var string <p>High dynamic range type. This parameter is valid only when Type is HDR. Currently supported values:</p><li>hdr10: hdr10 standard</li><li>hlg: hlg standard</li>
      */
     public $HDRType;
 
     /**
-     * @param string $Type Frame dynamic range information. Valid values:
-<li>SDR: Standard Dynamic Range;</li>
-<li>HDR: High Dynamic Range.</li>
-     * @param string $HDRType High dynamic range type. Valid when Type is HDR. Currently supports the following valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+     * @param string $Type <p>Dynamic range information of the image.</p><p>Valid values:</p><ul><li>SDR: Standard Dynamic Range</li><li>HDR: High Dynamic Range</li><li>Unknown: The dynamic range of the video cannot be determined, for example, no recognizable HDR/SDR attributes are detected or detection fails.</li></ul>
+     * @param string $HDRType <p>High dynamic range type. This parameter is valid only when Type is HDR. Currently supported values:</p><li>hdr10: hdr10 standard</li><li>hlg: hlg standard</li>
      */
     function __construct()
     {

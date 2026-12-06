@@ -20,14 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeLiveTranscodeTemplates request structure.
  *
-
+ * @method integer getTemplateType() Obtain Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
+ * @method void setTemplateType(integer $TemplateType) Set Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
  */
 class DescribeLiveTranscodeTemplatesRequest extends AbstractModel
 {
-
+    /**
+     * @var integer Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
+     */
+    public $TemplateType;
 
     /**
-
+     * @param integer $TemplateType Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
      */
     function __construct()
     {
@@ -42,6 +54,8 @@ class DescribeLiveTranscodeTemplatesRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-
+        if (array_key_exists("TemplateType",$param) and $param["TemplateType"] !== null) {
+            $this->TemplateType = $param["TemplateType"];
+        }
     }
 }

@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method integer getSdkAppId() Obtain SDKAppId of TRTC, which is the same as the SDKAppId of the room being transcribed.
  * @method void setSdkAppId(integer $SdkAppId) Set SDKAppId of TRTC, which is the same as the SDKAppId of the room being transcribed.
- * @method string getTaskId() Obtain The unique Id of the transcription task will be returned upon successful startup.
- * @method void setTaskId(string $TaskId) Set The unique Id of the transcription task will be returned upon successful startup.
+ * @method string getTaskId() Obtain The unique Id of the transcription task will be returned upon creation.
+ * @method void setTaskId(string $TaskId) Set The unique Id of the transcription task will be returned upon creation.
  */
 class DescribeCloudTranscriptionRequest extends AbstractModel
 {
@@ -33,13 +33,13 @@ class DescribeCloudTranscriptionRequest extends AbstractModel
     public $SdkAppId;
 
     /**
-     * @var string The unique Id of the transcription task will be returned upon successful startup.
+     * @var string The unique Id of the transcription task will be returned upon creation.
      */
     public $TaskId;
 
     /**
      * @param integer $SdkAppId SDKAppId of TRTC, which is the same as the SDKAppId of the room being transcribed.
-     * @param string $TaskId The unique Id of the transcription task will be returned upon successful startup.
+     * @param string $TaskId The unique Id of the transcription task will be returned upon creation.
      */
     function __construct()
     {

@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getName() Obtain <p>Function name</p>
  * @method void setName(string $Name) Set <p>Function name</p>
- * @method string getArguments() Obtain <p>Function parameter, usually a json string</p>
- * @method void setArguments(string $Arguments) Set <p>Function parameter, usually a json string</p>
+ * @method string getArguments() Obtain <p>Function parameter, generally a json string</p>
+ * @method void setArguments(string $Arguments) Set <p>Function parameter, generally a json string</p>
  */
 class ToolCallFunction extends AbstractModel
 {
@@ -33,13 +33,13 @@ class ToolCallFunction extends AbstractModel
     public $Name;
 
     /**
-     * @var string <p>Function parameter, usually a json string</p>
+     * @var string <p>Function parameter, generally a json string</p>
      */
     public $Arguments;
 
     /**
      * @param string $Name <p>Function name</p>
-     * @param string $Arguments <p>Function parameter, usually a json string</p>
+     * @param string $Arguments <p>Function parameter, generally a json string</p>
      */
     function __construct()
     {

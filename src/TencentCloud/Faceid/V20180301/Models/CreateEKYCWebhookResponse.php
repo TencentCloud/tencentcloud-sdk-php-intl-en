@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateEKYCWebhook response structure.
  *
- * @method string getResult() Obtain <p>Returned results</p>
- * @method void setResult(string $Result) Set <p>Returned results</p>
+ * @method string getResult() Obtain <p>Response result</p>
+ * @method void setResult(string $Result) Set <p>Response result</p>
  * @method integer getWebhookId() Obtain <p>ID of the created Webhook configuration</p>
  * @method void setWebhookId(integer $WebhookId) Set <p>ID of the created Webhook configuration</p>
  * @method boolean getHasSignatureKey() Obtain <p>Whether to add a callback signature key</p><p>Default value: false</p>
@@ -34,7 +34,7 @@ use TencentCloud\Common\AbstractModel;
 class CreateEKYCWebhookResponse extends AbstractModel
 {
     /**
-     * @var string <p>Returned results</p>
+     * @var string <p>Response result</p>
      */
     public $Result;
 
@@ -59,7 +59,7 @@ class CreateEKYCWebhookResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $Result <p>Returned results</p>
+     * @param string $Result <p>Response result</p>
      * @param integer $WebhookId <p>ID of the created Webhook configuration</p>
      * @param boolean $HasSignatureKey <p>Whether to add a callback signature key</p><p>Default value: false</p>
      * @param string $SignatureKey <p>Callback signature key</p>

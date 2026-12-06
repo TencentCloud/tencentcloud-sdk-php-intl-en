@@ -22,12 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getId() Obtain <p>Tool call id</p>
  * @method void setId(string $Id) Set <p>Tool call id</p>
- * @method string getType() Obtain <p>Invocation type of the tool, currently only support function</p>
- * @method void setType(string $Type) Set <p>Invocation type of the tool, currently only support function</p>
+ * @method string getType() Obtain <p>Tool call type. Currently, only function is supported.</p>
+ * @method void setType(string $Type) Set <p>Tool call type. Currently, only function is supported.</p>
  * @method ToolCallFunction getFunction() Obtain <p>Specific function call</p>
  * @method void setFunction(ToolCallFunction $Function) Set <p>Specific function call</p>
  * @method integer getIndex() Obtain <p>Index value</p>
  * @method void setIndex(integer $Index) Set <p>Index value</p>
+ * @method string getThoughtSignature() Obtain <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
+ * @method void setThoughtSignature(string $ThoughtSignature) Set <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
  */
 class ToolCall extends AbstractModel
 {
@@ -37,7 +39,7 @@ class ToolCall extends AbstractModel
     public $Id;
 
     /**
-     * @var string <p>Invocation type of the tool, currently only support function</p>
+     * @var string <p>Tool call type. Currently, only function is supported.</p>
      */
     public $Type;
 
@@ -52,10 +54,16 @@ class ToolCall extends AbstractModel
     public $Index;
 
     /**
+     * @var string <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
+     */
+    public $ThoughtSignature;
+
+    /**
      * @param string $Id <p>Tool call id</p>
-     * @param string $Type <p>Invocation type of the tool, currently only support function</p>
+     * @param string $Type <p>Tool call type. Currently, only function is supported.</p>
      * @param ToolCallFunction $Function <p>Specific function call</p>
      * @param integer $Index <p>Index value</p>
+     * @param string $ThoughtSignature <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
      */
     function __construct()
     {
@@ -85,6 +93,10 @@ class ToolCall extends AbstractModel
 
         if (array_key_exists("Index",$param) and $param["Index"] !== null) {
             $this->Index = $param["Index"];
+        }
+
+        if (array_key_exists("ThoughtSignature",$param) and $param["ThoughtSignature"] !== null) {
+            $this->ThoughtSignature = $param["ThoughtSignature"];
         }
     }
 }

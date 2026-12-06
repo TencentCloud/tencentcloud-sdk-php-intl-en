@@ -20,302 +20,226 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Transcoding template information.
  *
- * @method string getVcodec() Obtain Codec: h264/h265/origin. Default value: h264.
-
-origin: keep the original codec.
- * @method void setVcodec(string $Vcodec) Set Codec: h264/h265/origin. Default value: h264.
-
-origin: keep the original codec.
- * @method integer getVideoBitrate() Obtain Video bitrate. Value range: 0–8,000 Kbps.
-If the value is 0, the original bitrate will be retained.
-Note: transcoding templates require a unique bitrate. The final saved bitrate may differ from the input bitrate.
- * @method void setVideoBitrate(integer $VideoBitrate) Set Video bitrate. Value range: 0–8,000 Kbps.
-If the value is 0, the original bitrate will be retained.
-Note: transcoding templates require a unique bitrate. The final saved bitrate may differ from the input bitrate.
- * @method string getAcodec() Obtain Audio codec: aac. Default value: aac.
-Note: This parameter will not take effect for now and will be supported soon.
- * @method void setAcodec(string $Acodec) Set Audio codec: aac. Default value: aac.
-Note: This parameter will not take effect for now and will be supported soon.
- * @method integer getAudioBitrate() Obtain Audio bitrate. Value range: 0–500 Kbps.
-0 by default.
- * @method void setAudioBitrate(integer $AudioBitrate) Set Audio bitrate. Value range: 0–500 Kbps.
-0 by default.
- * @method integer getWidth() Obtain Width. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
- * @method void setWidth(integer $Width) Set Width. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
- * @method integer getHeight() Obtain Height. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
- * @method void setHeight(integer $Height) Set Height. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
- * @method integer getFps() Obtain Frame rate. Default value: 0.
-Range: 0-60 Fps.
- * @method void setFps(integer $Fps) Set Frame rate. Default value: 0.
-Range: 0-60 Fps.
- * @method integer getGop() Obtain Keyframe interval, unit: second.
-Original interval by default
-Range: 2-6
- * @method void setGop(integer $Gop) Set Keyframe interval, unit: second.
-Original interval by default
-Range: 2-6
- * @method integer getRotate() Obtain Rotation angle. Default value: 0.
-Value range: 0, 90, 180, 270
- * @method void setRotate(integer $Rotate) Set Rotation angle. Default value: 0.
-Value range: 0, 90, 180, 270
- * @method string getProfile() Obtain Encoding quality:
-baseline/main/high. Default value: baseline.
- * @method void setProfile(string $Profile) Set Encoding quality:
-baseline/main/high. Default value: baseline.
- * @method integer getBitrateToOrig() Obtain Whether to use the original bitrate when the set bitrate is larger than the original bitrate.
-0: no, 1: yes
-Default value: 0.
- * @method void setBitrateToOrig(integer $BitrateToOrig) Set Whether to use the original bitrate when the set bitrate is larger than the original bitrate.
-0: no, 1: yes
-Default value: 0.
- * @method integer getHeightToOrig() Obtain Whether to use the original height when the set height is higher than the original height.
-0: no, 1: yes
-Default value: 0.
- * @method void setHeightToOrig(integer $HeightToOrig) Set Whether to use the original height when the set height is higher than the original height.
-0: no, 1: yes
-Default value: 0.
- * @method integer getFpsToOrig() Obtain Whether to use the original frame rate when the set frame rate is larger than the original frame rate.
-0: no, 1: yes
-Default value: 0.
- * @method void setFpsToOrig(integer $FpsToOrig) Set Whether to use the original frame rate when the set frame rate is larger than the original frame rate.
-0: no, 1: yes
-Default value: 0.
- * @method integer getNeedVideo() Obtain Whether to keep the video. 0: no; 1: yes.
- * @method void setNeedVideo(integer $NeedVideo) Set Whether to keep the video. 0: no; 1: yes.
- * @method integer getNeedAudio() Obtain Whether to keep the audio. 0: no; 1: yes.
- * @method void setNeedAudio(integer $NeedAudio) Set Whether to keep the audio. 0: no; 1: yes.
- * @method integer getTemplateId() Obtain Template ID.
- * @method void setTemplateId(integer $TemplateId) Set Template ID.
- * @method string getTemplateName() Obtain Template name.
- * @method void setTemplateName(string $TemplateName) Set Template name.
- * @method string getDescription() Obtain Template description.
- * @method void setDescription(string $Description) Set Template description.
- * @method integer getAiTransCode() Obtain Whether it is a top speed codec template. 0: no, 1: yes. Default value: 0.
- * @method void setAiTransCode(integer $AiTransCode) Set Whether it is a top speed codec template. 0: no, 1: yes. Default value: 0.
- * @method float getAdaptBitratePercent() Obtain Bitrate compression ratio of top speed code video.
-Target bitrate of top speed code = VideoBitrate * (1-AdaptBitratePercent)
-
-Value range: 0.0-0.5.
- * @method void setAdaptBitratePercent(float $AdaptBitratePercent) Set Bitrate compression ratio of top speed code video.
-Target bitrate of top speed code = VideoBitrate * (1-AdaptBitratePercent)
-
-Value range: 0.0-0.5.
- * @method integer getShortEdgeAsHeight() Obtain Whether to take the shorter side as height. 0: no, 1: yes. Default value: 0.
-Note: this field may return `null`, indicating that no valid value is obtained.
- * @method void setShortEdgeAsHeight(integer $ShortEdgeAsHeight) Set Whether to take the shorter side as height. 0: no, 1: yes. Default value: 0.
-Note: this field may return `null`, indicating that no valid value is obtained.
- * @method string getDRMType() Obtain The DRM encryption type. Valid values: fairplay, normalaes, widevine.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDRMType(string $DRMType) Set The DRM encryption type. Valid values: fairplay, normalaes, widevine.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getDRMTracks() Obtain The tracks to encrypt. Valid values: AUDIO, SD, HD, UHD1, UHD2. Separate multiple tracks with “|”. You can choose only one video track (SD, HD, UHD1, or UHD2).
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDRMTracks(string $DRMTracks) Set The tracks to encrypt. Valid values: AUDIO, SD, HD, UHD1, UHD2. Separate multiple tracks with “|”. You can choose only one video track (SD, HD, UHD1, or UHD2).
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getVcodec() Obtain <p>Video codec: h264/h265/origin. Default value: h264.</p><p>origin: Keep the original codec.</p>
+ * @method void setVcodec(string $Vcodec) Set <p>Video codec: h264/h265/origin. Default value: h264.</p><p>origin: Keep the original codec.</p>
+ * @method integer getVideoBitrate() Obtain <p>Video bitrate. Value range: 0kbps - 8000kbps.<br>0 means keeping the original bitrate.<br>Note: Transcoding templates require a unique bitrate, so the final saved bitrate may differ from the input bitrate.</p>
+ * @method void setVideoBitrate(integer $VideoBitrate) Set <p>Video bitrate. Value range: 0kbps - 8000kbps.<br>0 means keeping the original bitrate.<br>Note: Transcoding templates require a unique bitrate, so the final saved bitrate may differ from the input bitrate.</p>
+ * @method string getAcodec() Obtain <p>Audio coding. Default value: Auto.</p>
+ * @method void setAcodec(string $Acodec) Set <p>Audio coding. Default value: Auto.</p>
+ * @method integer getAudioBitrate() Obtain <p>Audio bitrate. Value range: 0kbps - 500kbps.<br>Default value: 0.</p>
+ * @method void setAudioBitrate(integer $AudioBitrate) Set <p>Audio bitrate. Value range: 0kbps - 500kbps.<br>Default value: 0.</p>
+ * @method integer getWidth() Obtain <p>Width. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original width.</p>
+ * @method void setWidth(integer $Width) Set <p>Width. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original width.</p>
+ * @method integer getHeight() Obtain <p>Height. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original height.</p>
+ * @method void setHeight(integer $Height) Set <p>Height. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original height.</p>
+ * @method integer getFps() Obtain <p>Frame rate. Default value: 0.<br>Range: 0-60fps</p>
+ * @method void setFps(integer $Fps) Set <p>Frame rate. Default value: 0.<br>Range: 0-60fps</p>
+ * @method integer getGop() Obtain <p>Keyframe interval, in seconds.<br>Default value: original interval.<br>Range: 2-6.</p>
+ * @method void setGop(integer $Gop) Set <p>Keyframe interval, in seconds.<br>Default value: original interval.<br>Range: 2-6.</p>
+ * @method integer getRotate() Obtain <p>Rotation angle. Default value: 0.<br>Valid values: 0, 90, 180, and 270.</p>
+ * @method void setRotate(integer $Rotate) Set <p>Rotation angle. Default value: 0.<br>Valid values: 0, 90, 180, and 270.</p>
+ * @method string getProfile() Obtain <p>Encoding quality:<br>baseline/main/high. Default value: baseline.</p>
+ * @method void setProfile(string $Profile) Set <p>Encoding quality:<br>baseline/main/high. Default value: baseline.</p>
+ * @method integer getBitrateToOrig() Obtain <p>Whether to use the original bitrate when the specified bitrate &gt; the original bitrate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+ * @method void setBitrateToOrig(integer $BitrateToOrig) Set <p>Whether to use the original bitrate when the specified bitrate &gt; the original bitrate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+ * @method integer getHeightToOrig() Obtain <p>Whether to use the original height when the specified height &gt; the original height.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+ * @method void setHeightToOrig(integer $HeightToOrig) Set <p>Whether to use the original height when the specified height &gt; the original height.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+ * @method integer getFpsToOrig() Obtain <p>Whether to use the original frame rate when the specified frame rate &gt; the original frame rate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+ * @method void setFpsToOrig(integer $FpsToOrig) Set <p>Whether to use the original frame rate when the specified frame rate &gt; the original frame rate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+ * @method integer getNeedVideo() Obtain <p>Whether to keep the video. 0: No; 1: Yes.</p>
+ * @method void setNeedVideo(integer $NeedVideo) Set <p>Whether to keep the video. 0: No; 1: Yes.</p>
+ * @method integer getNeedAudio() Obtain <p>Whether to keep the audio. 0: No; 1: Yes.</p>
+ * @method void setNeedAudio(integer $NeedAudio) Set <p>Whether to keep the audio. 0: No; 1: Yes.</p>
+ * @method integer getTemplateId() Obtain <p>Template ID.</p>
+ * @method void setTemplateId(integer $TemplateId) Set <p>Template ID.</p>
+ * @method string getTemplateName() Obtain <p>Template name.</p>
+ * @method void setTemplateName(string $TemplateName) Set <p>Template name.</p>
+ * @method string getDescription() Obtain <p>Template description.</p>
+ * @method void setDescription(string $Description) Set <p>Template description.</p>
+ * @method integer getAiTransCode() Obtain <p>Whether it is a TSC template. 0: No; 1: Yes. Default value: 0.</p>
+ * @method void setAiTransCode(integer $AiTransCode) Set <p>Whether it is a TSC template. 0: No; 1: Yes. Default value: 0.</p>
+ * @method float getAdaptBitratePercent() Obtain <p>TSC video bitrate compression ratio.<br>TSC target bitrate = VideoBitrate * (1-AdaptBitratePercent)</p><p>Value range: 0.0 to 0.5</p>
+ * @method void setAdaptBitratePercent(float $AdaptBitratePercent) Set <p>TSC video bitrate compression ratio.<br>TSC target bitrate = VideoBitrate * (1-AdaptBitratePercent)</p><p>Value range: 0.0 to 0.5</p>
+ * @method integer getShortEdgeAsHeight() Obtain <p>Whether to use the short side as the height. 0: No; 1: Yes. Default value: 0.</p>
+ * @method void setShortEdgeAsHeight(integer $ShortEdgeAsHeight) Set <p>Whether to use the short side as the height. 0: No; 1: Yes. Default value: 0.</p>
+ * @method string getDRMType() Obtain <p>DRM encryption type. Valid values: fairplay, normalaes, and widevine.</p>
+ * @method void setDRMType(string $DRMType) Set <p>DRM encryption type. Valid values: fairplay, normalaes, and widevine.</p>
+ * @method string getDRMTracks() Obtain <p>DRM encryption items, separated by |. Valid values: AUDIO, SD, HD, UHD1, and UHD2. The last four values form a group, and only one of them can be selected.</p>
+ * @method void setDRMTracks(string $DRMTracks) Set <p>DRM encryption items, separated by |. Valid values: AUDIO, SD, HD, UHD1, and UHD2. The last four values form a group, and only one of them can be selected.</p>
+ * @method integer getIsAdaptiveBitRate() Obtain <p>Whether to create adaptive bitrate. Default value: 0.<br>0: No.<br>1: Yes.</p>
+ * @method void setIsAdaptiveBitRate(integer $IsAdaptiveBitRate) Set <p>Whether to create adaptive bitrate. Default value: 0.<br>0: No.<br>1: Yes.</p>
+ * @method array getAdaptiveChildren() Obtain <p>Adaptive bitrate, sub-transcoding template information. This parameter is valid only when IsAdaptiveBitRate is 1.</p>
+ * @method void setAdaptiveChildren(array $AdaptiveChildren) Set <p>Adaptive bitrate, sub-transcoding template information. This parameter is valid only when IsAdaptiveBitRate is 1.</p>
+ * @method integer getAudienceDrivenTranscode() Obtain <p>Whether to transcode on demand. 0: No; 1: Yes.</p>
+ * @method void setAudienceDrivenTranscode(integer $AudienceDrivenTranscode) Set <p>Whether to transcode on demand. 0: No; 1: Yes.</p>
+ * @method integer getAudienceThreshold() Obtain <p>Threshold of the number of viewers for on-demand transcoding.</p>
+ * @method void setAudienceThreshold(integer $AudienceThreshold) Set <p>Threshold of the number of viewers for on-demand transcoding.</p>
  */
 class TemplateInfo extends AbstractModel
 {
     /**
-     * @var string Codec: h264/h265/origin. Default value: h264.
-
-origin: keep the original codec.
+     * @var string <p>Video codec: h264/h265/origin. Default value: h264.</p><p>origin: Keep the original codec.</p>
      */
     public $Vcodec;
 
     /**
-     * @var integer Video bitrate. Value range: 0–8,000 Kbps.
-If the value is 0, the original bitrate will be retained.
-Note: transcoding templates require a unique bitrate. The final saved bitrate may differ from the input bitrate.
+     * @var integer <p>Video bitrate. Value range: 0kbps - 8000kbps.<br>0 means keeping the original bitrate.<br>Note: Transcoding templates require a unique bitrate, so the final saved bitrate may differ from the input bitrate.</p>
      */
     public $VideoBitrate;
 
     /**
-     * @var string Audio codec: aac. Default value: aac.
-Note: This parameter will not take effect for now and will be supported soon.
+     * @var string <p>Audio coding. Default value: Auto.</p>
      */
     public $Acodec;
 
     /**
-     * @var integer Audio bitrate. Value range: 0–500 Kbps.
-0 by default.
+     * @var integer <p>Audio bitrate. Value range: 0kbps - 500kbps.<br>Default value: 0.</p>
      */
     public $AudioBitrate;
 
     /**
-     * @var integer Width. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
+     * @var integer <p>Width. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original width.</p>
      */
     public $Width;
 
     /**
-     * @var integer Height. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
+     * @var integer <p>Height. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original height.</p>
      */
     public $Height;
 
     /**
-     * @var integer Frame rate. Default value: 0.
-Range: 0-60 Fps.
+     * @var integer <p>Frame rate. Default value: 0.<br>Range: 0-60fps</p>
      */
     public $Fps;
 
     /**
-     * @var integer Keyframe interval, unit: second.
-Original interval by default
-Range: 2-6
+     * @var integer <p>Keyframe interval, in seconds.<br>Default value: original interval.<br>Range: 2-6.</p>
      */
     public $Gop;
 
     /**
-     * @var integer Rotation angle. Default value: 0.
-Value range: 0, 90, 180, 270
+     * @var integer <p>Rotation angle. Default value: 0.<br>Valid values: 0, 90, 180, and 270.</p>
      */
     public $Rotate;
 
     /**
-     * @var string Encoding quality:
-baseline/main/high. Default value: baseline.
+     * @var string <p>Encoding quality:<br>baseline/main/high. Default value: baseline.</p>
      */
     public $Profile;
 
     /**
-     * @var integer Whether to use the original bitrate when the set bitrate is larger than the original bitrate.
-0: no, 1: yes
-Default value: 0.
+     * @var integer <p>Whether to use the original bitrate when the specified bitrate &gt; the original bitrate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
      */
     public $BitrateToOrig;
 
     /**
-     * @var integer Whether to use the original height when the set height is higher than the original height.
-0: no, 1: yes
-Default value: 0.
+     * @var integer <p>Whether to use the original height when the specified height &gt; the original height.<br>0: No; 1: Yes.<br>Default value: 0.</p>
      */
     public $HeightToOrig;
 
     /**
-     * @var integer Whether to use the original frame rate when the set frame rate is larger than the original frame rate.
-0: no, 1: yes
-Default value: 0.
+     * @var integer <p>Whether to use the original frame rate when the specified frame rate &gt; the original frame rate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
      */
     public $FpsToOrig;
 
     /**
-     * @var integer Whether to keep the video. 0: no; 1: yes.
+     * @var integer <p>Whether to keep the video. 0: No; 1: Yes.</p>
      */
     public $NeedVideo;
 
     /**
-     * @var integer Whether to keep the audio. 0: no; 1: yes.
+     * @var integer <p>Whether to keep the audio. 0: No; 1: Yes.</p>
      */
     public $NeedAudio;
 
     /**
-     * @var integer Template ID.
+     * @var integer <p>Template ID.</p>
      */
     public $TemplateId;
 
     /**
-     * @var string Template name.
+     * @var string <p>Template name.</p>
      */
     public $TemplateName;
 
     /**
-     * @var string Template description.
+     * @var string <p>Template description.</p>
      */
     public $Description;
 
     /**
-     * @var integer Whether it is a top speed codec template. 0: no, 1: yes. Default value: 0.
+     * @var integer <p>Whether it is a TSC template. 0: No; 1: Yes. Default value: 0.</p>
      */
     public $AiTransCode;
 
     /**
-     * @var float Bitrate compression ratio of top speed code video.
-Target bitrate of top speed code = VideoBitrate * (1-AdaptBitratePercent)
-
-Value range: 0.0-0.5.
+     * @var float <p>TSC video bitrate compression ratio.<br>TSC target bitrate = VideoBitrate * (1-AdaptBitratePercent)</p><p>Value range: 0.0 to 0.5</p>
      */
     public $AdaptBitratePercent;
 
     /**
-     * @var integer Whether to take the shorter side as height. 0: no, 1: yes. Default value: 0.
-Note: this field may return `null`, indicating that no valid value is obtained.
+     * @var integer <p>Whether to use the short side as the height. 0: No; 1: Yes. Default value: 0.</p>
      */
     public $ShortEdgeAsHeight;
 
     /**
-     * @var string The DRM encryption type. Valid values: fairplay, normalaes, widevine.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>DRM encryption type. Valid values: fairplay, normalaes, and widevine.</p>
      */
     public $DRMType;
 
     /**
-     * @var string The tracks to encrypt. Valid values: AUDIO, SD, HD, UHD1, UHD2. Separate multiple tracks with “|”. You can choose only one video track (SD, HD, UHD1, or UHD2).
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>DRM encryption items, separated by |. Valid values: AUDIO, SD, HD, UHD1, and UHD2. The last four values form a group, and only one of them can be selected.</p>
      */
     public $DRMTracks;
 
     /**
-     * @param string $Vcodec Codec: h264/h265/origin. Default value: h264.
+     * @var integer <p>Whether to create adaptive bitrate. Default value: 0.<br>0: No.<br>1: Yes.</p>
+     */
+    public $IsAdaptiveBitRate;
 
-origin: keep the original codec.
-     * @param integer $VideoBitrate Video bitrate. Value range: 0–8,000 Kbps.
-If the value is 0, the original bitrate will be retained.
-Note: transcoding templates require a unique bitrate. The final saved bitrate may differ from the input bitrate.
-     * @param string $Acodec Audio codec: aac. Default value: aac.
-Note: This parameter will not take effect for now and will be supported soon.
-     * @param integer $AudioBitrate Audio bitrate. Value range: 0–500 Kbps.
-0 by default.
-     * @param integer $Width Width. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
-     * @param integer $Height Height. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
-     * @param integer $Fps Frame rate. Default value: 0.
-Range: 0-60 Fps.
-     * @param integer $Gop Keyframe interval, unit: second.
-Original interval by default
-Range: 2-6
-     * @param integer $Rotate Rotation angle. Default value: 0.
-Value range: 0, 90, 180, 270
-     * @param string $Profile Encoding quality:
-baseline/main/high. Default value: baseline.
-     * @param integer $BitrateToOrig Whether to use the original bitrate when the set bitrate is larger than the original bitrate.
-0: no, 1: yes
-Default value: 0.
-     * @param integer $HeightToOrig Whether to use the original height when the set height is higher than the original height.
-0: no, 1: yes
-Default value: 0.
-     * @param integer $FpsToOrig Whether to use the original frame rate when the set frame rate is larger than the original frame rate.
-0: no, 1: yes
-Default value: 0.
-     * @param integer $NeedVideo Whether to keep the video. 0: no; 1: yes.
-     * @param integer $NeedAudio Whether to keep the audio. 0: no; 1: yes.
-     * @param integer $TemplateId Template ID.
-     * @param string $TemplateName Template name.
-     * @param string $Description Template description.
-     * @param integer $AiTransCode Whether it is a top speed codec template. 0: no, 1: yes. Default value: 0.
-     * @param float $AdaptBitratePercent Bitrate compression ratio of top speed code video.
-Target bitrate of top speed code = VideoBitrate * (1-AdaptBitratePercent)
+    /**
+     * @var array <p>Adaptive bitrate, sub-transcoding template information. This parameter is valid only when IsAdaptiveBitRate is 1.</p>
+     */
+    public $AdaptiveChildren;
 
-Value range: 0.0-0.5.
-     * @param integer $ShortEdgeAsHeight Whether to take the shorter side as height. 0: no, 1: yes. Default value: 0.
-Note: this field may return `null`, indicating that no valid value is obtained.
-     * @param string $DRMType The DRM encryption type. Valid values: fairplay, normalaes, widevine.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $DRMTracks The tracks to encrypt. Valid values: AUDIO, SD, HD, UHD1, UHD2. Separate multiple tracks with “|”. You can choose only one video track (SD, HD, UHD1, or UHD2).
-Note: This field may return null, indicating that no valid values can be obtained.
+    /**
+     * @var integer <p>Whether to transcode on demand. 0: No; 1: Yes.</p>
+     */
+    public $AudienceDrivenTranscode;
+
+    /**
+     * @var integer <p>Threshold of the number of viewers for on-demand transcoding.</p>
+     */
+    public $AudienceThreshold;
+
+    /**
+     * @param string $Vcodec <p>Video codec: h264/h265/origin. Default value: h264.</p><p>origin: Keep the original codec.</p>
+     * @param integer $VideoBitrate <p>Video bitrate. Value range: 0kbps - 8000kbps.<br>0 means keeping the original bitrate.<br>Note: Transcoding templates require a unique bitrate, so the final saved bitrate may differ from the input bitrate.</p>
+     * @param string $Acodec <p>Audio coding. Default value: Auto.</p>
+     * @param integer $AudioBitrate <p>Audio bitrate. Value range: 0kbps - 500kbps.<br>Default value: 0.</p>
+     * @param integer $Width <p>Width. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original width.</p>
+     * @param integer $Height <p>Height. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original height.</p>
+     * @param integer $Fps <p>Frame rate. Default value: 0.<br>Range: 0-60fps</p>
+     * @param integer $Gop <p>Keyframe interval, in seconds.<br>Default value: original interval.<br>Range: 2-6.</p>
+     * @param integer $Rotate <p>Rotation angle. Default value: 0.<br>Valid values: 0, 90, 180, and 270.</p>
+     * @param string $Profile <p>Encoding quality:<br>baseline/main/high. Default value: baseline.</p>
+     * @param integer $BitrateToOrig <p>Whether to use the original bitrate when the specified bitrate &gt; the original bitrate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+     * @param integer $HeightToOrig <p>Whether to use the original height when the specified height &gt; the original height.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+     * @param integer $FpsToOrig <p>Whether to use the original frame rate when the specified frame rate &gt; the original frame rate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+     * @param integer $NeedVideo <p>Whether to keep the video. 0: No; 1: Yes.</p>
+     * @param integer $NeedAudio <p>Whether to keep the audio. 0: No; 1: Yes.</p>
+     * @param integer $TemplateId <p>Template ID.</p>
+     * @param string $TemplateName <p>Template name.</p>
+     * @param string $Description <p>Template description.</p>
+     * @param integer $AiTransCode <p>Whether it is a TSC template. 0: No; 1: Yes. Default value: 0.</p>
+     * @param float $AdaptBitratePercent <p>TSC video bitrate compression ratio.<br>TSC target bitrate = VideoBitrate * (1-AdaptBitratePercent)</p><p>Value range: 0.0 to 0.5</p>
+     * @param integer $ShortEdgeAsHeight <p>Whether to use the short side as the height. 0: No; 1: Yes. Default value: 0.</p>
+     * @param string $DRMType <p>DRM encryption type. Valid values: fairplay, normalaes, and widevine.</p>
+     * @param string $DRMTracks <p>DRM encryption items, separated by |. Valid values: AUDIO, SD, HD, UHD1, and UHD2. The last four values form a group, and only one of them can be selected.</p>
+     * @param integer $IsAdaptiveBitRate <p>Whether to create adaptive bitrate. Default value: 0.<br>0: No.<br>1: Yes.</p>
+     * @param array $AdaptiveChildren <p>Adaptive bitrate, sub-transcoding template information. This parameter is valid only when IsAdaptiveBitRate is 1.</p>
+     * @param integer $AudienceDrivenTranscode <p>Whether to transcode on demand. 0: No; 1: Yes.</p>
+     * @param integer $AudienceThreshold <p>Threshold of the number of viewers for on-demand transcoding.</p>
      */
     function __construct()
     {
@@ -420,6 +344,27 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("DRMTracks",$param) and $param["DRMTracks"] !== null) {
             $this->DRMTracks = $param["DRMTracks"];
+        }
+
+        if (array_key_exists("IsAdaptiveBitRate",$param) and $param["IsAdaptiveBitRate"] !== null) {
+            $this->IsAdaptiveBitRate = $param["IsAdaptiveBitRate"];
+        }
+
+        if (array_key_exists("AdaptiveChildren",$param) and $param["AdaptiveChildren"] !== null) {
+            $this->AdaptiveChildren = [];
+            foreach ($param["AdaptiveChildren"] as $key => $value){
+                $obj = new ChildTemplateInfo();
+                $obj->deserialize($value);
+                array_push($this->AdaptiveChildren, $obj);
+            }
+        }
+
+        if (array_key_exists("AudienceDrivenTranscode",$param) and $param["AudienceDrivenTranscode"] !== null) {
+            $this->AudienceDrivenTranscode = $param["AudienceDrivenTranscode"];
+        }
+
+        if (array_key_exists("AudienceThreshold",$param) and $param["AudienceThreshold"] !== null) {
+            $this->AudienceThreshold = $param["AudienceThreshold"];
         }
     }
 }

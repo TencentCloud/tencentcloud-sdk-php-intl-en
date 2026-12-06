@@ -18,7 +18,7 @@ namespace TencentCloud\Cls\V20201016\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * consumption
+ * Usage
  *
  * @method integer getPromptTokens() Obtain Number of input tokens.
  * @method void setPromptTokens(integer $PromptTokens) Set Number of input tokens.

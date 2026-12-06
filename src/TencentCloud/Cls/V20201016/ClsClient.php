@@ -26,9 +26,9 @@ use TencentCloud\Cls\V20201016\Models as Models;
  * @method Models\AddMachineGroupInfoResponse AddMachineGroupInfo(Models\AddMachineGroupInfoRequest $req) This API is used to add machine group information.
  * @method Models\ApplyConfigToMachineGroupResponse ApplyConfigToMachineGroup(Models\ApplyConfigToMachineGroupRequest $req) This API is used to apply the collection configuration to a specified machine group.
  * @method Models\CancelRebuildIndexTaskResponse CancelRebuildIndexTask(Models\CancelRebuildIndexTaskRequest $req) This API is used to cancel creating a reindexing task.
- * @method Models\ChatCompletionsResponse ChatCompletions(Models\ChatCompletionsRequest $req) Call the API to initiate a dialogue request.
-This API supports AI-powered logging features such as intelligently generating retrieval analysis statements.
-Note: When calling this API via SSE streaming, ensure the request domain name is set to cls.ai.tencentcloudapi.com (configurable as cls.ai.internal.tencentcloudapi.com in a private network environment).
+ * @method Models\ChatCompletionsResponse ChatCompletions(Models\ChatCompletionsRequest $req) This API is used to initiate a conversation request.
+This API is used to support log service AI features such as intelligently generating search and analysis statements.
+⚠️Note: When calling this API through SSE streaming, make sure to set the request domain name (Endpoint) to cls.ai.tencentcloudapi.com (in a VPC private network environment, you can configure cls.ai.internal.tencentcloudapi.com).
  * @method Models\CheckFunctionResponse CheckFunction(Models\CheckFunctionRequest $req) This API is used to verify the syntax of data processing DSL functions.
  * @method Models\CheckRechargeKafkaServerResponse CheckRechargeKafkaServer(Models\CheckRechargeKafkaServerRequest $req) This API is used to check whether the Kafka service cluster is accessible.
  * @method Models\CloseKafkaConsumerResponse CloseKafkaConsumer(Models\CloseKafkaConsumerRequest $req) This API is used to disable Kafka consumption.
