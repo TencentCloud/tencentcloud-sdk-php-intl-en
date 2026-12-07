@@ -18,60 +18,68 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Storage information for the professional application.
+ * Storage information of the professional edition application.
  *
- * @method string getBucketId() Obtain The ID of bucket.
- * @method void setBucketId(string $BucketId) Set The ID of bucket.
- * @method string getStorageName() Obtain The name of bucket.
- * @method void setStorageName(string $StorageName) Set The name of bucket.
- * @method string getStorageRegion() Obtain The region of storage.
- * @method void setStorageRegion(string $StorageRegion) Set The region of storage.
- * @method string getInternetAccessDomainStatus() Obtain The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
- * @method void setInternetAccessDomainStatus(string $InternetAccessDomainStatus) Set The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
- * @method string getInternetAccessDomain() Obtain The internet access domain name of storage.
- * @method void setInternetAccessDomain(string $InternetAccessDomain) Set The internet access domain name of storage.
- * @method string getCreateTime() Obtain The creation time of the storage.
- * @method void setCreateTime(string $CreateTime) Set The creation time of the storage.
+ * @method string getBucketId() Obtain Bucket ID.
+ * @method void setBucketId(string $BucketId) Set Bucket ID.
+ * @method string getStorageName() Obtain Storage name.
+ * @method void setStorageName(string $StorageName) Set Storage name.
+ * @method string getStorageRegion() Obtain Storage region.
+ * @method void setStorageRegion(string $StorageRegion) Set Storage region.
+ * @method string getInternetAccessDomainStatus() Obtain Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
+ * @method void setInternetAccessDomainStatus(string $InternetAccessDomainStatus) Set Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
+ * @method string getInternetAccessDomain() Obtain Access domain of the public network origin server.
+ * @method void setInternetAccessDomain(string $InternetAccessDomain) Set Access domain of the public network origin server.
+ * @method string getCreateTime() Obtain Creation time of the storage.
+ * @method void setCreateTime(string $CreateTime) Set Creation time of the storage.
  */
 class StorageInfo extends AbstractModel
 {
     /**
-     * @var string The ID of bucket.
+     * @var string Bucket ID.
      */
     public $BucketId;
 
     /**
-     * @var string The name of bucket.
+     * @var string Storage name.
      */
     public $StorageName;
 
     /**
-     * @var string The region of storage.
+     * @var string Storage region.
      */
     public $StorageRegion;
 
     /**
-     * @var string The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
+     * @var string Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
      */
     public $InternetAccessDomainStatus;
 
     /**
-     * @var string The internet access domain name of storage.
+     * @var string Access domain of the public network origin server.
      */
     public $InternetAccessDomain;
 
     /**
-     * @var string The creation time of the storage.
+     * @var string Creation time of the storage.
      */
     public $CreateTime;
 
     /**
-     * @param string $BucketId The ID of bucket.
-     * @param string $StorageName The name of bucket.
-     * @param string $StorageRegion The region of storage.
-     * @param string $InternetAccessDomainStatus The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
-     * @param string $InternetAccessDomain The internet access domain name of storage.
-     * @param string $CreateTime The creation time of the storage.
+     * @param string $BucketId Bucket ID.
+     * @param string $StorageName Storage name.
+     * @param string $StorageRegion Storage region.
+     * @param string $InternetAccessDomainStatus Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
+     * @param string $InternetAccessDomain Access domain of the public network origin server.
+     * @param string $CreateTime Creation time of the storage.
      */
     function __construct()
     {

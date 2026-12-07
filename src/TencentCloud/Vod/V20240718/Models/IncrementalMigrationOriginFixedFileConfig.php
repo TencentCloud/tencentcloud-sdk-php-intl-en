@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Incremental migration of origin fixed file path configuration.
+ * Incremental migration origin server fixed file path configuration.
  *
- * @method string getFixedFilePath() Obtain Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
- * @method void setFixedFilePath(string $FixedFilePath) Set Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
+ * @method string getFixedFilePath() Obtain Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
+ * @method void setFixedFilePath(string $FixedFilePath) Set Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
  */
 class IncrementalMigrationOriginFixedFileConfig extends AbstractModel
 {
     /**
-     * @var string Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
+     * @var string Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
      */
     public $FixedFilePath;
 
     /**
-     * @param string $FixedFilePath Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
+     * @param string $FixedFilePath Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
      */
     function __construct()
     {

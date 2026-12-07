@@ -20,46 +20,46 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Incremental migration back-to-origin HTTP Header information.
  *
- * @method string getHeaderFollowMode() Obtain HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
- * @method void setHeaderFollowMode(string $HeaderFollowMode) Set HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
- * @method array getFollowHttpHeaderKeySet() Obtain Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
- * @method void setFollowHttpHeaderKeySet(array $FollowHttpHeaderKeySet) Set Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
- * @method array getNewHttpHeaderSet() Obtain Add Header Key-Value Pair Collection.
- * @method void setNewHttpHeaderSet(array $NewHttpHeaderSet) Set Add Header Key-Value Pair Collection.
+ * @method string getHeaderFollowMode() Obtain Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
+ * @method void setHeaderFollowMode(string $HeaderFollowMode) Set Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
+ * @method array getFollowHttpHeaderKeySet() Obtain Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
+ * @method void setFollowHttpHeaderKeySet(array $FollowHttpHeaderKeySet) Set Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
+ * @method array getNewHttpHeaderSet() Obtain Add new collection of key-value pairs for Header.
+ * @method void setNewHttpHeaderSet(array $NewHttpHeaderSet) Set Add new collection of key-value pairs for Header.
  */
 class IncrementalMigrationHttpHeaderInfo extends AbstractModel
 {
     /**
-     * @var string HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
+     * @var string Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
      */
     public $HeaderFollowMode;
 
     /**
-     * @var array Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
+     * @var array Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
      */
     public $FollowHttpHeaderKeySet;
 
     /**
-     * @var array Add Header Key-Value Pair Collection.
+     * @var array Add new collection of key-value pairs for Header.
      */
     public $NewHttpHeaderSet;
 
     /**
-     * @param string $HeaderFollowMode HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
-     * @param array $FollowHttpHeaderKeySet Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
-     * @param array $NewHttpHeaderSet Add Header Key-Value Pair Collection.
+     * @param string $HeaderFollowMode Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
+     * @param array $FollowHttpHeaderKeySet Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
+     * @param array $NewHttpHeaderSet Add new collection of key-value pairs for Header.
      */
     function __construct()
     {

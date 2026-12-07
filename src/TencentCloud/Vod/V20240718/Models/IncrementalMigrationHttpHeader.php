@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Incremental migration back-to-origin HTTP Header.
  *
- * @method string getKey() Obtain Header Key.
- * @method void setKey(string $Key) Set Header Key.
- * @method string getValue() Obtain Header Value.
- * @method void setValue(string $Value) Set Header Value.
+ * @method string getKey() Obtain Header key.
+ * @method void setKey(string $Key) Set Header key.
+ * @method string getValue() Obtain Header value.
+ * @method void setValue(string $Value) Set Header value.
  */
 class IncrementalMigrationHttpHeader extends AbstractModel
 {
     /**
-     * @var string Header Key.
+     * @var string Header key.
      */
     public $Key;
 
     /**
-     * @var string Header Value.
+     * @var string Header value.
      */
     public $Value;
 
     /**
-     * @param string $Key Header Key.
-     * @param string $Value Header Value.
+     * @param string $Key Header key.
+     * @param string $Value Header value.
      */
     function __construct()
     {

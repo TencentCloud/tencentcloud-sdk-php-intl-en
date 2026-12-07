@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeNodeSpec request structure.
  *
- * @method integer getZoneId() Obtain <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
- * @method void setZoneId(integer $ZoneId) Set <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
+ * @method integer getZoneId() Obtain <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
+ * @method void setZoneId(integer $ZoneId) Set <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
  * @method integer getCvmPayMode() Obtain <p>0: pay-as-you-go; 1: yearly/monthly subscription; 99: pay-as-you-go and yearly/monthly subscription. Incorrect values will not display billing information.</p>
  * @method void setCvmPayMode(integer $CvmPayMode) Set <p>0: pay-as-you-go; 1: yearly/monthly subscription; 99: pay-as-you-go and yearly/monthly subscription. Incorrect values will not display billing information.</p>
  * @method string getNodeType() Obtain <p>Node type. Valid values: Master, Core, Task, Router, and All.</p>
@@ -36,11 +36,13 @@ use TencentCloud\Common\AbstractModel;
  * @method void setResourceBaseType(string $ResourceBaseType) Set <p>The type can be ComputeResource, EMR, or a default value. The default value is EMR.</p>
  * @method string getComputeResourceId() Obtain <p>Computing resource ID.</p>
  * @method void setComputeResourceId(string $ComputeResourceId) Set <p>Computing resource ID.</p>
+ * @method string getNativeNodeType() Obtain <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
+ * @method void setNativeNodeType(string $NativeNodeType) Set <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
  */
 class DescribeNodeSpecRequest extends AbstractModel
 {
     /**
-     * @var integer <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
+     * @var integer <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
      */
     public $ZoneId;
 
@@ -80,7 +82,12 @@ class DescribeNodeSpecRequest extends AbstractModel
     public $ComputeResourceId;
 
     /**
-     * @param integer $ZoneId <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
+     * @var string <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
+     */
+    public $NativeNodeType;
+
+    /**
+     * @param integer $ZoneId <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
      * @param integer $CvmPayMode <p>0: pay-as-you-go; 1: yearly/monthly subscription; 99: pay-as-you-go and yearly/monthly subscription. Incorrect values will not display billing information.</p>
      * @param string $NodeType <p>Node type. Valid values: Master, Core, Task, Router, and All.</p>
      * @param integer $TradeType <p>0: old billing page; 1: new billing page. If incorrectly filled, the old billing page is used by default.</p>
@@ -88,6 +95,7 @@ class DescribeNodeSpecRequest extends AbstractModel
      * @param string $SceneName <p>Scenario name.</p>
      * @param string $ResourceBaseType <p>The type can be ComputeResource, EMR, or a default value. The default value is EMR.</p>
      * @param string $ComputeResourceId <p>Computing resource ID.</p>
+     * @param string $NativeNodeType <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
      */
     function __construct()
     {
@@ -132,6 +140,10 @@ class DescribeNodeSpecRequest extends AbstractModel
 
         if (array_key_exists("ComputeResourceId",$param) and $param["ComputeResourceId"] !== null) {
             $this->ComputeResourceId = $param["ComputeResourceId"];
+        }
+
+        if (array_key_exists("NativeNodeType",$param) and $param["NativeNodeType"] !== null) {
+            $this->NativeNodeType = $param["NativeNodeType"];
         }
     }
 }

@@ -20,78 +20,78 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Incremental migration back-to-source parameters.
  *
- * @method IncrementalMigrationHttpHeaderInfo getHttpHeaderInfo() Obtain HTTP header passthrough information.
- * @method void setHttpHeaderInfo(IncrementalMigrationHttpHeaderInfo $HttpHeaderInfo) Set HTTP header passthrough information.
- * @method string getProtocol() Obtain Back-to-source protocol. Valid values:
+ * @method IncrementalMigrationHttpHeaderInfo getHttpHeaderInfo() Obtain HTTP header transparent transmission info.
+ * @method void setHttpHeaderInfo(IncrementalMigrationHttpHeaderInfo $HttpHeaderInfo) Set HTTP header transparent transmission info.
+ * @method string getProtocol() Obtain Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
- * @method void setProtocol(string $Protocol) Set Back-to-source protocol. Valid values:
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
+ * @method void setProtocol(string $Protocol) Set Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
- * @method string getQueryStringFollowMode() Obtain Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
- * @method void setQueryStringFollowMode(string $QueryStringFollowMode) Set Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
- * @method integer getHttpRedirectCode() Obtain HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
- * @method void setHttpRedirectCode(integer $HttpRedirectCode) Set HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
+ * @method string getQueryStringFollowMode() Obtain Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
+ * @method void setQueryStringFollowMode(string $QueryStringFollowMode) Set Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
+ * @method integer getHttpRedirectCode() Obtain HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
+ * @method void setHttpRedirectCode(integer $HttpRedirectCode) Set HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
  * @method string getOriginRedirectionFollowMode() Obtain Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
  * @method void setOriginRedirectionFollowMode(string $OriginRedirectionFollowMode) Set Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
  */
 class IncrementalMigrationHttpOriginParameter extends AbstractModel
 {
     /**
-     * @var IncrementalMigrationHttpHeaderInfo HTTP header passthrough information.
+     * @var IncrementalMigrationHttpHeaderInfo HTTP header transparent transmission info.
      */
     public $HttpHeaderInfo;
 
     /**
-     * @var string Back-to-source protocol. Valid values:
+     * @var string Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
      */
     public $Protocol;
 
     /**
-     * @var string Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
+     * @var string Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
      */
     public $QueryStringFollowMode;
 
     /**
-     * @var integer HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
+     * @var integer HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
      */
     public $HttpRedirectCode;
 
     /**
      * @var string Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
      */
     public $OriginRedirectionFollowMode;
 
     /**
-     * @param IncrementalMigrationHttpHeaderInfo $HttpHeaderInfo HTTP header passthrough information.
-     * @param string $Protocol Back-to-source protocol. Valid values:
+     * @param IncrementalMigrationHttpHeaderInfo $HttpHeaderInfo HTTP header transparent transmission info.
+     * @param string $Protocol Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
-     * @param string $QueryStringFollowMode Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
-     * @param integer $HttpRedirectCode HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
+     * @param string $QueryStringFollowMode Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
+     * @param integer $HttpRedirectCode HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
      * @param string $OriginRedirectionFollowMode Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
      */
     function __construct()
     {

@@ -20,62 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyIncrementalMigrationStrategy request structure.
  *
- * @method integer getSubAppId() Obtain <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method string getBucketId() Obtain The bucket ID where the strategy takes effect.
- * @method void setBucketId(string $BucketId) Set The bucket ID where the strategy takes effect.
- * @method string getStrategyId() Obtain The ID of the incremental migration strategy.
- * @method void setStrategyId(string $StrategyId) Set The ID of the incremental migration strategy.
- * @method string getStrategyName() Obtain The name of the incremental migration strategy.
- * @method void setStrategyName(string $StrategyName) Set The name of the incremental migration strategy.
- * @method string getOriginType() Obtain Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
- * @method void setOriginType(string $OriginType) Set Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
- * @method IncrementalMigrationHttpOriginConfig getHttpOriginConfig() Obtain Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
- * @method void setHttpOriginConfig(IncrementalMigrationHttpOriginConfig $HttpOriginConfig) Set Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
+ * @method integer getSubAppId() Obtain <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+ * @method string getBucketId() Obtain Bucket ID for policy enforcement.
+ * @method void setBucketId(string $BucketId) Set Bucket ID for policy enforcement.
+ * @method string getStrategyId() Obtain Incremental migration policy ID.
+ * @method void setStrategyId(string $StrategyId) Set Incremental migration policy ID.
+ * @method string getStrategyName() Obtain Policy Name. If not filled or filled with an empty string, do not modify.
+ * @method void setStrategyName(string $StrategyName) Set Policy Name. If not filled or filled with an empty string, do not modify.
+ * @method string getOriginType() Obtain Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
+ * @method void setOriginType(string $OriginType) Set Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
+ * @method IncrementalMigrationHttpOriginConfig getHttpOriginConfig() Obtain HTTP origin server configuration, unchanged by default if left blank.
+ * @method void setHttpOriginConfig(IncrementalMigrationHttpOriginConfig $HttpOriginConfig) Set HTTP origin server configuration, unchanged by default if left blank.
  */
 class ModifyIncrementalMigrationStrategyRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * @var integer <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public $SubAppId;
 
     /**
-     * @var string The bucket ID where the strategy takes effect.
+     * @var string Bucket ID for policy enforcement.
      */
     public $BucketId;
 
     /**
-     * @var string The ID of the incremental migration strategy.
+     * @var string Incremental migration policy ID.
      */
     public $StrategyId;
 
     /**
-     * @var string The name of the incremental migration strategy.
+     * @var string Policy Name. If not filled or filled with an empty string, do not modify.
      */
     public $StrategyName;
 
     /**
-     * @var string Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
+     * @var string Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
      */
     public $OriginType;
 
     /**
-     * @var IncrementalMigrationHttpOriginConfig Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
+     * @var IncrementalMigrationHttpOriginConfig HTTP origin server configuration, unchanged by default if left blank.
      */
     public $HttpOriginConfig;
 
     /**
-     * @param integer $SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param string $BucketId The bucket ID where the strategy takes effect.
-     * @param string $StrategyId The ID of the incremental migration strategy.
-     * @param string $StrategyName The name of the incremental migration strategy.
-     * @param string $OriginType Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
-     * @param IncrementalMigrationHttpOriginConfig $HttpOriginConfig Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
+     * @param integer $SubAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+     * @param string $BucketId Bucket ID for policy enforcement.
+     * @param string $StrategyId Incremental migration policy ID.
+     * @param string $StrategyName Policy Name. If not filled or filled with an empty string, do not modify.
+     * @param string $OriginType Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
+     * @param IncrementalMigrationHttpOriginConfig $HttpOriginConfig HTTP origin server configuration, unchanged by default if left blank.
      */
     function __construct()
     {

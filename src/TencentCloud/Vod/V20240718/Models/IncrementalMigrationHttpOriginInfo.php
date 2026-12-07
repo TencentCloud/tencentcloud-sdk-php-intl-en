@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Incremental migration source information.
+ * Incremental migration origin server information.
  *
- * @method IncrementalMigrationHttpEndpointInfo getEndpointInfo() Obtain Incremental migration source address information.
- * @method void setEndpointInfo(IncrementalMigrationHttpEndpointInfo $EndpointInfo) Set Incremental migration source address information.
- * @method IncrementalMigrationOriginFileInfo getFileInfo() Obtain Incremental migration source file information.
- * @method void setFileInfo(IncrementalMigrationOriginFileInfo $FileInfo) Set Incremental migration source file information.
+ * @method IncrementalMigrationHttpEndpointInfo getEndpointInfo() Obtain Incremental migration origin server address info.
+ * @method void setEndpointInfo(IncrementalMigrationHttpEndpointInfo $EndpointInfo) Set Incremental migration origin server address info.
+ * @method IncrementalMigrationOriginFileInfo getFileInfo() Obtain Incremental migration origin server file info.
+ * @method void setFileInfo(IncrementalMigrationOriginFileInfo $FileInfo) Set Incremental migration origin server file info.
  */
 class IncrementalMigrationHttpOriginInfo extends AbstractModel
 {
     /**
-     * @var IncrementalMigrationHttpEndpointInfo Incremental migration source address information.
+     * @var IncrementalMigrationHttpEndpointInfo Incremental migration origin server address info.
      */
     public $EndpointInfo;
 
     /**
-     * @var IncrementalMigrationOriginFileInfo Incremental migration source file information.
+     * @var IncrementalMigrationOriginFileInfo Incremental migration origin server file info.
      */
     public $FileInfo;
 
     /**
-     * @param IncrementalMigrationHttpEndpointInfo $EndpointInfo Incremental migration source address information.
-     * @param IncrementalMigrationOriginFileInfo $FileInfo Incremental migration source file information.
+     * @param IncrementalMigrationHttpEndpointInfo $EndpointInfo Incremental migration origin server address info.
+     * @param IncrementalMigrationOriginFileInfo $FileInfo Incremental migration origin server file info.
      */
     function __construct()
     {

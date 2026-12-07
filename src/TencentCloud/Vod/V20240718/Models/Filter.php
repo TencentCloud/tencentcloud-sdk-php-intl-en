@@ -18,30 +18,32 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Key-value pair filters for conditional filtering queries, such as filtering ID, name, and status.
-If more than one filter exists, the logical relationship between these filters is `AND`.
-If multiple values exist in one filter, the logical relationship between these values under the same filter is `OR`.
+ * Key-value pair filter, used for conditional filtering queries. For example, filter by ID, name, or status.
+If there are multiple Filters, the logical relationship between them is AND.
+If there are multiple Values in the same Filter, the relationship between the Values under the same Filter is logical OR.
+
+Filter fields are all exact matches.
  *
- * @method string getName() Obtain Fields to be filtered.
- * @method void setName(string $Name) Set Fields to be filtered.
- * @method array getValues() Obtain Value of the filtered field.
- * @method void setValues(array $Values) Set Value of the filtered field.
+ * @method string getName() Obtain Fields that need to be filtered.
+ * @method void setName(string $Name) Set Fields that need to be filtered.
+ * @method array getValues() Obtain Filter value of the field.
+ * @method void setValues(array $Values) Set Filter value of the field.
  */
 class Filter extends AbstractModel
 {
     /**
-     * @var string Fields to be filtered.
+     * @var string Fields that need to be filtered.
      */
     public $Name;
 
     /**
-     * @var array Value of the filtered field.
+     * @var array Filter value of the field.
      */
     public $Values;
 
     /**
-     * @param string $Name Fields to be filtered.
-     * @param array $Values Value of the filtered field.
+     * @param string $Name Fields that need to be filtered.
+     * @param array $Values Filter value of the field.
      */
     function __construct()
     {

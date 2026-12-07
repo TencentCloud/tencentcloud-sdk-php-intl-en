@@ -18,28 +18,36 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Sort by criterion
+ * Attribute for sorting.
  *
- * @method string getField() Obtain Sort by field
- * @method void setField(string $Field) Set Sort by field
- * @method string getOrder() Obtain Sorting order. Valid values: Asc (ascending), Desc (descending)
- * @method void setOrder(string $Order) Set Sorting order. Valid values: Asc (ascending), Desc (descending)
+ * @method string getField() Obtain Order field.
+ * @method void setField(string $Field) Set Order field.
+ * @method string getOrder() Obtain Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
+ * @method void setOrder(string $Order) Set Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
  */
 class SortBy extends AbstractModel
 {
     /**
-     * @var string Sort by field
+     * @var string Order field.
      */
     public $Field;
 
     /**
-     * @var string Sorting order. Valid values: Asc (ascending), Desc (descending)
+     * @var string Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
      */
     public $Order;
 
     /**
-     * @param string $Field Sort by field
-     * @param string $Order Sorting order. Valid values: Asc (ascending), Desc (descending)
+     * @param string $Field Order field.
+     * @param string $Order Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
      */
     function __construct()
     {

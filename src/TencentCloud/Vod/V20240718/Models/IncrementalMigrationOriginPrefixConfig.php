@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Incremental migration of origin address prefix configuration.
+ * Incremental migration origin server address prefix configuration.
  *
- * @method string getPrefix() Obtain Origin address prefix: If you fill in `test/`, the origin-pull address will be `http(s)://<origin domain>/test/<file name>`.
- * @method void setPrefix(string $Prefix) Set Origin address prefix: If you fill in `test/`, the origin-pull address will be `http(s)://<origin domain>/test/<file name>`.
+ * @method string getPrefix() Obtain Prefix of the origin server address. For example, if you fill in `test/`, the back-to-source address will be `http(s)://<back-to-source domain name>/test/<file name>`.
+ * @method void setPrefix(string $Prefix) Set Prefix of the origin server address. For example, if you fill in `test/`, the back-to-source address will be `http(s)://<back-to-source domain name>/test/<file name>`.
  */
 class IncrementalMigrationOriginPrefixConfig extends AbstractModel
 {
     /**
-     * @var string Origin address prefix: If you fill in `test/`, the origin-pull address will be `http(s)://<origin domain>/test/<file name>`.
+     * @var string Prefix of the origin server address. For example, if you fill in `test/`, the back-to-source address will be `http(s)://<back-to-source domain name>/test/<file name>`.
      */
     public $Prefix;
 
     /**
-     * @param string $Prefix Origin address prefix: If you fill in `test/`, the origin-pull address will be `http(s)://<origin domain>/test/<file name>`.
+     * @param string $Prefix Prefix of the origin server address. For example, if you fill in `test/`, the back-to-source address will be `http(s)://<back-to-source domain name>/test/<file name>`.
      */
     function __construct()
     {

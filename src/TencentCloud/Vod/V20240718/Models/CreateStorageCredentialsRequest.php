@@ -20,118 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateStorageCredentials request structure.
  *
- * @method integer getSubAppId() Obtain <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method string getPolicy() Obtain The policy string serialized by URL Encode is used as the input parameter Policy. The server will URL Decode the Policy value and grant temporary access credentials according to the parsed policy. Please pass in parameters according to the specification.
-Note:
-1.The policy syntax refers to [Cloud Access Management](/document/product/598/10603).
-2.The policy cannot contain the principal element.
-3.The policy actions include: 
-<li>name/vod:ListObjects;</li>
-<li>name/vod:ListObjectsV2;</li>
-<li>name/vod:HeadObject;</li>
-<li>name/vod:PutObject;</li>
-<li>name/vod:ListParts;</li>
-<li>name/vod:PostObject;</li>
-<li>name/vod:CreateMultipartUpload;</li>
-<li>name/vod:UploadPart;</li>
-<li>name/vod:CompleteMultipartUpload;</li>
-<li>name/vod:AbortMultipartUpload;</li>
-<li>name/vod:ListMultipartUploads;</li>
-<li>name/vod:CopyObject;</li>
-<li>name/vod:RestoreObject;</li>
-<li>name/vod:DeleteObjects;</li>
-<li>name/vod:DeleteObject;</li>
-<li>name/vod:UploadPartCopy.</li>4.The resource format of the policy is `qcs::vod:[region]:uid/[AppID]:prefix//[SubAppId]/[BucketId]/[Path]`, where AppID, SubAppId, BucketId and Path need to be filled in as required.
-
- * @method void setPolicy(string $Policy) Set The policy string serialized by URL Encode is used as the input parameter Policy. The server will URL Decode the Policy value and grant temporary access credentials according to the parsed policy. Please pass in parameters according to the specification.
-Note:
-1.The policy syntax refers to [Cloud Access Management](/document/product/598/10603).
-2.The policy cannot contain the principal element.
-3.The policy actions include: 
-<li>name/vod:ListObjects;</li>
-<li>name/vod:ListObjectsV2;</li>
-<li>name/vod:HeadObject;</li>
-<li>name/vod:PutObject;</li>
-<li>name/vod:ListParts;</li>
-<li>name/vod:PostObject;</li>
-<li>name/vod:CreateMultipartUpload;</li>
-<li>name/vod:UploadPart;</li>
-<li>name/vod:CompleteMultipartUpload;</li>
-<li>name/vod:AbortMultipartUpload;</li>
-<li>name/vod:ListMultipartUploads;</li>
-<li>name/vod:CopyObject;</li>
-<li>name/vod:RestoreObject;</li>
-<li>name/vod:DeleteObjects;</li>
-<li>name/vod:DeleteObject;</li>
-<li>name/vod:UploadPartCopy.</li>4.The resource format of the policy is `qcs::vod:[region]:uid/[AppID]:prefix//[SubAppId]/[BucketId]/[Path]`, where AppID, SubAppId, BucketId and Path need to be filled in as required.
-
- * @method integer getDurationSeconds() Obtain Specifies the validity period of credentials in seconds. The default value is 1800 seconds and the maximum value is 129600 seconds.
- * @method void setDurationSeconds(integer $DurationSeconds) Set Specifies the validity period of credentials in seconds. The default value is 1800 seconds and the maximum value is 129600 seconds.
+ * @method integer getSubAppId() Obtain <p><b>VOD pro edition <a href="/document/product/266/14574?from_cn_redirect=1">application</a> ID.</b></p>
+ * @method void setSubAppId(integer $SubAppId) Set <p><b>VOD pro edition <a href="/document/product/266/14574?from_cn_redirect=1">application</a> ID.</b></p>
+ * @method string getPolicy() Obtain <p>After assembling the policy according to the syntax below, serialize it into a string, then URL Encode it, and use the result as the Policy field input parameter. The server will URL Decode this field and grant temporary access credential permissions according to the parsed policy. Please pass in the parameters according to standards.<br>Note:<br>1. For policy syntax, refer to <a href="/document/product/598/10603">Access Management Policy</a>.<br>2. The policy cannot contain the principal element.<br>3. The action element of the policy only supports: <li>name/vod:PutObject;</li><li>name/vod:ListParts;</li><li>name/vod:PostObject;</li><li>name/vod:InitiateMultipartUpload;</li><li>name/vod:UploadPart;</li><li>name/vod:CompleteMultipartUpload;</li><li>name/vod:AbortMultipartUpload;</li><li>name/vod:ListMultipartUploads;</li>4. The resource element of the policy is filled in the format: <code>qcs::vod:[storage region]:uid/[account AppID]:prefix//[VOD application ID]/[bucket ID]/[storage path]</code>, where the storage region, account AppID, VOD application ID, bucket ID, and storage path should be filled in as needed. Other content cannot be modified. For example: <code>qcs:ap-chongqing:vod::uid/1231456789:prefix//1234567890/2ceds3ew323w3mu/file_path</code>.</p>
+ * @method void setPolicy(string $Policy) Set <p>After assembling the policy according to the syntax below, serialize it into a string, then URL Encode it, and use the result as the Policy field input parameter. The server will URL Decode this field and grant temporary access credential permissions according to the parsed policy. Please pass in the parameters according to standards.<br>Note:<br>1. For policy syntax, refer to <a href="/document/product/598/10603">Access Management Policy</a>.<br>2. The policy cannot contain the principal element.<br>3. The action element of the policy only supports: <li>name/vod:PutObject;</li><li>name/vod:ListParts;</li><li>name/vod:PostObject;</li><li>name/vod:InitiateMultipartUpload;</li><li>name/vod:UploadPart;</li><li>name/vod:CompleteMultipartUpload;</li><li>name/vod:AbortMultipartUpload;</li><li>name/vod:ListMultipartUploads;</li>4. The resource element of the policy is filled in the format: <code>qcs::vod:[storage region]:uid/[account AppID]:prefix//[VOD application ID]/[bucket ID]/[storage path]</code>, where the storage region, account AppID, VOD application ID, bucket ID, and storage path should be filled in as needed. Other content cannot be modified. For example: <code>qcs:ap-chongqing:vod::uid/1231456789:prefix//1234567890/2ceds3ew323w3mu/file_path</code>.</p>
+ * @method integer getDurationSeconds() Obtain <p>Specify the validity period of the temporary certificate. Unit: seconds.<br>Default: 1800 seconds. Maximum: 129600 seconds.</p>
+ * @method void setDurationSeconds(integer $DurationSeconds) Set <p>Specify the validity period of the temporary certificate. Unit: seconds.<br>Default: 1800 seconds. Maximum: 129600 seconds.</p>
  */
 class CreateStorageCredentialsRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * @var integer <p><b>VOD pro edition <a href="/document/product/266/14574?from_cn_redirect=1">application</a> ID.</b></p>
      */
     public $SubAppId;
 
     /**
-     * @var string The policy string serialized by URL Encode is used as the input parameter Policy. The server will URL Decode the Policy value and grant temporary access credentials according to the parsed policy. Please pass in parameters according to the specification.
-Note:
-1.The policy syntax refers to [Cloud Access Management](/document/product/598/10603).
-2.The policy cannot contain the principal element.
-3.The policy actions include: 
-<li>name/vod:ListObjects;</li>
-<li>name/vod:ListObjectsV2;</li>
-<li>name/vod:HeadObject;</li>
-<li>name/vod:PutObject;</li>
-<li>name/vod:ListParts;</li>
-<li>name/vod:PostObject;</li>
-<li>name/vod:CreateMultipartUpload;</li>
-<li>name/vod:UploadPart;</li>
-<li>name/vod:CompleteMultipartUpload;</li>
-<li>name/vod:AbortMultipartUpload;</li>
-<li>name/vod:ListMultipartUploads;</li>
-<li>name/vod:CopyObject;</li>
-<li>name/vod:RestoreObject;</li>
-<li>name/vod:DeleteObjects;</li>
-<li>name/vod:DeleteObject;</li>
-<li>name/vod:UploadPartCopy.</li>4.The resource format of the policy is `qcs::vod:[region]:uid/[AppID]:prefix//[SubAppId]/[BucketId]/[Path]`, where AppID, SubAppId, BucketId and Path need to be filled in as required.
-
+     * @var string <p>After assembling the policy according to the syntax below, serialize it into a string, then URL Encode it, and use the result as the Policy field input parameter. The server will URL Decode this field and grant temporary access credential permissions according to the parsed policy. Please pass in the parameters according to standards.<br>Note:<br>1. For policy syntax, refer to <a href="/document/product/598/10603">Access Management Policy</a>.<br>2. The policy cannot contain the principal element.<br>3. The action element of the policy only supports: <li>name/vod:PutObject;</li><li>name/vod:ListParts;</li><li>name/vod:PostObject;</li><li>name/vod:InitiateMultipartUpload;</li><li>name/vod:UploadPart;</li><li>name/vod:CompleteMultipartUpload;</li><li>name/vod:AbortMultipartUpload;</li><li>name/vod:ListMultipartUploads;</li>4. The resource element of the policy is filled in the format: <code>qcs::vod:[storage region]:uid/[account AppID]:prefix//[VOD application ID]/[bucket ID]/[storage path]</code>, where the storage region, account AppID, VOD application ID, bucket ID, and storage path should be filled in as needed. Other content cannot be modified. For example: <code>qcs:ap-chongqing:vod::uid/1231456789:prefix//1234567890/2ceds3ew323w3mu/file_path</code>.</p>
      */
     public $Policy;
 
     /**
-     * @var integer Specifies the validity period of credentials in seconds. The default value is 1800 seconds and the maximum value is 129600 seconds.
+     * @var integer <p>Specify the validity period of the temporary certificate. Unit: seconds.<br>Default: 1800 seconds. Maximum: 129600 seconds.</p>
      */
     public $DurationSeconds;
 
     /**
-     * @param integer $SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param string $Policy The policy string serialized by URL Encode is used as the input parameter Policy. The server will URL Decode the Policy value and grant temporary access credentials according to the parsed policy. Please pass in parameters according to the specification.
-Note:
-1.The policy syntax refers to [Cloud Access Management](/document/product/598/10603).
-2.The policy cannot contain the principal element.
-3.The policy actions include: 
-<li>name/vod:ListObjects;</li>
-<li>name/vod:ListObjectsV2;</li>
-<li>name/vod:HeadObject;</li>
-<li>name/vod:PutObject;</li>
-<li>name/vod:ListParts;</li>
-<li>name/vod:PostObject;</li>
-<li>name/vod:CreateMultipartUpload;</li>
-<li>name/vod:UploadPart;</li>
-<li>name/vod:CompleteMultipartUpload;</li>
-<li>name/vod:AbortMultipartUpload;</li>
-<li>name/vod:ListMultipartUploads;</li>
-<li>name/vod:CopyObject;</li>
-<li>name/vod:RestoreObject;</li>
-<li>name/vod:DeleteObjects;</li>
-<li>name/vod:DeleteObject;</li>
-<li>name/vod:UploadPartCopy.</li>4.The resource format of the policy is `qcs::vod:[region]:uid/[AppID]:prefix//[SubAppId]/[BucketId]/[Path]`, where AppID, SubAppId, BucketId and Path need to be filled in as required.
-
-     * @param integer $DurationSeconds Specifies the validity period of credentials in seconds. The default value is 1800 seconds and the maximum value is 129600 seconds.
+     * @param integer $SubAppId <p><b>VOD pro edition <a href="/document/product/266/14574?from_cn_redirect=1">application</a> ID.</b></p>
+     * @param string $Policy <p>After assembling the policy according to the syntax below, serialize it into a string, then URL Encode it, and use the result as the Policy field input parameter. The server will URL Decode this field and grant temporary access credential permissions according to the parsed policy. Please pass in the parameters according to standards.<br>Note:<br>1. For policy syntax, refer to <a href="/document/product/598/10603">Access Management Policy</a>.<br>2. The policy cannot contain the principal element.<br>3. The action element of the policy only supports: <li>name/vod:PutObject;</li><li>name/vod:ListParts;</li><li>name/vod:PostObject;</li><li>name/vod:InitiateMultipartUpload;</li><li>name/vod:UploadPart;</li><li>name/vod:CompleteMultipartUpload;</li><li>name/vod:AbortMultipartUpload;</li><li>name/vod:ListMultipartUploads;</li>4. The resource element of the policy is filled in the format: <code>qcs::vod:[storage region]:uid/[account AppID]:prefix//[VOD application ID]/[bucket ID]/[storage path]</code>, where the storage region, account AppID, VOD application ID, bucket ID, and storage path should be filled in as needed. Other content cannot be modified. For example: <code>qcs:ap-chongqing:vod::uid/1231456789:prefix//1234567890/2ceds3ew323w3mu/file_path</code>.</p>
+     * @param integer $DurationSeconds <p>Specify the validity period of the temporary certificate. Unit: seconds.<br>Default: 1800 seconds. Maximum: 129600 seconds.</p>
      */
     function __construct()
     {

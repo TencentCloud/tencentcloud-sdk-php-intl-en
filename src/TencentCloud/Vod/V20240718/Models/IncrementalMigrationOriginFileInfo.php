@@ -18,12 +18,12 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Incremental migration of origin file information.
+ * Incremental migration origin server file info.
  *
  * @method IncrementalMigrationOriginPrefixConfig getPrefixConfig() Obtain File prefix configuration.
  * @method void setPrefixConfig(IncrementalMigrationOriginPrefixConfig $PrefixConfig) Set File prefix configuration.
- * @method IncrementalMigrationOriginSuffixConfig getSuffixConfig() Obtain File 	suffix configuration.
- * @method void setSuffixConfig(IncrementalMigrationOriginSuffixConfig $SuffixConfig) Set File 	suffix configuration.
+ * @method IncrementalMigrationOriginSuffixConfig getSuffixConfig() Obtain File suffix configuration.
+ * @method void setSuffixConfig(IncrementalMigrationOriginSuffixConfig $SuffixConfig) Set File suffix configuration.
  * @method IncrementalMigrationOriginFixedFileConfig getFixedFileConfig() Obtain Fixed file configuration.
  * @method void setFixedFileConfig(IncrementalMigrationOriginFixedFileConfig $FixedFileConfig) Set Fixed file configuration.
  */
@@ -35,7 +35,7 @@ class IncrementalMigrationOriginFileInfo extends AbstractModel
     public $PrefixConfig;
 
     /**
-     * @var IncrementalMigrationOriginSuffixConfig File 	suffix configuration.
+     * @var IncrementalMigrationOriginSuffixConfig File suffix configuration.
      */
     public $SuffixConfig;
 
@@ -46,7 +46,7 @@ class IncrementalMigrationOriginFileInfo extends AbstractModel
 
     /**
      * @param IncrementalMigrationOriginPrefixConfig $PrefixConfig File prefix configuration.
-     * @param IncrementalMigrationOriginSuffixConfig $SuffixConfig File 	suffix configuration.
+     * @param IncrementalMigrationOriginSuffixConfig $SuffixConfig File suffix configuration.
      * @param IncrementalMigrationOriginFixedFileConfig $FixedFileConfig Fixed file configuration.
      */
     function __construct()

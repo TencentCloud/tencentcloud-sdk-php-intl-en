@@ -18,60 +18,60 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Incremental migration strategy information.
+ * Incremental migration policy information.
  *
- * @method string getStrategyId() Obtain The ID of the incremental migration strategy.
- * @method void setStrategyId(string $StrategyId) Set The ID of the incremental migration strategy.
- * @method string getStrategyName() Obtain The name of the incremental migration strategy.
- * @method void setStrategyName(string $StrategyName) Set The name of the incremental migration strategy.
- * @method integer getSubAppId() Obtain <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method string getBucketId() Obtain The bucket ID where the strategy takes effect.
- * @method void setBucketId(string $BucketId) Set The bucket ID where the strategy takes effect.
- * @method string getOriginType() Obtain Source type.
- * @method void setOriginType(string $OriginType) Set Source type.
- * @method IncrementalMigrationHttpOriginConfig getHttpOriginConfig() Obtain Incremental migration HTTP origin source configuration.
- * @method void setHttpOriginConfig(IncrementalMigrationHttpOriginConfig $HttpOriginConfig) Set Incremental migration HTTP origin source configuration.
+ * @method string getStrategyId() Obtain Policy ID.
+ * @method void setStrategyId(string $StrategyId) Set Policy ID.
+ * @method string getStrategyName() Obtain Policy name.
+ * @method void setStrategyName(string $StrategyName) Set Policy name.
+ * @method integer getSubAppId() Obtain <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
+ * @method string getBucketId() Obtain Bucket ID for policy enforcement.
+ * @method void setBucketId(string $BucketId) Set Bucket ID for policy enforcement.
+ * @method string getOriginType() Obtain Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
+ * @method void setOriginType(string $OriginType) Set Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
+ * @method IncrementalMigrationHttpOriginConfig getHttpOriginConfig() Obtain Origin server configuration.
+ * @method void setHttpOriginConfig(IncrementalMigrationHttpOriginConfig $HttpOriginConfig) Set Origin server configuration.
  */
 class IncrementalMigrationStrategyInfo extends AbstractModel
 {
     /**
-     * @var string The ID of the incremental migration strategy.
+     * @var string Policy ID.
      */
     public $StrategyId;
 
     /**
-     * @var string The name of the incremental migration strategy.
+     * @var string Policy name.
      */
     public $StrategyName;
 
     /**
-     * @var integer <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * @var integer <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
      */
     public $SubAppId;
 
     /**
-     * @var string The bucket ID where the strategy takes effect.
+     * @var string Bucket ID for policy enforcement.
      */
     public $BucketId;
 
     /**
-     * @var string Source type.
+     * @var string Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
      */
     public $OriginType;
 
     /**
-     * @var IncrementalMigrationHttpOriginConfig Incremental migration HTTP origin source configuration.
+     * @var IncrementalMigrationHttpOriginConfig Origin server configuration.
      */
     public $HttpOriginConfig;
 
     /**
-     * @param string $StrategyId The ID of the incremental migration strategy.
-     * @param string $StrategyName The name of the incremental migration strategy.
-     * @param integer $SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param string $BucketId The bucket ID where the strategy takes effect.
-     * @param string $OriginType Source type.
-     * @param IncrementalMigrationHttpOriginConfig $HttpOriginConfig Incremental migration HTTP origin source configuration.
+     * @param string $StrategyId Policy ID.
+     * @param string $StrategyName Policy name.
+     * @param integer $SubAppId <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
+     * @param string $BucketId Bucket ID for policy enforcement.
+     * @param string $OriginType Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
+     * @param IncrementalMigrationHttpOriginConfig $HttpOriginConfig Origin server configuration.
      */
     function __construct()
     {

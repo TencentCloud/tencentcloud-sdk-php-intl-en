@@ -20,54 +20,54 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateIncrementalMigrationStrategy request structure.
  *
- * @method integer getSubAppId() Obtain <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method string getBucketId() Obtain The bucket ID where the strategy takes effect.
- * @method void setBucketId(string $BucketId) Set The bucket ID where the strategy takes effect.
- * @method string getStrategyName() Obtain Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
- * @method void setStrategyName(string $StrategyName) Set Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
- * @method string getOriginType() Obtain Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
- * @method void setOriginType(string $OriginType) Set Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
- * @method IncrementalMigrationHttpOriginConfig getHttpOriginConfig() Obtain Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
- * @method void setHttpOriginConfig(IncrementalMigrationHttpOriginConfig $HttpOriginConfig) Set Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
+ * @method integer getSubAppId() Obtain <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+ * @method string getBucketId() Obtain Bucket ID for policy enforcement.
+ * @method void setBucketId(string $BucketId) Set Bucket ID for policy enforcement.
+ * @method string getStrategyName() Obtain Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
+ * @method void setStrategyName(string $StrategyName) Set Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
+ * @method string getOriginType() Obtain Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
+ * @method void setOriginType(string $OriginType) Set Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
+ * @method IncrementalMigrationHttpOriginConfig getHttpOriginConfig() Obtain Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
+ * @method void setHttpOriginConfig(IncrementalMigrationHttpOriginConfig $HttpOriginConfig) Set Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
  */
 class CreateIncrementalMigrationStrategyRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * @var integer <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public $SubAppId;
 
     /**
-     * @var string The bucket ID where the strategy takes effect.
+     * @var string Bucket ID for policy enforcement.
      */
     public $BucketId;
 
     /**
-     * @var string Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
+     * @var string Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
      */
     public $StrategyName;
 
     /**
-     * @var string Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
+     * @var string Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
      */
     public $OriginType;
 
     /**
-     * @var IncrementalMigrationHttpOriginConfig Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
+     * @var IncrementalMigrationHttpOriginConfig Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
      */
     public $HttpOriginConfig;
 
     /**
-     * @param integer $SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param string $BucketId The bucket ID where the strategy takes effect.
-     * @param string $StrategyName Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
-     * @param string $OriginType Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
-     * @param IncrementalMigrationHttpOriginConfig $HttpOriginConfig Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
+     * @param integer $SubAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+     * @param string $BucketId Bucket ID for policy enforcement.
+     * @param string $StrategyName Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
+     * @param string $OriginType Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
+     * @param IncrementalMigrationHttpOriginConfig $HttpOriginConfig Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
      */
     function __construct()
     {

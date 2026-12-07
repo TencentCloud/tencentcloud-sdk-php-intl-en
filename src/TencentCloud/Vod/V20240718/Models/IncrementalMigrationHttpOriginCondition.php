@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Incremental migration back-to-source conditions.
+ * Incremental migration origin-pull condition.
  *
- * @method integer getHttpStatusCode() Obtain HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
- * @method void setHttpStatusCode(integer $HttpStatusCode) Set HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
- * @method string getPrefix() Obtain Object key prefix to trigger back-to-source conditions
- * @method void setPrefix(string $Prefix) Set Object key prefix to trigger back-to-source conditions
+ * @method integer getHttpStatusCode() Obtain HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
+ * @method void setHttpStatusCode(integer $HttpStatusCode) Set HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
+ * @method string getPrefix() Obtain Object key prefix that triggers the origin-pull condition.
+ * @method void setPrefix(string $Prefix) Set Object key prefix that triggers the origin-pull condition.
  */
 class IncrementalMigrationHttpOriginCondition extends AbstractModel
 {
     /**
-     * @var integer HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
+     * @var integer HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
      */
     public $HttpStatusCode;
 
     /**
-     * @var string Object key prefix to trigger back-to-source conditions
+     * @var string Object key prefix that triggers the origin-pull condition.
      */
     public $Prefix;
 
     /**
-     * @param integer $HttpStatusCode HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
-     * @param string $Prefix Object key prefix to trigger back-to-source conditions
+     * @param integer $HttpStatusCode HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
+     * @param string $Prefix Object key prefix that triggers the origin-pull condition.
      */
     function __construct()
     {

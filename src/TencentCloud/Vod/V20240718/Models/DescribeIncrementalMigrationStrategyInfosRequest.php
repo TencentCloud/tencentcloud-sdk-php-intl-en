@@ -20,74 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeIncrementalMigrationStrategyInfos request structure.
  *
- * @method integer getSubAppId() Obtain <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method array getFilters() Obtain Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all stategy information under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StrategyId: Filter by the ID of strategy.</li>
- * @method void setFilters(array $Filters) Set Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all stategy information under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StrategyId: Filter by the ID of strategy.</li>
- * @method SortBy getSortBy() Obtain Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Update time of the strategy.</li>SortBy.Order Values include: 
-<li>Desc: (Default) The order is descend.</li> 
-
- * @method void setSortBy(SortBy $SortBy) Set Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Update time of the strategy.</li>SortBy.Order Values include: 
-<li>Desc: (Default) The order is descend.</li> 
-
- * @method integer getOffset() Obtain Offset for paginated queries. Default value: `0`.
- * @method void setOffset(integer $Offset) Set Offset for paginated queries. Default value: `0`.
- * @method integer getLimit() Obtain Limit on paginated queries. Default value: `20`. Maximum value: `100`.
- * @method void setLimit(integer $Limit) Set Limit on paginated queries. Default value: `20`. Maximum value: `100`.
+ * @method integer getSubAppId() Obtain <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+ * @method array getFilters() Obtain Filter criteria. The maximum of Filters.Values is `20`. If the length of Filters is `0`, there are no filter condition restrictions during queries. Detailed filter criteria: <li>BucketId<br>   Filter by [<strong>bucket id</strong>]<br>   Type: String<br>   Required: No<br></li><li>StrategyId<br>   Filter by [<strong>policy ID</strong>].<br>   Type: String<br>   Required: No</li>
+ * @method void setFilters(array $Filters) Set Filter criteria. The maximum of Filters.Values is `20`. If the length of Filters is `0`, there are no filter condition restrictions during queries. Detailed filter criteria: <li>BucketId<br>   Filter by [<strong>bucket id</strong>]<br>   Type: String<br>   Required: No<br></li><li>StrategyId<br>   Filter by [<strong>policy ID</strong>].<br>   Type: String<br>   Required: No</li>
+ * @method SortBy getSortBy() Obtain Sorting of returned results. Valid values of SortBy.Field: <li>UpdateTime: Creation time.</li>If left blank, the default value of SortBy.Field is `UpdateTime`, and the default value of SortBy.Order is `Desc`.
+ * @method void setSortBy(SortBy $SortBy) Set Sorting of returned results. Valid values of SortBy.Field: <li>UpdateTime: Creation time.</li>If left blank, the default value of SortBy.Field is `UpdateTime`, and the default value of SortBy.Order is `Desc`.
+ * @method integer getOffset() Obtain Starting offset amount for pagination return. Default value: `0`.
+ * @method void setOffset(integer $Offset) Set Starting offset amount for pagination return. Default value: `0`.
+ * @method integer getLimit() Obtain Number of records returned in pages. Default value is `20`. Maximum value is `100`.
+ * @method void setLimit(integer $Limit) Set Number of records returned in pages. Default value is `20`. Maximum value is `100`.
  */
 class DescribeIncrementalMigrationStrategyInfosRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * @var integer <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public $SubAppId;
 
     /**
-     * @var array Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all stategy information under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StrategyId: Filter by the ID of strategy.</li>
+     * @var array Filter criteria. The maximum of Filters.Values is `20`. If the length of Filters is `0`, there are no filter condition restrictions during queries. Detailed filter criteria: <li>BucketId<br>   Filter by [<strong>bucket id</strong>]<br>   Type: String<br>   Required: No<br></li><li>StrategyId<br>   Filter by [<strong>policy ID</strong>].<br>   Type: String<br>   Required: No</li>
      */
     public $Filters;
 
     /**
-     * @var SortBy Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Update time of the strategy.</li>SortBy.Order Values include: 
-<li>Desc: (Default) The order is descend.</li> 
-
+     * @var SortBy Sorting of returned results. Valid values of SortBy.Field: <li>UpdateTime: Creation time.</li>If left blank, the default value of SortBy.Field is `UpdateTime`, and the default value of SortBy.Order is `Desc`.
      */
     public $SortBy;
 
     /**
-     * @var integer Offset for paginated queries. Default value: `0`.
+     * @var integer Starting offset amount for pagination return. Default value: `0`.
      */
     public $Offset;
 
     /**
-     * @var integer Limit on paginated queries. Default value: `20`. Maximum value: `100`.
+     * @var integer Number of records returned in pages. Default value is `20`. Maximum value is `100`.
      */
     public $Limit;
 
     /**
-     * @param integer $SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param array $Filters Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all stategy information under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StrategyId: Filter by the ID of strategy.</li>
-     * @param SortBy $SortBy Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Update time of the strategy.</li>SortBy.Order Values include: 
-<li>Desc: (Default) The order is descend.</li> 
-
-     * @param integer $Offset Offset for paginated queries. Default value: `0`.
-     * @param integer $Limit Limit on paginated queries. Default value: `20`. Maximum value: `100`.
+     * @param integer $SubAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+     * @param array $Filters Filter criteria. The maximum of Filters.Values is `20`. If the length of Filters is `0`, there are no filter condition restrictions during queries. Detailed filter criteria: <li>BucketId<br>   Filter by [<strong>bucket id</strong>]<br>   Type: String<br>   Required: No<br></li><li>StrategyId<br>   Filter by [<strong>policy ID</strong>].<br>   Type: String<br>   Required: No</li>
+     * @param SortBy $SortBy Sorting of returned results. Valid values of SortBy.Field: <li>UpdateTime: Creation time.</li>If left blank, the default value of SortBy.Field is `UpdateTime`, and the default value of SortBy.Order is `Desc`.
+     * @param integer $Offset Starting offset amount for pagination return. Default value: `0`.
+     * @param integer $Limit Number of records returned in pages. Default value is `20`. Maximum value is `100`.
      */
     function __construct()
     {

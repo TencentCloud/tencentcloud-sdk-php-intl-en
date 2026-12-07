@@ -583,7 +583,7 @@ If event notification is used, its type is [audio/video moderation completed](ht
 -(Not recommended: use StreamIds instead) Specify single push stream live code StreamId for search.
 -(Not recommended: use CreateTime instead) Specify a single starting creation time StartTime to search.
 -(Not recommended: use CreateTime instead) Specify a single ending creation time EndTime to search.
- * @method Models\SearchMediaBySemanticsResponse SearchMediaBySemantics(Models\SearchMediaBySemanticsRequest $req) Use natural language to conduct semantic search on media.
+ * @method Models\SearchMediaBySemanticsResponse SearchMediaBySemantics(Models\SearchMediaBySemanticsRequest $req) This API is used to perform semantic search on media using natural language.
  * @method Models\SetAigcWhitelistResponse SetAigcWhitelist(Models\SetAigcWhitelistRequest $req) This API is used to modify AIGC allowlist settings.
  * @method Models\SetCLSPushTargetResponse SetCLSPushTarget(Models\SetCLSPushTargetRequest $req) Set a delivery target for the VOD domain in CLS.
  * @method Models\SetDrmKeyProviderInfoResponse SetDrmKeyProviderInfo(Models\SetDrmKeyProviderInfoRequest $req) Sets DRM key provider information.
@@ -620,6 +620,7 @@ The advantage of non-solidified editing is that the editing operation is Relativ
 
 Note: Newly designed or cloned voice types cannot be updated before activation. They are activated only after the new voice type is used for TTS once.
  * @method Models\VerifyDomainRecordResponse VerifyDomainRecord(Models\VerifyDomainRecordRequest $req) This API is used to verify domain name resolution values.
+ * @method Models\VideoDepthEstimationResponse VideoDepthEstimation(Models\VideoDepthEstimationRequest $req) This API is used to estimate the depth of a video. It takes a video as input and outputs a grayscale depth video, where white indicates near and black indicates far. The depth values are relative depths normalized within a single video. The output storage is controlled by OutputConfig, and the default temporary storage expires after 7 days. After the task is submitted successfully, a task ID is returned, and the result can be queried through DescribeTaskDetail.
  */
 
 class VodClient extends AbstractClient

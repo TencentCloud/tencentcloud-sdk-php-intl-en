@@ -18,56 +18,44 @@ namespace TencentCloud\Tcsas\V20250106\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * General response for data query reports.
+ * Common response of data report queries.
  *
- * @method string getDataResult() Obtain Result data in Base64 encoding.
- * @method void setDataResult(string $DataResult) Set Result data in Base64 encoding.
- * @method string getExecSql() Obtain Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setExecSql(string $ExecSql) Set Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method integer getExecTime() Obtain Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setExecTime(integer $ExecTime) Set Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getIndexId() Obtain Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setIndexId(string $IndexId) Set Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getDataResult() Obtain <p>Base64-encoded result data.</p>
+ * @method void setDataResult(string $DataResult) Set <p>Base64-encoded result data.</p>
+ * @method string getExecSql() Obtain <p>Executed SQL statement.</p>
+ * @method void setExecSql(string $ExecSql) Set <p>Executed SQL statement.</p>
+ * @method integer getExecTime() Obtain <p>Execution duration, in milliseconds.</p>
+ * @method void setExecTime(integer $ExecTime) Set <p>Execution duration, in milliseconds.</p>
+ * @method string getIndexId() Obtain <p>Metric ID.</p>
+ * @method void setIndexId(string $IndexId) Set <p>Metric ID.</p>
  */
 class ReportDataResult extends AbstractModel
 {
     /**
-     * @var string Result data in Base64 encoding.
+     * @var string <p>Base64-encoded result data.</p>
      */
     public $DataResult;
 
     /**
-     * @var string Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Executed SQL statement.</p>
      */
     public $ExecSql;
 
     /**
-     * @var integer Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var integer <p>Execution duration, in milliseconds.</p>
      */
     public $ExecTime;
 
     /**
-     * @var string Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string <p>Metric ID.</p>
      */
     public $IndexId;
 
     /**
-     * @param string $DataResult Result data in Base64 encoding.
-     * @param string $ExecSql Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param integer $ExecTime Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $IndexId Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $DataResult <p>Base64-encoded result data.</p>
+     * @param string $ExecSql <p>Executed SQL statement.</p>
+     * @param integer $ExecTime <p>Execution duration, in milliseconds.</p>
+     * @param string $IndexId <p>Metric ID.</p>
      */
     function __construct()
     {

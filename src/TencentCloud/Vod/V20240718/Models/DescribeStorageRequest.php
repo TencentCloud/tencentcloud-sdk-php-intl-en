@@ -20,74 +20,62 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeStorage request structure.
  *
- * @method integer getSubAppId() Obtain <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method array getFilters() Obtain Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
- * @method void setFilters(array $Filters) Set Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
- * @method SortBy getSortBy() Obtain Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
- * @method void setSortBy(SortBy $SortBy) Set Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
- * @method integer getOffset() Obtain Offset for paginated queries. Default value: `0`.
- * @method void setOffset(integer $Offset) Set Offset for paginated queries. Default value: `0`.
- * @method integer getLimit() Obtain Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
- * @method void setLimit(integer $Limit) Set Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
+ * @method integer getSubAppId() Obtain <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+ * @method array getFilters() Obtain Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
+ * @method void setFilters(array $Filters) Set Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
+ * @method SortBy getSortBy() Obtain Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
+ * @method void setSortBy(SortBy $SortBy) Set Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
+ * @method integer getOffset() Obtain Starting offset amount for pagination return. Default value: 0.
+ * @method void setOffset(integer $Offset) Set Starting offset amount for pagination return. Default value: 0.
+ * @method integer getLimit() Obtain Number of records returned in pages. Default value is 20. Maximum value is 1000.
+ * @method void setLimit(integer $Limit) Set Number of records returned in pages. Default value is 20. Maximum value is 1000.
  */
 class DescribeStorageRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * @var integer <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public $SubAppId;
 
     /**
-     * @var array Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
+     * @var array Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
      */
     public $Filters;
 
     /**
-     * @var SortBy Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
+     * @var SortBy Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
      */
     public $SortBy;
 
     /**
-     * @var integer Offset for paginated queries. Default value: `0`.
+     * @var integer Starting offset amount for pagination return. Default value: 0.
      */
     public $Offset;
 
     /**
-     * @var integer Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
+     * @var integer Number of records returned in pages. Default value is 20. Maximum value is 1000.
      */
     public $Limit;
 
     /**
-     * @param integer $SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param array $Filters Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
-     * @param SortBy $SortBy Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
-     * @param integer $Offset Offset for paginated queries. Default value: `0`.
-     * @param integer $Limit Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
+     * @param integer $SubAppId <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+     * @param array $Filters Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
+     * @param SortBy $SortBy Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
+     * @param integer $Offset Starting offset amount for pagination return. Default value: 0.
+     * @param integer $Limit Number of records returned in pages. Default value is 20. Maximum value is 1000.
      */
     function __construct()
     {

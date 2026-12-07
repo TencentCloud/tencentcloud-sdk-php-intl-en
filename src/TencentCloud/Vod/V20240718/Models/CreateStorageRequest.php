@@ -20,46 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateStorage request structure.
  *
- * @method integer getSubAppId() Obtain <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method string getStorageRegion() Obtain Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
- * @method void setStorageRegion(string $StorageRegion) Set Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
- * @method string getStorageName() Obtain The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
- * @method void setStorageName(string $StorageName) Set The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
+ * @method integer getSubAppId() Obtain <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+ * @method string getStorageRegion() Obtain Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
+ * @method void setStorageRegion(string $StorageRegion) Set Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
+ * @method string getStorageName() Obtain Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
+ * @method void setStorageName(string $StorageName) Set Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
  */
 class CreateStorageRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * @var integer <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public $SubAppId;
 
     /**
-     * @var string Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
+     * @var string Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
      */
     public $StorageRegion;
 
     /**
-     * @var string The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
+     * @var string Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
      */
     public $StorageName;
 
     /**
-     * @param integer $SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param string $StorageRegion Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
-     * @param string $StorageName The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
+     * @param integer $SubAppId <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+     * @param string $StorageRegion Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
+     * @param string $StorageName Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
      */
     function __construct()
     {

@@ -18,24 +18,20 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Incremental migration of origin file suffix configuration.
+ * Incremental file migration origin server file suffix configuration.
  *
- * @method string getSuffix() Obtain File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
- * @method void setSuffix(string $Suffix) Set File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
+ * @method string getSuffix() Obtain File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
+ * @method void setSuffix(string $Suffix) Set File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
  */
 class IncrementalMigrationOriginSuffixConfig extends AbstractModel
 {
     /**
-     * @var string File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
+     * @var string File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
      */
     public $Suffix;
 
     /**
-     * @param string $Suffix File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
+     * @param string $Suffix File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
      */
     function __construct()
     {

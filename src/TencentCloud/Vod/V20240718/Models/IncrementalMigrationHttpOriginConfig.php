@@ -18,52 +18,52 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Configuration of the origin for incremental migration back-to-source.
+ * Incremental migration origin server configuration.
  *
- * @method IncrementalMigrationHttpOriginInfo getOriginInfo() Obtain Origin information for back-to-source.
- * @method void setOriginInfo(IncrementalMigrationHttpOriginInfo $OriginInfo) Set Origin information for back-to-source.
- * @method IncrementalMigrationHttpOriginParameter getOriginParameter() Obtain Back-to-source parameters.
- * @method void setOriginParameter(IncrementalMigrationHttpOriginParameter $OriginParameter) Set Back-to-source parameters.
- * @method string getMode() Obtain Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
- * @method void setMode(string $Mode) Set Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
- * @method IncrementalMigrationHttpOriginCondition getOriginCondition() Obtain Back-to-source conditions.
- * @method void setOriginCondition(IncrementalMigrationHttpOriginCondition $OriginCondition) Set Back-to-source conditions.
+ * @method IncrementalMigrationHttpOriginInfo getOriginInfo() Obtain Origin server information.
+ * @method void setOriginInfo(IncrementalMigrationHttpOriginInfo $OriginInfo) Set Origin server information.
+ * @method IncrementalMigrationHttpOriginParameter getOriginParameter() Obtain Origin parameters.
+ * @method void setOriginParameter(IncrementalMigrationHttpOriginParameter $OriginParameter) Set Origin parameters.
+ * @method string getMode() Obtain Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
+ * @method void setMode(string $Mode) Set Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
+ * @method IncrementalMigrationHttpOriginCondition getOriginCondition() Obtain Origin-pull condition.
+ * @method void setOriginCondition(IncrementalMigrationHttpOriginCondition $OriginCondition) Set Origin-pull condition.
  */
 class IncrementalMigrationHttpOriginConfig extends AbstractModel
 {
     /**
-     * @var IncrementalMigrationHttpOriginInfo Origin information for back-to-source.
+     * @var IncrementalMigrationHttpOriginInfo Origin server information.
      */
     public $OriginInfo;
 
     /**
-     * @var IncrementalMigrationHttpOriginParameter Back-to-source parameters.
+     * @var IncrementalMigrationHttpOriginParameter Origin parameters.
      */
     public $OriginParameter;
 
     /**
-     * @var string Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
+     * @var string Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
      */
     public $Mode;
 
     /**
-     * @var IncrementalMigrationHttpOriginCondition Back-to-source conditions.
+     * @var IncrementalMigrationHttpOriginCondition Origin-pull condition.
      */
     public $OriginCondition;
 
     /**
-     * @param IncrementalMigrationHttpOriginInfo $OriginInfo Origin information for back-to-source.
-     * @param IncrementalMigrationHttpOriginParameter $OriginParameter Back-to-source parameters.
-     * @param string $Mode Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
-     * @param IncrementalMigrationHttpOriginCondition $OriginCondition Back-to-source conditions.
+     * @param IncrementalMigrationHttpOriginInfo $OriginInfo Origin server information.
+     * @param IncrementalMigrationHttpOriginParameter $OriginParameter Origin parameters.
+     * @param string $Mode Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
+     * @param IncrementalMigrationHttpOriginCondition $OriginCondition Origin-pull condition.
      */
     function __construct()
     {

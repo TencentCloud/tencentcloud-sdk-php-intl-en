@@ -18,44 +18,44 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Credentials.
+ * Temporary access credential.
  *
- * @method string getAccessKeyId() Obtain Access Key ID.
- * @method void setAccessKeyId(string $AccessKeyId) Set Access Key ID.
- * @method string getSecretAccessKey() Obtain Secret Access Key.
- * @method void setSecretAccessKey(string $SecretAccessKey) Set Secret Access Key.
- * @method string getSessionToken() Obtain The session token length depends on the binding policy and is no longer than 4096 bytes.
- * @method void setSessionToken(string $SessionToken) Set The session token length depends on the binding policy and is no longer than 4096 bytes.
- * @method string getExpiration() Obtain The expiration time of the credentials.
- * @method void setExpiration(string $Expiration) Set The expiration time of the credentials.
+ * @method string getAccessKeyId() Obtain <p>Access credential ID.</p>
+ * @method void setAccessKeyId(string $AccessKeyId) Set <p>Access credential ID.</p>
+ * @method string getSecretAccessKey() Obtain <p>Access credential Key.</p>
+ * @method void setSecretAccessKey(string $SecretAccessKey) Set <p>Access credential Key.</p>
+ * @method string getSessionToken() Obtain <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
+ * @method void setSessionToken(string $SessionToken) Set <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
+ * @method string getExpiration() Obtain <p>Expiration time of the access credential.</p>
+ * @method void setExpiration(string $Expiration) Set <p>Expiration time of the access credential.</p>
  */
 class Credentials extends AbstractModel
 {
     /**
-     * @var string Access Key ID.
+     * @var string <p>Access credential ID.</p>
      */
     public $AccessKeyId;
 
     /**
-     * @var string Secret Access Key.
+     * @var string <p>Access credential Key.</p>
      */
     public $SecretAccessKey;
 
     /**
-     * @var string The session token length depends on the binding policy and is no longer than 4096 bytes.
+     * @var string <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
      */
     public $SessionToken;
 
     /**
-     * @var string The expiration time of the credentials.
+     * @var string <p>Expiration time of the access credential.</p>
      */
     public $Expiration;
 
     /**
-     * @param string $AccessKeyId Access Key ID.
-     * @param string $SecretAccessKey Secret Access Key.
-     * @param string $SessionToken The session token length depends on the binding policy and is no longer than 4096 bytes.
-     * @param string $Expiration The expiration time of the credentials.
+     * @param string $AccessKeyId <p>Access credential ID.</p>
+     * @param string $SecretAccessKey <p>Access credential Key.</p>
+     * @param string $SessionToken <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
+     * @param string $Expiration <p>Expiration time of the access credential.</p>
      */
     function __construct()
     {

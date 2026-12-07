@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteIncrementalMigrationStrategy request structure.
  *
- * @method integer getSubAppId() Obtain <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method void setSubAppId(integer $SubAppId) Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
- * @method string getBucketId() Obtain The bucket ID where the strategy takes effect.
- * @method void setBucketId(string $BucketId) Set The bucket ID where the strategy takes effect.
- * @method string getStrategyId() Obtain The ID of the incremental migration strategy.
- * @method void setStrategyId(string $StrategyId) Set The ID of the incremental migration strategy.
+ * @method integer getSubAppId() Obtain <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+ * @method void setSubAppId(integer $SubAppId) Set <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+ * @method string getBucketId() Obtain Bucket ID for policy enforcement.
+ * @method void setBucketId(string $BucketId) Set Bucket ID for policy enforcement.
+ * @method string getStrategyId() Obtain Incremental migration policy ID.
+ * @method void setStrategyId(string $StrategyId) Set Incremental migration policy ID.
  */
 class DeleteIncrementalMigrationStrategyRequest extends AbstractModel
 {
     /**
-     * @var integer <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * @var integer <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public $SubAppId;
 
     /**
-     * @var string The bucket ID where the strategy takes effect.
+     * @var string Bucket ID for policy enforcement.
      */
     public $BucketId;
 
     /**
-     * @var string The ID of the incremental migration strategy.
+     * @var string Incremental migration policy ID.
      */
     public $StrategyId;
 
     /**
-     * @param integer $SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param string $BucketId The bucket ID where the strategy takes effect.
-     * @param string $StrategyId The ID of the incremental migration strategy.
+     * @param integer $SubAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+     * @param string $BucketId Bucket ID for policy enforcement.
+     * @param string $StrategyId Incremental migration policy ID.
      */
     function __construct()
     {

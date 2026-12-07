@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20240718\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Incremental migration source address information.
+ * Incremental migration origin server address info.
  *
- * @method string getEndpoint() Obtain Address information, supporting domain names or IP addresses.
- * @method void setEndpoint(string $Endpoint) Set Address information, supporting domain names or IP addresses.
- * @method array getStandbyEndpointSet() Obtain Backup address information.
- * @method void setStandbyEndpointSet(array $StandbyEndpointSet) Set Backup address information.
+ * @method string getEndpoint() Obtain Address information supports IP address.
+ * @method void setEndpoint(string $Endpoint) Set Address information supports IP address.
+ * @method array getStandbyEndpointSet() Obtain Backup address info.
+ * @method void setStandbyEndpointSet(array $StandbyEndpointSet) Set Backup address info.
  */
 class IncrementalMigrationHttpEndpointInfo extends AbstractModel
 {
     /**
-     * @var string Address information, supporting domain names or IP addresses.
+     * @var string Address information supports IP address.
      */
     public $Endpoint;
 
     /**
-     * @var array Backup address information.
+     * @var array Backup address info.
      */
     public $StandbyEndpointSet;
 
     /**
-     * @param string $Endpoint Address information, supporting domain names or IP addresses.
-     * @param array $StandbyEndpointSet Backup address information.
+     * @param string $Endpoint Address information supports IP address.
+     * @param array $StandbyEndpointSet Backup address info.
      */
     function __construct()
     {
