@@ -20,30 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Key-Value Pair
  *
- * @method string getKey() Obtain Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setKey(string $Key) Set Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method string getValue() Obtain ValueNote: This field may return null, indicating that no valid value can be obtained.
- * @method void setValue(string $Value) Set ValueNote: This field may return null, indicating that no valid value can be obtained.
+ * @method string getKey() Obtain Key name
+ * @method void setKey(string $Key) Set Key name
+ * @method string getValue() Obtain Value.
+ * @method void setValue(string $Value) Set Value.
+ * @method string getDescription() Obtain Description.
+ * @method void setDescription(string $Description) Set Description.
  */
 class PairDto extends AbstractModel
 {
     /**
-     * @var string Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var string Key name
      */
     public $Key;
 
     /**
-     * @var string ValueNote: This field may return null, indicating that no valid value can be obtained.
+     * @var string Value.
      */
     public $Value;
 
     /**
-     * @param string $Key Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param string $Value ValueNote: This field may return null, indicating that no valid value can be obtained.
+     * @var string Description.
+     */
+    public $Description;
+
+    /**
+     * @param string $Key Key name
+     * @param string $Value Value.
+     * @param string $Description Description.
      */
     function __construct()
     {
@@ -64,6 +68,10 @@ Note: This field may return null, indicating that no valid value can be obtained
 
         if (array_key_exists("Value",$param) and $param["Value"] !== null) {
             $this->Value = $param["Value"];
+        }
+
+        if (array_key_exists("Description",$param) and $param["Description"] !== null) {
+            $this->Description = $param["Description"];
         }
     }
 }

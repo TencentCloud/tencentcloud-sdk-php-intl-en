@@ -20,24 +20,24 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyExposureTag request structure.
  *
- * @method array getExposureIDs() Obtain Boundary analysis ID set
- * @method void setExposureIDs(array $ExposureIDs) Set Boundary analysis ID set
- * @method string getTag() Obtain Tag.
- * @method void setTag(string $Tag) Set Tag.
+ * @method array getExposureIDs() Obtain <p>Set of cloud boundary analysis IDs.</p>
+ * @method void setExposureIDs(array $ExposureIDs) Set <p>Set of cloud boundary analysis IDs.</p>
+ * @method string getTag() Obtain <p>Tag.</p>
+ * @method void setTag(string $Tag) Set <p>Tag.</p>
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method string getComment() Obtain Remarks
- * @method void setComment(string $Comment) Set Remarks
+ * @method string getComment() Obtain <p>Remarks.</p>
+ * @method void setComment(string $Comment) Set <p>Remarks.</p>
  */
 class ModifyExposureTagRequest extends AbstractModel
 {
     /**
-     * @var array Boundary analysis ID set
+     * @var array <p>Set of cloud boundary analysis IDs.</p>
      */
     public $ExposureIDs;
 
     /**
-     * @var string Tag.
+     * @var string <p>Tag.</p>
      */
     public $Tag;
 
@@ -47,15 +47,15 @@ class ModifyExposureTagRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var string Remarks
+     * @var string <p>Remarks.</p>
      */
     public $Comment;
 
     /**
-     * @param array $ExposureIDs Boundary analysis ID set
-     * @param string $Tag Tag.
+     * @param array $ExposureIDs <p>Set of cloud boundary analysis IDs.</p>
+     * @param string $Tag <p>Tag.</p>
      * @param array $MemberId <p>Group account member id</p>
-     * @param string $Comment Remarks
+     * @param string $Comment <p>Remarks.</p>
      */
     function __construct()
     {

@@ -20,27 +20,27 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRiskDetailList request structure.
  *
- * @method string getRiskRuleId() Obtain Risk rule ID
- * @method void setRiskRuleId(string $RiskRuleId) Set Risk rule ID
+ * @method string getRiskRuleId() Obtain <p>Risk rule ID.</p>
+ * @method void setRiskRuleId(string $RiskRuleId) Set <p>Risk rule ID.</p>
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method array getFilters() Obtain Filtered Content
- * @method void setFilters(array $Filters) Set Filtered Content
- * @method integer getLimit() Obtain Pagination size.
- * @method void setLimit(integer $Limit) Set Pagination size.
- * @method integer getOffset() Obtain Offset.
- * @method void setOffset(integer $Offset) Set Offset.
- * @method string getOrder() Obtain Sorting type
- * @method void setOrder(string $Order) Set Sorting type
- * @method string getBy() Obtain Sorting field.
- * @method void setBy(string $By) Set Sorting field.
- * @method string getInstanceId() Obtain Instance ID.
- * @method void setInstanceId(string $InstanceId) Set Instance ID.
+ * @method array getFilters() Obtain <p>Filter content.</p>
+ * @method void setFilters(array $Filters) Set <p>Filter content.</p>
+ * @method integer getLimit() Obtain <p>Page size.</p>
+ * @method void setLimit(integer $Limit) Set <p>Page size.</p>
+ * @method integer getOffset() Obtain <p>Offset.</p>
+ * @method void setOffset(integer $Offset) Set <p>Offset.</p>
+ * @method string getOrder() Obtain <p>Sorting type.</p>
+ * @method void setOrder(string $Order) Set <p>Sorting type.</p>
+ * @method string getBy() Obtain <p>Sorting field.</p>
+ * @method void setBy(string $By) Set <p>Sorting field.</p>
+ * @method string getInstanceId() Obtain <p>Instance ID.</p>
+ * @method void setInstanceId(string $InstanceId) Set <p>Instance ID.</p>
  */
 class DescribeRiskDetailListRequest extends AbstractModel
 {
     /**
-     * @var string Risk rule ID
+     * @var string <p>Risk rule ID.</p>
      */
     public $RiskRuleId;
 
@@ -50,44 +50,44 @@ class DescribeRiskDetailListRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var array Filtered Content
+     * @var array <p>Filter content.</p>
      */
     public $Filters;
 
     /**
-     * @var integer Pagination size.
+     * @var integer <p>Page size.</p>
      */
     public $Limit;
 
     /**
-     * @var integer Offset.
+     * @var integer <p>Offset.</p>
      */
     public $Offset;
 
     /**
-     * @var string Sorting type
+     * @var string <p>Sorting type.</p>
      */
     public $Order;
 
     /**
-     * @var string Sorting field.
+     * @var string <p>Sorting field.</p>
      */
     public $By;
 
     /**
-     * @var string Instance ID.
+     * @var string <p>Instance ID.</p>
      */
     public $InstanceId;
 
     /**
-     * @param string $RiskRuleId Risk rule ID
+     * @param string $RiskRuleId <p>Risk rule ID.</p>
      * @param array $MemberId <p>Group account member id</p>
-     * @param array $Filters Filtered Content
-     * @param integer $Limit Pagination size.
-     * @param integer $Offset Offset.
-     * @param string $Order Sorting type
-     * @param string $By Sorting field.
-     * @param string $InstanceId Instance ID.
+     * @param array $Filters <p>Filter content.</p>
+     * @param integer $Limit <p>Page size.</p>
+     * @param integer $Offset <p>Offset.</p>
+     * @param string $Order <p>Sorting type.</p>
+     * @param string $By <p>Sorting field.</p>
+     * @param string $InstanceId <p>Instance ID.</p>
      */
     function __construct()
     {

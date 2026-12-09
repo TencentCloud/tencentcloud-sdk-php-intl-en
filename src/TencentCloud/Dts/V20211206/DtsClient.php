@@ -48,6 +48,7 @@ After successful check, if the migration task needs to be modified, a new check 
  * @method Models\DescribeCompareReportResponse DescribeCompareReport(Models\DescribeCompareReportRequest $req) This API is used to query the details of a data consistency check task.
  * @method Models\DescribeCompareTasksResponse DescribeCompareTasks(Models\DescribeCompareTasksRequest $req) This API is used to query the list of data consistency check tasks under the current task.
  * @method Models\DescribeConsumerGroupsResponse DescribeConsumerGroups(Models\DescribeConsumerGroupsRequest $req) This API is used to get consumer group details for the subscription instance configuration.
+ * @method Models\DescribeMigrateAccountListResponse DescribeMigrateAccountList(Models\DescribeMigrateAccountListRequest $req) This API is used to query all accounts and permissions of an instance.
  * @method Models\DescribeMigrateDBInstancesResponse DescribeMigrateDBInstances(Models\DescribeMigrateDBInstancesRequest $req) This API is used to query migratable database instances.
  * @method Models\DescribeMigrationCheckJobResponse DescribeMigrationCheckJob(Models\DescribeMigrationCheckJobRequest $req) This API is used to get the check result and query the check status and progress after a check is created. 
 If the check succeeds, you can call the `StartMigrateJob` API to start migration.

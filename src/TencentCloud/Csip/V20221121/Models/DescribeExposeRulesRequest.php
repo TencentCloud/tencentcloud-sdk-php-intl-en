@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeExposeRules request structure.
  *
- * @method array getFilters() Obtain Filtering items.
- * @method void setFilters(array $Filters) Set Filtering items.
+ * @method array getFilters() Obtain <p>Filter item.</p>
+ * @method void setFilters(array $Filters) Set <p>Filter item.</p>
  */
 class DescribeExposeRulesRequest extends AbstractModel
 {
     /**
-     * @var array Filtering items.
+     * @var array <p>Filter item.</p>
      */
     public $Filters;
 
     /**
-     * @param array $Filters Filtering items.
+     * @param array $Filters <p>Filter item.</p>
      */
     function __construct()
     {

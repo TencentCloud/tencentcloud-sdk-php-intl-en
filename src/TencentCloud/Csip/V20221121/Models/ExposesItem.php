@@ -32,10 +32,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIp(string $Ip) Set <p>IP</p>
  * @method string getPort() Obtain <p>Port or port range</p>
  * @method void setPort(string $Port) Set <p>Port or port range</p>
- * @method string getStatus() Obtain <p>Open</p>
- * @method void setStatus(string $Status) Set <p>Open</p>
- * @method string getRiskType() Obtain <p>Risk type</p>
- * @method void setRiskType(string $RiskType) Set <p>Risk type</p>
+ * @method string getStatus() Obtain <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
+ * @method void setStatus(string $Status) Set <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
+ * @method string getRiskType() Obtain <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
+ * @method void setRiskType(string $RiskType) Set <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
  * @method string getAclType() Obtain <p>acl type</p>
  * @method void setAclType(string $AclType) Set <p>acl type</p>
  * @method string getAclList() Obtain <p>acl list</p>
@@ -68,8 +68,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDisplayStatus(string $DisplayStatus) Set <p>Open status</p>
  * @method string getDisplayRiskType() Obtain <p>Port status</p>
  * @method void setDisplayRiskType(string $DisplayRiskType) Set <p>Port status</p>
- * @method string getScanTaskStatus() Obtain <p>Scan task status</p>
- * @method void setScanTaskStatus(string $ScanTaskStatus) Set <p>Scan task status</p>
+ * @method string getScanTaskStatus() Obtain <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
+ * @method void setScanTaskStatus(string $ScanTaskStatus) Set <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
  * @method string getUuid() Obtain <p>uuid</p>
  * @method void setUuid(string $Uuid) Set <p>uuid</p>
  * @method string getHasScan() Obtain <p>Whether a security check has been performed</p>
@@ -84,8 +84,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPortDetectCount(integer $PortDetectCount) Set <p>Number of open ports</p>
  * @method string getPortDetectResult() Obtain <p>Port exposure result</p>
  * @method void setPortDetectResult(string $PortDetectResult) Set <p>Port exposure result</p>
- * @method string getTag() Obtain <p>Tag.</p>
- * @method void setTag(string $Tag) Set <p>Tag.</p>
+ * @method string getTag() Obtain <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
+ * @method void setTag(string $Tag) Set <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
  * @method string getComment() Obtain <p>Remarks.</p>
  * @method void setComment(string $Comment) Set <p>Remarks.</p>
  * @method integer getToGovernedRiskCount() Obtain <p>Number of risks pending governance</p>
@@ -130,12 +130,12 @@ class ExposesItem extends AbstractModel
     public $Port;
 
     /**
-     * @var string <p>Open</p>
+     * @var string <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
      */
     public $Status;
 
     /**
-     * @var string <p>Risk type</p>
+     * @var string <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
      */
     public $RiskType;
 
@@ -220,7 +220,7 @@ class ExposesItem extends AbstractModel
     public $DisplayRiskType;
 
     /**
-     * @var string <p>Scan task status</p>
+     * @var string <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
      */
     public $ScanTaskStatus;
 
@@ -260,7 +260,7 @@ class ExposesItem extends AbstractModel
     public $PortDetectResult;
 
     /**
-     * @var string <p>Tag.</p>
+     * @var string <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
      */
     public $Tag;
 
@@ -296,8 +296,8 @@ class ExposesItem extends AbstractModel
      * @param string $Domain <p>Domain Name.</p>
      * @param string $Ip <p>IP</p>
      * @param string $Port <p>Port or port range</p>
-     * @param string $Status <p>Open</p>
-     * @param string $RiskType <p>Risk type</p>
+     * @param string $Status <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
+     * @param string $RiskType <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
      * @param string $AclType <p>acl type</p>
      * @param string $AclList <p>acl list</p>
      * @param string $AssetId <p>Asset ID.</p>
@@ -314,7 +314,7 @@ class ExposesItem extends AbstractModel
      * @param string $AssetTypeName <p>Instance Type Name</p>
      * @param string $DisplayStatus <p>Open status</p>
      * @param string $DisplayRiskType <p>Port status</p>
-     * @param string $ScanTaskStatus <p>Scan task status</p>
+     * @param string $ScanTaskStatus <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
      * @param string $Uuid <p>uuid</p>
      * @param string $HasScan <p>Whether a security check has been performed</p>
      * @param integer $AppId <p>Tenant ID</p>
@@ -322,7 +322,7 @@ class ExposesItem extends AbstractModel
      * @param integer $ExposureID <p>Record ID</p>
      * @param integer $PortDetectCount <p>Number of open ports</p>
      * @param string $PortDetectResult <p>Port exposure result</p>
-     * @param string $Tag <p>Tag.</p>
+     * @param string $Tag <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
      * @param string $Comment <p>Remarks.</p>
      * @param integer $ToGovernedRiskCount <p>Number of risks pending governance</p>
      * @param string $ToGovernedRiskContent <p>Risk content pending governance</p>

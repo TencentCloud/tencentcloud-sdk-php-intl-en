@@ -30,10 +30,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSubscriberNumber(string $SubscriberNumber) Set Subscriber number in normal format such as 13711112222, without any prefix (country or region code).
  * @method string getPhoneNumber() Obtain The standardized mobile number in E.164 format after parsing, which is consistent with the parsed number for SMS message delivery. If the parsing fails, the original number will be returned.
  * @method void setPhoneNumber(string $PhoneNumber) Set The standardized mobile number in E.164 format after parsing, which is consistent with the parsed number for SMS message delivery. If the parsing fails, the original number will be returned.
- * @method string getIsoCode() Obtain Country or region code such as CN and US. If the country or region code cannot be identified, `DEF` will be returned by default.
- * @method void setIsoCode(string $IsoCode) Set Country or region code such as CN and US. If the country or region code cannot be identified, `DEF` will be returned by default.
- * @method string getIsoName() Obtain Country code or region name such as China. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
- * @method void setIsoName(string $IsoName) Set Country code or region name such as China. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
+ * @method string getIsoCode() Obtain Country or region code such as SG and US. If the country or region code cannot be identified, `DEF` will be returned by default.
+ * @method void setIsoCode(string $IsoCode) Set Country or region code such as SG and US. If the country or region code cannot be identified, `DEF` will be returned by default.
+ * @method string getIsoName() Obtain Country code or region name such as Singapore. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
+ * @method void setIsoName(string $IsoName) Set Country code or region name such as Singapore. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
  */
 class PhoneNumberInfo extends AbstractModel
 {
@@ -63,12 +63,12 @@ class PhoneNumberInfo extends AbstractModel
     public $PhoneNumber;
 
     /**
-     * @var string Country or region code such as CN and US. If the country or region code cannot be identified, `DEF` will be returned by default.
+     * @var string Country or region code such as SG and US. If the country or region code cannot be identified, `DEF` will be returned by default.
      */
     public $IsoCode;
 
     /**
-     * @var string Country code or region name such as China. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
+     * @var string Country code or region name such as Singapore. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
      */
     public $IsoName;
 
@@ -78,8 +78,8 @@ class PhoneNumberInfo extends AbstractModel
      * @param string $NationCode Country (or region) code.
      * @param string $SubscriberNumber Subscriber number in normal format such as 13711112222, without any prefix (country or region code).
      * @param string $PhoneNumber The standardized mobile number in E.164 format after parsing, which is consistent with the parsed number for SMS message delivery. If the parsing fails, the original number will be returned.
-     * @param string $IsoCode Country or region code such as CN and US. If the country or region code cannot be identified, `DEF` will be returned by default.
-     * @param string $IsoName Country code or region name such as China. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
+     * @param string $IsoCode Country or region code such as SG and US. If the country or region code cannot be identified, `DEF` will be returned by default.
+     * @param string $IsoName Country code or region name such as Singapore. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
      */
     function __construct()
     {

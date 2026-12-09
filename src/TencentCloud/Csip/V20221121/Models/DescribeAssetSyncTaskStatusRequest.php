@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAssetSyncTaskStatus request structure.
  *
- * @method array getTaskIDs() Obtain ["csip-xsjdjss"]
- * @method void setTaskIDs(array $TaskIDs) Set ["csip-xsjdjss"]
+ * @method array getTaskIDs() Obtain <p>[&quot;csip-xsjdjss&quot;]</p>
+ * @method void setTaskIDs(array $TaskIDs) Set <p>[&quot;csip-xsjdjss&quot;]</p>
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
  */
 class DescribeAssetSyncTaskStatusRequest extends AbstractModel
 {
     /**
-     * @var array ["csip-xsjdjss"]
+     * @var array <p>[&quot;csip-xsjdjss&quot;]</p>
      */
     public $TaskIDs;
 
@@ -38,7 +38,7 @@ class DescribeAssetSyncTaskStatusRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @param array $TaskIDs ["csip-xsjdjss"]
+     * @param array $TaskIDs <p>[&quot;csip-xsjdjss&quot;]</p>
      * @param array $MemberId <p>Group account member id</p>
      */
     function __construct()

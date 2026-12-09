@@ -98,6 +98,8 @@ CSIP: Cloud Security Center
  * @method void setLogType(string $LogType) Set Log type
  * @method string getLogSearch() Obtain Statement retrieval
  * @method void setLogSearch(string $LogSearch) Set Statement retrieval
+ * @method string getNameEn() Obtain Alarm name in English (temporarily supported for the English version of the China site).
+ * @method void setNameEn(string $NameEn) Set Alarm name in English (temporarily supported for the English version of the China site).
  */
 class AlertInfo extends AbstractModel
 {
@@ -257,6 +259,11 @@ CSIP: Cloud Security Center
     public $LogSearch;
 
     /**
+     * @var string Alarm name in English (temporarily supported for the English version of the China site).
+     */
+    public $NameEn;
+
+    /**
      * @param string $ID Alarm ID
      * @param string $Name Alarm name
      * @param string $Source Alarm source
@@ -296,6 +303,7 @@ CSIP: Cloud Security Center
      * @param string $RiskTreatment Risk handling
      * @param string $LogType Log type
      * @param string $LogSearch Statement retrieval
+     * @param string $NameEn Alarm name in English (temporarily supported for the English version of the China site).
      */
     function __construct()
     {
@@ -427,6 +435,10 @@ CSIP: Cloud Security Center
 
         if (array_key_exists("LogSearch",$param) and $param["LogSearch"] !== null) {
             $this->LogSearch = $param["LogSearch"];
+        }
+
+        if (array_key_exists("NameEn",$param) and $param["NameEn"] !== null) {
+            $this->NameEn = $param["NameEn"];
         }
     }
 }

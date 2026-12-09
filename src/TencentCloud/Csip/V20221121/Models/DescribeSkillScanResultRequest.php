@@ -20,54 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSkillScanResult request structure.
  *
- * @method string getContentHash() Obtain SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
- * @method void setContentHash(string $ContentHash) Set SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
- * @method integer getEngineVersion() Obtain Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
- * @method void setEngineVersion(integer $EngineVersion) Set Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
- * @method integer getReportURLExpireHours() Obtain Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
- * @method void setReportURLExpireHours(integer $ReportURLExpireHours) Set Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
+ * @method string getContentHash() Obtain <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
+ * @method void setContentHash(string $ContentHash) Set <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
+ * @method integer getEngineVersion() Obtain <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
+ * @method void setEngineVersion(integer $EngineVersion) Set <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
+ * @method integer getReportURLExpireHours() Obtain <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
+ * @method void setReportURLExpireHours(integer $ReportURLExpireHours) Set <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
  */
 class DescribeSkillScanResultRequest extends AbstractModel
 {
     /**
-     * @var string SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
+     * @var string <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
      */
     public $ContentHash;
 
     /**
-     * @var integer Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
+     * @var integer <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
      */
     public $EngineVersion;
 
     /**
-     * @var integer Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
+     * @var integer <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
      */
     public $ReportURLExpireHours;
 
     /**
-     * @param string $ContentHash SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
-     * @param integer $EngineVersion Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
-     * @param integer $ReportURLExpireHours Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
+     * @param string $ContentHash <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
+     * @param integer $EngineVersion <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
+     * @param integer $ReportURLExpireHours <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
      */
     function __construct()
     {

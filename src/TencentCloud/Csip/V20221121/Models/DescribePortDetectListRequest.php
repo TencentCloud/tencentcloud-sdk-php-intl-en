@@ -20,19 +20,19 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribePortDetectList request structure.
  *
- * @method integer getExposureID() Obtain Boundary analysis ID
- * @method void setExposureID(integer $ExposureID) Set Boundary analysis ID
+ * @method integer getExposureID() Obtain <p>Boundary analysis ID.</p>
+ * @method void setExposureID(integer $ExposureID) Set <p>Boundary analysis ID.</p>
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method integer getLimit() Obtain Pagination size.
- * @method void setLimit(integer $Limit) Set Pagination size.
- * @method integer getOffset() Obtain Offset.
- * @method void setOffset(integer $Offset) Set Offset.
+ * @method integer getLimit() Obtain <p>Page size.</p>
+ * @method void setLimit(integer $Limit) Set <p>Page size.</p>
+ * @method integer getOffset() Obtain <p>Offset.</p>
+ * @method void setOffset(integer $Offset) Set <p>Offset.</p>
  */
 class DescribePortDetectListRequest extends AbstractModel
 {
     /**
-     * @var integer Boundary analysis ID
+     * @var integer <p>Boundary analysis ID.</p>
      */
     public $ExposureID;
 
@@ -42,20 +42,20 @@ class DescribePortDetectListRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var integer Pagination size.
+     * @var integer <p>Page size.</p>
      */
     public $Limit;
 
     /**
-     * @var integer Offset.
+     * @var integer <p>Offset.</p>
      */
     public $Offset;
 
     /**
-     * @param integer $ExposureID Boundary analysis ID
+     * @param integer $ExposureID <p>Boundary analysis ID.</p>
      * @param array $MemberId <p>Group account member id</p>
-     * @param integer $Limit Pagination size.
-     * @param integer $Offset Offset.
+     * @param integer $Limit <p>Page size.</p>
+     * @param integer $Offset <p>Offset.</p>
      */
     function __construct()
     {

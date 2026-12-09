@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Cloud boundary rule information
  *
- * @method string getRuleType() Obtain Rule type
- * @method void setRuleType(string $RuleType) Set Rule type
- * @method string getSeverity() Obtain Risk level
- * @method void setSeverity(string $Severity) Set Risk level
- * @method string getTitle() Obtain Rule name
- * @method void setTitle(string $Title) Set Rule name
- * @method string getFixAdvice() Obtain Fixing suggestion
- * @method void setFixAdvice(string $FixAdvice) Set Fixing suggestion
+ * @method string getRuleType() Obtain <p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
+ * @method void setRuleType(string $RuleType) Set <p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
+ * @method string getSeverity() Obtain <p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+ * @method void setSeverity(string $Severity) Set <p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+ * @method string getTitle() Obtain <p>rule name</p>
+ * @method void setTitle(string $Title) Set <p>rule name</p>
+ * @method string getFixAdvice() Obtain <p>Fix suggestion.</p>
+ * @method void setFixAdvice(string $FixAdvice) Set <p>Fix suggestion.</p>
  */
 class ExposeRuleItem extends AbstractModel
 {
     /**
-     * @var string Rule type
+     * @var string <p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
      */
     public $RuleType;
 
     /**
-     * @var string Risk level
+     * @var string <p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      */
     public $Severity;
 
     /**
-     * @var string Rule name
+     * @var string <p>rule name</p>
      */
     public $Title;
 
     /**
-     * @var string Fixing suggestion
+     * @var string <p>Fix suggestion.</p>
      */
     public $FixAdvice;
 
     /**
-     * @param string $RuleType Rule type
-     * @param string $Severity Risk level
-     * @param string $Title Rule name
-     * @param string $FixAdvice Fixing suggestion
+     * @param string $RuleType <p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
+     * @param string $Severity <p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+     * @param string $Title <p>rule name</p>
+     * @param string $FixAdvice <p>Fix suggestion.</p>
      */
     function __construct()
     {

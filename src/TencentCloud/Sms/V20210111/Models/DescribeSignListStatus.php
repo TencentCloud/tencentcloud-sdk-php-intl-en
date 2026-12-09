@@ -34,6 +34,32 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSignName(string $SignName) Set Signature name.
  * @method integer getCreateTime() Obtain Application submission time in the format of UNIX timestamp in seconds.
  * @method void setCreateTime(integer $CreateTime) Set Application submission time in the format of UNIX timestamp in seconds.
+ * @method integer getQualificationId() Obtain Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+ * @method void setQualificationId(integer $QualificationId) Set Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+ * @method string getQualificationName() Obtain Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+ * @method void setQualificationName(string $QualificationName) Set Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+ * @method integer getQualificationStatusCode() Obtain Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+ * @method void setQualificationStatusCode(integer $QualificationStatusCode) Set Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
  */
 class DescribeSignListStatus extends AbstractModel
 {
@@ -69,6 +95,31 @@ class DescribeSignListStatus extends AbstractModel
     public $CreateTime;
 
     /**
+     * @var integer Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+     */
+    public $QualificationId;
+
+    /**
+     * @var string Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+     */
+    public $QualificationName;
+
+    /**
+     * @var integer Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+     */
+    public $QualificationStatusCode;
+
+    /**
      * @param integer $SignId Signature ID.
      * @param integer $International Whether it is Global SMS. 0: Mainland China SMS; 1: Global SMS.
      * @param integer $StatusCode Signature application status. Valid values: 0: approved; 1: under review.
@@ -76,6 +127,19 @@ class DescribeSignListStatus extends AbstractModel
      * @param string $ReviewReply Review reply, i.e., response given by the reviewer, which is usually the reason for rejection.
      * @param string $SignName Signature name.
      * @param integer $CreateTime Application submission time in the format of UNIX timestamp in seconds.
+     * @param integer $QualificationId Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+     * @param string $QualificationName Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+     * @param integer $QualificationStatusCode Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
      */
     function __construct()
     {
@@ -112,6 +176,18 @@ class DescribeSignListStatus extends AbstractModel
 
         if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {
             $this->CreateTime = $param["CreateTime"];
+        }
+
+        if (array_key_exists("QualificationId",$param) and $param["QualificationId"] !== null) {
+            $this->QualificationId = $param["QualificationId"];
+        }
+
+        if (array_key_exists("QualificationName",$param) and $param["QualificationName"] !== null) {
+            $this->QualificationName = $param["QualificationName"];
+        }
+
+        if (array_key_exists("QualificationStatusCode",$param) and $param["QualificationStatusCode"] !== null) {
+            $this->QualificationStatusCode = $param["QualificationStatusCode"];
         }
     }
 }

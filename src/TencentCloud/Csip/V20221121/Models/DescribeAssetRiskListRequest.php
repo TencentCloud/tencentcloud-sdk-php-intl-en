@@ -22,16 +22,16 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method array getFilters() Obtain Filtered Content
- * @method void setFilters(array $Filters) Set Filtered Content
- * @method integer getLimit() Obtain Pagination size.
- * @method void setLimit(integer $Limit) Set Pagination size.
- * @method integer getOffset() Obtain Offset.
- * @method void setOffset(integer $Offset) Set Offset.
- * @method string getOrder() Obtain Sorting type
- * @method void setOrder(string $Order) Set Sorting type
- * @method string getBy() Obtain Sorting field.
- * @method void setBy(string $By) Set Sorting field.
+ * @method array getFilters() Obtain <p>Filter content.</p>
+ * @method void setFilters(array $Filters) Set <p>Filter content.</p>
+ * @method integer getLimit() Obtain <p>Page size.</p>
+ * @method void setLimit(integer $Limit) Set <p>Page size.</p>
+ * @method integer getOffset() Obtain <p>Offset.</p>
+ * @method void setOffset(integer $Offset) Set <p>Offset.</p>
+ * @method string getOrder() Obtain <p>Sorting type.</p>
+ * @method void setOrder(string $Order) Set <p>Sorting type.</p>
+ * @method string getBy() Obtain <p>Sorting field.</p>
+ * @method void setBy(string $By) Set <p>Sorting field.</p>
  */
 class DescribeAssetRiskListRequest extends AbstractModel
 {
@@ -41,37 +41,37 @@ class DescribeAssetRiskListRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var array Filtered Content
+     * @var array <p>Filter content.</p>
      */
     public $Filters;
 
     /**
-     * @var integer Pagination size.
+     * @var integer <p>Page size.</p>
      */
     public $Limit;
 
     /**
-     * @var integer Offset.
+     * @var integer <p>Offset.</p>
      */
     public $Offset;
 
     /**
-     * @var string Sorting type
+     * @var string <p>Sorting type.</p>
      */
     public $Order;
 
     /**
-     * @var string Sorting field.
+     * @var string <p>Sorting field.</p>
      */
     public $By;
 
     /**
      * @param array $MemberId <p>Group account member id</p>
-     * @param array $Filters Filtered Content
-     * @param integer $Limit Pagination size.
-     * @param integer $Offset Offset.
-     * @param string $Order Sorting type
-     * @param string $By Sorting field.
+     * @param array $Filters <p>Filter content.</p>
+     * @param integer $Limit <p>Page size.</p>
+     * @param integer $Offset <p>Offset.</p>
+     * @param string $Order <p>Sorting type.</p>
+     * @param string $By <p>Sorting field.</p>
      */
     function __construct()
     {

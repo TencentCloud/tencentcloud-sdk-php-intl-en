@@ -20,36 +20,38 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyProject request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getProjectId() Obtain <p>Project ID</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
+ * @method string getZoneId() Obtain <p>Makers site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID.</p>
+ * @method string getProjectId() Obtain <p>Project ID.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
  * @method string getName() Obtain <p>Project name.</p>
  * @method void setName(string $Name) Set <p>Project name.</p>
- * @method string getRootDir() Obtain <p>Project root directory</p>
- * @method void setRootDir(string $RootDir) Set <p>Project root directory</p>
- * @method string getOutputDir() Obtain <p>Build artifact directory</p>
- * @method void setOutputDir(string $OutputDir) Set <p>Build artifact directory</p>
- * @method string getBuildCmd() Obtain <p>Build command</p>
- * @method void setBuildCmd(string $BuildCmd) Set <p>Build command</p>
- * @method string getInstallCmd() Obtain <p>Installation command</p>
- * @method void setInstallCmd(string $InstallCmd) Set <p>Installation command</p>
- * @method string getFramework() Obtain <p>Framework</p>
- * @method void setFramework(string $Framework) Set <p>Framework</p>
- * @method string getCoverUrl() Obtain <p>Address of a cover</p>
- * @method void setCoverUrl(string $CoverUrl) Set <p>Address of a cover</p>
- * @method string getNodeJsVersion() Obtain <p>Node.js version</p>
- * @method void setNodeJsVersion(string $NodeJsVersion) Set <p>Node.js version</p>
+ * @method string getRootDir() Obtain <p>Project root directory.</p>
+ * @method void setRootDir(string $RootDir) Set <p>Project root directory.</p>
+ * @method string getOutputDir() Obtain <p>Build artifact directory.</p>
+ * @method void setOutputDir(string $OutputDir) Set <p>Build artifact directory.</p>
+ * @method string getBuildCmd() Obtain <p>Build command.</p>
+ * @method void setBuildCmd(string $BuildCmd) Set <p>Build command.</p>
+ * @method string getInstallCmd() Obtain <p>Install command.</p>
+ * @method void setInstallCmd(string $InstallCmd) Set <p>Install command.</p>
+ * @method string getFramework() Obtain <p>Framework.</p>
+ * @method void setFramework(string $Framework) Set <p>Framework.</p>
+ * @method string getCoverUrl() Obtain <p>Cover URL.</p>
+ * @method void setCoverUrl(string $CoverUrl) Set <p>Cover URL.</p>
+ * @method string getNodeJsVersion() Obtain <p>Node.js version.</p>
+ * @method void setNodeJsVersion(string $NodeJsVersion) Set <p>Node.js version.</p>
+ * @method string getBuildMachine() Obtain <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+ * @method void setBuildMachine(string $BuildMachine) Set <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
  */
 class ModifyProjectRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID</p>
+     * @var string <p>Makers site ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Project ID</p>
+     * @var string <p>Project ID.</p>
      */
     public $ProjectId;
 
@@ -59,51 +61,57 @@ class ModifyProjectRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var string <p>Project root directory</p>
+     * @var string <p>Project root directory.</p>
      */
     public $RootDir;
 
     /**
-     * @var string <p>Build artifact directory</p>
+     * @var string <p>Build artifact directory.</p>
      */
     public $OutputDir;
 
     /**
-     * @var string <p>Build command</p>
+     * @var string <p>Build command.</p>
      */
     public $BuildCmd;
 
     /**
-     * @var string <p>Installation command</p>
+     * @var string <p>Install command.</p>
      */
     public $InstallCmd;
 
     /**
-     * @var string <p>Framework</p>
+     * @var string <p>Framework.</p>
      */
     public $Framework;
 
     /**
-     * @var string <p>Address of a cover</p>
+     * @var string <p>Cover URL.</p>
      */
     public $CoverUrl;
 
     /**
-     * @var string <p>Node.js version</p>
+     * @var string <p>Node.js version.</p>
      */
     public $NodeJsVersion;
 
     /**
-     * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $ProjectId <p>Project ID</p>
+     * @var string <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+     */
+    public $BuildMachine;
+
+    /**
+     * @param string $ZoneId <p>Makers site ID.</p>
+     * @param string $ProjectId <p>Project ID.</p>
      * @param string $Name <p>Project name.</p>
-     * @param string $RootDir <p>Project root directory</p>
-     * @param string $OutputDir <p>Build artifact directory</p>
-     * @param string $BuildCmd <p>Build command</p>
-     * @param string $InstallCmd <p>Installation command</p>
-     * @param string $Framework <p>Framework</p>
-     * @param string $CoverUrl <p>Address of a cover</p>
-     * @param string $NodeJsVersion <p>Node.js version</p>
+     * @param string $RootDir <p>Project root directory.</p>
+     * @param string $OutputDir <p>Build artifact directory.</p>
+     * @param string $BuildCmd <p>Build command.</p>
+     * @param string $InstallCmd <p>Install command.</p>
+     * @param string $Framework <p>Framework.</p>
+     * @param string $CoverUrl <p>Cover URL.</p>
+     * @param string $NodeJsVersion <p>Node.js version.</p>
+     * @param string $BuildMachine <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
      */
     function __construct()
     {
@@ -156,6 +164,10 @@ class ModifyProjectRequest extends AbstractModel
 
         if (array_key_exists("NodeJsVersion",$param) and $param["NodeJsVersion"] !== null) {
             $this->NodeJsVersion = $param["NodeJsVersion"];
+        }
+
+        if (array_key_exists("BuildMachine",$param) and $param["BuildMachine"] !== null) {
+            $this->BuildMachine = $param["BuildMachine"];
         }
     }
 }

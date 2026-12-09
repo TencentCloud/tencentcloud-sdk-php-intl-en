@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method integer getExposureID() Obtain Boundary asset ID
- * @method void setExposureID(integer $ExposureID) Set Boundary asset ID
- * @method array getFilters() Obtain Filter criteria.
- * @method void setFilters(array $Filters) Set Filter criteria.
+ * @method integer getExposureID() Obtain <p>Boundary asset ID.</p>
+ * @method void setExposureID(integer $ExposureID) Set <p>Boundary asset ID.</p>
+ * @method array getFilters() Obtain <p>Filter conditions.</p>
+ * @method void setFilters(array $Filters) Set <p>Filter conditions.</p>
  */
 class DescribeExposeRisksRequest extends AbstractModel
 {
@@ -35,19 +35,19 @@ class DescribeExposeRisksRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var integer Boundary asset ID
+     * @var integer <p>Boundary asset ID.</p>
      */
     public $ExposureID;
 
     /**
-     * @var array Filter criteria.
+     * @var array <p>Filter conditions.</p>
      */
     public $Filters;
 
     /**
      * @param array $MemberId <p>Group account member id</p>
-     * @param integer $ExposureID Boundary asset ID
-     * @param array $Filters Filter criteria.
+     * @param integer $ExposureID <p>Boundary asset ID.</p>
+     * @param array $Filters <p>Filter conditions.</p>
      */
     function __construct()
     {

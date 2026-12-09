@@ -20,82 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Risk rule
  *
- * @method string getRuleID() Obtain Risk check item ID
- * @method void setRuleID(string $RuleID) Set Risk check item ID
- * @method string getProvider() Obtain Vendor name
- * @method void setProvider(string $Provider) Set Vendor name
- * @method string getInstanceType() Obtain Instance type
- * @method void setInstanceType(string $InstanceType) Set Instance type
- * @method string getRiskTitle() Obtain Risk name
- * @method void setRiskTitle(string $RiskTitle) Set Risk name
- * @method string getCheckType() Obtain Check type
- * @method void setCheckType(string $CheckType) Set Check type
- * @method string getRiskLevel() Obtain Risk level
- * @method void setRiskLevel(string $RiskLevel) Set Risk level
- * @method string getRiskInfluence() Obtain Risk damage
- * @method void setRiskInfluence(string $RiskInfluence) Set Risk damage
- * @method string getRiskFixAdvance() Obtain Risk remediation guide report link
- * @method void setRiskFixAdvance(string $RiskFixAdvance) Set Risk remediation guide report link
- * @method string getDispositionType() Obtain Boundary management and control
- * @method void setDispositionType(string $DispositionType) Set Boundary management and control
+ * @method string getRuleID() Obtain <p>Risk check item ID</p>
+ * @method void setRuleID(string $RuleID) Set <p>Risk check item ID</p>
+ * @method string getProvider() Obtain <p>Cloud vendor name</p>
+ * @method void setProvider(string $Provider) Set <p>Cloud vendor name</p>
+ * @method string getInstanceType() Obtain <p>Instance type</p>
+ * @method void setInstanceType(string $InstanceType) Set <p>Instance type</p>
+ * @method string getRiskTitle() Obtain <p>Risk name</p>
+ * @method void setRiskTitle(string $RiskTitle) Set <p>Risk name</p>
+ * @method string getCheckType() Obtain <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
+ * @method void setCheckType(string $CheckType) Set <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
+ * @method string getRiskLevel() Obtain <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+ * @method void setRiskLevel(string $RiskLevel) Set <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+ * @method string getRiskInfluence() Obtain <p>Risk impact</p>
+ * @method void setRiskInfluence(string $RiskInfluence) Set <p>Risk impact</p>
+ * @method string getRiskFixAdvance() Obtain <p>Link to the risk remediation guide report</p>
+ * @method void setRiskFixAdvance(string $RiskFixAdvance) Set <p>Link to the risk remediation guide report</p>
+ * @method string getDispositionType() Obtain <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
+ * @method void setDispositionType(string $DispositionType) Set <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
  */
 class RiskRuleInfo extends AbstractModel
 {
     /**
-     * @var string Risk check item ID
+     * @var string <p>Risk check item ID</p>
      */
     public $RuleID;
 
     /**
-     * @var string Vendor name
+     * @var string <p>Cloud vendor name</p>
      */
     public $Provider;
 
     /**
-     * @var string Instance type
+     * @var string <p>Instance type</p>
      */
     public $InstanceType;
 
     /**
-     * @var string Risk name
+     * @var string <p>Risk name</p>
      */
     public $RiskTitle;
 
     /**
-     * @var string Check type
+     * @var string <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
      */
     public $CheckType;
 
     /**
-     * @var string Risk level
+     * @var string <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      */
     public $RiskLevel;
 
     /**
-     * @var string Risk damage
+     * @var string <p>Risk impact</p>
      */
     public $RiskInfluence;
 
     /**
-     * @var string Risk remediation guide report link
+     * @var string <p>Link to the risk remediation guide report</p>
      */
     public $RiskFixAdvance;
 
     /**
-     * @var string Boundary management and control
+     * @var string <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
      */
     public $DispositionType;
 
     /**
-     * @param string $RuleID Risk check item ID
-     * @param string $Provider Vendor name
-     * @param string $InstanceType Instance type
-     * @param string $RiskTitle Risk name
-     * @param string $CheckType Check type
-     * @param string $RiskLevel Risk level
-     * @param string $RiskInfluence Risk damage
-     * @param string $RiskFixAdvance Risk remediation guide report link
-     * @param string $DispositionType Boundary management and control
+     * @param string $RuleID <p>Risk check item ID</p>
+     * @param string $Provider <p>Cloud vendor name</p>
+     * @param string $InstanceType <p>Instance type</p>
+     * @param string $RiskTitle <p>Risk name</p>
+     * @param string $CheckType <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
+     * @param string $RiskLevel <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+     * @param string $RiskInfluence <p>Risk impact</p>
+     * @param string $RiskFixAdvance <p>Link to the risk remediation guide report</p>
+     * @param string $DispositionType <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
      */
     function __construct()
     {

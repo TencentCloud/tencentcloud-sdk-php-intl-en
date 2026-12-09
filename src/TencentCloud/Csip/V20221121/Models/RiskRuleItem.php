@@ -20,74 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Risk rule
  *
- * @method string getItemId() Obtain Risk check item ID
- * @method void setItemId(string $ItemId) Set Risk check item ID
- * @method string getProvider() Obtain Vendor name
- * @method void setProvider(string $Provider) Set Vendor name
- * @method string getInstanceType() Obtain Instance type
- * @method void setInstanceType(string $InstanceType) Set Instance type
- * @method string getInstanceName() Obtain Instance Type Name
- * @method void setInstanceName(string $InstanceName) Set Instance Type Name
- * @method string getRiskTitle() Obtain Risk name
- * @method void setRiskTitle(string $RiskTitle) Set Risk name
- * @method string getCheckType() Obtain Check type
- * @method void setCheckType(string $CheckType) Set Check type
- * @method string getSeverity() Obtain Risk level
- * @method void setSeverity(string $Severity) Set Risk level
- * @method string getRiskInfluence() Obtain Risk damage
- * @method void setRiskInfluence(string $RiskInfluence) Set Risk damage
+ * @method string getItemId() Obtain <p>Risk check item ID</p>
+ * @method void setItemId(string $ItemId) Set <p>Risk check item ID</p>
+ * @method string getProvider() Obtain <p>Cloud vendor name</p>
+ * @method void setProvider(string $Provider) Set <p>Cloud vendor name</p>
+ * @method string getInstanceType() Obtain <p>Instance type</p>
+ * @method void setInstanceType(string $InstanceType) Set <p>Instance type</p>
+ * @method string getInstanceName() Obtain <p>Instance type name</p>
+ * @method void setInstanceName(string $InstanceName) Set <p>Instance type name</p>
+ * @method string getRiskTitle() Obtain <p>Risk name</p>
+ * @method void setRiskTitle(string $RiskTitle) Set <p>Risk name</p>
+ * @method string getCheckType() Obtain <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Authentication control</li></ul>
+ * @method void setCheckType(string $CheckType) Set <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Authentication control</li></ul>
+ * @method string getSeverity() Obtain <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+ * @method void setSeverity(string $Severity) Set <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+ * @method string getRiskInfluence() Obtain <p>Risk impact</p>
+ * @method void setRiskInfluence(string $RiskInfluence) Set <p>Risk impact</p>
  */
 class RiskRuleItem extends AbstractModel
 {
     /**
-     * @var string Risk check item ID
+     * @var string <p>Risk check item ID</p>
      */
     public $ItemId;
 
     /**
-     * @var string Vendor name
+     * @var string <p>Cloud vendor name</p>
      */
     public $Provider;
 
     /**
-     * @var string Instance type
+     * @var string <p>Instance type</p>
      */
     public $InstanceType;
 
     /**
-     * @var string Instance Type Name
+     * @var string <p>Instance type name</p>
      */
     public $InstanceName;
 
     /**
-     * @var string Risk name
+     * @var string <p>Risk name</p>
      */
     public $RiskTitle;
 
     /**
-     * @var string Check type
+     * @var string <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Authentication control</li></ul>
      */
     public $CheckType;
 
     /**
-     * @var string Risk level
+     * @var string <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      */
     public $Severity;
 
     /**
-     * @var string Risk damage
+     * @var string <p>Risk impact</p>
      */
     public $RiskInfluence;
 
     /**
-     * @param string $ItemId Risk check item ID
-     * @param string $Provider Vendor name
-     * @param string $InstanceType Instance type
-     * @param string $InstanceName Instance Type Name
-     * @param string $RiskTitle Risk name
-     * @param string $CheckType Check type
-     * @param string $Severity Risk level
-     * @param string $RiskInfluence Risk damage
+     * @param string $ItemId <p>Risk check item ID</p>
+     * @param string $Provider <p>Cloud vendor name</p>
+     * @param string $InstanceType <p>Instance type</p>
+     * @param string $InstanceName <p>Instance type name</p>
+     * @param string $RiskTitle <p>Risk name</p>
+     * @param string $CheckType <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Authentication control</li></ul>
+     * @param string $Severity <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+     * @param string $RiskInfluence <p>Risk impact</p>
      */
     function __construct()
     {

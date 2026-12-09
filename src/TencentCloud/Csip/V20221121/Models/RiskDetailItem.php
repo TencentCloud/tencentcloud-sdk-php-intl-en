@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateTime(string $CreateTime) Set <p>First discovery time</p>
  * @method string getUpdateTime() Obtain <p>Update time.</p>
  * @method void setUpdateTime(string $UpdateTime) Set <p>Update time.</p>
- * @method integer getRiskStatus() Obtain <p>Risk status</p>
- * @method void setRiskStatus(integer $RiskStatus) Set <p>Risk status</p>
+ * @method integer getRiskStatus() Obtain <p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
+ * @method void setRiskStatus(integer $RiskStatus) Set <p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
  * @method string getRiskContent() Obtain <p>Risk content</p>
  * @method void setRiskContent(string $RiskContent) Set <p>Risk content</p>
  * @method string getProvider() Obtain <p>Cloud service provider.</p>
@@ -44,8 +44,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRiskId(integer $RiskId) Set <p>Risk ID</p>
  * @method string getRiskRuleId() Obtain <p>Risk rule ID</p>
  * @method void setRiskRuleId(string $RiskRuleId) Set <p>Risk rule ID</p>
- * @method string getCheckStatus() Obtain <p>Risk verification status</p>
- * @method void setCheckStatus(string $CheckStatus) Set <p>Risk verification status</p>
+ * @method string getCheckStatus() Obtain <p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
+ * @method void setCheckStatus(string $CheckStatus) Set <p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
  * @method integer getAppID() Obtain <p>User AppID.</p>
  * @method void setAppID(integer $AppID) Set <p>User AppID.</p>
  * @method string getAssetType() Obtain <p>Asset type</p>
@@ -66,7 +66,7 @@ class RiskDetailItem extends AbstractModel
     public $UpdateTime;
 
     /**
-     * @var integer <p>Risk status</p>
+     * @var integer <p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
      */
     public $RiskStatus;
 
@@ -116,7 +116,7 @@ class RiskDetailItem extends AbstractModel
     public $RiskRuleId;
 
     /**
-     * @var string <p>Risk verification status</p>
+     * @var string <p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
      */
     public $CheckStatus;
 
@@ -138,7 +138,7 @@ class RiskDetailItem extends AbstractModel
     /**
      * @param string $CreateTime <p>First discovery time</p>
      * @param string $UpdateTime <p>Update time.</p>
-     * @param integer $RiskStatus <p>Risk status</p>
+     * @param integer $RiskStatus <p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
      * @param string $RiskContent <p>Risk content</p>
      * @param string $Provider <p>Cloud service provider.</p>
      * @param string $ProviderName <p>Vendor name</p>
@@ -148,7 +148,7 @@ class RiskDetailItem extends AbstractModel
      * @param string $InstanceName <p>Instance name.</p>
      * @param integer $RiskId <p>Risk ID</p>
      * @param string $RiskRuleId <p>Risk rule ID</p>
-     * @param string $CheckStatus <p>Risk verification status</p>
+     * @param string $CheckStatus <p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
      * @param integer $AppID <p>User AppID.</p>
      * @param string $AssetType <p>Asset type</p>
      * @param string $Reason <p>Risk ignore reason</p>

@@ -38,18 +38,18 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateTime(string $CreateTime) Set <p>First discovery time</p>
  * @method string getUpdateTime() Obtain <p>Update time.</p>
  * @method void setUpdateTime(string $UpdateTime) Set <p>Update time.</p>
- * @method integer getRiskStatus() Obtain <p>Risk status</p>
- * @method void setRiskStatus(integer $RiskStatus) Set <p>Risk status</p>
+ * @method integer getRiskStatus() Obtain <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
+ * @method void setRiskStatus(integer $RiskStatus) Set <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
  * @method string getRiskTitle() Obtain <p>Risk name</p>
  * @method void setRiskTitle(string $RiskTitle) Set <p>Risk name</p>
- * @method string getCheckType() Obtain <p>Check type</p>
- * @method void setCheckType(string $CheckType) Set <p>Check type</p>
- * @method string getSeverity() Obtain <p>Risk level.</p>
- * @method void setSeverity(string $Severity) Set <p>Risk level.</p>
+ * @method string getCheckType() Obtain <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
+ * @method void setCheckType(string $CheckType) Set <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
+ * @method string getSeverity() Obtain <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+ * @method void setSeverity(string $Severity) Set <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
  * @method string getRiskRuleId() Obtain <p>Risk rule ID</p>
  * @method void setRiskRuleId(string $RiskRuleId) Set <p>Risk rule ID</p>
- * @method string getClassify() Obtain <p>Handling category</p>
- * @method void setClassify(string $Classify) Set <p>Handling category</p>
+ * @method string getClassify() Obtain <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
+ * @method void setClassify(string $Classify) Set <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
  * @method array getStandardTerms() Obtain <p>Cybersecurity classified protection compliance</p>
  * @method void setStandardTerms(array $StandardTerms) Set <p>Cybersecurity classified protection compliance</p>
  * @method string getAssetType() Obtain <p>Asset type</p>
@@ -107,7 +107,7 @@ class AssetRiskItem extends AbstractModel
     public $UpdateTime;
 
     /**
-     * @var integer <p>Risk status</p>
+     * @var integer <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
      */
     public $RiskStatus;
 
@@ -117,12 +117,12 @@ class AssetRiskItem extends AbstractModel
     public $RiskTitle;
 
     /**
-     * @var string <p>Check type</p>
+     * @var string <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
      */
     public $CheckType;
 
     /**
-     * @var string <p>Risk level.</p>
+     * @var string <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      */
     public $Severity;
 
@@ -132,7 +132,7 @@ class AssetRiskItem extends AbstractModel
     public $RiskRuleId;
 
     /**
-     * @var string <p>Handling category</p>
+     * @var string <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
      */
     public $Classify;
 
@@ -166,12 +166,12 @@ class AssetRiskItem extends AbstractModel
      * @param string $InstanceId <p>Instance ID.</p>
      * @param string $CreateTime <p>First discovery time</p>
      * @param string $UpdateTime <p>Update time.</p>
-     * @param integer $RiskStatus <p>Risk status</p>
+     * @param integer $RiskStatus <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
      * @param string $RiskTitle <p>Risk name</p>
-     * @param string $CheckType <p>Check type</p>
-     * @param string $Severity <p>Risk level.</p>
+     * @param string $CheckType <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
+     * @param string $Severity <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      * @param string $RiskRuleId <p>Risk rule ID</p>
-     * @param string $Classify <p>Handling category</p>
+     * @param string $Classify <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
      * @param array $StandardTerms <p>Cybersecurity classified protection compliance</p>
      * @param string $AssetType <p>Asset type</p>
      * @param string $AssetTypeIconURL <p>Asset type icon</p>

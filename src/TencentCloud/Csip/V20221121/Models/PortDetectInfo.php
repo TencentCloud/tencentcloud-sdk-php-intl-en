@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Port detection information
  *
- * @method string getHost() Obtain Host address (ip or domain name)
- * @method void setHost(string $Host) Set Host address (ip or domain name)
- * @method integer getPort() Obtain Port.
- * @method void setPort(integer $Port) Set Port.
- * @method string getProtocol() Obtain Protocol
- * @method void setProtocol(string $Protocol) Set Protocol
- * @method string getStatus() Obtain Status.
- * @method void setStatus(string $Status) Set Status.
- * @method string getUpdateTime() Obtain Last discovery time
- * @method void setUpdateTime(string $UpdateTime) Set Last discovery time
+ * @method string getHost() Obtain <p>Host address (ip or domain name)</p>
+ * @method void setHost(string $Host) Set <p>Host address (ip or domain name)</p>
+ * @method integer getPort() Obtain <p>Port</p>
+ * @method void setPort(integer $Port) Set <p>Port</p>
+ * @method string getProtocol() Obtain <p>Protocol.</p>
+ * @method void setProtocol(string $Protocol) Set <p>Protocol.</p>
+ * @method string getStatus() Obtain <p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
+ * @method void setStatus(string $Status) Set <p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
+ * @method string getUpdateTime() Obtain <p>Last discovery time</p>
+ * @method void setUpdateTime(string $UpdateTime) Set <p>Last discovery time</p>
  */
 class PortDetectInfo extends AbstractModel
 {
     /**
-     * @var string Host address (ip or domain name)
+     * @var string <p>Host address (ip or domain name)</p>
      */
     public $Host;
 
     /**
-     * @var integer Port.
+     * @var integer <p>Port</p>
      */
     public $Port;
 
     /**
-     * @var string Protocol
+     * @var string <p>Protocol.</p>
      */
     public $Protocol;
 
     /**
-     * @var string Status.
+     * @var string <p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
      */
     public $Status;
 
     /**
-     * @var string Last discovery time
+     * @var string <p>Last discovery time</p>
      */
     public $UpdateTime;
 
     /**
-     * @param string $Host Host address (ip or domain name)
-     * @param integer $Port Port.
-     * @param string $Protocol Protocol
-     * @param string $Status Status.
-     * @param string $UpdateTime Last discovery time
+     * @param string $Host <p>Host address (ip or domain name)</p>
+     * @param integer $Port <p>Port</p>
+     * @param string $Protocol <p>Protocol.</p>
+     * @param string $Status <p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
+     * @param string $UpdateTime <p>Last discovery time</p>
      */
     function __construct()
     {

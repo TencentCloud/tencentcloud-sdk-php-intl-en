@@ -20,24 +20,24 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAlertList request structure.
  *
- * @method Filter getFilter() Obtain Filter criteria for tag search
- * @method void setFilter(Filter $Filter) Set Filter criteria for tag search
- * @method array getMemberId() Obtain Group Account Member ID
- * @method void setMemberId(array $MemberId) Set Group Account Member ID
+ * @method Filter getFilter() Obtain <p>Tag search filter.</p>
+ * @method void setFilter(Filter $Filter) Set <p>Tag search filter.</p>
+ * @method array getMemberId() Obtain <p>Member id of the organization account.</p>
+ * @method void setMemberId(array $MemberId) Set <p>Member id of the organization account.</p>
  * @method array getOperatedMemberId() Obtain Member ID of the Called Group Account
  * @method void setOperatedMemberId(array $OperatedMemberId) Set Member ID of the Called Group Account
- * @method integer getAssetType() Obtain 0: Default: All; 1: Asset ID; 2: Domain name
- * @method void setAssetType(integer $AssetType) Set 0: Default: All; 1: Asset ID; 2: Domain name
+ * @method integer getAssetType() Obtain <p>0: all by default; 1: asset ID; 2: domain.</p>
+ * @method void setAssetType(integer $AssetType) Set <p>0: all by default; 1: asset ID; 2: domain.</p>
  */
 class DescribeAlertListRequest extends AbstractModel
 {
     /**
-     * @var Filter Filter criteria for tag search
+     * @var Filter <p>Tag search filter.</p>
      */
     public $Filter;
 
     /**
-     * @var array Group Account Member ID
+     * @var array <p>Member id of the organization account.</p>
      */
     public $MemberId;
 
@@ -47,15 +47,15 @@ class DescribeAlertListRequest extends AbstractModel
     public $OperatedMemberId;
 
     /**
-     * @var integer 0: Default: All; 1: Asset ID; 2: Domain name
+     * @var integer <p>0: all by default; 1: asset ID; 2: domain.</p>
      */
     public $AssetType;
 
     /**
-     * @param Filter $Filter Filter criteria for tag search
-     * @param array $MemberId Group Account Member ID
+     * @param Filter $Filter <p>Tag search filter.</p>
+     * @param array $MemberId <p>Member id of the organization account.</p>
      * @param array $OperatedMemberId Member ID of the Called Group Account
-     * @param integer $AssetType 0: Default: All; 1: Asset ID; 2: Domain name
+     * @param integer $AssetType <p>0: all by default; 1: asset ID; 2: domain.</p>
      */
     function __construct()
     {

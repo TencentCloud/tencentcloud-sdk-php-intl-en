@@ -20,126 +20,110 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Instance Lifecycle Detail
  *
- * @method string getState() Obtain Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setState(string $State) Set Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getStartTime() Obtain Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setStartTime(string $StartTime) Set Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method string getDetailState() Obtain Instance lifecycle phase status.
+ * @method string getState() Obtain **Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
+ * @method void setState(string $State) Set **Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
+ * @method string getStartTime() Obtain Time when the status started
+ * @method void setStartTime(string $StartTime) Set Time when the status started
+ * @method string getDetailState() Obtain **Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setDetailState(string $DetailState) Set Instance lifecycle phase status.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
+ * @method void setDetailState(string $DetailState) Set **Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method string getEndTime() Obtain End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setEndTime(string $EndTime) Set End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
+ * @method string getEndTime() Obtain Time when the status ended
+ * @method void setEndTime(string $EndTime) Set Time when the status ended
  */
 class InstanceLifeDetailDto extends AbstractModel
 {
     /**
-     * @var string Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string **Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
      */
     public $State;
 
     /**
-     * @var string Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var string Time when the status started
      */
     public $StartTime;
 
     /**
-     * @var string Instance lifecycle phase status.
+     * @var string **Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
      */
     public $DetailState;
 
     /**
-     * @var string End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+     * @var string Time when the status ended
      */
     public $EndTime;
 
     /**
-     * @param string $State Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $StartTime Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param string $DetailState Instance lifecycle phase status.
+     * @param string $State **Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
+     * @param string $StartTime Time when the status started
+     * @param string $DetailState **Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param string $EndTime End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
+     * @param string $EndTime Time when the status ended
      */
     function __construct()
     {

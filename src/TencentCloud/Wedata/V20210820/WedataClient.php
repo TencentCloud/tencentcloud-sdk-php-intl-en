@@ -101,7 +101,6 @@ use TencentCloud\Wedata\V20210820\Models as Models;
  * @method Models\DescribeDependOpsTasksResponse DescribeDependOpsTasks(Models\DescribeDependOpsTasksRequest $req) Search for upstream/downstream task nodes by hierarchy
  * @method Models\DescribeDependTaskListsResponse DescribeDependTaskLists(Models\DescribeDependTaskListsRequest $req) Query Task Detail List by taskIds
  * @method Models\DescribeDimensionScoreResponse DescribeDimensionScore(Models\DescribeDimensionScoreRequest $req) Quality Report - Query Quality Score
- * @method Models\DescribeDrInstancePageResponse DescribeDrInstancePage(Models\DescribeDrInstancePageRequest $req) Paginated Query of Trial Run Instance List
  * @method Models\DescribeDsFolderTreeResponse DescribeDsFolderTree(Models\DescribeDsFolderTreeRequest $req) Query Directory Tree
  * @method Models\DescribeDsParentFolderTreeResponse DescribeDsParentFolderTree(Models\DescribeDsParentFolderTreeRequest $req) Query Parent Directory Tree, for Workflow, Task Localization
  * @method Models\DescribeEventResponse DescribeEvent(Models\DescribeEventRequest $req) View Event Details by Project ID and Event Name
@@ -184,7 +183,6 @@ use TencentCloud\Wedata\V20210820\Models as Models;
  * @method Models\DescribeTableScoreTrendResponse DescribeTableScoreTrend(Models\DescribeTableScoreTrendRequest $req) Query Table Score Trend
  * @method Models\DescribeTaskAlarmRegulationsResponse DescribeTaskAlarmRegulations(Models\DescribeTaskAlarmRegulationsRequest $req) Query Task Alert Rule List
  * @method Models\DescribeTaskByCycleResponse DescribeTaskByCycle(Models\DescribeTaskByCycleRequest $req) Query all tasks by cycle type
- * @method Models\DescribeTaskByCycleReportResponse DescribeTaskByCycleReport(Models\DescribeTaskByCycleReportRequest $req) Task Status Cycle Growth Trend
  * @method Models\DescribeTaskByStatusReportResponse DescribeTaskByStatusReport(Models\DescribeTaskByStatusReportRequest $req) Task Status Trend
  * @method Models\DescribeTaskLockStatusResponse DescribeTaskLockStatus(Models\DescribeTaskLockStatusRequest $req) View Task Lock Status Information
  * @method Models\DescribeTaskRunHistoryResponse DescribeTaskRunHistory(Models\DescribeTaskRunHistoryRequest $req) Paging Query Task Execution History
