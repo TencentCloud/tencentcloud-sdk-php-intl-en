@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * StopCompute request structure.
  *
- * @method string getResourceId() Obtain Computational resource ID
- * @method void setResourceId(string $ResourceId) Set Computational resource ID
- * @method string getWorkspaceId() Obtain Workspace ID
- * @method void setWorkspaceId(string $WorkspaceId) Set Workspace ID
+ * @method string getWorkspaceId() Obtain <p>Workspace ID.</p>
+ * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID.</p>
+ * @method string getComputeResourceId() Obtain <p>Compute resource ID, which can be obtained through the ListComputes API (response field Items[].BasicInfo.ResourceId). This parameter replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed. If both are passed, they must be consistent.</p>
+ * @method void setComputeResourceId(string $ComputeResourceId) Set <p>Compute resource ID, which can be obtained through the ListComputes API (response field Items[].BasicInfo.ResourceId). This parameter replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed. If both are passed, they must be consistent.</p>
  */
 class StopComputeRequest extends AbstractModel
 {
     /**
-     * @var string Computational resource ID
-     */
-    public $ResourceId;
-
-    /**
-     * @var string Workspace ID
+     * @var string <p>Workspace ID.</p>
      */
     public $WorkspaceId;
 
     /**
-     * @param string $ResourceId Computational resource ID
-     * @param string $WorkspaceId Workspace ID
+     * @var string <p>Compute resource ID, which can be obtained through the ListComputes API (response field Items[].BasicInfo.ResourceId). This parameter replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed. If both are passed, they must be consistent.</p>
+     */
+    public $ComputeResourceId;
+
+    /**
+     * @param string $WorkspaceId <p>Workspace ID.</p>
+     * @param string $ComputeResourceId <p>Compute resource ID, which can be obtained through the ListComputes API (response field Items[].BasicInfo.ResourceId). This parameter replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed. If both are passed, they must be consistent.</p>
      */
     function __construct()
     {
@@ -54,12 +54,12 @@ class StopComputeRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("ResourceId",$param) and $param["ResourceId"] !== null) {
-            $this->ResourceId = $param["ResourceId"];
-        }
-
         if (array_key_exists("WorkspaceId",$param) and $param["WorkspaceId"] !== null) {
             $this->WorkspaceId = $param["WorkspaceId"];
+        }
+
+        if (array_key_exists("ComputeResourceId",$param) and $param["ComputeResourceId"] !== null) {
+            $this->ComputeResourceId = $param["ComputeResourceId"];
         }
     }
 }

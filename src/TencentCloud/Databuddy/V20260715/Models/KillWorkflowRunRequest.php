@@ -22,14 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getWorkspaceId() Obtain <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
- * @method string getWorkflowId() Obtain <p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
- * @method void setWorkflowId(string $WorkflowId) Set <p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
- * @method array getWorkflowRunIds() Obtain <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
- * @method void setWorkflowRunIds(array $WorkflowRunIds) Set <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
- * @method boolean getKillAllRuns() Obtain <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
- * @method void setKillAllRuns(boolean $KillAllRuns) Set <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
- * @method boolean getOnlyKillPendingRuns() Obtain <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
- * @method void setOnlyKillPendingRuns(boolean $OnlyKillPendingRuns) Set <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
+ * @method string getWorkflowId() Obtain <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
+ * @method void setWorkflowId(string $WorkflowId) Set <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
+ * @method array getWorkflowRunIds() Obtain <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
+ * @method void setWorkflowRunIds(array $WorkflowRunIds) Set <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
+ * @method boolean getKillAllRuns() Obtain <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
+ * @method void setKillAllRuns(boolean $KillAllRuns) Set <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
+ * @method boolean getOnlyKillPendingRuns() Obtain <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
+ * @method void setOnlyKillPendingRuns(boolean $OnlyKillPendingRuns) Set <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
  */
 class KillWorkflowRunRequest extends AbstractModel
 {
@@ -39,31 +39,31 @@ class KillWorkflowRunRequest extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var string <p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
+     * @var string <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
      */
     public $WorkflowId;
 
     /**
-     * @var array <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
+     * @var array <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
      */
     public $WorkflowRunIds;
 
     /**
-     * @var boolean <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
+     * @var boolean <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
      */
     public $KillAllRuns;
 
     /**
-     * @var boolean <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
+     * @var boolean <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
      */
     public $OnlyKillPendingRuns;
 
     /**
      * @param string $WorkspaceId <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
-     * @param string $WorkflowId <p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
-     * @param array $WorkflowRunIds <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
-     * @param boolean $KillAllRuns <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
-     * @param boolean $OnlyKillPendingRuns <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
+     * @param string $WorkflowId <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
+     * @param array $WorkflowRunIds <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
+     * @param boolean $KillAllRuns <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
+     * @param boolean $OnlyKillPendingRuns <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
      */
     function __construct()
     {

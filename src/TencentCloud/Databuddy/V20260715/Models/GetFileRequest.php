@@ -22,16 +22,16 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getWorkspaceId() Obtain <p>Workspace ID. Source: WorkspaceId returned by the ListWorkspaces API.</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID. Source: WorkspaceId returned by the ListWorkspaces API.</p>
- * @method string getFileId() Obtain <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
- * @method void setFileId(string $FileId) Set <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
- * @method string getFileType() Obtain <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
- * @method void setFileType(string $FileType) Set <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
- * @method boolean getIncludeContent() Obtain <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
- * @method void setIncludeContent(boolean $IncludeContent) Set <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
+ * @method string getFileId() Obtain <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
+ * @method void setFileId(string $FileId) Set <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
+ * @method string getFileType() Obtain <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
+ * @method void setFileType(string $FileType) Set <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
+ * @method boolean getIncludeContent() Obtain <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
+ * @method void setIncludeContent(boolean $IncludeContent) Set <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
  * @method string getVersionId() Obtain <p>File version ID. Source: VersionId returned by the ListFileVersions API. If not specified, the latest version is read.</p>
  * @method void setVersionId(string $VersionId) Set <p>File version ID. Source: VersionId returned by the ListFileVersions API. If not specified, the latest version is read.</p>
- * @method string getFilePath() Obtain <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
- * @method void setFilePath(string $FilePath) Set <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
+ * @method string getFilePath() Obtain <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
+ * @method void setFilePath(string $FilePath) Set <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
  */
 class GetFileRequest extends AbstractModel
 {
@@ -41,17 +41,17 @@ class GetFileRequest extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var string <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
+     * @var string <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
      */
     public $FileId;
 
     /**
-     * @var string <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * @var string <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
      */
     public $FileType;
 
     /**
-     * @var boolean <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
+     * @var boolean <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
      */
     public $IncludeContent;
 
@@ -61,17 +61,17 @@ class GetFileRequest extends AbstractModel
     public $VersionId;
 
     /**
-     * @var string <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
+     * @var string <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
      */
     public $FilePath;
 
     /**
      * @param string $WorkspaceId <p>Workspace ID. Source: WorkspaceId returned by the ListWorkspaces API.</p>
-     * @param string $FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
-     * @param string $FileType <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-     * @param boolean $IncludeContent <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
+     * @param string $FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
+     * @param string $FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
+     * @param boolean $IncludeContent <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
      * @param string $VersionId <p>File version ID. Source: VersionId returned by the ListFileVersions API. If not specified, the latest version is read.</p>
-     * @param string $FilePath <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
+     * @param string $FilePath <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
      */
     function __construct()
     {

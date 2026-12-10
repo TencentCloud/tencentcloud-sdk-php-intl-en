@@ -22,14 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method float getCallCount() Obtain <p>Number of calls (top-level count of API calls)</p>
  * @method void setCallCount(float $CallCount) Set <p>Number of calls (top-level count of API calls)</p>
+ * @method float getConsumptionPU() Obtain <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+ * @method void setConsumptionPU(float $ConsumptionPU) Set <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
  * @method boolean getIsDefaultKB() Obtain <p>Whether it is the default knowledge base</p>
  * @method void setIsDefaultKB(boolean $IsDefaultKB) Set <p>Whether it is the default knowledge base</p>
  * @method string getModelName() Obtain <p>Model name, flag indicating the AI model used</p>
  * @method void setModelName(string $ModelName) Set <p>Model name, flag indicating the AI model used</p>
- * @method array getResourceConsumptionList() Obtain <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_*/cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
- * @method void setResourceConsumptionList(array $ResourceConsumptionList) Set <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_*/cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
- * @method float getConsumptionPU() Obtain <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
- * @method void setConsumptionPU(float $ConsumptionPU) Set <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+ * @method array getResourceConsumptionList() Obtain <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
+ * @method void setResourceConsumptionList(array $ResourceConsumptionList) Set <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
  */
 class ModelUsageSummary extends AbstractModel
 {
@@ -37,6 +37,11 @@ class ModelUsageSummary extends AbstractModel
      * @var float <p>Number of calls (top-level count of API calls)</p>
      */
     public $CallCount;
+
+    /**
+     * @var float <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+     */
+    public $ConsumptionPU;
 
     /**
      * @var boolean <p>Whether it is the default knowledge base</p>
@@ -49,21 +54,16 @@ class ModelUsageSummary extends AbstractModel
     public $ModelName;
 
     /**
-     * @var array <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_*/cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
+     * @var array <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
      */
     public $ResourceConsumptionList;
 
     /**
-     * @var float <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
-     */
-    public $ConsumptionPU;
-
-    /**
      * @param float $CallCount <p>Number of calls (top-level count of API calls)</p>
+     * @param float $ConsumptionPU <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
      * @param boolean $IsDefaultKB <p>Whether it is the default knowledge base</p>
      * @param string $ModelName <p>Model name, flag indicating the AI model used</p>
-     * @param array $ResourceConsumptionList <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_*/cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
-     * @param float $ConsumptionPU <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+     * @param array $ResourceConsumptionList <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
      */
     function __construct()
     {
@@ -82,6 +82,10 @@ class ModelUsageSummary extends AbstractModel
             $this->CallCount = $param["CallCount"];
         }
 
+        if (array_key_exists("ConsumptionPU",$param) and $param["ConsumptionPU"] !== null) {
+            $this->ConsumptionPU = $param["ConsumptionPU"];
+        }
+
         if (array_key_exists("IsDefaultKB",$param) and $param["IsDefaultKB"] !== null) {
             $this->IsDefaultKB = $param["IsDefaultKB"];
         }
@@ -97,10 +101,6 @@ class ModelUsageSummary extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->ResourceConsumptionList, $obj);
             }
-        }
-
-        if (array_key_exists("ConsumptionPU",$param) and $param["ConsumptionPU"] !== null) {
-            $this->ConsumptionPU = $param["ConsumptionPU"];
         }
     }
 }

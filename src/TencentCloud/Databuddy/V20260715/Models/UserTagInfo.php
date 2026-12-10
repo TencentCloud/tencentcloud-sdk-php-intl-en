@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * User/user group tag dimensions (independent structure in the user management domain, decoupled from common TagInfo, for use only by user/user group tag APIs)
  *
- * @method string getTagId() Obtain <p>Tag dimension ID</p>
- * @method void setTagId(string $TagId) Set <p>Tag dimension ID</p>
- * @method string getTagName() Obtain <p>Tag name, filled during queries, not passed when writing</p>
- * @method void setTagName(string $TagName) Set <p>Tag name, filled during queries, not passed when writing</p>
- * @method array getValues() Obtain <p>All tag values bound to this dimension</p>
- * @method void setValues(array $Values) Set <p>All tag values bound to this dimension</p>
+ * @method string getTagId() Obtain <p>Tag dimension ID. Required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags). It can be obtained from the Items[].TagId output parameter of the ListTags API, or obtained after creating a tag through CreateTags. It does not need to be passed in for name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is returned in the output parameters of query APIs. If the ID does not exist or has been deleted, the API reports the error TagNotExist.</p>
+ * @method void setTagId(string $TagId) Set <p>Tag dimension ID. Required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags). It can be obtained from the Items[].TagId output parameter of the ListTags API, or obtained after creating a tag through CreateTags. It does not need to be passed in for name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is returned in the output parameters of query APIs. If the ID does not exist or has been deleted, the API reports the error TagNotExist.</p>
+ * @method string getTagName() Obtain <p>Tag name. Required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It does not need to be passed in for ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags), and the server ignores it. It is returned in the output parameters of query APIs.</p>
+ * @method void setTagName(string $TagName) Set <p>Tag name. Required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It does not need to be passed in for ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags), and the server ignores it. It is returned in the output parameters of query APIs.</p>
+ * @method array getValues() Obtain <p>Set of tag values bound to this tag dimension. For the element structure, see TagValueInfo. In ID-mode write APIs, the TagValueId element is required. In name-mode APIs, the TagValue element is required. It is returned in the output parameters of query APIs.</p>
+ * @method void setValues(array $Values) Set <p>Set of tag values bound to this tag dimension. For the element structure, see TagValueInfo. In ID-mode write APIs, the TagValueId element is required. In name-mode APIs, the TagValue element is required. It is returned in the output parameters of query APIs.</p>
  */
 class UserTagInfo extends AbstractModel
 {
     /**
-     * @var string <p>Tag dimension ID</p>
+     * @var string <p>Tag dimension ID. Required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags). It can be obtained from the Items[].TagId output parameter of the ListTags API, or obtained after creating a tag through CreateTags. It does not need to be passed in for name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is returned in the output parameters of query APIs. If the ID does not exist or has been deleted, the API reports the error TagNotExist.</p>
      */
     public $TagId;
 
     /**
-     * @var string <p>Tag name, filled during queries, not passed when writing</p>
+     * @var string <p>Tag name. Required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It does not need to be passed in for ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags), and the server ignores it. It is returned in the output parameters of query APIs.</p>
      */
     public $TagName;
 
     /**
-     * @var array <p>All tag values bound to this dimension</p>
+     * @var array <p>Set of tag values bound to this tag dimension. For the element structure, see TagValueInfo. In ID-mode write APIs, the TagValueId element is required. In name-mode APIs, the TagValue element is required. It is returned in the output parameters of query APIs.</p>
      */
     public $Values;
 
     /**
-     * @param string $TagId <p>Tag dimension ID</p>
-     * @param string $TagName <p>Tag name, filled during queries, not passed when writing</p>
-     * @param array $Values <p>All tag values bound to this dimension</p>
+     * @param string $TagId <p>Tag dimension ID. Required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags). It can be obtained from the Items[].TagId output parameter of the ListTags API, or obtained after creating a tag through CreateTags. It does not need to be passed in for name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is returned in the output parameters of query APIs. If the ID does not exist or has been deleted, the API reports the error TagNotExist.</p>
+     * @param string $TagName <p>Tag name. Required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It does not need to be passed in for ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags), and the server ignores it. It is returned in the output parameters of query APIs.</p>
+     * @param array $Values <p>Set of tag values bound to this tag dimension. For the element structure, see TagValueInfo. In ID-mode write APIs, the TagValueId element is required. In name-mode APIs, the TagValue element is required. It is returned in the output parameters of query APIs.</p>
      */
     function __construct()
     {

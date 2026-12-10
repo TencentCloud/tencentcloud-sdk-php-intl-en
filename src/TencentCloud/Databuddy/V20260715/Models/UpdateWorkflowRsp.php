@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateWorkflowRsp
  *
- * @method boolean getStatus() Obtain Update status. `true` indicates success.
- * @method void setStatus(boolean $Status) Set Update status. `true` indicates success.
+ * @method boolean getStatus() Obtain Update status. true indicates success.
+ * @method void setStatus(boolean $Status) Set Update status. true indicates success.
  */
 class UpdateWorkflowRsp extends AbstractModel
 {
     /**
-     * @var boolean Update status. `true` indicates success.
+     * @var boolean Update status. true indicates success.
      */
     public $Status;
 
     /**
-     * @param boolean $Status Update status. `true` indicates success.
+     * @param boolean $Status Update status. true indicates success.
      */
     function __construct()
     {

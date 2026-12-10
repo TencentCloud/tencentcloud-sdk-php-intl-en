@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getWorkspaceId() Obtain <p>Workspace ID. Source: WorkspaceId returned by the ListWorkspaces API</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID. Source: WorkspaceId returned by the ListWorkspaces API</p>
- * @method string getFileId() Obtain <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
- * @method void setFileId(string $FileId) Set <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
- * @method string getFileType() Obtain <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
- * @method void setFileType(string $FileType) Set <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+ * @method string getFileId() Obtain <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
+ * @method void setFileId(string $FileId) Set <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
+ * @method string getFileType() Obtain <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+ * @method void setFileType(string $FileType) Set <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
  */
 class DeleteFileRequest extends AbstractModel
 {
@@ -35,19 +35,19 @@ class DeleteFileRequest extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var string <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
+     * @var string <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
      */
     public $FileId;
 
     /**
-     * @var string <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * @var string <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
      */
     public $FileType;
 
     /**
      * @param string $WorkspaceId <p>Workspace ID. Source: WorkspaceId returned by the ListWorkspaces API</p>
-     * @param string $FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
-     * @param string $FileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * @param string $FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
+     * @param string $FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
      */
     function __construct()
     {

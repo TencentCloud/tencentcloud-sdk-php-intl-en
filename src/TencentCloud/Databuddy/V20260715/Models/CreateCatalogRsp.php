@@ -18,20 +18,28 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Response to the data catalog creation
+ * Response to creating a data directory.
  *
- * @method string getCatalogId() Obtain id of the data directory created
- * @method void setCatalogId(string $CatalogId) Set id of the data directory created
+ * @method string getCatalogId() Obtain id of the newly created data directory.
+ * @method void setCatalogId(string $CatalogId) Set id of the newly created data directory.
+ * @method boolean getMetaCollectTaskConfigured() Obtain Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
+ * @method void setMetaCollectTaskConfigured(boolean $MetaCollectTaskConfigured) Set Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
  */
 class CreateCatalogRsp extends AbstractModel
 {
     /**
-     * @var string id of the data directory created
+     * @var string id of the newly created data directory.
      */
     public $CatalogId;
 
     /**
-     * @param string $CatalogId id of the data directory created
+     * @var boolean Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
+     */
+    public $MetaCollectTaskConfigured;
+
+    /**
+     * @param string $CatalogId id of the newly created data directory.
+     * @param boolean $MetaCollectTaskConfigured Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
      */
     function __construct()
     {
@@ -48,6 +56,10 @@ class CreateCatalogRsp extends AbstractModel
         }
         if (array_key_exists("CatalogId",$param) and $param["CatalogId"] !== null) {
             $this->CatalogId = $param["CatalogId"];
+        }
+
+        if (array_key_exists("MetaCollectTaskConfigured",$param) and $param["MetaCollectTaskConfigured"] !== null) {
+            $this->MetaCollectTaskConfigured = $param["MetaCollectTaskConfigured"];
         }
     }
 }

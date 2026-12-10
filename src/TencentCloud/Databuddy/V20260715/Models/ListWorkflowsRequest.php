@@ -22,26 +22,26 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getWorkspaceId() Obtain <p>Workspace ID, which can be obtained through ListWorkspaces. Required</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID, which can be obtained through ListWorkspaces. Required</p>
- * @method integer getPageNumber() Obtain <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
- * @method void setPageNumber(integer $PageNumber) Set <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
- * @method integer getPageSize() Obtain <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
- * @method void setPageSize(integer $PageSize) Set <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
- * @method string getWorkflowNameKeyword() Obtain <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
- * @method void setWorkflowNameKeyword(string $WorkflowNameKeyword) Set <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
- * @method array getWorkflowNames() Obtain <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
- * @method void setWorkflowNames(array $WorkflowNames) Set <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
- * @method array getWorkflowIds() Obtain <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
- * @method void setWorkflowIds(array $WorkflowIds) Set <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
- * @method array getRunUserUins() Obtain <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
- * @method void setRunUserUins(array $RunUserUins) Set <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
- * @method array getLabelKeyIds() Obtain <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
- * @method void setLabelKeyIds(array $LabelKeyIds) Set <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
- * @method array getLabelValueIds() Obtain <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
- * @method void setLabelValueIds(array $LabelValueIds) Set <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
- * @method string getQuickSelectionType() Obtain <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
- * @method void setQuickSelectionType(string $QuickSelectionType) Set <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
- * @method array getOrderBys() Obtain <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
- * @method void setOrderBys(array $OrderBys) Set <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
+ * @method integer getPageNumber() Obtain <p>Page number, starting from 1. Optional. Default value: 1</p>
+ * @method void setPageNumber(integer $PageNumber) Set <p>Page number, starting from 1. Optional. Default value: 1</p>
+ * @method integer getPageSize() Obtain <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
+ * @method void setPageSize(integer $PageSize) Set <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
+ * @method string getWorkflowNameKeyword() Obtain <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
+ * @method void setWorkflowNameKeyword(string $WorkflowNameKeyword) Set <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
+ * @method array getWorkflowNames() Obtain <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+ * @method void setWorkflowNames(array $WorkflowNames) Set <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+ * @method array getWorkflowIds() Obtain <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
+ * @method void setWorkflowIds(array $WorkflowIds) Set <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
+ * @method array getRunUserUins() Obtain <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+ * @method void setRunUserUins(array $RunUserUins) Set <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+ * @method array getLabelKeyIds() Obtain <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+ * @method void setLabelKeyIds(array $LabelKeyIds) Set <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+ * @method array getLabelValueIds() Obtain <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+ * @method void setLabelValueIds(array $LabelValueIds) Set <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+ * @method string getQuickSelectionType() Obtain <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
+ * @method void setQuickSelectionType(string $QuickSelectionType) Set <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
+ * @method array getOrderBys() Obtain <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
+ * @method void setOrderBys(array $OrderBys) Set <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
  */
 class ListWorkflowsRequest extends AbstractModel
 {
@@ -51,67 +51,67 @@ class ListWorkflowsRequest extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var integer <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+     * @var integer <p>Page number, starting from 1. Optional. Default value: 1</p>
      */
     public $PageNumber;
 
     /**
-     * @var integer <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+     * @var integer <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
      */
     public $PageSize;
 
     /**
-     * @var string <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+     * @var string <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
      */
     public $WorkflowNameKeyword;
 
     /**
-     * @var array <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+     * @var array <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
      */
     public $WorkflowNames;
 
     /**
-     * @var array <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
+     * @var array <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
      */
     public $WorkflowIds;
 
     /**
-     * @var array <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+     * @var array <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
      */
     public $RunUserUins;
 
     /**
-     * @var array <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
+     * @var array <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
      */
     public $LabelKeyIds;
 
     /**
-     * @var array <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+     * @var array <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
      */
     public $LabelValueIds;
 
     /**
-     * @var string <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
+     * @var string <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
      */
     public $QuickSelectionType;
 
     /**
-     * @var array <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
+     * @var array <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
      */
     public $OrderBys;
 
     /**
      * @param string $WorkspaceId <p>Workspace ID, which can be obtained through ListWorkspaces. Required</p>
-     * @param integer $PageNumber <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
-     * @param integer $PageSize <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
-     * @param string $WorkflowNameKeyword <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
-     * @param array $WorkflowNames <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-     * @param array $WorkflowIds <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
-     * @param array $RunUserUins <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-     * @param array $LabelKeyIds <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
-     * @param array $LabelValueIds <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
-     * @param string $QuickSelectionType <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
-     * @param array $OrderBys <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
+     * @param integer $PageNumber <p>Page number, starting from 1. Optional. Default value: 1</p>
+     * @param integer $PageSize <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
+     * @param string $WorkflowNameKeyword <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
+     * @param array $WorkflowNames <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+     * @param array $WorkflowIds <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
+     * @param array $RunUserUins <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+     * @param array $LabelKeyIds <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+     * @param array $LabelValueIds <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+     * @param string $QuickSelectionType <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
+     * @param array $OrderBys <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
      */
     function __construct()
     {

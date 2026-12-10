@@ -18,7 +18,7 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Response to the data catalog description deletion
+ * Response to deleting data catalog description
  *
  * @method boolean getResult() Obtain Operation result
  * @method void setResult(boolean $Result) Set Operation result

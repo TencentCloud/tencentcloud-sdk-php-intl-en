@@ -22,30 +22,30 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getWorkspaceId() Obtain <p>Workspace ID, which can be obtained through ListWorkspaces.</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID, which can be obtained through ListWorkspaces.</p>
- * @method WorkflowBaseInfo getBaseInfo() Obtain <p>Workflow basic info</p>
- * @method void setBaseInfo(WorkflowBaseInfo $BaseInfo) Set <p>Workflow basic info</p>
- * @method array getTrigger() Obtain <p>Workflow scheduling configuration.</p>
- * @method void setTrigger(array $Trigger) Set <p>Workflow scheduling configuration.</p>
- * @method array getParamList() Obtain <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
- * @method void setParamList(array $ParamList) Set <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
- * @method array getLabelList() Obtain <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
- * @method void setLabelList(array $LabelList) Set <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
- * @method AlarmBrief getAlarm() Obtain <p>Workflow alert configuration.</p>
- * @method void setAlarm(AlarmBrief $Alarm) Set <p>Workflow alert configuration.</p>
- * @method MonitorMetricBrief getMonitorMetric() Obtain <p>Monitoring metrics configuration</p>
- * @method void setMonitorMetric(MonitorMetricBrief $MonitorMetric) Set <p>Monitoring metrics configuration</p>
- * @method WorkflowAdvanceConfig getAdvanceConfig() Obtain <p>Workflow advanced setting.</p>
- * @method void setAdvanceConfig(WorkflowAdvanceConfig $AdvanceConfig) Set <p>Workflow advanced setting.</p>
+ * @method WorkflowBaseInfo getBaseInfo() Obtain <p>Basic workflow information</p>
+ * @method void setBaseInfo(WorkflowBaseInfo $BaseInfo) Set <p>Basic workflow information</p>
+ * @method array getTrigger() Obtain <p>Workflow scheduling configuration</p>
+ * @method void setTrigger(array $Trigger) Set <p>Workflow scheduling configuration</p>
+ * @method array getParamList() Obtain <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
+ * @method void setParamList(array $ParamList) Set <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
+ * @method array getLabelList() Obtain <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
+ * @method void setLabelList(array $LabelList) Set <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
+ * @method AlarmBrief getAlarm() Obtain <p>Workflow alarm configuration</p>
+ * @method void setAlarm(AlarmBrief $Alarm) Set <p>Workflow alarm configuration</p>
+ * @method MonitorMetricBrief getMonitorMetric() Obtain <p>Monitoring metric configuration</p>
+ * @method void setMonitorMetric(MonitorMetricBrief $MonitorMetric) Set <p>Monitoring metric configuration</p>
+ * @method WorkflowAdvanceConfig getAdvanceConfig() Obtain <p>Advanced workflow settings</p>
+ * @method void setAdvanceConfig(WorkflowAdvanceConfig $AdvanceConfig) Set <p>Advanced workflow settings</p>
  * @method array getTaskList() Obtain <p>Workflow task list</p>
  * @method void setTaskList(array $TaskList) Set <p>Workflow task list</p>
- * @method string getBundleId() Obtain <p>BundleId, obtainable through the Bundle API</p>
- * @method void setBundleId(string $BundleId) Set <p>BundleId, obtainable through the Bundle API</p>
+ * @method string getBundleId() Obtain <p>BundleId, which can be obtained through Bundle-related APIs.</p>
+ * @method void setBundleId(string $BundleId) Set <p>BundleId, which can be obtained through Bundle-related APIs.</p>
  * @method string getBundleInfo() Obtain <p>Bundle information</p>
  * @method void setBundleInfo(string $BundleInfo) Set <p>Bundle information</p>
- * @method string getGitConfigId() Obtain <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
- * @method void setGitConfigId(string $GitConfigId) Set <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
- * @method string getGitBranch() Obtain <p>Git branch information.</p>
- * @method void setGitBranch(string $GitBranch) Set <p>Git branch information.</p>
+ * @method string getGitConfigId() Obtain <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
+ * @method void setGitConfigId(string $GitConfigId) Set <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
+ * @method string getGitBranch() Obtain <p>Git branch information</p>
+ * @method void setGitBranch(string $GitBranch) Set <p>Git branch information</p>
  */
 class Workflow extends AbstractModel
 {
@@ -55,37 +55,37 @@ class Workflow extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var WorkflowBaseInfo <p>Workflow basic info</p>
+     * @var WorkflowBaseInfo <p>Basic workflow information</p>
      */
     public $BaseInfo;
 
     /**
-     * @var array <p>Workflow scheduling configuration.</p>
+     * @var array <p>Workflow scheduling configuration</p>
      */
     public $Trigger;
 
     /**
-     * @var array <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
+     * @var array <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
      */
     public $ParamList;
 
     /**
-     * @var array <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
+     * @var array <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
      */
     public $LabelList;
 
     /**
-     * @var AlarmBrief <p>Workflow alert configuration.</p>
+     * @var AlarmBrief <p>Workflow alarm configuration</p>
      */
     public $Alarm;
 
     /**
-     * @var MonitorMetricBrief <p>Monitoring metrics configuration</p>
+     * @var MonitorMetricBrief <p>Monitoring metric configuration</p>
      */
     public $MonitorMetric;
 
     /**
-     * @var WorkflowAdvanceConfig <p>Workflow advanced setting.</p>
+     * @var WorkflowAdvanceConfig <p>Advanced workflow settings</p>
      */
     public $AdvanceConfig;
 
@@ -95,7 +95,7 @@ class Workflow extends AbstractModel
     public $TaskList;
 
     /**
-     * @var string <p>BundleId, obtainable through the Bundle API</p>
+     * @var string <p>BundleId, which can be obtained through Bundle-related APIs.</p>
      */
     public $BundleId;
 
@@ -105,29 +105,29 @@ class Workflow extends AbstractModel
     public $BundleInfo;
 
     /**
-     * @var string <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
+     * @var string <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
      */
     public $GitConfigId;
 
     /**
-     * @var string <p>Git branch information.</p>
+     * @var string <p>Git branch information</p>
      */
     public $GitBranch;
 
     /**
      * @param string $WorkspaceId <p>Workspace ID, which can be obtained through ListWorkspaces.</p>
-     * @param WorkflowBaseInfo $BaseInfo <p>Workflow basic info</p>
-     * @param array $Trigger <p>Workflow scheduling configuration.</p>
-     * @param array $ParamList <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
-     * @param array $LabelList <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
-     * @param AlarmBrief $Alarm <p>Workflow alert configuration.</p>
-     * @param MonitorMetricBrief $MonitorMetric <p>Monitoring metrics configuration</p>
-     * @param WorkflowAdvanceConfig $AdvanceConfig <p>Workflow advanced setting.</p>
+     * @param WorkflowBaseInfo $BaseInfo <p>Basic workflow information</p>
+     * @param array $Trigger <p>Workflow scheduling configuration</p>
+     * @param array $ParamList <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
+     * @param array $LabelList <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
+     * @param AlarmBrief $Alarm <p>Workflow alarm configuration</p>
+     * @param MonitorMetricBrief $MonitorMetric <p>Monitoring metric configuration</p>
+     * @param WorkflowAdvanceConfig $AdvanceConfig <p>Advanced workflow settings</p>
      * @param array $TaskList <p>Workflow task list</p>
-     * @param string $BundleId <p>BundleId, obtainable through the Bundle API</p>
+     * @param string $BundleId <p>BundleId, which can be obtained through Bundle-related APIs.</p>
      * @param string $BundleInfo <p>Bundle information</p>
-     * @param string $GitConfigId <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
-     * @param string $GitBranch <p>Git branch information.</p>
+     * @param string $GitConfigId <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
+     * @param string $GitBranch <p>Git branch information</p>
      */
     function __construct()
     {

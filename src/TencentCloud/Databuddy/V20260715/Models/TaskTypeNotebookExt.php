@@ -18,12 +18,12 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * (This object is abandoned in TaskType. Use TaskType.TaskTypePropertyList instead.) Notebook task extension
+ * (This object is deprecated in TaskType. Use TaskType.TaskTypePropertyList instead.) Notebook type task extension
  *
- * @method string getSource() Obtain <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
- * @method void setSource(string $Source) Set <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
- * @method string getDisplayPath() Obtain <p>For frontend display usage, meaningless to the execution platform</p>
- * @method void setDisplayPath(string $DisplayPath) Set <p>For frontend display usage, meaningless to the execution platform</p>
+ * @method string getSource() Obtain <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
+ * @method void setSource(string $Source) Set <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
+ * @method string getDisplayPath() Obtain <p>Used for frontend display only and has no meaning for the execution platform.</p>
+ * @method void setDisplayPath(string $DisplayPath) Set <p>Used for frontend display only and has no meaning for the execution platform.</p>
  * @method string getNotebookPath() Obtain <p>Notebook relative path</p>
  * @method void setNotebookPath(string $NotebookPath) Set <p>Notebook relative path</p>
  * @method string getNotebookAbsolutePath() Obtain <p>Notebook absolute path</p>
@@ -32,13 +32,13 @@ use TencentCloud\Common\AbstractModel;
 class TaskTypeNotebookExt extends AbstractModel
 {
     /**
-     * @var string <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
+     * @var string <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
      * @deprecated
      */
     public $Source;
 
     /**
-     * @var string <p>For frontend display usage, meaningless to the execution platform</p>
+     * @var string <p>Used for frontend display only and has no meaning for the execution platform.</p>
      * @deprecated
      */
     public $DisplayPath;
@@ -56,8 +56,8 @@ class TaskTypeNotebookExt extends AbstractModel
     public $NotebookAbsolutePath;
 
     /**
-     * @param string $Source <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
-     * @param string $DisplayPath <p>For frontend display usage, meaningless to the execution platform</p>
+     * @param string $Source <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
+     * @param string $DisplayPath <p>Used for frontend display only and has no meaning for the execution platform.</p>
      * @param string $NotebookPath <p>Notebook relative path</p>
      * @param string $NotebookAbsolutePath <p>Notebook absolute path</p>
      */

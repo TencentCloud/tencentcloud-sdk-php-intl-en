@@ -18,7 +18,7 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * to schema creation
+ * Response to schema creation
  *
  * @method Schema getSchema() Obtain schema information
  * @method void setSchema(Schema $Schema) Set schema information

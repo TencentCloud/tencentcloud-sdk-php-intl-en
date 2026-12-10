@@ -18,25 +18,25 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Outcome of a single operation. Shared by RunWorkflow / RerunWorkflowRun / KillWorkflowRun: RunWorkflow — WorkflowId / WorkflowName have values, WorkflowRunId is empty. RerunWorkflowRun — WorkflowId / WorkflowName / WorkflowRunId all have values. KillWorkflowRun — WorkflowId / WorkflowName / WorkflowRunId all have values.
+ * Execution result of a single operation item. It is shared by RunWorkflow / RerunWorkflowRun / KillWorkflowRun: RunWorkflow — WorkflowId / WorkflowName have values, and WorkflowRunId is empty. RerunWorkflowRun — WorkflowId / WorkflowName / WorkflowRunId all have values. KillWorkflowRun — WorkflowId / WorkflowName / WorkflowRunId all have values.
  *
- * @method string getWorkflowId() Obtain Workflow ID
- * @method void setWorkflowId(string $WorkflowId) Set Workflow ID
+ * @method string getWorkflowId() Obtain Workflow ID.
+ * @method void setWorkflowId(string $WorkflowId) Set Workflow ID.
  * @method string getWorkflowName() Obtain Workflow name.
  * @method void setWorkflowName(string $WorkflowName) Set Workflow name.
- * @method string getRunActionId() Obtain Operation action ID, used to trace the specific executed action.
- * @method void setRunActionId(string $RunActionId) Set Operation action ID, used to trace the specific executed action.
- * @method string getErrorMessage() Obtain Failure error message. When the operation fails, a specific error description is returned.
- * @method void setErrorMessage(string $ErrorMessage) Set Failure error message. When the operation fails, a specific error description is returned.
- * @method boolean getOpStatus() Obtain Operation status. `true` indicates success, and `false` indicates failure.
- * @method void setOpStatus(boolean $OpStatus) Set Operation status. `true` indicates success, and `false` indicates failure.
- * @method string getWorkflowRunId() Obtain Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
- * @method void setWorkflowRunId(string $WorkflowRunId) Set Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
+ * @method string getRunActionId() Obtain Operation action ID, used to track the specific execution action.
+ * @method void setRunActionId(string $RunActionId) Set Operation action ID, used to track the specific execution action.
+ * @method string getErrorMessage() Obtain Error message returned when the operation fails.
+ * @method void setErrorMessage(string $ErrorMessage) Set Error message returned when the operation fails.
+ * @method boolean getOpStatus() Obtain Operation status. true indicates success, and false indicates failure.
+ * @method void setOpStatus(boolean $OpStatus) Set Operation status. true indicates success, and false indicates failure.
+ * @method string getWorkflowRunId() Obtain Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
+ * @method void setWorkflowRunId(string $WorkflowRunId) Set Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
  */
 class RunActionBrief extends AbstractModel
 {
     /**
-     * @var string Workflow ID
+     * @var string Workflow ID.
      */
     public $WorkflowId;
 
@@ -46,32 +46,32 @@ class RunActionBrief extends AbstractModel
     public $WorkflowName;
 
     /**
-     * @var string Operation action ID, used to trace the specific executed action.
+     * @var string Operation action ID, used to track the specific execution action.
      */
     public $RunActionId;
 
     /**
-     * @var string Failure error message. When the operation fails, a specific error description is returned.
+     * @var string Error message returned when the operation fails.
      */
     public $ErrorMessage;
 
     /**
-     * @var boolean Operation status. `true` indicates success, and `false` indicates failure.
+     * @var boolean Operation status. true indicates success, and false indicates failure.
      */
     public $OpStatus;
 
     /**
-     * @var string Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
+     * @var string Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
      */
     public $WorkflowRunId;
 
     /**
-     * @param string $WorkflowId Workflow ID
+     * @param string $WorkflowId Workflow ID.
      * @param string $WorkflowName Workflow name.
-     * @param string $RunActionId Operation action ID, used to trace the specific executed action.
-     * @param string $ErrorMessage Failure error message. When the operation fails, a specific error description is returned.
-     * @param boolean $OpStatus Operation status. `true` indicates success, and `false` indicates failure.
-     * @param string $WorkflowRunId Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
+     * @param string $RunActionId Operation action ID, used to track the specific execution action.
+     * @param string $ErrorMessage Error message returned when the operation fails.
+     * @param boolean $OpStatus Operation status. true indicates success, and false indicates failure.
+     * @param string $WorkflowRunId Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
      */
     function __construct()
     {

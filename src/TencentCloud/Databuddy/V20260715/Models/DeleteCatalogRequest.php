@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteCatalog request structure.
  *
- * @method string getCatalogName() Obtain Data catalog name
- * @method void setCatalogName(string $CatalogName) Set Data catalog name
- * @method string getWorkspaceId() Obtain Unique id of the workspace where the call is made
- * @method void setWorkspaceId(string $WorkspaceId) Set Unique id of the workspace where the call is made
- * @method string getConnectionId() Obtain Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
- * @method void setConnectionId(string $ConnectionId) Set Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
- * @method string getCatalogSource() Obtain Data catalog source. Selectable (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
- * @method void setCatalogSource(string $CatalogSource) Set Data catalog source. Selectable (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+ * @method string getCatalogName() Obtain Data catalog name.
+ * @method void setCatalogName(string $CatalogName) Set Data catalog name.
+ * @method string getWorkspaceId() Obtain Unique id of the workspace where the call is made.
+ * @method void setWorkspaceId(string $WorkspaceId) Set Unique id of the workspace where the call is made.
+ * @method string getConnectionId() Obtain Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used; if empty or default, the professional edition TcLake path is used.
+ * @method void setConnectionId(string $ConnectionId) Set Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used; if empty or default, the professional edition TcLake path is used.
+ * @method string getCatalogSource() Obtain Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId is ignored.
+ * @method void setCatalogSource(string $CatalogSource) Set Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId is ignored.
  */
 class DeleteCatalogRequest extends AbstractModel
 {
     /**
-     * @var string Data catalog name
+     * @var string Data catalog name.
      */
     public $CatalogName;
 
     /**
-     * @var string Unique id of the workspace where the call is made
+     * @var string Unique id of the workspace where the call is made.
      */
     public $WorkspaceId;
 
     /**
-     * @var string Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
+     * @var string Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used; if empty or default, the professional edition TcLake path is used.
      */
     public $ConnectionId;
 
     /**
-     * @var string Data catalog source. Selectable (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+     * @var string Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId is ignored.
      */
     public $CatalogSource;
 
     /**
-     * @param string $CatalogName Data catalog name
-     * @param string $WorkspaceId Unique id of the workspace where the call is made
-     * @param string $ConnectionId Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
-     * @param string $CatalogSource Data catalog source. Selectable (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+     * @param string $CatalogName Data catalog name.
+     * @param string $WorkspaceId Unique id of the workspace where the call is made.
+     * @param string $ConnectionId Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used; if empty or default, the professional edition TcLake path is used.
+     * @param string $CatalogSource Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId is ignored.
      */
     function __construct()
     {

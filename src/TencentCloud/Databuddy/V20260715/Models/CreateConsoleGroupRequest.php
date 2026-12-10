@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateConsoleGroup request structure.
  *
- * @method string getGroupName() Obtain <p>User group name</p>
- * @method void setGroupName(string $GroupName) Set <p>User group name</p>
- * @method string getGroupNickname() Obtain <p>User group alias</p>
- * @method void setGroupNickname(string $GroupNickname) Set <p>User group alias</p>
+ * @method string getGroupName() Obtain <p>User group name.</p>
+ * @method void setGroupName(string $GroupName) Set <p>User group name.</p>
+ * @method string getGroupNickname() Obtain <p>User group alias.</p>
+ * @method void setGroupNickname(string $GroupNickname) Set <p>User group alias.</p>
  * @method string getDescription() Obtain <p>User group description.</p>
  * @method void setDescription(string $Description) Set <p>User group description.</p>
  */
 class CreateConsoleGroupRequest extends AbstractModel
 {
     /**
-     * @var string <p>User group name</p>
+     * @var string <p>User group name.</p>
      */
     public $GroupName;
 
     /**
-     * @var string <p>User group alias</p>
+     * @var string <p>User group alias.</p>
      */
     public $GroupNickname;
 
@@ -45,8 +45,8 @@ class CreateConsoleGroupRequest extends AbstractModel
     public $Description;
 
     /**
-     * @param string $GroupName <p>User group name</p>
-     * @param string $GroupNickname <p>User group alias</p>
+     * @param string $GroupName <p>User group name.</p>
+     * @param string $GroupNickname <p>User group alias.</p>
      * @param string $Description <p>User group description.</p>
      */
     function __construct()

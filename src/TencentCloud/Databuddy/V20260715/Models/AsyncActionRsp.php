@@ -18,20 +18,20 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Item-by-item result of a batch asynchronous operation
+ * Item-by-item results of the batch asynchronous operation.
  *
- * @method array getActionResults() Obtain Result list of multiple action items
- * @method void setActionResults(array $ActionResults) Set Result list of multiple action items
+ * @method array getActionResults() Obtain List of results for multiple operation items.
+ * @method void setActionResults(array $ActionResults) Set List of results for multiple operation items.
  */
 class AsyncActionRsp extends AbstractModel
 {
     /**
-     * @var array Result list of multiple action items
+     * @var array List of results for multiple operation items.
      */
     public $ActionResults;
 
     /**
-     * @param array $ActionResults Result list of multiple action items
+     * @param array $ActionResults List of results for multiple operation items.
      */
     function __construct()
     {

@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Common error information
  *
- * @method string getItem() Obtain <p>uin or groupId</p>
- * @method void setItem(string $Item) Set <p>uin or groupId</p>
+ * @method string getItem() Obtain <p>uin or group ID.</p>
+ * @method void setItem(string $Item) Set <p>uin or group ID.</p>
  * @method string getFailReason() Obtain <p>Error information.</p>
  * @method void setFailReason(string $FailReason) Set <p>Error information.</p>
  */
 class CommonFailItem extends AbstractModel
 {
     /**
-     * @var string <p>uin or groupId</p>
+     * @var string <p>uin or group ID.</p>
      */
     public $Item;
 
@@ -38,7 +38,7 @@ class CommonFailItem extends AbstractModel
     public $FailReason;
 
     /**
-     * @param string $Item <p>uin or groupId</p>
+     * @param string $Item <p>uin or group ID.</p>
      * @param string $FailReason <p>Error information.</p>
      */
     function __construct()

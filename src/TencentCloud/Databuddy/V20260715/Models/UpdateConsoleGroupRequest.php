@@ -20,33 +20,33 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateConsoleGroup request structure.
  *
- * @method string getGroupId() Obtain <p>User group ID, which can be obtained through the ListConsoleGroups API</p>
- * @method void setGroupId(string $GroupId) Set <p>User group ID, which can be obtained through the ListConsoleGroups API</p>
- * @method integer getOperType() Obtain <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
- * @method void setOperType(integer $OperType) Set <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
- * @method string getGroupName() Obtain <p>User group name</p>
- * @method void setGroupName(string $GroupName) Set <p>User group name</p>
+ * @method string getGroupId() Obtain <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
+ * @method void setGroupId(string $GroupId) Set <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
+ * @method integer getOperType() Obtain <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
+ * @method void setOperType(integer $OperType) Set <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
+ * @method string getGroupName() Obtain <p>User group name.</p>
+ * @method void setGroupName(string $GroupName) Set <p>User group name.</p>
  * @method string getGroupNickname() Obtain <p>User group alias.</p>
  * @method void setGroupNickname(string $GroupNickname) Set <p>User group alias.</p>
  * @method string getDescription() Obtain <p>User group description.</p>
  * @method void setDescription(string $Description) Set <p>User group description.</p>
- * @method array getUserUins() Obtain <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
- * @method void setUserUins(array $UserUins) Set <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
+ * @method array getUserUins() Obtain <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
+ * @method void setUserUins(array $UserUins) Set <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
  */
 class UpdateConsoleGroupRequest extends AbstractModel
 {
     /**
-     * @var string <p>User group ID, which can be obtained through the ListConsoleGroups API</p>
+     * @var string <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
      */
     public $GroupId;
 
     /**
-     * @var integer <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
+     * @var integer <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
      */
     public $OperType;
 
     /**
-     * @var string <p>User group name</p>
+     * @var string <p>User group name.</p>
      */
     public $GroupName;
 
@@ -61,17 +61,17 @@ class UpdateConsoleGroupRequest extends AbstractModel
     public $Description;
 
     /**
-     * @var array <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
+     * @var array <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
      */
     public $UserUins;
 
     /**
-     * @param string $GroupId <p>User group ID, which can be obtained through the ListConsoleGroups API</p>
-     * @param integer $OperType <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
-     * @param string $GroupName <p>User group name</p>
+     * @param string $GroupId <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
+     * @param integer $OperType <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
+     * @param string $GroupName <p>User group name.</p>
      * @param string $GroupNickname <p>User group alias.</p>
      * @param string $Description <p>User group description.</p>
-     * @param array $UserUins <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
+     * @param array $UserUins <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
      */
     function __construct()
     {

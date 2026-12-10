@@ -22,22 +22,22 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getWorkspaceId() Obtain <p>Workspace ID. Source: WorkspaceId returned by the ListWorkspaces API</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID. Source: WorkspaceId returned by the ListWorkspaces API</p>
- * @method string getFileName() Obtain <p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
- * @method void setFileName(string $FileName) Set <p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
- * @method string getParentFolderPath() Obtain <p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
- * @method void setParentFolderPath(string $ParentFolderPath) Set <p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
- * @method string getFileType() Obtain <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
- * @method void setFileType(string $FileType) Set <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
- * @method FileConfig getFileConfig() Obtain <p>File operation configuration.</p>
- * @method void setFileConfig(FileConfig $FileConfig) Set <p>File operation configuration.</p>
+ * @method string getFileName() Obtain <p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
+ * @method void setFileName(string $FileName) Set <p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
+ * @method string getParentFolderPath() Obtain <p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
+ * @method void setParentFolderPath(string $ParentFolderPath) Set <p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
+ * @method string getFileType() Obtain <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+ * @method void setFileType(string $FileType) Set <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+ * @method FileConfig getFileConfig() Obtain <p>File running configuration</p>
+ * @method void setFileConfig(FileConfig $FileConfig) Set <p>File running configuration</p>
  * @method string getBundleId() Obtain <p>Bound BundleId. Source: BundleId returned by the ListBundles API</p>
  * @method void setBundleId(string $BundleId) Set <p>Bound BundleId. Source: BundleId returned by the ListBundles API</p>
- * @method string getBundleInfo() Obtain <p>Bound BundleInfo, JSON string</p>
- * @method void setBundleInfo(string $BundleInfo) Set <p>Bound BundleInfo, JSON string</p>
- * @method FileStorage getStorage() Obtain <p>Initial file content. If not passed, default content will be generated based on FileType.</p>
- * @method void setStorage(FileStorage $Storage) Set <p>Initial file content. If not passed, default content will be generated based on FileType.</p>
- * @method boolean getExtractArchive() Obtain Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
- * @method void setExtractArchive(boolean $ExtractArchive) Set Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
+ * @method string getBundleInfo() Obtain <p>Bound BundleInfo, a JSON string</p>
+ * @method void setBundleInfo(string $BundleInfo) Set <p>Bound BundleInfo, a JSON string</p>
+ * @method FileStorage getStorage() Obtain <p>Initial file content. If not specified, default content is generated based on FileType</p>
+ * @method void setStorage(FileStorage $Storage) Set <p>Initial file content. If not specified, default content is generated based on FileType</p>
+ * @method boolean getExtractArchive() Obtain Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
+ * @method void setExtractArchive(boolean $ExtractArchive) Set Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
  */
 class CreateFileRequest extends AbstractModel
 {
@@ -47,22 +47,22 @@ class CreateFileRequest extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var string <p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
+     * @var string <p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
      */
     public $FileName;
 
     /**
-     * @var string <p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
+     * @var string <p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
      */
     public $ParentFolderPath;
 
     /**
-     * @var string <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * @var string <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
      */
     public $FileType;
 
     /**
-     * @var FileConfig <p>File operation configuration.</p>
+     * @var FileConfig <p>File running configuration</p>
      */
     public $FileConfig;
 
@@ -72,30 +72,30 @@ class CreateFileRequest extends AbstractModel
     public $BundleId;
 
     /**
-     * @var string <p>Bound BundleInfo, JSON string</p>
+     * @var string <p>Bound BundleInfo, a JSON string</p>
      */
     public $BundleInfo;
 
     /**
-     * @var FileStorage <p>Initial file content. If not passed, default content will be generated based on FileType.</p>
+     * @var FileStorage <p>Initial file content. If not specified, default content is generated based on FileType</p>
      */
     public $Storage;
 
     /**
-     * @var boolean Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
+     * @var boolean Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
      */
     public $ExtractArchive;
 
     /**
      * @param string $WorkspaceId <p>Workspace ID. Source: WorkspaceId returned by the ListWorkspaces API</p>
-     * @param string $FileName <p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
-     * @param string $ParentFolderPath <p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
-     * @param string $FileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-     * @param FileConfig $FileConfig <p>File operation configuration.</p>
+     * @param string $FileName <p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
+     * @param string $ParentFolderPath <p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
+     * @param string $FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+     * @param FileConfig $FileConfig <p>File running configuration</p>
      * @param string $BundleId <p>Bound BundleId. Source: BundleId returned by the ListBundles API</p>
-     * @param string $BundleInfo <p>Bound BundleInfo, JSON string</p>
-     * @param FileStorage $Storage <p>Initial file content. If not passed, default content will be generated based on FileType.</p>
-     * @param boolean $ExtractArchive Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
+     * @param string $BundleInfo <p>Bound BundleInfo, a JSON string</p>
+     * @param FileStorage $Storage <p>Initial file content. If not specified, default content is generated based on FileType</p>
+     * @param boolean $ExtractArchive Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
      */
     function __construct()
     {

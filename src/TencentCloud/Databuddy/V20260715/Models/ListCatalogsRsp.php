@@ -18,12 +18,12 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * for retrieving the data catalog list
+ * Response for obtaining the data catalog list
  *
  * @method array getItems() Obtain Data catalog list
  * @method void setItems(array $Items) Set Data catalog list
- * @method string getNextPageToken() Obtain Next page pagination token
- * @method void setNextPageToken(string $NextPageToken) Set Next page pagination token
+ * @method string getNextPageToken() Obtain Pagination token for the next page
+ * @method void setNextPageToken(string $NextPageToken) Set Pagination token for the next page
  */
 class ListCatalogsRsp extends AbstractModel
 {
@@ -33,13 +33,13 @@ class ListCatalogsRsp extends AbstractModel
     public $Items;
 
     /**
-     * @var string Next page pagination token
+     * @var string Pagination token for the next page
      */
     public $NextPageToken;
 
     /**
      * @param array $Items Data catalog list
-     * @param string $NextPageToken Next page pagination token
+     * @param string $NextPageToken Pagination token for the next page
      */
     function __construct()
     {

@@ -18,55 +18,55 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * File detail
+ * File details
  *
- * @method string getAppId() Obtain <p>Root account AppId</p>
- * @method void setAppId(string $AppId) Set <p>Root account AppId</p>
+ * @method string getAppId() Obtain <p>Main account AppId</p>
+ * @method void setAppId(string $AppId) Set <p>Main account AppId</p>
  * @method string getWorkspaceId() Obtain <p>Workspace ID</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID</p>
  * @method string getFileId() Obtain <p>File ID</p>
  * @method void setFileId(string $FileId) Set <p>File ID</p>
- * @method string getFileName() Obtain <p>File name, including suffix</p>
- * @method void setFileName(string $FileName) Set <p>File name, including suffix</p>
- * @method string getFileType() Obtain <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
- * @method void setFileType(string $FileType) Set <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
- * @method string getPath() Obtain <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
- * @method void setPath(string $Path) Set <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
- * @method FileConfig getFileConfig() Obtain <p>File operation configuration.</p>
- * @method void setFileConfig(FileConfig $FileConfig) Set <p>File operation configuration.</p>
+ * @method string getFileName() Obtain <p>File name, including the extension</p>
+ * @method void setFileName(string $FileName) Set <p>File name, including the extension</p>
+ * @method string getFileType() Obtain <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+ * @method void setFileType(string $FileType) Set <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+ * @method string getPath() Obtain <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
+ * @method void setPath(string $Path) Set <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
+ * @method FileConfig getFileConfig() Obtain <p>File running configuration</p>
+ * @method void setFileConfig(FileConfig $FileConfig) Set <p>File running configuration</p>
  * @method string getBundleId() Obtain <p>Bound BundleId</p>
  * @method void setBundleId(string $BundleId) Set <p>Bound BundleId</p>
- * @method string getBundleInfo() Obtain <p>Bound BundleInfo, JSON string</p>
- * @method void setBundleInfo(string $BundleInfo) Set <p>Bound BundleInfo, JSON string</p>
+ * @method string getBundleInfo() Obtain <p>Bound BundleInfo, a JSON string</p>
+ * @method void setBundleInfo(string $BundleInfo) Set <p>Bound BundleInfo, a JSON string</p>
  * @method string getStatus() Obtain <p>File status. active=normal, deleted=deleted</p>
  * @method void setStatus(string $Status) Set <p>File status. active=normal, deleted=deleted</p>
- * @method string getOwnerUserName() Obtain <p>File owner userName</p>
- * @method void setOwnerUserName(string $OwnerUserName) Set <p>File owner userName</p>
- * @method string getCreateUserUin() Obtain <p>Creator sub-account Uin.</p>
- * @method void setCreateUserUin(string $CreateUserUin) Set <p>Creator sub-account Uin.</p>
- * @method string getUpdateUserUin() Obtain <p>Last updated by sub-account Uin</p>
- * @method void setUpdateUserUin(string $UpdateUserUin) Set <p>Last updated by sub-account Uin</p>
- * @method string getCreateTime() Obtain <p>Creation time, millisecond-level timestamp</p>
- * @method void setCreateTime(string $CreateTime) Set <p>Creation time, millisecond-level timestamp</p>
- * @method string getUpdateTime() Obtain <p>Latest update time, millisecond-level timestamp</p>
- * @method void setUpdateTime(string $UpdateTime) Set <p>Latest update time, millisecond-level timestamp</p>
- * @method FileStorage getStorage() Obtain <p>File storage information. Content is returned only when the request IncludeContent=true</p>
- * @method void setStorage(FileStorage $Storage) Set <p>File storage information. Content is returned only when the request IncludeContent=true</p>
- * @method string getPermissions() Obtain <p>Permission point list of the current caller for the file</p>
- * @method void setPermissions(string $Permissions) Set <p>Permission point list of the current caller for the file</p>
- * @method boolean getReleaseStatus() Obtain <p>Whether it is released</p>
- * @method void setReleaseStatus(boolean $ReleaseStatus) Set <p>Whether it is released</p>
+ * @method string getOwnerUserName() Obtain <p>Username of the file owner</p>
+ * @method void setOwnerUserName(string $OwnerUserName) Set <p>Username of the file owner</p>
+ * @method string getCreateUserUin() Obtain <p>Creator sub-account Uin</p>
+ * @method void setCreateUserUin(string $CreateUserUin) Set <p>Creator sub-account Uin</p>
+ * @method string getUpdateUserUin() Obtain <p>Uin of the sub-account that last updated the file</p>
+ * @method void setUpdateUserUin(string $UpdateUserUin) Set <p>Uin of the sub-account that last updated the file</p>
+ * @method string getCreateTime() Obtain <p>Creation time, a millisecond timestamp</p>
+ * @method void setCreateTime(string $CreateTime) Set <p>Creation time, a millisecond timestamp</p>
+ * @method string getUpdateTime() Obtain <p>Last update time, a millisecond timestamp</p>
+ * @method void setUpdateTime(string $UpdateTime) Set <p>Last update time, a millisecond timestamp</p>
+ * @method FileStorage getStorage() Obtain <p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
+ * @method void setStorage(FileStorage $Storage) Set <p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
+ * @method string getPermissions() Obtain <p>List of permission points that the current caller has on the file</p>
+ * @method void setPermissions(string $Permissions) Set <p>List of permission points that the current caller has on the file</p>
+ * @method boolean getReleaseStatus() Obtain <p>Whether it is published</p>
+ * @method void setReleaseStatus(boolean $ReleaseStatus) Set <p>Whether it is published</p>
  * @method integer getResourceMode() Obtain <p>Resource mode. 1=distributed, 2=single-node</p>
  * @method void setResourceMode(integer $ResourceMode) Set <p>Resource mode. 1=distributed, 2=single-node</p>
- * @method AsyncOperation getAsyncOperation() Obtain <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
- * @method void setAsyncOperation(AsyncOperation $AsyncOperation) Set <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
- * @method string getVersionId() Obtain <p>Script version ID.</p>
- * @method void setVersionId(string $VersionId) Set <p>Script version ID.</p>
+ * @method AsyncOperation getAsyncOperation() Obtain <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
+ * @method void setAsyncOperation(AsyncOperation $AsyncOperation) Set <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
+ * @method string getVersionId() Obtain <p>Script version ID</p>
+ * @method void setVersionId(string $VersionId) Set <p>Script version ID</p>
  */
 class FileInfo extends AbstractModel
 {
     /**
-     * @var string <p>Root account AppId</p>
+     * @var string <p>Main account AppId</p>
      */
     public $AppId;
 
@@ -81,22 +81,22 @@ class FileInfo extends AbstractModel
     public $FileId;
 
     /**
-     * @var string <p>File name, including suffix</p>
+     * @var string <p>File name, including the extension</p>
      */
     public $FileName;
 
     /**
-     * @var string <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * @var string <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
      */
     public $FileType;
 
     /**
-     * @var string <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
+     * @var string <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
      */
     public $Path;
 
     /**
-     * @var FileConfig <p>File operation configuration.</p>
+     * @var FileConfig <p>File running configuration</p>
      */
     public $FileConfig;
 
@@ -106,7 +106,7 @@ class FileInfo extends AbstractModel
     public $BundleId;
 
     /**
-     * @var string <p>Bound BundleInfo, JSON string</p>
+     * @var string <p>Bound BundleInfo, a JSON string</p>
      */
     public $BundleInfo;
 
@@ -116,42 +116,42 @@ class FileInfo extends AbstractModel
     public $Status;
 
     /**
-     * @var string <p>File owner userName</p>
+     * @var string <p>Username of the file owner</p>
      */
     public $OwnerUserName;
 
     /**
-     * @var string <p>Creator sub-account Uin.</p>
+     * @var string <p>Creator sub-account Uin</p>
      */
     public $CreateUserUin;
 
     /**
-     * @var string <p>Last updated by sub-account Uin</p>
+     * @var string <p>Uin of the sub-account that last updated the file</p>
      */
     public $UpdateUserUin;
 
     /**
-     * @var string <p>Creation time, millisecond-level timestamp</p>
+     * @var string <p>Creation time, a millisecond timestamp</p>
      */
     public $CreateTime;
 
     /**
-     * @var string <p>Latest update time, millisecond-level timestamp</p>
+     * @var string <p>Last update time, a millisecond timestamp</p>
      */
     public $UpdateTime;
 
     /**
-     * @var FileStorage <p>File storage information. Content is returned only when the request IncludeContent=true</p>
+     * @var FileStorage <p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
      */
     public $Storage;
 
     /**
-     * @var string <p>Permission point list of the current caller for the file</p>
+     * @var string <p>List of permission points that the current caller has on the file</p>
      */
     public $Permissions;
 
     /**
-     * @var boolean <p>Whether it is released</p>
+     * @var boolean <p>Whether it is published</p>
      */
     public $ReleaseStatus;
 
@@ -161,37 +161,37 @@ class FileInfo extends AbstractModel
     public $ResourceMode;
 
     /**
-     * @var AsyncOperation <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
+     * @var AsyncOperation <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
      */
     public $AsyncOperation;
 
     /**
-     * @var string <p>Script version ID.</p>
+     * @var string <p>Script version ID</p>
      */
     public $VersionId;
 
     /**
-     * @param string $AppId <p>Root account AppId</p>
+     * @param string $AppId <p>Main account AppId</p>
      * @param string $WorkspaceId <p>Workspace ID</p>
      * @param string $FileId <p>File ID</p>
-     * @param string $FileName <p>File name, including suffix</p>
-     * @param string $FileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-     * @param string $Path <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
-     * @param FileConfig $FileConfig <p>File operation configuration.</p>
+     * @param string $FileName <p>File name, including the extension</p>
+     * @param string $FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+     * @param string $Path <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
+     * @param FileConfig $FileConfig <p>File running configuration</p>
      * @param string $BundleId <p>Bound BundleId</p>
-     * @param string $BundleInfo <p>Bound BundleInfo, JSON string</p>
+     * @param string $BundleInfo <p>Bound BundleInfo, a JSON string</p>
      * @param string $Status <p>File status. active=normal, deleted=deleted</p>
-     * @param string $OwnerUserName <p>File owner userName</p>
-     * @param string $CreateUserUin <p>Creator sub-account Uin.</p>
-     * @param string $UpdateUserUin <p>Last updated by sub-account Uin</p>
-     * @param string $CreateTime <p>Creation time, millisecond-level timestamp</p>
-     * @param string $UpdateTime <p>Latest update time, millisecond-level timestamp</p>
-     * @param FileStorage $Storage <p>File storage information. Content is returned only when the request IncludeContent=true</p>
-     * @param string $Permissions <p>Permission point list of the current caller for the file</p>
-     * @param boolean $ReleaseStatus <p>Whether it is released</p>
+     * @param string $OwnerUserName <p>Username of the file owner</p>
+     * @param string $CreateUserUin <p>Creator sub-account Uin</p>
+     * @param string $UpdateUserUin <p>Uin of the sub-account that last updated the file</p>
+     * @param string $CreateTime <p>Creation time, a millisecond timestamp</p>
+     * @param string $UpdateTime <p>Last update time, a millisecond timestamp</p>
+     * @param FileStorage $Storage <p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
+     * @param string $Permissions <p>List of permission points that the current caller has on the file</p>
+     * @param boolean $ReleaseStatus <p>Whether it is published</p>
      * @param integer $ResourceMode <p>Resource mode. 1=distributed, 2=single-node</p>
-     * @param AsyncOperation $AsyncOperation <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
-     * @param string $VersionId <p>Script version ID.</p>
+     * @param AsyncOperation $AsyncOperation <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
+     * @param string $VersionId <p>Script version ID</p>
      */
     function __construct()
     {

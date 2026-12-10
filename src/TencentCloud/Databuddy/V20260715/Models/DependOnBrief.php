@@ -18,17 +18,17 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Brief information of task dependency
+ * Brief information of task dependencies.
  *
- * @method string getTaskId() Obtain Task ID, which can be obtained through the ListWorkflowTasks API.
- * @method void setTaskId(string $TaskId) Set Task ID, which can be obtained through the ListWorkflowTasks API.
+ * @method string getTaskId() Obtain Task ID, which can be obtained through ListWorkflowTasks.
+ * @method void setTaskId(string $TaskId) Set Task ID, which can be obtained through ListWorkflowTasks.
  * @method string getTaskName() Obtain Task name.
  * @method void setTaskName(string $TaskName) Set Task name.
  */
 class DependOnBrief extends AbstractModel
 {
     /**
-     * @var string Task ID, which can be obtained through the ListWorkflowTasks API.
+     * @var string Task ID, which can be obtained through ListWorkflowTasks.
      */
     public $TaskId;
 
@@ -38,7 +38,7 @@ class DependOnBrief extends AbstractModel
     public $TaskName;
 
     /**
-     * @param string $TaskId Task ID, which can be obtained through the ListWorkflowTasks API.
+     * @param string $TaskId Task ID, which can be obtained through ListWorkflowTasks.
      * @param string $TaskName Task name.
      */
     function __construct()

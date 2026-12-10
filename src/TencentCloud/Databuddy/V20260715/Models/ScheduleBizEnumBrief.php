@@ -18,36 +18,36 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Enumeration item statistics (such as quantity distribution of running states and error codes)
+ * Enumeration item statistics (such as the quantity distribution of running statuses and error codes)
  *
- * @method string getLabelKey() Obtain Enumerate tag keys
- * @method void setLabelKey(string $LabelKey) Set Enumerate tag keys
- * @method string getLabelValue() Obtain Enumerate tag values.
- * @method void setLabelValue(string $LabelValue) Set Enumerate tag values.
- * @method integer getCount() Obtain Statistical quantity of enumeration items
- * @method void setCount(integer $Count) Set Statistical quantity of enumeration items
+ * @method string getLabelKey() Obtain Enumeration tag key
+ * @method void setLabelKey(string $LabelKey) Set Enumeration tag key
+ * @method string getLabelValue() Obtain Enumeration tag value
+ * @method void setLabelValue(string $LabelValue) Set Enumeration tag value
+ * @method integer getCount() Obtain Number of enumeration item statistics
+ * @method void setCount(integer $Count) Set Number of enumeration item statistics
  */
 class ScheduleBizEnumBrief extends AbstractModel
 {
     /**
-     * @var string Enumerate tag keys
+     * @var string Enumeration tag key
      */
     public $LabelKey;
 
     /**
-     * @var string Enumerate tag values.
+     * @var string Enumeration tag value
      */
     public $LabelValue;
 
     /**
-     * @var integer Statistical quantity of enumeration items
+     * @var integer Number of enumeration item statistics
      */
     public $Count;
 
     /**
-     * @param string $LabelKey Enumerate tag keys
-     * @param string $LabelValue Enumerate tag values.
-     * @param integer $Count Statistical quantity of enumeration items
+     * @param string $LabelKey Enumeration tag key
+     * @param string $LabelValue Enumeration tag value
+     * @param integer $Count Number of enumeration item statistics
      */
     function __construct()
     {

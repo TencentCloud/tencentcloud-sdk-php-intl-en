@@ -18,79 +18,81 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Workflow running information
+ * Workflow run information
  *
- * @method string getAppId() Obtain <p>Root account ID</p>
- * @method void setAppId(string $AppId) Set <p>Root account ID</p>
+ * @method string getAppId() Obtain <p>Main account ID</p>
+ * @method void setAppId(string $AppId) Set <p>Main account ID</p>
  * @method string getWorkflowName() Obtain <p>Workflow name</p>
  * @method void setWorkflowName(string $WorkflowName) Set <p>Workflow name</p>
  * @method string getWorkflowId() Obtain <p>Workflow ID</p>
  * @method void setWorkflowId(string $WorkflowId) Set <p>Workflow ID</p>
- * @method string getWorkflowRunId() Obtain <p>Workflow running ID</p>
- * @method void setWorkflowRunId(string $WorkflowRunId) Set <p>Workflow running ID</p>
+ * @method string getWorkflowRunId() Obtain <p>Workflow run ID</p>
+ * @method void setWorkflowRunId(string $WorkflowRunId) Set <p>Workflow run ID</p>
  * @method string getWorkspaceId() Obtain <p>Workspace ID</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID</p>
- * @method string getTriggerType() Obtain <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
- * @method void setTriggerType(string $TriggerType) Set <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
- * @method string getRunStartTime() Obtain <p>Start time in milliseconds.</p>
- * @method void setRunStartTime(string $RunStartTime) Set <p>Start time in milliseconds.</p>
- * @method string getPendingStartTime() Obtain <p>Start time of the pending state, unit: timestamp in milliseconds</p>
- * @method void setPendingStartTime(string $PendingStartTime) Set <p>Start time of the pending state, unit: timestamp in milliseconds</p>
- * @method string getQueueStartTime() Obtain <p>queue status start time, unit: timestamp in milliseconds</p>
- * @method void setQueueStartTime(string $QueueStartTime) Set <p>queue status start time, unit: timestamp in milliseconds</p>
- * @method string getRunEndTime() Obtain <p>Running end time, unit: timestamp in milliseconds</p>
- * @method void setRunEndTime(string $RunEndTime) Set <p>Running end time, unit: timestamp in milliseconds</p>
- * @method string getEndTime() Obtain <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
- * @method void setEndTime(string $EndTime) Set <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
- * @method string getRunCostTime() Obtain <p>Running time, unit: seconds</p>
- * @method void setRunCostTime(string $RunCostTime) Set <p>Running time, unit: seconds</p>
- * @method string getQueueCostTime() Obtain <p>Concurrency queue time, in seconds</p>
- * @method void setQueueCostTime(string $QueueCostTime) Set <p>Concurrency queue time, in seconds</p>
- * @method string getPendingCostTime() Obtain <p>Time spent waiting for resources, in seconds</p>
- * @method void setPendingCostTime(string $PendingCostTime) Set <p>Time spent waiting for resources, in seconds</p>
- * @method string getRunState() Obtain <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
- * @method void setRunState(string $RunState) Set <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
- * @method array getResourceGroupIds() Obtain <p>Computational resource (resource group ID set of the task)</p>
- * @method void setResourceGroupIds(array $ResourceGroupIds) Set <p>Computational resource (resource group ID set of the task)</p>
- * @method string getRunUserUin() Obtain <p>Running user UIN</p>
- * @method void setRunUserUin(string $RunUserUin) Set <p>Running user UIN</p>
- * @method string getRunUserName() Obtain <p>Username for operation</p>
- * @method void setRunUserName(string $RunUserName) Set <p>Username for operation</p>
- * @method string getErrorCodeString() Obtain <p>Error code</p>
- * @method void setErrorCodeString(string $ErrorCodeString) Set <p>Error code</p>
- * @method string getWorkflowParams() Obtain <p>Running parameter</p>
- * @method void setWorkflowParams(string $WorkflowParams) Set <p>Running parameter</p>
- * @method string getWorkflowVersionId() Obtain <p>Workflow version ID</p>
- * @method void setWorkflowVersionId(string $WorkflowVersionId) Set <p>Workflow version ID</p>
- * @method boolean getSupportRerun() Obtain <p>Whether rerunning is supported for the current workflow</p>
- * @method void setSupportRerun(boolean $SupportRerun) Set <p>Whether rerunning is supported for the current workflow</p>
- * @method string getCreateTime() Obtain <p>Workflow run creation time. Unit: millisecond timestamp</p>
- * @method void setCreateTime(string $CreateTime) Set <p>Workflow run creation time. Unit: millisecond timestamp</p>
+ * @method string getTriggerType() Obtain <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
+ * @method void setTriggerType(string $TriggerType) Set <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
+ * @method string getRunStartTime() Obtain <p>Run start time, in milliseconds timestamp.</p>
+ * @method void setRunStartTime(string $RunStartTime) Set <p>Run start time, in milliseconds timestamp.</p>
+ * @method string getPendingStartTime() Obtain <p>Start time of the pending state, in milliseconds timestamp.</p>
+ * @method void setPendingStartTime(string $PendingStartTime) Set <p>Start time of the pending state, in milliseconds timestamp.</p>
+ * @method string getQueueStartTime() Obtain <p>Start time of the queue state, in milliseconds timestamp.</p>
+ * @method void setQueueStartTime(string $QueueStartTime) Set <p>Start time of the queue state, in milliseconds timestamp.</p>
+ * @method string getRunEndTime() Obtain <p>Run end time, in milliseconds timestamp.</p>
+ * @method void setRunEndTime(string $RunEndTime) Set <p>Run end time, in milliseconds timestamp.</p>
+ * @method string getEndTime() Obtain <p>Time when the run enters the final state, in milliseconds timestamp.</p>
+ * @method void setEndTime(string $EndTime) Set <p>Time when the run enters the final state, in milliseconds timestamp.</p>
+ * @method string getRunCostTime() Obtain <p>Run duration, in seconds.</p>
+ * @method void setRunCostTime(string $RunCostTime) Set <p>Run duration, in seconds.</p>
+ * @method string getQueueCostTime() Obtain <p>Time spent in concurrent queue, in seconds.</p>
+ * @method void setQueueCostTime(string $QueueCostTime) Set <p>Time spent in concurrent queue, in seconds.</p>
+ * @method string getPendingCostTime() Obtain <p>Time spent waiting for resources, in seconds.</p>
+ * @method void setPendingCostTime(string $PendingCostTime) Set <p>Time spent waiting for resources, in seconds.</p>
+ * @method string getRunState() Obtain <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
+ * @method void setRunState(string $RunState) Set <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
+ * @method array getResourceGroupIds() Obtain <p>Compute resources (set of resource group IDs for the task).</p>
+ * @method void setResourceGroupIds(array $ResourceGroupIds) Set <p>Compute resources (set of resource group IDs for the task).</p>
+ * @method string getRunUserUin() Obtain <p>UIN of the user who runs the task.</p>
+ * @method void setRunUserUin(string $RunUserUin) Set <p>UIN of the user who runs the task.</p>
+ * @method string getRunUserName() Obtain <p>Name of the user who runs the task.</p>
+ * @method void setRunUserName(string $RunUserName) Set <p>Name of the user who runs the task.</p>
+ * @method string getErrorCodeString() Obtain <p>Error code.</p>
+ * @method void setErrorCodeString(string $ErrorCodeString) Set <p>Error code.</p>
+ * @method string getWorkflowParams() Obtain <p>Run parameters.</p>
+ * @method void setWorkflowParams(string $WorkflowParams) Set <p>Run parameters.</p>
+ * @method string getWorkflowVersionId() Obtain <p>Workflow version ID.</p>
+ * @method void setWorkflowVersionId(string $WorkflowVersionId) Set <p>Workflow version ID.</p>
+ * @method boolean getSupportRerun() Obtain <p>Indicates whether the current workflow supports rerun.</p>
+ * @method void setSupportRerun(boolean $SupportRerun) Set <p>Indicates whether the current workflow supports rerun.</p>
+ * @method string getCreateTime() Obtain <p>Creation time of the workflow run, in milliseconds timestamp.</p>
+ * @method void setCreateTime(string $CreateTime) Set <p>Creation time of the workflow run, in milliseconds timestamp.</p>
  * @method integer getRerunTimes() Obtain <p>Number of reruns.</p>
  * @method void setRerunTimes(integer $RerunTimes) Set <p>Number of reruns.</p>
- * @method array getSelectedTaskIds() Obtain <p>Task scope in operation, Task ID list</p>
- * @method void setSelectedTaskIds(array $SelectedTaskIds) Set <p>Task scope in operation, Task ID list</p>
- * @method array getResourceGroupInfoList() Obtain <p>Resource group information list.</p>
- * @method void setResourceGroupInfoList(array $ResourceGroupInfoList) Set <p>Resource group information list.</p>
+ * @method array getSelectedTaskIds() Obtain <p>Task scope of the run, which is a list of task IDs.</p>
+ * @method void setSelectedTaskIds(array $SelectedTaskIds) Set <p>Task scope of the run, which is a list of task IDs.</p>
+ * @method array getResourceGroupInfoList() Obtain <p>List of resource group information.</p>
+ * @method void setResourceGroupInfoList(array $ResourceGroupInfoList) Set <p>List of resource group information.</p>
  * @method array getLabelList() Obtain <p>Tag list.</p>
  * @method void setLabelList(array $LabelList) Set <p>Tag list.</p>
- * @method string getParentWorkflowRunId() Obtain <p>Parent workflow running ID [unique to nested workflow triggers]</p>
- * @method void setParentWorkflowRunId(string $ParentWorkflowRunId) Set <p>Parent workflow running ID [unique to nested workflow triggers]</p>
- * @method string getParentWorkflowTaskRunId() Obtain <p>Parent workflow task running ID [unique to nested workflow triggers]</p>
- * @method void setParentWorkflowTaskRunId(string $ParentWorkflowTaskRunId) Set <p>Parent workflow task running ID [unique to nested workflow triggers]</p>
- * @method string getParentWorkflowTaskRunName() Obtain <p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
- * @method void setParentWorkflowTaskRunName(string $ParentWorkflowTaskRunName) Set <p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
- * @method string getPermission() Obtain <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
- * @method void setPermission(string $Permission) Set <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
- * @method array getAdvancedParameters() Obtain <p>Parameters filled in by the user during advanced execution of the workflow</p>
- * @method void setAdvancedParameters(array $AdvancedParameters) Set <p>Parameters filled in by the user during advanced execution of the workflow</p>
- * @method string getScheduledTime() Obtain <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
- * @method void setScheduledTime(string $ScheduledTime) Set <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
+ * @method string getParentWorkflowRunId() Obtain <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
+ * @method void setParentWorkflowRunId(string $ParentWorkflowRunId) Set <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
+ * @method string getParentWorkflowTaskRunId() Obtain <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
+ * @method void setParentWorkflowTaskRunId(string $ParentWorkflowTaskRunId) Set <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
+ * @method string getParentWorkflowTaskRunName() Obtain <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
+ * @method void setParentWorkflowTaskRunName(string $ParentWorkflowTaskRunName) Set <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
+ * @method string getPermission() Obtain <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
+ * @method void setPermission(string $Permission) Set <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
+ * @method array getAdvancedParameters() Obtain <p>Parameters entered by the user during advanced workflow runtime.</p>
+ * @method void setAdvancedParameters(array $AdvancedParameters) Set <p>Parameters entered by the user during advanced workflow runtime.</p>
+ * @method string getScheduledTime() Obtain <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
+ * @method void setScheduledTime(string $ScheduledTime) Set <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
+ * @method FileArrivalConfig getFileArrivalConfig() Obtain <p>Configuration of the file arrival method for workflow scheduling.</p>
+ * @method void setFileArrivalConfig(FileArrivalConfig $FileArrivalConfig) Set <p>Configuration of the file arrival method for workflow scheduling.</p>
  */
 class WorkflowRun extends AbstractModel
 {
     /**
-     * @var string <p>Root account ID</p>
+     * @var string <p>Main account ID</p>
      */
     public $AppId;
 
@@ -105,7 +107,7 @@ class WorkflowRun extends AbstractModel
     public $WorkflowId;
 
     /**
-     * @var string <p>Workflow running ID</p>
+     * @var string <p>Workflow run ID</p>
      */
     public $WorkflowRunId;
 
@@ -115,92 +117,92 @@ class WorkflowRun extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var string <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
+     * @var string <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
      */
     public $TriggerType;
 
     /**
-     * @var string <p>Start time in milliseconds.</p>
+     * @var string <p>Run start time, in milliseconds timestamp.</p>
      */
     public $RunStartTime;
 
     /**
-     * @var string <p>Start time of the pending state, unit: timestamp in milliseconds</p>
+     * @var string <p>Start time of the pending state, in milliseconds timestamp.</p>
      */
     public $PendingStartTime;
 
     /**
-     * @var string <p>queue status start time, unit: timestamp in milliseconds</p>
+     * @var string <p>Start time of the queue state, in milliseconds timestamp.</p>
      */
     public $QueueStartTime;
 
     /**
-     * @var string <p>Running end time, unit: timestamp in milliseconds</p>
+     * @var string <p>Run end time, in milliseconds timestamp.</p>
      */
     public $RunEndTime;
 
     /**
-     * @var string <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
+     * @var string <p>Time when the run enters the final state, in milliseconds timestamp.</p>
      */
     public $EndTime;
 
     /**
-     * @var string <p>Running time, unit: seconds</p>
+     * @var string <p>Run duration, in seconds.</p>
      */
     public $RunCostTime;
 
     /**
-     * @var string <p>Concurrency queue time, in seconds</p>
+     * @var string <p>Time spent in concurrent queue, in seconds.</p>
      */
     public $QueueCostTime;
 
     /**
-     * @var string <p>Time spent waiting for resources, in seconds</p>
+     * @var string <p>Time spent waiting for resources, in seconds.</p>
      */
     public $PendingCostTime;
 
     /**
-     * @var string <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+     * @var string <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
      */
     public $RunState;
 
     /**
-     * @var array <p>Computational resource (resource group ID set of the task)</p>
+     * @var array <p>Compute resources (set of resource group IDs for the task).</p>
      */
     public $ResourceGroupIds;
 
     /**
-     * @var string <p>Running user UIN</p>
+     * @var string <p>UIN of the user who runs the task.</p>
      */
     public $RunUserUin;
 
     /**
-     * @var string <p>Username for operation</p>
+     * @var string <p>Name of the user who runs the task.</p>
      */
     public $RunUserName;
 
     /**
-     * @var string <p>Error code</p>
+     * @var string <p>Error code.</p>
      */
     public $ErrorCodeString;
 
     /**
-     * @var string <p>Running parameter</p>
+     * @var string <p>Run parameters.</p>
      */
     public $WorkflowParams;
 
     /**
-     * @var string <p>Workflow version ID</p>
+     * @var string <p>Workflow version ID.</p>
      */
     public $WorkflowVersionId;
 
     /**
-     * @var boolean <p>Whether rerunning is supported for the current workflow</p>
+     * @var boolean <p>Indicates whether the current workflow supports rerun.</p>
      */
     public $SupportRerun;
 
     /**
-     * @var string <p>Workflow run creation time. Unit: millisecond timestamp</p>
+     * @var string <p>Creation time of the workflow run, in milliseconds timestamp.</p>
      */
     public $CreateTime;
 
@@ -210,12 +212,12 @@ class WorkflowRun extends AbstractModel
     public $RerunTimes;
 
     /**
-     * @var array <p>Task scope in operation, Task ID list</p>
+     * @var array <p>Task scope of the run, which is a list of task IDs.</p>
      */
     public $SelectedTaskIds;
 
     /**
-     * @var array <p>Resource group information list.</p>
+     * @var array <p>List of resource group information.</p>
      */
     public $ResourceGroupInfoList;
 
@@ -225,69 +227,75 @@ class WorkflowRun extends AbstractModel
     public $LabelList;
 
     /**
-     * @var string <p>Parent workflow running ID [unique to nested workflow triggers]</p>
+     * @var string <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
      */
     public $ParentWorkflowRunId;
 
     /**
-     * @var string <p>Parent workflow task running ID [unique to nested workflow triggers]</p>
+     * @var string <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
      */
     public $ParentWorkflowTaskRunId;
 
     /**
-     * @var string <p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
+     * @var string <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
      */
     public $ParentWorkflowTaskRunName;
 
     /**
-     * @var string <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+     * @var string <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
      */
     public $Permission;
 
     /**
-     * @var array <p>Parameters filled in by the user during advanced execution of the workflow</p>
+     * @var array <p>Parameters entered by the user during advanced workflow runtime.</p>
      */
     public $AdvancedParameters;
 
     /**
-     * @var string <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
+     * @var string <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
      */
     public $ScheduledTime;
 
     /**
-     * @param string $AppId <p>Root account ID</p>
+     * @var FileArrivalConfig <p>Configuration of the file arrival method for workflow scheduling.</p>
+     */
+    public $FileArrivalConfig;
+
+    /**
+     * @param string $AppId <p>Main account ID</p>
      * @param string $WorkflowName <p>Workflow name</p>
      * @param string $WorkflowId <p>Workflow ID</p>
-     * @param string $WorkflowRunId <p>Workflow running ID</p>
+     * @param string $WorkflowRunId <p>Workflow run ID</p>
      * @param string $WorkspaceId <p>Workspace ID</p>
-     * @param string $TriggerType <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
-     * @param string $RunStartTime <p>Start time in milliseconds.</p>
-     * @param string $PendingStartTime <p>Start time of the pending state, unit: timestamp in milliseconds</p>
-     * @param string $QueueStartTime <p>queue status start time, unit: timestamp in milliseconds</p>
-     * @param string $RunEndTime <p>Running end time, unit: timestamp in milliseconds</p>
-     * @param string $EndTime <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
-     * @param string $RunCostTime <p>Running time, unit: seconds</p>
-     * @param string $QueueCostTime <p>Concurrency queue time, in seconds</p>
-     * @param string $PendingCostTime <p>Time spent waiting for resources, in seconds</p>
-     * @param string $RunState <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
-     * @param array $ResourceGroupIds <p>Computational resource (resource group ID set of the task)</p>
-     * @param string $RunUserUin <p>Running user UIN</p>
-     * @param string $RunUserName <p>Username for operation</p>
-     * @param string $ErrorCodeString <p>Error code</p>
-     * @param string $WorkflowParams <p>Running parameter</p>
-     * @param string $WorkflowVersionId <p>Workflow version ID</p>
-     * @param boolean $SupportRerun <p>Whether rerunning is supported for the current workflow</p>
-     * @param string $CreateTime <p>Workflow run creation time. Unit: millisecond timestamp</p>
+     * @param string $TriggerType <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
+     * @param string $RunStartTime <p>Run start time, in milliseconds timestamp.</p>
+     * @param string $PendingStartTime <p>Start time of the pending state, in milliseconds timestamp.</p>
+     * @param string $QueueStartTime <p>Start time of the queue state, in milliseconds timestamp.</p>
+     * @param string $RunEndTime <p>Run end time, in milliseconds timestamp.</p>
+     * @param string $EndTime <p>Time when the run enters the final state, in milliseconds timestamp.</p>
+     * @param string $RunCostTime <p>Run duration, in seconds.</p>
+     * @param string $QueueCostTime <p>Time spent in concurrent queue, in seconds.</p>
+     * @param string $PendingCostTime <p>Time spent waiting for resources, in seconds.</p>
+     * @param string $RunState <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
+     * @param array $ResourceGroupIds <p>Compute resources (set of resource group IDs for the task).</p>
+     * @param string $RunUserUin <p>UIN of the user who runs the task.</p>
+     * @param string $RunUserName <p>Name of the user who runs the task.</p>
+     * @param string $ErrorCodeString <p>Error code.</p>
+     * @param string $WorkflowParams <p>Run parameters.</p>
+     * @param string $WorkflowVersionId <p>Workflow version ID.</p>
+     * @param boolean $SupportRerun <p>Indicates whether the current workflow supports rerun.</p>
+     * @param string $CreateTime <p>Creation time of the workflow run, in milliseconds timestamp.</p>
      * @param integer $RerunTimes <p>Number of reruns.</p>
-     * @param array $SelectedTaskIds <p>Task scope in operation, Task ID list</p>
-     * @param array $ResourceGroupInfoList <p>Resource group information list.</p>
+     * @param array $SelectedTaskIds <p>Task scope of the run, which is a list of task IDs.</p>
+     * @param array $ResourceGroupInfoList <p>List of resource group information.</p>
      * @param array $LabelList <p>Tag list.</p>
-     * @param string $ParentWorkflowRunId <p>Parent workflow running ID [unique to nested workflow triggers]</p>
-     * @param string $ParentWorkflowTaskRunId <p>Parent workflow task running ID [unique to nested workflow triggers]</p>
-     * @param string $ParentWorkflowTaskRunName <p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
-     * @param string $Permission <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
-     * @param array $AdvancedParameters <p>Parameters filled in by the user during advanced execution of the workflow</p>
-     * @param string $ScheduledTime <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
+     * @param string $ParentWorkflowRunId <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
+     * @param string $ParentWorkflowTaskRunId <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
+     * @param string $ParentWorkflowTaskRunName <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
+     * @param string $Permission <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
+     * @param array $AdvancedParameters <p>Parameters entered by the user during advanced workflow runtime.</p>
+     * @param string $ScheduledTime <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
+     * @param FileArrivalConfig $FileArrivalConfig <p>Configuration of the file arrival method for workflow scheduling.</p>
      */
     function __construct()
     {
@@ -447,6 +455,11 @@ class WorkflowRun extends AbstractModel
 
         if (array_key_exists("ScheduledTime",$param) and $param["ScheduledTime"] !== null) {
             $this->ScheduledTime = $param["ScheduledTime"];
+        }
+
+        if (array_key_exists("FileArrivalConfig",$param) and $param["FileArrivalConfig"] !== null) {
+            $this->FileArrivalConfig = new FileArrivalConfig();
+            $this->FileArrivalConfig->deserialize($param["FileArrivalConfig"]);
         }
     }
 }

@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getWorkspaceId() Obtain <p>Workspace ID</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID</p>
- * @method string getWorkspaceName() Obtain <p>Workspace name. max_len=128</p>
- * @method void setWorkspaceName(string $WorkspaceName) Set <p>Workspace name. max_len=128</p>
+ * @method string getWorkspaceName() Obtain <p>Workspace name, max_len=128</p>
+ * @method void setWorkspaceName(string $WorkspaceName) Set <p>Workspace name, max_len=128</p>
  * @method string getDescription() Obtain <p>Workspace description, max_len=300</p>
  * @method void setDescription(string $Description) Set <p>Workspace description, max_len=300</p>
  */
@@ -35,7 +35,7 @@ class UpdateWorkspaceRequest extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var string <p>Workspace name. max_len=128</p>
+     * @var string <p>Workspace name, max_len=128</p>
      */
     public $WorkspaceName;
 
@@ -46,7 +46,7 @@ class UpdateWorkspaceRequest extends AbstractModel
 
     /**
      * @param string $WorkspaceId <p>Workspace ID</p>
-     * @param string $WorkspaceName <p>Workspace name. max_len=128</p>
+     * @param string $WorkspaceName <p>Workspace name, max_len=128</p>
      * @param string $Description <p>Workspace description, max_len=300</p>
      */
     function __construct()

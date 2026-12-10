@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteConsoleGroups request structure.
  *
- * @method array getGroupIds() Obtain List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
- * @method void setGroupIds(array $GroupIds) Set List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
+ * @method array getGroupIds() Obtain List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
+ * @method void setGroupIds(array $GroupIds) Set List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
  */
 class DeleteConsoleGroupsRequest extends AbstractModel
 {
     /**
-     * @var array List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
+     * @var array List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
      */
     public $GroupIds;
 
     /**
-     * @param array $GroupIds List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
+     * @param array $GroupIds List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
      */
     function __construct()
     {

@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RemoveConsoleUsers request structure.
  *
- * @method array getUserUins() Obtain <p>Required. List of user UINs to be removed, up to 10 at a time</p>
- * @method void setUserUins(array $UserUins) Set <p>Required. List of user UINs to be removed, up to 10 at a time</p>
+ * @method array getUserUins() Obtain <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
+ * @method void setUserUins(array $UserUins) Set <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
  */
 class RemoveConsoleUsersRequest extends AbstractModel
 {
     /**
-     * @var array <p>Required. List of user UINs to be removed, up to 10 at a time</p>
+     * @var array <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
      */
     public $UserUins;
 
     /**
-     * @param array $UserUins <p>Required. List of user UINs to be removed, up to 10 at a time</p>
+     * @param array $UserUins <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
      */
     function __construct()
     {

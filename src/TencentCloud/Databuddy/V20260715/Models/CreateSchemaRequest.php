@@ -24,14 +24,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCatalogName(string $CatalogName) Set catalog name
  * @method string getName() Obtain Schema name
  * @method void setName(string $Name) Set Schema name
- * @method string getWorkspaceId() Obtain Unique id of the workspace where the call is made
- * @method void setWorkspaceId(string $WorkspaceId) Set Unique id of the workspace where the call is made
- * @method string getComment() Obtain Description
- * @method void setComment(string $Comment) Set Description
- * @method string getConnectionId() Obtain Data source connection ID. This parameter is optional (an additional field in the fusion edition). The analytical edition catalog does not support creating schemas. If a non-empty value is imported, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
- * @method void setConnectionId(string $ConnectionId) Set Data source connection ID. This parameter is optional (an additional field in the fusion edition). The analytical edition catalog does not support creating schemas. If a non-empty value is imported, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
- * @method string getCatalogSource() Obtain Data catalog source. Selectable (additional fields added in Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
- * @method void setCatalogSource(string $CatalogSource) Set Data catalog source. Selectable (additional fields added in Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+ * @method string getWorkspaceId() Obtain Unique id of the workspace where the call is made.
+ * @method void setWorkspaceId(string $WorkspaceId) Set Unique id of the workspace where the call is made.
+ * @method string getComment() Obtain Description.
+ * @method void setComment(string $Comment) Set Description.
+ * @method string getConnectionId() Obtain Data source connection ID. Optional (new field in the integrated edition). The analytics edition catalog does not support schema creation. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
+ * @method void setConnectionId(string $ConnectionId) Set Data source connection ID. Optional (new field in the integrated edition). The analytics edition catalog does not support schema creation. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
+ * @method string getCatalogSource() Obtain Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analytics edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
+ * @method void setCatalogSource(string $CatalogSource) Set Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analytics edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
  */
 class CreateSchemaRequest extends AbstractModel
 {
@@ -46,32 +46,32 @@ class CreateSchemaRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var string Unique id of the workspace where the call is made
+     * @var string Unique id of the workspace where the call is made.
      */
     public $WorkspaceId;
 
     /**
-     * @var string Description
+     * @var string Description.
      */
     public $Comment;
 
     /**
-     * @var string Data source connection ID. This parameter is optional (an additional field in the fusion edition). The analytical edition catalog does not support creating schemas. If a non-empty value is imported, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
+     * @var string Data source connection ID. Optional (new field in the integrated edition). The analytics edition catalog does not support schema creation. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
      */
     public $ConnectionId;
 
     /**
-     * @var string Data catalog source. Selectable (additional fields added in Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+     * @var string Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analytics edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
      */
     public $CatalogSource;
 
     /**
      * @param string $CatalogName catalog name
      * @param string $Name Schema name
-     * @param string $WorkspaceId Unique id of the workspace where the call is made
-     * @param string $Comment Description
-     * @param string $ConnectionId Data source connection ID. This parameter is optional (an additional field in the fusion edition). The analytical edition catalog does not support creating schemas. If a non-empty value is imported, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
-     * @param string $CatalogSource Data catalog source. Selectable (additional fields added in Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+     * @param string $WorkspaceId Unique id of the workspace where the call is made.
+     * @param string $Comment Description.
+     * @param string $ConnectionId Data source connection ID. Optional (new field in the integrated edition). The analytics edition catalog does not support schema creation. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
+     * @param string $CatalogSource Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analytics edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
      */
     function __construct()
     {

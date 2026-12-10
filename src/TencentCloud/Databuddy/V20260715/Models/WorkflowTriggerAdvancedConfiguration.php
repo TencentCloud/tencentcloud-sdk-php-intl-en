@@ -18,20 +18,20 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Workflow scheduling advanced configuration.
+ * Advanced configuration for workflow scheduling.
  *
- * @method string getTaskRetryMode() Obtain <p>Retry mode for all tasks under the workflow. Valid only when TriggerMode is CONTINUE_RUN.</p><p>Enumeration values:</p><ul><li>onFailure: automatic retry on failure</li><li>never: do not retry</li></ul>
- * @method void setTaskRetryMode(string $TaskRetryMode) Set <p>Retry mode for all tasks under the workflow. Valid only when TriggerMode is CONTINUE_RUN.</p><p>Enumeration values:</p><ul><li>onFailure: automatic retry on failure</li><li>never: do not retry</li></ul>
+ * @method string getTaskRetryMode() Obtain <p>&lt;p&gt;Retry mode for all tasks in the workflow. It is valid only when TriggerMode is CONTINUE_RUN.</p><p>Valid values:</p><ul><li>onFailure: automatically retries on failure</li><li>never: never retries</li></ul>
+ * @method void setTaskRetryMode(string $TaskRetryMode) Set <p>&lt;p&gt;Retry mode for all tasks in the workflow. It is valid only when TriggerMode is CONTINUE_RUN.</p><p>Valid values:</p><ul><li>onFailure: automatically retries on failure</li><li>never: never retries</li></ul>
  */
 class WorkflowTriggerAdvancedConfiguration extends AbstractModel
 {
     /**
-     * @var string <p>Retry mode for all tasks under the workflow. Valid only when TriggerMode is CONTINUE_RUN.</p><p>Enumeration values:</p><ul><li>onFailure: automatic retry on failure</li><li>never: do not retry</li></ul>
+     * @var string <p>&lt;p&gt;Retry mode for all tasks in the workflow. It is valid only when TriggerMode is CONTINUE_RUN.</p><p>Valid values:</p><ul><li>onFailure: automatically retries on failure</li><li>never: never retries</li></ul>
      */
     public $TaskRetryMode;
 
     /**
-     * @param string $TaskRetryMode <p>Retry mode for all tasks under the workflow. Valid only when TriggerMode is CONTINUE_RUN.</p><p>Enumeration values:</p><ul><li>onFailure: automatic retry on failure</li><li>never: do not retry</li></ul>
+     * @param string $TaskRetryMode <p>&lt;p&gt;Retry mode for all tasks in the workflow. It is valid only when TriggerMode is CONTINUE_RUN.</p><p>Valid values:</p><ul><li>onFailure: automatically retries on failure</li><li>never: never retries</li></ul>
      */
     function __construct()
     {

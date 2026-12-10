@@ -22,28 +22,28 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getWorkspaceId() Obtain <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
- * @method WorkflowBaseInfo getBaseInfo() Obtain <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
- * @method void setBaseInfo(WorkflowBaseInfo $BaseInfo) Set <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
+ * @method WorkflowBaseInfo getBaseInfo() Obtain <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
+ * @method void setBaseInfo(WorkflowBaseInfo $BaseInfo) Set <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
  * @method array getTrigger() Obtain <p>Workflow scheduling configuration.</p>
  * @method void setTrigger(array $Trigger) Set <p>Workflow scheduling configuration.</p>
- * @method array getParamList() Obtain <p>Workflow parameter list</p>
- * @method void setParamList(array $ParamList) Set <p>Workflow parameter list</p>
+ * @method array getParamList() Obtain <p>Workflow parameter list.</p>
+ * @method void setParamList(array $ParamList) Set <p>Workflow parameter list.</p>
  * @method array getLabelList() Obtain <p>Tag list.</p>
  * @method void setLabelList(array $LabelList) Set <p>Tag list.</p>
- * @method AlarmBrief getAlarm() Obtain <p>Workflow alert configuration.</p>
- * @method void setAlarm(AlarmBrief $Alarm) Set <p>Workflow alert configuration.</p>
- * @method MonitorMetricBrief getMonitorMetric() Obtain <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
- * @method void setMonitorMetric(MonitorMetricBrief $MonitorMetric) Set <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
- * @method WorkflowAdvanceConfig getAdvanceConfig() Obtain <p>Workflow advanced setting.</p>
- * @method void setAdvanceConfig(WorkflowAdvanceConfig $AdvanceConfig) Set <p>Workflow advanced setting.</p>
- * @method array getTaskList() Obtain <p>Workflow task list</p>
- * @method void setTaskList(array $TaskList) Set <p>Workflow task list</p>
- * @method string getBundleId() Obtain <p>BundleId, obtainable through the Bundle API</p>
- * @method void setBundleId(string $BundleId) Set <p>BundleId, obtainable through the Bundle API</p>
- * @method string getBundleInfo() Obtain <p>Bundle information</p>
- * @method void setBundleInfo(string $BundleInfo) Set <p>Bundle information</p>
- * @method string getGitConfigId() Obtain <p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
- * @method void setGitConfigId(string $GitConfigId) Set <p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
+ * @method AlarmBrief getAlarm() Obtain <p>Workflow alarm configuration.</p>
+ * @method void setAlarm(AlarmBrief $Alarm) Set <p>Workflow alarm configuration.</p>
+ * @method MonitorMetricBrief getMonitorMetric() Obtain <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
+ * @method void setMonitorMetric(MonitorMetricBrief $MonitorMetric) Set <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
+ * @method WorkflowAdvanceConfig getAdvanceConfig() Obtain <p>Advanced workflow settings.</p>
+ * @method void setAdvanceConfig(WorkflowAdvanceConfig $AdvanceConfig) Set <p>Advanced workflow settings.</p>
+ * @method array getTaskList() Obtain <p>Workflow task list.</p>
+ * @method void setTaskList(array $TaskList) Set <p>Workflow task list.</p>
+ * @method string getBundleId() Obtain <p>BundleId, which can be obtained through Bundle-related APIs.</p>
+ * @method void setBundleId(string $BundleId) Set <p>BundleId, which can be obtained through Bundle-related APIs.</p>
+ * @method string getBundleInfo() Obtain <p>Bundle information.</p>
+ * @method void setBundleInfo(string $BundleInfo) Set <p>Bundle information.</p>
+ * @method string getGitConfigId() Obtain <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
+ * @method void setGitConfigId(string $GitConfigId) Set <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
  * @method string getGitBranch() Obtain <p>Git branch information.</p>
  * @method void setGitBranch(string $GitBranch) Set <p>Git branch information.</p>
  */
@@ -55,7 +55,7 @@ class CreateWorkflowRequest extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var WorkflowBaseInfo <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
+     * @var WorkflowBaseInfo <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
      */
     public $BaseInfo;
 
@@ -65,7 +65,7 @@ class CreateWorkflowRequest extends AbstractModel
     public $Trigger;
 
     /**
-     * @var array <p>Workflow parameter list</p>
+     * @var array <p>Workflow parameter list.</p>
      */
     public $ParamList;
 
@@ -75,37 +75,37 @@ class CreateWorkflowRequest extends AbstractModel
     public $LabelList;
 
     /**
-     * @var AlarmBrief <p>Workflow alert configuration.</p>
+     * @var AlarmBrief <p>Workflow alarm configuration.</p>
      */
     public $Alarm;
 
     /**
-     * @var MonitorMetricBrief <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
+     * @var MonitorMetricBrief <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
      */
     public $MonitorMetric;
 
     /**
-     * @var WorkflowAdvanceConfig <p>Workflow advanced setting.</p>
+     * @var WorkflowAdvanceConfig <p>Advanced workflow settings.</p>
      */
     public $AdvanceConfig;
 
     /**
-     * @var array <p>Workflow task list</p>
+     * @var array <p>Workflow task list.</p>
      */
     public $TaskList;
 
     /**
-     * @var string <p>BundleId, obtainable through the Bundle API</p>
+     * @var string <p>BundleId, which can be obtained through Bundle-related APIs.</p>
      */
     public $BundleId;
 
     /**
-     * @var string <p>Bundle information</p>
+     * @var string <p>Bundle information.</p>
      */
     public $BundleInfo;
 
     /**
-     * @var string <p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
+     * @var string <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
      */
     public $GitConfigId;
 
@@ -116,17 +116,17 @@ class CreateWorkflowRequest extends AbstractModel
 
     /**
      * @param string $WorkspaceId <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
-     * @param WorkflowBaseInfo $BaseInfo <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
+     * @param WorkflowBaseInfo $BaseInfo <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
      * @param array $Trigger <p>Workflow scheduling configuration.</p>
-     * @param array $ParamList <p>Workflow parameter list</p>
+     * @param array $ParamList <p>Workflow parameter list.</p>
      * @param array $LabelList <p>Tag list.</p>
-     * @param AlarmBrief $Alarm <p>Workflow alert configuration.</p>
-     * @param MonitorMetricBrief $MonitorMetric <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
-     * @param WorkflowAdvanceConfig $AdvanceConfig <p>Workflow advanced setting.</p>
-     * @param array $TaskList <p>Workflow task list</p>
-     * @param string $BundleId <p>BundleId, obtainable through the Bundle API</p>
-     * @param string $BundleInfo <p>Bundle information</p>
-     * @param string $GitConfigId <p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
+     * @param AlarmBrief $Alarm <p>Workflow alarm configuration.</p>
+     * @param MonitorMetricBrief $MonitorMetric <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
+     * @param WorkflowAdvanceConfig $AdvanceConfig <p>Advanced workflow settings.</p>
+     * @param array $TaskList <p>Workflow task list.</p>
+     * @param string $BundleId <p>BundleId, which can be obtained through Bundle-related APIs.</p>
+     * @param string $BundleInfo <p>Bundle information.</p>
+     * @param string $GitConfigId <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
      * @param string $GitBranch <p>Git branch information.</p>
      */
     function __construct()

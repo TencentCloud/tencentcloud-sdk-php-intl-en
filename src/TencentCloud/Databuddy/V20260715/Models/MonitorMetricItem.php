@@ -18,36 +18,36 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Single monitoring metric
+ * Single monitoring metric.
  *
- * @method string getMetricType() Obtain Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
- * @method void setMetricType(string $MetricType) Set Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
- * @method string getWarningThreshold() Obtain Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
- * @method void setWarningThreshold(string $WarningThreshold) Set Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
- * @method string getTimeoutThreshold() Obtain Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
- * @method void setTimeoutThreshold(string $TimeoutThreshold) Set Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+ * @method string getMetricType() Obtain Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
+ * @method void setMetricType(string $MetricType) Set Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
+ * @method string getWarningThreshold() Obtain Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+ * @method void setWarningThreshold(string $WarningThreshold) Set Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+ * @method string getTimeoutThreshold() Obtain Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+ * @method void setTimeoutThreshold(string $TimeoutThreshold) Set Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
  */
 class MonitorMetricItem extends AbstractModel
 {
     /**
-     * @var string Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
+     * @var string Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
      */
     public $MetricType;
 
     /**
-     * @var string Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
+     * @var string Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
      */
     public $WarningThreshold;
 
     /**
-     * @var string Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+     * @var string Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
      */
     public $TimeoutThreshold;
 
     /**
-     * @param string $MetricType Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
-     * @param string $WarningThreshold Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
-     * @param string $TimeoutThreshold Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+     * @param string $MetricType Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
+     * @param string $WarningThreshold Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+     * @param string $TimeoutThreshold Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
      */
     function __construct()
     {

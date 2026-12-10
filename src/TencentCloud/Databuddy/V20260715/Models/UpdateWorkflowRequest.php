@@ -22,12 +22,12 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getWorkspaceId() Obtain <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
- * @method string getWorkflowId() Obtain <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
- * @method void setWorkflowId(string $WorkflowId) Set <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
- * @method array getFieldToRemoveList() Obtain <p>List of field names to be cleared, used to reset the specified fields to empty</p>
- * @method void setFieldToRemoveList(array $FieldToRemoveList) Set <p>List of field names to be cleared, used to reset the specified fields to empty</p>
- * @method Workflow getNewSetting() Obtain <p>After the update, only import the parts of the workflow configuration that need to be changed</p>
- * @method void setNewSetting(Workflow $NewSetting) Set <p>After the update, only import the parts of the workflow configuration that need to be changed</p>
+ * @method string getWorkflowId() Obtain <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
+ * @method void setWorkflowId(string $WorkflowId) Set <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
+ * @method array getFieldToRemoveList() Obtain <p>List of field names to clear, used to reset the specified fields to empty.</p>
+ * @method void setFieldToRemoveList(array $FieldToRemoveList) Set <p>List of field names to clear, used to reset the specified fields to empty.</p>
+ * @method Workflow getNewSetting() Obtain <p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
+ * @method void setNewSetting(Workflow $NewSetting) Set <p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
  */
 class UpdateWorkflowRequest extends AbstractModel
 {
@@ -37,25 +37,25 @@ class UpdateWorkflowRequest extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var string <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
+     * @var string <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
      */
     public $WorkflowId;
 
     /**
-     * @var array <p>List of field names to be cleared, used to reset the specified fields to empty</p>
+     * @var array <p>List of field names to clear, used to reset the specified fields to empty.</p>
      */
     public $FieldToRemoveList;
 
     /**
-     * @var Workflow <p>After the update, only import the parts of the workflow configuration that need to be changed</p>
+     * @var Workflow <p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
      */
     public $NewSetting;
 
     /**
      * @param string $WorkspaceId <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
-     * @param string $WorkflowId <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
-     * @param array $FieldToRemoveList <p>List of field names to be cleared, used to reset the specified fields to empty</p>
-     * @param Workflow $NewSetting <p>After the update, only import the parts of the workflow configuration that need to be changed</p>
+     * @param string $WorkflowId <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
+     * @param array $FieldToRemoveList <p>List of field names to clear, used to reset the specified fields to empty.</p>
+     * @param Workflow $NewSetting <p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
      */
     function __construct()
     {

@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * File storage
  *
- * @method integer getStorageType() Obtain Storage type
- * @method void setStorageType(integer $StorageType) Set Storage type
- * @method string getStoragePath() Obtain Storage path
- * @method void setStoragePath(string $StoragePath) Set Storage path
- * @method string getContent() Obtain File content
- * @method void setContent(string $Content) Set File content
+ * @method integer getStorageType() Obtain Storage type.
+ * @method void setStorageType(integer $StorageType) Set Storage type.
+ * @method string getStoragePath() Obtain Storage path.
+ * @method void setStoragePath(string $StoragePath) Set Storage path.
+ * @method string getContent() Obtain File content.
+ * @method void setContent(string $Content) Set File content.
  */
 class FileStorage extends AbstractModel
 {
     /**
-     * @var integer Storage type
+     * @var integer Storage type.
      */
     public $StorageType;
 
     /**
-     * @var string Storage path
+     * @var string Storage path.
      */
     public $StoragePath;
 
     /**
-     * @var string File content
+     * @var string File content.
      */
     public $Content;
 
     /**
-     * @param integer $StorageType Storage type
-     * @param string $StoragePath Storage path
-     * @param string $Content File content
+     * @param integer $StorageType Storage type.
+     * @param string $StoragePath Storage path.
+     * @param string $Content File content.
      */
     function __construct()
     {

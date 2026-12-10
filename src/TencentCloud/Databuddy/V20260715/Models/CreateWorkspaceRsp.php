@@ -18,20 +18,20 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * of workspace creation
+ * CreateWorkspace response.
  *
- * @method string getWorkspaceId() Obtain Workspace ID after successful creation
- * @method void setWorkspaceId(string $WorkspaceId) Set Workspace ID after successful creation
+ * @method string getWorkspaceId() Obtain ID of the created workspace.
+ * @method void setWorkspaceId(string $WorkspaceId) Set ID of the created workspace.
  */
 class CreateWorkspaceRsp extends AbstractModel
 {
     /**
-     * @var string Workspace ID after successful creation
+     * @var string ID of the created workspace.
      */
     public $WorkspaceId;
 
     /**
-     * @param string $WorkspaceId Workspace ID after successful creation
+     * @param string $WorkspaceId ID of the created workspace.
      */
     function __construct()
     {

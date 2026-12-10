@@ -18,12 +18,12 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * to schema list retrieval
+ * Response to obtaining the schema list
  *
  * @method array getItems() Obtain schema list
  * @method void setItems(array $Items) Set schema list
- * @method string getNextPageToken() Obtain Next page pagination token
- * @method void setNextPageToken(string $NextPageToken) Set Next page pagination token
+ * @method string getNextPageToken() Obtain Pagination token for the next page
+ * @method void setNextPageToken(string $NextPageToken) Set Pagination token for the next page
  */
 class ListSchemasRsp extends AbstractModel
 {
@@ -33,13 +33,13 @@ class ListSchemasRsp extends AbstractModel
     public $Items;
 
     /**
-     * @var string Next page pagination token
+     * @var string Pagination token for the next page
      */
     public $NextPageToken;
 
     /**
      * @param array $Items schema list
-     * @param string $NextPageToken Next page pagination token
+     * @param string $NextPageToken Pagination token for the next page
      */
     function __construct()
     {

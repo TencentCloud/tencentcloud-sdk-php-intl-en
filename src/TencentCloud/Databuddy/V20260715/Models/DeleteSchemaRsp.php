@@ -18,7 +18,7 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * for deleting a Schema
+ * Response to Schema deletion
  *
  * @method boolean getResult() Obtain Operation result
  * @method void setResult(boolean $Result) Set Operation result

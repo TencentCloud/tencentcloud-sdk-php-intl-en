@@ -24,12 +24,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCatalogName(string $CatalogName) Set Data catalog name
  * @method string getSchemaName() Obtain Database name
  * @method void setSchemaName(string $SchemaName) Set Database name
- * @method string getWorkspaceId() Obtain Unique id of the workspace where the call is made
- * @method void setWorkspaceId(string $WorkspaceId) Set Unique id of the workspace where the call is made
- * @method string getConnectionId() Obtain Data source connection ID. Selectable (additional field in Fusion Edition). Schemas in the analytics edition catalog cannot be deleted. If a non-empty value is imported, the server returns the ANA_catalog_NOT_SUPPORTED error.
- * @method void setConnectionId(string $ConnectionId) Set Data source connection ID. Selectable (additional field in Fusion Edition). Schemas in the analytics edition catalog cannot be deleted. If a non-empty value is imported, the server returns the ANA_catalog_NOT_SUPPORTED error.
- * @method string getCatalogSource() Obtain Data catalog source. Optional (additional fields added by Setats fusion). Values: METALAKE (Pro Edition tclake) / CONNECTION (Analytics Edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
- * @method void setCatalogSource(string $CatalogSource) Set Data catalog source. Optional (additional fields added by Setats fusion). Values: METALAKE (Pro Edition tclake) / CONNECTION (Analytics Edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+ * @method string getWorkspaceId() Obtain Unique id of the workspace where the call is made.
+ * @method void setWorkspaceId(string $WorkspaceId) Set Unique id of the workspace where the call is made.
+ * @method string getConnectionId() Obtain Data source connection ID. Optional (new field in the integrated version). The analysis catalog does not support schema deletion. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
+ * @method void setConnectionId(string $ConnectionId) Set Data source connection ID. Optional (new field in the integrated version). The analysis catalog does not support schema deletion. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
+ * @method string getCatalogSource() Obtain Data catalog source. Optional (new field in the Setats integrated version). Valid values: METALAKE (professional tclake) / CONNECTION (analysis Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is non-empty, ConnectionId will be ignored.
+ * @method void setCatalogSource(string $CatalogSource) Set Data catalog source. Optional (new field in the Setats integrated version). Valid values: METALAKE (professional tclake) / CONNECTION (analysis Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is non-empty, ConnectionId will be ignored.
  */
 class DeleteSchemaRequest extends AbstractModel
 {
@@ -44,26 +44,26 @@ class DeleteSchemaRequest extends AbstractModel
     public $SchemaName;
 
     /**
-     * @var string Unique id of the workspace where the call is made
+     * @var string Unique id of the workspace where the call is made.
      */
     public $WorkspaceId;
 
     /**
-     * @var string Data source connection ID. Selectable (additional field in Fusion Edition). Schemas in the analytics edition catalog cannot be deleted. If a non-empty value is imported, the server returns the ANA_catalog_NOT_SUPPORTED error.
+     * @var string Data source connection ID. Optional (new field in the integrated version). The analysis catalog does not support schema deletion. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
      */
     public $ConnectionId;
 
     /**
-     * @var string Data catalog source. Optional (additional fields added by Setats fusion). Values: METALAKE (Pro Edition tclake) / CONNECTION (Analytics Edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+     * @var string Data catalog source. Optional (new field in the Setats integrated version). Valid values: METALAKE (professional tclake) / CONNECTION (analysis Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is non-empty, ConnectionId will be ignored.
      */
     public $CatalogSource;
 
     /**
      * @param string $CatalogName Data catalog name
      * @param string $SchemaName Database name
-     * @param string $WorkspaceId Unique id of the workspace where the call is made
-     * @param string $ConnectionId Data source connection ID. Selectable (additional field in Fusion Edition). Schemas in the analytics edition catalog cannot be deleted. If a non-empty value is imported, the server returns the ANA_catalog_NOT_SUPPORTED error.
-     * @param string $CatalogSource Data catalog source. Optional (additional fields added by Setats fusion). Values: METALAKE (Pro Edition tclake) / CONNECTION (Analytics Edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+     * @param string $WorkspaceId Unique id of the workspace where the call is made.
+     * @param string $ConnectionId Data source connection ID. Optional (new field in the integrated version). The analysis catalog does not support schema deletion. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
+     * @param string $CatalogSource Data catalog source. Optional (new field in the Setats integrated version). Valid values: METALAKE (professional tclake) / CONNECTION (analysis Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is non-empty, ConnectionId will be ignored.
      */
     function __construct()
     {

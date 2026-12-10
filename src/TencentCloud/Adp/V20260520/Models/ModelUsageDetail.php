@@ -18,28 +18,47 @@ namespace TencentCloud\Adp\V20260520\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Model invocation details
+ * Model call details
  *
- * @method string getCallType() Obtain <p>Invocation type, originating from billing scene_billing (corresponding to filter.call_type)</p>
- * @method void setCallType(string $CallType) Set <p>Invocation type, originating from billing scene_billing (corresponding to filter.call_type)</p>
- * @method boolean getIsDefaultKB() Obtain <p>Whether it is the default knowledge base. It is only meaningful for the business where ResourceType=5 (knowledge base capacity)</p>
- * @method void setIsDefaultKB(boolean $IsDefaultKB) Set <p>Whether it is the default knowledge base. It is only meaningful for the business where ResourceType=5 (knowledge base capacity)</p>
+ * @method string getApiKeyDisplay() Obtain <p>API Key alias or masked value; returning the plaintext key is prohibited</p>
+ * @method void setApiKeyDisplay(string $ApiKeyDisplay) Set <p>API Key alias or masked value; returning the plaintext key is prohibited</p>
+ * @method integer getBillingType() Obtain <p>Billing mode; Can be unspecified for non-model APIs or historical data; Postpaid billing does not generate PU</p>
+ * @method void setBillingType(integer $BillingType) Set <p>Billing mode; Can be unspecified for non-model APIs or historical data; Postpaid billing does not generate PU</p>
+ * @method string getCallType() Obtain <p>Call type, sourced from billing scene_billing (corresponding to filter.call_type)</p>
+ * @method void setCallType(string $CallType) Set <p>Call type, sourced from billing scene_billing (corresponding to filter.call_type)</p>
+ * @method float getConsumptionPU() Obtain <p>PU consumed by this call</p>
+ * @method void setConsumptionPU(float $ConsumptionPU) Set <p>PU consumed by this call</p>
+ * @method boolean getIsDefaultKB() Obtain <p>Whether it is the default knowledge base. This is meaningful only when ResourceType=5 (knowledge base capacity)</p>
+ * @method void setIsDefaultKB(boolean $IsDefaultKB) Set <p>Whether it is the default knowledge base. This is meaningful only when ResourceType=5 (knowledge base capacity)</p>
  * @method string getModelName() Obtain <p>Model name</p>
  * @method void setModelName(string $ModelName) Set <p>Model name</p>
- * @method array getResourceConsumptionList() Obtain <p>List of consumption measurements for a single call in the MODEL field (authoritative field): lists each measurement type by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_*/cache_*), and being empty indicates total_tokens; unit=PAGE_COUNT refers to the number of pages consumed by the model</p>
- * @method void setResourceConsumptionList(array $ResourceConsumptionList) Set <p>List of consumption measurements for a single call in the MODEL field (authoritative field): lists each measurement type by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_*/cache_*), and being empty indicates total_tokens; unit=PAGE_COUNT refers to the number of pages consumed by the model</p>
- * @method float getConsumptionPU() Obtain <p>PU consumption of this call</p>
- * @method void setConsumptionPU(float $ConsumptionPU) Set <p>PU consumption of this call</p>
+ * @method array getResourceConsumptionList() Obtain <p>Consumption metering list for a single call in the MODEL domain (authoritative field): Lists each metering category by unit + label. When unit=TOKEN, label distinguishes token subcategories (input, output, avg, cache), and an empty label indicates total_tokens; unit=PAGE_COUNT indicates the number of pages consumed by the model</p>
+ * @method void setResourceConsumptionList(array $ResourceConsumptionList) Set <p>Consumption metering list for a single call in the MODEL domain (authoritative field): Lists each metering category by unit + label. When unit=TOKEN, label distinguishes token subcategories (input, output, avg, cache), and an empty label indicates total_tokens; unit=PAGE_COUNT indicates the number of pages consumed by the model</p>
  */
 class ModelUsageDetail extends AbstractModel
 {
     /**
-     * @var string <p>Invocation type, originating from billing scene_billing (corresponding to filter.call_type)</p>
+     * @var string <p>API Key alias or masked value; returning the plaintext key is prohibited</p>
+     */
+    public $ApiKeyDisplay;
+
+    /**
+     * @var integer <p>Billing mode; Can be unspecified for non-model APIs or historical data; Postpaid billing does not generate PU</p>
+     */
+    public $BillingType;
+
+    /**
+     * @var string <p>Call type, sourced from billing scene_billing (corresponding to filter.call_type)</p>
      */
     public $CallType;
 
     /**
-     * @var boolean <p>Whether it is the default knowledge base. It is only meaningful for the business where ResourceType=5 (knowledge base capacity)</p>
+     * @var float <p>PU consumed by this call</p>
+     */
+    public $ConsumptionPU;
+
+    /**
+     * @var boolean <p>Whether it is the default knowledge base. This is meaningful only when ResourceType=5 (knowledge base capacity)</p>
      */
     public $IsDefaultKB;
 
@@ -49,21 +68,18 @@ class ModelUsageDetail extends AbstractModel
     public $ModelName;
 
     /**
-     * @var array <p>List of consumption measurements for a single call in the MODEL field (authoritative field): lists each measurement type by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_*/cache_*), and being empty indicates total_tokens; unit=PAGE_COUNT refers to the number of pages consumed by the model</p>
+     * @var array <p>Consumption metering list for a single call in the MODEL domain (authoritative field): Lists each metering category by unit + label. When unit=TOKEN, label distinguishes token subcategories (input, output, avg, cache), and an empty label indicates total_tokens; unit=PAGE_COUNT indicates the number of pages consumed by the model</p>
      */
     public $ResourceConsumptionList;
 
     /**
-     * @var float <p>PU consumption of this call</p>
-     */
-    public $ConsumptionPU;
-
-    /**
-     * @param string $CallType <p>Invocation type, originating from billing scene_billing (corresponding to filter.call_type)</p>
-     * @param boolean $IsDefaultKB <p>Whether it is the default knowledge base. It is only meaningful for the business where ResourceType=5 (knowledge base capacity)</p>
+     * @param string $ApiKeyDisplay <p>API Key alias or masked value; returning the plaintext key is prohibited</p>
+     * @param integer $BillingType <p>Billing mode; Can be unspecified for non-model APIs or historical data; Postpaid billing does not generate PU</p>
+     * @param string $CallType <p>Call type, sourced from billing scene_billing (corresponding to filter.call_type)</p>
+     * @param float $ConsumptionPU <p>PU consumed by this call</p>
+     * @param boolean $IsDefaultKB <p>Whether it is the default knowledge base. This is meaningful only when ResourceType=5 (knowledge base capacity)</p>
      * @param string $ModelName <p>Model name</p>
-     * @param array $ResourceConsumptionList <p>List of consumption measurements for a single call in the MODEL field (authoritative field): lists each measurement type by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_*/cache_*), and being empty indicates total_tokens; unit=PAGE_COUNT refers to the number of pages consumed by the model</p>
-     * @param float $ConsumptionPU <p>PU consumption of this call</p>
+     * @param array $ResourceConsumptionList <p>Consumption metering list for a single call in the MODEL domain (authoritative field): Lists each metering category by unit + label. When unit=TOKEN, label distinguishes token subcategories (input, output, avg, cache), and an empty label indicates total_tokens; unit=PAGE_COUNT indicates the number of pages consumed by the model</p>
      */
     function __construct()
     {
@@ -78,8 +94,20 @@ class ModelUsageDetail extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("ApiKeyDisplay",$param) and $param["ApiKeyDisplay"] !== null) {
+            $this->ApiKeyDisplay = $param["ApiKeyDisplay"];
+        }
+
+        if (array_key_exists("BillingType",$param) and $param["BillingType"] !== null) {
+            $this->BillingType = $param["BillingType"];
+        }
+
         if (array_key_exists("CallType",$param) and $param["CallType"] !== null) {
             $this->CallType = $param["CallType"];
+        }
+
+        if (array_key_exists("ConsumptionPU",$param) and $param["ConsumptionPU"] !== null) {
+            $this->ConsumptionPU = $param["ConsumptionPU"];
         }
 
         if (array_key_exists("IsDefaultKB",$param) and $param["IsDefaultKB"] !== null) {
@@ -97,10 +125,6 @@ class ModelUsageDetail extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->ResourceConsumptionList, $obj);
             }
-        }
-
-        if (array_key_exists("ConsumptionPU",$param) and $param["ConsumptionPU"] !== null) {
-            $this->ConsumptionPU = $param["ConsumptionPU"];
         }
     }
 }

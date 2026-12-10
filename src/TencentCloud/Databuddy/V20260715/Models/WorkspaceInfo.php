@@ -28,18 +28,18 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDescription(string $Description) Set Workspace description
  * @method string getWorkspaceRegion() Obtain Workspace region (for example, ap-guangzhou)
  * @method void setWorkspaceRegion(string $WorkspaceRegion) Set Workspace region (for example, ap-guangzhou)
- * @method integer getStatus() Obtain Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
- * @method void setStatus(integer $Status) Set Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
- * @method string getErrorReason() Obtain Failure reason (valid when Status=2, indicating creation failure)
- * @method void setErrorReason(string $ErrorReason) Set Failure reason (valid when Status=2, indicating creation failure)
+ * @method integer getStatus() Obtain Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
+ * @method void setStatus(integer $Status) Set Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
+ * @method string getErrorReason() Obtain Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
+ * @method void setErrorReason(string $ErrorReason) Set Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
  * @method StandardUserInfo getCreator() Obtain Creator information
  * @method void setCreator(StandardUserInfo $Creator) Set Creator information
- * @method string getCreateTime() Obtain Creation time. Millisecond timestamp
- * @method void setCreateTime(string $CreateTime) Set Creation time. Millisecond timestamp
- * @method string getUpdateTime() Obtain Last update time. Timestamp in milliseconds
- * @method void setUpdateTime(string $UpdateTime) Set Last update time. Timestamp in milliseconds
- * @method boolean getHasAccess() Obtain Whether the current user has access permission for the workspace
- * @method void setHasAccess(boolean $HasAccess) Set Whether the current user has access permission for the workspace
+ * @method string getCreateTime() Obtain Creation time, a timestamp in milliseconds
+ * @method void setCreateTime(string $CreateTime) Set Creation time, a timestamp in milliseconds
+ * @method string getUpdateTime() Obtain Update time, a timestamp in milliseconds
+ * @method void setUpdateTime(string $UpdateTime) Set Update time, a timestamp in milliseconds
+ * @method boolean getHasAccess() Obtain Indicates whether the current user has access to the workspace.
+ * @method void setHasAccess(boolean $HasAccess) Set Indicates whether the current user has access to the workspace.
  */
 class WorkspaceInfo extends AbstractModel
 {
@@ -64,12 +64,12 @@ class WorkspaceInfo extends AbstractModel
     public $WorkspaceRegion;
 
     /**
-     * @var integer Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
+     * @var integer Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
      */
     public $Status;
 
     /**
-     * @var string Failure reason (valid when Status=2, indicating creation failure)
+     * @var string Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
      */
     public $ErrorReason;
 
@@ -79,17 +79,17 @@ class WorkspaceInfo extends AbstractModel
     public $Creator;
 
     /**
-     * @var string Creation time. Millisecond timestamp
+     * @var string Creation time, a timestamp in milliseconds
      */
     public $CreateTime;
 
     /**
-     * @var string Last update time. Timestamp in milliseconds
+     * @var string Update time, a timestamp in milliseconds
      */
     public $UpdateTime;
 
     /**
-     * @var boolean Whether the current user has access permission for the workspace
+     * @var boolean Indicates whether the current user has access to the workspace.
      */
     public $HasAccess;
 
@@ -98,12 +98,12 @@ class WorkspaceInfo extends AbstractModel
      * @param string $WorkspaceName Workspace name
      * @param string $Description Workspace description
      * @param string $WorkspaceRegion Workspace region (for example, ap-guangzhou)
-     * @param integer $Status Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
-     * @param string $ErrorReason Failure reason (valid when Status=2, indicating creation failure)
+     * @param integer $Status Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
+     * @param string $ErrorReason Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
      * @param StandardUserInfo $Creator Creator information
-     * @param string $CreateTime Creation time. Millisecond timestamp
-     * @param string $UpdateTime Last update time. Timestamp in milliseconds
-     * @param boolean $HasAccess Whether the current user has access permission for the workspace
+     * @param string $CreateTime Creation time, a timestamp in milliseconds
+     * @param string $UpdateTime Update time, a timestamp in milliseconds
+     * @param boolean $HasAccess Indicates whether the current user has access to the workspace.
      */
     function __construct()
     {

@@ -22,18 +22,20 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getName() Obtain catalog name
  * @method void setName(string $Name) Set catalog name
- * @method string getType() Obtain catalog type. Available values: TABLE, MODEL, VOLUME
- * @method void setType(string $Type) Set catalog type. Available values: TABLE, MODEL, VOLUME
- * @method string getWorkspaceId() Obtain Workspace unique id
- * @method void setWorkspaceId(string $WorkspaceId) Set Workspace unique id
- * @method string getComment() Obtain Description
- * @method void setComment(string $Comment) Set Description
- * @method string getConnectionId() Obtain ID of the connection
- * @method void setConnectionId(string $ConnectionId) Set ID of the connection
- * @method string getCatalogSource() Obtain Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
- * @method void setCatalogSource(string $CatalogSource) Set Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
- * @method string getConnectionCatalogName() Obtain Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
- * @method void setConnectionCatalogName(string $ConnectionCatalogName) Set Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
+ * @method string getType() Obtain catalog type. Valid values: TABLE, MODEL, and VOLUME.
+ * @method void setType(string $Type) Set catalog type. Valid values: TABLE, MODEL, and VOLUME.
+ * @method string getWorkspaceId() Obtain Unique workspace id.
+ * @method void setWorkspaceId(string $WorkspaceId) Set Unique workspace id.
+ * @method string getComment() Obtain Description.
+ * @method void setComment(string $Comment) Set Description.
+ * @method string getConnectionId() Obtain connection ID.
+ * @method void setConnectionId(string $ConnectionId) Set connection ID.
+ * @method string getCatalogSource() Obtain Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
+ * @method void setCatalogSource(string $CatalogSource) Set Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
+ * @method string getConnectionCatalogName() Obtain Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
+ * @method void setConnectionCatalogName(string $ConnectionCatalogName) Set Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
+ * @method CatalogAutoCollectConfig getAutoCollectConfig() Obtain Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
+ * @method void setAutoCollectConfig(CatalogAutoCollectConfig $AutoCollectConfig) Set Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
  */
 class CreateCatalogRequest extends AbstractModel
 {
@@ -43,43 +45,49 @@ class CreateCatalogRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var string catalog type. Available values: TABLE, MODEL, VOLUME
+     * @var string catalog type. Valid values: TABLE, MODEL, and VOLUME.
      */
     public $Type;
 
     /**
-     * @var string Workspace unique id
+     * @var string Unique workspace id.
      */
     public $WorkspaceId;
 
     /**
-     * @var string Description
+     * @var string Description.
      */
     public $Comment;
 
     /**
-     * @var string ID of the connection
+     * @var string connection ID.
      */
     public $ConnectionId;
 
     /**
-     * @var string Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
+     * @var string Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
      */
     public $CatalogSource;
 
     /**
-     * @var string Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
+     * @var string Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
      */
     public $ConnectionCatalogName;
 
     /**
+     * @var CatalogAutoCollectConfig Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
+     */
+    public $AutoCollectConfig;
+
+    /**
      * @param string $Name catalog name
-     * @param string $Type catalog type. Available values: TABLE, MODEL, VOLUME
-     * @param string $WorkspaceId Workspace unique id
-     * @param string $Comment Description
-     * @param string $ConnectionId ID of the connection
-     * @param string $CatalogSource Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
-     * @param string $ConnectionCatalogName Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
+     * @param string $Type catalog type. Valid values: TABLE, MODEL, and VOLUME.
+     * @param string $WorkspaceId Unique workspace id.
+     * @param string $Comment Description.
+     * @param string $ConnectionId connection ID.
+     * @param string $CatalogSource Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
+     * @param string $ConnectionCatalogName Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
+     * @param CatalogAutoCollectConfig $AutoCollectConfig Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
      */
     function __construct()
     {
@@ -120,6 +128,11 @@ class CreateCatalogRequest extends AbstractModel
 
         if (array_key_exists("ConnectionCatalogName",$param) and $param["ConnectionCatalogName"] !== null) {
             $this->ConnectionCatalogName = $param["ConnectionCatalogName"];
+        }
+
+        if (array_key_exists("AutoCollectConfig",$param) and $param["AutoCollectConfig"] !== null) {
+            $this->AutoCollectConfig = new CatalogAutoCollectConfig();
+            $this->AutoCollectConfig->deserialize($param["AutoCollectConfig"]);
         }
     }
 }

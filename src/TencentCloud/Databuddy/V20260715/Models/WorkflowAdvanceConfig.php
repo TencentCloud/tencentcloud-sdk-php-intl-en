@@ -18,23 +18,23 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Workflow advanced setting.
+ * Workflow advanced settings.
  *
- * @method string getQueuingMode() Obtain Queue mode. ON (default) and OFF.
- * @method void setQueuingMode(string $QueuingMode) Set Queue mode. ON (default) and OFF.
+ * @method string getQueuingMode() Obtain Queueing mode. ON (default) or OFF.
+ * @method void setQueuingMode(string $QueuingMode) Set Queueing mode. ON (default) or OFF.
  * @method integer getMaxConcurrentNum() Obtain 	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
  * @method void setMaxConcurrentNum(integer $MaxConcurrentNum) Set 	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
  */
 class WorkflowAdvanceConfig extends AbstractModel
 {
     /**
-     * @var string Queue mode. ON (default) and OFF.
+     * @var string Queueing mode. ON (default) or OFF.
      */
     public $QueuingMode;
 
@@ -42,16 +42,16 @@ class WorkflowAdvanceConfig extends AbstractModel
      * @var integer 	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
      */
     public $MaxConcurrentNum;
 
     /**
-     * @param string $QueuingMode Queue mode. ON (default) and OFF.
+     * @param string $QueuingMode Queueing mode. ON (default) or OFF.
      * @param integer $MaxConcurrentNum 	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
      */
     function __construct()
     {

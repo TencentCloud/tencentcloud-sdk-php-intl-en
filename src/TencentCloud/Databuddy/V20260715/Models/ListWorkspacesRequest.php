@@ -20,74 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ListWorkspaces request structure.
  *
- * @method string getWorkspaceId() Obtain <p>Workspace ID exact match</p>
- * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID exact match</p>
- * @method string getWorkspaceKeyword() Obtain <p>Fuzzy matching by workspace name</p>
- * @method void setWorkspaceKeyword(string $WorkspaceKeyword) Set <p>Fuzzy matching by workspace name</p>
- * @method array getStatusList() Obtain <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
- * @method void setStatusList(array $StatusList) Set <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
- * @method array getOrderBys() Obtain <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
- * @method void setOrderBys(array $OrderBys) Set <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
- * @method integer getPageNumber() Obtain <p>Page number. Value range: starts from 1. Default value: 1.</p>
- * @method void setPageNumber(integer $PageNumber) Set <p>Page number. Value range: starts from 1. Default value: 1.</p>
- * @method integer getPageSize() Obtain <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
- * @method void setPageSize(integer $PageSize) Set <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
- * @method array getWorkspaceRegion() Obtain <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
- * @method void setWorkspaceRegion(array $WorkspaceRegion) Set <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
- * @method array getCreator() Obtain <p>Creator UIN filter (multi-option)</p>
- * @method void setCreator(array $Creator) Set <p>Creator UIN filter (multi-option)</p>
+ * @method string getWorkspaceId() Obtain <p>Exact match by workspace ID.</p>
+ * @method void setWorkspaceId(string $WorkspaceId) Set <p>Exact match by workspace ID.</p>
+ * @method string getWorkspaceKeyword() Obtain <p>Fuzzy match by workspace name.</p>
+ * @method void setWorkspaceKeyword(string $WorkspaceKeyword) Set <p>Fuzzy match by workspace name.</p>
+ * @method array getStatusList() Obtain <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
+ * @method void setStatusList(array $StatusList) Set <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
+ * @method array getOrderBys() Obtain <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
+ * @method void setOrderBys(array $OrderBys) Set <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
+ * @method integer getPageNumber() Obtain <p>Page number, starting from 1. Default value: 1.</p>
+ * @method void setPageNumber(integer $PageNumber) Set <p>Page number, starting from 1. Default value: 1.</p>
+ * @method integer getPageSize() Obtain <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
+ * @method void setPageSize(integer $PageSize) Set <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
+ * @method array getWorkspaceRegion() Obtain <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
+ * @method void setWorkspaceRegion(array $WorkspaceRegion) Set <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
+ * @method array getCreator() Obtain <p>Filter by creator UIN (multiple selection).</p>
+ * @method void setCreator(array $Creator) Set <p>Filter by creator UIN (multiple selection).</p>
  */
 class ListWorkspacesRequest extends AbstractModel
 {
     /**
-     * @var string <p>Workspace ID exact match</p>
+     * @var string <p>Exact match by workspace ID.</p>
      */
     public $WorkspaceId;
 
     /**
-     * @var string <p>Fuzzy matching by workspace name</p>
+     * @var string <p>Fuzzy match by workspace name.</p>
      */
     public $WorkspaceKeyword;
 
     /**
-     * @var array <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
+     * @var array <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
      */
     public $StatusList;
 
     /**
-     * @var array <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
+     * @var array <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
      */
     public $OrderBys;
 
     /**
-     * @var integer <p>Page number. Value range: starts from 1. Default value: 1.</p>
+     * @var integer <p>Page number, starting from 1. Default value: 1.</p>
      */
     public $PageNumber;
 
     /**
-     * @var integer <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
+     * @var integer <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
      */
     public $PageSize;
 
     /**
-     * @var array <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
+     * @var array <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
      */
     public $WorkspaceRegion;
 
     /**
-     * @var array <p>Creator UIN filter (multi-option)</p>
+     * @var array <p>Filter by creator UIN (multiple selection).</p>
      */
     public $Creator;
 
     /**
-     * @param string $WorkspaceId <p>Workspace ID exact match</p>
-     * @param string $WorkspaceKeyword <p>Fuzzy matching by workspace name</p>
-     * @param array $StatusList <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
-     * @param array $OrderBys <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
-     * @param integer $PageNumber <p>Page number. Value range: starts from 1. Default value: 1.</p>
-     * @param integer $PageSize <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
-     * @param array $WorkspaceRegion <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
-     * @param array $Creator <p>Creator UIN filter (multi-option)</p>
+     * @param string $WorkspaceId <p>Exact match by workspace ID.</p>
+     * @param string $WorkspaceKeyword <p>Fuzzy match by workspace name.</p>
+     * @param array $StatusList <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
+     * @param array $OrderBys <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
+     * @param integer $PageNumber <p>Page number, starting from 1. Default value: 1.</p>
+     * @param integer $PageSize <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
+     * @param array $WorkspaceRegion <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
+     * @param array $Creator <p>Filter by creator UIN (multiple selection).</p>
      */
     function __construct()
     {

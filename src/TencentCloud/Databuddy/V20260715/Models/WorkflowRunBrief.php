@@ -18,44 +18,44 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Operating status of the workflow list item
+ * Running status of the workflow list item.
  *
- * @method string getWorkflowRunId() Obtain Workflow running ID
- * @method void setWorkflowRunId(string $WorkflowRunId) Set Workflow running ID
- * @method string getRunStartTime() Obtain Start time in milliseconds.
- * @method void setRunStartTime(string $RunStartTime) Set Start time in milliseconds.
- * @method string getRunState() Obtain <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
- * @method void setRunState(string $RunState) Set <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
- * @method string getErrorCodeString() Obtain Runtime error code
- * @method void setErrorCodeString(string $ErrorCodeString) Set Runtime error code
+ * @method string getWorkflowRunId() Obtain Workflow run ID.
+ * @method void setWorkflowRunId(string $WorkflowRunId) Set Workflow run ID.
+ * @method string getRunStartTime() Obtain Run start time, in milliseconds timestamp.
+ * @method void setRunStartTime(string $RunStartTime) Set Run start time, in milliseconds timestamp.
+ * @method string getRunState() Obtain <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
+ * @method void setRunState(string $RunState) Set <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
+ * @method string getErrorCodeString() Obtain Run error code.
+ * @method void setErrorCodeString(string $ErrorCodeString) Set Run error code.
  */
 class WorkflowRunBrief extends AbstractModel
 {
     /**
-     * @var string Workflow running ID
+     * @var string Workflow run ID.
      */
     public $WorkflowRunId;
 
     /**
-     * @var string Start time in milliseconds.
+     * @var string Run start time, in milliseconds timestamp.
      */
     public $RunStartTime;
 
     /**
-     * @var string <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+     * @var string <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
      */
     public $RunState;
 
     /**
-     * @var string Runtime error code
+     * @var string Run error code.
      */
     public $ErrorCodeString;
 
     /**
-     * @param string $WorkflowRunId Workflow running ID
-     * @param string $RunStartTime Start time in milliseconds.
-     * @param string $RunState <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
-     * @param string $ErrorCodeString Runtime error code
+     * @param string $WorkflowRunId Workflow run ID.
+     * @param string $RunStartTime Run start time, in milliseconds timestamp.
+     * @param string $RunState <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
+     * @param string $ErrorCodeString Run error code.
      */
     function __construct()
     {

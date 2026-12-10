@@ -18,100 +18,100 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * File operation configuration.
+ * File execution configuration
  *
- * @method string getParams() Obtain <p>Advanced running parameter, used for variable replacement, map-json String,String</p>
- * @method void setParams(string $Params) Set <p>Advanced running parameter, used for variable replacement, map-json String,String</p>
- * @method string getResourceId() Obtain <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
- * @method void setResourceId(string $ResourceId) Set <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
- * @method string getDefaultCatalog() Obtain <p>Default catalog</p>
- * @method void setDefaultCatalog(string $DefaultCatalog) Set <p>Default catalog</p>
- * @method string getDefaultSchema() Obtain <p>Default schema</p>
- * @method void setDefaultSchema(string $DefaultSchema) Set <p>Default schema</p>
- * @method string getAdvanceConfig() Obtain <p>Advanced configuration, JSON string</p>
- * @method void setAdvanceConfig(string $AdvanceConfig) Set <p>Advanced configuration, JSON string</p>
- * @method string getExtraParams() Obtain <p>Extended parameter, JSON string</p>
- * @method void setExtraParams(string $ExtraParams) Set <p>Extended parameter, JSON string</p>
- * @method string getWidgets() Obtain <p>Notebook interactive control definition, JSON string</p>
- * @method void setWidgets(string $Widgets) Set <p>Notebook interactive control definition, JSON string</p>
- * @method array getOutputConf() Obtain <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
- * @method void setOutputConf(array $OutputConf) Set <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
- * @method string getSqlSyntax() Obtain <p>SQL script grammar tag</p>
- * @method void setSqlSyntax(string $SqlSyntax) Set <p>SQL script grammar tag</p>
- * @method string getClusterId() Obtain <p>Platform cluster id</p>
- * @method void setClusterId(string $ClusterId) Set <p>Platform cluster id</p>
- * @method string getDefaultCatalogSource() Obtain <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
- * @method void setDefaultCatalogSource(string $DefaultCatalogSource) Set <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
+ * @method string getParams() Obtain <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
+ * @method void setParams(string $Params) Set <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
+ * @method string getResourceId() Obtain <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
+ * @method void setResourceId(string $ResourceId) Set <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
+ * @method string getDefaultCatalog() Obtain <p>Default catalog.</p>
+ * @method void setDefaultCatalog(string $DefaultCatalog) Set <p>Default catalog.</p>
+ * @method string getDefaultSchema() Obtain <p>Default schema.</p>
+ * @method void setDefaultSchema(string $DefaultSchema) Set <p>Default schema.</p>
+ * @method string getAdvanceConfig() Obtain <p>Advanced configuration, in the format of a JSON string.</p>
+ * @method void setAdvanceConfig(string $AdvanceConfig) Set <p>Advanced configuration, in the format of a JSON string.</p>
+ * @method string getExtraParams() Obtain <p>Extended parameters, in the format of a JSON string.</p>
+ * @method void setExtraParams(string $ExtraParams) Set <p>Extended parameters, in the format of a JSON string.</p>
+ * @method string getWidgets() Obtain <p>Notebook interactive widget definition, in the format of a JSON string.</p>
+ * @method void setWidgets(string $Widgets) Set <p>Notebook interactive widget definition, in the format of a JSON string.</p>
+ * @method array getOutputConf() Obtain <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
+ * @method void setOutputConf(array $OutputConf) Set <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
+ * @method string getSqlSyntax() Obtain <p>SQL script syntax marker.</p>
+ * @method void setSqlSyntax(string $SqlSyntax) Set <p>SQL script syntax marker.</p>
+ * @method string getClusterId() Obtain <p>Platform cluster id.</p>
+ * @method void setClusterId(string $ClusterId) Set <p>Platform cluster id.</p>
+ * @method string getDefaultCatalogSource() Obtain <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
+ * @method void setDefaultCatalogSource(string $DefaultCatalogSource) Set <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
  */
 class FileConfig extends AbstractModel
 {
     /**
-     * @var string <p>Advanced running parameter, used for variable replacement, map-json String,String</p>
+     * @var string <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
      */
     public $Params;
 
     /**
-     * @var string <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
+     * @var string <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
      */
     public $ResourceId;
 
     /**
-     * @var string <p>Default catalog</p>
+     * @var string <p>Default catalog.</p>
      */
     public $DefaultCatalog;
 
     /**
-     * @var string <p>Default schema</p>
+     * @var string <p>Default schema.</p>
      */
     public $DefaultSchema;
 
     /**
-     * @var string <p>Advanced configuration, JSON string</p>
+     * @var string <p>Advanced configuration, in the format of a JSON string.</p>
      */
     public $AdvanceConfig;
 
     /**
-     * @var string <p>Extended parameter, JSON string</p>
+     * @var string <p>Extended parameters, in the format of a JSON string.</p>
      */
     public $ExtraParams;
 
     /**
-     * @var string <p>Notebook interactive control definition, JSON string</p>
+     * @var string <p>Notebook interactive widget definition, in the format of a JSON string.</p>
      */
     public $Widgets;
 
     /**
-     * @var array <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
+     * @var array <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
      */
     public $OutputConf;
 
     /**
-     * @var string <p>SQL script grammar tag</p>
+     * @var string <p>SQL script syntax marker.</p>
      */
     public $SqlSyntax;
 
     /**
-     * @var string <p>Platform cluster id</p>
+     * @var string <p>Platform cluster id.</p>
      */
     public $ClusterId;
 
     /**
-     * @var string <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
+     * @var string <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
      */
     public $DefaultCatalogSource;
 
     /**
-     * @param string $Params <p>Advanced running parameter, used for variable replacement, map-json String,String</p>
-     * @param string $ResourceId <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
-     * @param string $DefaultCatalog <p>Default catalog</p>
-     * @param string $DefaultSchema <p>Default schema</p>
-     * @param string $AdvanceConfig <p>Advanced configuration, JSON string</p>
-     * @param string $ExtraParams <p>Extended parameter, JSON string</p>
-     * @param string $Widgets <p>Notebook interactive control definition, JSON string</p>
-     * @param array $OutputConf <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
-     * @param string $SqlSyntax <p>SQL script grammar tag</p>
-     * @param string $ClusterId <p>Platform cluster id</p>
-     * @param string $DefaultCatalogSource <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
+     * @param string $Params <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
+     * @param string $ResourceId <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
+     * @param string $DefaultCatalog <p>Default catalog.</p>
+     * @param string $DefaultSchema <p>Default schema.</p>
+     * @param string $AdvanceConfig <p>Advanced configuration, in the format of a JSON string.</p>
+     * @param string $ExtraParams <p>Extended parameters, in the format of a JSON string.</p>
+     * @param string $Widgets <p>Notebook interactive widget definition, in the format of a JSON string.</p>
+     * @param array $OutputConf <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
+     * @param string $SqlSyntax <p>SQL script syntax marker.</p>
+     * @param string $ClusterId <p>Platform cluster id.</p>
+     * @param string $DefaultCatalogSource <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
      */
     function __construct()
     {

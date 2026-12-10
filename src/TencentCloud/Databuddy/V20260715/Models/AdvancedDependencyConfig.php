@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Advanced dependency configuration
  *
- * @method string getOperator() Obtain Logical operation symbols OR / AND
- * @method void setOperator(string $Operator) Set Logical operation symbols OR / AND
- * @method array getConditions() Obtain List of conditional rules for task running
- * @method void setConditions(array $Conditions) Set List of conditional rules for task running
+ * @method string getOperator() Obtain Logical operator OR/AND
+ * @method void setOperator(string $Operator) Set Logical operator OR/AND
+ * @method array getConditions() Obtain List of task execution condition rules
+ * @method void setConditions(array $Conditions) Set List of task execution condition rules
  */
 class AdvancedDependencyConfig extends AbstractModel
 {
     /**
-     * @var string Logical operation symbols OR / AND
+     * @var string Logical operator OR/AND
      */
     public $Operator;
 
     /**
-     * @var array List of conditional rules for task running
+     * @var array List of task execution condition rules
      */
     public $Conditions;
 
     /**
-     * @param string $Operator Logical operation symbols OR / AND
-     * @param array $Conditions List of conditional rules for task running
+     * @param string $Operator Logical operator OR/AND
+     * @param array $Conditions List of task execution condition rules
      */
     function __construct()
     {

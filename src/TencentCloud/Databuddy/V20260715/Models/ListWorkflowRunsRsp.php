@@ -22,22 +22,22 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method integer getPageNumber() Obtain Current page
  * @method void setPageNumber(integer $PageNumber) Set Current page
- * @method integer getPageSize() Obtain Page Size
- * @method void setPageSize(integer $PageSize) Set Page Size
+ * @method integer getPageSize() Obtain Page size
+ * @method void setPageSize(integer $PageSize) Set Page size
  * @method integer getTotalCount() Obtain Total number of records
  * @method void setTotalCount(integer $TotalCount) Set Total number of records
  * @method integer getTotalPageNumber() Obtain Total pages
  * @method void setTotalPageNumber(integer $TotalPageNumber) Set Total pages
- * @method array getItems() Obtain Workflow run list
- * @method void setItems(array $Items) Set Workflow run list
- * @method array getBizStateEnumInfos() Obtain Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
- * @method void setBizStateEnumInfos(array $BizStateEnumInfos) Set Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
- * @method array getBizErrorCodeEnumInfos() Obtain Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
- * @method void setBizErrorCodeEnumInfos(array $BizErrorCodeEnumInfos) Set Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+ * @method array getItems() Obtain Workflow run list.
+ * @method void setItems(array $Items) Set Workflow run list.
+ * @method array getBizStateEnumInfos() Obtain Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
+ * @method void setBizStateEnumInfos(array $BizStateEnumInfos) Set Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
+ * @method array getBizErrorCodeEnumInfos() Obtain Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
+ * @method void setBizErrorCodeEnumInfos(array $BizErrorCodeEnumInfos) Set Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
  */
 class ListWorkflowRunsRsp extends AbstractModel
 {
@@ -47,7 +47,7 @@ class ListWorkflowRunsRsp extends AbstractModel
     public $PageNumber;
 
     /**
-     * @var integer Page Size
+     * @var integer Page size
      */
     public $PageSize;
 
@@ -62,32 +62,32 @@ class ListWorkflowRunsRsp extends AbstractModel
     public $TotalPageNumber;
 
     /**
-     * @var array Workflow run list
+     * @var array Workflow run list.
      */
     public $Items;
 
     /**
-     * @var array Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+     * @var array Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
      */
     public $BizStateEnumInfos;
 
     /**
-     * @var array Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+     * @var array Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
      */
     public $BizErrorCodeEnumInfos;
 
     /**
      * @param integer $PageNumber Current page
-     * @param integer $PageSize Page Size
+     * @param integer $PageSize Page size
      * @param integer $TotalCount Total number of records
      * @param integer $TotalPageNumber Total pages
-     * @param array $Items Workflow run list
-     * @param array $BizStateEnumInfos Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
-     * @param array $BizErrorCodeEnumInfos Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+     * @param array $Items Workflow run list.
+     * @param array $BizStateEnumInfos Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
+     * @param array $BizErrorCodeEnumInfos Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
      */
     function __construct()
     {

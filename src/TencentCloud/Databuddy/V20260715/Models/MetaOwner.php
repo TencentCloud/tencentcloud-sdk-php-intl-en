@@ -28,6 +28,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOwner(string $Owner) Set Owner: Unique ID (uin)
  * @method string getOwnerName() Obtain Owner name.
  * @method void setOwnerName(string $OwnerName) Set Owner name.
+ * @method string getCatalogSource() Obtain Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+ * @method void setCatalogSource(string $CatalogSource) Set Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+ * @method string getConnectionId() Obtain Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
+ * @method void setConnectionId(string $ConnectionId) Set Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
  */
 class MetaOwner extends AbstractModel
 {
@@ -52,10 +56,22 @@ class MetaOwner extends AbstractModel
     public $OwnerName;
 
     /**
+     * @var string Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+     */
+    public $CatalogSource;
+
+    /**
+     * @var string Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
+     */
+    public $ConnectionId;
+
+    /**
      * @param string $FullName Metadata name (full name): catalog.schema.table
      * @param string $OwnerType Owner type: User
      * @param string $Owner Owner: Unique ID (uin)
      * @param string $OwnerName Owner name.
+     * @param string $CatalogSource Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+     * @param string $ConnectionId Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
      */
     function __construct()
     {
@@ -84,6 +100,14 @@ class MetaOwner extends AbstractModel
 
         if (array_key_exists("OwnerName",$param) and $param["OwnerName"] !== null) {
             $this->OwnerName = $param["OwnerName"];
+        }
+
+        if (array_key_exists("CatalogSource",$param) and $param["CatalogSource"] !== null) {
+            $this->CatalogSource = $param["CatalogSource"];
+        }
+
+        if (array_key_exists("ConnectionId",$param) and $param["ConnectionId"] !== null) {
+            $this->ConnectionId = $param["ConnectionId"];
         }
     }
 }

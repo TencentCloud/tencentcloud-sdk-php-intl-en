@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getWorkspaceName() Obtain <p>Workspace name. max_len=128</p>
  * @method void setWorkspaceName(string $WorkspaceName) Set <p>Workspace name. max_len=128</p>
- * @method string getWorkspaceRegion() Obtain <p>Workspace region (for example, ap-guangzhou), max_len=64</p>
- * @method void setWorkspaceRegion(string $WorkspaceRegion) Set <p>Workspace region (for example, ap-guangzhou), max_len=64</p>
- * @method string getDescription() Obtain <p>Workspace description, max_len=300</p>
- * @method void setDescription(string $Description) Set <p>Workspace description, max_len=300</p>
+ * @method string getWorkspaceRegion() Obtain <p>Workspace region (for example, ap-guangzhou). max_len=64</p>
+ * @method void setWorkspaceRegion(string $WorkspaceRegion) Set <p>Workspace region (for example, ap-guangzhou). max_len=64</p>
+ * @method string getDescription() Obtain <p>Workspace description. max_len=300</p>
+ * @method void setDescription(string $Description) Set <p>Workspace description. max_len=300</p>
  */
 class CreateWorkspaceRequest extends AbstractModel
 {
@@ -35,19 +35,19 @@ class CreateWorkspaceRequest extends AbstractModel
     public $WorkspaceName;
 
     /**
-     * @var string <p>Workspace region (for example, ap-guangzhou), max_len=64</p>
+     * @var string <p>Workspace region (for example, ap-guangzhou). max_len=64</p>
      */
     public $WorkspaceRegion;
 
     /**
-     * @var string <p>Workspace description, max_len=300</p>
+     * @var string <p>Workspace description. max_len=300</p>
      */
     public $Description;
 
     /**
      * @param string $WorkspaceName <p>Workspace name. max_len=128</p>
-     * @param string $WorkspaceRegion <p>Workspace region (for example, ap-guangzhou), max_len=64</p>
-     * @param string $Description <p>Workspace description, max_len=300</p>
+     * @param string $WorkspaceRegion <p>Workspace region (for example, ap-guangzhou). max_len=64</p>
+     * @param string $Description <p>Workspace description. max_len=300</p>
      */
     function __construct()
     {

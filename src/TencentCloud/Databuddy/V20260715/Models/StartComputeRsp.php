@@ -18,7 +18,7 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Start up the computational resource and return the result.
+ * Start compute resource response result
  *
  * @method boolean getStatus() Obtain Whether the operation is successful
  * @method void setStatus(boolean $Status) Set Whether the operation is successful

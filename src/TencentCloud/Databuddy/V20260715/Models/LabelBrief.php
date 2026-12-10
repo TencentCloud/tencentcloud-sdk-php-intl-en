@@ -18,16 +18,16 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Tag information
+ * Tag information.
  *
  * @method string getLabelKey() Obtain Tag name.
  * @method void setLabelKey(string $LabelKey) Set Tag name.
  * @method string getLabelValue() Obtain Tag value.
  * @method void setLabelValue(string $LabelValue) Set Tag value.
- * @method string getLabelKeyId() Obtain Tag name ID, obtainable through tag-related APIs
- * @method void setLabelKeyId(string $LabelKeyId) Set Tag name ID, obtainable through tag-related APIs
- * @method string getLabelValueId() Obtain Tag value ID, which can be obtained through tag relevant APIs.
- * @method void setLabelValueId(string $LabelValueId) Set Tag value ID, which can be obtained through tag relevant APIs.
+ * @method string getLabelKeyId() Obtain Tag name ID, which can be obtained through tag-related APIs.
+ * @method void setLabelKeyId(string $LabelKeyId) Set Tag name ID, which can be obtained through tag-related APIs.
+ * @method string getLabelValueId() Obtain Tag value ID, which can be obtained through tag-related APIs.
+ * @method void setLabelValueId(string $LabelValueId) Set Tag value ID, which can be obtained through tag-related APIs.
  */
 class LabelBrief extends AbstractModel
 {
@@ -42,20 +42,20 @@ class LabelBrief extends AbstractModel
     public $LabelValue;
 
     /**
-     * @var string Tag name ID, obtainable through tag-related APIs
+     * @var string Tag name ID, which can be obtained through tag-related APIs.
      */
     public $LabelKeyId;
 
     /**
-     * @var string Tag value ID, which can be obtained through tag relevant APIs.
+     * @var string Tag value ID, which can be obtained through tag-related APIs.
      */
     public $LabelValueId;
 
     /**
      * @param string $LabelKey Tag name.
      * @param string $LabelValue Tag value.
-     * @param string $LabelKeyId Tag name ID, obtainable through tag-related APIs
-     * @param string $LabelValueId Tag value ID, which can be obtained through tag relevant APIs.
+     * @param string $LabelKeyId Tag name ID, which can be obtained through tag-related APIs.
+     * @param string $LabelValueId Tag value ID, which can be obtained through tag-related APIs.
      */
     function __construct()
     {

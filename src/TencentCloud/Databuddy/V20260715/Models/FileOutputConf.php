@@ -18,36 +18,36 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Notebook/Python cell output configuration
+ * Notebook/Python cell output configuration.
  *
- * @method string getCellId() Obtain Cell ID
- * @method void setCellId(string $CellId) Set Cell ID
- * @method string getDashboardConf() Obtain Dashboard chart configuration, JSON string
- * @method void setDashboardConf(string $DashboardConf) Set Dashboard chart configuration, JSON string
- * @method string getOutputPath() Obtain Pre-signed download URL of the execution result file
- * @method void setOutputPath(string $OutputPath) Set Pre-signed download URL of the execution result file
+ * @method string getCellId() Obtain Cell ID.
+ * @method void setCellId(string $CellId) Set Cell ID.
+ * @method string getDashboardConf() Obtain Dashboard chart configuration, a JSON string.
+ * @method void setDashboardConf(string $DashboardConf) Set Dashboard chart configuration, a JSON string.
+ * @method string getOutputPath() Obtain Presigned download link of the execution result file.
+ * @method void setOutputPath(string $OutputPath) Set Presigned download link of the execution result file.
  */
 class FileOutputConf extends AbstractModel
 {
     /**
-     * @var string Cell ID
+     * @var string Cell ID.
      */
     public $CellId;
 
     /**
-     * @var string Dashboard chart configuration, JSON string
+     * @var string Dashboard chart configuration, a JSON string.
      */
     public $DashboardConf;
 
     /**
-     * @var string Pre-signed download URL of the execution result file
+     * @var string Presigned download link of the execution result file.
      */
     public $OutputPath;
 
     /**
-     * @param string $CellId Cell ID
-     * @param string $DashboardConf Dashboard chart configuration, JSON string
-     * @param string $OutputPath Pre-signed download URL of the execution result file
+     * @param string $CellId Cell ID.
+     * @param string $DashboardConf Dashboard chart configuration, a JSON string.
+     * @param string $OutputPath Presigned download link of the execution result file.
      */
     function __construct()
     {

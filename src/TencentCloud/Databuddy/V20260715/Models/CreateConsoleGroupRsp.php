@@ -18,20 +18,20 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * for creating a console user group
+ * Response to creating a console user group.
  *
- * @method string getGroupId() Obtain ID of the successfully created user group
- * @method void setGroupId(string $GroupId) Set ID of the successfully created user group
+ * @method string getGroupId() Obtain ID of the created user group.
+ * @method void setGroupId(string $GroupId) Set ID of the created user group.
  */
 class CreateConsoleGroupRsp extends AbstractModel
 {
     /**
-     * @var string ID of the successfully created user group
+     * @var string ID of the created user group.
      */
     public $GroupId;
 
     /**
-     * @param string $GroupId ID of the successfully created user group
+     * @param string $GroupId ID of the created user group.
      */
     function __construct()
     {

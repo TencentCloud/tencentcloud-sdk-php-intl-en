@@ -22,30 +22,30 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getWorkspaceId() Obtain <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
- * @method integer getPageNumber() Obtain <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
- * @method void setPageNumber(integer $PageNumber) Set <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
- * @method integer getPageSize() Obtain <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
- * @method void setPageSize(integer $PageSize) Set <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
- * @method string getWorkflowId() Obtain <p>Workflow ID, exact match. Optional, single value</p>
- * @method void setWorkflowId(string $WorkflowId) Set <p>Workflow ID, exact match. Optional, single value</p>
- * @method string getWorkflowNameKeyword() Obtain <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
- * @method void setWorkflowNameKeyword(string $WorkflowNameKeyword) Set <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
- * @method string getCreateStartTime() Obtain <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
- * @method void setCreateStartTime(string $CreateStartTime) Set <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
- * @method string getCreateEndTime() Obtain <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
- * @method void setCreateEndTime(string $CreateEndTime) Set <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
- * @method array getRunStates() Obtain <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
- * @method void setRunStates(array $RunStates) Set <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
- * @method array getErrorCodeStrings() Obtain <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
- * @method void setErrorCodeStrings(array $ErrorCodeStrings) Set <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
- * @method array getRunUserUins() Obtain <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
- * @method void setRunUserUins(array $RunUserUins) Set <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
- * @method array getLabelKeyIds() Obtain <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
- * @method void setLabelKeyIds(array $LabelKeyIds) Set <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
- * @method array getLabelValueIds() Obtain <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
- * @method void setLabelValueIds(array $LabelValueIds) Set <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
- * @method array getOrderBys() Obtain <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
- * @method void setOrderBys(array $OrderBys) Set <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
+ * @method integer getPageNumber() Obtain <p>Page number, starting from 1. Optional. Default value: 1.</p>
+ * @method void setPageNumber(integer $PageNumber) Set <p>Page number, starting from 1. Optional. Default value: 1.</p>
+ * @method integer getPageSize() Obtain <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
+ * @method void setPageSize(integer $PageSize) Set <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
+ * @method string getWorkflowId() Obtain <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
+ * @method void setWorkflowId(string $WorkflowId) Set <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
+ * @method string getWorkflowNameKeyword() Obtain <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
+ * @method void setWorkflowNameKeyword(string $WorkflowNameKeyword) Set <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
+ * @method string getCreateStartTime() Obtain <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
+ * @method void setCreateStartTime(string $CreateStartTime) Set <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
+ * @method string getCreateEndTime() Obtain <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
+ * @method void setCreateEndTime(string $CreateEndTime) Set <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
+ * @method array getRunStates() Obtain <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
+ * @method void setRunStates(array $RunStates) Set <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
+ * @method array getErrorCodeStrings() Obtain <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
+ * @method void setErrorCodeStrings(array $ErrorCodeStrings) Set <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
+ * @method array getRunUserUins() Obtain <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
+ * @method void setRunUserUins(array $RunUserUins) Set <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
+ * @method array getLabelKeyIds() Obtain <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
+ * @method void setLabelKeyIds(array $LabelKeyIds) Set <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
+ * @method array getLabelValueIds() Obtain <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
+ * @method void setLabelValueIds(array $LabelValueIds) Set <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
+ * @method array getOrderBys() Obtain <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
+ * @method void setOrderBys(array $OrderBys) Set <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
  */
 class ListWorkflowRunsRequest extends AbstractModel
 {
@@ -55,79 +55,79 @@ class ListWorkflowRunsRequest extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var integer <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+     * @var integer <p>Page number, starting from 1. Optional. Default value: 1.</p>
      */
     public $PageNumber;
 
     /**
-     * @var integer <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+     * @var integer <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
      */
     public $PageSize;
 
     /**
-     * @var string <p>Workflow ID, exact match. Optional, single value</p>
+     * @var string <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
      */
     public $WorkflowId;
 
     /**
-     * @var string <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+     * @var string <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
      */
     public $WorkflowNameKeyword;
 
     /**
-     * @var string <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+     * @var string <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
      */
     public $CreateStartTime;
 
     /**
-     * @var string <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+     * @var string <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
      */
     public $CreateEndTime;
 
     /**
-     * @var array <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+     * @var array <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
      */
     public $RunStates;
 
     /**
-     * @var array <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+     * @var array <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
      */
     public $ErrorCodeStrings;
 
     /**
-     * @var array <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+     * @var array <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
      */
     public $RunUserUins;
 
     /**
-     * @var array <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+     * @var array <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
      */
     public $LabelKeyIds;
 
     /**
-     * @var array <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
+     * @var array <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
      */
     public $LabelValueIds;
 
     /**
-     * @var array <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
+     * @var array <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
      */
     public $OrderBys;
 
     /**
      * @param string $WorkspaceId <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
-     * @param integer $PageNumber <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
-     * @param integer $PageSize <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
-     * @param string $WorkflowId <p>Workflow ID, exact match. Optional, single value</p>
-     * @param string $WorkflowNameKeyword <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
-     * @param string $CreateStartTime <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
-     * @param string $CreateEndTime <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
-     * @param array $RunStates <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
-     * @param array $ErrorCodeStrings <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-     * @param array $RunUserUins <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-     * @param array $LabelKeyIds <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
-     * @param array $LabelValueIds <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
-     * @param array $OrderBys <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
+     * @param integer $PageNumber <p>Page number, starting from 1. Optional. Default value: 1.</p>
+     * @param integer $PageSize <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
+     * @param string $WorkflowId <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
+     * @param string $WorkflowNameKeyword <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
+     * @param string $CreateStartTime <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
+     * @param string $CreateEndTime <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
+     * @param array $RunStates <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
+     * @param array $ErrorCodeStrings <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
+     * @param array $RunUserUins <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
+     * @param array $LabelKeyIds <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
+     * @param array $LabelValueIds <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
+     * @param array $OrderBys <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
      */
     function __construct()
     {

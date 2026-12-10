@@ -18,7 +18,7 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * of modifying a console user
+ * Response to modifying a console user.
  *
  * @method boolean getStatus() Obtain Whether the operation is successful
  * @method void setStatus(boolean $Status) Set Whether the operation is successful

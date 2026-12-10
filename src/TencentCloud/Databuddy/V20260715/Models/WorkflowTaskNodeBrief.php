@@ -18,34 +18,34 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Brief information of workflow task nodes in a workflow list item
+ * Brief information about the workflow task node in a workflow list item.
  *
  * @method string getWorkflowId() Obtain <p>Workflow ID</p>
  * @method void setWorkflowId(string $WorkflowId) Set <p>Workflow ID</p>
- * @method string getTaskId() Obtain <p>Task ID.</p>
- * @method void setTaskId(string $TaskId) Set <p>Task ID.</p>
+ * @method string getTaskId() Obtain <p>Task ID</p>
+ * @method void setTaskId(string $TaskId) Set <p>Task ID</p>
  * @method string getTaskName() Obtain <p>Task name.</p>
  * @method void setTaskName(string $TaskName) Set <p>Task name.</p>
- * @method string getTaskTypeName() Obtain <p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
- * @method void setTaskTypeName(string $TaskTypeName) Set <p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
- * @method array getDependOnList() Obtain <p>Task dependency list.</p>
- * @method void setDependOnList(array $DependOnList) Set <p>Task dependency list.</p>
+ * @method string getTaskTypeName() Obtain <p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
+ * @method void setTaskTypeName(string $TaskTypeName) Set <p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
+ * @method array getDependOnList() Obtain <p>List of task dependencies.</p>
+ * @method void setDependOnList(array $DependOnList) Set <p>List of task dependencies.</p>
  * @method string getResourceGroupId() Obtain <p>Task resource group ID.</p>
  * @method void setResourceGroupId(string $ResourceGroupId) Set <p>Task resource group ID.</p>
  * @method string getResourceGroupName() Obtain <p>Task resource group name.</p>
  * @method void setResourceGroupName(string $ResourceGroupName) Set <p>Task resource group name.</p>
- * @method float getLeftCoordinate() Obtain <p>Task X coordinate</p>
- * @method void setLeftCoordinate(float $LeftCoordinate) Set <p>Task X coordinate</p>
- * @method float getTopCoordinate() Obtain <p>Task Y-axis coordinate</p>
- * @method void setTopCoordinate(float $TopCoordinate) Set <p>Task Y-axis coordinate</p>
- * @method TaskRetryStrategy getTaskRetryStrategy() Obtain <p>Task retry policy</p>
- * @method void setTaskRetryStrategy(TaskRetryStrategy $TaskRetryStrategy) Set <p>Task retry policy</p>
- * @method string getDependOnRunCondition() Obtain <p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
- * @method void setDependOnRunCondition(string $DependOnRunCondition) Set <p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
- * @method AdvancedDependencyConfig getAdvancedDependencyConfig() Obtain <p>Advanced dependency configuration</p>
- * @method void setAdvancedDependencyConfig(AdvancedDependencyConfig $AdvancedDependencyConfig) Set <p>Advanced dependency configuration</p>
- * @method WorkflowTaskNodeBrief getInnerTask() Obtain <p>Built-in workflow task node</p>
- * @method void setInnerTask(WorkflowTaskNodeBrief $InnerTask) Set <p>Built-in workflow task node</p>
+ * @method float getLeftCoordinate() Obtain <p>X coordinate of the task.</p>
+ * @method void setLeftCoordinate(float $LeftCoordinate) Set <p>X coordinate of the task.</p>
+ * @method float getTopCoordinate() Obtain <p>Y coordinate of the task.</p>
+ * @method void setTopCoordinate(float $TopCoordinate) Set <p>Y coordinate of the task.</p>
+ * @method TaskRetryStrategy getTaskRetryStrategy() Obtain <p>Task retry policy.</p>
+ * @method void setTaskRetryStrategy(TaskRetryStrategy $TaskRetryStrategy) Set <p>Task retry policy.</p>
+ * @method string getDependOnRunCondition() Obtain <p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
+ * @method void setDependOnRunCondition(string $DependOnRunCondition) Set <p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
+ * @method AdvancedDependencyConfig getAdvancedDependencyConfig() Obtain <p>Advanced dependency configuration.</p>
+ * @method void setAdvancedDependencyConfig(AdvancedDependencyConfig $AdvancedDependencyConfig) Set <p>Advanced dependency configuration.</p>
+ * @method WorkflowTaskNodeBrief getInnerTask() Obtain <p>Embedded workflow task node.</p>
+ * @method void setInnerTask(WorkflowTaskNodeBrief $InnerTask) Set <p>Embedded workflow task node.</p>
  */
 class WorkflowTaskNodeBrief extends AbstractModel
 {
@@ -55,7 +55,7 @@ class WorkflowTaskNodeBrief extends AbstractModel
     public $WorkflowId;
 
     /**
-     * @var string <p>Task ID.</p>
+     * @var string <p>Task ID</p>
      */
     public $TaskId;
 
@@ -65,12 +65,12 @@ class WorkflowTaskNodeBrief extends AbstractModel
     public $TaskName;
 
     /**
-     * @var string <p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
+     * @var string <p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
      */
     public $TaskTypeName;
 
     /**
-     * @var array <p>Task dependency list.</p>
+     * @var array <p>List of task dependencies.</p>
      */
     public $DependOnList;
 
@@ -85,49 +85,49 @@ class WorkflowTaskNodeBrief extends AbstractModel
     public $ResourceGroupName;
 
     /**
-     * @var float <p>Task X coordinate</p>
+     * @var float <p>X coordinate of the task.</p>
      */
     public $LeftCoordinate;
 
     /**
-     * @var float <p>Task Y-axis coordinate</p>
+     * @var float <p>Y coordinate of the task.</p>
      */
     public $TopCoordinate;
 
     /**
-     * @var TaskRetryStrategy <p>Task retry policy</p>
+     * @var TaskRetryStrategy <p>Task retry policy.</p>
      */
     public $TaskRetryStrategy;
 
     /**
-     * @var string <p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
+     * @var string <p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
      */
     public $DependOnRunCondition;
 
     /**
-     * @var AdvancedDependencyConfig <p>Advanced dependency configuration</p>
+     * @var AdvancedDependencyConfig <p>Advanced dependency configuration.</p>
      */
     public $AdvancedDependencyConfig;
 
     /**
-     * @var WorkflowTaskNodeBrief <p>Built-in workflow task node</p>
+     * @var WorkflowTaskNodeBrief <p>Embedded workflow task node.</p>
      */
     public $InnerTask;
 
     /**
      * @param string $WorkflowId <p>Workflow ID</p>
-     * @param string $TaskId <p>Task ID.</p>
+     * @param string $TaskId <p>Task ID</p>
      * @param string $TaskName <p>Task name.</p>
-     * @param string $TaskTypeName <p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
-     * @param array $DependOnList <p>Task dependency list.</p>
+     * @param string $TaskTypeName <p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
+     * @param array $DependOnList <p>List of task dependencies.</p>
      * @param string $ResourceGroupId <p>Task resource group ID.</p>
      * @param string $ResourceGroupName <p>Task resource group name.</p>
-     * @param float $LeftCoordinate <p>Task X coordinate</p>
-     * @param float $TopCoordinate <p>Task Y-axis coordinate</p>
-     * @param TaskRetryStrategy $TaskRetryStrategy <p>Task retry policy</p>
-     * @param string $DependOnRunCondition <p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
-     * @param AdvancedDependencyConfig $AdvancedDependencyConfig <p>Advanced dependency configuration</p>
-     * @param WorkflowTaskNodeBrief $InnerTask <p>Built-in workflow task node</p>
+     * @param float $LeftCoordinate <p>X coordinate of the task.</p>
+     * @param float $TopCoordinate <p>Y coordinate of the task.</p>
+     * @param TaskRetryStrategy $TaskRetryStrategy <p>Task retry policy.</p>
+     * @param string $DependOnRunCondition <p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
+     * @param AdvancedDependencyConfig $AdvancedDependencyConfig <p>Advanced dependency configuration.</p>
+     * @param WorkflowTaskNodeBrief $InnerTask <p>Embedded workflow task node.</p>
      */
     function __construct()
     {

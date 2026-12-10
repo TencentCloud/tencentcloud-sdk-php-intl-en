@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * StartCompute request structure.
  *
- * @method string getResourceId() Obtain Computational resource ID
- * @method void setResourceId(string $ResourceId) Set Computational resource ID
  * @method string getWorkspaceId() Obtain Workspace ID
  * @method void setWorkspaceId(string $WorkspaceId) Set Workspace ID
+ * @method string getComputeResourceId() Obtain Compute resource ID, which can be obtained through the ListComputes API (returned field Items[].BasicInfo.ResourceId). Replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed in. If both are passed in, they must be consistent.
+ * @method void setComputeResourceId(string $ComputeResourceId) Set Compute resource ID, which can be obtained through the ListComputes API (returned field Items[].BasicInfo.ResourceId). Replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed in. If both are passed in, they must be consistent.
  */
 class StartComputeRequest extends AbstractModel
 {
-    /**
-     * @var string Computational resource ID
-     */
-    public $ResourceId;
-
     /**
      * @var string Workspace ID
      */
     public $WorkspaceId;
 
     /**
-     * @param string $ResourceId Computational resource ID
+     * @var string Compute resource ID, which can be obtained through the ListComputes API (returned field Items[].BasicInfo.ResourceId). Replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed in. If both are passed in, they must be consistent.
+     */
+    public $ComputeResourceId;
+
+    /**
      * @param string $WorkspaceId Workspace ID
+     * @param string $ComputeResourceId Compute resource ID, which can be obtained through the ListComputes API (returned field Items[].BasicInfo.ResourceId). Replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed in. If both are passed in, they must be consistent.
      */
     function __construct()
     {
@@ -54,12 +54,12 @@ class StartComputeRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("ResourceId",$param) and $param["ResourceId"] !== null) {
-            $this->ResourceId = $param["ResourceId"];
-        }
-
         if (array_key_exists("WorkspaceId",$param) and $param["WorkspaceId"] !== null) {
             $this->WorkspaceId = $param["WorkspaceId"];
+        }
+
+        if (array_key_exists("ComputeResourceId",$param) and $param["ComputeResourceId"] !== null) {
+            $this->ComputeResourceId = $param["ComputeResourceId"];
         }
     }
 }

@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Task run condition rules
  *
- * @method string getUpstreamTaskId() Obtain <p>Upstream task ID</p>
- * @method void setUpstreamTaskId(string $UpstreamTaskId) Set <p>Upstream task ID</p>
- * @method string getUpstreamTaskName() Obtain <p>Upstream task name</p>
- * @method void setUpstreamTaskName(string $UpstreamTaskName) Set <p>Upstream task name</p>
- * @method array getAllowedStates() Obtain <p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
- * @method void setAllowedStates(array $AllowedStates) Set <p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
+ * @method string getUpstreamTaskId() Obtain <p>Upstream task ID.</p>
+ * @method void setUpstreamTaskId(string $UpstreamTaskId) Set <p>Upstream task ID.</p>
+ * @method string getUpstreamTaskName() Obtain <p>Upstream task name.</p>
+ * @method void setUpstreamTaskName(string $UpstreamTaskName) Set <p>Upstream task name.</p>
+ * @method array getAllowedStates() Obtain <p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
+ * @method void setAllowedStates(array $AllowedStates) Set <p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
  */
 class TaskRunConditionRule extends AbstractModel
 {
     /**
-     * @var string <p>Upstream task ID</p>
+     * @var string <p>Upstream task ID.</p>
      */
     public $UpstreamTaskId;
 
     /**
-     * @var string <p>Upstream task name</p>
+     * @var string <p>Upstream task name.</p>
      */
     public $UpstreamTaskName;
 
     /**
-     * @var array <p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
+     * @var array <p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
      */
     public $AllowedStates;
 
     /**
-     * @param string $UpstreamTaskId <p>Upstream task ID</p>
-     * @param string $UpstreamTaskName <p>Upstream task name</p>
-     * @param array $AllowedStates <p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
+     * @param string $UpstreamTaskId <p>Upstream task ID.</p>
+     * @param string $UpstreamTaskName <p>Upstream task name.</p>
+     * @param array $AllowedStates <p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
      */
     function __construct()
     {

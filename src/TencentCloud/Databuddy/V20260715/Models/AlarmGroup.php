@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Alarm group
  *
- * @method string getChannelId() Obtain <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
- * @method void setChannelId(string $ChannelId) Set <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
- * @method string getChannelName() Obtain <p>Notification channel name, which can be a user group name or email address</p>
- * @method void setChannelName(string $ChannelName) Set <p>Notification channel name, which can be a user group name or email address</p>
- * @method boolean getIsEmailChannel() Obtain <p>Whether to enable the email channel. Default value: false</p>
- * @method void setIsEmailChannel(boolean $IsEmailChannel) Set <p>Whether to enable the email channel. Default value: false</p>
- * @method array getAlarmConditions() Obtain <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
- * @method void setAlarmConditions(array $AlarmConditions) Set <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
- * @method integer getChannelType() Obtain <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
- * @method void setChannelType(integer $ChannelType) Set <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
+ * @method string getChannelId() Obtain <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
+ * @method void setChannelId(string $ChannelId) Set <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
+ * @method string getChannelName() Obtain <p>Notification channel name, which can be a user group name or an email address.</p>
+ * @method void setChannelName(string $ChannelName) Set <p>Notification channel name, which can be a user group name or an email address.</p>
+ * @method boolean getIsEmailChannel() Obtain <p>Whether to enable the email channel. Default value: false.</p>
+ * @method void setIsEmailChannel(boolean $IsEmailChannel) Set <p>Whether to enable the email channel. Default value: false.</p>
+ * @method array getAlarmConditions() Obtain <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
+ * @method void setAlarmConditions(array $AlarmConditions) Set <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
+ * @method integer getChannelType() Obtain <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
+ * @method void setChannelType(integer $ChannelType) Set <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
  */
 class AlarmGroup extends AbstractModel
 {
     /**
-     * @var string <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
+     * @var string <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
      */
     public $ChannelId;
 
     /**
-     * @var string <p>Notification channel name, which can be a user group name or email address</p>
+     * @var string <p>Notification channel name, which can be a user group name or an email address.</p>
      */
     public $ChannelName;
 
     /**
-     * @var boolean <p>Whether to enable the email channel. Default value: false</p>
+     * @var boolean <p>Whether to enable the email channel. Default value: false.</p>
      */
     public $IsEmailChannel;
 
     /**
-     * @var array <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
+     * @var array <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
      */
     public $AlarmConditions;
 
     /**
-     * @var integer <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
+     * @var integer <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
      */
     public $ChannelType;
 
     /**
-     * @param string $ChannelId <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
-     * @param string $ChannelName <p>Notification channel name, which can be a user group name or email address</p>
-     * @param boolean $IsEmailChannel <p>Whether to enable the email channel. Default value: false</p>
-     * @param array $AlarmConditions <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
-     * @param integer $ChannelType <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
+     * @param string $ChannelId <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
+     * @param string $ChannelName <p>Notification channel name, which can be a user group name or an email address.</p>
+     * @param boolean $IsEmailChannel <p>Whether to enable the email channel. Default value: false.</p>
+     * @param array $AlarmConditions <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
+     * @param integer $ChannelType <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
      */
     function __construct()
     {

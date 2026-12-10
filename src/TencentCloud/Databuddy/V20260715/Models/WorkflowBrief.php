@@ -18,46 +18,46 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Workflow list item
+ * Workflow list item.
  *
- * @method string getWorkflowName() Obtain <p>Workflow name</p>
- * @method void setWorkflowName(string $WorkflowName) Set <p>Workflow name</p>
- * @method string getWorkflowId() Obtain <p>Workflow ID</p>
- * @method void setWorkflowId(string $WorkflowId) Set <p>Workflow ID</p>
+ * @method string getWorkflowName() Obtain <p>Workflow name.</p>
+ * @method void setWorkflowName(string $WorkflowName) Set <p>Workflow name.</p>
+ * @method string getWorkflowId() Obtain <p>Workflow ID.</p>
+ * @method void setWorkflowId(string $WorkflowId) Set <p>Workflow ID.</p>
  * @method string getDescription() Obtain <p>Description.</p>
  * @method void setDescription(string $Description) Set <p>Description.</p>
- * @method string getCreateUserUin() Obtain <p>Creator UIN</p>
- * @method void setCreateUserUin(string $CreateUserUin) Set <p>Creator UIN</p>
- * @method string getOwnerUserName() Obtain <p>Workflow owner userName</p>
- * @method void setOwnerUserName(string $OwnerUserName) Set <p>Workflow owner userName</p>
- * @method string getOwnerUserUin() Obtain <p>Workflow owner UIN</p>
- * @method void setOwnerUserUin(string $OwnerUserUin) Set <p>Workflow owner UIN</p>
- * @method string getOwnerDisplayName() Obtain <p>Display name of the workflow owner</p>
- * @method void setOwnerDisplayName(string $OwnerDisplayName) Set <p>Display name of the workflow owner</p>
- * @method string getCreateTime() Obtain <p>Creation time. Unit: millisecond timestamp</p>
- * @method void setCreateTime(string $CreateTime) Set <p>Creation time. Unit: millisecond timestamp</p>
- * @method string getUpdateTime() Obtain <p>Last update time. Unit: timestamp in milliseconds</p>
- * @method void setUpdateTime(string $UpdateTime) Set <p>Last update time. Unit: timestamp in milliseconds</p>
+ * @method string getCreateUserUin() Obtain <p>Creator UIN.</p>
+ * @method void setCreateUserUin(string $CreateUserUin) Set <p>Creator UIN.</p>
+ * @method string getOwnerUserName() Obtain <p>Username of the workflow owner.</p>
+ * @method void setOwnerUserName(string $OwnerUserName) Set <p>Username of the workflow owner.</p>
+ * @method string getOwnerUserUin() Obtain <p>Workflow owner UIN.</p>
+ * @method void setOwnerUserUin(string $OwnerUserUin) Set <p>Workflow owner UIN.</p>
+ * @method string getOwnerDisplayName() Obtain <p>Display name of the workflow owner.</p>
+ * @method void setOwnerDisplayName(string $OwnerDisplayName) Set <p>Display name of the workflow owner.</p>
+ * @method string getCreateTime() Obtain <p>Creation time, in milliseconds timestamp.</p>
+ * @method void setCreateTime(string $CreateTime) Set <p>Creation time, in milliseconds timestamp.</p>
+ * @method string getUpdateTime() Obtain <p>Update time, in milliseconds timestamp.</p>
+ * @method void setUpdateTime(string $UpdateTime) Set <p>Update time, in milliseconds timestamp.</p>
  * @method array getLabelList() Obtain <p>Tag list.</p>
  * @method void setLabelList(array $LabelList) Set <p>Tag list.</p>
  * @method array getTrigger() Obtain <p>Workflow scheduling configuration.</p>
  * @method void setTrigger(array $Trigger) Set <p>Workflow scheduling configuration.</p>
- * @method string getRunUserUin() Obtain <p>Workflow runner UIN</p>
- * @method void setRunUserUin(string $RunUserUin) Set <p>Workflow runner UIN</p>
- * @method string getRunUserName() Obtain <p>Workflow runner userName</p>
- * @method void setRunUserName(string $RunUserName) Set <p>Workflow runner userName</p>
- * @method array getTaskList() Obtain <p>Workflow task node list</p>
- * @method void setTaskList(array $TaskList) Set <p>Workflow task node list</p>
- * @method array getWorkflowRunList() Obtain <p>Workflow running status list</p>
- * @method void setWorkflowRunList(array $WorkflowRunList) Set <p>Workflow running status list</p>
- * @method array getResourceGroupInfoList() Obtain <p>Resource group information list.</p>
- * @method void setResourceGroupInfoList(array $ResourceGroupInfoList) Set <p>Resource group information list.</p>
- * @method string getPermission() Obtain <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
- * @method void setPermission(string $Permission) Set <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
- * @method string getBundleId() Obtain <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
- * @method void setBundleId(string $BundleId) Set <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
- * @method string getBundleInfo() Obtain <p>Bundle information</p>
- * @method void setBundleInfo(string $BundleInfo) Set <p>Bundle information</p>
+ * @method string getRunUserUin() Obtain <p>Workflow runner UIN.</p>
+ * @method void setRunUserUin(string $RunUserUin) Set <p>Workflow runner UIN.</p>
+ * @method string getRunUserName() Obtain <p>Username of the workflow runner.</p>
+ * @method void setRunUserName(string $RunUserName) Set <p>Username of the workflow runner.</p>
+ * @method array getTaskList() Obtain <p>List of workflow task nodes.</p>
+ * @method void setTaskList(array $TaskList) Set <p>List of workflow task nodes.</p>
+ * @method array getWorkflowRunList() Obtain <p>List of workflow runs.</p>
+ * @method void setWorkflowRunList(array $WorkflowRunList) Set <p>List of workflow runs.</p>
+ * @method array getResourceGroupInfoList() Obtain <p>List of resource group information.</p>
+ * @method void setResourceGroupInfoList(array $ResourceGroupInfoList) Set <p>List of resource group information.</p>
+ * @method string getPermission() Obtain <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
+ * @method void setPermission(string $Permission) Set <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
+ * @method string getBundleId() Obtain <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
+ * @method void setBundleId(string $BundleId) Set <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
+ * @method string getBundleInfo() Obtain <p>Bundle information.</p>
+ * @method void setBundleInfo(string $BundleInfo) Set <p>Bundle information.</p>
  * @method string getGitConfigId() Obtain <p>Git configuration ID.</p>
  * @method void setGitConfigId(string $GitConfigId) Set <p>Git configuration ID.</p>
  * @method string getGitBranch() Obtain <p>Git branch information.</p>
@@ -66,12 +66,12 @@ use TencentCloud\Common\AbstractModel;
 class WorkflowBrief extends AbstractModel
 {
     /**
-     * @var string <p>Workflow name</p>
+     * @var string <p>Workflow name.</p>
      */
     public $WorkflowName;
 
     /**
-     * @var string <p>Workflow ID</p>
+     * @var string <p>Workflow ID.</p>
      */
     public $WorkflowId;
 
@@ -81,32 +81,32 @@ class WorkflowBrief extends AbstractModel
     public $Description;
 
     /**
-     * @var string <p>Creator UIN</p>
+     * @var string <p>Creator UIN.</p>
      */
     public $CreateUserUin;
 
     /**
-     * @var string <p>Workflow owner userName</p>
+     * @var string <p>Username of the workflow owner.</p>
      */
     public $OwnerUserName;
 
     /**
-     * @var string <p>Workflow owner UIN</p>
+     * @var string <p>Workflow owner UIN.</p>
      */
     public $OwnerUserUin;
 
     /**
-     * @var string <p>Display name of the workflow owner</p>
+     * @var string <p>Display name of the workflow owner.</p>
      */
     public $OwnerDisplayName;
 
     /**
-     * @var string <p>Creation time. Unit: millisecond timestamp</p>
+     * @var string <p>Creation time, in milliseconds timestamp.</p>
      */
     public $CreateTime;
 
     /**
-     * @var string <p>Last update time. Unit: timestamp in milliseconds</p>
+     * @var string <p>Update time, in milliseconds timestamp.</p>
      */
     public $UpdateTime;
 
@@ -121,42 +121,42 @@ class WorkflowBrief extends AbstractModel
     public $Trigger;
 
     /**
-     * @var string <p>Workflow runner UIN</p>
+     * @var string <p>Workflow runner UIN.</p>
      */
     public $RunUserUin;
 
     /**
-     * @var string <p>Workflow runner userName</p>
+     * @var string <p>Username of the workflow runner.</p>
      */
     public $RunUserName;
 
     /**
-     * @var array <p>Workflow task node list</p>
+     * @var array <p>List of workflow task nodes.</p>
      */
     public $TaskList;
 
     /**
-     * @var array <p>Workflow running status list</p>
+     * @var array <p>List of workflow runs.</p>
      */
     public $WorkflowRunList;
 
     /**
-     * @var array <p>Resource group information list.</p>
+     * @var array <p>List of resource group information.</p>
      */
     public $ResourceGroupInfoList;
 
     /**
-     * @var string <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+     * @var string <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
      */
     public $Permission;
 
     /**
-     * @var string <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
+     * @var string <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
      */
     public $BundleId;
 
     /**
-     * @var string <p>Bundle information</p>
+     * @var string <p>Bundle information.</p>
      */
     public $BundleInfo;
 
@@ -171,25 +171,25 @@ class WorkflowBrief extends AbstractModel
     public $GitBranch;
 
     /**
-     * @param string $WorkflowName <p>Workflow name</p>
-     * @param string $WorkflowId <p>Workflow ID</p>
+     * @param string $WorkflowName <p>Workflow name.</p>
+     * @param string $WorkflowId <p>Workflow ID.</p>
      * @param string $Description <p>Description.</p>
-     * @param string $CreateUserUin <p>Creator UIN</p>
-     * @param string $OwnerUserName <p>Workflow owner userName</p>
-     * @param string $OwnerUserUin <p>Workflow owner UIN</p>
-     * @param string $OwnerDisplayName <p>Display name of the workflow owner</p>
-     * @param string $CreateTime <p>Creation time. Unit: millisecond timestamp</p>
-     * @param string $UpdateTime <p>Last update time. Unit: timestamp in milliseconds</p>
+     * @param string $CreateUserUin <p>Creator UIN.</p>
+     * @param string $OwnerUserName <p>Username of the workflow owner.</p>
+     * @param string $OwnerUserUin <p>Workflow owner UIN.</p>
+     * @param string $OwnerDisplayName <p>Display name of the workflow owner.</p>
+     * @param string $CreateTime <p>Creation time, in milliseconds timestamp.</p>
+     * @param string $UpdateTime <p>Update time, in milliseconds timestamp.</p>
      * @param array $LabelList <p>Tag list.</p>
      * @param array $Trigger <p>Workflow scheduling configuration.</p>
-     * @param string $RunUserUin <p>Workflow runner UIN</p>
-     * @param string $RunUserName <p>Workflow runner userName</p>
-     * @param array $TaskList <p>Workflow task node list</p>
-     * @param array $WorkflowRunList <p>Workflow running status list</p>
-     * @param array $ResourceGroupInfoList <p>Resource group information list.</p>
-     * @param string $Permission <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
-     * @param string $BundleId <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
-     * @param string $BundleInfo <p>Bundle information</p>
+     * @param string $RunUserUin <p>Workflow runner UIN.</p>
+     * @param string $RunUserName <p>Username of the workflow runner.</p>
+     * @param array $TaskList <p>List of workflow task nodes.</p>
+     * @param array $WorkflowRunList <p>List of workflow runs.</p>
+     * @param array $ResourceGroupInfoList <p>List of resource group information.</p>
+     * @param string $Permission <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
+     * @param string $BundleId <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
+     * @param string $BundleInfo <p>Bundle information.</p>
      * @param string $GitConfigId <p>Git configuration ID.</p>
      * @param string $GitBranch <p>Git branch information.</p>
      */

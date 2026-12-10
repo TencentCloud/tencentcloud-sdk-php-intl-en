@@ -18,16 +18,16 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Basic display information of the user
+ * Basic display information of the user.
  *
  * @method string getUserUin() Obtain User UIN.
  * @method void setUserUin(string $UserUin) Set User UIN.
  * @method string getUserName() Obtain Username.
  * @method void setUserName(string $UserName) Set Username.
- * @method string getNickname() Obtain Nickname
- * @method void setNickname(string $Nickname) Set Nickname
- * @method string getUserTag() Obtain 0: general user; 1: Entra ID user.
- * @method void setUserTag(string $UserTag) Set 0: general user; 1: Entra ID user.
+ * @method string getNickname() Obtain Nickname.
+ * @method void setNickname(string $Nickname) Set Nickname.
+ * @method string getUserTag() Obtain 0: Regular user; 1: Entra ID user.
+ * @method void setUserTag(string $UserTag) Set 0: Regular user; 1: Entra ID user.
  */
 class StandardUserInfo extends AbstractModel
 {
@@ -42,20 +42,20 @@ class StandardUserInfo extends AbstractModel
     public $UserName;
 
     /**
-     * @var string Nickname
+     * @var string Nickname.
      */
     public $Nickname;
 
     /**
-     * @var string 0: general user; 1: Entra ID user.
+     * @var string 0: Regular user; 1: Entra ID user.
      */
     public $UserTag;
 
     /**
      * @param string $UserUin User UIN.
      * @param string $UserName Username.
-     * @param string $Nickname Nickname
-     * @param string $UserTag 0: general user; 1: Entra ID user.
+     * @param string $Nickname Nickname.
+     * @param string $UserTag 0: Regular user; 1: Entra ID user.
      */
     function __construct()
     {

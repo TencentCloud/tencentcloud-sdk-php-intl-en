@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFetchTags(boolean $FetchTags) Set <p>Whether to return tag information. By default, it is not returned. When set to true, APIs such as GetTable/ListTables/GetCatalog/ListCatalogs/GetSchema/ListSchemas/GetView/ListViews/GetFunction/ListFunctions/GetVolume/ListVolumes/GetModel/ListModels will return the Tags field in the corresponding entity.</p>
  * @method boolean getFetchDimensions() Obtain <p>Whether to return the dictionary dimension information associated with the returned field. Default not passed, do not return</p>
  * @method void setFetchDimensions(boolean $FetchDimensions) Set <p>Whether to return the dictionary dimension information associated with the returned field. Default not passed, do not return</p>
+ * @method boolean getFetchTableFilesInfo() Obtain <p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
+ * @method void setFetchTableFilesInfo(boolean $FetchTableFilesInfo) Set <p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
  */
 class FetchOption extends AbstractModel
 {
@@ -80,6 +82,11 @@ class FetchOption extends AbstractModel
     public $FetchDimensions;
 
     /**
+     * @var boolean <p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
+     */
+    public $FetchTableFilesInfo;
+
+    /**
      * @param boolean $FetchPermissions <p>Whether to return the permission list in response. Default false.</p>
      * @param boolean $FetchFeatureTableDetail <p>Whether to obtain feature table details. Valid when AssetType is TABLE.</p>
      * @param array $FilterPermissions <p>Filter by permission. Pass in a list of permissions to return only entities for which the current user has the specified permissions. For example, passing in ["SELECT_TABLE"] returns only entities for which the current user has the SELECT_TABLE permission. This only takes effect for the list Interface. If empty, no permission filtering is performed.</p>
@@ -88,6 +95,7 @@ class FetchOption extends AbstractModel
      * @param boolean $FetchMask <p>Whether to return field masking policy information. It is not returned by default. If true is passed in, the field masking policy information corresponding to the table fields will be queried.</p>
      * @param boolean $FetchTags <p>Whether to return tag information. By default, it is not returned. When set to true, APIs such as GetTable/ListTables/GetCatalog/ListCatalogs/GetSchema/ListSchemas/GetView/ListViews/GetFunction/ListFunctions/GetVolume/ListVolumes/GetModel/ListModels will return the Tags field in the corresponding entity.</p>
      * @param boolean $FetchDimensions <p>Whether to return the dictionary dimension information associated with the returned field. Default not passed, do not return</p>
+     * @param boolean $FetchTableFilesInfo <p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
      */
     function __construct()
     {
@@ -132,6 +140,10 @@ class FetchOption extends AbstractModel
 
         if (array_key_exists("FetchDimensions",$param) and $param["FetchDimensions"] !== null) {
             $this->FetchDimensions = $param["FetchDimensions"];
+        }
+
+        if (array_key_exists("FetchTableFilesInfo",$param) and $param["FetchTableFilesInfo"] !== null) {
+            $this->FetchTableFilesInfo = $param["FetchTableFilesInfo"];
         }
     }
 }

@@ -18,20 +18,20 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * to the query for the workspace list
+ * Response to querying the workspace list
  *
  * @method array getItems() Obtain <p>Workspace list.</p>
  * @method void setItems(array $Items) Set <p>Workspace list.</p>
- * @method integer getPageNumber() Obtain <p>Current page</p>
- * @method void setPageNumber(integer $PageNumber) Set <p>Current page</p>
- * @method integer getPageSize() Obtain <p>Page Size</p>
- * @method void setPageSize(integer $PageSize) Set <p>Page Size</p>
- * @method integer getTotalCount() Obtain <p>Total number of records</p>
- * @method void setTotalCount(integer $TotalCount) Set <p>Total number of records</p>
- * @method integer getTotalPageNumber() Obtain <p>Total number of pages</p>
- * @method void setTotalPageNumber(integer $TotalPageNumber) Set <p>Total number of pages</p>
- * @method boolean getIsConsoleAdmin() Obtain <p>Console administrator or not</p>
- * @method void setIsConsoleAdmin(boolean $IsConsoleAdmin) Set <p>Console administrator or not</p>
+ * @method integer getPageNumber() Obtain <p>Current page number.</p>
+ * @method void setPageNumber(integer $PageNumber) Set <p>Current page number.</p>
+ * @method integer getPageSize() Obtain <p>Page size.</p>
+ * @method void setPageSize(integer $PageSize) Set <p>Page size.</p>
+ * @method integer getTotalCount() Obtain <p>Total number of records.</p>
+ * @method void setTotalCount(integer $TotalCount) Set <p>Total number of records.</p>
+ * @method integer getTotalPageNumber() Obtain <p>Total number of pages.</p>
+ * @method void setTotalPageNumber(integer $TotalPageNumber) Set <p>Total number of pages.</p>
+ * @method boolean getIsConsoleAdmin() Obtain <p>Indicates whether the user is a console administrator.</p>
+ * @method void setIsConsoleAdmin(boolean $IsConsoleAdmin) Set <p>Indicates whether the user is a console administrator.</p>
  */
 class ListWorkspacesRsp extends AbstractModel
 {
@@ -41,37 +41,37 @@ class ListWorkspacesRsp extends AbstractModel
     public $Items;
 
     /**
-     * @var integer <p>Current page</p>
+     * @var integer <p>Current page number.</p>
      */
     public $PageNumber;
 
     /**
-     * @var integer <p>Page Size</p>
+     * @var integer <p>Page size.</p>
      */
     public $PageSize;
 
     /**
-     * @var integer <p>Total number of records</p>
+     * @var integer <p>Total number of records.</p>
      */
     public $TotalCount;
 
     /**
-     * @var integer <p>Total number of pages</p>
+     * @var integer <p>Total number of pages.</p>
      */
     public $TotalPageNumber;
 
     /**
-     * @var boolean <p>Console administrator or not</p>
+     * @var boolean <p>Indicates whether the user is a console administrator.</p>
      */
     public $IsConsoleAdmin;
 
     /**
      * @param array $Items <p>Workspace list.</p>
-     * @param integer $PageNumber <p>Current page</p>
-     * @param integer $PageSize <p>Page Size</p>
-     * @param integer $TotalCount <p>Total number of records</p>
-     * @param integer $TotalPageNumber <p>Total number of pages</p>
-     * @param boolean $IsConsoleAdmin <p>Console administrator or not</p>
+     * @param integer $PageNumber <p>Current page number.</p>
+     * @param integer $PageSize <p>Page size.</p>
+     * @param integer $TotalCount <p>Total number of records.</p>
+     * @param integer $TotalPageNumber <p>Total number of pages.</p>
+     * @param boolean $IsConsoleAdmin <p>Indicates whether the user is a console administrator.</p>
      */
     function __construct()
     {

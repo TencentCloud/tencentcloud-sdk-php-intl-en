@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateConsoleUsers request structure.
  *
- * @method array getUserUins() Obtain <p>User UIN list, up to 100 at a time</p>
- * @method void setUserUins(array $UserUins) Set <p>User UIN list, up to 100 at a time</p>
- * @method array getRoleIds() Obtain <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API</p>
- * @method void setRoleIds(array $RoleIds) Set <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API</p>
+ * @method array getUserUins() Obtain <p>List of user UINs. A maximum of 100 UINs can be specified at a time.</p>
+ * @method void setUserUins(array $UserUins) Set <p>List of user UINs. A maximum of 100 UINs can be specified at a time.</p>
+ * @method array getRoleIds() Obtain <p>List of role IDs</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API.</p>
+ * @method void setRoleIds(array $RoleIds) Set <p>List of role IDs</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API.</p>
  */
 class UpdateConsoleUsersRequest extends AbstractModel
 {
     /**
-     * @var array <p>User UIN list, up to 100 at a time</p>
+     * @var array <p>List of user UINs. A maximum of 100 UINs can be specified at a time.</p>
      */
     public $UserUins;
 
     /**
-     * @var array <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API</p>
+     * @var array <p>List of role IDs</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API.</p>
      */
     public $RoleIds;
 
     /**
-     * @param array $UserUins <p>User UIN list, up to 100 at a time</p>
-     * @param array $RoleIds <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API</p>
+     * @param array $UserUins <p>List of user UINs. A maximum of 100 UINs can be specified at a time.</p>
+     * @param array $RoleIds <p>List of role IDs</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API.</p>
      */
     function __construct()
     {

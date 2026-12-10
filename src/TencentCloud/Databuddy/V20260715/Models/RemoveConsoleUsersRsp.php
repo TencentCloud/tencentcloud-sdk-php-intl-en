@@ -18,24 +18,24 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * to batch removal of console users
+ * Response to batch removal of console users
  *
- * @method boolean getStatus() Obtain <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
- * @method void setStatus(boolean $Status) Set <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
- * @method array getSuccessUins() Obtain <p>List of successfully deleted User UINs</p>
- * @method void setSuccessUins(array $SuccessUins) Set <p>List of successfully deleted User UINs</p>
+ * @method boolean getStatus() Obtain <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
+ * @method void setStatus(boolean $Status) Set <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
+ * @method array getSuccessUins() Obtain <p>List of UINs of users that are successfully deleted.</p>
+ * @method void setSuccessUins(array $SuccessUins) Set <p>List of UINs of users that are successfully deleted.</p>
  * @method array getFailItems() Obtain <p>List of failed items (Item is the user UIN, and FailReason is the failure reason).</p>
  * @method void setFailItems(array $FailItems) Set <p>List of failed items (Item is the user UIN, and FailReason is the failure reason).</p>
  */
 class RemoveConsoleUsersRsp extends AbstractModel
 {
     /**
-     * @var boolean <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
+     * @var boolean <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
      */
     public $Status;
 
     /**
-     * @var array <p>List of successfully deleted User UINs</p>
+     * @var array <p>List of UINs of users that are successfully deleted.</p>
      */
     public $SuccessUins;
 
@@ -45,8 +45,8 @@ class RemoveConsoleUsersRsp extends AbstractModel
     public $FailItems;
 
     /**
-     * @param boolean $Status <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
-     * @param array $SuccessUins <p>List of successfully deleted User UINs</p>
+     * @param boolean $Status <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
+     * @param array $SuccessUins <p>List of UINs of users that are successfully deleted.</p>
      * @param array $FailItems <p>List of failed items (Item is the user UIN, and FailReason is the failure reason).</p>
      */
     function __construct()

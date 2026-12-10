@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * File deletion result
  *
- * @method string getFileId() Obtain <p>Deleted file ID.</p>
- * @method void setFileId(string $FileId) Set <p>Deleted file ID.</p>
- * @method boolean getStatus() Obtain <p>Whether deletion is successful</p>
- * @method void setStatus(boolean $Status) Set <p>Whether deletion is successful</p>
+ * @method string getFileId() Obtain <p>ID of the deleted file</p>
+ * @method void setFileId(string $FileId) Set <p>ID of the deleted file</p>
+ * @method boolean getStatus() Obtain <p>Whether the deletion is successful</p>
+ * @method void setStatus(boolean $Status) Set <p>Whether the deletion is successful</p>
  */
 class DeleteFileResult extends AbstractModel
 {
     /**
-     * @var string <p>Deleted file ID.</p>
+     * @var string <p>ID of the deleted file</p>
      */
     public $FileId;
 
     /**
-     * @var boolean <p>Whether deletion is successful</p>
+     * @var boolean <p>Whether the deletion is successful</p>
      */
     public $Status;
 
     /**
-     * @param string $FileId <p>Deleted file ID.</p>
-     * @param boolean $Status <p>Whether deletion is successful</p>
+     * @param string $FileId <p>ID of the deleted file</p>
+     * @param boolean $Status <p>Whether the deletion is successful</p>
      */
     function __construct()
     {

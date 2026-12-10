@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method integer getPageNumber() Obtain Current page
  * @method void setPageNumber(integer $PageNumber) Set Current page
- * @method integer getPageSize() Obtain Page Size
- * @method void setPageSize(integer $PageSize) Set Page Size
+ * @method integer getPageSize() Obtain Page size
+ * @method void setPageSize(integer $PageSize) Set Page size
  * @method integer getTotalCount() Obtain Total number of records
  * @method void setTotalCount(integer $TotalCount) Set Total number of records
  * @method integer getTotalPageNumber() Obtain Total pages
@@ -39,7 +39,7 @@ class ListWorkflowsRsp extends AbstractModel
     public $PageNumber;
 
     /**
-     * @var integer Page Size
+     * @var integer Page size
      */
     public $PageSize;
 
@@ -60,7 +60,7 @@ class ListWorkflowsRsp extends AbstractModel
 
     /**
      * @param integer $PageNumber Current page
-     * @param integer $PageSize Page Size
+     * @param integer $PageSize Page size
      * @param integer $TotalCount Total number of records
      * @param integer $TotalPageNumber Total pages
      * @param array $Items Workflow list

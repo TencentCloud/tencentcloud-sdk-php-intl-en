@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AddWorkspaceGroups request structure.
  *
- * @method array getGroupIds() Obtain User group ID, which can be obtained through the ListWorkspaceGroups API.
- * @method void setGroupIds(array $GroupIds) Set User group ID, which can be obtained through the ListWorkspaceGroups API.
- * @method string getWorkspaceId() Obtain Workspace ID
- * @method void setWorkspaceId(string $WorkspaceId) Set Workspace ID
- * @method array getRoleIds() Obtain Role ID, which can be obtained through the ListWorkspaceRoles API.
- * @method void setRoleIds(array $RoleIds) Set Role ID, which can be obtained through the ListWorkspaceRoles API.
+ * @method array getGroupIds() Obtain <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
+ * @method void setGroupIds(array $GroupIds) Set <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
+ * @method string getWorkspaceId() Obtain <p>Workspace ID</p>
+ * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID</p>
+ * @method array getRoleIds() Obtain <p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
+ * @method void setRoleIds(array $RoleIds) Set <p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
  */
 class AddWorkspaceGroupsRequest extends AbstractModel
 {
     /**
-     * @var array User group ID, which can be obtained through the ListWorkspaceGroups API.
+     * @var array <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
      */
     public $GroupIds;
 
     /**
-     * @var string Workspace ID
+     * @var string <p>Workspace ID</p>
      */
     public $WorkspaceId;
 
     /**
-     * @var array Role ID, which can be obtained through the ListWorkspaceRoles API.
+     * @var array <p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
      */
     public $RoleIds;
 
     /**
-     * @param array $GroupIds User group ID, which can be obtained through the ListWorkspaceGroups API.
-     * @param string $WorkspaceId Workspace ID
-     * @param array $RoleIds Role ID, which can be obtained through the ListWorkspaceRoles API.
+     * @param array $GroupIds <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
+     * @param string $WorkspaceId <p>Workspace ID</p>
+     * @param array $RoleIds <p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
      */
     function __construct()
     {

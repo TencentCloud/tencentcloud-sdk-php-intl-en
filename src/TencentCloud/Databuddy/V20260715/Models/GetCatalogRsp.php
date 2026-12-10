@@ -18,20 +18,20 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Response to the data catalog detail query
+ * Response to obtaining data directory details.
  *
- * @method Catalog getCatalog() Obtain catalog description
- * @method void setCatalog(Catalog $Catalog) Set catalog description
+ * @method Catalog getCatalog() Obtain catalog details
+ * @method void setCatalog(Catalog $Catalog) Set catalog details
  */
 class GetCatalogRsp extends AbstractModel
 {
     /**
-     * @var Catalog catalog description
+     * @var Catalog catalog details
      */
     public $Catalog;
 
     /**
-     * @param Catalog $Catalog catalog description
+     * @param Catalog $Catalog catalog details
      */
     function __construct()
     {

@@ -18,7 +18,7 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Advanced running parameters (parameters filled in by the user during advanced workflow running)
+ * Advanced run parameters (parameters entered by users during advanced workflow runtime).
  *
  * @method string getParamKey() Obtain Parameter name.
  * @method void setParamKey(string $ParamKey) Set Parameter name.
