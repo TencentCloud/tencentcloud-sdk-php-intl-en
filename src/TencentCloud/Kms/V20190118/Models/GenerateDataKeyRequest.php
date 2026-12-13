@@ -20,98 +20,98 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GenerateDataKey request structure.
  *
- * @method string getKeyId() Obtain Globally unique CMK ID
- * @method void setKeyId(string $KeyId) Set Globally unique CMK ID
- * @method string getKeySpec() Obtain Specifies the encryption algorithm and size of the `DataKey`. Valid values: AES_128, AES_256. Either `KeySpec` or `NumberOfBytes` must be specified.
- * @method void setKeySpec(string $KeySpec) Set Specifies the encryption algorithm and size of the `DataKey`. Valid values: AES_128, AES_256. Either `KeySpec` or `NumberOfBytes` must be specified.
- * @method integer getNumberOfBytes() Obtain Length of the `DataKey`. If both `NumberOfBytes` and `KeySpec` are specified, `NumberOfBytes` will prevail. Minimum value: 1; maximum value: 1024. Either `KeySpec` or `NumberOfBytes` must be specified.
- * @method void setNumberOfBytes(integer $NumberOfBytes) Set Length of the `DataKey`. If both `NumberOfBytes` and `KeySpec` are specified, `NumberOfBytes` will prevail. Minimum value: 1; maximum value: 1024. Either `KeySpec` or `NumberOfBytes` must be specified.
- * @method string getEncryptionContext() Obtain JSON string of key-value pair. If this field is used, the same string should be entered when the returned `DataKey` is decrypted.
- * @method void setEncryptionContext(string $EncryptionContext) Set JSON string of key-value pair. If this field is used, the same string should be entered when the returned `DataKey` is decrypted.
- * @method string getEncryptionPublicKey() Obtain PEM-encoded public key (2048-bit RSA/SM2 key), which can be used to encrypt the `Plaintext` returned. If this field is left empty, the `Plaintext` will not be encrypted.
- * @method void setEncryptionPublicKey(string $EncryptionPublicKey) Set PEM-encoded public key (2048-bit RSA/SM2 key), which can be used to encrypt the `Plaintext` returned. If this field is left empty, the `Plaintext` will not be encrypted.
- * @method string getEncryptionAlgorithm() Obtain Asymmetric encryption algorithm. Valid values: `SM2` (C1C3C2 ciphertext is returned), `SM2_C1C3C2_ASN1` (C1C3C2 ASN1 ciphertext is returned), `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256`. This field is used in combination with `EncryptionPublicKey` for encryption. If it is left empty, an SM2 public key will be used by default.
- * @method void setEncryptionAlgorithm(string $EncryptionAlgorithm) Set Asymmetric encryption algorithm. Valid values: `SM2` (C1C3C2 ciphertext is returned), `SM2_C1C3C2_ASN1` (C1C3C2 ASN1 ciphertext is returned), `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256`. This field is used in combination with `EncryptionPublicKey` for encryption. If it is left empty, an SM2 public key will be used by default.
- * @method integer getIsHostedByKms() Obtain Indicates whether the data generated key is managed by KMS. 1 means the key is managed and saved by KMS. 0 means the key is not managed by KMS.
- * @method void setIsHostedByKms(integer $IsHostedByKms) Set Indicates whether the data generated key is managed by KMS. 1 means the key is managed and saved by KMS. 0 means the key is not managed by KMS.
- * @method string getDataKeyName() Obtain Name of the data key. required when IsHostedByKms is 1. optional when IsHostedByKms is 0 as KMS does not manage it.
- * @method void setDataKeyName(string $DataKeyName) Set Name of the data key. required when IsHostedByKms is 1. optional when IsHostedByKms is 0 as KMS does not manage it.
- * @method string getDescription() Obtain Describes the data key. maximum 100 bytes.
- * @method void setDescription(string $Description) Set Describes the data key. maximum 100 bytes.
- * @method string getHsmClusterId() Obtain HSM cluster ID corresponding to the KMS exclusive edition. if HsmClusterId is specified, it indicates the root key is in this cluster and verifies whether KeyId corresponds to HsmClusterId.
- * @method void setHsmClusterId(string $HsmClusterId) Set HSM cluster ID corresponding to the KMS exclusive edition. if HsmClusterId is specified, it indicates the root key is in this cluster and verifies whether KeyId corresponds to HsmClusterId.
- * @method array getTags() Obtain Tag list. valid at that time when parameter IsHostedByKms=1 and the data key is hosted by kms.
- * @method void setTags(array $Tags) Set Tag list. valid at that time when parameter IsHostedByKms=1 and the data key is hosted by kms.
+ * @method string getKeyId() Obtain <p>Globally unique identifier of the CMK</p>
+ * @method void setKeyId(string $KeyId) Set <p>Globally unique identifier of the CMK</p>
+ * @method string getKeySpec() Obtain <p>Specifies the encryption algorithm and size for generating the data key. Valid values: AES_128 and AES_256. Either KeySpec or NumberOfBytes must be specified.</p>
+ * @method void setKeySpec(string $KeySpec) Set <p>Specifies the encryption algorithm and size for generating the data key. Valid values: AES_128 and AES_256. Either KeySpec or NumberOfBytes must be specified.</p>
+ * @method integer getNumberOfBytes() Obtain <p>Length of the generated data key. If both NumberOfBytes and KeySpec are specified, NumberOfBytes prevails. The minimum value is 1, and the maximum value is 1024. Either KeySpec or NumberOfBytes must be specified.</p>
+ * @method void setNumberOfBytes(integer $NumberOfBytes) Set <p>Length of the generated data key. If both NumberOfBytes and KeySpec are specified, NumberOfBytes prevails. The minimum value is 1, and the maximum value is 1024. Either KeySpec or NumberOfBytes must be specified.</p>
+ * @method string getEncryptionContext() Obtain <p>json string of key/value pairs. If this field is used, the same string must be provided when decrypting the returned DataKey.</p>
+ * @method void setEncryptionContext(string $EncryptionContext) Set <p>json string of key/value pairs. If this field is used, the same string must be provided when decrypting the returned DataKey.</p>
+ * @method string getEncryptionPublicKey() Obtain <p>Public key string in PEM format. RSA2048, RSA3072, RSA4096, and SM2 public keys are supported. It is used to encrypt the Plaintext value in the returned data. If this parameter is left empty, the Plaintext value will not be encrypted.</p>
+ * @method void setEncryptionPublicKey(string $EncryptionPublicKey) Set <p>Public key string in PEM format. RSA2048, RSA3072, RSA4096, and SM2 public keys are supported. It is used to encrypt the Plaintext value in the returned data. If this parameter is left empty, the Plaintext value will not be encrypted.</p>
+ * @method string getEncryptionAlgorithm() Obtain <p>Asymmetric encryption algorithm, used together with EncryptionPublicKey to encrypt the returned data. Currently supported algorithms: SM2 (returns ciphertext in C1C3C2 format), SM2_C1C3C2_ASN1 (returns ciphertext in C1C3C2 ASN1 format), RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256. If this parameter is left empty, SM2 is used by default.</p>
+ * @method void setEncryptionAlgorithm(string $EncryptionAlgorithm) Set <p>Asymmetric encryption algorithm, used together with EncryptionPublicKey to encrypt the returned data. Currently supported algorithms: SM2 (returns ciphertext in C1C3C2 format), SM2_C1C3C2_ASN1 (returns ciphertext in C1C3C2 ASN1 format), RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256. If this parameter is left empty, SM2 is used by default.</p>
+ * @method integer getIsHostedByKms() Obtain <p>Indicates whether the generated data key is hosted by KMS. 1: Hosted by KMS. 0: Not hosted by KMS.</p>
+ * @method void setIsHostedByKms(integer $IsHostedByKms) Set <p>Indicates whether the generated data key is hosted by KMS. 1: Hosted by KMS. 0: Not hosted by KMS.</p>
+ * @method string getDataKeyName() Obtain <p>Name of the data key. This parameter is required when IsHostedByKms is set to 1. When IsHostedByKms is set to 0, this parameter is optional and KMS does not host the key.</p>
+ * @method void setDataKeyName(string $DataKeyName) Set <p>Name of the data key. This parameter is required when IsHostedByKms is set to 1. When IsHostedByKms is set to 0, this parameter is optional and KMS does not host the key.</p>
+ * @method string getDescription() Obtain <p>Description of the data key, up to 100 bytes</p>
+ * @method void setDescription(string $Description) Set <p>Description of the data key, up to 100 bytes</p>
+ * @method string getHsmClusterId() Obtain <p>HSM cluster ID corresponding to KMS Exclusive Edition. If HsmClusterId is specified, it indicates that the root key is in this cluster, and the system will verify whether KeyId corresponds to HsmClusterId.</p>
+ * @method void setHsmClusterId(string $HsmClusterId) Set <p>HSM cluster ID corresponding to KMS Exclusive Edition. If HsmClusterId is specified, it indicates that the root key is in this cluster, and the system will verify whether KeyId corresponds to HsmClusterId.</p>
+ * @method array getTags() Obtain <p>List of tags. This parameter is valid only when IsHostedByKms=1 and the data key is hosted by kms.</p>
+ * @method void setTags(array $Tags) Set <p>List of tags. This parameter is valid only when IsHostedByKms=1 and the data key is hosted by kms.</p>
  */
 class GenerateDataKeyRequest extends AbstractModel
 {
     /**
-     * @var string Globally unique CMK ID
+     * @var string <p>Globally unique identifier of the CMK</p>
      */
     public $KeyId;
 
     /**
-     * @var string Specifies the encryption algorithm and size of the `DataKey`. Valid values: AES_128, AES_256. Either `KeySpec` or `NumberOfBytes` must be specified.
+     * @var string <p>Specifies the encryption algorithm and size for generating the data key. Valid values: AES_128 and AES_256. Either KeySpec or NumberOfBytes must be specified.</p>
      */
     public $KeySpec;
 
     /**
-     * @var integer Length of the `DataKey`. If both `NumberOfBytes` and `KeySpec` are specified, `NumberOfBytes` will prevail. Minimum value: 1; maximum value: 1024. Either `KeySpec` or `NumberOfBytes` must be specified.
+     * @var integer <p>Length of the generated data key. If both NumberOfBytes and KeySpec are specified, NumberOfBytes prevails. The minimum value is 1, and the maximum value is 1024. Either KeySpec or NumberOfBytes must be specified.</p>
      */
     public $NumberOfBytes;
 
     /**
-     * @var string JSON string of key-value pair. If this field is used, the same string should be entered when the returned `DataKey` is decrypted.
+     * @var string <p>json string of key/value pairs. If this field is used, the same string must be provided when decrypting the returned DataKey.</p>
      */
     public $EncryptionContext;
 
     /**
-     * @var string PEM-encoded public key (2048-bit RSA/SM2 key), which can be used to encrypt the `Plaintext` returned. If this field is left empty, the `Plaintext` will not be encrypted.
+     * @var string <p>Public key string in PEM format. RSA2048, RSA3072, RSA4096, and SM2 public keys are supported. It is used to encrypt the Plaintext value in the returned data. If this parameter is left empty, the Plaintext value will not be encrypted.</p>
      */
     public $EncryptionPublicKey;
 
     /**
-     * @var string Asymmetric encryption algorithm. Valid values: `SM2` (C1C3C2 ciphertext is returned), `SM2_C1C3C2_ASN1` (C1C3C2 ASN1 ciphertext is returned), `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256`. This field is used in combination with `EncryptionPublicKey` for encryption. If it is left empty, an SM2 public key will be used by default.
+     * @var string <p>Asymmetric encryption algorithm, used together with EncryptionPublicKey to encrypt the returned data. Currently supported algorithms: SM2 (returns ciphertext in C1C3C2 format), SM2_C1C3C2_ASN1 (returns ciphertext in C1C3C2 ASN1 format), RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256. If this parameter is left empty, SM2 is used by default.</p>
      */
     public $EncryptionAlgorithm;
 
     /**
-     * @var integer Indicates whether the data generated key is managed by KMS. 1 means the key is managed and saved by KMS. 0 means the key is not managed by KMS.
+     * @var integer <p>Indicates whether the generated data key is hosted by KMS. 1: Hosted by KMS. 0: Not hosted by KMS.</p>
      */
     public $IsHostedByKms;
 
     /**
-     * @var string Name of the data key. required when IsHostedByKms is 1. optional when IsHostedByKms is 0 as KMS does not manage it.
+     * @var string <p>Name of the data key. This parameter is required when IsHostedByKms is set to 1. When IsHostedByKms is set to 0, this parameter is optional and KMS does not host the key.</p>
      */
     public $DataKeyName;
 
     /**
-     * @var string Describes the data key. maximum 100 bytes.
+     * @var string <p>Description of the data key, up to 100 bytes</p>
      */
     public $Description;
 
     /**
-     * @var string HSM cluster ID corresponding to the KMS exclusive edition. if HsmClusterId is specified, it indicates the root key is in this cluster and verifies whether KeyId corresponds to HsmClusterId.
+     * @var string <p>HSM cluster ID corresponding to KMS Exclusive Edition. If HsmClusterId is specified, it indicates that the root key is in this cluster, and the system will verify whether KeyId corresponds to HsmClusterId.</p>
      */
     public $HsmClusterId;
 
     /**
-     * @var array Tag list. valid at that time when parameter IsHostedByKms=1 and the data key is hosted by kms.
+     * @var array <p>List of tags. This parameter is valid only when IsHostedByKms=1 and the data key is hosted by kms.</p>
      */
     public $Tags;
 
     /**
-     * @param string $KeyId Globally unique CMK ID
-     * @param string $KeySpec Specifies the encryption algorithm and size of the `DataKey`. Valid values: AES_128, AES_256. Either `KeySpec` or `NumberOfBytes` must be specified.
-     * @param integer $NumberOfBytes Length of the `DataKey`. If both `NumberOfBytes` and `KeySpec` are specified, `NumberOfBytes` will prevail. Minimum value: 1; maximum value: 1024. Either `KeySpec` or `NumberOfBytes` must be specified.
-     * @param string $EncryptionContext JSON string of key-value pair. If this field is used, the same string should be entered when the returned `DataKey` is decrypted.
-     * @param string $EncryptionPublicKey PEM-encoded public key (2048-bit RSA/SM2 key), which can be used to encrypt the `Plaintext` returned. If this field is left empty, the `Plaintext` will not be encrypted.
-     * @param string $EncryptionAlgorithm Asymmetric encryption algorithm. Valid values: `SM2` (C1C3C2 ciphertext is returned), `SM2_C1C3C2_ASN1` (C1C3C2 ASN1 ciphertext is returned), `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256`. This field is used in combination with `EncryptionPublicKey` for encryption. If it is left empty, an SM2 public key will be used by default.
-     * @param integer $IsHostedByKms Indicates whether the data generated key is managed by KMS. 1 means the key is managed and saved by KMS. 0 means the key is not managed by KMS.
-     * @param string $DataKeyName Name of the data key. required when IsHostedByKms is 1. optional when IsHostedByKms is 0 as KMS does not manage it.
-     * @param string $Description Describes the data key. maximum 100 bytes.
-     * @param string $HsmClusterId HSM cluster ID corresponding to the KMS exclusive edition. if HsmClusterId is specified, it indicates the root key is in this cluster and verifies whether KeyId corresponds to HsmClusterId.
-     * @param array $Tags Tag list. valid at that time when parameter IsHostedByKms=1 and the data key is hosted by kms.
+     * @param string $KeyId <p>Globally unique identifier of the CMK</p>
+     * @param string $KeySpec <p>Specifies the encryption algorithm and size for generating the data key. Valid values: AES_128 and AES_256. Either KeySpec or NumberOfBytes must be specified.</p>
+     * @param integer $NumberOfBytes <p>Length of the generated data key. If both NumberOfBytes and KeySpec are specified, NumberOfBytes prevails. The minimum value is 1, and the maximum value is 1024. Either KeySpec or NumberOfBytes must be specified.</p>
+     * @param string $EncryptionContext <p>json string of key/value pairs. If this field is used, the same string must be provided when decrypting the returned DataKey.</p>
+     * @param string $EncryptionPublicKey <p>Public key string in PEM format. RSA2048, RSA3072, RSA4096, and SM2 public keys are supported. It is used to encrypt the Plaintext value in the returned data. If this parameter is left empty, the Plaintext value will not be encrypted.</p>
+     * @param string $EncryptionAlgorithm <p>Asymmetric encryption algorithm, used together with EncryptionPublicKey to encrypt the returned data. Currently supported algorithms: SM2 (returns ciphertext in C1C3C2 format), SM2_C1C3C2_ASN1 (returns ciphertext in C1C3C2 ASN1 format), RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256. If this parameter is left empty, SM2 is used by default.</p>
+     * @param integer $IsHostedByKms <p>Indicates whether the generated data key is hosted by KMS. 1: Hosted by KMS. 0: Not hosted by KMS.</p>
+     * @param string $DataKeyName <p>Name of the data key. This parameter is required when IsHostedByKms is set to 1. When IsHostedByKms is set to 0, this parameter is optional and KMS does not host the key.</p>
+     * @param string $Description <p>Description of the data key, up to 100 bytes</p>
+     * @param string $HsmClusterId <p>HSM cluster ID corresponding to KMS Exclusive Edition. If HsmClusterId is specified, it indicates that the root key is in this cluster, and the system will verify whether KeyId corresponds to HsmClusterId.</p>
+     * @param array $Tags <p>List of tags. This parameter is valid only when IsHostedByKms=1 and the data key is hosted by kms.</p>
      */
     function __construct()
     {

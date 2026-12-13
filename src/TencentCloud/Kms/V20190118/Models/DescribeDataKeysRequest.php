@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDataKeys request structure.
  *
- * @method array getDataKeyIds() Obtain Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
- * @method void setDataKeyIds(array $DataKeyIds) Set Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
- * @method MemberAccount getMemberAccount() Obtain Trusted service member account information. valid at that time when the current account is admin or delegated admin.
- * @method void setMemberAccount(MemberAccount $MemberAccount) Set Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+ * @method array getDataKeyIds() Obtain <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
+ * @method void setDataKeyIds(array $DataKeyIds) Set <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
+ * @method MemberAccount getMemberAccount() Obtain <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
+ * @method void setMemberAccount(MemberAccount $MemberAccount) Set <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
  */
 class DescribeDataKeysRequest extends AbstractModel
 {
     /**
-     * @var array Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
+     * @var array <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
      */
     public $DataKeyIds;
 
     /**
-     * @var MemberAccount Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+     * @var MemberAccount <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
      */
     public $MemberAccount;
 
     /**
-     * @param array $DataKeyIds Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
-     * @param MemberAccount $MemberAccount Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+     * @param array $DataKeyIds <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
+     * @param MemberAccount $MemberAccount <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
      */
     function __construct()
     {

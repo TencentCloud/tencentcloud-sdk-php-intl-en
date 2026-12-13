@@ -34,8 +34,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSearchKeyAlias(string $SearchKeyAlias) Set <p>Perform a fuzzy match query by DataKeyId or DataKeyName</p>
  * @method string getOrigin() Obtain <p>Filter by DateKey type. "TENCENT_KMS" filters data keys with key material created by KMS. "EXTERNAL" filters EXTERNAL type data keys with key material to import. "ALL" or leave unset queries both types. Case-sensitive.</p>
  * @method void setOrigin(string $Origin) Set <p>Filter by DateKey type. "TENCENT_KMS" filters data keys with key material created by KMS. "EXTERNAL" filters EXTERNAL type data keys with key material to import. "ALL" or leave unset queries both types. Case-sensitive.</p>
- * @method string getHsmClusterId() Obtain <p>HSM Cluster ID corresponding to the KMS advanced edition. When specifying a cluster ID, query the key list within the specified cluster. When specifying default, query the key list of the public cloud shared version. If empty, query all key lists by default, including cluster and non-cluster.</p>
- * @method void setHsmClusterId(string $HsmClusterId) Set <p>HSM Cluster ID corresponding to the KMS advanced edition. When specifying a cluster ID, query the key list within the specified cluster. When specifying default, query the key list of the public cloud shared version. If empty, query all key lists by default, including cluster and non-cluster.</p>
+ * @method string getHsmClusterId() Obtain <p>HSM cluster ID corresponding to KMS Advanced Edition. If a cluster ID is specified, the key list of the cluster is queried. If "default" is specified, the key list of the public cloud shared edition is queried. If it is empty, all key lists including cluster and non-cluster are queried by default. You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
+ * @method void setHsmClusterId(string $HsmClusterId) Set <p>HSM cluster ID corresponding to KMS Advanced Edition. If a cluster ID is specified, the key list of the cluster is queried. If "default" is specified, the key list of the public cloud shared edition is queried. If it is empty, all key lists including cluster and non-cluster are queried by default. You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
  * @method string getKeyId() Obtain <p>Root key globally unique identifier</p>
  * @method void setKeyId(string $KeyId) Set <p>Root key globally unique identifier</p>
  * @method integer getDataKeyLen() Obtain <p>Length of the data key</p>
@@ -83,7 +83,7 @@ class ListDataKeyDetailRequest extends AbstractModel
     public $Origin;
 
     /**
-     * @var string <p>HSM Cluster ID corresponding to the KMS advanced edition. When specifying a cluster ID, query the key list within the specified cluster. When specifying default, query the key list of the public cloud shared version. If empty, query all key lists by default, including cluster and non-cluster.</p>
+     * @var string <p>HSM cluster ID corresponding to KMS Advanced Edition. If a cluster ID is specified, the key list of the cluster is queried. If "default" is specified, the key list of the public cloud shared edition is queried. If it is empty, all key lists including cluster and non-cluster are queried by default. You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
      */
     public $HsmClusterId;
 
@@ -115,7 +115,7 @@ class ListDataKeyDetailRequest extends AbstractModel
      * @param integer $KeyState <p>Filter by DataKey status. 0 indicates all DataKeys, 1 indicates querying only Enabled DataKeys, 2 indicates querying only Disabled DataKeys, and 3 indicates querying DataKeys in PendingDelete state (keys in scheduled deletion status).</p>
      * @param string $SearchKeyAlias <p>Perform a fuzzy match query by DataKeyId or DataKeyName</p>
      * @param string $Origin <p>Filter by DateKey type. "TENCENT_KMS" filters data keys with key material created by KMS. "EXTERNAL" filters EXTERNAL type data keys with key material to import. "ALL" or leave unset queries both types. Case-sensitive.</p>
-     * @param string $HsmClusterId <p>HSM Cluster ID corresponding to the KMS advanced edition. When specifying a cluster ID, query the key list within the specified cluster. When specifying default, query the key list of the public cloud shared version. If empty, query all key lists by default, including cluster and non-cluster.</p>
+     * @param string $HsmClusterId <p>HSM cluster ID corresponding to KMS Advanced Edition. If a cluster ID is specified, the key list of the cluster is queried. If "default" is specified, the key list of the public cloud shared edition is queried. If it is empty, all key lists including cluster and non-cluster are queried by default. You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
      * @param string $KeyId <p>Root key globally unique identifier</p>
      * @param integer $DataKeyLen <p>Length of the data key</p>
      * @param array $TagFilters <p>Tag filtering condition</p>

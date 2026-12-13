@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeKeys request structure.
  *
- * @method array getKeyIds() Obtain List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
- * @method void setKeyIds(array $KeyIds) Set List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
- * @method MemberAccount getMemberAccount() Obtain Trusted service member account information. valid at that time when the current account is admin or delegated admin.
- * @method void setMemberAccount(MemberAccount $MemberAccount) Set Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+ * @method array getKeyIds() Obtain <p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
+ * @method void setKeyIds(array $KeyIds) Set <p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
+ * @method MemberAccount getMemberAccount() Obtain <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
+ * @method void setMemberAccount(MemberAccount $MemberAccount) Set <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
  */
 class DescribeKeysRequest extends AbstractModel
 {
     /**
-     * @var array List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
+     * @var array <p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
      */
     public $KeyIds;
 
     /**
-     * @var MemberAccount Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+     * @var MemberAccount <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
      */
     public $MemberAccount;
 
     /**
-     * @param array $KeyIds List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
-     * @param MemberAccount $MemberAccount Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+     * @param array $KeyIds <p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
+     * @param MemberAccount $MemberAccount <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
      */
     function __construct()
     {

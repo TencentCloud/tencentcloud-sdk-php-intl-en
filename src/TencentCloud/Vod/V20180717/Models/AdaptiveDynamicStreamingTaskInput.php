@@ -36,6 +36,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSubtitleInfoSet(array $SubtitleInfoSet) Set <p>Subtitle suppression information list. Up to 2 supported.</p>
  * @method ThirdPartyDrmInfo getDrmInfo() Obtain <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
  * @method void setDrmInfo(ThirdPartyDrmInfo $DrmInfo) Set <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
+ * @method string getOutputObjectPath() Obtain <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+ * @method void setOutputObjectPath(string $OutputObjectPath) Set <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
  */
 class AdaptiveDynamicStreamingTaskInput extends AbstractModel
 {
@@ -80,6 +84,12 @@ class AdaptiveDynamicStreamingTaskInput extends AbstractModel
     public $DrmInfo;
 
     /**
+     * @var string <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+     */
+    public $OutputObjectPath;
+
+    /**
      * @param integer $Definition <p>Adaptive bitrate streaming template ID.</p>
      * @param array $WatermarkSet <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
      * @param TraceWatermarkInput $TraceWatermark <p>Traceable watermark.</p>
@@ -88,6 +98,8 @@ class AdaptiveDynamicStreamingTaskInput extends AbstractModel
      * @param array $SubtitleSet <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
      * @param array $SubtitleInfoSet <p>Subtitle suppression information list. Up to 2 supported.</p>
      * @param ThirdPartyDrmInfo $DrmInfo <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
+     * @param string $OutputObjectPath <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
      */
     function __construct()
     {
@@ -146,6 +158,10 @@ class AdaptiveDynamicStreamingTaskInput extends AbstractModel
         if (array_key_exists("DrmInfo",$param) and $param["DrmInfo"] !== null) {
             $this->DrmInfo = new ThirdPartyDrmInfo();
             $this->DrmInfo->deserialize($param["DrmInfo"]);
+        }
+
+        if (array_key_exists("OutputObjectPath",$param) and $param["OutputObjectPath"] !== null) {
+            $this->OutputObjectPath = $param["OutputObjectPath"];
         }
     }
 }

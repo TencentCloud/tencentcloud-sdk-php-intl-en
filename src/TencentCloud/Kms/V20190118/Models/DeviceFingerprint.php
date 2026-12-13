@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Device fingerprint
  *
- * @method string getIdentity() Obtain Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
- * @method void setIdentity(string $Identity) Set Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
- * @method string getDescription() Obtain Description information, such as IP and device name, with a maximum of 1024 bytes.
- * @method void setDescription(string $Description) Set Description information, such as IP and device name, with a maximum of 1024 bytes.
+ * @method string getIdentity() Obtain <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
+ * @method void setIdentity(string $Identity) Set <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
+ * @method string getDescription() Obtain <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
+ * @method void setDescription(string $Description) Set <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
  */
 class DeviceFingerprint extends AbstractModel
 {
     /**
-     * @var string Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
+     * @var string <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
      */
     public $Identity;
 
     /**
-     * @var string Description information, such as IP and device name, with a maximum of 1024 bytes.
+     * @var string <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
      */
     public $Description;
 
     /**
-     * @param string $Identity Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
-     * @param string $Description Description information, such as IP and device name, with a maximum of 1024 bytes.
+     * @param string $Identity <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
+     * @param string $Description <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
      */
     function __construct()
     {

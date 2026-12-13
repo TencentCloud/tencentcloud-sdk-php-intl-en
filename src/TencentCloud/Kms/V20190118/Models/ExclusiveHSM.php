@@ -20,26 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Exclusive edition cluster.
  *
- * @method string getHsmClusterId() Obtain Dedicated cluster Id.
- * @method void setHsmClusterId(string $HsmClusterId) Set Dedicated cluster Id.
- * @method string getHsmClusterName() Obtain Dedicated cluster name.
- * @method void setHsmClusterName(string $HsmClusterName) Set Dedicated cluster name.
+ * @method string getHsmClusterId() Obtain <p>Dedicated cluster Id</p>
+ * @method void setHsmClusterId(string $HsmClusterId) Set <p>Dedicated cluster Id</p>
+ * @method string getHsmClusterName() Obtain <p>Dedicated cluster name</p>
+ * @method void setHsmClusterName(string $HsmClusterName) Set <p>Dedicated cluster name</p>
+ * @method integer getCmkUserCount() Obtain <p>Usage of the root key</p><p>Unit: count</p>
+ * @method void setCmkUserCount(integer $CmkUserCount) Set <p>Usage of the root key</p><p>Unit: count</p>
+ * @method integer getCmkLimit() Obtain <p>Quota of root keys</p><p>Unit: count</p>
+ * @method void setCmkLimit(integer $CmkLimit) Set <p>Quota of root keys</p><p>Unit: count</p>
  */
 class ExclusiveHSM extends AbstractModel
 {
     /**
-     * @var string Dedicated cluster Id.
+     * @var string <p>Dedicated cluster Id</p>
      */
     public $HsmClusterId;
 
     /**
-     * @var string Dedicated cluster name.
+     * @var string <p>Dedicated cluster name</p>
      */
     public $HsmClusterName;
 
     /**
-     * @param string $HsmClusterId Dedicated cluster Id.
-     * @param string $HsmClusterName Dedicated cluster name.
+     * @var integer <p>Usage of the root key</p><p>Unit: count</p>
+     */
+    public $CmkUserCount;
+
+    /**
+     * @var integer <p>Quota of root keys</p><p>Unit: count</p>
+     */
+    public $CmkLimit;
+
+    /**
+     * @param string $HsmClusterId <p>Dedicated cluster Id</p>
+     * @param string $HsmClusterName <p>Dedicated cluster name</p>
+     * @param integer $CmkUserCount <p>Usage of the root key</p><p>Unit: count</p>
+     * @param integer $CmkLimit <p>Quota of root keys</p><p>Unit: count</p>
      */
     function __construct()
     {
@@ -60,6 +76,14 @@ class ExclusiveHSM extends AbstractModel
 
         if (array_key_exists("HsmClusterName",$param) and $param["HsmClusterName"] !== null) {
             $this->HsmClusterName = $param["HsmClusterName"];
+        }
+
+        if (array_key_exists("CmkUserCount",$param) and $param["CmkUserCount"] !== null) {
+            $this->CmkUserCount = $param["CmkUserCount"];
+        }
+
+        if (array_key_exists("CmkLimit",$param) and $param["CmkLimit"] !== null) {
+            $this->CmkLimit = $param["CmkLimit"];
         }
     }
 }

@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AsymmetricRsaDecrypt request structure.
  *
- * @method string getKeyId() Obtain Unique CMK ID
- * @method void setKeyId(string $KeyId) Set Unique CMK ID
- * @method string getCiphertext() Obtain Base64-encoded ciphertext encrypted with `PublicKey`
- * @method void setCiphertext(string $Ciphertext) Set Base64-encoded ciphertext encrypted with `PublicKey`
- * @method string getAlgorithm() Obtain Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
- * @method void setAlgorithm(string $Algorithm) Set Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
+ * @method string getKeyId() Obtain <p>Unique identifier of the CMK</p>
+ * @method void setKeyId(string $KeyId) Set <p>Unique identifier of the CMK</p>
+ * @method string getCiphertext() Obtain <p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
+ * @method void setCiphertext(string $Ciphertext) Set <p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
+ * @method string getAlgorithm() Obtain <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
+ * @method void setAlgorithm(string $Algorithm) Set <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
  */
 class AsymmetricRsaDecryptRequest extends AbstractModel
 {
     /**
-     * @var string Unique CMK ID
+     * @var string <p>Unique identifier of the CMK</p>
      */
     public $KeyId;
 
     /**
-     * @var string Base64-encoded ciphertext encrypted with `PublicKey`
+     * @var string <p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
      */
     public $Ciphertext;
 
     /**
-     * @var string Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
+     * @var string <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
      */
     public $Algorithm;
 
     /**
-     * @param string $KeyId Unique CMK ID
-     * @param string $Ciphertext Base64-encoded ciphertext encrypted with `PublicKey`
-     * @param string $Algorithm Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
+     * @param string $KeyId <p>Unique identifier of the CMK</p>
+     * @param string $Ciphertext <p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
+     * @param string $Algorithm <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
      */
     function __construct()
     {

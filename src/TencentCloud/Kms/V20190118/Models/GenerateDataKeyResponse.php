@@ -20,53 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GenerateDataKey response structure.
  *
- * @method string getKeyId() Obtain Globally unique CMK ID
- * @method void setKeyId(string $KeyId) Set Globally unique CMK ID
- * @method string getPlaintext() Obtain If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
- * @method void setPlaintext(string $Plaintext) Set If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
- * @method string getCiphertextBlob() Obtain Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`.
- * @method void setCiphertextBlob(string $CiphertextBlob) Set Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`.
- * @method string getDataKeyId() Obtain Globally unique id of the data key, returned when KMS hosting is enabled.
- * @method void setDataKeyId(string $DataKeyId) Set Globally unique id of the data key, returned when KMS hosting is enabled.
- * @method integer getTagCode() Obtain Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
- * @method void setTagCode(integer $TagCode) Set Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
- * @method string getTagMsg() Obtain Response of the Tag operation.
- * @method void setTagMsg(string $TagMsg) Set Response of the Tag operation.
+ * @method string getKeyId() Obtain <p>Globally unique identifier of the CMK</p>
+ * @method void setKeyId(string $KeyId) Set <p>Globally unique identifier of the CMK</p>
+ * @method string getPlaintext() Obtain <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p>
+ * @method void setPlaintext(string $Plaintext) Set <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p>
+ * @method string getCiphertextBlob() Obtain <p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p>
+ * @method void setCiphertextBlob(string $CiphertextBlob) Set <p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p>
+ * @method string getDataKeyId() Obtain <p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p>
+ * @method void setDataKeyId(string $DataKeyId) Set <p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p>
+ * @method integer getTagCode() Obtain <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
+ * @method void setTagCode(integer $TagCode) Set <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
+ * @method string getTagMsg() Obtain <p>Return message of the tag operation</p>
+ * @method void setTagMsg(string $TagMsg) Set <p>Return message of the tag operation</p>
  * @method string getRequestId() Obtain The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  * @method void setRequestId(string $RequestId) Set The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  */
 class GenerateDataKeyResponse extends AbstractModel
 {
     /**
-     * @var string Globally unique CMK ID
+     * @var string <p>Globally unique identifier of the CMK</p>
      */
     public $KeyId;
 
     /**
-     * @var string If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+     * @var string <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p>
      */
     public $Plaintext;
 
     /**
-     * @var string Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`.
+     * @var string <p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p>
      */
     public $CiphertextBlob;
 
     /**
-     * @var string Globally unique id of the data key, returned when KMS hosting is enabled.
+     * @var string <p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p>
      */
     public $DataKeyId;
 
     /**
-     * @var integer Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+     * @var integer <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
      */
     public $TagCode;
 
     /**
-     * @var string Response of the Tag operation.
+     * @var string <p>Return message of the tag operation</p>
      */
     public $TagMsg;
 
@@ -76,13 +73,12 @@ If `EncryptionPublicKey` is specified, this field will return the Base64-encoded
     public $RequestId;
 
     /**
-     * @param string $KeyId Globally unique CMK ID
-     * @param string $Plaintext If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
-     * @param string $CiphertextBlob Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`.
-     * @param string $DataKeyId Globally unique id of the data key, returned when KMS hosting is enabled.
-     * @param integer $TagCode Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
-     * @param string $TagMsg Response of the Tag operation.
+     * @param string $KeyId <p>Globally unique identifier of the CMK</p>
+     * @param string $Plaintext <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p>
+     * @param string $CiphertextBlob <p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p>
+     * @param string $DataKeyId <p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p>
+     * @param integer $TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
+     * @param string $TagMsg <p>Return message of the tag operation</p>
      * @param string $RequestId The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
      */
     function __construct()

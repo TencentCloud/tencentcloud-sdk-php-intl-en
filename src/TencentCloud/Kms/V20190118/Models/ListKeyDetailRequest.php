@@ -38,8 +38,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setKeyUsage(string $KeyUsage) Set <p>Filter by the KeyUsage of the CMK. ALL indicates filtering all. The parameters used can be: ALL, ENCRYPT_DECRYPT, ASYMMETRIC_DECRYPT_RSA_2048, ASYMMETRIC_DECRYPT_SM2, ASYMMETRIC_SIGN_VERIFY_SM2, ASYMMETRIC_SIGN_VERIFY_RSA_2048, or ASYMMETRIC_SIGN_VERIFY_ECC. If empty, it filters the ENCRYPT_DECRYPT type by default.</p>
  * @method array getTagFilters() Obtain <p>Tag filtering condition</p>
  * @method void setTagFilters(array $TagFilters) Set <p>Tag filtering condition</p>
- * @method string getHsmClusterId() Obtain <p>HSM Cluster ID corresponding to the KMS advanced edition (only applicable to KMS exclusive/managed service instances). When specifying a cluster ID, query the key list within the specified cluster. When specifying default, query the key list of the public cloud shared version. If empty, query all key lists by default, including cluster and non-cluster.</p>
- * @method void setHsmClusterId(string $HsmClusterId) Set <p>HSM Cluster ID corresponding to the KMS advanced edition (only applicable to KMS exclusive/managed service instances). When specifying a cluster ID, query the key list within the specified cluster. When specifying default, query the key list of the public cloud shared version. If empty, query all key lists by default, including cluster and non-cluster.</p>
+ * @method string getHsmClusterId() Obtain <p>HSM cluster ID corresponding to KMS Advanced Edition (only valid for KMS Exclusive Edition/Managed Edition service instances). If a cluster ID is specified, the key list of the cluster is queried. If "default" is specified, the key list of the public cloud shared edition is queried. If it is empty, all key lists including cluster and non-cluster are queried by default. You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
+ * @method void setHsmClusterId(string $HsmClusterId) Set <p>HSM cluster ID corresponding to KMS Advanced Edition (only valid for KMS Exclusive Edition/Managed Edition service instances). If a cluster ID is specified, the key list of the cluster is queried. If "default" is specified, the key list of the public cloud shared edition is queried. If it is empty, all key lists including cluster and non-cluster are queried by default. You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
  * @method array getMemberAccounts() Obtain <p>Array of member account information of the trusted service</p>
  * @method void setMemberAccounts(array $MemberAccounts) Set <p>Array of member account information of the trusted service</p>
  */
@@ -91,7 +91,7 @@ class ListKeyDetailRequest extends AbstractModel
     public $TagFilters;
 
     /**
-     * @var string <p>HSM Cluster ID corresponding to the KMS advanced edition (only applicable to KMS exclusive/managed service instances). When specifying a cluster ID, query the key list within the specified cluster. When specifying default, query the key list of the public cloud shared version. If empty, query all key lists by default, including cluster and non-cluster.</p>
+     * @var string <p>HSM cluster ID corresponding to KMS Advanced Edition (only valid for KMS Exclusive Edition/Managed Edition service instances). If a cluster ID is specified, the key list of the cluster is queried. If "default" is specified, the key list of the public cloud shared edition is queried. If it is empty, all key lists including cluster and non-cluster are queried by default. You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
      */
     public $HsmClusterId;
 
@@ -110,7 +110,7 @@ class ListKeyDetailRequest extends AbstractModel
      * @param string $Origin <p>Filter by CMK type. "TENCENT_KMS" means to filter CMKs whose key material is created by KMS. "EXTERNAL" means to filter EXTERNAL type CMKs whose key material needs user import. "ALL" or unset means to query both types. Case-sensitive.</p>
      * @param string $KeyUsage <p>Filter by the KeyUsage of the CMK. ALL indicates filtering all. The parameters used can be: ALL, ENCRYPT_DECRYPT, ASYMMETRIC_DECRYPT_RSA_2048, ASYMMETRIC_DECRYPT_SM2, ASYMMETRIC_SIGN_VERIFY_SM2, ASYMMETRIC_SIGN_VERIFY_RSA_2048, or ASYMMETRIC_SIGN_VERIFY_ECC. If empty, it filters the ENCRYPT_DECRYPT type by default.</p>
      * @param array $TagFilters <p>Tag filtering condition</p>
-     * @param string $HsmClusterId <p>HSM Cluster ID corresponding to the KMS advanced edition (only applicable to KMS exclusive/managed service instances). When specifying a cluster ID, query the key list within the specified cluster. When specifying default, query the key list of the public cloud shared version. If empty, query all key lists by default, including cluster and non-cluster.</p>
+     * @param string $HsmClusterId <p>HSM cluster ID corresponding to KMS Advanced Edition (only valid for KMS Exclusive Edition/Managed Edition service instances). If a cluster ID is specified, the key list of the cluster is queried. If "default" is specified, the key list of the public cloud shared edition is queried. If it is empty, all key lists including cluster and non-cluster are queried by default. You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
      * @param array $MemberAccounts <p>Array of member account information of the trusted service</p>
      */
     function __construct()

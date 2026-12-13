@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteImportedKeyMaterial request structure.
  *
- * @method string getKeyId() Obtain Specifies the EXTERNAL CMK for which to delete the key material.
- * @method void setKeyId(string $KeyId) Set Specifies the EXTERNAL CMK for which to delete the key material.
+ * @method string getKeyId() Obtain <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
+ * @method void setKeyId(string $KeyId) Set <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
  */
 class DeleteImportedKeyMaterialRequest extends AbstractModel
 {
     /**
-     * @var string Specifies the EXTERNAL CMK for which to delete the key material.
+     * @var string <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
      */
     public $KeyId;
 
     /**
-     * @param string $KeyId Specifies the EXTERNAL CMK for which to delete the key material.
+     * @param string $KeyId <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
      */
     function __construct()
     {

@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * EnableWhiteBoxKeys request structure.
  *
- * @method array getKeyIds() Obtain List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
- * @method void setKeyIds(array $KeyIds) Set List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
+ * @method array getKeyIds() Obtain <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
+ * @method void setKeyIds(array $KeyIds) Set <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
  */
 class EnableWhiteBoxKeysRequest extends AbstractModel
 {
     /**
-     * @var array List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
+     * @var array <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
      */
     public $KeyIds;
 
     /**
-     * @param array $KeyIds List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
+     * @param array $KeyIds <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
      */
     function __construct()
     {

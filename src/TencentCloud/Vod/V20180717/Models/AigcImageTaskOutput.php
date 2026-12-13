@@ -22,6 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getFileInfos() Obtain <p>Information of the output file of an AIGC image generation task.</p>
  * @method void setFileInfos(array $FileInfos) Set <p>Information of the output file of an AIGC image generation task.</p>
+ * @method AigcImageTaskUsage getUsage() Obtain <p>Usage of AIGC image generation tasks.</p>
+ * @method void setUsage(AigcImageTaskUsage $Usage) Set <p>Usage of AIGC image generation tasks.</p>
+ * @method AigcImageTaskSvgUsage getSvgUsage() Obtain <p>Average usage of AIGC image generation tasks.</p>
+ * @method void setSvgUsage(AigcImageTaskSvgUsage $SvgUsage) Set <p>Average usage of AIGC image generation tasks.</p>
  */
 class AigcImageTaskOutput extends AbstractModel
 {
@@ -31,7 +35,19 @@ class AigcImageTaskOutput extends AbstractModel
     public $FileInfos;
 
     /**
+     * @var AigcImageTaskUsage <p>Usage of AIGC image generation tasks.</p>
+     */
+    public $Usage;
+
+    /**
+     * @var AigcImageTaskSvgUsage <p>Average usage of AIGC image generation tasks.</p>
+     */
+    public $SvgUsage;
+
+    /**
      * @param array $FileInfos <p>Information of the output file of an AIGC image generation task.</p>
+     * @param AigcImageTaskUsage $Usage <p>Usage of AIGC image generation tasks.</p>
+     * @param AigcImageTaskSvgUsage $SvgUsage <p>Average usage of AIGC image generation tasks.</p>
      */
     function __construct()
     {
@@ -53,6 +69,16 @@ class AigcImageTaskOutput extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->FileInfos, $obj);
             }
+        }
+
+        if (array_key_exists("Usage",$param) and $param["Usage"] !== null) {
+            $this->Usage = new AigcImageTaskUsage();
+            $this->Usage->deserialize($param["Usage"]);
+        }
+
+        if (array_key_exists("SvgUsage",$param) and $param["SvgUsage"] !== null) {
+            $this->SvgUsage = new AigcImageTaskSvgUsage();
+            $this->SvgUsage->deserialize($param["SvgUsage"]);
         }
     }
 }

@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetParametersForImport request structure.
  *
- * @method string getKeyId() Obtain Unique ID of a CMK. The CMK for which to get the key parameters must be of the `EXTERNAL` type, i.e., Type = 2 when the CMK is created by the `CreateKey` API.
- * @method void setKeyId(string $KeyId) Set Unique ID of a CMK. The CMK for which to get the key parameters must be of the `EXTERNAL` type, i.e., Type = 2 when the CMK is created by the `CreateKey` API.
- * @method string getWrappingAlgorithm() Obtain Specifies the algorithm for key material encryption. Currently, `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256` are supported.
- * @method void setWrappingAlgorithm(string $WrappingAlgorithm) Set Specifies the algorithm for key material encryption. Currently, `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256` are supported.
- * @method string getWrappingKeySpec() Obtain Specifies the type of wrapping key. Currently, only `RSA_2048` is supported.
- * @method void setWrappingKeySpec(string $WrappingKeySpec) Set Specifies the type of wrapping key. Currently, only `RSA_2048` is supported.
+ * @method string getKeyId() Obtain <p>Unique identifier of the CMK. The CMK for which key parameters are obtained must be of the EXTERNAL type, that is, a CMK with Type=2 specified when calling CreateKey.</p>
+ * @method void setKeyId(string $KeyId) Set <p>Unique identifier of the CMK. The CMK for which key parameters are obtained must be of the EXTERNAL type, that is, a CMK with Type=2 specified when calling CreateKey.</p>
+ * @method string getWrappingAlgorithm() Obtain <p>Specifies the algorithm for encrypting key material. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
+ * @method void setWrappingAlgorithm(string $WrappingAlgorithm) Set <p>Specifies the algorithm for encrypting key material. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
+ * @method string getWrappingKeySpec() Obtain <p>Specifies the type of the key material to encrypt. Currently, only RSA_2048 is supported.</p>
+ * @method void setWrappingKeySpec(string $WrappingKeySpec) Set <p>Specifies the type of the key material to encrypt. Currently, only RSA_2048 is supported.</p>
  */
 class GetParametersForImportRequest extends AbstractModel
 {
     /**
-     * @var string Unique ID of a CMK. The CMK for which to get the key parameters must be of the `EXTERNAL` type, i.e., Type = 2 when the CMK is created by the `CreateKey` API.
+     * @var string <p>Unique identifier of the CMK. The CMK for which key parameters are obtained must be of the EXTERNAL type, that is, a CMK with Type=2 specified when calling CreateKey.</p>
      */
     public $KeyId;
 
     /**
-     * @var string Specifies the algorithm for key material encryption. Currently, `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256` are supported.
+     * @var string <p>Specifies the algorithm for encrypting key material. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
      */
     public $WrappingAlgorithm;
 
     /**
-     * @var string Specifies the type of wrapping key. Currently, only `RSA_2048` is supported.
+     * @var string <p>Specifies the type of the key material to encrypt. Currently, only RSA_2048 is supported.</p>
      */
     public $WrappingKeySpec;
 
     /**
-     * @param string $KeyId Unique ID of a CMK. The CMK for which to get the key parameters must be of the `EXTERNAL` type, i.e., Type = 2 when the CMK is created by the `CreateKey` API.
-     * @param string $WrappingAlgorithm Specifies the algorithm for key material encryption. Currently, `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256` are supported.
-     * @param string $WrappingKeySpec Specifies the type of wrapping key. Currently, only `RSA_2048` is supported.
+     * @param string $KeyId <p>Unique identifier of the CMK. The CMK for which key parameters are obtained must be of the EXTERNAL type, that is, a CMK with Type=2 specified when calling CreateKey.</p>
+     * @param string $WrappingAlgorithm <p>Specifies the algorithm for encrypting key material. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
+     * @param string $WrappingKeySpec <p>Specifies the type of the key material to encrypt. Currently, only RSA_2048 is supported.</p>
      */
     function __construct()
     {

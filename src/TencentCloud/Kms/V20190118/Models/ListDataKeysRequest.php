@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ListDataKeys request structure.
  *
- * @method integer getOffset() Obtain Meaning matches the Offset in SQL queries, indicates the retrieval starts from the Offset-th element in a sequentially arranged array, defaults to 0.
- * @method void setOffset(integer $Offset) Set Meaning matches the Offset in SQL queries, indicates the retrieval starts from the Offset-th element in a sequentially arranged array, defaults to 0.
- * @method integer getLimit() Obtain Specifies the maximum number of elements to retrieve, same as the Limit in SQL queries. default value is 10. maximum value is 200.
- * @method void setLimit(integer $Limit) Set Specifies the maximum number of elements to retrieve, same as the Limit in SQL queries. default value is 10. maximum value is 200.
- * @method integer getRole() Obtain Filter criteria based on the creator role. default 0 means data key created by oneself, 1 means data key automatically created by other cloud services.
- * @method void setRole(integer $Role) Set Filter criteria based on the creator role. default 0 means data key created by oneself, 1 means data key automatically created by other cloud services.
- * @method string getHsmClusterId() Obtain HSM cluster ID corresponding to KMS advanced edition (only applicable to KMS exclusive/managed service instance).
- * @method void setHsmClusterId(string $HsmClusterId) Set HSM cluster ID corresponding to KMS advanced edition (only applicable to KMS exclusive/managed service instance).
+ * @method integer getOffset() Obtain <p>Same meaning as Offset in SQL queries. Indicates that this retrieval starts from the Offset-th element of the array arranged in a certain order. The default value is 0.</p>
+ * @method void setOffset(integer $Offset) Set <p>Same meaning as Offset in SQL queries. Indicates that this retrieval starts from the Offset-th element of the array arranged in a certain order. The default value is 0.</p>
+ * @method integer getLimit() Obtain <p>Same meaning as Limit in SQL queries. Indicates that a maximum of Limit elements are obtained this time. The default value is 10, and the maximum value is 200.</p>
+ * @method void setLimit(integer $Limit) Set <p>Same meaning as Limit in SQL queries. Indicates that a maximum of Limit elements are obtained this time. The default value is 10, and the maximum value is 200.</p>
+ * @method integer getRole() Obtain <p>Filter by creator role. The default value 0 indicates data keys created by the user, and 1 indicates data keys automatically created by other authorized cloud products.</p>
+ * @method void setRole(integer $Role) Set <p>Filter by creator role. The default value 0 indicates data keys created by the user, and 1 indicates data keys automatically created by other authorized cloud products.</p>
+ * @method string getHsmClusterId() Obtain <p>HSM cluster ID corresponding to KMS Advanced Edition (valid only for KMS Exclusive/Managed service instances). You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
+ * @method void setHsmClusterId(string $HsmClusterId) Set <p>HSM cluster ID corresponding to KMS Advanced Edition (valid only for KMS Exclusive/Managed service instances). You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
  */
 class ListDataKeysRequest extends AbstractModel
 {
     /**
-     * @var integer Meaning matches the Offset in SQL queries, indicates the retrieval starts from the Offset-th element in a sequentially arranged array, defaults to 0.
+     * @var integer <p>Same meaning as Offset in SQL queries. Indicates that this retrieval starts from the Offset-th element of the array arranged in a certain order. The default value is 0.</p>
      */
     public $Offset;
 
     /**
-     * @var integer Specifies the maximum number of elements to retrieve, same as the Limit in SQL queries. default value is 10. maximum value is 200.
+     * @var integer <p>Same meaning as Limit in SQL queries. Indicates that a maximum of Limit elements are obtained this time. The default value is 10, and the maximum value is 200.</p>
      */
     public $Limit;
 
     /**
-     * @var integer Filter criteria based on the creator role. default 0 means data key created by oneself, 1 means data key automatically created by other cloud services.
+     * @var integer <p>Filter by creator role. The default value 0 indicates data keys created by the user, and 1 indicates data keys automatically created by other authorized cloud products.</p>
      */
     public $Role;
 
     /**
-     * @var string HSM cluster ID corresponding to KMS advanced edition (only applicable to KMS exclusive/managed service instance).
+     * @var string <p>HSM cluster ID corresponding to KMS Advanced Edition (valid only for KMS Exclusive/Managed service instances). You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
      */
     public $HsmClusterId;
 
     /**
-     * @param integer $Offset Meaning matches the Offset in SQL queries, indicates the retrieval starts from the Offset-th element in a sequentially arranged array, defaults to 0.
-     * @param integer $Limit Specifies the maximum number of elements to retrieve, same as the Limit in SQL queries. default value is 10. maximum value is 200.
-     * @param integer $Role Filter criteria based on the creator role. default 0 means data key created by oneself, 1 means data key automatically created by other cloud services.
-     * @param string $HsmClusterId HSM cluster ID corresponding to KMS advanced edition (only applicable to KMS exclusive/managed service instance).
+     * @param integer $Offset <p>Same meaning as Offset in SQL queries. Indicates that this retrieval starts from the Offset-th element of the array arranged in a certain order. The default value is 0.</p>
+     * @param integer $Limit <p>Same meaning as Limit in SQL queries. Indicates that a maximum of Limit elements are obtained this time. The default value is 10, and the maximum value is 200.</p>
+     * @param integer $Role <p>Filter by creator role. The default value 0 indicates data keys created by the user, and 1 indicates data keys automatically created by other authorized cloud products.</p>
+     * @param string $HsmClusterId <p>HSM cluster ID corresponding to KMS Advanced Edition (valid only for KMS Exclusive/Managed service instances). You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
      */
     function __construct()
     {

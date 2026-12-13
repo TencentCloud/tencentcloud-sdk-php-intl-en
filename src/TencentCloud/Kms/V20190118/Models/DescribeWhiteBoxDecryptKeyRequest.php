@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeWhiteBoxDecryptKey request structure.
  *
- * @method string getKeyId() Obtain Globally unique white-box key ID
- * @method void setKeyId(string $KeyId) Set Globally unique white-box key ID
+ * @method string getKeyId() Obtain <p>Globally unique identifier of the white-box key</p>
+ * @method void setKeyId(string $KeyId) Set <p>Globally unique identifier of the white-box key</p>
  */
 class DescribeWhiteBoxDecryptKeyRequest extends AbstractModel
 {
     /**
-     * @var string Globally unique white-box key ID
+     * @var string <p>Globally unique identifier of the white-box key</p>
      */
     public $KeyId;
 
     /**
-     * @param string $KeyId Globally unique white-box key ID
+     * @param string $KeyId <p>Globally unique identifier of the white-box key</p>
      */
     function __construct()
     {

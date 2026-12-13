@@ -42,6 +42,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOverrideParameter(OverrideTranscodeParameter $OverrideParameter) Set <p>Custom video transcoding parameters.</p>
  * @method array getSubtitleInfoSet() Obtain <p>Subtitle suppression information list. Up to 2 supported.</p>
  * @method void setSubtitleInfoSet(array $SubtitleInfoSet) Set <p>Subtitle suppression information list. Up to 2 supported.</p>
+ * @method string getOutputObjectPath() Obtain <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+ * @method void setOutputObjectPath(string $OutputObjectPath) Set <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
  */
 class TranscodeTaskInput extends AbstractModel
 {
@@ -101,6 +105,12 @@ class TranscodeTaskInput extends AbstractModel
     public $SubtitleInfoSet;
 
     /**
+     * @var string <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+     */
+    public $OutputObjectPath;
+
+    /**
      * @param integer $Definition <p>Video transcoding template ID.</p>
      * @param array $WatermarkSet <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
      * @param TraceWatermarkInput $TraceWatermark <p>Traceable watermark.</p>
@@ -112,6 +122,8 @@ class TranscodeTaskInput extends AbstractModel
      * @param float $EndTimeOffset <p>End time offset of the transcoded video, in seconds.</p><li>If not specified or set to 0, the transcoded video lasts until the end of the original video.</li><li>If the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li><li>If the value is less than 0 (assuming -n), the transcoded video lasts until n seconds before the end of the original video.</li>
      * @param OverrideTranscodeParameter $OverrideParameter <p>Custom video transcoding parameters.</p>
      * @param array $SubtitleInfoSet <p>Subtitle suppression information list. Up to 2 supported.</p>
+     * @param string $OutputObjectPath <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
      */
     function __construct()
     {
@@ -192,6 +204,10 @@ class TranscodeTaskInput extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->SubtitleInfoSet, $obj);
             }
+        }
+
+        if (array_key_exists("OutputObjectPath",$param) and $param["OutputObjectPath"] !== null) {
+            $this->OutputObjectPath = $param["OutputObjectPath"];
         }
     }
 }

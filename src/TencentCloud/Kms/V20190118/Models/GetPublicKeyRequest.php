@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetPublicKey request structure.
  *
- * @method string getKeyId() Obtain Unique CMK ID.
- * @method void setKeyId(string $KeyId) Set Unique CMK ID.
+ * @method string getKeyId() Obtain <p>Unique identifier of the CMK.</p>
+ * @method void setKeyId(string $KeyId) Set <p>Unique identifier of the CMK.</p>
  */
 class GetPublicKeyRequest extends AbstractModel
 {
     /**
-     * @var string Unique CMK ID.
+     * @var string <p>Unique identifier of the CMK.</p>
      */
     public $KeyId;
 
     /**
-     * @param string $KeyId Unique CMK ID.
+     * @param string $KeyId <p>Unique identifier of the CMK.</p>
      */
     function __construct()
     {

@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Tag filter
  *
- * @method string getTagKey() Obtain Tag key
- * @method void setTagKey(string $TagKey) Set Tag key
- * @method array getTagValue() Obtain Tag value
- * @method void setTagValue(array $TagValue) Set Tag value
+ * @method string getTagKey() Obtain <p>Tag key.</p>
+ * @method void setTagKey(string $TagKey) Set <p>Tag key.</p>
+ * @method array getTagValue() Obtain <p>Tag value.</p>
+ * @method void setTagValue(array $TagValue) Set <p>Tag value.</p>
  */
 class TagFilter extends AbstractModel
 {
     /**
-     * @var string Tag key
+     * @var string <p>Tag key.</p>
      */
     public $TagKey;
 
     /**
-     * @var array Tag value
+     * @var array <p>Tag value.</p>
      */
     public $TagValue;
 
     /**
-     * @param string $TagKey Tag key
-     * @param array $TagValue Tag value
+     * @param string $TagKey <p>Tag key.</p>
+     * @param array $TagValue <p>Tag value.</p>
      */
     function __construct()
     {
