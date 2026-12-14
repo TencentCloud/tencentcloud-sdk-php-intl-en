@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Face recognition result
  *
- * @method string getId() Obtain Unique identification ID of a person.
- * @method void setId(string $Id) Set Unique identification ID of a person.
- * @method string getType() Obtain Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+ * @method string getId() Obtain Unique ID of the person.
+ * @method void setId(string $Id) Set Unique ID of the person.
+ * @method string getType() Obtain Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
- * @method void setType(string $Type) Set Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+ * @method void setType(string $Type) Set Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
- * @method string getName() Obtain Figure name.
- * @method void setName(string $Name) Set Figure name.
- * @method array getSegmentSet() Obtain Result set of segments where the person appears.
- * @method void setSegmentSet(array $SegmentSet) Set Result set of segments where the person appears.
+ * @method string getName() Obtain Character name.
+ * @method void setName(string $Name) Set Character name.
+ * @method array getSegmentSet() Obtain Result set of segments where the character appears.
+ * @method void setSegmentSet(array $SegmentSet) Set Result set of segments where the character appears.
  */
 class AiRecognitionTaskFaceResultItem extends AbstractModel
 {
     /**
-     * @var string Unique identification ID of a person.
+     * @var string Unique ID of the person.
      */
     public $Id;
 
     /**
-     * @var string Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+     * @var string Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
      */
     public $Type;
 
     /**
-     * @var string Figure name.
+     * @var string Character name.
      */
     public $Name;
 
     /**
-     * @var array Result set of segments where the person appears.
+     * @var array Result set of segments where the character appears.
      */
     public $SegmentSet;
 
     /**
-     * @param string $Id Unique identification ID of a person.
-     * @param string $Type Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+     * @param string $Id Unique ID of the person.
+     * @param string $Type Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
-     * @param string $Name Figure name.
-     * @param array $SegmentSet Result set of segments where the person appears.
+     * @param string $Name Character name.
+     * @param array $SegmentSet Result set of segments where the character appears.
      */
     function __construct()
     {

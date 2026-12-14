@@ -20,23 +20,23 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Audit information
  *
- * @method string getCreator() Obtain Creator. Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setCreator(string $Creator) Set Creator. Note: This field may return null, indicating that no valid values can be obtained.
+ * @method string getCreator() Obtain Creator. Note: This field may return null, indicating that no valid value can be obtained.
+ * @method void setCreator(string $Creator) Set Creator. Note: This field may return null, indicating that no valid value can be obtained.
  * @method string getCreatedAt() Obtain Creation Timestamp
  * @method void setCreatedAt(string $CreatedAt) Set Creation Timestamp
- * @method string getLastModifier() Obtain Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
- * @method void setLastModifier(string $LastModifier) Set Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
- * @method string getLastModifiedAt() Obtain Last modification timestamp
- * @method void setLastModifiedAt(string $LastModifiedAt) Set Last modification timestamp
+ * @method string getLastModifier() Obtain Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
+ * @method void setLastModifier(string $LastModifier) Set Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
+ * @method string getLastModifiedAt() Obtain Last modified timestamp.
+ * @method void setLastModifiedAt(string $LastModifiedAt) Set Last modified timestamp.
  * @method string getCreatorName() Obtain Creator name.
  * @method void setCreatorName(string $CreatorName) Set Creator name.
- * @method string getLastModifierName() Obtain Name of the last modifier
- * @method void setLastModifierName(string $LastModifierName) Set Name of the last modifier
+ * @method string getLastModifierName() Obtain Last modified by name.
+ * @method void setLastModifierName(string $LastModifierName) Set Last modified by name.
  */
 class Audit extends AbstractModel
 {
     /**
-     * @var string Creator. Note: This field may return null, indicating that no valid values can be obtained.
+     * @var string Creator. Note: This field may return null, indicating that no valid value can be obtained.
      */
     public $Creator;
 
@@ -46,12 +46,12 @@ class Audit extends AbstractModel
     public $CreatedAt;
 
     /**
-     * @var string Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
+     * @var string Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
      */
     public $LastModifier;
 
     /**
-     * @var string Last modification timestamp
+     * @var string Last modified timestamp.
      */
     public $LastModifiedAt;
 
@@ -61,17 +61,17 @@ class Audit extends AbstractModel
     public $CreatorName;
 
     /**
-     * @var string Name of the last modifier
+     * @var string Last modified by name.
      */
     public $LastModifierName;
 
     /**
-     * @param string $Creator Creator. Note: This field may return null, indicating that no valid values can be obtained.
+     * @param string $Creator Creator. Note: This field may return null, indicating that no valid value can be obtained.
      * @param string $CreatedAt Creation Timestamp
-     * @param string $LastModifier Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
-     * @param string $LastModifiedAt Last modification timestamp
+     * @param string $LastModifier Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
+     * @param string $LastModifiedAt Last modified timestamp.
      * @param string $CreatorName Creator name.
-     * @param string $LastModifierName Name of the last modifier
+     * @param string $LastModifierName Last modified by name.
      */
     function __construct()
     {

@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * AIGC video conversion figure parameter information.
+ * Character parameter information of the AIGC video stylization task.
  *
- * @method string getStyle() Obtain <p>For description of the style. Limited to 50 characters.</p>
- * @method void setStyle(string $Style) Set <p>For description of the style. Limited to 50 characters.</p>
+ * @method string getStyle() Obtain <p>Used to describe the stylization style. Maximum length: 50 characters.</p>
+ * @method void setStyle(string $Style) Set <p>Used to describe the stylization style. Maximum length: 50 characters.</p>
  */
 class AigcVideoRedrawTaskInfo extends AbstractModel
 {
     /**
-     * @var string <p>For description of the style. Limited to 50 characters.</p>
+     * @var string <p>Used to describe the stylization style. Maximum length: 50 characters.</p>
      */
     public $Style;
 
     /**
-     * @param string $Style <p>For description of the style. Limited to 50 characters.</p>
+     * @param string $Style <p>Used to describe the stylization style. Maximum length: 50 characters.</p>
      */
     function __construct()
     {

@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Image processing configuration.
  *
- * @method integer getDefinition() Obtain Image async processing template ID.
- * @method void setDefinition(integer $Definition) Set Image async processing template ID.
- * @method ProcessImageAsyncInputExtendedParameter getExtendedParameter() Obtain Extended parameters for asynchronous image processing.
- * @method void setExtendedParameter(ProcessImageAsyncInputExtendedParameter $ExtendedParameter) Set Extended parameters for asynchronous image processing.
+ * @method integer getDefinition() Obtain <p>ID of the asynchronous image processing template.</p>
+ * @method void setDefinition(integer $Definition) Set <p>ID of the asynchronous image processing template.</p>
+ * @method ProcessImageAsyncInputExtendedParameter getExtendedParameter() Obtain <p>Extended parameters for asynchronous image processing.</p>
+ * @method void setExtendedParameter(ProcessImageAsyncInputExtendedParameter $ExtendedParameter) Set <p>Extended parameters for asynchronous image processing.</p>
  */
 class ProcessImageAsyncTaskInput extends AbstractModel
 {
     /**
-     * @var integer Image async processing template ID.
+     * @var integer <p>ID of the asynchronous image processing template.</p>
      */
     public $Definition;
 
     /**
-     * @var ProcessImageAsyncInputExtendedParameter Extended parameters for asynchronous image processing.
+     * @var ProcessImageAsyncInputExtendedParameter <p>Extended parameters for asynchronous image processing.</p>
      */
     public $ExtendedParameter;
 
     /**
-     * @param integer $Definition Image async processing template ID.
-     * @param ProcessImageAsyncInputExtendedParameter $ExtendedParameter Extended parameters for asynchronous image processing.
+     * @param integer $Definition <p>ID of the asynchronous image processing template.</p>
+     * @param ProcessImageAsyncInputExtendedParameter $ExtendedParameter <p>Extended parameters for asynchronous image processing.</p>
      */
     function __construct()
     {

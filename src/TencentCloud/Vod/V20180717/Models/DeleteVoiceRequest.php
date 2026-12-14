@@ -22,6 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getVoiceId() Obtain <p>Voice ID.</p>
  * @method void setVoiceId(string $VoiceId) Set <p>Voice ID.</p>
+ * @method string getModelName() Obtain <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+ * @method void setModelName(string $ModelName) Set <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
  * @method string getSubAppId() Obtain <p>VOD application ID. For customers who activate VOD services on or after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be filled with the app ID.</p>
  * @method void setSubAppId(string $SubAppId) Set <p>VOD application ID. For customers who activate VOD services on or after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be filled with the app ID.</p>
  */
@@ -33,12 +35,18 @@ class DeleteVoiceRequest extends AbstractModel
     public $VoiceId;
 
     /**
+     * @var string <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     */
+    public $ModelName;
+
+    /**
      * @var string <p>VOD application ID. For customers who activate VOD services on or after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be filled with the app ID.</p>
      */
     public $SubAppId;
 
     /**
      * @param string $VoiceId <p>Voice ID.</p>
+     * @param string $ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
      * @param string $SubAppId <p>VOD application ID. For customers who activate VOD services on or after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be filled with the app ID.</p>
      */
     function __construct()
@@ -56,6 +64,10 @@ class DeleteVoiceRequest extends AbstractModel
         }
         if (array_key_exists("VoiceId",$param) and $param["VoiceId"] !== null) {
             $this->VoiceId = $param["VoiceId"];
+        }
+
+        if (array_key_exists("ModelName",$param) and $param["ModelName"] !== null) {
+            $this->ModelName = $param["ModelName"];
         }
 
         if (array_key_exists("SubAppId",$param) and $param["SubAppId"] !== null) {

@@ -18,42 +18,42 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Edit video task information.
+ * Video editing task information
  *
  * @method string getTaskId() Obtain Task ID.
  * @method void setTaskId(string $TaskId) Set Task ID.
  * @method string getStatus() Obtain Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: in progress;</li>
 <li>FINISH: completed</li>
  * @method void setStatus(string $Status) Set Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: in progress;</li>
 <li>FINISH: completed</li>
- * @method integer getErrCode() Obtain Error code. 0 indicates success. Other values indicate failure:
-<li>40000: invalid parameters. Check the input parameters;</li>
-<li>60000: Source file error (for example, video data corruption). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
- * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates success. Other values indicate failure:
-<li>40000: invalid parameters. Check the input parameters;</li>
-<li>60000: Source file error (for example, video data corruption). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
- * @method string getErrCodeExt() Obtain Error code. An empty string indicates that the task is successful, and other values indicate that the task has failed. For specific values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
- * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates that the task is successful, and other values indicate that the task has failed. For specific values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method integer getErrCode() Obtain Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter;</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal;</li>
+<li>70000: Internal service error. Retry is recommended.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter;</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal;</li>
+<li>70000: Internal service error. Retry is recommended.</li>
+ * @method string getErrCodeExt() Obtain Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
  * @method string getMessage() Obtain Error message.
  * @method void setMessage(string $Message) Set Error message.
- * @method integer getProgress() Obtain Video editing task progress, in the range of [0,100].
- * @method void setProgress(integer $Progress) Set Video editing task progress, in the range of [0,100].
- * @method EditMediaTaskInput getInput() Obtain Input for a video editing task.
- * @method void setInput(EditMediaTaskInput $Input) Set Input for a video editing task.
+ * @method integer getProgress() Obtain Editing video task progress. Value range: [0-100].
+ * @method void setProgress(integer $Progress) Set Editing video task progress. Value range: [0-100].
+ * @method EditMediaTaskInput getInput() Obtain Input of the video editing task.
+ * @method void setInput(EditMediaTaskInput $Input) Set Input of the video editing task.
  * @method EditMediaTaskOutput getOutput() Obtain Output of the video editing task.
  * @method void setOutput(EditMediaTaskOutput $Output) Set Output of the video editing task.
  * @method MediaMetaData getMetaData() Obtain Metadata of the output video.
  * @method void setMetaData(MediaMetaData $MetaData) Set Metadata of the output video.
- * @method string getProcedureTaskId() Obtain Task ID of the task type Procedure. If a task flow template (ProcedureName) is specified when initiating a video editing (https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.
- * @method void setProcedureTaskId(string $ProcedureTaskId) Set Task ID of the task type Procedure. If a task flow template (ProcedureName) is specified when initiating a video editing (https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.
- * @method string getReviewAudioVideoTaskId() Obtain Task ID of the `ReviewAudioVideo` task type. If a task flow template (`ProcedureName`) is specified when initiating a video editing task (https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1), the task is initiated when the task flow template specifies `ReviewAudioVideoTask`.
- * @method void setReviewAudioVideoTaskId(string $ReviewAudioVideoTaskId) Set Task ID of the `ReviewAudioVideo` task type. If a task flow template (`ProcedureName`) is specified when initiating a video editing task (https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1), the task is initiated when the task flow template specifies `ReviewAudioVideoTask`.
- * @method string getSessionId() Obtain An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
- * @method void setSessionId(string $SessionId) Set An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+ * @method string getProcedureTaskId() Obtain Task ID of a task whose task type is `Procedure`. This task is initiated if a task flow template (`ProcedureName`) is specified when initiating the [EditVideo](https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, and the task flow template specifies one or more of `MediaProcessTask`, `AiAnalysisTask`, and `AiRecognitionTask`.
+ * @method void setProcedureTaskId(string $ProcedureTaskId) Set Task ID of a task whose task type is `Procedure`. This task is initiated if a task flow template (`ProcedureName`) is specified when initiating the [EditVideo](https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, and the task flow template specifies one or more of `MediaProcessTask`, `AiAnalysisTask`, and `AiRecognitionTask`.
+ * @method string getReviewAudioVideoTaskId() Obtain Task ID of a task whose task type is `ReviewAudioVideo`. This task is initiated if a task flow template (`ProcedureName`) is specified when initiating the [EditVideo](https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, and the task flow template specifies `ReviewAudioVideoTask`.
+ * @method void setReviewAudioVideoTaskId(string $ReviewAudioVideoTaskId) Set Task ID of a task whose task type is `ReviewAudioVideo`. This task is initiated if a task flow template (`ProcedureName`) is specified when initiating the [EditVideo](https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, and the task flow template specifies `ReviewAudioVideoTask`.
+ * @method string getSessionId() Obtain Deduplication identifier. If a request with the same identifier was made within the last seven days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
+ * @method void setSessionId(string $SessionId) Set Deduplication identifier. If a request with the same identifier was made within the last seven days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
  * @method string getSessionContext() Obtain Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
  * @method void setSessionContext(string $SessionContext) Set Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
  */
@@ -66,21 +66,21 @@ class EditMediaTask extends AbstractModel
 
     /**
      * @var string Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: in progress;</li>
 <li>FINISH: completed</li>
      */
     public $Status;
 
     /**
-     * @var integer Error code. 0 indicates success. Other values indicate failure:
-<li>40000: invalid parameters. Check the input parameters;</li>
-<li>60000: Source file error (for example, video data corruption). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
+     * @var integer Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter;</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal;</li>
+<li>70000: Internal service error. Retry is recommended.</li>
      */
     public $ErrCode;
 
     /**
-     * @var string Error code. An empty string indicates that the task is successful, and other values indicate that the task has failed. For specific values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @var string Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public $ErrCodeExt;
 
@@ -90,12 +90,12 @@ class EditMediaTask extends AbstractModel
     public $Message;
 
     /**
-     * @var integer Video editing task progress, in the range of [0,100].
+     * @var integer Editing video task progress. Value range: [0-100].
      */
     public $Progress;
 
     /**
-     * @var EditMediaTaskInput Input for a video editing task.
+     * @var EditMediaTaskInput Input of the video editing task.
      */
     public $Input;
 
@@ -110,17 +110,17 @@ class EditMediaTask extends AbstractModel
     public $MetaData;
 
     /**
-     * @var string Task ID of the task type Procedure. If a task flow template (ProcedureName) is specified when initiating a video editing (https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.
+     * @var string Task ID of a task whose task type is `Procedure`. This task is initiated if a task flow template (`ProcedureName`) is specified when initiating the [EditVideo](https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, and the task flow template specifies one or more of `MediaProcessTask`, `AiAnalysisTask`, and `AiRecognitionTask`.
      */
     public $ProcedureTaskId;
 
     /**
-     * @var string Task ID of the `ReviewAudioVideo` task type. If a task flow template (`ProcedureName`) is specified when initiating a video editing task (https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1), the task is initiated when the task flow template specifies `ReviewAudioVideoTask`.
+     * @var string Task ID of a task whose task type is `ReviewAudioVideo`. This task is initiated if a task flow template (`ProcedureName`) is specified when initiating the [EditVideo](https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, and the task flow template specifies `ReviewAudioVideoTask`.
      */
     public $ReviewAudioVideoTaskId;
 
     /**
-     * @var string An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * @var string Deduplication identifier. If a request with the same identifier was made within the last seven days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
      */
     public $SessionId;
 
@@ -132,21 +132,21 @@ class EditMediaTask extends AbstractModel
     /**
      * @param string $TaskId Task ID.
      * @param string $Status Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: in progress;</li>
 <li>FINISH: completed</li>
-     * @param integer $ErrCode Error code. 0 indicates success. Other values indicate failure:
-<li>40000: invalid parameters. Check the input parameters;</li>
-<li>60000: Source file error (for example, video data corruption). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
-     * @param string $ErrCodeExt Error code. An empty string indicates that the task is successful, and other values indicate that the task has failed. For specific values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @param integer $ErrCode Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter;</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal;</li>
+<li>70000: Internal service error. Retry is recommended.</li>
+     * @param string $ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      * @param string $Message Error message.
-     * @param integer $Progress Video editing task progress, in the range of [0,100].
-     * @param EditMediaTaskInput $Input Input for a video editing task.
+     * @param integer $Progress Editing video task progress. Value range: [0-100].
+     * @param EditMediaTaskInput $Input Input of the video editing task.
      * @param EditMediaTaskOutput $Output Output of the video editing task.
      * @param MediaMetaData $MetaData Metadata of the output video.
-     * @param string $ProcedureTaskId Task ID of the task type Procedure. If a task flow template (ProcedureName) is specified when initiating a video editing (https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.
-     * @param string $ReviewAudioVideoTaskId Task ID of the `ReviewAudioVideo` task type. If a task flow template (`ProcedureName`) is specified when initiating a video editing task (https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1), the task is initiated when the task flow template specifies `ReviewAudioVideoTask`.
-     * @param string $SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * @param string $ProcedureTaskId Task ID of a task whose task type is `Procedure`. This task is initiated if a task flow template (`ProcedureName`) is specified when initiating the [EditVideo](https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, and the task flow template specifies one or more of `MediaProcessTask`, `AiAnalysisTask`, and `AiRecognitionTask`.
+     * @param string $ReviewAudioVideoTaskId Task ID of a task whose task type is `ReviewAudioVideo`. This task is initiated if a task flow template (`ProcedureName`) is specified when initiating the [EditVideo](https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, and the task flow template specifies `ReviewAudioVideoTask`.
+     * @param string $SessionId Deduplication identifier. If a request with the same identifier was made within the last seven days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
      * @param string $SessionContext Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
      */
     function __construct()

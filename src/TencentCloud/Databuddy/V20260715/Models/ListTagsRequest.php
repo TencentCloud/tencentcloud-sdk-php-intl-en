@@ -22,30 +22,32 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getWorkspaceId() Obtain <p>Workspace ID (required)</p>
  * @method void setWorkspaceId(string $WorkspaceId) Set <p>Workspace ID (required)</p>
- * @method array getTagIds() Obtain <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)</p><p>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
- * @method void setTagIds(array $TagIds) Set <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)</p><p>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
+ * @method array getTagIds() Obtain <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)<br>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
+ * @method void setTagIds(array $TagIds) Set <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)<br>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
  * @method array getTagNames() Obtain <p>List of tag names (optional, exact query, pass multiple names in an array; KeyWord takes precedence)</p>
  * @method void setTagNames(array $TagNames) Set <p>List of tag names (optional, exact query, pass multiple names in an array; KeyWord takes precedence)</p>
  * @method integer getControl() Obtain <p>Management status filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: UNCONTROLLED: Unmanaged</li><li>2: SYSTEM_CONTROLLED: System-defined and managed</li><li>3: CUSTOMER_CONTROLLED: User-defined and managed</li></ul>
  * @method void setControl(integer $Control) Set <p>Management status filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: UNCONTROLLED: Unmanaged</li><li>2: SYSTEM_CONTROLLED: System-defined and managed</li><li>3: CUSTOMER_CONTROLLED: User-defined and managed</li></ul>
- * @method array getTypes() Obtain <p>List of tag types (optional, multiple selections, defaults to types 1 and 2 if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
- * @method void setTypes(array $Types) Set <p>List of tag types (optional, multiple selections, defaults to types 1 and 2 if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
- * @method string getKeyWord() Obtain <p>Keyword (optional, fuzzy query on tag names, takes precedence over TagNames)</p>
- * @method void setKeyWord(string $KeyWord) Set <p>Keyword (optional, fuzzy query on tag names, takes precedence over TagNames)</p>
- * @method array getOrderBy() Obtain <p>List of sorting methods (optional), defaults to descending order by ID if not passed; Each item is in the format of "field name direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending), desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
- * @method void setOrderBy(array $OrderBy) Set <p>List of sorting methods (optional), defaults to descending order by ID if not passed; Each item is in the format of "field name direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending), desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
- * @method array getSourceTypes() Obtain <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected by system initialization)</li><li>2: Custom tag (created by users)</li></ul>
- * @method void setSourceTypes(array $SourceTypes) Set <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected by system initialization)</li><li>2: Custom tag (created by users)</li></ul>
+ * @method array getTypes() Obtain <p>List of tag types (optional, multiple selection, types 1 and 2 are queried by default if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
+ * @method void setTypes(array $Types) Set <p>List of tag types (optional, multiple selection, types 1 and 2 are queried by default if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
+ * @method string getKeyWord() Obtain <p>Deprecated. Use Keyword instead. Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
+ * @method void setKeyWord(string $KeyWord) Set <p>Deprecated. Use Keyword instead. Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
+ * @method array getOrderBy() Obtain <p>List of sorting methods (optional). By default, sorted by ID in descending order. Each item is in the format of "FieldName Direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending) and desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
+ * @method void setOrderBy(array $OrderBy) Set <p>List of sorting methods (optional). By default, sorted by ID in descending order. Each item is in the format of "FieldName Direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending) and desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
+ * @method array getSourceTypes() Obtain <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected during system initialization)</li><li>2: Custom tag (created by users)</li></ul>
+ * @method void setSourceTypes(array $SourceTypes) Set <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected during system initialization)</li><li>2: Custom tag (created by users)</li></ul>
  * @method array getSecurityTypes() Obtain <p>Security compliance filter (optional, only valid for Type=4 desensitization tags, no filtering if not passed, case-sensitive)</p><p>Enum values:</p><ul><li>PII: Personally identifiable information</li><li>GDPR: EU General Data Protection Regulation</li><li>HIPAA: U.S. Health Insurance Portability and Accountability Act</li><li>PCI-DSS: Payment Card Industry Data Security Standard</li><li>CCPA: California Consumer Privacy Act</li><li>PDPA: Personal Data Protection Act</li></ul>
  * @method void setSecurityTypes(array $SecurityTypes) Set <p>Security compliance filter (optional, only valid for Type=4 desensitization tags, no filtering if not passed, case-sensitive)</p><p>Enum values:</p><ul><li>PII: Personally identifiable information</li><li>GDPR: EU General Data Protection Regulation</li><li>HIPAA: U.S. Health Insurance Portability and Accountability Act</li><li>PCI-DSS: Payment Card Industry Data Security Standard</li><li>CCPA: California Consumer Privacy Act</li><li>PDPA: Personal Data Protection Act</li></ul>
  * @method integer getPolicyBindStatus() Obtain <p>Policy association status filter (optional, only valid for Type=4 desensitization tags)</p><p>Enum values:</p><ul><li>0: No filtering (default)</li><li>1: Associated with a desensitization policy</li><li>2: Not associated with a desensitization policy</li></ul>
  * @method void setPolicyBindStatus(integer $PolicyBindStatus) Set <p>Policy association status filter (optional, only valid for Type=4 desensitization tags)</p><p>Enum values:</p><ul><li>0: No filtering (default)</li><li>1: Associated with a desensitization policy</li><li>2: Not associated with a desensitization policy</li></ul>
- * @method boolean getShared() Obtain <p>Whether to query tenant shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
- * @method void setShared(boolean $Shared) Set <p>Whether to query tenant shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
- * @method integer getPageNumber() Obtain <p>Page number (optional), starting from 1, defaults to 1</p>
- * @method void setPageNumber(integer $PageNumber) Set <p>Page number (optional), starting from 1, defaults to 1</p>
- * @method integer getPageSize() Obtain <p>Number of items returned per page (optional), defaults to 10, minimum 10, maximum 200</p>
- * @method void setPageSize(integer $PageSize) Set <p>Number of items returned per page (optional), defaults to 10, minimum 10, maximum 200</p>
+ * @method boolean getShared() Obtain <p>Whether to query tenant-shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
+ * @method void setShared(boolean $Shared) Set <p>Whether to query tenant-shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
+ * @method integer getPageNumber() Obtain <p>Page number (optional), starting from 1. Default value: 1</p>
+ * @method void setPageNumber(integer $PageNumber) Set <p>Page number (optional), starting from 1. Default value: 1</p>
+ * @method integer getPageSize() Obtain <p>Number of returned items per page (optional). Default value: 10. Minimum value: 10. Maximum value: 200</p>
+ * @method void setPageSize(integer $PageSize) Set <p>Number of returned items per page (optional). Default value: 10. Minimum value: 10. Maximum value: 200</p>
+ * @method string getKeyword() Obtain <p>Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
+ * @method void setKeyword(string $Keyword) Set <p>Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
  */
 class ListTagsRequest extends AbstractModel
 {
@@ -55,7 +57,7 @@ class ListTagsRequest extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var array <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)</p><p>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
+     * @var array <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)<br>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
      */
     public $TagIds;
 
@@ -70,22 +72,22 @@ class ListTagsRequest extends AbstractModel
     public $Control;
 
     /**
-     * @var array <p>List of tag types (optional, multiple selections, defaults to types 1 and 2 if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
+     * @var array <p>List of tag types (optional, multiple selection, types 1 and 2 are queried by default if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
      */
     public $Types;
 
     /**
-     * @var string <p>Keyword (optional, fuzzy query on tag names, takes precedence over TagNames)</p>
+     * @var string <p>Deprecated. Use Keyword instead. Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
      */
     public $KeyWord;
 
     /**
-     * @var array <p>List of sorting methods (optional), defaults to descending order by ID if not passed; Each item is in the format of "field name direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending), desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
+     * @var array <p>List of sorting methods (optional). By default, sorted by ID in descending order. Each item is in the format of "FieldName Direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending) and desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
      */
     public $OrderBy;
 
     /**
-     * @var array <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected by system initialization)</li><li>2: Custom tag (created by users)</li></ul>
+     * @var array <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected during system initialization)</li><li>2: Custom tag (created by users)</li></ul>
      */
     public $SourceTypes;
 
@@ -100,34 +102,40 @@ class ListTagsRequest extends AbstractModel
     public $PolicyBindStatus;
 
     /**
-     * @var boolean <p>Whether to query tenant shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
+     * @var boolean <p>Whether to query tenant-shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
      */
     public $Shared;
 
     /**
-     * @var integer <p>Page number (optional), starting from 1, defaults to 1</p>
+     * @var integer <p>Page number (optional), starting from 1. Default value: 1</p>
      */
     public $PageNumber;
 
     /**
-     * @var integer <p>Number of items returned per page (optional), defaults to 10, minimum 10, maximum 200</p>
+     * @var integer <p>Number of returned items per page (optional). Default value: 10. Minimum value: 10. Maximum value: 200</p>
      */
     public $PageSize;
 
     /**
+     * @var string <p>Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
+     */
+    public $Keyword;
+
+    /**
      * @param string $WorkspaceId <p>Workspace ID (required)</p>
-     * @param array $TagIds <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)</p><p>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
+     * @param array $TagIds <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)<br>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
      * @param array $TagNames <p>List of tag names (optional, exact query, pass multiple names in an array; KeyWord takes precedence)</p>
      * @param integer $Control <p>Management status filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: UNCONTROLLED: Unmanaged</li><li>2: SYSTEM_CONTROLLED: System-defined and managed</li><li>3: CUSTOMER_CONTROLLED: User-defined and managed</li></ul>
-     * @param array $Types <p>List of tag types (optional, multiple selections, defaults to types 1 and 2 if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
-     * @param string $KeyWord <p>Keyword (optional, fuzzy query on tag names, takes precedence over TagNames)</p>
-     * @param array $OrderBy <p>List of sorting methods (optional), defaults to descending order by ID if not passed; Each item is in the format of "field name direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending), desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
-     * @param array $SourceTypes <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected by system initialization)</li><li>2: Custom tag (created by users)</li></ul>
+     * @param array $Types <p>List of tag types (optional, multiple selection, types 1 and 2 are queried by default if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
+     * @param string $KeyWord <p>Deprecated. Use Keyword instead. Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
+     * @param array $OrderBy <p>List of sorting methods (optional). By default, sorted by ID in descending order. Each item is in the format of "FieldName Direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending) and desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
+     * @param array $SourceTypes <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected during system initialization)</li><li>2: Custom tag (created by users)</li></ul>
      * @param array $SecurityTypes <p>Security compliance filter (optional, only valid for Type=4 desensitization tags, no filtering if not passed, case-sensitive)</p><p>Enum values:</p><ul><li>PII: Personally identifiable information</li><li>GDPR: EU General Data Protection Regulation</li><li>HIPAA: U.S. Health Insurance Portability and Accountability Act</li><li>PCI-DSS: Payment Card Industry Data Security Standard</li><li>CCPA: California Consumer Privacy Act</li><li>PDPA: Personal Data Protection Act</li></ul>
      * @param integer $PolicyBindStatus <p>Policy association status filter (optional, only valid for Type=4 desensitization tags)</p><p>Enum values:</p><ul><li>0: No filtering (default)</li><li>1: Associated with a desensitization policy</li><li>2: Not associated with a desensitization policy</li></ul>
-     * @param boolean $Shared <p>Whether to query tenant shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
-     * @param integer $PageNumber <p>Page number (optional), starting from 1, defaults to 1</p>
-     * @param integer $PageSize <p>Number of items returned per page (optional), defaults to 10, minimum 10, maximum 200</p>
+     * @param boolean $Shared <p>Whether to query tenant-shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
+     * @param integer $PageNumber <p>Page number (optional), starting from 1. Default value: 1</p>
+     * @param integer $PageSize <p>Number of returned items per page (optional). Default value: 10. Minimum value: 10. Maximum value: 200</p>
+     * @param string $Keyword <p>Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
      */
     function __construct()
     {
@@ -192,6 +200,10 @@ class ListTagsRequest extends AbstractModel
 
         if (array_key_exists("PageSize",$param) and $param["PageSize"] !== null) {
             $this->PageSize = $param["PageSize"];
+        }
+
+        if (array_key_exists("Keyword",$param) and $param["Keyword"] !== null) {
+            $this->Keyword = $param["Keyword"];
         }
     }
 }

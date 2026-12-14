@@ -18,20 +18,20 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Response to querying the tag list.
+ * Response for querying the tag list.
  *
  * @method string getMessage() Obtain Response message.
  * @method void setMessage(string $Message) Set Response message.
  * @method array getItems() Obtain Tag list.
  * @method void setItems(array $Items) Set Tag list.
- * @method integer getTotalCount() Obtain Total number of data entries that meet the query criteria.
- * @method void setTotalCount(integer $TotalCount) Set Total number of data entries that meet the query criteria.
- * @method integer getPageNumber() Obtain Number of data pages in the current request.
- * @method void setPageNumber(integer $PageNumber) Set Number of data pages in the current request.
- * @method integer getPageSize() Obtain Number of data entries per page in the current request.
- * @method void setPageSize(integer $PageSize) Set Number of data entries per page in the current request.
- * @method integer getTotalPageNumber() Obtain Total number of data pages that meet the query criteria.
- * @method void setTotalPageNumber(integer $TotalPageNumber) Set Total number of data pages that meet the query criteria.
+ * @method integer getTotalCount() Obtain Total number of entries that meet the query conditions.
+ * @method void setTotalCount(integer $TotalCount) Set Total number of entries that meet the query conditions.
+ * @method integer getPageNumber() Obtain Page number of the current request.
+ * @method void setPageNumber(integer $PageNumber) Set Page number of the current request.
+ * @method integer getPageSize() Obtain Number of entries per page in the current request.
+ * @method void setPageSize(integer $PageSize) Set Number of entries per page in the current request.
+ * @method integer getTotalPageNumber() Obtain Total number of pages that meet the query conditions.
+ * @method void setTotalPageNumber(integer $TotalPageNumber) Set Total number of pages that meet the query conditions.
  */
 class ListTagsRsp extends AbstractModel
 {
@@ -46,32 +46,32 @@ class ListTagsRsp extends AbstractModel
     public $Items;
 
     /**
-     * @var integer Total number of data entries that meet the query criteria.
+     * @var integer Total number of entries that meet the query conditions.
      */
     public $TotalCount;
 
     /**
-     * @var integer Number of data pages in the current request.
+     * @var integer Page number of the current request.
      */
     public $PageNumber;
 
     /**
-     * @var integer Number of data entries per page in the current request.
+     * @var integer Number of entries per page in the current request.
      */
     public $PageSize;
 
     /**
-     * @var integer Total number of data pages that meet the query criteria.
+     * @var integer Total number of pages that meet the query conditions.
      */
     public $TotalPageNumber;
 
     /**
      * @param string $Message Response message.
      * @param array $Items Tag list.
-     * @param integer $TotalCount Total number of data entries that meet the query criteria.
-     * @param integer $PageNumber Number of data pages in the current request.
-     * @param integer $PageSize Number of data entries per page in the current request.
-     * @param integer $TotalPageNumber Total number of data pages that meet the query criteria.
+     * @param integer $TotalCount Total number of entries that meet the query conditions.
+     * @param integer $PageNumber Page number of the current request.
+     * @param integer $PageSize Number of entries per page in the current request.
+     * @param integer $TotalPageNumber Total number of pages that meet the query conditions.
      */
     function __construct()
     {

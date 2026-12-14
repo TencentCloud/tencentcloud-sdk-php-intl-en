@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getType() Obtain Top speed Codec type. Available values: <li>TEHD-100 means top speed Codec-100;</li> <li>OFF means disabling top speed Codec.</li> If not specified, no modification is made.
  * @method void setType(string $Type) Set Top speed Codec type. Available values: <li>TEHD-100 means top speed Codec-100;</li> <li>OFF means disabling top speed Codec.</li> If not specified, no modification is made.
- * @method integer getMaxVideoBitrate() Obtain Maximum video bitrate. If this parameter is not specified, no modification is made.
- * @method void setMaxVideoBitrate(integer $MaxVideoBitrate) Set Maximum video bitrate. If this parameter is not specified, no modification is made.
+ * @method integer getMaxVideoBitrate() Obtain <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
+ * @method void setMaxVideoBitrate(integer $MaxVideoBitrate) Set <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
  */
 class TEHDConfigForUpdate extends AbstractModel
 {
@@ -33,13 +33,13 @@ class TEHDConfigForUpdate extends AbstractModel
     public $Type;
 
     /**
-     * @var integer Maximum video bitrate. If this parameter is not specified, no modification is made.
+     * @var integer <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
      */
     public $MaxVideoBitrate;
 
     /**
      * @param string $Type Top speed Codec type. Available values: <li>TEHD-100 means top speed Codec-100;</li> <li>OFF means disabling top speed Codec.</li> If not specified, no modification is made.
-     * @param integer $MaxVideoBitrate Maximum video bitrate. If this parameter is not specified, no modification is made.
+     * @param integer $MaxVideoBitrate <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
      */
     function __construct()
     {

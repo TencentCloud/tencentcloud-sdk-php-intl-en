@@ -22,6 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getSubAppId() Obtain <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
  * @method void setSubAppId(string $SubAppId) Set <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
+ * @method string getModelName() Obtain <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li>MiniMax</li><li>ElevenLabs</li></ul>
+ * @method void setModelName(string $ModelName) Set <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li>MiniMax</li><li>ElevenLabs</li></ul>
  * @method string getAudioData() Obtain <p>Base64-encoded audio for cloning.</p>
  * @method void setAudioData(string $AudioData) Set <p>Base64-encoded audio for cloning.</p>
  * @method string getAudioUrl() Obtain <p>Cloning audio URL. Valid when AudioData is empty.</p>
@@ -43,6 +45,11 @@ class CloneVoiceAsyncRequest extends AbstractModel
      * @var string <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
      */
     public $SubAppId;
+
+    /**
+     * @var string <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li>MiniMax</li><li>ElevenLabs</li></ul>
+     */
+    public $ModelName;
 
     /**
      * @var string <p>Base64-encoded audio for cloning.</p>
@@ -81,6 +88,7 @@ class CloneVoiceAsyncRequest extends AbstractModel
 
     /**
      * @param string $SubAppId <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
+     * @param string $ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li>MiniMax</li><li>ElevenLabs</li></ul>
      * @param string $AudioData <p>Base64-encoded audio for cloning.</p>
      * @param string $AudioUrl <p>Cloning audio URL. Valid when AudioData is empty.</p>
      * @param string $AudioFileId <p>Clone file FileID. Valid when AudioData and AudioUrl are empty</p>
@@ -104,6 +112,10 @@ class CloneVoiceAsyncRequest extends AbstractModel
         }
         if (array_key_exists("SubAppId",$param) and $param["SubAppId"] !== null) {
             $this->SubAppId = $param["SubAppId"];
+        }
+
+        if (array_key_exists("ModelName",$param) and $param["ModelName"] !== null) {
+            $this->ModelName = $param["ModelName"];
         }
 
         if (array_key_exists("AudioData",$param) and $param["AudioData"] !== null) {

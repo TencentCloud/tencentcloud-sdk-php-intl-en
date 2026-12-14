@@ -18,26 +18,26 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Video transcoding task information. This structure is only used for tasks initiated via the 2017 video transcoding API.
+ * Video transcoding task information. This structure is only used for tasks initiated by the 2017 API version.
  *
  * @method string getTaskId() Obtain Transcoding task ID.
  * @method void setTaskId(string $TaskId) Set Transcoding task ID.
- * @method integer getErrCode() Obtain Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
- * @method void setErrCode(integer $ErrCode) Set Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+ * @method integer getErrCode() Obtain Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
  * @method string getMessage() Obtain Error message.
  * @method void setMessage(string $Message) Set Error message.
- * @method string getFileId() Obtain Transcoded file ID.
- * @method void setFileId(string $FileId) Set Transcoded file ID.
+ * @method string getFileId() Obtain ID of the transcoded file.
+ * @method void setFileId(string $FileId) Set ID of the transcoded file.
  * @method string getFileName() Obtain Name of the transcoded file.
  * @method void setFileName(string $FileName) Set Name of the transcoded file.
  * @method integer getDuration() Obtain Video duration, in seconds.
  * @method void setDuration(integer $Duration) Set Video duration, in seconds.
- * @method string getCoverUrl() Obtain Address of a cover.
- * @method void setCoverUrl(string $CoverUrl) Set Address of a cover.
+ * @method string getCoverUrl() Obtain Cover URL.
+ * @method void setCoverUrl(string $CoverUrl) Set Cover URL.
  * @method array getPlayInfoSet() Obtain Playback information generated after video transcoding.
  * @method void setPlayInfoSet(array $PlayInfoSet) Set Playback information generated after video transcoding.
  */
@@ -49,9 +49,9 @@ class TranscodeTask2017 extends AbstractModel
     public $TaskId;
 
     /**
-     * @var integer Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+     * @var integer Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
      */
     public $ErrCode;
 
@@ -61,7 +61,7 @@ class TranscodeTask2017 extends AbstractModel
     public $Message;
 
     /**
-     * @var string Transcoded file ID.
+     * @var string ID of the transcoded file.
      */
     public $FileId;
 
@@ -76,7 +76,7 @@ class TranscodeTask2017 extends AbstractModel
     public $Duration;
 
     /**
-     * @var string Address of a cover.
+     * @var string Cover URL.
      */
     public $CoverUrl;
 
@@ -87,14 +87,14 @@ class TranscodeTask2017 extends AbstractModel
 
     /**
      * @param string $TaskId Transcoding task ID.
-     * @param integer $ErrCode Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+     * @param integer $ErrCode Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
      * @param string $Message Error message.
-     * @param string $FileId Transcoded file ID.
+     * @param string $FileId ID of the transcoded file.
      * @param string $FileName Name of the transcoded file.
      * @param integer $Duration Video duration, in seconds.
-     * @param string $CoverUrl Address of a cover.
+     * @param string $CoverUrl Cover URL.
      * @param array $PlayInfoSet Playback information generated after video transcoding.
      */
     function __construct()

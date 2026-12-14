@@ -18,36 +18,36 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Asr text involving inappropriate information
+ * Asr text containing inappropriate information
  *
- * @method float getConfidence() Obtain Asr text involves inappropriate information and rule violation score. The score ranges from 0 to 100.
- * @method void setConfidence(float $Confidence) Set Asr text involves inappropriate information and rule violation score. The score ranges from 0 to 100.
- * @method string getSuggestion() Obtain Asr text involves inappropriate information and rule violation result suggestions, with a permissible range of:
+ * @method float getConfidence() Obtain Asr text containing inappropriate information, violation score. The score ranges from 0 to 100.
+ * @method void setConfidence(float $Confidence) Set Asr text containing inappropriate information, violation score. The score ranges from 0 to 100.
+ * @method string getSuggestion() Obtain Asr text containing inappropriate information, violation result suggestion. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
- * @method void setSuggestion(string $Suggestion) Set Asr text involves inappropriate information and rule violation result suggestions, with a permissible range of:
+ * @method void setSuggestion(string $Suggestion) Set Asr text containing inappropriate information, violation result suggestion. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
- * @method array getSegmentSet() Obtain List of video segments where the Asr text involves inappropriate information or suspected rule violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
- * @method void setSegmentSet(array $SegmentSet) Set List of video segments where the Asr text involves inappropriate information or suspected rule violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
- * @method string getSegmentSetFileUrl() Obtain URL of the Segment List File for videos where the Asr text involves suspected inappropriate information or rule violations. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file is not retained permanently. It will be deleted after reaching the SegmentSetFileUrlExpireTime time point.)
- * @method void setSegmentSetFileUrl(string $SegmentSetFileUrl) Set URL of the Segment List File for videos where the Asr text involves suspected inappropriate information or rule violations. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file is not retained permanently. It will be deleted after reaching the SegmentSetFileUrlExpireTime time point.)
- * @method string getSegmentSetFileUrlExpireTime() Obtain Expiration time of the file URL for the video segment list where the Asr text involves inappropriate information or suspected rule violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setSegmentSetFileUrlExpireTime(string $SegmentSetFileUrlExpireTime) Set Expiration time of the file URL for the video segment list where the Asr text involves inappropriate information or suspected rule violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method array getSegmentSet() Obtain List of video segments suspected of containing Asr text with inappropriate information or violations.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
+ * @method void setSegmentSet(array $SegmentSet) Set List of video segments suspected of containing Asr text with inappropriate information or violations.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
+ * @method string getSegmentSetFileUrl() Obtain URL of the file containing the list of video segments suspected of having Asr text with inappropriate information or violations. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently. It will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
+ * @method void setSegmentSetFileUrl(string $SegmentSetFileUrl) Set URL of the file containing the list of video segments suspected of having Asr text with inappropriate information or violations. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently. It will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
+ * @method string getSegmentSetFileUrlExpireTime() Obtain Expiration time of the URL of the file containing the list of video segments suspected of having Asr text with inappropriate information or violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setSegmentSetFileUrlExpireTime(string $SegmentSetFileUrlExpireTime) Set Expiration time of the URL of the file containing the list of video segments suspected of having Asr text with inappropriate information or violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class AiReviewPoliticalAsrTaskOutput extends AbstractModel
 {
     /**
-     * @var float Asr text involves inappropriate information and rule violation score. The score ranges from 0 to 100.
+     * @var float Asr text containing inappropriate information, violation score. The score ranges from 0 to 100.
      */
     public $Confidence;
 
     /**
-     * @var string Asr text involves inappropriate information and rule violation result suggestions, with a permissible range of:
+     * @var string Asr text containing inappropriate information, violation result suggestion. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -55,31 +55,31 @@ class AiReviewPoliticalAsrTaskOutput extends AbstractModel
     public $Suggestion;
 
     /**
-     * @var array List of video segments where the Asr text involves inappropriate information or suspected rule violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+     * @var array List of video segments suspected of containing Asr text with inappropriate information or violations.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
      */
     public $SegmentSet;
 
     /**
-     * @var string URL of the Segment List File for videos where the Asr text involves suspected inappropriate information or rule violations. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file is not retained permanently. It will be deleted after reaching the SegmentSetFileUrlExpireTime time point.)
+     * @var string URL of the file containing the list of video segments suspected of having Asr text with inappropriate information or violations. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently. It will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
      */
     public $SegmentSetFileUrl;
 
     /**
-     * @var string Expiration time of the file URL for the video segment list where the Asr text involves inappropriate information or suspected rule violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Expiration time of the URL of the file containing the list of video segments suspected of having Asr text with inappropriate information or violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $SegmentSetFileUrlExpireTime;
 
     /**
-     * @param float $Confidence Asr text involves inappropriate information and rule violation score. The score ranges from 0 to 100.
-     * @param string $Suggestion Asr text involves inappropriate information and rule violation result suggestions, with a permissible range of:
+     * @param float $Confidence Asr text containing inappropriate information, violation score. The score ranges from 0 to 100.
+     * @param string $Suggestion Asr text containing inappropriate information, violation result suggestion. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-     * @param array $SegmentSet List of video segments where the Asr text involves inappropriate information or suspected rule violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
-     * @param string $SegmentSetFileUrl URL of the Segment List File for videos where the Asr text involves suspected inappropriate information or rule violations. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file is not retained permanently. It will be deleted after reaching the SegmentSetFileUrlExpireTime time point.)
-     * @param string $SegmentSetFileUrlExpireTime Expiration time of the file URL for the video segment list where the Asr text involves inappropriate information or suspected rule violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param array $SegmentSet List of video segments suspected of containing Asr text with inappropriate information or violations.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
+     * @param string $SegmentSetFileUrl URL of the file containing the list of video segments suspected of having Asr text with inappropriate information or violations. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently. It will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
+     * @param string $SegmentSetFileUrlExpireTime Expiration time of the URL of the file containing the list of video segments suspected of having Asr text with inappropriate information or violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

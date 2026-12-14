@@ -18,44 +18,44 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Bitrate reduction task result
+ * Result of the bitrate reduction task
  *
  * @method string getType() Obtain Task type. Valid values:
-<li>Transcode: transcode</li>
-<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
+<li>Transcode: Transcoding</li>
+<li>AdaptiveDynamicStreaming: Adaptive bitrate streaming</li>
  * @method void setType(string $Type) Set Task type. Valid values:
-<li>Transcode: transcode</li>
-<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
- * @method ReduceMediaBitrateTranscodeResult getTranscodeTask() Obtain Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`.
- * @method void setTranscodeTask(ReduceMediaBitrateTranscodeResult $TranscodeTask) Set Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`.
- * @method ReduceMediaBitrateAdaptiveDynamicStreamingResult getAdaptiveDynamicStreamingTask() Obtain Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`.
- * @method void setAdaptiveDynamicStreamingTask(ReduceMediaBitrateAdaptiveDynamicStreamingResult $AdaptiveDynamicStreamingTask) Set Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`.
+<li>Transcode: Transcoding</li>
+<li>AdaptiveDynamicStreaming: Adaptive bitrate streaming</li>
+ * @method ReduceMediaBitrateTranscodeResult getTranscodeTask() Obtain Query result of the video transcoding task in the bitrate reduction task. This parameter is valid only when the task type is Transcode.
+ * @method void setTranscodeTask(ReduceMediaBitrateTranscodeResult $TranscodeTask) Set Query result of the video transcoding task in the bitrate reduction task. This parameter is valid only when the task type is Transcode.
+ * @method ReduceMediaBitrateAdaptiveDynamicStreamingResult getAdaptiveDynamicStreamingTask() Obtain Query result of the adaptive bitrate streaming task in the bitrate reduction task. This parameter is valid only when the task type is AdaptiveDynamicStreaming.
+ * @method void setAdaptiveDynamicStreamingTask(ReduceMediaBitrateAdaptiveDynamicStreamingResult $AdaptiveDynamicStreamingTask) Set Query result of the adaptive bitrate streaming task in the bitrate reduction task. This parameter is valid only when the task type is AdaptiveDynamicStreaming.
  */
 class ReduceMediaBitrateMediaProcessTaskResult extends AbstractModel
 {
     /**
      * @var string Task type. Valid values:
-<li>Transcode: transcode</li>
-<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
+<li>Transcode: Transcoding</li>
+<li>AdaptiveDynamicStreaming: Adaptive bitrate streaming</li>
      */
     public $Type;
 
     /**
-     * @var ReduceMediaBitrateTranscodeResult Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`.
+     * @var ReduceMediaBitrateTranscodeResult Query result of the video transcoding task in the bitrate reduction task. This parameter is valid only when the task type is Transcode.
      */
     public $TranscodeTask;
 
     /**
-     * @var ReduceMediaBitrateAdaptiveDynamicStreamingResult Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`.
+     * @var ReduceMediaBitrateAdaptiveDynamicStreamingResult Query result of the adaptive bitrate streaming task in the bitrate reduction task. This parameter is valid only when the task type is AdaptiveDynamicStreaming.
      */
     public $AdaptiveDynamicStreamingTask;
 
     /**
      * @param string $Type Task type. Valid values:
-<li>Transcode: transcode</li>
-<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
-     * @param ReduceMediaBitrateTranscodeResult $TranscodeTask Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`.
-     * @param ReduceMediaBitrateAdaptiveDynamicStreamingResult $AdaptiveDynamicStreamingTask Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`.
+<li>Transcode: Transcoding</li>
+<li>AdaptiveDynamicStreaming: Adaptive bitrate streaming</li>
+     * @param ReduceMediaBitrateTranscodeResult $TranscodeTask Query result of the video transcoding task in the bitrate reduction task. This parameter is valid only when the task type is Transcode.
+     * @param ReduceMediaBitrateAdaptiveDynamicStreamingResult $AdaptiveDynamicStreamingTask Query result of the adaptive bitrate streaming task in the bitrate reduction task. This parameter is valid only when the task type is AdaptiveDynamicStreaming.
      */
     function __construct()
     {

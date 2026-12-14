@@ -20,50 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateOIDCConfig request structure.
  *
- * @method string getIdentityUrl() Obtain IdP URL.
- * @method void setIdentityUrl(string $IdentityUrl) Set IdP URL.
- * @method string getIdentityKey() Obtain Public key for signature, which must be Base64-encoded.
- * @method void setIdentityKey(string $IdentityKey) Set Public key for signature, which must be Base64-encoded.
- * @method array getClientId() Obtain Client ID.
- * @method void setClientId(array $ClientId) Set Client ID.
- * @method string getName() Obtain Name.
- * @method void setName(string $Name) Set Name.
- * @method string getDescription() Obtain Description.
- * @method void setDescription(string $Description) Set Description.
+ * @method string getIdentityUrl() Obtain <p>Identity provider URL</p>
+ * @method void setIdentityUrl(string $IdentityUrl) Set <p>Identity provider URL</p>
+ * @method array getClientId() Obtain <p>Client ID</p>
+ * @method void setClientId(array $ClientId) Set <p>Client ID</p>
+ * @method string getName() Obtain <p>Name.</p>
+ * @method void setName(string $Name) Set <p>Name.</p>
+ * @method string getIdentityKey() Obtain <p>Signature public key, base64 required</p>
+ * @method void setIdentityKey(string $IdentityKey) Set <p>Signature public key, base64 required</p>
+ * @method string getDescription() Obtain <p>Description.</p>
+ * @method void setDescription(string $Description) Set <p>Description.</p>
+ * @method integer getAutoRotateKey() Obtain <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
+ * @method void setAutoRotateKey(integer $AutoRotateKey) Set <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
  */
 class UpdateOIDCConfigRequest extends AbstractModel
 {
     /**
-     * @var string IdP URL.
+     * @var string <p>Identity provider URL</p>
      */
     public $IdentityUrl;
 
     /**
-     * @var string Public key for signature, which must be Base64-encoded.
-     */
-    public $IdentityKey;
-
-    /**
-     * @var array Client ID.
+     * @var array <p>Client ID</p>
      */
     public $ClientId;
 
     /**
-     * @var string Name.
+     * @var string <p>Name.</p>
      */
     public $Name;
 
     /**
-     * @var string Description.
+     * @var string <p>Signature public key, base64 required</p>
+     */
+    public $IdentityKey;
+
+    /**
+     * @var string <p>Description.</p>
      */
     public $Description;
 
     /**
-     * @param string $IdentityUrl IdP URL.
-     * @param string $IdentityKey Public key for signature, which must be Base64-encoded.
-     * @param array $ClientId Client ID.
-     * @param string $Name Name.
-     * @param string $Description Description.
+     * @var integer <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
+     */
+    public $AutoRotateKey;
+
+    /**
+     * @param string $IdentityUrl <p>Identity provider URL</p>
+     * @param array $ClientId <p>Client ID</p>
+     * @param string $Name <p>Name.</p>
+     * @param string $IdentityKey <p>Signature public key, base64 required</p>
+     * @param string $Description <p>Description.</p>
+     * @param integer $AutoRotateKey <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
      */
     function __construct()
     {
@@ -82,10 +90,6 @@ class UpdateOIDCConfigRequest extends AbstractModel
             $this->IdentityUrl = $param["IdentityUrl"];
         }
 
-        if (array_key_exists("IdentityKey",$param) and $param["IdentityKey"] !== null) {
-            $this->IdentityKey = $param["IdentityKey"];
-        }
-
         if (array_key_exists("ClientId",$param) and $param["ClientId"] !== null) {
             $this->ClientId = $param["ClientId"];
         }
@@ -94,8 +98,16 @@ class UpdateOIDCConfigRequest extends AbstractModel
             $this->Name = $param["Name"];
         }
 
+        if (array_key_exists("IdentityKey",$param) and $param["IdentityKey"] !== null) {
+            $this->IdentityKey = $param["IdentityKey"];
+        }
+
         if (array_key_exists("Description",$param) and $param["Description"] !== null) {
             $this->Description = $param["Description"];
+        }
+
+        if (array_key_exists("AutoRotateKey",$param) and $param["AutoRotateKey"] !== null) {
+            $this->AutoRotateKey = $param["AutoRotateKey"];
         }
     }
 }

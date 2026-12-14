@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setVoiceId(string $VoiceId) Set <p>Voice ID.</p>
  * @method VoiceUpdateFields getVoiceFields() Obtain <p>Fields of the updated voice.</p>
  * @method void setVoiceFields(VoiceUpdateFields $VoiceFields) Set <p>Fields of the updated voice.</p>
+ * @method string getModelName() Obtain <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+ * @method void setModelName(string $ModelName) Set <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
  * @method string getSubAppId() Obtain <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID to access resources in on-demand applications, whether in the default application or a newly created application.</p>
  * @method void setSubAppId(string $SubAppId) Set <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID to access resources in on-demand applications, whether in the default application or a newly created application.</p>
  * @method string getExtParam() Obtain <p>Extended parameters in the format of a JSON string.</p>
@@ -42,6 +44,11 @@ class UpdateVoiceRequest extends AbstractModel
     public $VoiceFields;
 
     /**
+     * @var string <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     */
+    public $ModelName;
+
+    /**
      * @var string <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID to access resources in on-demand applications, whether in the default application or a newly created application.</p>
      */
     public $SubAppId;
@@ -54,6 +61,7 @@ class UpdateVoiceRequest extends AbstractModel
     /**
      * @param string $VoiceId <p>Voice ID.</p>
      * @param VoiceUpdateFields $VoiceFields <p>Fields of the updated voice.</p>
+     * @param string $ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
      * @param string $SubAppId <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID to access resources in on-demand applications, whether in the default application or a newly created application.</p>
      * @param string $ExtParam <p>Extended parameters in the format of a JSON string.</p>
      */
@@ -77,6 +85,10 @@ class UpdateVoiceRequest extends AbstractModel
         if (array_key_exists("VoiceFields",$param) and $param["VoiceFields"] !== null) {
             $this->VoiceFields = new VoiceUpdateFields();
             $this->VoiceFields->deserialize($param["VoiceFields"]);
+        }
+
+        if (array_key_exists("ModelName",$param) and $param["ModelName"] !== null) {
+            $this->ModelName = $param["ModelName"];
         }
 
         if (array_key_exists("SubAppId",$param) and $param["SubAppId"] !== null) {

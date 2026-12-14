@@ -18,38 +18,38 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Audio and video quality regeneration task
+ * Audio/video quality remastering task
  *
  * @method string getTaskId() Obtain Task ID.
  * @method void setTaskId(string $TaskId) Set Task ID.
  * @method string getStatus() Obtain Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
  * @method void setStatus(string $Status) Set Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
- * @method integer getErrCode() Obtain Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
- * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
+ * @method integer getErrCode() Obtain Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
  * @method string getMessage() Obtain Error message.
  * @method void setMessage(string $Message) Set Error message.
- * @method string getErrCodeExt() Obtain Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
- * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
- * @method integer getProgress() Obtain Progress of the audio and video quality regeneration task, in the range of [0,100].
- * @method void setProgress(integer $Progress) Set Progress of the audio and video quality regeneration task, in the range of [0,100].
- * @method RebuildMediaTaskInput getInput() Obtain Input of the audio and video quality regeneration task.
- * @method void setInput(RebuildMediaTaskInput $Input) Set Input of the audio and video quality regeneration task.
- * @method RebuildMediaTaskOutput getOutput() Obtain Output of the audio and video quality regeneration task.
- * @method void setOutput(RebuildMediaTaskOutput $Output) Set Output of the audio and video quality regeneration task.
- * @method MediaMetaData getMetaData() Obtain Meta-information of the output video after audio and video quality revival.
- * @method void setMetaData(MediaMetaData $MetaData) Set Meta-information of the output video after audio and video quality revival.
- * @method string getSessionId() Obtain An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
- * @method void setSessionId(string $SessionId) Set An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+ * @method string getErrCodeExt() Obtain Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method integer getProgress() Obtain Progress of the audio/video remastering task. Value range: [0-100].
+ * @method void setProgress(integer $Progress) Set Progress of the audio/video remastering task. Value range: [0-100].
+ * @method RebuildMediaTaskInput getInput() Obtain Input of the audio/video remastering task.
+ * @method void setInput(RebuildMediaTaskInput $Input) Set Input of the audio/video remastering task.
+ * @method RebuildMediaTaskOutput getOutput() Obtain Output of the audio/video remastering task.
+ * @method void setOutput(RebuildMediaTaskOutput $Output) Set Output of the audio/video remastering task.
+ * @method MediaMetaData getMetaData() Obtain Metadata of the output video of audio/video remastering.
+ * @method void setMetaData(MediaMetaData $MetaData) Set Metadata of the output video of audio/video remastering.
+ * @method string getSessionId() Obtain Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
+ * @method void setSessionId(string $SessionId) Set Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
  * @method string getSessionContext() Obtain Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
  * @method void setSessionContext(string $SessionContext) Set Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
  */
@@ -62,16 +62,16 @@ class RebuildMediaTask extends AbstractModel
 
     /**
      * @var string Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
      */
     public $Status;
 
     /**
-     * @var integer Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
+     * @var integer Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
      */
     public $ErrCode;
 
@@ -81,32 +81,32 @@ class RebuildMediaTask extends AbstractModel
     public $Message;
 
     /**
-     * @var string Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @var string Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public $ErrCodeExt;
 
     /**
-     * @var integer Progress of the audio and video quality regeneration task, in the range of [0,100].
+     * @var integer Progress of the audio/video remastering task. Value range: [0-100].
      */
     public $Progress;
 
     /**
-     * @var RebuildMediaTaskInput Input of the audio and video quality regeneration task.
+     * @var RebuildMediaTaskInput Input of the audio/video remastering task.
      */
     public $Input;
 
     /**
-     * @var RebuildMediaTaskOutput Output of the audio and video quality regeneration task.
+     * @var RebuildMediaTaskOutput Output of the audio/video remastering task.
      */
     public $Output;
 
     /**
-     * @var MediaMetaData Meta-information of the output video after audio and video quality revival.
+     * @var MediaMetaData Metadata of the output video of audio/video remastering.
      */
     public $MetaData;
 
     /**
-     * @var string An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * @var string Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
      */
     public $SessionId;
 
@@ -118,19 +118,19 @@ class RebuildMediaTask extends AbstractModel
     /**
      * @param string $TaskId Task ID.
      * @param string $Status Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
-     * @param integer $ErrCode Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
+     * @param integer $ErrCode Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
      * @param string $Message Error message.
-     * @param string $ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
-     * @param integer $Progress Progress of the audio and video quality regeneration task, in the range of [0,100].
-     * @param RebuildMediaTaskInput $Input Input of the audio and video quality regeneration task.
-     * @param RebuildMediaTaskOutput $Output Output of the audio and video quality regeneration task.
-     * @param MediaMetaData $MetaData Meta-information of the output video after audio and video quality revival.
-     * @param string $SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * @param string $ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @param integer $Progress Progress of the audio/video remastering task. Value range: [0-100].
+     * @param RebuildMediaTaskInput $Input Input of the audio/video remastering task.
+     * @param RebuildMediaTaskOutput $Output Output of the audio/video remastering task.
+     * @param MediaMetaData $MetaData Metadata of the output video of audio/video remastering.
+     * @param string $SessionId Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
      * @param string $SessionContext Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
      */
     function __construct()

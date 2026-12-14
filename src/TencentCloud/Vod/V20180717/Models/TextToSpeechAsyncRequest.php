@@ -24,6 +24,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setText(string $Text) Set <p>Text to convert to speech.</p>
  * @method string getVoiceId() Obtain <p>Voice ID.</p>
  * @method void setVoiceId(string $VoiceId) Set <p>Voice ID.</p>
+ * @method string getModelName() Obtain <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+ * @method void setModelName(string $ModelName) Set <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+ * @method string getModelVersion() Obtain <p>Model version. If not specified, the default version of the model series is used.</p><p>Supported versions for each model:</p><ul><li><p>MiniMax: minimax-speech-2.8-hd (default), minimax-speech-2.8-turbo, minimax-speech-2.6-hd, minimax-speech-2.6-turbo, minimax-speech-02-hd, minimax-speech-02-turbo</p></li></ul>
+ * @method void setModelVersion(string $ModelVersion) Set <p>Model version. If not specified, the default version of the model series is used.</p><p>Supported versions for each model:</p><ul><li><p>MiniMax: minimax-speech-2.8-hd (default), minimax-speech-2.8-turbo, minimax-speech-2.6-hd, minimax-speech-2.6-turbo, minimax-speech-02-hd, minimax-speech-02-turbo</p></li></ul>
  * @method string getSubAppId() Obtain <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
  * @method void setSubAppId(string $SubAppId) Set <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
  * @method string getLanguageBoost() Obtain <p>Language enhancement, such as "zh" "en" "auto", default "auto"</p>
@@ -48,6 +52,16 @@ class TextToSpeechAsyncRequest extends AbstractModel
      * @var string <p>Voice ID.</p>
      */
     public $VoiceId;
+
+    /**
+     * @var string <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     */
+    public $ModelName;
+
+    /**
+     * @var string <p>Model version. If not specified, the default version of the model series is used.</p><p>Supported versions for each model:</p><ul><li><p>MiniMax: minimax-speech-2.8-hd (default), minimax-speech-2.8-turbo, minimax-speech-2.6-hd, minimax-speech-2.6-turbo, minimax-speech-02-hd, minimax-speech-02-turbo</p></li></ul>
+     */
+    public $ModelVersion;
 
     /**
      * @var string <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
@@ -82,6 +96,8 @@ class TextToSpeechAsyncRequest extends AbstractModel
     /**
      * @param string $Text <p>Text to convert to speech.</p>
      * @param string $VoiceId <p>Voice ID.</p>
+     * @param string $ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     * @param string $ModelVersion <p>Model version. If not specified, the default version of the model series is used.</p><p>Supported versions for each model:</p><ul><li><p>MiniMax: minimax-speech-2.8-hd (default), minimax-speech-2.8-turbo, minimax-speech-2.6-hd, minimax-speech-2.6-turbo, minimax-speech-02-hd, minimax-speech-02-turbo</p></li></ul>
      * @param string $SubAppId <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
      * @param string $LanguageBoost <p>Language enhancement, such as "zh" "en" "auto", default "auto"</p>
      * @param string $ExtParam <p>Extended parameters for text-to-speech (async). Fields supported by ExtParam:</p><ul><li>model (string): Synthesis model. Options: minimax-speech-2.8-hd, minimax-speech-2.8-turbo, minimax-speech-2.6-hd, minimax-speech-2.6-turbo, minimax-speech-02-hd, minimax-speech-02-turbo. Default: minimax-speech-2.8-hd.</li><li>text_lang (string): Text language, such as zh / en. Synonymous with the input parameter LanguageBoost. If both are passed, ExtParam takes precedence.</li><li>audio_setting (object): Audio output and voice type fine-tuning parameters. Note: For async APIs, speaking rate, volume, pitch, and emotion are all under audio_setting, unlike the voice_setting of synchronous APIs. Optional fields:<ul><li>speed (float): Speaking rate. Range: [0.5, 2.0]. Default: 1.0.</li><li>vol (float): Volume. Range: (0, 10]. Default: 1.0.</li><li>pitch (int): Pitch. Range: [-12, 12]. Default: 0.</li><li>emotion (string): Emotion. Options: happy, sad, angry, fearful, disgusted, surprised, calm, fluent, whisper.</li><li>sample_rate (int): Sampling rate. Options: 8000, 16000, 22050, 24000, 32000, 44100. Default: 16000.</li><li>format (string): Audio format. Options: mp3, wav. Default: wav.</li><li>duration (float): Target duration in seconds.</li><li>cut_silence (bool): Whether to trim silence segments.</li></ul></li></ul>
@@ -108,6 +124,14 @@ class TextToSpeechAsyncRequest extends AbstractModel
 
         if (array_key_exists("VoiceId",$param) and $param["VoiceId"] !== null) {
             $this->VoiceId = $param["VoiceId"];
+        }
+
+        if (array_key_exists("ModelName",$param) and $param["ModelName"] !== null) {
+            $this->ModelName = $param["ModelName"];
+        }
+
+        if (array_key_exists("ModelVersion",$param) and $param["ModelVersion"] !== null) {
+            $this->ModelVersion = $param["ModelVersion"];
         }
 
         if (array_key_exists("SubAppId",$param) and $param["SubAppId"] !== null) {

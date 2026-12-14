@@ -18,20 +18,20 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Synchronous text to speech output parameter settings
+ * Sync speech synthesis output parameter settings
  *
- * @method string getType() Obtain <p>Output type of the synthesis result. </p><p>Enumeration values: </p><ul><li>hex: Audio base64 encoding, </li><li>url: Audio URL, valid for 24 hours.</li></ul>
- * @method void setType(string $Type) Set <p>Output type of the synthesis result. </p><p>Enumeration values: </p><ul><li>hex: Audio base64 encoding, </li><li>url: Audio URL, valid for 24 hours.</li></ul>
+ * @method string getType() Obtain <p>Output type of the synthesis result</p><p>Valid values:</p><ul><li>hex: Base64-encoded audio</li><li>url: Audio url, valid for 24 hours</li></ul>
+ * @method void setType(string $Type) Set <p>Output type of the synthesis result</p><p>Valid values:</p><ul><li>hex: Base64-encoded audio</li><li>url: Audio url, valid for 24 hours</li></ul>
  */
 class TextToSpeechSyncOutputOption extends AbstractModel
 {
     /**
-     * @var string <p>Output type of the synthesis result. </p><p>Enumeration values: </p><ul><li>hex: Audio base64 encoding, </li><li>url: Audio URL, valid for 24 hours.</li></ul>
+     * @var string <p>Output type of the synthesis result</p><p>Valid values:</p><ul><li>hex: Base64-encoded audio</li><li>url: Audio url, valid for 24 hours</li></ul>
      */
     public $Type;
 
     /**
-     * @param string $Type <p>Output type of the synthesis result. </p><p>Enumeration values: </p><ul><li>hex: Audio base64 encoding, </li><li>url: Audio URL, valid for 24 hours.</li></ul>
+     * @param string $Type <p>Output type of the synthesis result</p><p>Valid values:</p><ul><li>hex: Base64-encoded audio</li><li>url: Audio url, valid for 24 hours</li></ul>
      */
     function __construct()
     {

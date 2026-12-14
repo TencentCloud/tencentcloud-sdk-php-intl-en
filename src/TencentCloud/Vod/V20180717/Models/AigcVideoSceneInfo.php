@@ -20,30 +20,38 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Scenario-based AIGC image generation configuration.
  *
- * @method string getType() Obtain AI video generation scenario type. Optional values:
+ * @method string getType() Obtain AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
- * @method void setType(string $Type) Set AI video generation scenario type. Optional values:
+ * @method void setType(string $Type) Set AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
- * @method ProductShowcaseConfig getProductShowcaseConfig() Obtain Product display parameters
- * @method void setProductShowcaseConfig(ProductShowcaseConfig $ProductShowcaseConfig) Set Product display parameters
+ * @method ProductShowcaseConfig getProductShowcaseConfig() Obtain Product showcase parameters.
+ * @method void setProductShowcaseConfig(ProductShowcaseConfig $ProductShowcaseConfig) Set Product showcase parameters.
+ * @method CharacterSceneConfig getCharacterSceneConfig() Obtain <p>Character scenario parameter configuration.</p>
+ * @method void setCharacterSceneConfig(CharacterSceneConfig $CharacterSceneConfig) Set <p>Character scenario parameter configuration.</p>
  */
 class AigcVideoSceneInfo extends AbstractModel
 {
     /**
-     * @var string AI video generation scenario type. Optional values:
+     * @var string AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
      */
     public $Type;
 
     /**
-     * @var ProductShowcaseConfig Product display parameters
+     * @var ProductShowcaseConfig Product showcase parameters.
      */
     public $ProductShowcaseConfig;
 
     /**
-     * @param string $Type AI video generation scenario type. Optional values:
+     * @var CharacterSceneConfig <p>Character scenario parameter configuration.</p>
+     */
+    public $CharacterSceneConfig;
+
+    /**
+     * @param string $Type AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
-     * @param ProductShowcaseConfig $ProductShowcaseConfig Product display parameters
+     * @param ProductShowcaseConfig $ProductShowcaseConfig Product showcase parameters.
+     * @param CharacterSceneConfig $CharacterSceneConfig <p>Character scenario parameter configuration.</p>
      */
     function __construct()
     {
@@ -65,6 +73,11 @@ class AigcVideoSceneInfo extends AbstractModel
         if (array_key_exists("ProductShowcaseConfig",$param) and $param["ProductShowcaseConfig"] !== null) {
             $this->ProductShowcaseConfig = new ProductShowcaseConfig();
             $this->ProductShowcaseConfig->deserialize($param["ProductShowcaseConfig"]);
+        }
+
+        if (array_key_exists("CharacterSceneConfig",$param) and $param["CharacterSceneConfig"] !== null) {
+            $this->CharacterSceneConfig = new CharacterSceneConfig();
+            $this->CharacterSceneConfig->deserialize($param["CharacterSceneConfig"]);
         }
     }
 }

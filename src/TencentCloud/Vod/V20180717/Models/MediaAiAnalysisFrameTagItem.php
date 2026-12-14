@@ -18,40 +18,40 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Intelligent frame-specific tagging result information.
+ * Information about intelligent frame-by-frame labeling results.
  *
- * @method string getTag() Obtain By frame tag name.
- * @method void setTag(string $Tag) Set By frame tag name.
- * @method array getCategorySet() Obtain Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
- * @method void setCategorySet(array $CategorySet) Set Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
- * @method float getConfidence() Obtain Confidence of the frame tagging, with a value range from 0 to 100.
- * @method void setConfidence(float $Confidence) Set Confidence of the frame tagging, with a value range from 0 to 100.
+ * @method string getTag() Obtain Frame-by-frame label name.
+ * @method void setTag(string $Tag) Set Frame-by-frame label name.
+ * @method array getCategorySet() Obtain List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
+ * @method void setCategorySet(array $CategorySet) Set List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
+ * @method float getConfidence() Obtain Confidence score of the frame-by-frame label. Valid values: 0–100.
+ * @method void setConfidence(float $Confidence) Set Confidence score of the frame-by-frame label. Valid values: 0–100.
  */
 class MediaAiAnalysisFrameTagItem extends AbstractModel
 {
     /**
-     * @var string By frame tag name.
+     * @var string Frame-by-frame label name.
      */
     public $Tag;
 
     /**
-     * @var array Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
+     * @var array List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
      */
     public $CategorySet;
 
     /**
-     * @var float Confidence of the frame tagging, with a value range from 0 to 100.
+     * @var float Confidence score of the frame-by-frame label. Valid values: 0–100.
      */
     public $Confidence;
 
     /**
-     * @param string $Tag By frame tag name.
-     * @param array $CategorySet Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
-     * @param float $Confidence Confidence of the frame tagging, with a value range from 0 to 100.
+     * @param string $Tag Frame-by-frame label name.
+     * @param array $CategorySet List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
+     * @param float $Confidence Confidence score of the frame-by-frame label. Valid values: 0–100.
      */
     function __construct()
     {

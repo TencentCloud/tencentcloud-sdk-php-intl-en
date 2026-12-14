@@ -18,115 +18,115 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Audio/Video processing task information
+ * Audio/video processing task information
  *
- * @method string getTaskId() Obtain Media processing task ID.
- * @method void setTaskId(string $TaskId) Set Media processing task ID.
+ * @method string getTaskId() Obtain Audio/video processing task ID.
+ * @method void setTaskId(string $TaskId) Set Audio/video processing task ID.
  * @method string getStatus() Obtain Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
  * @method void setStatus(string $Status) Set Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
- * @method integer getErrCode() Obtain Deprecated. Please use the ErrCode of each specific task.
- * @method void setErrCode(integer $ErrCode) Set Deprecated. Please use the ErrCode of each specific task.
- * @method string getMessage() Obtain Deprecated. Please use the Message of each specific task.
- * @method void setMessage(string $Message) Set Deprecated. Please use the Message of each specific task.
+ * @method integer getErrCode() Obtain Deprecated. Use ErrCode of each specific task instead.
+ * @method void setErrCode(integer $ErrCode) Set Deprecated. Use ErrCode of each specific task instead.
+ * @method string getMessage() Obtain Deprecated. Use Message of each specific task instead.
+ * @method void setMessage(string $Message) Set Deprecated. Use Message of each specific task instead.
  * @method string getFileId() Obtain Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
  * @method void setFileId(string $FileId) Set Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
  * @method string getFileName() Obtain Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
  * @method void setFileName(string $FileName) Set Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
- * @method string getFileUrl() Obtain Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
- * @method void setFileUrl(string $FileUrl) Set Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+ * @method string getFileUrl() Obtain Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+ * @method void setFileUrl(string $FileUrl) Set Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
  * @method MediaMetaData getMetaData() Obtain Metadata of the original audio/video.
  * @method void setMetaData(MediaMetaData $MetaData) Set Metadata of the original audio/video.
- * @method array getMediaProcessResultSet() Obtain Execution status and results of the audio/video processing task.
- * @method void setMediaProcessResultSet(array $MediaProcessResultSet) Set Execution status and results of the audio/video processing task.
- * @method array getAiContentReviewResultSet() Obtain Execution status and results of a video moderation task.
- * @method void setAiContentReviewResultSet(array $AiContentReviewResultSet) Set Execution status and results of a video moderation task.
- * @method array getAiAnalysisResultSet() Obtain Execution status and results of an audio/video content analysis task.
- * @method void setAiAnalysisResultSet(array $AiAnalysisResultSet) Set Execution status and results of an audio/video content analysis task.
- * @method array getAiRecognitionResultSet() Obtain Execution status and results of an audio/video content recognition task.
- * @method void setAiRecognitionResultSet(array $AiRecognitionResultSet) Set Execution status and results of an audio/video content recognition task.
+ * @method array getMediaProcessResultSet() Obtain Execution status and result of the audio/video processing task.
+ * @method void setMediaProcessResultSet(array $MediaProcessResultSet) Set Execution status and result of the audio/video processing task.
+ * @method array getAiContentReviewResultSet() Obtain Execution status and result of the audio/video moderation task.
+ * @method void setAiContentReviewResultSet(array $AiContentReviewResultSet) Set Execution status and result of the audio/video moderation task.
+ * @method array getAiAnalysisResultSet() Obtain Execution status and result of the audio/video content analysis task.
+ * @method void setAiAnalysisResultSet(array $AiAnalysisResultSet) Set Execution status and result of the audio/video content analysis task.
+ * @method array getAiRecognitionResultSet() Obtain Execution status and result of the audio/video content recognition task.
+ * @method void setAiRecognitionResultSet(array $AiRecognitionResultSet) Set Execution status and result of the audio/video content recognition task.
  * @method integer getTasksPriority() Obtain Priority of the task flow, with a value range of [-10, 10].
  * @method void setTasksPriority(integer $TasksPriority) Set Priority of the task flow, with a value range of [-10, 10].
- * @method string getTasksNotifyMode() Obtain Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
- * @method void setTasksNotifyMode(string $TasksNotifyMode) Set Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
+ * @method string getTasksNotifyMode() Obtain Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
+ * @method void setTasksNotifyMode(string $TasksNotifyMode) Set Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
  * @method string getSessionContext() Obtain Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
  * @method void setSessionContext(string $SessionContext) Set Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
- * @method string getSessionId() Obtain An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
- * @method void setSessionId(string $SessionId) Set An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
- * @method string getOperator() Obtain Operator. Value range:
-<li>System: indicates a system trigger.</li>
- * @method void setOperator(string $Operator) Set Operator. Value range:
-<li>System: indicates a system trigger.</li>
+ * @method string getSessionId() Obtain Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
+ * @method void setSessionId(string $SessionId) Set Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
+ * @method string getOperator() Obtain Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
+ * @method void setOperator(string $Operator) Set Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
  * @method string getOperationType() Obtain Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
  * @method void setOperationType(string $OperationType) Set Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
  */
 class ProcedureTask extends AbstractModel
 {
     /**
-     * @var string Media processing task ID.
+     * @var string Audio/video processing task ID.
      */
     public $TaskId;
 
     /**
      * @var string Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
      */
     public $Status;
 
     /**
-     * @var integer Deprecated. Please use the ErrCode of each specific task.
+     * @var integer Deprecated. Use ErrCode of each specific task instead.
      * @deprecated
      */
     public $ErrCode;
 
     /**
-     * @var string Deprecated. Please use the Message of each specific task.
+     * @var string Deprecated. Use Message of each specific task instead.
      * @deprecated
      */
     public $Message;
 
     /**
      * @var string Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      */
     public $FileId;
 
     /**
      * @var string Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      */
     public $FileName;
 
     /**
-     * @var string Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+     * @var string Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      */
     public $FileUrl;
 
@@ -136,22 +136,22 @@ class ProcedureTask extends AbstractModel
     public $MetaData;
 
     /**
-     * @var array Execution status and results of the audio/video processing task.
+     * @var array Execution status and result of the audio/video processing task.
      */
     public $MediaProcessResultSet;
 
     /**
-     * @var array Execution status and results of a video moderation task.
+     * @var array Execution status and result of the audio/video moderation task.
      */
     public $AiContentReviewResultSet;
 
     /**
-     * @var array Execution status and results of an audio/video content analysis task.
+     * @var array Execution status and result of the audio/video content analysis task.
      */
     public $AiAnalysisResultSet;
 
     /**
-     * @var array Execution status and results of an audio/video content recognition task.
+     * @var array Execution status and result of the audio/video content recognition task.
      */
     public $AiRecognitionResultSet;
 
@@ -161,10 +161,10 @@ class ProcedureTask extends AbstractModel
     public $TasksPriority;
 
     /**
-     * @var string Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
+     * @var string Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
      */
     public $TasksNotifyMode;
 
@@ -174,54 +174,54 @@ class ProcedureTask extends AbstractModel
     public $SessionContext;
 
     /**
-     * @var string An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * @var string Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
      */
     public $SessionId;
 
     /**
-     * @var string Operator. Value range:
-<li>System: indicates a system trigger.</li>
+     * @var string Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
      */
     public $Operator;
 
     /**
      * @var string Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
      */
     public $OperationType;
 
     /**
-     * @param string $TaskId Media processing task ID.
+     * @param string $TaskId Audio/video processing task ID.
      * @param string $Status Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
-     * @param integer $ErrCode Deprecated. Please use the ErrCode of each specific task.
-     * @param string $Message Deprecated. Please use the Message of each specific task.
+     * @param integer $ErrCode Deprecated. Use ErrCode of each specific task instead.
+     * @param string $Message Deprecated. Use Message of each specific task instead.
      * @param string $FileId Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      * @param string $FileName Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
-     * @param string $FileUrl Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+     * @param string $FileUrl Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      * @param MediaMetaData $MetaData Metadata of the original audio/video.
-     * @param array $MediaProcessResultSet Execution status and results of the audio/video processing task.
-     * @param array $AiContentReviewResultSet Execution status and results of a video moderation task.
-     * @param array $AiAnalysisResultSet Execution status and results of an audio/video content analysis task.
-     * @param array $AiRecognitionResultSet Execution status and results of an audio/video content recognition task.
+     * @param array $MediaProcessResultSet Execution status and result of the audio/video processing task.
+     * @param array $AiContentReviewResultSet Execution status and result of the audio/video moderation task.
+     * @param array $AiAnalysisResultSet Execution status and result of the audio/video content analysis task.
+     * @param array $AiRecognitionResultSet Execution status and result of the audio/video content recognition task.
      * @param integer $TasksPriority Priority of the task flow, with a value range of [-10, 10].
-     * @param string $TasksNotifyMode Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
+     * @param string $TasksNotifyMode Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
      * @param string $SessionContext Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
-     * @param string $SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
-     * @param string $Operator Operator. Value range:
-<li>System: indicates a system trigger.</li>
+     * @param string $SessionId Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
+     * @param string $Operator Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
      * @param string $OperationType Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
      */
     function __construct()
     {

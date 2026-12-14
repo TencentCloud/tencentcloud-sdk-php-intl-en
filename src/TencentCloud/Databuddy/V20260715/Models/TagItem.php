@@ -18,7 +18,7 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Tag entry in ListTags output parameters
+ * Tag entry in the ListTags response parameters.
  *
  * @method string getTagId() Obtain Primary key ID of the tag.
  * @method void setTagId(string $TagId) Set Primary key ID of the tag.
@@ -28,8 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDescription(string $Description) Set Tag description.
  * @method string getWorkspaceId() Obtain Workspace: all - across workspaces; other values - workspace isolation.
  * @method void setWorkspaceId(string $WorkspaceId) Set Workspace: all - across workspaces; other values - workspace isolation.
- * @method integer getControl() Obtain Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
- * @method void setControl(integer $Control) Set Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
+ * @method integer getControl() Obtain Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
+ * @method void setControl(integer $Control) Set Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
  * @method string getCreateUserUin() Obtain UIN of the Tencent Cloud sub-account that created the tag.
  * @method void setCreateUserUin(string $CreateUserUin) Set UIN of the Tencent Cloud sub-account that created the tag.
  * @method string getUpdateUserUin() Obtain UIN of the Tencent Cloud sub-account that last modified the tag.
@@ -38,12 +38,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateTime(string $CreateTime) Set Creation time (a millisecond timestamp).
  * @method string getModifyTime() Obtain Update time (a millisecond timestamp).
  * @method void setModifyTime(string $ModifyTime) Set Update time (a millisecond timestamp).
- * @method array getTagValues() Obtain List of tag values. It can be empty when TagType=4 (desensitized tag).
- * @method void setTagValues(array $TagValues) Set List of tag values. It can be empty when TagType=4 (desensitized tag).
- * @method integer getType() Obtain Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
- * @method void setType(integer $Type) Set Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
- * @method integer getSourceType() Obtain Tag source type. Valid values: 1-System; 2-Custom.
- * @method void setSourceType(integer $SourceType) Set Tag source type. Valid values: 1-System; 2-Custom.
+ * @method array getTagValues() Obtain List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
+ * @method void setTagValues(array $TagValues) Set List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
+ * @method integer getType() Obtain Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
+ * @method void setType(integer $Type) Set Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
+ * @method integer getSourceType() Obtain Tag source type. Valid values: 1 - system; 2 - custom.
+ * @method void setSourceType(integer $SourceType) Set Tag source type. Valid values: 1 - system; 2 - custom.
  * @method array getSecurityTypes() Obtain Security compliance type (valid only when Type=4). Valid values: PII/GDPR/HIPAA/PCI-DSS/CCPA/PDPA.
  * @method void setSecurityTypes(array $SecurityTypes) Set Security compliance type (valid only when Type=4). Valid values: PII/GDPR/HIPAA/PCI-DSS/CCPA/PDPA.
  * @method TagMaskPolicyBrief getMaskPolicy() Obtain Brief information of the associated desensitization policy (returned only when Type=4).
@@ -72,7 +72,7 @@ class TagItem extends AbstractModel
     public $WorkspaceId;
 
     /**
-     * @var integer Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
+     * @var integer Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
      */
     public $Control;
 
@@ -97,17 +97,17 @@ class TagItem extends AbstractModel
     public $ModifyTime;
 
     /**
-     * @var array List of tag values. It can be empty when TagType=4 (desensitized tag).
+     * @var array List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
      */
     public $TagValues;
 
     /**
-     * @var integer Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
+     * @var integer Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
      */
     public $Type;
 
     /**
-     * @var integer Tag source type. Valid values: 1-System; 2-Custom.
+     * @var integer Tag source type. Valid values: 1 - system; 2 - custom.
      */
     public $SourceType;
 
@@ -126,14 +126,14 @@ class TagItem extends AbstractModel
      * @param string $TagName Tag name.
      * @param string $Description Tag description.
      * @param string $WorkspaceId Workspace: all - across workspaces; other values - workspace isolation.
-     * @param integer $Control Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
+     * @param integer $Control Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
      * @param string $CreateUserUin UIN of the Tencent Cloud sub-account that created the tag.
      * @param string $UpdateUserUin UIN of the Tencent Cloud sub-account that last modified the tag.
      * @param string $CreateTime Creation time (a millisecond timestamp).
      * @param string $ModifyTime Update time (a millisecond timestamp).
-     * @param array $TagValues List of tag values. It can be empty when TagType=4 (desensitized tag).
-     * @param integer $Type Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
-     * @param integer $SourceType Tag source type. Valid values: 1-System; 2-Custom.
+     * @param array $TagValues List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
+     * @param integer $Type Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
+     * @param integer $SourceType Tag source type. Valid values: 1 - system; 2 - custom.
      * @param array $SecurityTypes Security compliance type (valid only when Type=4). Valid values: PII/GDPR/HIPAA/PCI-DSS/CCPA/PDPA.
      * @param TagMaskPolicyBrief $MaskPolicy Brief information of the associated desensitization policy (returned only when Type=4).
      */

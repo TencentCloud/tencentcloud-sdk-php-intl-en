@@ -18,19 +18,19 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Brief information of the masking policy associated with the tag (Items[].MaskPolicy returned by ListTags)
+ * Brief information of the masking policy associated with the tag (MaskPolicy in Items[] returned by ListTags).
  *
- * @method string getPolicyId() Obtain Masking policy ID (used by the frontend to navigate to the masking policy details page)
- * @method void setPolicyId(string $PolicyId) Set Masking policy ID (used by the frontend to navigate to the masking policy details page)
+ * @method string getPolicyId() Obtain Masking policy ID (used by the frontend to redirect to the masking policy details page).
+ * @method void setPolicyId(string $PolicyId) Set Masking policy ID (used by the frontend to redirect to the masking policy details page).
  * @method string getPolicyName() Obtain Masking policy name.
  * @method void setPolicyName(string $PolicyName) Set Masking policy name.
- * @method string getBindTime() Obtain Time when the association was established (13-digit timestamp).
- * @method void setBindTime(string $BindTime) Set Time when the association was established (13-digit timestamp).
+ * @method string getBindTime() Obtain Time when the association was established (a 13-digit timestamp).
+ * @method void setBindTime(string $BindTime) Set Time when the association was established (a 13-digit timestamp).
  */
 class TagMaskPolicyBrief extends AbstractModel
 {
     /**
-     * @var string Masking policy ID (used by the frontend to navigate to the masking policy details page)
+     * @var string Masking policy ID (used by the frontend to redirect to the masking policy details page).
      */
     public $PolicyId;
 
@@ -40,14 +40,14 @@ class TagMaskPolicyBrief extends AbstractModel
     public $PolicyName;
 
     /**
-     * @var string Time when the association was established (13-digit timestamp).
+     * @var string Time when the association was established (a 13-digit timestamp).
      */
     public $BindTime;
 
     /**
-     * @param string $PolicyId Masking policy ID (used by the frontend to navigate to the masking policy details page)
+     * @param string $PolicyId Masking policy ID (used by the frontend to redirect to the masking policy details page).
      * @param string $PolicyName Masking policy name.
-     * @param string $BindTime Time when the association was established (13-digit timestamp).
+     * @param string $BindTime Time when the association was established (a 13-digit timestamp).
      */
     function __construct()
     {

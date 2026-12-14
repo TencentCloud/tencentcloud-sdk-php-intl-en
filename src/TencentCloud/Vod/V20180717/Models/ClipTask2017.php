@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Video editing task information. This structure is only used for tasks initiated by the 2017 version of the video editing API.
  *
- * @method string getTaskId() Obtain Video clipping task ID.
- * @method void setTaskId(string $TaskId) Set Video clipping task ID.
- * @method string getSrcFileId() Obtain Video editing task source file ID.
- * @method void setSrcFileId(string $SrcFileId) Set Video editing task source file ID.
- * @method ClipFileInfo2017 getFileInfo() Obtain Video editing output file information.
- * @method void setFileInfo(ClipFileInfo2017 $FileInfo) Set Video editing output file information.
+ * @method string getTaskId() Obtain Video editing task ID.
+ * @method void setTaskId(string $TaskId) Set Video editing task ID.
+ * @method string getSrcFileId() Obtain Source file ID of the video editing task.
+ * @method void setSrcFileId(string $SrcFileId) Set Source file ID of the video editing task.
+ * @method ClipFileInfo2017 getFileInfo() Obtain File information of the video editing output.
+ * @method void setFileInfo(ClipFileInfo2017 $FileInfo) Set File information of the video editing output.
  */
 class ClipTask2017 extends AbstractModel
 {
     /**
-     * @var string Video clipping task ID.
+     * @var string Video editing task ID.
      */
     public $TaskId;
 
     /**
-     * @var string Video editing task source file ID.
+     * @var string Source file ID of the video editing task.
      */
     public $SrcFileId;
 
     /**
-     * @var ClipFileInfo2017 Video editing output file information.
+     * @var ClipFileInfo2017 File information of the video editing output.
      */
     public $FileInfo;
 
     /**
-     * @param string $TaskId Video clipping task ID.
-     * @param string $SrcFileId Video editing task source file ID.
-     * @param ClipFileInfo2017 $FileInfo Video editing output file information.
+     * @param string $TaskId Video editing task ID.
+     * @param string $SrcFileId Source file ID of the video editing task.
+     * @param ClipFileInfo2017 $FileInfo File information of the video editing output.
      */
     function __construct()
     {

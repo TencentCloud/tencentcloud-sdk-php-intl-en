@@ -18,28 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Information of an audio/video moderation task.
+ * Information about the audio/video moderation task.
  *
  * @method string getTaskId() Obtain Task ID.
  * @method void setTaskId(string $TaskId) Set Task ID.
  * @method string getStatus() Obtain Task status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
  * @method void setStatus(string $Status) Set Task status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
- * @method string getErrCodeExt() Obtain Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
- * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method string getErrCodeExt() Obtain Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+ * @method void setErrCodeExt(string $ErrCodeExt) Set Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
  * @method string getMessage() Obtain Error message.
  * @method void setMessage(string $Message) Set Error message.
- * @method ReviewAudioVideoTaskInput getInput() Obtain Input of an audio/video moderation task.
- * @method void setInput(ReviewAudioVideoTaskInput $Input) Set Input of an audio/video moderation task.
+ * @method ReviewAudioVideoTaskInput getInput() Obtain Input of the audio/video moderation task.
+ * @method void setInput(ReviewAudioVideoTaskInput $Input) Set Input of the audio/video moderation task.
  * @method ReviewAudioVideoTaskOutput getOutput() Obtain Output of the audio/video moderation task.
  * @method void setOutput(ReviewAudioVideoTaskOutput $Output) Set Output of the audio/video moderation task.
- * @method string getSessionId() Obtain An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
- * @method void setSessionId(string $SessionId) Set An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
- * @method string getSessionContext() Obtain Source context, used to pass through user request information. The audio/video moderation completed callback will return the value of this field. Maximum length: 1000 characters.
- * @method void setSessionContext(string $SessionContext) Set Source context, used to pass through user request information. The audio/video moderation completed callback will return the value of this field. Maximum length: 1000 characters.
+ * @method string getSessionId() Obtain Deduplication identifier. If a request with the same identifier was made within the last 7 days, an error is returned for this request. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
+ * @method void setSessionId(string $SessionId) Set Deduplication identifier. If a request with the same identifier was made within the last 7 days, an error is returned for this request. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
+ * @method string getSessionContext() Obtain Source context, used to pass through user request information. The audio/video moderation completion callback returns the value of this field. The maximum length is 1,000 characters.
+ * @method void setSessionContext(string $SessionContext) Set Source context, used to pass through user request information. The audio/video moderation completion callback returns the value of this field. The maximum length is 1,000 characters.
  */
 class ReviewAudioVideoTask extends AbstractModel
 {
@@ -50,13 +50,13 @@ class ReviewAudioVideoTask extends AbstractModel
 
     /**
      * @var string Task status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
      */
     public $Status;
 
     /**
-     * @var string Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @var string Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public $ErrCodeExt;
 
@@ -66,7 +66,7 @@ class ReviewAudioVideoTask extends AbstractModel
     public $Message;
 
     /**
-     * @var ReviewAudioVideoTaskInput Input of an audio/video moderation task.
+     * @var ReviewAudioVideoTaskInput Input of the audio/video moderation task.
      */
     public $Input;
 
@@ -76,26 +76,26 @@ class ReviewAudioVideoTask extends AbstractModel
     public $Output;
 
     /**
-     * @var string An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * @var string Deduplication identifier. If a request with the same identifier was made within the last 7 days, an error is returned for this request. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
      */
     public $SessionId;
 
     /**
-     * @var string Source context, used to pass through user request information. The audio/video moderation completed callback will return the value of this field. Maximum length: 1000 characters.
+     * @var string Source context, used to pass through user request information. The audio/video moderation completion callback returns the value of this field. The maximum length is 1,000 characters.
      */
     public $SessionContext;
 
     /**
      * @param string $TaskId Task ID.
      * @param string $Status Task status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
-     * @param string $ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @param string $ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      * @param string $Message Error message.
-     * @param ReviewAudioVideoTaskInput $Input Input of an audio/video moderation task.
+     * @param ReviewAudioVideoTaskInput $Input Input of the audio/video moderation task.
      * @param ReviewAudioVideoTaskOutput $Output Output of the audio/video moderation task.
-     * @param string $SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
-     * @param string $SessionContext Source context, used to pass through user request information. The audio/video moderation completed callback will return the value of this field. Maximum length: 1000 characters.
+     * @param string $SessionId Deduplication identifier. If a request with the same identifier was made within the last 7 days, an error is returned for this request. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
+     * @param string $SessionContext Source context, used to pass through user request information. The audio/video moderation completion callback returns the value of this field. The maximum length is 1,000 characters.
      */
     function __construct()
     {

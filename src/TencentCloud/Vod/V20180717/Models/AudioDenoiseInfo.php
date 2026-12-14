@@ -20,41 +20,41 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Audio noise reduction control information
  *
- * @method string getSwitch() Obtain Audio noise reduction control switch. Available values:
-<li>ON: turn on audio noise reduction;</li>
-<li>OFF: disable audio noise reduction.</li>
- * @method void setSwitch(string $Switch) Set Audio noise reduction control switch. Available values:
-<li>ON: turn on audio noise reduction;</li>
-<li>OFF: disable audio noise reduction.</li>
- * @method string getType() Obtain Audio noise reduction type. It is valid only when the audio noise reduction control switch is ON. Available values:
-<li>normal: Normal audio noise reduction;</li>
+ * @method string getSwitch() Obtain Switch for audio noise reduction control. Valid values:
+<li>ON: Enables audio noise reduction.</li>
+<li>OFF: Disables audio noise reduction.</li>
+ * @method void setSwitch(string $Switch) Set Switch for audio noise reduction control. Valid values:
+<li>ON: Enables audio noise reduction.</li>
+<li>OFF: Disables audio noise reduction.</li>
+ * @method string getType() Obtain Audio noise reduction type. This parameter is valid only when the audio noise reduction control switch is set to ON. Valid values:
+<li>normal: Normal audio noise reduction.</li>
 Default value: normal.
- * @method void setType(string $Type) Set Audio noise reduction type. It is valid only when the audio noise reduction control switch is ON. Available values:
-<li>normal: Normal audio noise reduction;</li>
+ * @method void setType(string $Type) Set Audio noise reduction type. This parameter is valid only when the audio noise reduction control switch is set to ON. Valid values:
+<li>normal: Normal audio noise reduction.</li>
 Default value: normal.
  */
 class AudioDenoiseInfo extends AbstractModel
 {
     /**
-     * @var string Audio noise reduction control switch. Available values:
-<li>ON: turn on audio noise reduction;</li>
-<li>OFF: disable audio noise reduction.</li>
+     * @var string Switch for audio noise reduction control. Valid values:
+<li>ON: Enables audio noise reduction.</li>
+<li>OFF: Disables audio noise reduction.</li>
      */
     public $Switch;
 
     /**
-     * @var string Audio noise reduction type. It is valid only when the audio noise reduction control switch is ON. Available values:
-<li>normal: Normal audio noise reduction;</li>
+     * @var string Audio noise reduction type. This parameter is valid only when the audio noise reduction control switch is set to ON. Valid values:
+<li>normal: Normal audio noise reduction.</li>
 Default value: normal.
      */
     public $Type;
 
     /**
-     * @param string $Switch Audio noise reduction control switch. Available values:
-<li>ON: turn on audio noise reduction;</li>
-<li>OFF: disable audio noise reduction.</li>
-     * @param string $Type Audio noise reduction type. It is valid only when the audio noise reduction control switch is ON. Available values:
-<li>normal: Normal audio noise reduction;</li>
+     * @param string $Switch Switch for audio noise reduction control. Valid values:
+<li>ON: Enables audio noise reduction.</li>
+<li>OFF: Disables audio noise reduction.</li>
+     * @param string $Type Audio noise reduction type. This parameter is valid only when the audio noise reduction control switch is set to ON. Valid values:
+<li>normal: Normal audio noise reduction.</li>
 Default value: normal.
      */
     function __construct()

@@ -50,6 +50,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSourceContext(string $SourceContext) Set <p>Source context. This is used to pass user request information. The <a href="https://www.tencentcloud.com/document/product/266/7830?from_cn_redirect=1">upload completion callback</a> returns the value of this field. The maximum length is 250 characters.</p>
  * @method string getMediaStoragePath() Obtain <p>Media storage path, starting with /.<br>Only sub-apps in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> can specify a storage path.</p>
  * @method void setMediaStoragePath(string $MediaStoragePath) Set <p>Media storage path, starting with /.<br>Only sub-apps in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> can specify a storage path.</p>
+ * @method array getTags() Obtain <p>Tag.</p>
+ * @method void setTags(array $Tags) Set <p>Tag.</p>
  */
 class PullUploadRequest extends AbstractModel
 {
@@ -129,6 +131,11 @@ class PullUploadRequest extends AbstractModel
     public $MediaStoragePath;
 
     /**
+     * @var array <p>Tag.</p>
+     */
+    public $Tags;
+
+    /**
      * @param string $MediaUrl <p>Media URL to be pulled. Pulling Dash format is not currently supported (HLS is supported).<br>For supported extensions, see <a href="https://www.tencentcloud.com/document/product/266/9760?from_cn_redirect=1#.E5.AA.92.E4.BD.93.E7.B1.BB.E5.9E.8B">Media Type</a>. Please ensure the media URL can be accessed.</p>
      * @param string $MediaType <p>Media file type (extension). For supported types, see <a href="https://www.tencentcloud.com/document/product/266/9760?from_cn_redirect=1#.E5.AA.92.E4.BD.93.E7.B1.BB.E5.9E.8B">Media Type</a>.<br>If MediaType is not specified or is an empty string, the file type is automatically obtained based on MediaUrl.</p>
      * @param integer $SubAppId <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate VOD services on or after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b></p>
@@ -144,6 +151,7 @@ class PullUploadRequest extends AbstractModel
      * @param string $ExtInfo <p>Reserved field, used for special purpose.</p>
      * @param string $SourceContext <p>Source context. This is used to pass user request information. The <a href="https://www.tencentcloud.com/document/product/266/7830?from_cn_redirect=1">upload completion callback</a> returns the value of this field. The maximum length is 250 characters.</p>
      * @param string $MediaStoragePath <p>Media storage path, starting with /.<br>Only sub-apps in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> can specify a storage path.</p>
+     * @param array $Tags <p>Tag.</p>
      */
     function __construct()
     {
@@ -216,6 +224,10 @@ class PullUploadRequest extends AbstractModel
 
         if (array_key_exists("MediaStoragePath",$param) and $param["MediaStoragePath"] !== null) {
             $this->MediaStoragePath = $param["MediaStoragePath"];
+        }
+
+        if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {
+            $this->Tags = $param["Tags"];
         }
     }
 }

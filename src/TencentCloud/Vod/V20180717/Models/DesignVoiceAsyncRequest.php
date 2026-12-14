@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPrompt(string $Prompt) Set <p>Voice description.</p>
  * @method string getSubAppId() Obtain <p>VOD app ID. For customers who activate on-demand services after December 25, 2023, this field must be filled with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
  * @method void setSubAppId(string $SubAppId) Set <p>VOD app ID. For customers who activate on-demand services after December 25, 2023, this field must be filled with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
+ * @method string getModelName() Obtain <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+ * @method void setModelName(string $ModelName) Set <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
  * @method VoiceSettings getVoiceSettings() Obtain <p>Voice settings</p>
  * @method void setVoiceSettings(VoiceSettings $VoiceSettings) Set <p>Voice settings</p>
  * @method string getPreviewText() Obtain <p>Audition synthetic text, up to 500 characters</p>
@@ -46,6 +48,11 @@ class DesignVoiceAsyncRequest extends AbstractModel
      * @var string <p>VOD app ID. For customers who activate on-demand services after December 25, 2023, this field must be filled with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
      */
     public $SubAppId;
+
+    /**
+     * @var string <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     */
+    public $ModelName;
 
     /**
      * @var VoiceSettings <p>Voice settings</p>
@@ -75,6 +82,7 @@ class DesignVoiceAsyncRequest extends AbstractModel
     /**
      * @param string $Prompt <p>Voice description.</p>
      * @param string $SubAppId <p>VOD app ID. For customers who activate on-demand services after December 25, 2023, this field must be filled with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
+     * @param string $ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
      * @param VoiceSettings $VoiceSettings <p>Voice settings</p>
      * @param string $PreviewText <p>Audition synthetic text, up to 500 characters</p>
      * @param string $ExtParam <p>Extended parameters in the format of a JSON string.</p>
@@ -100,6 +108,10 @@ class DesignVoiceAsyncRequest extends AbstractModel
 
         if (array_key_exists("SubAppId",$param) and $param["SubAppId"] !== null) {
             $this->SubAppId = $param["SubAppId"];
+        }
+
+        if (array_key_exists("ModelName",$param) and $param["ModelName"] !== null) {
+            $this->ModelName = $param["ModelName"];
         }
 
         if (array_key_exists("VoiceSettings",$param) and $param["VoiceSettings"] !== null) {

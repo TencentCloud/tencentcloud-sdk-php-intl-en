@@ -18,46 +18,46 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Authentication result info involving offensive content
+ * Result information of identifying objectionable information.
  *
- * @method float getConfidence() Obtain Video identification involves scoring offensive content, with a score from 0 to 100.
- * @method void setConfidence(float $Confidence) Set Video identification involves scoring offensive content, with a score from 0 to 100.
- * @method string getSuggestion() Obtain Result suggestions for authentication involving offensive content. Value range:
+ * @method float getConfidence() Obtain Score of the video identified as involving objectionable information. The score ranges from 0 to 100.
+ * @method void setConfidence(float $Confidence) Set Score of the video identified as involving objectionable information. The score ranges from 0 to 100.
+ * @method string getSuggestion() Obtain Suggestion for the result of identifying objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
- * @method void setSuggestion(string $Suggestion) Set Result suggestions for authentication involving offensive content. Value range:
+ * @method void setSuggestion(string $Suggestion) Set Suggestion for the result of identifying objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
- * @method string getLabel() Obtain Result tag of video identification involving offensive content. Value range:
-<li>porn: Pornography.</li>
+ * @method string getLabel() Obtain Result label of the video identified as involving objectionable information. Valid values:
+<li>porn: Pornographic.</li>
 <li>sexy: Sexy.</li>
 <li>vulgar: Vulgar.</li>
-<li>intimacy: intimate behavior.</li>
- * @method void setLabel(string $Label) Set Result tag of video identification involving offensive content. Value range:
-<li>porn: Pornography.</li>
+<li>intimacy: Intimate behavior.</li>
+ * @method void setLabel(string $Label) Set Result label of the video identified as involving objectionable information. Valid values:
+<li>porn: Pornographic.</li>
 <li>sexy: Sexy.</li>
 <li>vulgar: Vulgar.</li>
-<li>intimacy: intimate behavior.</li>
- * @method array getSegmentSet() Obtain List of video segments suspected of involving offensive content.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
- * @method void setSegmentSet(array $SegmentSet) Set List of video segments suspected of involving offensive content.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
- * @method string getSegmentSetFileUrl() Obtain URL of the Segment List File that may involve offensive content. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file is not retained permanently. It will be deleted after the time point specified by SegmentSetFileUrlExpireTime is reached.)
- * @method void setSegmentSetFileUrl(string $SegmentSetFileUrl) Set URL of the Segment List File that may involve offensive content. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file is not retained permanently. It will be deleted after the time point specified by SegmentSetFileUrlExpireTime is reached.)
- * @method string getSegmentSetFileUrlExpireTime() Obtain Expiration time of the file URL for the video segment list where the video involves suspected offensive content, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
- * @method void setSegmentSetFileUrlExpireTime(string $SegmentSetFileUrlExpireTime) Set Expiration time of the file URL for the video segment list where the video involves suspected offensive content, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+<li>intimacy: Intimate behavior.</li>
+ * @method array getSegmentSet() Obtain List of video segments suspected of involving objectionable information.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
+ * @method void setSegmentSet(array $SegmentSet) Set List of video segments suspected of involving objectionable information.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
+ * @method string getSegmentSetFileUrl() Obtain URL of the file that contains the list of video segments suspected of involving objectionable information. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently. It will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
+ * @method void setSegmentSetFileUrl(string $SegmentSetFileUrl) Set URL of the file that contains the list of video segments suspected of involving objectionable information. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently. It will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
+ * @method string getSegmentSetFileUrlExpireTime() Obtain Expiration time of the URL of the file that contains the list of video segments suspected of involving objectionable information, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+ * @method void setSegmentSetFileUrlExpireTime(string $SegmentSetFileUrlExpireTime) Set Expiration time of the URL of the file that contains the list of video segments suspected of involving objectionable information, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
  */
 class AiReviewPornTaskOutput extends AbstractModel
 {
     /**
-     * @var float Video identification involves scoring offensive content, with a score from 0 to 100.
+     * @var float Score of the video identified as involving objectionable information. The score ranges from 0 to 100.
      */
     public $Confidence;
 
     /**
-     * @var string Result suggestions for authentication involving offensive content. Value range:
+     * @var string Suggestion for the result of identifying objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -65,45 +65,45 @@ class AiReviewPornTaskOutput extends AbstractModel
     public $Suggestion;
 
     /**
-     * @var string Result tag of video identification involving offensive content. Value range:
-<li>porn: Pornography.</li>
+     * @var string Result label of the video identified as involving objectionable information. Valid values:
+<li>porn: Pornographic.</li>
 <li>sexy: Sexy.</li>
 <li>vulgar: Vulgar.</li>
-<li>intimacy: intimate behavior.</li>
+<li>intimacy: Intimate behavior.</li>
      */
     public $Label;
 
     /**
-     * @var array List of video segments suspected of involving offensive content.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+     * @var array List of video segments suspected of involving objectionable information.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
      */
     public $SegmentSet;
 
     /**
-     * @var string URL of the Segment List File that may involve offensive content. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file is not retained permanently. It will be deleted after the time point specified by SegmentSetFileUrlExpireTime is reached.)
+     * @var string URL of the file that contains the list of video segments suspected of involving objectionable information. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently. It will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
      */
     public $SegmentSetFileUrl;
 
     /**
-     * @var string Expiration time of the file URL for the video segment list where the video involves suspected offensive content, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @var string Expiration time of the URL of the file that contains the list of video segments suspected of involving objectionable information, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public $SegmentSetFileUrlExpireTime;
 
     /**
-     * @param float $Confidence Video identification involves scoring offensive content, with a score from 0 to 100.
-     * @param string $Suggestion Result suggestions for authentication involving offensive content. Value range:
+     * @param float $Confidence Score of the video identified as involving objectionable information. The score ranges from 0 to 100.
+     * @param string $Suggestion Suggestion for the result of identifying objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-     * @param string $Label Result tag of video identification involving offensive content. Value range:
-<li>porn: Pornography.</li>
+     * @param string $Label Result label of the video identified as involving objectionable information. Valid values:
+<li>porn: Pornographic.</li>
 <li>sexy: Sexy.</li>
 <li>vulgar: Vulgar.</li>
-<li>intimacy: intimate behavior.</li>
-     * @param array $SegmentSet List of video segments suspected of involving offensive content.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
-     * @param string $SegmentSetFileUrl URL of the Segment List File that may involve offensive content. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file is not retained permanently. It will be deleted after the time point specified by SegmentSetFileUrlExpireTime is reached.)
-     * @param string $SegmentSetFileUrlExpireTime Expiration time of the file URL for the video segment list where the video involves suspected offensive content, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+<li>intimacy: Intimate behavior.</li>
+     * @param array $SegmentSet List of video segments suspected of involving objectionable information.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
+     * @param string $SegmentSetFileUrl URL of the file that contains the list of video segments suspected of involving objectionable information. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently. It will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
+     * @param string $SegmentSetFileUrlExpireTime Expiration time of the URL of the file that contains the list of video segments suspected of involving objectionable information, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     function __construct()
     {

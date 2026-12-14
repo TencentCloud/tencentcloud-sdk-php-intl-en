@@ -18,20 +18,28 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Additional parameters for image asynchronous processing.
+ * Extended parameters for asynchronous image processing.
  *
- * @method array getPrompts() Obtain Prompt input to the model.
- * @method void setPrompts(array $Prompts) Set Prompt input to the model.
+ * @method array getPrompts() Obtain <p>Prompt for the input model.</p>
+ * @method void setPrompts(array $Prompts) Set <p>Prompt for the input model.</p>
+ * @method ImageMaskInfo getMaskInfo() Obtain <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
+ * @method void setMaskInfo(ImageMaskInfo $MaskInfo) Set <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
  */
 class ProcessImageAsyncInputExtendedParameter extends AbstractModel
 {
     /**
-     * @var array Prompt input to the model.
+     * @var array <p>Prompt for the input model.</p>
      */
     public $Prompts;
 
     /**
-     * @param array $Prompts Prompt input to the model.
+     * @var ImageMaskInfo <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
+     */
+    public $MaskInfo;
+
+    /**
+     * @param array $Prompts <p>Prompt for the input model.</p>
+     * @param ImageMaskInfo $MaskInfo <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
      */
     function __construct()
     {
@@ -48,6 +56,11 @@ class ProcessImageAsyncInputExtendedParameter extends AbstractModel
         }
         if (array_key_exists("Prompts",$param) and $param["Prompts"] !== null) {
             $this->Prompts = $param["Prompts"];
+        }
+
+        if (array_key_exists("MaskInfo",$param) and $param["MaskInfo"] !== null) {
+            $this->MaskInfo = new ImageMaskInfo();
+            $this->MaskInfo->deserialize($param["MaskInfo"]);
         }
     }
 }

@@ -20,28 +20,28 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Screenshot output information (2017 version)
  *
- * @method integer getErrCode() Obtain Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
- * @method void setErrCode(integer $ErrCode) Set Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
- * @method integer getTimeOffset() Obtain Screenshot time, in ms.
- * @method void setTimeOffset(integer $TimeOffset) Set Screenshot time, in ms.
+ * @method integer getErrCode() Obtain Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
+ * @method void setErrCode(integer $ErrCode) Set Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
+ * @method integer getTimeOffset() Obtain The specific time point of the screenshot, in milliseconds.
+ * @method void setTimeOffset(integer $TimeOffset) Set The specific time point of the screenshot, in milliseconds.
  * @method string getUrl() Obtain Screenshot output file address.
  * @method void setUrl(string $Url) Set Screenshot output file address.
  */
 class SnapshotByTimeOffset2017 extends AbstractModel
 {
     /**
-     * @var integer Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+     * @var integer Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
      */
     public $ErrCode;
 
     /**
-     * @var integer Screenshot time, in ms.
+     * @var integer The specific time point of the screenshot, in milliseconds.
      */
     public $TimeOffset;
 
@@ -51,10 +51,10 @@ class SnapshotByTimeOffset2017 extends AbstractModel
     public $Url;
 
     /**
-     * @param integer $ErrCode Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
-     * @param integer $TimeOffset Screenshot time, in ms.
+     * @param integer $ErrCode Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
+     * @param integer $TimeOffset The specific time point of the screenshot, in milliseconds.
      * @param string $Url Screenshot output file address.
      */
     function __construct()

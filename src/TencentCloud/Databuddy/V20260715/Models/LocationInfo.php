@@ -18,52 +18,52 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Storage location details
+ * Storage location details.
  *
- * @method string getLocationName() Obtain Storage location name
- * @method void setLocationName(string $LocationName) Set Storage location name
- * @method string getLocationUri() Obtain Storage location URI
- * @method void setLocationUri(string $LocationUri) Set Storage location URI
- * @method string getComment() Obtain Storage location description
- * @method void setComment(string $Comment) Set Storage location description
- * @method array getProperties() Obtain Storage location properties
- * @method void setProperties(array $Properties) Set Storage location properties
- * @method Audit getAudit() Obtain Audit information
- * @method void setAudit(Audit $Audit) Set Audit information
+ * @method string getLocationName() Obtain Storage location name.
+ * @method void setLocationName(string $LocationName) Set Storage location name.
+ * @method string getLocationUri() Obtain Storage location URI.
+ * @method void setLocationUri(string $LocationUri) Set Storage location URI.
+ * @method string getComment() Obtain Storage location description.
+ * @method void setComment(string $Comment) Set Storage location description.
+ * @method array getProperties() Obtain Storage location attributes.
+ * @method void setProperties(array $Properties) Set Storage location attributes.
+ * @method Audit getAudit() Obtain Audit information.
+ * @method void setAudit(Audit $Audit) Set Audit information.
  */
 class LocationInfo extends AbstractModel
 {
     /**
-     * @var string Storage location name
+     * @var string Storage location name.
      */
     public $LocationName;
 
     /**
-     * @var string Storage location URI
+     * @var string Storage location URI.
      */
     public $LocationUri;
 
     /**
-     * @var string Storage location description
+     * @var string Storage location description.
      */
     public $Comment;
 
     /**
-     * @var array Storage location properties
+     * @var array Storage location attributes.
      */
     public $Properties;
 
     /**
-     * @var Audit Audit information
+     * @var Audit Audit information.
      */
     public $Audit;
 
     /**
-     * @param string $LocationName Storage location name
-     * @param string $LocationUri Storage location URI
-     * @param string $Comment Storage location description
-     * @param array $Properties Storage location properties
-     * @param Audit $Audit Audit information
+     * @param string $LocationName Storage location name.
+     * @param string $LocationUri Storage location URI.
+     * @param string $Comment Storage location description.
+     * @param array $Properties Storage location attributes.
+     * @param Audit $Audit Audit information.
      */
     function __construct()
     {

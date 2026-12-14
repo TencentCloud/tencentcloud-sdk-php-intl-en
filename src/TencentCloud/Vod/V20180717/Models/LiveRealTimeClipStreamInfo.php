@@ -18,7 +18,7 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Live streaming Instant Editing stream info
+ * Live stream real-time editing stream information
  *
  * @method string getType() Obtain Live stream type. Valid values:
 <li>Original (original stream, <b>default value</b>).</li>
@@ -26,10 +26,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setType(string $Type) Set Live stream type. Valid values:
 <li>Original (original stream, <b>default value</b>).</li>
 <li>Transcoding (transcoding stream).</li>
- * @method integer getTemplateId() Obtain Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
- * @method void setTemplateId(integer $TemplateId) Set Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
+ * @method integer getTemplateId() Obtain Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
+ * @method void setTemplateId(integer $TemplateId) Set Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
  */
 class LiveRealTimeClipStreamInfo extends AbstractModel
 {
@@ -41,8 +41,8 @@ class LiveRealTimeClipStreamInfo extends AbstractModel
     public $Type;
 
     /**
-     * @var integer Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
+     * @var integer Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
      */
     public $TemplateId;
 
@@ -50,8 +50,8 @@ class LiveRealTimeClipStreamInfo extends AbstractModel
      * @param string $Type Live stream type. Valid values:
 <li>Original (original stream, <b>default value</b>).</li>
 <li>Transcoding (transcoding stream).</li>
-     * @param integer $TemplateId Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
+     * @param integer $TemplateId Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
      */
     function __construct()
     {

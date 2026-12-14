@@ -18,60 +18,60 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * High dynamic range type control parameter.
+ * Control parameters for the HDR type.
  *
- * @method string getSwitch() Obtain HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
- * @method void setSwitch(string $Switch) Set HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
- * @method string getType() Obtain High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+ * @method string getSwitch() Obtain HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
+ * @method void setSwitch(string $Switch) Set HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
+ * @method string getType() Obtain HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
- * @method void setType(string $Type) Set High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
+ * @method void setType(string $Type) Set HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
  */
 class HDRInfo extends AbstractModel
 {
     /**
-     * @var string HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
+     * @var string HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
      */
     public $Switch;
 
     /**
-     * @var string High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+     * @var string HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
      */
     public $Type;
 
     /**
-     * @param string $Switch HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
-     * @param string $Type High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+     * @param string $Switch HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
+     * @param string $Type HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
      */
     function __construct()
     {

@@ -18,30 +18,30 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Audio-visual quality revival video control information.
+ * Audio and video remastering control information.
  *
  * @method RepairInfo getRepairInfo() Obtain Image quality restoration control parameters.
  * @method void setRepairInfo(RepairInfo $RepairInfo) Set Image quality restoration control parameters.
  * @method VideoFrameInterpolationInfo getVideoFrameInterpolationInfo() Obtain Intelligent frame interpolation control parameters.
  * @method void setVideoFrameInterpolationInfo(VideoFrameInterpolationInfo $VideoFrameInterpolationInfo) Set Intelligent frame interpolation control parameters.
- * @method SuperResolutionInfo getSuperResolutionInfo() Obtain Image super-resolution control parameters.
- * @method void setSuperResolutionInfo(SuperResolutionInfo $SuperResolutionInfo) Set Image super-resolution control parameters.
- * @method HDRInfo getHDRInfo() Obtain High dynamic range type control parameter.
- * @method void setHDRInfo(HDRInfo $HDRInfo) Set High dynamic range type control parameter.
- * @method VideoDenoiseInfo getVideoDenoiseInfo() Obtain Video noise reduction control parameters.
- * @method void setVideoDenoiseInfo(VideoDenoiseInfo $VideoDenoiseInfo) Set Video noise reduction control parameters.
+ * @method SuperResolutionInfo getSuperResolutionInfo() Obtain Frame super-resolution control parameters.
+ * @method void setSuperResolutionInfo(SuperResolutionInfo $SuperResolutionInfo) Set Frame super-resolution control parameters.
+ * @method HDRInfo getHDRInfo() Obtain HDR type control parameters.
+ * @method void setHDRInfo(HDRInfo $HDRInfo) Set HDR type control parameters.
+ * @method VideoDenoiseInfo getVideoDenoiseInfo() Obtain Video denoising control parameters.
+ * @method void setVideoDenoiseInfo(VideoDenoiseInfo $VideoDenoiseInfo) Set Video denoising control parameters.
  * @method ColorEnhanceInfo getColorInfo() Obtain Color enhancement control parameters.
  * @method void setColorInfo(ColorEnhanceInfo $ColorInfo) Set Color enhancement control parameters.
  * @method SharpEnhanceInfo getSharpInfo() Obtain Detail enhancement control parameters.
  * @method void setSharpInfo(SharpEnhanceInfo $SharpInfo) Set Detail enhancement control parameters.
  * @method FaceEnhanceInfo getFaceInfo() Obtain Face enhancement control parameters.
  * @method void setFaceInfo(FaceEnhanceInfo $FaceInfo) Set Face enhancement control parameters.
- * @method LowLightEnhanceInfo getLowLightInfo() Obtain Low-light control parameters.
- * @method void setLowLightInfo(LowLightEnhanceInfo $LowLightInfo) Set Low-light control parameters.
- * @method ScratchRepairInfo getScratchRepairInfo() Obtain Scratch removal control parameter.
- * @method void setScratchRepairInfo(ScratchRepairInfo $ScratchRepairInfo) Set Scratch removal control parameter.
- * @method ArtifactRepairInfo getArtifactRepairInfo() Obtain Artifact removal control parameter.
- * @method void setArtifactRepairInfo(ArtifactRepairInfo $ArtifactRepairInfo) Set Artifact removal control parameter.
+ * @method LowLightEnhanceInfo getLowLightInfo() Obtain Low-light enhancement control parameters.
+ * @method void setLowLightInfo(LowLightEnhanceInfo $LowLightInfo) Set Low-light enhancement control parameters.
+ * @method ScratchRepairInfo getScratchRepairInfo() Obtain Scratch removal control parameters.
+ * @method void setScratchRepairInfo(ScratchRepairInfo $ScratchRepairInfo) Set Scratch removal control parameters.
+ * @method ArtifactRepairInfo getArtifactRepairInfo() Obtain Artifact removal control parameters.
+ * @method void setArtifactRepairInfo(ArtifactRepairInfo $ArtifactRepairInfo) Set Artifact removal control parameters.
  */
 class RebuildVideoInfo extends AbstractModel
 {
@@ -56,17 +56,17 @@ class RebuildVideoInfo extends AbstractModel
     public $VideoFrameInterpolationInfo;
 
     /**
-     * @var SuperResolutionInfo Image super-resolution control parameters.
+     * @var SuperResolutionInfo Frame super-resolution control parameters.
      */
     public $SuperResolutionInfo;
 
     /**
-     * @var HDRInfo High dynamic range type control parameter.
+     * @var HDRInfo HDR type control parameters.
      */
     public $HDRInfo;
 
     /**
-     * @var VideoDenoiseInfo Video noise reduction control parameters.
+     * @var VideoDenoiseInfo Video denoising control parameters.
      */
     public $VideoDenoiseInfo;
 
@@ -86,32 +86,32 @@ class RebuildVideoInfo extends AbstractModel
     public $FaceInfo;
 
     /**
-     * @var LowLightEnhanceInfo Low-light control parameters.
+     * @var LowLightEnhanceInfo Low-light enhancement control parameters.
      */
     public $LowLightInfo;
 
     /**
-     * @var ScratchRepairInfo Scratch removal control parameter.
+     * @var ScratchRepairInfo Scratch removal control parameters.
      */
     public $ScratchRepairInfo;
 
     /**
-     * @var ArtifactRepairInfo Artifact removal control parameter.
+     * @var ArtifactRepairInfo Artifact removal control parameters.
      */
     public $ArtifactRepairInfo;
 
     /**
      * @param RepairInfo $RepairInfo Image quality restoration control parameters.
      * @param VideoFrameInterpolationInfo $VideoFrameInterpolationInfo Intelligent frame interpolation control parameters.
-     * @param SuperResolutionInfo $SuperResolutionInfo Image super-resolution control parameters.
-     * @param HDRInfo $HDRInfo High dynamic range type control parameter.
-     * @param VideoDenoiseInfo $VideoDenoiseInfo Video noise reduction control parameters.
+     * @param SuperResolutionInfo $SuperResolutionInfo Frame super-resolution control parameters.
+     * @param HDRInfo $HDRInfo HDR type control parameters.
+     * @param VideoDenoiseInfo $VideoDenoiseInfo Video denoising control parameters.
      * @param ColorEnhanceInfo $ColorInfo Color enhancement control parameters.
      * @param SharpEnhanceInfo $SharpInfo Detail enhancement control parameters.
      * @param FaceEnhanceInfo $FaceInfo Face enhancement control parameters.
-     * @param LowLightEnhanceInfo $LowLightInfo Low-light control parameters.
-     * @param ScratchRepairInfo $ScratchRepairInfo Scratch removal control parameter.
-     * @param ArtifactRepairInfo $ArtifactRepairInfo Artifact removal control parameter.
+     * @param LowLightEnhanceInfo $LowLightInfo Low-light enhancement control parameters.
+     * @param ScratchRepairInfo $ScratchRepairInfo Scratch removal control parameters.
+     * @param ArtifactRepairInfo $ArtifactRepairInfo Artifact removal control parameters.
      */
     function __construct()
     {

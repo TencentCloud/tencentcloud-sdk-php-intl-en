@@ -26,12 +26,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTagId(string $TagId) Set ID of the tag to which it belongs.
  * @method string getTagValue() Obtain Tag value content.
  * @method void setTagValue(string $TagValue) Set Tag value content.
- * @method integer getWeight() Obtain Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
- * @method void setWeight(integer $Weight) Set Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
- * @method string getCreateUserUin() Obtain UIN of the Tencent Cloud sub-account that created the tag value.
- * @method void setCreateUserUin(string $CreateUserUin) Set UIN of the Tencent Cloud sub-account that created the tag value.
- * @method string getUpdateUserUin() Obtain UIN of the Tencent Cloud sub-account that last modified the tag value.
- * @method void setUpdateUserUin(string $UpdateUserUin) Set UIN of the Tencent Cloud sub-account that last modified the tag value.
+ * @method integer getWeight() Obtain Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+ * @method void setWeight(integer $Weight) Set Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+ * @method string getCreateUserUin() Obtain UIN of the Tencent Cloud sub-account that created the tag.
+ * @method void setCreateUserUin(string $CreateUserUin) Set UIN of the Tencent Cloud sub-account that created the tag.
+ * @method string getUpdateUserUin() Obtain UIN of the Tencent Cloud sub-account that last modified the tag.
+ * @method void setUpdateUserUin(string $UpdateUserUin) Set UIN of the Tencent Cloud sub-account that last modified the tag.
  * @method string getCreateTime() Obtain Creation time (a millisecond timestamp).
  * @method void setCreateTime(string $CreateTime) Set Creation time (a millisecond timestamp).
  * @method string getModifyTime() Obtain Update time (a millisecond timestamp).
@@ -55,17 +55,17 @@ class TagValueItem extends AbstractModel
     public $TagValue;
 
     /**
-     * @var integer Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+     * @var integer Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
      */
     public $Weight;
 
     /**
-     * @var string UIN of the Tencent Cloud sub-account that created the tag value.
+     * @var string UIN of the Tencent Cloud sub-account that created the tag.
      */
     public $CreateUserUin;
 
     /**
-     * @var string UIN of the Tencent Cloud sub-account that last modified the tag value.
+     * @var string UIN of the Tencent Cloud sub-account that last modified the tag.
      */
     public $UpdateUserUin;
 
@@ -83,9 +83,9 @@ class TagValueItem extends AbstractModel
      * @param string $TagValueId Primary key ID of the tag value.
      * @param string $TagId ID of the tag to which it belongs.
      * @param string $TagValue Tag value content.
-     * @param integer $Weight Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
-     * @param string $CreateUserUin UIN of the Tencent Cloud sub-account that created the tag value.
-     * @param string $UpdateUserUin UIN of the Tencent Cloud sub-account that last modified the tag value.
+     * @param integer $Weight Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+     * @param string $CreateUserUin UIN of the Tencent Cloud sub-account that created the tag.
+     * @param string $UpdateUserUin UIN of the Tencent Cloud sub-account that last modified the tag.
      * @param string $CreateTime Creation time (a millisecond timestamp).
      * @param string $ModifyTime Update time (a millisecond timestamp).
      */

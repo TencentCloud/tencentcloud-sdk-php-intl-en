@@ -18,47 +18,47 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Video noise reduction control parameters
+ * Video denoising control parameters
  *
- * @method string getSwitch() Obtain Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
- * @method void setSwitch(string $Switch) Set Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
- * @method string getType() Obtain Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+ * @method string getSwitch() Obtain Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
+ * @method void setSwitch(string $Switch) Set Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
+ * @method string getType() Obtain Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
- * @method void setType(string $Type) Set Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+ * @method void setType(string $Type) Set Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
  */
 class VideoDenoiseInfo extends AbstractModel
 {
     /**
-     * @var string Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
+     * @var string Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
      */
     public $Switch;
 
     /**
-     * @var string Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+     * @var string Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
      */
     public $Type;
 
     /**
-     * @param string $Switch Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
-     * @param string $Type Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+     * @param string $Switch Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
+     * @param string $Type Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
      */
     function __construct()

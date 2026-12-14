@@ -18,7 +18,7 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Extended information key-value pair
+ * Extended information key-value pairs.
  *
  * @method string getKey() Obtain Key.
  * @method void setKey(string $Key) Set Key.

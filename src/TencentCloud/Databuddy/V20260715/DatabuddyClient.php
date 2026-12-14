@@ -40,6 +40,8 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
 4. The extension of `FileName` must match `FileType` (`.ipynb` ↔ `NOTEBOOK_FILE`, `.sql` ↔ `SQL_FILE`);
 5. To create a file with content, pass the content through `Storage` (for large files, use COS transfer; for small files, put the content in `Storage.Content`).
  * @method Models\CreateFolderResponse CreateFolder(Models\CreateFolderRequest $req) Create a folder
+ * @method Models\CreateLocationResponse CreateLocation(Models\CreateLocationRequest $req) This API is used to create a storage location.
+Use case: This API is used to create a new storage location in a data lake warehouse.
  * @method Models\CreateModelResponse CreateModel(Models\CreateModelRequest $req) This API is used to create a model.
  * @method Models\CreateModelVersionResponse CreateModelVersion(Models\CreateModelVersionRequest $req) This API is used to create a model version.
  * @method Models\CreateQueryResponse CreateQuery(Models\CreateQueryRequest $req) This API is used to create a SQL script.
@@ -127,6 +129,7 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\GetWorkspaceResponse GetWorkspace(Models\GetWorkspaceRequest $req) Queries the details of a workspace.
  * @method Models\GrantEntityPermissionResponse GrantEntityPermission(Models\GrantEntityPermissionRequest $req) This API is used to grant operation permissions to entities in batches.
  * @method Models\KillWorkflowRunResponse KillWorkflowRun(Models\KillWorkflowRunRequest $req) This API is used to terminate a workflow run.
+ * @method Models\ListAnalysisSpacesResponse ListAnalysisSpaces(Models\ListAnalysisSpacesRequest $req) This API is used to query the list of analysis spaces with page-based pagination. Enterprise sharing: visible to all members in the same workspace of the enterprise. The list is sorted by creation time in descending order.
  * @method Models\ListCatalogNamesResponse ListCatalogNames(Models\ListCatalogNamesRequest $req) This API is used to query the data catalog name list by page.
  * @method Models\ListCatalogsResponse ListCatalogs(Models\ListCatalogsRequest $req) This API is used to obtain a paginated list of data catalogs.
  * @method Models\ListConsoleGroupUsersResponse ListConsoleGroupUsers(Models\ListConsoleGroupUsersRequest $req) Queries the console user group member list. This API is a console-level API and is only supported in the central region: use ap-guangzhou for the Chinese site and ap-singapore for the international site. Calls from other regions will return UnsupportedRegion.
@@ -203,6 +206,10 @@ Prerequisite: The data catalog must exist.
 | `FailedOperation.FileStorageUpdateFailed` | 1030401 | Failed to write file content to storage | Try again later. If the failure persists, contact support with the RequestId. |
 | `InternalError` | 1030900 | Internal service error | Please carry the RequestId and contact support |
  * @method Models\UpdateFolderResponse UpdateFolder(Models\UpdateFolderRequest $req) Update folder (supports rename and move)
+ * @method Models\UpdateLocationResponse UpdateLocation(Models\UpdateLocationRequest $req) Modify the storage location
+Use case: Modify the name, description, or attribute information of a storage location
+Prerequisite: The storage location name must exist
+Error code: MetaLakeNotFound - The storage location does not exist.
  * @method Models\UpdateModelVersionResponse UpdateModelVersion(Models\UpdateModelVersionRequest $req) This API is used to modify model version information.
 Use case: Modify the alias or comment of a model version. Pass the corresponding fields as needed.
 Prerequisite: The model version must exist.

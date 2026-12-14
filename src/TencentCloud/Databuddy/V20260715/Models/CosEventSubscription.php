@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * COS file event subscription configuration (linkage between Location and COS bucket event delivery to CKafka)
  *
- * @method string getInstanceId() Obtain CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
- * @method void setInstanceId(string $InstanceId) Set CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
- * @method string getTopicName() Obtain CKafka topic name (required for subscription)
- * @method void setTopicName(string $TopicName) Set CKafka topic name (required for subscription)
- * @method string getRoleArn() Obtain Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
- * @method void setRoleArn(string $RoleArn) Set Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
- * @method string getRegion() Obtain Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
- * @method void setRegion(string $Region) Set Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
+ * @method string getInstanceId() Obtain CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
+ * @method void setInstanceId(string $InstanceId) Set CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
+ * @method string getTopicName() Obtain CKafka topic name (required when subscribing)
+ * @method void setTopicName(string $TopicName) Set CKafka topic name (required when subscribing)
+ * @method string getRoleArn() Obtain Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
+ * @method void setRoleArn(string $RoleArn) Set Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
+ * @method string getRegion() Obtain Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
+ * @method void setRegion(string $Region) Set Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
  */
 class CosEventSubscription extends AbstractModel
 {
     /**
-     * @var string CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
+     * @var string CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
      */
     public $InstanceId;
 
     /**
-     * @var string CKafka topic name (required for subscription)
+     * @var string CKafka topic name (required when subscribing)
      */
     public $TopicName;
 
     /**
-     * @var string Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
+     * @var string Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
      */
     public $RoleArn;
 
     /**
-     * @var string Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
+     * @var string Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
      */
     public $Region;
 
     /**
-     * @param string $InstanceId CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
-     * @param string $TopicName CKafka topic name (required for subscription)
-     * @param string $RoleArn Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
-     * @param string $Region Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
+     * @param string $InstanceId CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
+     * @param string $TopicName CKafka topic name (required when subscribing)
+     * @param string $RoleArn Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
+     * @param string $Region Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
      */
     function __construct()
     {

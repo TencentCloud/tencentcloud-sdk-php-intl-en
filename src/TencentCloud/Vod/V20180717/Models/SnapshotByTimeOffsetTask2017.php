@@ -18,21 +18,21 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Video screenshot at specified time task information. This structure is only used for tasks initiated by the 2017 SnapshotByTimeOffset API.
+ * Information about the video screenshot task at a specified time point. This structure is only used for tasks initiated by the 2017 version of the screenshot at a specified time point API.
  *
- * @method string getTaskId() Obtain Screenshot job ID.
- * @method void setTaskId(string $TaskId) Set Screenshot job ID.
+ * @method string getTaskId() Obtain Screenshot task ID.
+ * @method void setTaskId(string $TaskId) Set Screenshot task ID.
  * @method string getFileId() Obtain Screenshot file ID.
  * @method void setFileId(string $FileId) Set Screenshot file ID.
- * @method integer getDefinition() Obtain Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
- * @method void setDefinition(integer $Definition) Set Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
- * @method array getSnapshotInfoSet() Obtain Screenshot result info.
- * @method void setSnapshotInfoSet(array $SnapshotInfoSet) Set Screenshot result info.
+ * @method integer getDefinition() Obtain Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+ * @method void setDefinition(integer $Definition) Set Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+ * @method array getSnapshotInfoSet() Obtain Screenshot result information.
+ * @method void setSnapshotInfoSet(array $SnapshotInfoSet) Set Screenshot result information.
  */
 class SnapshotByTimeOffsetTask2017 extends AbstractModel
 {
     /**
-     * @var string Screenshot job ID.
+     * @var string Screenshot task ID.
      */
     public $TaskId;
 
@@ -42,20 +42,20 @@ class SnapshotByTimeOffsetTask2017 extends AbstractModel
     public $FileId;
 
     /**
-     * @var integer Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+     * @var integer Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
      */
     public $Definition;
 
     /**
-     * @var array Screenshot result info.
+     * @var array Screenshot result information.
      */
     public $SnapshotInfoSet;
 
     /**
-     * @param string $TaskId Screenshot job ID.
+     * @param string $TaskId Screenshot task ID.
      * @param string $FileId Screenshot file ID.
-     * @param integer $Definition Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-     * @param array $SnapshotInfoSet Screenshot result info.
+     * @param integer $Definition Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+     * @param array $SnapshotInfoSet Screenshot result information.
      */
     function __construct()
     {

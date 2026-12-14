@@ -18,12 +18,12 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * AIGC single-quota model.
+ * AIGC single quota model.
  *
  * @method string getModelName() Obtain <p>Model name.</p>
  * @method void setModelName(string $ModelName) Set <p>Model name.</p>
- * @method integer getQuotaLimit() Obtain <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
- * @method void setQuotaLimit(integer $QuotaLimit) Set <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
+ * @method integer getQuotaLimit() Obtain <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
+ * @method void setQuotaLimit(integer $QuotaLimit) Set <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
  * @method string getModelVersion() Obtain <p>Model version.</p>
  * @method void setModelVersion(string $ModelVersion) Set <p>Model version.</p>
  */
@@ -35,7 +35,7 @@ class AigcModelQuota extends AbstractModel
     public $ModelName;
 
     /**
-     * @var integer <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
+     * @var integer <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
      */
     public $QuotaLimit;
 
@@ -46,7 +46,7 @@ class AigcModelQuota extends AbstractModel
 
     /**
      * @param string $ModelName <p>Model name.</p>
-     * @param integer $QuotaLimit <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
+     * @param integer $QuotaLimit <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
      * @param string $ModelVersion <p>Model version.</p>
      */
     function __construct()
