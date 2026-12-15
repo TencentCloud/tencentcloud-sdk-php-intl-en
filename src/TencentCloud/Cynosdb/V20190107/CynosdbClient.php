@@ -40,7 +40,7 @@ use TencentCloud\Cynosdb\V20190107\Models as Models;
  * @method Models\CloseClusterPasswordComplexityResponse CloseClusterPasswordComplexity(Models\CloseClusterPasswordComplexityRequest $req) This API is used to disable password complexity for a cluster.
  * @method Models\CloseProxyResponse CloseProxy(Models\CloseProxyRequest $req) This API is used to shut down the database proxy service of a cluster.
  * @method Models\CloseProxyEndPointResponse CloseProxyEndPoint(Models\CloseProxyEndPointRequest $req) This API is used to close the database proxy connection address.
- * @method Models\CloseSSLResponse CloseSSL(Models\CloseSSLRequest $req) Disable SSL encryption
+ * @method Models\CloseSSLResponse CloseSSL(Models\CloseSSLRequest $req) This API is used to disable SSL encryption.
  * @method Models\CloseWanResponse CloseWan(Models\CloseWanRequest $req) This API is used to disable public network.
  * @method Models\CopyBackupToVaultResponse CopyBackupToVault(Models\CopyBackupToVaultRequest $req) Copy the backup file to the designated backup safe.
  * @method Models\CopyClusterPasswordComplexityResponse CopyClusterPasswordComplexity(Models\CopyClusterPasswordComplexityRequest $req) This API is used to copy the password complexity of a replication cluster.
@@ -142,6 +142,7 @@ use TencentCloud\Cynosdb\V20190107\Models as Models;
  * @method Models\DescribeResourcesByDealNameResponse DescribeResourcesByDealName(Models\DescribeResourcesByDealNameRequest $req) This API is used to query order associated instances.
  * @method Models\DescribeRollbackTimeRangeResponse DescribeRollbackTimeRange(Models\DescribeRollbackTimeRangeRequest $req) This API is used to query the rollback time range.
  * @method Models\DescribeSQLExecutionPlanResponse DescribeSQLExecutionPlan(Models\DescribeSQLExecutionPlanRequest $req) This API is used to query the details of a query execution plan.
+ * @method Models\DescribeSSLStatusResponse DescribeSSLStatus(Models\DescribeSSLStatusRequest $req) This API is used to query the SSL status of an instance.
  * @method Models\DescribeSaveBackupClustersResponse DescribeSaveBackupClusters(Models\DescribeSaveBackupClustersRequest $req) This API is used to query legacy backup cluster information.
  * @method Models\DescribeServerlessInstanceSpecsResponse DescribeServerlessInstanceSpecs(Models\DescribeServerlessInstanceSpecsRequest $req) Query the available specifications of a Serverless instance
  * @method Models\DescribeServerlessStrategyResponse DescribeServerlessStrategy(Models\DescribeServerlessStrategyRequest $req) Queries a serverless policy.
@@ -204,6 +205,7 @@ use TencentCloud\Cynosdb\V20190107\Models as Models;
  * @method Models\ModifyResourcePackageClustersResponse ModifyResourcePackageClusters(Models\ModifyResourcePackageClustersRequest $req) This API is used to modify the binding relationship between a resource package and clusters.
  * @method Models\ModifyResourcePackageNameResponse ModifyResourcePackageName(Models\ModifyResourcePackageNameRequest $req) This API is used to modify resource package name.
  * @method Models\ModifyResourcePackagesDeductionPriorityResponse ModifyResourcePackagesDeductionPriority(Models\ModifyResourcePackagesDeductionPriorityRequest $req) Modify the deduction priority of bound resource packages.
+ * @method Models\ModifySSLResponse ModifySSL(Models\ModifySSLRequest $req) This API is used to replace an SSL certificate.
  * @method Models\ModifyServerlessStrategyResponse ModifyServerlessStrategy(Models\ModifyServerlessStrategyRequest $req) Modify a serverless policy
  * @method Models\ModifySnapBackupCrossRegionConfigResponse ModifySnapBackupCrossRegionConfig(Models\ModifySnapBackupCrossRegionConfigRequest $req) This API is used to modify the cross-region configuration for snapshot backup of a specified cluster.
  * @method Models\ModifyVaultResponse ModifyVault(Models\ModifyVaultRequest $req) Modify the configuration of a backup safe, including the name, description, retention duration, encryption key, and lock time.
@@ -218,6 +220,7 @@ use TencentCloud\Cynosdb\V20190107\Models as Models;
  * @method Models\OpenClusterReadOnlyInstanceGroupAccessResponse OpenClusterReadOnlyInstanceGroupAccess(Models\OpenClusterReadOnlyInstanceGroupAccessRequest $req) This API is used to enable read-only instance group access.
  * @method Models\OpenClusterTransparentEncryptResponse OpenClusterTransparentEncrypt(Models\OpenClusterTransparentEncryptRequest $req) Enable transparent encryption for the cluster.
  * @method Models\OpenReadOnlyInstanceExclusiveAccessResponse OpenReadOnlyInstanceExclusiveAccess(Models\OpenReadOnlyInstanceExclusiveAccessRequest $req) This API is used to enable dedicated access groups for read-only instances.
+ * @method Models\OpenSSLResponse OpenSSL(Models\OpenSSLRequest $req) This API is used to enable SSL encryption.
  * @method Models\OpenWanResponse OpenWan(Models\OpenWanRequest $req) This API is used to enable public network access.
  * @method Models\PauseServerlessResponse PauseServerless(Models\PauseServerlessRequest $req) This API is used to suspend a serverless cluster.
  * @method Models\RefundResourcePackageResponse RefundResourcePackage(Models\RefundResourcePackageRequest $req) This API is used to refund a resource package.

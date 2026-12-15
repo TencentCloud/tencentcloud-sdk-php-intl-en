@@ -20,185 +20,101 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Acceleration domain name origin server information.
  *
- * @method string getOriginType() Obtain Origin server type. Valid values:
-<li>IP_DOMAIN: IPV4, IPV6, or DOMAIN name type origin server;</li>
-<li>COS: Tencent Cloud COS origin server;</li>
-<li>AWS_S3: AWS S3 COS origin server;</li>
-<li>ORIGIN_GROUP: origin server group type origin server;</li>
-<li>VOD: Video on Demand;</li>
-<li>SPACE: origin server uninstallation. Currently only available to the allowlist;</li>
-<li>LB: load balancing. Currently only available to the allowlist. </li>
- * @method void setOriginType(string $OriginType) Set Origin server type. Valid values:
-<li>IP_DOMAIN: IPV4, IPV6, or DOMAIN name type origin server;</li>
-<li>COS: Tencent Cloud COS origin server;</li>
-<li>AWS_S3: AWS S3 COS origin server;</li>
-<li>ORIGIN_GROUP: origin server group type origin server;</li>
-<li>VOD: Video on Demand;</li>
-<li>SPACE: origin server uninstallation. Currently only available to the allowlist;</li>
-<li>LB: load balancing. Currently only available to the allowlist. </li>
- * @method string getOrigin() Obtain Origin server address, which varies according to the value of OriginType:
-<li>When OriginType = IP_DOMAIN, this parameter should be an IPv4 address, an IPv6 address, or a domain name;</li>
-<li>When OriginType = COS, this parameter is the access domain name of the COS bucket;</li>
-<li>When OriginType = AWS_S3, this parameter should be the access domain name of the S3 bucket;</li>
-<li>When OriginType = ORIGIN_GROUP, this parameter should be the origin server group ID. If you reference an origin server group from another site, use the format {origin server group ID}@{ZoneID}. For example: og-testorigin@zone-38moq1z10wwwy;</li>
-<li>When OriginType = VOD, this parameter is the VOD application ID;</li>
-<li>When OriginType = LB, this parameter is the Cloud Load Balancer instance ID. This feature is currently only available to the allowlist. If a load balancer from another site is referenced, the format is {load balancer ID}@{ZoneID}. For example: lb-2rxpamcyqfzg@zone-38moq1z10wwwy;</li>
-<li>When OriginType = SPACE, this parameter is the origin server uninstallation space ID. This feature is currently only available to the allowlist.</li>
- * @method void setOrigin(string $Origin) Set Origin server address, which varies according to the value of OriginType:
-<li>When OriginType = IP_DOMAIN, this parameter should be an IPv4 address, an IPv6 address, or a domain name;</li>
-<li>When OriginType = COS, this parameter is the access domain name of the COS bucket;</li>
-<li>When OriginType = AWS_S3, this parameter should be the access domain name of the S3 bucket;</li>
-<li>When OriginType = ORIGIN_GROUP, this parameter should be the origin server group ID. If you reference an origin server group from another site, use the format {origin server group ID}@{ZoneID}. For example: og-testorigin@zone-38moq1z10wwwy;</li>
-<li>When OriginType = VOD, this parameter is the VOD application ID;</li>
-<li>When OriginType = LB, this parameter is the Cloud Load Balancer instance ID. This feature is currently only available to the allowlist. If a load balancer from another site is referenced, the format is {load balancer ID}@{ZoneID}. For example: lb-2rxpamcyqfzg@zone-38moq1z10wwwy;</li>
-<li>When OriginType = SPACE, this parameter is the origin server uninstallation space ID. This feature is currently only available to the allowlist.</li>
- * @method string getBackupOrigin() Obtain Secondary origin group ID. This parameter is valid only when OriginType = ORIGIN_GROUP. This field indicates the old version capability. After calling, you cannot modify the configuration in the console. If needed, submit a ticket for consultation.
- * @method void setBackupOrigin(string $BackupOrigin) Set Secondary origin group ID. This parameter is valid only when OriginType = ORIGIN_GROUP. This field indicates the old version capability. After calling, you cannot modify the configuration in the console. If needed, submit a ticket for consultation.
- * @method string getPrivateAccess() Obtain Whether access to the private object storage origin server is allowed. This parameter is valid only when the origin server type OriginType is COS or AWS_S3. Valid values:
-<li>on: Enable private authentication;</li>
-<li>off: Disable private authentication. </li>If left empty, the default value is off.
- * @method void setPrivateAccess(string $PrivateAccess) Set Whether access to the private object storage origin server is allowed. This parameter is valid only when the origin server type OriginType is COS or AWS_S3. Valid values:
-<li>on: Enable private authentication;</li>
-<li>off: Disable private authentication. </li>If left empty, the default value is off.
- * @method array getPrivateParameters() Obtain Private authentication parameter. This parameter is valid only when the origin server type is PrivateAccess = on.
- * @method void setPrivateParameters(array $PrivateParameters) Set Private authentication parameter. This parameter is valid only when the origin server type is PrivateAccess = on.
- * @method string getHostHeader() Obtain Custom origin server HOST header. This parameter is valid only when OriginType is IP_DOMAIN. For other origin server types, this parameter is not required, otherwise an error will be reported.
-When OriginType is COS or AWS_S3, the origin-pull HOST header remains the same as the origin server domain name.
-When OriginType = ORIGIN_GROUP, the origin-pull HOST header follows the configuration in the origin group. If there is no configuration, it defaults to the acceleration domain name.
-When OriginType is VOD or SPACE, no configuration is required for this header. It takes effect based on the corresponding origin server domain name.
- * @method void setHostHeader(string $HostHeader) Set Custom origin server HOST header. This parameter is valid only when OriginType is IP_DOMAIN. For other origin server types, this parameter is not required, otherwise an error will be reported.
-When OriginType is COS or AWS_S3, the origin-pull HOST header remains the same as the origin server domain name.
-When OriginType = ORIGIN_GROUP, the origin-pull HOST header follows the configuration in the origin group. If there is no configuration, it defaults to the acceleration domain name.
-When OriginType is VOD or SPACE, no configuration is required for this header. It takes effect based on the corresponding origin server domain name.
- * @method integer getVodeoSubAppId() Obtain VODEO sub-application ID. This parameter is required when OriginType is VODEO.
- * @method void setVodeoSubAppId(integer $VodeoSubAppId) Set VODEO sub-application ID. This parameter is required when OriginType is VODEO.
- * @method string getVodeoDistributionRange() Obtain VOD on EO distribution range. This parameter is required when OriginType = VODEO. Valid values: 
-<li>All: all buckets under the current application;</li> 
-<li>Bucket: a specified bucket.</li>
- * @method void setVodeoDistributionRange(string $VodeoDistributionRange) Set VOD on EO distribution range. This parameter is required when OriginType = VODEO. Valid values: 
-<li>All: all buckets under the current application;</li> 
-<li>Bucket: a specified bucket.</li>
- * @method string getVodeoBucketId() Obtain VODEO storage bucket ID. This parameter is required when OriginType is VODEO and VodeoDistributionRange is Bucket.
- * @method void setVodeoBucketId(string $VodeoBucketId) Set VODEO storage bucket ID. This parameter is required when OriginType is VODEO and VodeoDistributionRange is Bucket.
- * @method string getVodOriginScope() Obtain VOD origin-pull scope. This parameter is valid only when OriginType = VOD. Valid values: <li>all: all files in the VOD application corresponding to the current origin server;</li><li>bucket: files in a specified bucket under the VOD application corresponding to the current origin server. Specify the bucket with the VodBucketId parameter.</li>If left empty, the default value is all.
- * @method void setVodOriginScope(string $VodOriginScope) Set VOD origin-pull scope. This parameter is valid only when OriginType = VOD. Valid values: <li>all: all files in the VOD application corresponding to the current origin server;</li><li>bucket: files in a specified bucket under the VOD application corresponding to the current origin server. Specify the bucket with the VodBucketId parameter.</li>If left empty, the default value is all.
- * @method string getVodBucketId() Obtain VOD bucket ID. This parameter is required when OriginType = VOD and VodOriginScope = bucket. Data source: storage ID of a bucket under a VOD professional application.
- * @method void setVodBucketId(string $VodBucketId) Set VOD bucket ID. This parameter is required when OriginType = VOD and VodOriginScope = bucket. Data source: storage ID of a bucket under a VOD professional application.
+ * @method string getOriginType() Obtain <p>Origin server type. Valid values:</p><li>IP_DOMAIN: IPV4, IPV6, or domain name origin server;</li><li>COS: Tencent Cloud COS object storage origin server;</li><li>AWS_S3: AWS S3 object storage origin server;</li><li>ORIGIN_GROUP: Origin server group type origin server;</li><li>VOD: Video on Demand;</li><li>SPACE: Origin server offload, currently available only to allowlisted users;</li><li>LB: Load balancer, currently available only to allowlisted users.</li>
+ * @method void setOriginType(string $OriginType) Set <p>Origin server type. Valid values:</p><li>IP_DOMAIN: IPV4, IPV6, or domain name origin server;</li><li>COS: Tencent Cloud COS object storage origin server;</li><li>AWS_S3: AWS S3 object storage origin server;</li><li>ORIGIN_GROUP: Origin server group type origin server;</li><li>VOD: Video on Demand;</li><li>SPACE: Origin server offload, currently available only to allowlisted users;</li><li>LB: Load balancer, currently available only to allowlisted users.</li>
+ * @method string getOrigin() Obtain <p>Origin server address. The value varies depending on the value of OriginType:</p><li>When OriginType = IP_DOMAIN, this parameter is an IPv4, IPv6 address, or domain name;</li><li>When OriginType = COS, this parameter is the access domain name of the COS bucket;</li><li>When OriginType = AWS_S3, this parameter is the access domain name of the S3 bucket;</li><li>When OriginType = ORIGIN_GROUP, this parameter is the origin server group ID; Cross-site referencing of origin server group IDs from other sites is supported;</li><li>When OriginType = VOD, this parameter is the Video on Demand application ID;</li><li>When OriginType = LB, this parameter is the load balancer instance ID, and this feature is currently available only to allowlisted users; Cross-site referencing of load balancer instance IDs from other sites is supported;</li><li>When OriginType = SPACE, this parameter is the origin server offload space ID, and this feature is currently available only to allowlisted users.</li>
+ * @method void setOrigin(string $Origin) Set <p>Origin server address. The value varies depending on the value of OriginType:</p><li>When OriginType = IP_DOMAIN, this parameter is an IPv4, IPv6 address, or domain name;</li><li>When OriginType = COS, this parameter is the access domain name of the COS bucket;</li><li>When OriginType = AWS_S3, this parameter is the access domain name of the S3 bucket;</li><li>When OriginType = ORIGIN_GROUP, this parameter is the origin server group ID; Cross-site referencing of origin server group IDs from other sites is supported;</li><li>When OriginType = VOD, this parameter is the Video on Demand application ID;</li><li>When OriginType = LB, this parameter is the load balancer instance ID, and this feature is currently available only to allowlisted users; Cross-site referencing of load balancer instance IDs from other sites is supported;</li><li>When OriginType = SPACE, this parameter is the origin server offload space ID, and this feature is currently available only to allowlisted users.</li>
+ * @method string getBackupOrigin() Obtain <p>Backup origin server group ID. This parameter takes effect only when OriginType = ORIGIN_GROUP. This field is a legacy feature. After it is called, configuration cannot be modified in the console. To use this feature, submit a ticket for consultation.</p>
+ * @method void setBackupOrigin(string $BackupOrigin) Set <p>Backup origin server group ID. This parameter takes effect only when OriginType = ORIGIN_GROUP. This field is a legacy feature. After it is called, configuration cannot be modified in the console. To use this feature, submit a ticket for consultation.</p>
+ * @method string getPrivateAccess() Obtain <p>Specifies whether access to private object storage origin servers is allowed. This parameter takes effect only when OriginType = COS or AWS_S3. Valid values:</p><li>on: Use private authentication;</li><li>off: Do not use private authentication.</li>If this field is not specified, the default value 'off' will be used.
+ * @method void setPrivateAccess(string $PrivateAccess) Set <p>Specifies whether access to private object storage origin servers is allowed. This parameter takes effect only when OriginType = COS or AWS_S3. Valid values:</p><li>on: Use private authentication;</li><li>off: Do not use private authentication.</li>If this field is not specified, the default value 'off' will be used.
+ * @method array getPrivateParameters() Obtain <p>Private authentication parameter. This parameter takes effect only when PrivateAccess = on.</p>
+ * @method void setPrivateParameters(array $PrivateParameters) Set <p>Private authentication parameter. This parameter takes effect only when PrivateAccess = on.</p>
+ * @method string getHostHeader() Obtain <p>Custom origin-pull HOST header. This parameter takes effect only when OriginType = IP_DOMAIN. When OriginType is another origin server type, this parameter is not required and will cause an error if passed.<br>When OriginType = COS or AWS_S3, the origin-pull HOST header will be the same as the origin server domain name.<br>When OriginType = ORIGIN_GROUP, the origin-pull HOST header follows the configuration within the origin server group. If not configured, it defaults to the acceleration domain name.<br>When OriginType = VOD or SPACE, this header does not need to be configured and takes effect based on the corresponding origin-pull domain name.</p>
+ * @method void setHostHeader(string $HostHeader) Set <p>Custom origin-pull HOST header. This parameter takes effect only when OriginType = IP_DOMAIN. When OriginType is another origin server type, this parameter is not required and will cause an error if passed.<br>When OriginType = COS or AWS_S3, the origin-pull HOST header will be the same as the origin server domain name.<br>When OriginType = ORIGIN_GROUP, the origin-pull HOST header follows the configuration within the origin server group. If not configured, it defaults to the acceleration domain name.<br>When OriginType = VOD or SPACE, this header does not need to be configured and takes effect based on the corresponding origin-pull domain name.</p>
+ * @method integer getVodeoSubAppId() Obtain <p>VODEO sub-application ID. This parameter is required when OriginType = VODEO.</p>
+ * @method void setVodeoSubAppId(integer $VodeoSubAppId) Set <p>VODEO sub-application ID. This parameter is required when OriginType = VODEO.</p>
+ * @method string getVodeoDistributionRange() Obtain <p>VODEO distribution scope. This parameter is required when OriginType = VODEO. Valid values:</p><li>All: All buckets under the current application;</li> <li>Bucket: A specified bucket.</li>
+ * @method void setVodeoDistributionRange(string $VodeoDistributionRange) Set <p>VODEO distribution scope. This parameter is required when OriginType = VODEO. Valid values:</p><li>All: All buckets under the current application;</li> <li>Bucket: A specified bucket.</li>
+ * @method string getVodeoBucketId() Obtain <p>VODEO bucket ID. This parameter is required when OriginType = VODEO and VodeoDistributionRange = Bucket.</p>
+ * @method void setVodeoBucketId(string $VodeoBucketId) Set <p>VODEO bucket ID. This parameter is required when OriginType = VODEO and VodeoDistributionRange = Bucket.</p>
+ * @method string getVodOriginScope() Obtain <p>Video on Demand origin-pull scope. This parameter takes effect when OriginType = VOD. Valid values:<li>all: All files within the Video on Demand application corresponding to the current origin server;</li><li>bucket: Files within a specified bucket under the Video on Demand application corresponding to the current origin server. The bucket is specified by the parameter VodBucketId.</li>If this field is not specified, the default value 'all' will be used.</p>
+ * @method void setVodOriginScope(string $VodOriginScope) Set <p>Video on Demand origin-pull scope. This parameter takes effect when OriginType = VOD. Valid values:<li>all: All files within the Video on Demand application corresponding to the current origin server;</li><li>bucket: Files within a specified bucket under the Video on Demand application corresponding to the current origin server. The bucket is specified by the parameter VodBucketId.</li>If this field is not specified, the default value 'all' will be used.</p>
+ * @method string getVodBucketId() Obtain <p>VOD bucket ID. This parameter is required when OriginType = VOD and VodOriginScope = bucket. Data source: storage ID of the bucket under the Video on Demand professional edition application.</p>
+ * @method void setVodBucketId(string $VodBucketId) Set <p>VOD bucket ID. This parameter is required when OriginType = VOD and VodOriginScope = bucket. Data source: storage ID of the bucket under the Video on Demand professional edition application.</p>
  */
 class OriginInfo extends AbstractModel
 {
     /**
-     * @var string Origin server type. Valid values:
-<li>IP_DOMAIN: IPV4, IPV6, or DOMAIN name type origin server;</li>
-<li>COS: Tencent Cloud COS origin server;</li>
-<li>AWS_S3: AWS S3 COS origin server;</li>
-<li>ORIGIN_GROUP: origin server group type origin server;</li>
-<li>VOD: Video on Demand;</li>
-<li>SPACE: origin server uninstallation. Currently only available to the allowlist;</li>
-<li>LB: load balancing. Currently only available to the allowlist. </li>
+     * @var string <p>Origin server type. Valid values:</p><li>IP_DOMAIN: IPV4, IPV6, or domain name origin server;</li><li>COS: Tencent Cloud COS object storage origin server;</li><li>AWS_S3: AWS S3 object storage origin server;</li><li>ORIGIN_GROUP: Origin server group type origin server;</li><li>VOD: Video on Demand;</li><li>SPACE: Origin server offload, currently available only to allowlisted users;</li><li>LB: Load balancer, currently available only to allowlisted users.</li>
      */
     public $OriginType;
 
     /**
-     * @var string Origin server address, which varies according to the value of OriginType:
-<li>When OriginType = IP_DOMAIN, this parameter should be an IPv4 address, an IPv6 address, or a domain name;</li>
-<li>When OriginType = COS, this parameter is the access domain name of the COS bucket;</li>
-<li>When OriginType = AWS_S3, this parameter should be the access domain name of the S3 bucket;</li>
-<li>When OriginType = ORIGIN_GROUP, this parameter should be the origin server group ID. If you reference an origin server group from another site, use the format {origin server group ID}@{ZoneID}. For example: og-testorigin@zone-38moq1z10wwwy;</li>
-<li>When OriginType = VOD, this parameter is the VOD application ID;</li>
-<li>When OriginType = LB, this parameter is the Cloud Load Balancer instance ID. This feature is currently only available to the allowlist. If a load balancer from another site is referenced, the format is {load balancer ID}@{ZoneID}. For example: lb-2rxpamcyqfzg@zone-38moq1z10wwwy;</li>
-<li>When OriginType = SPACE, this parameter is the origin server uninstallation space ID. This feature is currently only available to the allowlist.</li>
+     * @var string <p>Origin server address. The value varies depending on the value of OriginType:</p><li>When OriginType = IP_DOMAIN, this parameter is an IPv4, IPv6 address, or domain name;</li><li>When OriginType = COS, this parameter is the access domain name of the COS bucket;</li><li>When OriginType = AWS_S3, this parameter is the access domain name of the S3 bucket;</li><li>When OriginType = ORIGIN_GROUP, this parameter is the origin server group ID; Cross-site referencing of origin server group IDs from other sites is supported;</li><li>When OriginType = VOD, this parameter is the Video on Demand application ID;</li><li>When OriginType = LB, this parameter is the load balancer instance ID, and this feature is currently available only to allowlisted users; Cross-site referencing of load balancer instance IDs from other sites is supported;</li><li>When OriginType = SPACE, this parameter is the origin server offload space ID, and this feature is currently available only to allowlisted users.</li>
      */
     public $Origin;
 
     /**
-     * @var string Secondary origin group ID. This parameter is valid only when OriginType = ORIGIN_GROUP. This field indicates the old version capability. After calling, you cannot modify the configuration in the console. If needed, submit a ticket for consultation.
+     * @var string <p>Backup origin server group ID. This parameter takes effect only when OriginType = ORIGIN_GROUP. This field is a legacy feature. After it is called, configuration cannot be modified in the console. To use this feature, submit a ticket for consultation.</p>
      */
     public $BackupOrigin;
 
     /**
-     * @var string Whether access to the private object storage origin server is allowed. This parameter is valid only when the origin server type OriginType is COS or AWS_S3. Valid values:
-<li>on: Enable private authentication;</li>
-<li>off: Disable private authentication. </li>If left empty, the default value is off.
+     * @var string <p>Specifies whether access to private object storage origin servers is allowed. This parameter takes effect only when OriginType = COS or AWS_S3. Valid values:</p><li>on: Use private authentication;</li><li>off: Do not use private authentication.</li>If this field is not specified, the default value 'off' will be used.
      */
     public $PrivateAccess;
 
     /**
-     * @var array Private authentication parameter. This parameter is valid only when the origin server type is PrivateAccess = on.
+     * @var array <p>Private authentication parameter. This parameter takes effect only when PrivateAccess = on.</p>
      */
     public $PrivateParameters;
 
     /**
-     * @var string Custom origin server HOST header. This parameter is valid only when OriginType is IP_DOMAIN. For other origin server types, this parameter is not required, otherwise an error will be reported.
-When OriginType is COS or AWS_S3, the origin-pull HOST header remains the same as the origin server domain name.
-When OriginType = ORIGIN_GROUP, the origin-pull HOST header follows the configuration in the origin group. If there is no configuration, it defaults to the acceleration domain name.
-When OriginType is VOD or SPACE, no configuration is required for this header. It takes effect based on the corresponding origin server domain name.
+     * @var string <p>Custom origin-pull HOST header. This parameter takes effect only when OriginType = IP_DOMAIN. When OriginType is another origin server type, this parameter is not required and will cause an error if passed.<br>When OriginType = COS or AWS_S3, the origin-pull HOST header will be the same as the origin server domain name.<br>When OriginType = ORIGIN_GROUP, the origin-pull HOST header follows the configuration within the origin server group. If not configured, it defaults to the acceleration domain name.<br>When OriginType = VOD or SPACE, this header does not need to be configured and takes effect based on the corresponding origin-pull domain name.</p>
      */
     public $HostHeader;
 
     /**
-     * @var integer VODEO sub-application ID. This parameter is required when OriginType is VODEO.
+     * @var integer <p>VODEO sub-application ID. This parameter is required when OriginType = VODEO.</p>
      * @deprecated
      */
     public $VodeoSubAppId;
 
     /**
-     * @var string VOD on EO distribution range. This parameter is required when OriginType = VODEO. Valid values: 
-<li>All: all buckets under the current application;</li> 
-<li>Bucket: a specified bucket.</li>
+     * @var string <p>VODEO distribution scope. This parameter is required when OriginType = VODEO. Valid values:</p><li>All: All buckets under the current application;</li> <li>Bucket: A specified bucket.</li>
      * @deprecated
      */
     public $VodeoDistributionRange;
 
     /**
-     * @var string VODEO storage bucket ID. This parameter is required when OriginType is VODEO and VodeoDistributionRange is Bucket.
+     * @var string <p>VODEO bucket ID. This parameter is required when OriginType = VODEO and VodeoDistributionRange = Bucket.</p>
      * @deprecated
      */
     public $VodeoBucketId;
 
     /**
-     * @var string VOD origin-pull scope. This parameter is valid only when OriginType = VOD. Valid values: <li>all: all files in the VOD application corresponding to the current origin server;</li><li>bucket: files in a specified bucket under the VOD application corresponding to the current origin server. Specify the bucket with the VodBucketId parameter.</li>If left empty, the default value is all.
+     * @var string <p>Video on Demand origin-pull scope. This parameter takes effect when OriginType = VOD. Valid values:<li>all: All files within the Video on Demand application corresponding to the current origin server;</li><li>bucket: Files within a specified bucket under the Video on Demand application corresponding to the current origin server. The bucket is specified by the parameter VodBucketId.</li>If this field is not specified, the default value 'all' will be used.</p>
      */
     public $VodOriginScope;
 
     /**
-     * @var string VOD bucket ID. This parameter is required when OriginType = VOD and VodOriginScope = bucket. Data source: storage ID of a bucket under a VOD professional application.
+     * @var string <p>VOD bucket ID. This parameter is required when OriginType = VOD and VodOriginScope = bucket. Data source: storage ID of the bucket under the Video on Demand professional edition application.</p>
      */
     public $VodBucketId;
 
     /**
-     * @param string $OriginType Origin server type. Valid values:
-<li>IP_DOMAIN: IPV4, IPV6, or DOMAIN name type origin server;</li>
-<li>COS: Tencent Cloud COS origin server;</li>
-<li>AWS_S3: AWS S3 COS origin server;</li>
-<li>ORIGIN_GROUP: origin server group type origin server;</li>
-<li>VOD: Video on Demand;</li>
-<li>SPACE: origin server uninstallation. Currently only available to the allowlist;</li>
-<li>LB: load balancing. Currently only available to the allowlist. </li>
-     * @param string $Origin Origin server address, which varies according to the value of OriginType:
-<li>When OriginType = IP_DOMAIN, this parameter should be an IPv4 address, an IPv6 address, or a domain name;</li>
-<li>When OriginType = COS, this parameter is the access domain name of the COS bucket;</li>
-<li>When OriginType = AWS_S3, this parameter should be the access domain name of the S3 bucket;</li>
-<li>When OriginType = ORIGIN_GROUP, this parameter should be the origin server group ID. If you reference an origin server group from another site, use the format {origin server group ID}@{ZoneID}. For example: og-testorigin@zone-38moq1z10wwwy;</li>
-<li>When OriginType = VOD, this parameter is the VOD application ID;</li>
-<li>When OriginType = LB, this parameter is the Cloud Load Balancer instance ID. This feature is currently only available to the allowlist. If a load balancer from another site is referenced, the format is {load balancer ID}@{ZoneID}. For example: lb-2rxpamcyqfzg@zone-38moq1z10wwwy;</li>
-<li>When OriginType = SPACE, this parameter is the origin server uninstallation space ID. This feature is currently only available to the allowlist.</li>
-     * @param string $BackupOrigin Secondary origin group ID. This parameter is valid only when OriginType = ORIGIN_GROUP. This field indicates the old version capability. After calling, you cannot modify the configuration in the console. If needed, submit a ticket for consultation.
-     * @param string $PrivateAccess Whether access to the private object storage origin server is allowed. This parameter is valid only when the origin server type OriginType is COS or AWS_S3. Valid values:
-<li>on: Enable private authentication;</li>
-<li>off: Disable private authentication. </li>If left empty, the default value is off.
-     * @param array $PrivateParameters Private authentication parameter. This parameter is valid only when the origin server type is PrivateAccess = on.
-     * @param string $HostHeader Custom origin server HOST header. This parameter is valid only when OriginType is IP_DOMAIN. For other origin server types, this parameter is not required, otherwise an error will be reported.
-When OriginType is COS or AWS_S3, the origin-pull HOST header remains the same as the origin server domain name.
-When OriginType = ORIGIN_GROUP, the origin-pull HOST header follows the configuration in the origin group. If there is no configuration, it defaults to the acceleration domain name.
-When OriginType is VOD or SPACE, no configuration is required for this header. It takes effect based on the corresponding origin server domain name.
-     * @param integer $VodeoSubAppId VODEO sub-application ID. This parameter is required when OriginType is VODEO.
-     * @param string $VodeoDistributionRange VOD on EO distribution range. This parameter is required when OriginType = VODEO. Valid values: 
-<li>All: all buckets under the current application;</li> 
-<li>Bucket: a specified bucket.</li>
-     * @param string $VodeoBucketId VODEO storage bucket ID. This parameter is required when OriginType is VODEO and VodeoDistributionRange is Bucket.
-     * @param string $VodOriginScope VOD origin-pull scope. This parameter is valid only when OriginType = VOD. Valid values: <li>all: all files in the VOD application corresponding to the current origin server;</li><li>bucket: files in a specified bucket under the VOD application corresponding to the current origin server. Specify the bucket with the VodBucketId parameter.</li>If left empty, the default value is all.
-     * @param string $VodBucketId VOD bucket ID. This parameter is required when OriginType = VOD and VodOriginScope = bucket. Data source: storage ID of a bucket under a VOD professional application.
+     * @param string $OriginType <p>Origin server type. Valid values:</p><li>IP_DOMAIN: IPV4, IPV6, or domain name origin server;</li><li>COS: Tencent Cloud COS object storage origin server;</li><li>AWS_S3: AWS S3 object storage origin server;</li><li>ORIGIN_GROUP: Origin server group type origin server;</li><li>VOD: Video on Demand;</li><li>SPACE: Origin server offload, currently available only to allowlisted users;</li><li>LB: Load balancer, currently available only to allowlisted users.</li>
+     * @param string $Origin <p>Origin server address. The value varies depending on the value of OriginType:</p><li>When OriginType = IP_DOMAIN, this parameter is an IPv4, IPv6 address, or domain name;</li><li>When OriginType = COS, this parameter is the access domain name of the COS bucket;</li><li>When OriginType = AWS_S3, this parameter is the access domain name of the S3 bucket;</li><li>When OriginType = ORIGIN_GROUP, this parameter is the origin server group ID; Cross-site referencing of origin server group IDs from other sites is supported;</li><li>When OriginType = VOD, this parameter is the Video on Demand application ID;</li><li>When OriginType = LB, this parameter is the load balancer instance ID, and this feature is currently available only to allowlisted users; Cross-site referencing of load balancer instance IDs from other sites is supported;</li><li>When OriginType = SPACE, this parameter is the origin server offload space ID, and this feature is currently available only to allowlisted users.</li>
+     * @param string $BackupOrigin <p>Backup origin server group ID. This parameter takes effect only when OriginType = ORIGIN_GROUP. This field is a legacy feature. After it is called, configuration cannot be modified in the console. To use this feature, submit a ticket for consultation.</p>
+     * @param string $PrivateAccess <p>Specifies whether access to private object storage origin servers is allowed. This parameter takes effect only when OriginType = COS or AWS_S3. Valid values:</p><li>on: Use private authentication;</li><li>off: Do not use private authentication.</li>If this field is not specified, the default value 'off' will be used.
+     * @param array $PrivateParameters <p>Private authentication parameter. This parameter takes effect only when PrivateAccess = on.</p>
+     * @param string $HostHeader <p>Custom origin-pull HOST header. This parameter takes effect only when OriginType = IP_DOMAIN. When OriginType is another origin server type, this parameter is not required and will cause an error if passed.<br>When OriginType = COS or AWS_S3, the origin-pull HOST header will be the same as the origin server domain name.<br>When OriginType = ORIGIN_GROUP, the origin-pull HOST header follows the configuration within the origin server group. If not configured, it defaults to the acceleration domain name.<br>When OriginType = VOD or SPACE, this header does not need to be configured and takes effect based on the corresponding origin-pull domain name.</p>
+     * @param integer $VodeoSubAppId <p>VODEO sub-application ID. This parameter is required when OriginType = VODEO.</p>
+     * @param string $VodeoDistributionRange <p>VODEO distribution scope. This parameter is required when OriginType = VODEO. Valid values:</p><li>All: All buckets under the current application;</li> <li>Bucket: A specified bucket.</li>
+     * @param string $VodeoBucketId <p>VODEO bucket ID. This parameter is required when OriginType = VODEO and VodeoDistributionRange = Bucket.</p>
+     * @param string $VodOriginScope <p>Video on Demand origin-pull scope. This parameter takes effect when OriginType = VOD. Valid values:<li>all: All files within the Video on Demand application corresponding to the current origin server;</li><li>bucket: Files within a specified bucket under the Video on Demand application corresponding to the current origin server. The bucket is specified by the parameter VodBucketId.</li>If this field is not specified, the default value 'all' will be used.</p>
+     * @param string $VodBucketId <p>VOD bucket ID. This parameter is required when OriginType = VOD and VodOriginScope = bucket. Data source: storage ID of the bucket under the Video on Demand professional edition application.</p>
      */
     function __construct()
     {
