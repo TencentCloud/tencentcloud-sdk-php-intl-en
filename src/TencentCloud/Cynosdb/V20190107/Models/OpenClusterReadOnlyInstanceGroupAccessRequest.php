@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * OpenClusterReadOnlyInstanceGroupAccess request structure.
  *
- * @method string getClusterId() Obtain Cluster ID
- * @method void setClusterId(string $ClusterId) Set Cluster ID
- * @method string getPort() Obtain Port.
- * @method void setPort(string $Port) Set Port.
- * @method array getSecurityGroupIds() Obtain Security group ID
- * @method void setSecurityGroupIds(array $SecurityGroupIds) Set Security group ID
+ * @method string getClusterId() Obtain <p>Cluster ID.</p>
+ * @method void setClusterId(string $ClusterId) Set <p>Cluster ID.</p>
+ * @method string getPort() Obtain <p>Port.</p>
+ * @method void setPort(string $Port) Set <p>Port.</p>
+ * @method array getSecurityGroupIds() Obtain <p>Security group ID.</p>
+ * @method void setSecurityGroupIds(array $SecurityGroupIds) Set <p>Security group ID.</p>
  */
 class OpenClusterReadOnlyInstanceGroupAccessRequest extends AbstractModel
 {
     /**
-     * @var string Cluster ID
+     * @var string <p>Cluster ID.</p>
      */
     public $ClusterId;
 
     /**
-     * @var string Port.
+     * @var string <p>Port.</p>
      */
     public $Port;
 
     /**
-     * @var array Security group ID
+     * @var array <p>Security group ID.</p>
      */
     public $SecurityGroupIds;
 
     /**
-     * @param string $ClusterId Cluster ID
-     * @param string $Port Port.
-     * @param array $SecurityGroupIds Security group ID
+     * @param string $ClusterId <p>Cluster ID.</p>
+     * @param string $Port <p>Port.</p>
+     * @param array $SecurityGroupIds <p>Security group ID.</p>
      */
     function __construct()
     {

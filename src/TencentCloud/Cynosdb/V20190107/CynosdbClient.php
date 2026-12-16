@@ -56,6 +56,7 @@ use TencentCloud\Cynosdb\V20190107\Models as Models;
  * @method Models\CreateParamTemplateResponse CreateParamTemplate(Models\CreateParamTemplateRequest $req) This API is used to create a parameter template.
  * @method Models\CreateProxyResponse CreateProxy(Models\CreateProxyRequest $req) This API is used to enable the database proxy for a cluster.
  * @method Models\CreateProxyEndPointResponse CreateProxyEndPoint(Models\CreateProxyEndPointRequest $req) This API is used to create a database proxy connection point.
+ * @method Models\CreateProxyEndPointsResponse CreateProxyEndPoints(Models\CreateProxyEndPointsRequest $req) This API is used to create database proxy connection points in batches.
  * @method Models\CreateResourcePackageResponse CreateResourcePackage(Models\CreateResourcePackageRequest $req) This API is used to create a resource package.
  * @method Models\CreateVaultResponse CreateVault(Models\CreateVaultRequest $req) This API is used to create a backup vault.
  * @method Models\DeleteAccountsResponse DeleteAccounts(Models\DeleteAccountsRequest $req) This API is used to delete user accounts.
@@ -106,6 +107,7 @@ use TencentCloud\Cynosdb\V20190107\Models as Models;
  * @method Models\DescribeInstanceDetailResponse DescribeInstanceDetail(Models\DescribeInstanceDetailRequest $req) This API is used to query instance details.
  * @method Models\DescribeInstanceErrorLogsResponse DescribeInstanceErrorLogs(Models\DescribeInstanceErrorLogsRequest $req) This API is used to query the list of instance error logs.
  * @method Models\DescribeInstanceParamsResponse DescribeInstanceParams(Models\DescribeInstanceParamsRequest $req) This API is used to query the instance parameter list.
+ * @method Models\DescribeInstanceServerlessQuotaResponse DescribeInstanceServerlessQuota(Models\DescribeInstanceServerlessQuotaRequest $req) This API is used to query the serverless elastic configuration of a cluster.
  * @method Models\DescribeInstanceSlowQueriesResponse DescribeInstanceSlowQueries(Models\DescribeInstanceSlowQueriesRequest $req) This API is used to query the slow log details of an instance. Subject to platform return size limits, return results may be truncated if they are too large.
  * @method Models\DescribeInstanceSpecsResponse DescribeInstanceSpecs(Models\DescribeInstanceSpecsRequest $req) This API is used to query the instance specifications available for purchase on the purchase page.
  * @method Models\DescribeInstanceSpecsByOperationTypeResponse DescribeInstanceSpecsByOperationType(Models\DescribeInstanceSpecsByOperationTypeRequest $req) Query instance specifications according to the operation type.
@@ -238,6 +240,7 @@ use TencentCloud\Cynosdb\V20190107\Models as Models;
  * @method Models\RollbackToNewClusterResponse RollbackToNewCluster(Models\RollbackToNewClusterRequest $req) This API is used to roll back to a new cluster.
  * @method Models\SearchClusterDatabasesResponse SearchClusterDatabases(Models\SearchClusterDatabasesRequest $req) This API is used to search the cluster database list.
  * @method Models\SearchClusterTablesResponse SearchClusterTables(Models\SearchClusterTablesRequest $req) This API is used to search the cluster data table list.
+ * @method Models\SetInstanceServerlessQuotaResponse SetInstanceServerlessQuota(Models\SetInstanceServerlessQuotaRequest $req) This API is used to convert a standard cluster into a Serverless cluster.
  * @method Models\SetLibraDBClusterRenewFlagResponse SetLibraDBClusterRenewFlag(Models\SetLibraDBClusterRenewFlagRequest $req) Set whether to renew a TDSQL-C analysis cluster
  * @method Models\SetRenewFlagResponse SetRenewFlag(Models\SetRenewFlagRequest $req) This API is used to set the auto-renewal feature of an instance.
  * @method Models\StartCLSDeliveryResponse StartCLSDelivery(Models\StartCLSDeliveryRequest $req) This API is used to enable log delivery.

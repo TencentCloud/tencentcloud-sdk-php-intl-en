@@ -140,6 +140,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setGdnId(string $GdnId) Set <p>Global database unique ID</p>
  * @method string getRealZone() Obtain <p>Current instance availability zone</p>
  * @method void setRealZone(string $RealZone) Set <p>Current instance availability zone</p>
+ * @method InstanceServerlessQuotaInfo getServerlessQuotaInfo() Obtain <p>Serverless elastic information of the instance.</p>
+ * @method void setServerlessQuotaInfo(InstanceServerlessQuotaInfo $ServerlessQuotaInfo) Set <p>Serverless elastic information of the instance.</p>
  */
 class CynosdbInstance extends AbstractModel
 {
@@ -444,6 +446,11 @@ class CynosdbInstance extends AbstractModel
     public $RealZone;
 
     /**
+     * @var InstanceServerlessQuotaInfo <p>Serverless elastic information of the instance.</p>
+     */
+    public $ServerlessQuotaInfo;
+
+    /**
      * @param string $Uin <p>User Uin.</p>
      * @param integer $AppId <p>User AppId</p>
      * @param string $ClusterId <p>Cluster ID.</p>
@@ -504,6 +511,7 @@ class CynosdbInstance extends AbstractModel
      * @param array $NodeList <p>libradb node information</p>
      * @param string $GdnId <p>Global database unique ID</p>
      * @param string $RealZone <p>Current instance availability zone</p>
+     * @param InstanceServerlessQuotaInfo $ServerlessQuotaInfo <p>Serverless elastic information of the instance.</p>
      */
     function __construct()
     {
@@ -777,6 +785,11 @@ class CynosdbInstance extends AbstractModel
 
         if (array_key_exists("RealZone",$param) and $param["RealZone"] !== null) {
             $this->RealZone = $param["RealZone"];
+        }
+
+        if (array_key_exists("ServerlessQuotaInfo",$param) and $param["ServerlessQuotaInfo"] !== null) {
+            $this->ServerlessQuotaInfo = new InstanceServerlessQuotaInfo();
+            $this->ServerlessQuotaInfo->deserialize($param["ServerlessQuotaInfo"]);
         }
     }
 }

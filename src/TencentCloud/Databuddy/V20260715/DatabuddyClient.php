@@ -23,7 +23,7 @@ use TencentCloud\Common\Credential;
 use TencentCloud\Databuddy\V20260715\Models as Models;
 
 /**
- * @method Models\AddConsoleUsersResponse AddConsoleUsers(Models\AddConsoleUsersRequest $req) This API is used to add a console user. This is a console-level API and can only be called in the central region: for the China site, pass in `ap-guangzhou`; for the international site, pass in `ap-singapore`. Calling this API in other regions will return `UnsupportedRegion`.
+ * @method Models\AddConsoleUsersResponse AddConsoleUsers(Models\AddConsoleUsersRequest $req) This API is used to add a console user. It is a console-level API and can only be called in the central region: pass in ap-guangzhou for the China site and ap-singapore for the international site. If it is called in other regions, UnsupportedRegion will be returned.
  * @method Models\AddWorkspaceGroupsResponse AddWorkspaceGroups(Models\AddWorkspaceGroupsRequest $req) This API is used to add a workspace user group.
  * @method Models\AddWorkspaceUsersResponse AddWorkspaceUsers(Models\AddWorkspaceUsersRequest $req) This API is used to create user groups.
  * @method Models\BatchAttachAssetTagResponse BatchAttachAssetTag(Models\BatchAttachAssetTagRequest $req) This API is used to tag multiple assets in batches, process them independently by asset dimension, and support simultaneous updates of asset-level tags and field-level tags.

@@ -20,90 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RollBackCluster request structure.
  *
- * @method string getClusterId() Obtain Cluster ID
- * @method void setClusterId(string $ClusterId) Set Cluster ID
- * @method string getRollbackStrategy() Obtain Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
- * @method void setRollbackStrategy(string $RollbackStrategy) Set Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
- * @method integer getRollbackId() Obtain Backup file ID.
-Required when the rollback policy is rollback by backup file.
- * @method void setRollbackId(integer $RollbackId) Set Backup file ID.
-Required when the rollback policy is rollback by backup file.
- * @method string getExpectTime() Obtain Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
- * @method void setExpectTime(string $ExpectTime) Set Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
- * @method integer getExpectTimeThresh() Obtain Expected threshold (abandoned)
- * @method void setExpectTimeThresh(integer $ExpectTimeThresh) Set Expected threshold (abandoned)
- * @method array getRollbackDatabases() Obtain Database list for rollback
- * @method void setRollbackDatabases(array $RollbackDatabases) Set Database list for rollback
- * @method array getRollbackTables() Obtain List of rollback database tables
- * @method void setRollbackTables(array $RollbackTables) Set List of rollback database tables
- * @method string getRollbackMode() Obtain Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
- * @method void setRollbackMode(string $RollbackMode) Set Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
- * @method string getVaultId() Obtain Safe id
- * @method void setVaultId(string $VaultId) Set Safe id
+ * @method string getClusterId() Obtain <p>Cluster ID.</p>
+ * @method void setClusterId(string $ClusterId) Set <p>Cluster ID.</p>
+ * @method string getRollbackStrategy() Obtain <p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
+ * @method void setRollbackStrategy(string $RollbackStrategy) Set <p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
+ * @method integer getRollbackId() Obtain <p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
+ * @method void setRollbackId(integer $RollbackId) Set <p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
+ * @method string getExpectTime() Obtain <p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
+ * @method void setExpectTime(string $ExpectTime) Set <p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
+ * @method integer getExpectTimeThresh() Obtain <p>Expected threshold (deprecated).</p>
+ * @method void setExpectTimeThresh(integer $ExpectTimeThresh) Set <p>Expected threshold (deprecated).</p>
+ * @method array getRollbackDatabases() Obtain <p>List of databases to roll back</p>
+ * @method void setRollbackDatabases(array $RollbackDatabases) Set <p>List of databases to roll back</p>
+ * @method array getRollbackTables() Obtain <p>List of database tables to roll back</p>
+ * @method void setRollbackTables(array $RollbackTables) Set <p>List of database tables to roll back</p>
+ * @method string getRollbackMode() Obtain <p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
+ * @method void setRollbackMode(string $RollbackMode) Set <p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
+ * @method string getVaultId() Obtain <p>Vault id</p>
+ * @method void setVaultId(string $VaultId) Set <p>Vault id</p>
  */
 class RollBackClusterRequest extends AbstractModel
 {
     /**
-     * @var string Cluster ID
+     * @var string <p>Cluster ID.</p>
      */
     public $ClusterId;
 
     /**
-     * @var string Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
+     * @var string <p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
      */
     public $RollbackStrategy;
 
     /**
-     * @var integer Backup file ID.
-Required when the rollback policy is rollback by backup file.
+     * @var integer <p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
      */
     public $RollbackId;
 
     /**
-     * @var string Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
+     * @var string <p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
      */
     public $ExpectTime;
 
     /**
-     * @var integer Expected threshold (abandoned)
+     * @var integer <p>Expected threshold (deprecated).</p>
      */
     public $ExpectTimeThresh;
 
     /**
-     * @var array Database list for rollback
+     * @var array <p>List of databases to roll back</p>
      */
     public $RollbackDatabases;
 
     /**
-     * @var array List of rollback database tables
+     * @var array <p>List of database tables to roll back</p>
      */
     public $RollbackTables;
 
     /**
-     * @var string Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
+     * @var string <p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
      */
     public $RollbackMode;
 
     /**
-     * @var string Safe id
+     * @var string <p>Vault id</p>
      */
     public $VaultId;
 
     /**
-     * @param string $ClusterId Cluster ID
-     * @param string $RollbackStrategy Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
-     * @param integer $RollbackId Backup file ID.
-Required when the rollback policy is rollback by backup file.
-     * @param string $ExpectTime Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
-     * @param integer $ExpectTimeThresh Expected threshold (abandoned)
-     * @param array $RollbackDatabases Database list for rollback
-     * @param array $RollbackTables List of rollback database tables
-     * @param string $RollbackMode Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
-     * @param string $VaultId Safe id
+     * @param string $ClusterId <p>Cluster ID.</p>
+     * @param string $RollbackStrategy <p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
+     * @param integer $RollbackId <p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
+     * @param string $ExpectTime <p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
+     * @param integer $ExpectTimeThresh <p>Expected threshold (deprecated).</p>
+     * @param array $RollbackDatabases <p>List of databases to roll back</p>
+     * @param array $RollbackTables <p>List of database tables to roll back</p>
+     * @param string $RollbackMode <p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
+     * @param string $VaultId <p>Vault id</p>
      */
     function __construct()
     {

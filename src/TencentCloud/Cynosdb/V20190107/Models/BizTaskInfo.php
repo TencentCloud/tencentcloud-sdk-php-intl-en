@@ -52,8 +52,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOperator(string $Operator) Set <p>Operator uin</p>
  * @method string getOutput() Obtain <p>Task output information</p>
  * @method void setOutput(string $Output) Set <p>Task output information</p>
- * @method string getStatus() Obtain <p>Task status.</p>
- * @method void setStatus(string $Status) Set <p>Task status.</p>
+ * @method string getStatus() Obtain <p>Task status</p><p>Valid values:</p><ul><li>waiting: Waiting for execution</li><li>processing: In progress</li><li>success: Succeeded</li><li>fail: Failed</li><li>paused: Paused (existing task status)</li><li>undoing: Rolling back</li><li>undoed: Rolled back</li></ul>
+ * @method void setStatus(string $Status) Set <p>Task status</p><p>Valid values:</p><ul><li>waiting: Waiting for execution</li><li>processing: In progress</li><li>success: Succeeded</li><li>fail: Failed</li><li>paused: Paused (existing task status)</li><li>undoing: Rolling back</li><li>undoed: Rolled back</li></ul>
  * @method string getTaskType() Obtain <p>Task type</p>
  * @method void setTaskType(string $TaskType) Set <p>Task type</p>
  * @method integer getTriggerTaskId() Obtain <p>ID of the parent task that triggers this task</p>
@@ -187,7 +187,7 @@ class BizTaskInfo extends AbstractModel
     public $Output;
 
     /**
-     * @var string <p>Task status.</p>
+     * @var string <p>Task status</p><p>Valid values:</p><ul><li>waiting: Waiting for execution</li><li>processing: In progress</li><li>success: Succeeded</li><li>fail: Failed</li><li>paused: Paused (existing task status)</li><li>undoing: Rolling back</li><li>undoed: Rolled back</li></ul>
      */
     public $Status;
 
@@ -329,7 +329,7 @@ class BizTaskInfo extends AbstractModel
      * @param string $ObjectType <p>Task operation object type</p>
      * @param string $Operator <p>Operator uin</p>
      * @param string $Output <p>Task output information</p>
-     * @param string $Status <p>Task status.</p>
+     * @param string $Status <p>Task status</p><p>Valid values:</p><ul><li>waiting: Waiting for execution</li><li>processing: In progress</li><li>success: Succeeded</li><li>fail: Failed</li><li>paused: Paused (existing task status)</li><li>undoing: Rolling back</li><li>undoed: Rolled back</li></ul>
      * @param string $TaskType <p>Task type</p>
      * @param integer $TriggerTaskId <p>ID of the parent task that triggers this task</p>
      * @param string $UpdateTime <p>Update time.</p>

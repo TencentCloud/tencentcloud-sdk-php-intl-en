@@ -20,34 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * User host permission
  *
- * @method string getDbUserName() Obtain Authorized user
- * @method void setDbUserName(string $DbUserName) Set Authorized user
- * @method string getDbHost() Obtain Client IP
- * @method void setDbHost(string $DbHost) Set Client IP
- * @method string getDbPrivilege() Obtain User permission
- * @method void setDbPrivilege(string $DbPrivilege) Set User permission
+ * @method string getDbUserName() Obtain <p>Authorized user.</p>
+ * @method void setDbUserName(string $DbUserName) Set <p>Authorized user.</p>
+ * @method string getDbHost() Obtain <p>Client ip.</p>
+ * @method void setDbHost(string $DbHost) Set <p>Client ip.</p>
+ * @method string getDbPrivilege() Obtain <p>User permission.</p>
+ * @method void setDbPrivilege(string $DbPrivilege) Set <p>User permission.</p>
+ * @method array getPrivilegeList() Obtain <p>List of permission details.</p>
+ * @method void setPrivilegeList(array $PrivilegeList) Set <p>List of permission details.</p>
  */
 class UserHostPrivilege extends AbstractModel
 {
     /**
-     * @var string Authorized user
+     * @var string <p>Authorized user.</p>
      */
     public $DbUserName;
 
     /**
-     * @var string Client IP
+     * @var string <p>Client ip.</p>
      */
     public $DbHost;
 
     /**
-     * @var string User permission
+     * @var string <p>User permission.</p>
      */
     public $DbPrivilege;
 
     /**
-     * @param string $DbUserName Authorized user
-     * @param string $DbHost Client IP
-     * @param string $DbPrivilege User permission
+     * @var array <p>List of permission details.</p>
+     */
+    public $PrivilegeList;
+
+    /**
+     * @param string $DbUserName <p>Authorized user.</p>
+     * @param string $DbHost <p>Client ip.</p>
+     * @param string $DbPrivilege <p>User permission.</p>
+     * @param array $PrivilegeList <p>List of permission details.</p>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class UserHostPrivilege extends AbstractModel
 
         if (array_key_exists("DbPrivilege",$param) and $param["DbPrivilege"] !== null) {
             $this->DbPrivilege = $param["DbPrivilege"];
+        }
+
+        if (array_key_exists("PrivilegeList",$param) and $param["PrivilegeList"] !== null) {
+            $this->PrivilegeList = $param["PrivilegeList"];
         }
     }
 }

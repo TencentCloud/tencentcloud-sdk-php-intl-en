@@ -142,6 +142,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setStorageOverUse(string $StorageOverUse) Set <p>Exceed limit enabled status</p><p>Enumeration value:</p><ul><li>yes: Exceed limit enabled</li><li>no: Exceed limit disabled</li></ul><p>Default value: no</p>
  * @method string getStorageAutoExpand() Obtain <p>Auto-scaling enabled status</p><p>Enumeration value:</p><ul><li>yes: On</li><li>no: Off</li></ul><p>Default value: no</p>
  * @method void setStorageAutoExpand(string $StorageAutoExpand) Set <p>Auto-scaling enabled status</p><p>Enumeration value:</p><ul><li>yes: On</li><li>no: Off</li></ul><p>Default value: no</p>
+ * @method boolean getIsInInstantRollbackChain() Obtain <p>Indicates whether the instance is in the second-level rollback link.</p>
+ * @method void setIsInInstantRollbackChain(boolean $IsInInstantRollbackChain) Set <p>Indicates whether the instance is in the second-level rollback link.</p>
  */
 class CynosdbClusterDetail extends AbstractModel
 {
@@ -451,6 +453,11 @@ class CynosdbClusterDetail extends AbstractModel
     public $StorageAutoExpand;
 
     /**
+     * @var boolean <p>Indicates whether the instance is in the second-level rollback link.</p>
+     */
+    public $IsInInstantRollbackChain;
+
+    /**
      * @param string $ClusterId <p>Cluster ID.</p>
      * @param string $ClusterName <p>Cluster name.</p>
      * @param string $Region <p>Region.</p>
@@ -512,6 +519,7 @@ class CynosdbClusterDetail extends AbstractModel
      * @param string $RealZone <p>Current instance availability zone</p>
      * @param string $StorageOverUse <p>Exceed limit enabled status</p><p>Enumeration value:</p><ul><li>yes: Exceed limit enabled</li><li>no: Exceed limit disabled</li></ul><p>Default value: no</p>
      * @param string $StorageAutoExpand <p>Auto-scaling enabled status</p><p>Enumeration value:</p><ul><li>yes: On</li><li>no: Off</li></ul><p>Default value: no</p>
+     * @param boolean $IsInInstantRollbackChain <p>Indicates whether the instance is in the second-level rollback link.</p>
      */
     function __construct()
     {
@@ -799,6 +807,10 @@ class CynosdbClusterDetail extends AbstractModel
 
         if (array_key_exists("StorageAutoExpand",$param) and $param["StorageAutoExpand"] !== null) {
             $this->StorageAutoExpand = $param["StorageAutoExpand"];
+        }
+
+        if (array_key_exists("IsInInstantRollbackChain",$param) and $param["IsInInstantRollbackChain"] !== null) {
+            $this->IsInInstantRollbackChain = $param["IsInInstantRollbackChain"];
         }
     }
 }

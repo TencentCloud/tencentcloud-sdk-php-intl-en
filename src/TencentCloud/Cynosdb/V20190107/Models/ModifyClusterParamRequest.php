@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyClusterParam request structure.
  *
- * @method string getClusterId() Obtain Cluster ID
- * @method void setClusterId(string $ClusterId) Set Cluster ID
- * @method array getParamList() Obtain List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the old value and is not validated.
- * @method void setParamList(array $ParamList) Set List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the old value and is not validated.
- * @method string getIsInMaintainPeriod() Obtain Execute during the maintenance period - yes, immediate execution - no
- * @method void setIsInMaintainPeriod(string $IsInMaintainPeriod) Set Execute during the maintenance period - yes, immediate execution - no
+ * @method string getClusterId() Obtain <p>Cluster ID.</p>
+ * @method void setClusterId(string $ClusterId) Set <p>Cluster ID.</p>
+ * @method array getParamList() Obtain <p>List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the previous value and is not verified.</p>
+ * @method void setParamList(array $ParamList) Set <p>List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the previous value and is not verified.</p>
+ * @method string getIsInMaintainPeriod() Obtain <p>Whether to execute during the maintenance window. yes: execute during the maintenance window; no: execute immediately.</p>
+ * @method void setIsInMaintainPeriod(string $IsInMaintainPeriod) Set <p>Whether to execute during the maintenance window. yes: execute during the maintenance window; no: execute immediately.</p>
  */
 class ModifyClusterParamRequest extends AbstractModel
 {
     /**
-     * @var string Cluster ID
+     * @var string <p>Cluster ID.</p>
      */
     public $ClusterId;
 
     /**
-     * @var array List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the old value and is not validated.
+     * @var array <p>List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the previous value and is not verified.</p>
      */
     public $ParamList;
 
     /**
-     * @var string Execute during the maintenance period - yes, immediate execution - no
+     * @var string <p>Whether to execute during the maintenance window. yes: execute during the maintenance window; no: execute immediately.</p>
      */
     public $IsInMaintainPeriod;
 
     /**
-     * @param string $ClusterId Cluster ID
-     * @param array $ParamList List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the old value and is not validated.
-     * @param string $IsInMaintainPeriod Execute during the maintenance period - yes, immediate execution - no
+     * @param string $ClusterId <p>Cluster ID.</p>
+     * @param array $ParamList <p>List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the previous value and is not verified.</p>
+     * @param string $IsInMaintainPeriod <p>Whether to execute during the maintenance window. yes: execute during the maintenance window; no: execute immediately.</p>
      */
     function __construct()
     {

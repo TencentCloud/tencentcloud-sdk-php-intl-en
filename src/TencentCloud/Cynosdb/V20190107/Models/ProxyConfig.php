@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDescription(string $Description) Set <p>Description</p>
  * @method array getProxyZones() Obtain <p>Database node information (this parameter is used in combination with ProxyCount; either one is required as input)</p>
  * @method void setProxyZones(array $ProxyZones) Set <p>Database node information (this parameter is used in combination with ProxyCount; either one is required as input)</p>
+ * @method string getProxyVersion() Obtain <p>proxy version</p>
+ * @method void setProxyVersion(string $ProxyVersion) Set <p>proxy version</p>
  */
 class ProxyConfig extends AbstractModel
 {
@@ -81,6 +83,11 @@ class ProxyConfig extends AbstractModel
     public $ProxyZones;
 
     /**
+     * @var string <p>proxy version</p>
+     */
+    public $ProxyVersion;
+
+    /**
      * @param integer $ProxyCount <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
      * @param integer $Cpu <p>cpu cores.</p>
      * @param integer $Mem <p>memory</p>
@@ -89,6 +96,7 @@ class ProxyConfig extends AbstractModel
      * @param integer $ConnectionPoolTimeOut <p>Connection pool threshold: measurement unit (seconds)</p>
      * @param string $Description <p>Description</p>
      * @param array $ProxyZones <p>Database node information (this parameter is used in combination with ProxyCount; either one is required as input)</p>
+     * @param string $ProxyVersion <p>proxy version</p>
      */
     function __construct()
     {
@@ -138,6 +146,10 @@ class ProxyConfig extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->ProxyZones, $obj);
             }
+        }
+
+        if (array_key_exists("ProxyVersion",$param) and $param["ProxyVersion"] !== null) {
+            $this->ProxyVersion = $param["ProxyVersion"];
         }
     }
 }

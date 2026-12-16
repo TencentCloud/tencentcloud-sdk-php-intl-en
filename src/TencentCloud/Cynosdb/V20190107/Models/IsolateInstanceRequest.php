@@ -20,58 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * IsolateInstance request structure.
  *
- * @method string getClusterId() Obtain Cluster ID
- * @method void setClusterId(string $ClusterId) Set Cluster ID
- * @method array getInstanceIdList() Obtain Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
- * @method void setInstanceIdList(array $InstanceIdList) Set Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
- * @method string getDbType() Obtain This parameter has been deprecated.
- * @method void setDbType(string $DbType) Set This parameter has been deprecated.
- * @method array getIsolateReasonTypes() Obtain Refund reason type of the instance
- * @method void setIsolateReasonTypes(array $IsolateReasonTypes) Set Refund reason type of the instance
- * @method string getIsolateReason() Obtain Supplementary reason for instance return
- * @method void setIsolateReason(string $IsolateReason) Set Supplementary reason for instance return
- * @method boolean getSaveBackup() Obtain Retain backups
- * @method void setSaveBackup(boolean $SaveBackup) Set Retain backups
+ * @method string getClusterId() Obtain <p>Cluster ID.</p>
+ * @method void setClusterId(string $ClusterId) Set <p>Cluster ID.</p>
+ * @method array getInstanceIdList() Obtain <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
+ * @method void setInstanceIdList(array $InstanceIdList) Set <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
+ * @method string getDbType() Obtain <p>This parameter is deprecated.</p>
+ * @method void setDbType(string $DbType) Set <p>This parameter is deprecated.</p>
+ * @method array getIsolateReasonTypes() Obtain <p>Reason type for instance return</p>
+ * @method void setIsolateReasonTypes(array $IsolateReasonTypes) Set <p>Reason type for instance return</p>
+ * @method string getIsolateReason() Obtain <p>Additional information about the instance return reason</p>
+ * @method void setIsolateReason(string $IsolateReason) Set <p>Additional information about the instance return reason</p>
+ * @method boolean getSaveBackup() Obtain <p>Retain backups</p>
+ * @method void setSaveBackup(boolean $SaveBackup) Set <p>Retain backups</p>
+ * @method boolean getImmediateRecycleRo() Obtain <p>Immediately and permanently delete the read-only instance</p>
+ * @method void setImmediateRecycleRo(boolean $ImmediateRecycleRo) Set <p>Immediately and permanently delete the read-only instance</p>
  */
 class IsolateInstanceRequest extends AbstractModel
 {
     /**
-     * @var string Cluster ID
+     * @var string <p>Cluster ID.</p>
      */
     public $ClusterId;
 
     /**
-     * @var array Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
+     * @var array <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
      */
     public $InstanceIdList;
 
     /**
-     * @var string This parameter has been deprecated.
+     * @var string <p>This parameter is deprecated.</p>
      */
     public $DbType;
 
     /**
-     * @var array Refund reason type of the instance
+     * @var array <p>Reason type for instance return</p>
      */
     public $IsolateReasonTypes;
 
     /**
-     * @var string Supplementary reason for instance return
+     * @var string <p>Additional information about the instance return reason</p>
      */
     public $IsolateReason;
 
     /**
-     * @var boolean Retain backups
+     * @var boolean <p>Retain backups</p>
      */
     public $SaveBackup;
 
     /**
-     * @param string $ClusterId Cluster ID
-     * @param array $InstanceIdList Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
-     * @param string $DbType This parameter has been deprecated.
-     * @param array $IsolateReasonTypes Refund reason type of the instance
-     * @param string $IsolateReason Supplementary reason for instance return
-     * @param boolean $SaveBackup Retain backups
+     * @var boolean <p>Immediately and permanently delete the read-only instance</p>
+     */
+    public $ImmediateRecycleRo;
+
+    /**
+     * @param string $ClusterId <p>Cluster ID.</p>
+     * @param array $InstanceIdList <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
+     * @param string $DbType <p>This parameter is deprecated.</p>
+     * @param array $IsolateReasonTypes <p>Reason type for instance return</p>
+     * @param string $IsolateReason <p>Additional information about the instance return reason</p>
+     * @param boolean $SaveBackup <p>Retain backups</p>
+     * @param boolean $ImmediateRecycleRo <p>Immediately and permanently delete the read-only instance</p>
      */
     function __construct()
     {
@@ -108,6 +116,10 @@ class IsolateInstanceRequest extends AbstractModel
 
         if (array_key_exists("SaveBackup",$param) and $param["SaveBackup"] !== null) {
             $this->SaveBackup = $param["SaveBackup"];
+        }
+
+        if (array_key_exists("ImmediateRecycleRo",$param) and $param["ImmediateRecycleRo"] !== null) {
+            $this->ImmediateRecycleRo = $param["ImmediateRecycleRo"];
         }
     }
 }

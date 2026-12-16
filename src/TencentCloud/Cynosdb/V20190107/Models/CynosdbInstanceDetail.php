@@ -98,6 +98,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSlaveZones(array $SlaveZones) Set <p>List of standby availability zones</p>
  * @method string getStorageVersion() Obtain <p>Storage edition</p><p>Enumeration values:</p><ul><li>1.0: 1.0 storage</li><li>2.0: 2.0 storage</li></ul>
  * @method void setStorageVersion(string $StorageVersion) Set <p>Storage edition</p><p>Enumeration values:</p><ul><li>1.0: 1.0 storage</li><li>2.0: 2.0 storage</li></ul>
+ * @method InstanceServerlessQuotaInfo getServerlessQuotaInfo() Obtain <p>Serverless elastic information of the instance.</p>
+ * @method void setServerlessQuotaInfo(InstanceServerlessQuotaInfo $ServerlessQuotaInfo) Set <p>Serverless elastic information of the instance.</p>
  */
 class CynosdbInstanceDetail extends AbstractModel
 {
@@ -297,6 +299,11 @@ class CynosdbInstanceDetail extends AbstractModel
     public $StorageVersion;
 
     /**
+     * @var InstanceServerlessQuotaInfo <p>Serverless elastic information of the instance.</p>
+     */
+    public $ServerlessQuotaInfo;
+
+    /**
      * @param string $Uin <p>User Uin.</p>
      * @param integer $AppId <p>User AppId</p>
      * @param string $ClusterId <p>Cluster ID.</p>
@@ -336,6 +343,7 @@ class CynosdbInstanceDetail extends AbstractModel
      * @param string $RealZone <p>Actual availability zone of the instance</p>
      * @param array $SlaveZones <p>List of standby availability zones</p>
      * @param string $StorageVersion <p>Storage edition</p><p>Enumeration values:</p><ul><li>1.0: 1.0 storage</li><li>2.0: 2.0 storage</li></ul>
+     * @param InstanceServerlessQuotaInfo $ServerlessQuotaInfo <p>Serverless elastic information of the instance.</p>
      */
     function __construct()
     {
@@ -504,6 +512,11 @@ class CynosdbInstanceDetail extends AbstractModel
 
         if (array_key_exists("StorageVersion",$param) and $param["StorageVersion"] !== null) {
             $this->StorageVersion = $param["StorageVersion"];
+        }
+
+        if (array_key_exists("ServerlessQuotaInfo",$param) and $param["ServerlessQuotaInfo"] !== null) {
+            $this->ServerlessQuotaInfo = new InstanceServerlessQuotaInfo();
+            $this->ServerlessQuotaInfo->deserialize($param["ServerlessQuotaInfo"]);
         }
     }
 }

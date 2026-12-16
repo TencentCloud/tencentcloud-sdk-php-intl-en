@@ -20,50 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * IsolateCluster request structure.
  *
- * @method string getClusterId() Obtain Cluster ID
- * @method void setClusterId(string $ClusterId) Set Cluster ID
- * @method string getDbType() Obtain This parameter has been deprecated.
- * @method void setDbType(string $DbType) Set This parameter has been deprecated.
- * @method array getIsolateReasonTypes() Obtain Reason type for instance return
- * @method void setIsolateReasonTypes(array $IsolateReasonTypes) Set Reason type for instance return
- * @method string getIsolateReason() Obtain Supplementary reason for instance return
- * @method void setIsolateReason(string $IsolateReason) Set Supplementary reason for instance return
- * @method boolean getSaveBackup() Obtain Retain backup. true: retain (fees will be incurred)
- * @method void setSaveBackup(boolean $SaveBackup) Set Retain backup. true: retain (fees will be incurred)
+ * @method string getClusterId() Obtain <p>Cluster ID.</p>
+ * @method void setClusterId(string $ClusterId) Set <p>Cluster ID.</p>
+ * @method string getDbType() Obtain <p>This parameter is deprecated.</p>
+ * @method void setDbType(string $DbType) Set <p>This parameter is deprecated.</p>
+ * @method array getIsolateReasonTypes() Obtain <p>Reason type for instance return.</p>
+ * @method void setIsolateReasonTypes(array $IsolateReasonTypes) Set <p>Reason type for instance return.</p>
+ * @method string getIsolateReason() Obtain <p>Additional reasons for instance return.</p>
+ * @method void setIsolateReason(string $IsolateReason) Set <p>Additional reasons for instance return.</p>
+ * @method boolean getSaveBackup() Obtain <p>Whether to retain backups. true: retain (fees will be incurred).</p>
+ * @method void setSaveBackup(boolean $SaveBackup) Set <p>Whether to retain backups. true: retain (fees will be incurred).</p>
+ * @method boolean getImmediateRecycleRo() Obtain <p>Immediately and permanently deletes the read-only instance.</p>
+ * @method void setImmediateRecycleRo(boolean $ImmediateRecycleRo) Set <p>Immediately and permanently deletes the read-only instance.</p>
  */
 class IsolateClusterRequest extends AbstractModel
 {
     /**
-     * @var string Cluster ID
+     * @var string <p>Cluster ID.</p>
      */
     public $ClusterId;
 
     /**
-     * @var string This parameter has been deprecated.
+     * @var string <p>This parameter is deprecated.</p>
      */
     public $DbType;
 
     /**
-     * @var array Reason type for instance return
+     * @var array <p>Reason type for instance return.</p>
      */
     public $IsolateReasonTypes;
 
     /**
-     * @var string Supplementary reason for instance return
+     * @var string <p>Additional reasons for instance return.</p>
      */
     public $IsolateReason;
 
     /**
-     * @var boolean Retain backup. true: retain (fees will be incurred)
+     * @var boolean <p>Whether to retain backups. true: retain (fees will be incurred).</p>
      */
     public $SaveBackup;
 
     /**
-     * @param string $ClusterId Cluster ID
-     * @param string $DbType This parameter has been deprecated.
-     * @param array $IsolateReasonTypes Reason type for instance return
-     * @param string $IsolateReason Supplementary reason for instance return
-     * @param boolean $SaveBackup Retain backup. true: retain (fees will be incurred)
+     * @var boolean <p>Immediately and permanently deletes the read-only instance.</p>
+     */
+    public $ImmediateRecycleRo;
+
+    /**
+     * @param string $ClusterId <p>Cluster ID.</p>
+     * @param string $DbType <p>This parameter is deprecated.</p>
+     * @param array $IsolateReasonTypes <p>Reason type for instance return.</p>
+     * @param string $IsolateReason <p>Additional reasons for instance return.</p>
+     * @param boolean $SaveBackup <p>Whether to retain backups. true: retain (fees will be incurred).</p>
+     * @param boolean $ImmediateRecycleRo <p>Immediately and permanently deletes the read-only instance.</p>
      */
     function __construct()
     {
@@ -96,6 +104,10 @@ class IsolateClusterRequest extends AbstractModel
 
         if (array_key_exists("SaveBackup",$param) and $param["SaveBackup"] !== null) {
             $this->SaveBackup = $param["SaveBackup"];
+        }
+
+        if (array_key_exists("ImmediateRecycleRo",$param) and $param["ImmediateRecycleRo"] !== null) {
+            $this->ImmediateRecycleRo = $param["ImmediateRecycleRo"];
         }
     }
 }

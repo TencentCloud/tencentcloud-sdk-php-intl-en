@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyInstanceParam request structure.
  *
- * @method string getClusterId() Obtain Cluster ID
- * @method void setClusterId(string $ClusterId) Set Cluster ID
- * @method array getInstanceIds() Obtain Instance ID.
- * @method void setInstanceIds(array $InstanceIds) Set Instance ID.
- * @method array getClusterParamList() Obtain Cluster parameter list, for example, [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
- * @method void setClusterParamList(array $ClusterParamList) Set Cluster parameter list, for example, [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
- * @method array getInstanceParamList() Obtain Instance parameter list, for example, [{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
- * @method void setInstanceParamList(array $InstanceParamList) Set Instance parameter list, for example, [{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
- * @method string getIsInMaintainPeriod() Obtain yes: modify within the Ops time window. no: immediately execute (default value).
- * @method void setIsInMaintainPeriod(string $IsInMaintainPeriod) Set yes: modify within the Ops time window. no: immediately execute (default value).
+ * @method string getClusterId() Obtain <p>Cluster ID.</p>
+ * @method void setClusterId(string $ClusterId) Set <p>Cluster ID.</p>
+ * @method array getInstanceIds() Obtain <p>Instance ID.</p>
+ * @method void setInstanceIds(array $InstanceIds) Set <p>Instance ID.</p>
+ * @method array getClusterParamList() Obtain <p>List of cluster parameters, for example, [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}].</p>
+ * @method void setClusterParamList(array $ClusterParamList) Set <p>List of cluster parameters, for example, [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}].</p>
+ * @method array getInstanceParamList() Obtain <p>List of instance parameters, for example, [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}].</p>
+ * @method void setInstanceParamList(array $InstanceParamList) Set <p>List of instance parameters, for example, [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}].</p>
+ * @method string getIsInMaintainPeriod() Obtain <p>yes: modify within the maintenance window. no: execute immediately (default value).</p>
+ * @method void setIsInMaintainPeriod(string $IsInMaintainPeriod) Set <p>yes: modify within the maintenance window. no: execute immediately (default value).</p>
  */
 class ModifyInstanceParamRequest extends AbstractModel
 {
     /**
-     * @var string Cluster ID
+     * @var string <p>Cluster ID.</p>
      */
     public $ClusterId;
 
     /**
-     * @var array Instance ID.
+     * @var array <p>Instance ID.</p>
      */
     public $InstanceIds;
 
     /**
-     * @var array Cluster parameter list, for example, [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
+     * @var array <p>List of cluster parameters, for example, [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}].</p>
      */
     public $ClusterParamList;
 
     /**
-     * @var array Instance parameter list, for example, [{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
+     * @var array <p>List of instance parameters, for example, [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}].</p>
      */
     public $InstanceParamList;
 
     /**
-     * @var string yes: modify within the Ops time window. no: immediately execute (default value).
+     * @var string <p>yes: modify within the maintenance window. no: execute immediately (default value).</p>
      */
     public $IsInMaintainPeriod;
 
     /**
-     * @param string $ClusterId Cluster ID
-     * @param array $InstanceIds Instance ID.
-     * @param array $ClusterParamList Cluster parameter list, for example, [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
-     * @param array $InstanceParamList Instance parameter list, for example, [{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
-     * @param string $IsInMaintainPeriod yes: modify within the Ops time window. no: immediately execute (default value).
+     * @param string $ClusterId <p>Cluster ID.</p>
+     * @param array $InstanceIds <p>Instance ID.</p>
+     * @param array $ClusterParamList <p>List of cluster parameters, for example, [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}].</p>
+     * @param array $InstanceParamList <p>List of instance parameters, for example, [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}].</p>
+     * @param string $IsInMaintainPeriod <p>yes: modify within the maintenance window. no: execute immediately (default value).</p>
      */
     function __construct()
     {

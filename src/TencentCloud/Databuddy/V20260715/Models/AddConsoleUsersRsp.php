@@ -18,20 +18,20 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Response to adding a console user
+ * Response to adding console users
  *
- * @method boolean getStatus() Obtain Whether the operation is successful
- * @method void setStatus(boolean $Status) Set Whether the operation is successful
+ * @method boolean getStatus() Obtain <p>Whether the operation is successful</p>
+ * @method void setStatus(boolean $Status) Set <p>Whether the operation is successful</p>
  */
 class AddConsoleUsersRsp extends AbstractModel
 {
     /**
-     * @var boolean Whether the operation is successful
+     * @var boolean <p>Whether the operation is successful</p>
      */
     public $Status;
 
     /**
-     * @param boolean $Status Whether the operation is successful
+     * @param boolean $Status <p>Whether the operation is successful</p>
      */
     function __construct()
     {

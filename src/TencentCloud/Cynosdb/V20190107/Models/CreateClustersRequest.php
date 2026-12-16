@@ -110,6 +110,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAutoArchive(string $AutoArchive) Set <p>Whether to automatically archive</p><p>Enumeration values:</p><ul><li>yes: Yes</li><li>no: No</li></ul><p>Default value: no</p><p>This parameter takes effect only when the primary instance of the current cluster is SERVERLESS</p>
  * @method integer getAutoArchiveDelayHours() Obtain <p>Archiving processing time after pausing</p><p>Unit: hour</p><p>Default value: 12</p><p>This parameter takes effect only when the primary instance of the current cluster is SERVERLESS</p>
  * @method void setAutoArchiveDelayHours(integer $AutoArchiveDelayHours) Set <p>Archiving processing time after pausing</p><p>Unit: hour</p><p>Default value: 12</p><p>This parameter takes effect only when the primary instance of the current cluster is SERVERLESS</p>
+ * @method string getStorageVersion() Obtain <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
+ * @method void setStorageVersion(string $StorageVersion) Set <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
  * @method string getClusterLevel() Obtain <p>Cluster level, nullable. For example, P0, P1. (This field can be ignored.)</p>
  * @method void setClusterLevel(string $ClusterLevel) Set <p>Cluster level, nullable. For example, P0, P1. (This field can be ignored.)</p>
  * @method string getCynosVersion() Obtain <p>Kernel minor version number.</p>
@@ -118,6 +120,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSyncWay(string $SyncWay) Set <p>Synchronization method. Available values: async, semisync, sync.</p>
  * @method integer getSemiSyncTimeout() Obtain <p>Semi-sync timeout period, in milliseconds. To ensure business stability, semi-sync replication has a degradation logic. When the primary availability zone cluster waits for the standby availability zone cluster to confirm a transaction, if the timeout period is exceeded, the replication method will degrade to asynchronous replication.</p><p>Value range: [1000, 4294967295]</p><p>Unit: ms</p><p>Default value: 10000</p>
  * @method void setSemiSyncTimeout(integer $SemiSyncTimeout) Set <p>Semi-sync timeout period, in milliseconds. To ensure business stability, semi-sync replication has a degradation logic. When the primary availability zone cluster waits for the standby availability zone cluster to confirm a transaction, if the timeout period is exceeded, the replication method will degrade to asynchronous replication.</p><p>Value range: [1000, 4294967295]</p><p>Unit: ms</p><p>Default value: 10000</p>
+ * @method array getServerlessQuotaConfigs() Obtain <p>Serverless elastic configuration of the cluster instance.</p>
+ * @method void setServerlessQuotaConfigs(array $ServerlessQuotaConfigs) Set <p>Serverless elastic configuration of the cluster instance.</p>
  */
 class CreateClustersRequest extends AbstractModel
 {
@@ -347,6 +351,11 @@ class CreateClustersRequest extends AbstractModel
     public $AutoArchiveDelayHours;
 
     /**
+     * @var string <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
+     */
+    public $StorageVersion;
+
+    /**
      * @var string <p>Cluster level, nullable. For example, P0, P1. (This field can be ignored.)</p>
      */
     public $ClusterLevel;
@@ -365,6 +374,11 @@ class CreateClustersRequest extends AbstractModel
      * @var integer <p>Semi-sync timeout period, in milliseconds. To ensure business stability, semi-sync replication has a degradation logic. When the primary availability zone cluster waits for the standby availability zone cluster to confirm a transaction, if the timeout period is exceeded, the replication method will degrade to asynchronous replication.</p><p>Value range: [1000, 4294967295]</p><p>Unit: ms</p><p>Default value: 10000</p>
      */
     public $SemiSyncTimeout;
+
+    /**
+     * @var array <p>Serverless elastic configuration of the cluster instance.</p>
+     */
+    public $ServerlessQuotaConfigs;
 
     /**
      * @param string $Zone <p>AZ.</p>
@@ -412,10 +426,12 @@ class CreateClustersRequest extends AbstractModel
      * @param ProxyConfig $ProxyConfig <p>Database proxy configuration</p>
      * @param string $AutoArchive <p>Whether to automatically archive</p><p>Enumeration values:</p><ul><li>yes: Yes</li><li>no: No</li></ul><p>Default value: no</p><p>This parameter takes effect only when the primary instance of the current cluster is SERVERLESS</p>
      * @param integer $AutoArchiveDelayHours <p>Archiving processing time after pausing</p><p>Unit: hour</p><p>Default value: 12</p><p>This parameter takes effect only when the primary instance of the current cluster is SERVERLESS</p>
+     * @param string $StorageVersion <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
      * @param string $ClusterLevel <p>Cluster level, nullable. For example, P0, P1. (This field can be ignored.)</p>
      * @param string $CynosVersion <p>Kernel minor version number.</p>
      * @param string $SyncWay <p>Synchronization method. Available values: async, semisync, sync.</p>
      * @param integer $SemiSyncTimeout <p>Semi-sync timeout period, in milliseconds. To ensure business stability, semi-sync replication has a degradation logic. When the primary availability zone cluster waits for the standby availability zone cluster to confirm a transaction, if the timeout period is exceeded, the replication method will degrade to asynchronous replication.</p><p>Value range: [1000, 4294967295]</p><p>Unit: ms</p><p>Default value: 10000</p>
+     * @param array $ServerlessQuotaConfigs <p>Serverless elastic configuration of the cluster instance.</p>
      */
     function __construct()
     {
@@ -626,6 +642,10 @@ class CreateClustersRequest extends AbstractModel
             $this->AutoArchiveDelayHours = $param["AutoArchiveDelayHours"];
         }
 
+        if (array_key_exists("StorageVersion",$param) and $param["StorageVersion"] !== null) {
+            $this->StorageVersion = $param["StorageVersion"];
+        }
+
         if (array_key_exists("ClusterLevel",$param) and $param["ClusterLevel"] !== null) {
             $this->ClusterLevel = $param["ClusterLevel"];
         }
@@ -640,6 +660,15 @@ class CreateClustersRequest extends AbstractModel
 
         if (array_key_exists("SemiSyncTimeout",$param) and $param["SemiSyncTimeout"] !== null) {
             $this->SemiSyncTimeout = $param["SemiSyncTimeout"];
+        }
+
+        if (array_key_exists("ServerlessQuotaConfigs",$param) and $param["ServerlessQuotaConfigs"] !== null) {
+            $this->ServerlessQuotaConfigs = [];
+            foreach ($param["ServerlessQuotaConfigs"] as $key => $value){
+                $obj = new ServerlessQuotaConfig();
+                $obj->deserialize($value);
+                array_push($this->ServerlessQuotaConfigs, $obj);
+            }
         }
     }
 }

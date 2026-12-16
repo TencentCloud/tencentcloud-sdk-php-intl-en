@@ -78,6 +78,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNodeList(array $NodeList) Set <p>Node list<br>Description: This parameter returns a value only when the resource to query is LibraDB.</p>
  * @method string getServerlessStatus() Obtain <p>serverless instance sub-status</p>
  * @method void setServerlessStatus(string $ServerlessStatus) Set <p>serverless instance sub-status</p>
+ * @method InstanceServerlessQuotaInfo getServerlessQuotaInfo() Obtain <p>Serverless elastic configuration information of the instance.</p>
+ * @method void setServerlessQuotaInfo(InstanceServerlessQuotaInfo $ServerlessQuotaInfo) Set <p>Serverless elastic configuration information of the instance.</p>
  * @method AIOptimizerStatus getAIOptimizerStatus() Obtain <p>AI optimizer status</p>
  * @method void setAIOptimizerStatus(AIOptimizerStatus $AIOptimizerStatus) Set <p>AI optimizer status</p>
  * @method integer getProjectId() Obtain <p>Project ID.</p>
@@ -300,6 +302,11 @@ class ClusterInstanceDetail extends AbstractModel
     public $ServerlessStatus;
 
     /**
+     * @var InstanceServerlessQuotaInfo <p>Serverless elastic configuration information of the instance.</p>
+     */
+    public $ServerlessQuotaInfo;
+
+    /**
      * @var AIOptimizerStatus <p>AI optimizer status</p>
      */
     public $AIOptimizerStatus;
@@ -499,6 +506,7 @@ class ClusterInstanceDetail extends AbstractModel
      * @param string $DbMode <p>Database type</p>
      * @param array $NodeList <p>Node list<br>Description: This parameter returns a value only when the resource to query is LibraDB.</p>
      * @param string $ServerlessStatus <p>serverless instance sub-status</p>
+     * @param InstanceServerlessQuotaInfo $ServerlessQuotaInfo <p>Serverless elastic configuration information of the instance.</p>
      * @param AIOptimizerStatus $AIOptimizerStatus <p>AI optimizer status</p>
      * @param integer $ProjectId <p>Project ID.</p>
      * @param string $Region <p>Region.</p>
@@ -666,6 +674,11 @@ class ClusterInstanceDetail extends AbstractModel
 
         if (array_key_exists("ServerlessStatus",$param) and $param["ServerlessStatus"] !== null) {
             $this->ServerlessStatus = $param["ServerlessStatus"];
+        }
+
+        if (array_key_exists("ServerlessQuotaInfo",$param) and $param["ServerlessQuotaInfo"] !== null) {
+            $this->ServerlessQuotaInfo = new InstanceServerlessQuotaInfo();
+            $this->ServerlessQuotaInfo->deserialize($param["ServerlessQuotaInfo"]);
         }
 
         if (array_key_exists("AIOptimizerStatus",$param) and $param["AIOptimizerStatus"] !== null) {

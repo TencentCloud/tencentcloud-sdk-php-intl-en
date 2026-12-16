@@ -20,34 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeClusterDatabases request structure.
  *
- * @method string getClusterId() Obtain Cluster ID.
- * @method void setClusterId(string $ClusterId) Set Cluster ID.
- * @method integer getOffset() Obtain Pagination Offset
- * @method void setOffset(integer $Offset) Set Pagination Offset
- * @method integer getLimit() Obtain Page limit
- * @method void setLimit(integer $Limit) Set Page limit
+ * @method string getClusterId() Obtain <p>Cluster ID.</p>
+ * @method void setClusterId(string $ClusterId) Set <p>Cluster ID.</p>
+ * @method array getFuzzyDBNames() Obtain <p>DB name (fuzzy match supported).</p>
+ * @method void setFuzzyDBNames(array $FuzzyDBNames) Set <p>DB name (fuzzy match supported).</p>
+ * @method integer getOffset() Obtain <p>Pagination offset.</p>
+ * @method void setOffset(integer $Offset) Set <p>Pagination offset.</p>
+ * @method integer getLimit() Obtain <p>Pagination limit.</p>
+ * @method void setLimit(integer $Limit) Set <p>Pagination limit.</p>
  */
 class DescribeClusterDatabasesRequest extends AbstractModel
 {
     /**
-     * @var string Cluster ID.
+     * @var string <p>Cluster ID.</p>
      */
     public $ClusterId;
 
     /**
-     * @var integer Pagination Offset
+     * @var array <p>DB name (fuzzy match supported).</p>
+     */
+    public $FuzzyDBNames;
+
+    /**
+     * @var integer <p>Pagination offset.</p>
      */
     public $Offset;
 
     /**
-     * @var integer Page limit
+     * @var integer <p>Pagination limit.</p>
      */
     public $Limit;
 
     /**
-     * @param string $ClusterId Cluster ID.
-     * @param integer $Offset Pagination Offset
-     * @param integer $Limit Page limit
+     * @param string $ClusterId <p>Cluster ID.</p>
+     * @param array $FuzzyDBNames <p>DB name (fuzzy match supported).</p>
+     * @param integer $Offset <p>Pagination offset.</p>
+     * @param integer $Limit <p>Pagination limit.</p>
      */
     function __construct()
     {
@@ -64,6 +72,10 @@ class DescribeClusterDatabasesRequest extends AbstractModel
         }
         if (array_key_exists("ClusterId",$param) and $param["ClusterId"] !== null) {
             $this->ClusterId = $param["ClusterId"];
+        }
+
+        if (array_key_exists("FuzzyDBNames",$param) and $param["FuzzyDBNames"] !== null) {
+            $this->FuzzyDBNames = $param["FuzzyDBNames"];
         }
 
         if (array_key_exists("Offset",$param) and $param["Offset"] !== null) {

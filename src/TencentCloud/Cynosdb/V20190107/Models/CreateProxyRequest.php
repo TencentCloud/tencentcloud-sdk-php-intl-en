@@ -20,106 +20,114 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateProxy request structure.
  *
- * @method string getClusterId() Obtain Cluster ID
- * @method void setClusterId(string $ClusterId) Set Cluster ID
- * @method integer getCpu() Obtain Number of CPU cores
- * @method void setCpu(integer $Cpu) Set Number of CPU cores
- * @method integer getMem() Obtain memory
- * @method void setMem(integer $Mem) Set memory
- * @method string getUniqueVpcId() Obtain VPC ID. Default value: the VPC ID of the cluster.
- * @method void setUniqueVpcId(string $UniqueVpcId) Set VPC ID. Default value: the VPC ID of the cluster.
- * @method string getUniqueSubnetId() Obtain VPC subnet ID. Default value: the cluster subnet ID.
- * @method void setUniqueSubnetId(string $UniqueSubnetId) Set VPC subnet ID. Default value: the cluster subnet ID.
- * @method integer getProxyCount() Obtain Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
- * @method void setProxyCount(integer $ProxyCount) Set Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
- * @method string getConnectionPoolType() Obtain Connection pool type: SessionConnectionPool (session-level connection pool)
- * @method void setConnectionPoolType(string $ConnectionPoolType) Set Connection pool type: SessionConnectionPool (session-level connection pool)
- * @method string getOpenConnectionPool() Obtain Whether connection pool is enabled. yes: enabled; no: not enabled
- * @method void setOpenConnectionPool(string $OpenConnectionPool) Set Whether connection pool is enabled. yes: enabled; no: not enabled
- * @method integer getConnectionPoolTimeOut() Obtain Connection pool threshold. Unit: second
- * @method void setConnectionPoolTimeOut(integer $ConnectionPoolTimeOut) Set Connection pool threshold. Unit: second
- * @method array getSecurityGroupIds() Obtain Security group ID array
- * @method void setSecurityGroupIds(array $SecurityGroupIds) Set Security group ID array
- * @method string getDescription() Obtain Description.
- * @method void setDescription(string $Description) Set Description.
- * @method array getProxyZones() Obtain Database node information (either this parameter or ProxyCount is required)
- * @method void setProxyZones(array $ProxyZones) Set Database node information (either this parameter or ProxyCount is required)
+ * @method string getClusterId() Obtain <p>Cluster ID.</p>
+ * @method void setClusterId(string $ClusterId) Set <p>Cluster ID.</p>
+ * @method integer getCpu() Obtain <p>Number of cpu cores</p>
+ * @method void setCpu(integer $Cpu) Set <p>Number of cpu cores</p>
+ * @method integer getMem() Obtain <p>Memory</p>
+ * @method void setMem(integer $Mem) Set <p>Memory</p>
+ * @method string getProxyVersion() Obtain <p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+ * @method void setProxyVersion(string $ProxyVersion) Set <p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+ * @method string getUniqueVpcId() Obtain <p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
+ * @method void setUniqueVpcId(string $UniqueVpcId) Set <p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
+ * @method string getUniqueSubnetId() Obtain <p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
+ * @method void setUniqueSubnetId(string $UniqueSubnetId) Set <p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
+ * @method integer getProxyCount() Obtain <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
+ * @method void setProxyCount(integer $ProxyCount) Set <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
+ * @method string getConnectionPoolType() Obtain <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
+ * @method void setConnectionPoolType(string $ConnectionPoolType) Set <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
+ * @method string getOpenConnectionPool() Obtain <p>Whether to enable the connection pool. yes: enable; no: disable.</p>
+ * @method void setOpenConnectionPool(string $OpenConnectionPool) Set <p>Whether to enable the connection pool. yes: enable; no: disable.</p>
+ * @method integer getConnectionPoolTimeOut() Obtain <p>Connection pool threshold, in seconds.</p>
+ * @method void setConnectionPoolTimeOut(integer $ConnectionPoolTimeOut) Set <p>Connection pool threshold, in seconds.</p>
+ * @method array getSecurityGroupIds() Obtain <p>Array of security group IDs.</p>
+ * @method void setSecurityGroupIds(array $SecurityGroupIds) Set <p>Array of security group IDs.</p>
+ * @method string getDescription() Obtain <p>Description.</p>
+ * @method void setDescription(string $Description) Set <p>Description.</p>
+ * @method array getProxyZones() Obtain <p>Database node information. Either this parameter or ProxyCount must be specified.</p>
+ * @method void setProxyZones(array $ProxyZones) Set <p>Database node information. Either this parameter or ProxyCount must be specified.</p>
  */
 class CreateProxyRequest extends AbstractModel
 {
     /**
-     * @var string Cluster ID
+     * @var string <p>Cluster ID.</p>
      */
     public $ClusterId;
 
     /**
-     * @var integer Number of CPU cores
+     * @var integer <p>Number of cpu cores</p>
      */
     public $Cpu;
 
     /**
-     * @var integer memory
+     * @var integer <p>Memory</p>
      */
     public $Mem;
 
     /**
-     * @var string VPC ID. Default value: the VPC ID of the cluster.
+     * @var string <p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+     */
+    public $ProxyVersion;
+
+    /**
+     * @var string <p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
      */
     public $UniqueVpcId;
 
     /**
-     * @var string VPC subnet ID. Default value: the cluster subnet ID.
+     * @var string <p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
      */
     public $UniqueSubnetId;
 
     /**
-     * @var integer Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
+     * @var integer <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
      */
     public $ProxyCount;
 
     /**
-     * @var string Connection pool type: SessionConnectionPool (session-level connection pool)
+     * @var string <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
      */
     public $ConnectionPoolType;
 
     /**
-     * @var string Whether connection pool is enabled. yes: enabled; no: not enabled
+     * @var string <p>Whether to enable the connection pool. yes: enable; no: disable.</p>
      */
     public $OpenConnectionPool;
 
     /**
-     * @var integer Connection pool threshold. Unit: second
+     * @var integer <p>Connection pool threshold, in seconds.</p>
      */
     public $ConnectionPoolTimeOut;
 
     /**
-     * @var array Security group ID array
+     * @var array <p>Array of security group IDs.</p>
      */
     public $SecurityGroupIds;
 
     /**
-     * @var string Description.
+     * @var string <p>Description.</p>
      */
     public $Description;
 
     /**
-     * @var array Database node information (either this parameter or ProxyCount is required)
+     * @var array <p>Database node information. Either this parameter or ProxyCount must be specified.</p>
      */
     public $ProxyZones;
 
     /**
-     * @param string $ClusterId Cluster ID
-     * @param integer $Cpu Number of CPU cores
-     * @param integer $Mem memory
-     * @param string $UniqueVpcId VPC ID. Default value: the VPC ID of the cluster.
-     * @param string $UniqueSubnetId VPC subnet ID. Default value: the cluster subnet ID.
-     * @param integer $ProxyCount Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
-     * @param string $ConnectionPoolType Connection pool type: SessionConnectionPool (session-level connection pool)
-     * @param string $OpenConnectionPool Whether connection pool is enabled. yes: enabled; no: not enabled
-     * @param integer $ConnectionPoolTimeOut Connection pool threshold. Unit: second
-     * @param array $SecurityGroupIds Security group ID array
-     * @param string $Description Description.
-     * @param array $ProxyZones Database node information (either this parameter or ProxyCount is required)
+     * @param string $ClusterId <p>Cluster ID.</p>
+     * @param integer $Cpu <p>Number of cpu cores</p>
+     * @param integer $Mem <p>Memory</p>
+     * @param string $ProxyVersion <p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+     * @param string $UniqueVpcId <p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
+     * @param string $UniqueSubnetId <p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
+     * @param integer $ProxyCount <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
+     * @param string $ConnectionPoolType <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
+     * @param string $OpenConnectionPool <p>Whether to enable the connection pool. yes: enable; no: disable.</p>
+     * @param integer $ConnectionPoolTimeOut <p>Connection pool threshold, in seconds.</p>
+     * @param array $SecurityGroupIds <p>Array of security group IDs.</p>
+     * @param string $Description <p>Description.</p>
+     * @param array $ProxyZones <p>Database node information. Either this parameter or ProxyCount must be specified.</p>
      */
     function __construct()
     {
@@ -144,6 +152,10 @@ class CreateProxyRequest extends AbstractModel
 
         if (array_key_exists("Mem",$param) and $param["Mem"] !== null) {
             $this->Mem = $param["Mem"];
+        }
+
+        if (array_key_exists("ProxyVersion",$param) and $param["ProxyVersion"] !== null) {
+            $this->ProxyVersion = $param["ProxyVersion"];
         }
 
         if (array_key_exists("UniqueVpcId",$param) and $param["UniqueVpcId"] !== null) {
