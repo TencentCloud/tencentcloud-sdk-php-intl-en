@@ -20,114 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * API Key limit and usage information
  *
- * @method string getExclusiveQuota() Obtain Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
- * @method void setExclusiveQuota(string $ExclusiveQuota) Set Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
- * @method string getExclusiveUsed() Obtain Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
- * @method void setExclusiveUsed(string $ExclusiveUsed) Set Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
- * @method string getExclusiveRemain() Obtain Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
- * @method void setExclusiveRemain(string $ExclusiveRemain) Set Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
- * @method string getSharedQuota() Obtain Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
- * @method void setSharedQuota(string $SharedQuota) Set Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
- * @method string getSharedUsed() Obtain Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
- * @method void setSharedUsed(string $SharedUsed) Set Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
- * @method string getSharedRemain() Obtain Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
- * @method void setSharedRemain(string $SharedRemain) Set Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
- * @method integer getStatus() Obtain API Key package status. Valid values: 0 (normal), 1 (exhausted).
- * @method void setStatus(integer $Status) Set API Key package status. Valid values: 0 (normal), 1 (exhausted).
+ * @method string getExclusiveQuota() Obtain <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
+ * @method void setExclusiveQuota(string $ExclusiveQuota) Set <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
+ * @method string getExclusiveUsed() Obtain <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
+ * @method void setExclusiveUsed(string $ExclusiveUsed) Set <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
+ * @method string getExclusiveRemain() Obtain <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
+ * @method void setExclusiveRemain(string $ExclusiveRemain) Set <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
+ * @method string getSharedQuota() Obtain <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
+ * @method void setSharedQuota(string $SharedQuota) Set <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
+ * @method string getSharedUsed() Obtain <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
+ * @method void setSharedUsed(string $SharedUsed) Set <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
+ * @method string getSharedRemain() Obtain <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
+ * @method void setSharedRemain(string $SharedRemain) Set <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
+ * @method string getTotalUsed() Obtain <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+ * @method void setTotalUsed(string $TotalUsed) Set <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+ * @method integer getStatus() Obtain <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
+ * @method void setStatus(integer $Status) Set <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
  */
 class SubPackageBalance extends AbstractModel
 {
     /**
-     * @var string Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+     * @var string <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
      */
     public $ExclusiveQuota;
 
     /**
-     * @var string Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+     * @var string <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
      */
     public $ExclusiveUsed;
 
     /**
-     * @var string Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
+     * @var string <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
      */
     public $ExclusiveRemain;
 
     /**
-     * @var string Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+     * @var string <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
      */
     public $SharedQuota;
 
     /**
-     * @var string Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+     * @var string <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
      */
     public $SharedUsed;
 
     /**
-     * @var string Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+     * @var string <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
      */
     public $SharedRemain;
 
     /**
-     * @var integer API Key package status. Valid values: 0 (normal), 1 (exhausted).
+     * @var string <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+     */
+    public $TotalUsed;
+
+    /**
+     * @var integer <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
      */
     public $Status;
 
     /**
-     * @param string $ExclusiveQuota Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
-     * @param string $ExclusiveUsed Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
-     * @param string $ExclusiveRemain Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
-     * @param string $SharedQuota Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
-     * @param string $SharedUsed Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
-     * @param string $SharedRemain Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
-     * @param integer $Status API Key package status. Valid values: 0 (normal), 1 (exhausted).
+     * @param string $ExclusiveQuota <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
+     * @param string $ExclusiveUsed <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
+     * @param string $ExclusiveRemain <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
+     * @param string $SharedQuota <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
+     * @param string $SharedUsed <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
+     * @param string $SharedRemain <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
+     * @param string $TotalUsed <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+     * @param integer $Status <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
      */
     function __construct()
     {
@@ -164,6 +124,10 @@ class SubPackageBalance extends AbstractModel
 
         if (array_key_exists("SharedRemain",$param) and $param["SharedRemain"] !== null) {
             $this->SharedRemain = $param["SharedRemain"];
+        }
+
+        if (array_key_exists("TotalUsed",$param) and $param["TotalUsed"] !== null) {
+            $this->TotalUsed = $param["TotalUsed"];
         }
 
         if (array_key_exists("Status",$param) and $param["Status"] !== null) {

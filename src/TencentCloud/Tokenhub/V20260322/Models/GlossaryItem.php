@@ -18,14 +18,14 @@ namespace TencentCloud\Tokenhub\V20260322\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Termbase detail
+ * Termbase description
  *
  * @method string getGlossaryId() Obtain Termbase ID.
  * @method void setGlossaryId(string $GlossaryId) Set Termbase ID.
- * @method string getName() Obtain Terminology repository name.
- * @method void setName(string $Name) Set Terminology repository name.
- * @method string getDescription() Obtain Repository description.
- * @method void setDescription(string $Description) Set Repository description.
+ * @method string getName() Obtain Termbase name.
+ * @method void setName(string $Name) Set Termbase name.
+ * @method string getDescription() Obtain Terminology repository description.
+ * @method void setDescription(string $Description) Set Terminology repository description.
  * @method string getSource() Obtain Source language code.
  * @method void setSource(string $Source) Set Source language code.
  * @method string getTarget() Obtain Target language code.
@@ -43,12 +43,12 @@ class GlossaryItem extends AbstractModel
     public $GlossaryId;
 
     /**
-     * @var string Terminology repository name.
+     * @var string Termbase name.
      */
     public $Name;
 
     /**
-     * @var string Repository description.
+     * @var string Terminology repository description.
      */
     public $Description;
 
@@ -74,8 +74,8 @@ class GlossaryItem extends AbstractModel
 
     /**
      * @param string $GlossaryId Termbase ID.
-     * @param string $Name Terminology repository name.
-     * @param string $Description Repository description.
+     * @param string $Name Termbase name.
+     * @param string $Description Terminology repository description.
      * @param string $Source Source language code.
      * @param string $Target Target language code.
      * @param string $CreatedTime Creation time.

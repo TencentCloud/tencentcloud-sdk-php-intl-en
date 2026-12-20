@@ -18,7 +18,7 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The configuration information of real-time log delivery to a custom HTTP(S) interface
+ * Configuration information for real-time log shipping to a custom HTTP(S) API.
  *
  * @method string getUrl() Obtain Address of the custom HTTP API for real-time log shipping. Currently, only HTTP and HTTPS protocols are supported.
  * @method void setUrl(string $Url) Set Address of the custom HTTP API for real-time log shipping. Currently, only HTTP and HTTPS protocols are supported.
@@ -28,12 +28,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAccessKey(string $AccessKey) Set Custom SecretKey used for generating an encrypted signature. This parameter is required if the origin server needs authentication.
  * @method string getCompressType() Obtain Type of data compression. Valid values:<li>gzip: gzip compression.</li>If this parameter is not input, compression is disabled.
  * @method void setCompressType(string $CompressType) Set Type of data compression. Valid values:<li>gzip: gzip compression.</li>If this parameter is not input, compression is disabled.
- * @method string getProtocol() Obtain Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
- * @method void setProtocol(string $Protocol) Set Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
+ * @method string getProtocol() Obtain Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
+ * @method void setProtocol(string $Protocol) Set Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
  * @method array getHeaders() Obtain Custom request header carried in log shipping. For a header carried by default in EdgeOne log pushing, such as Content-Type, the header value you input will overwrite the default value. The header value references a single variable ${batchSize} to obtain the number of log entries included in each POST request.
  * @method void setHeaders(array $Headers) Set Custom request header carried in log shipping. For a header carried by default in EdgeOne log pushing, such as Content-Type, the header value you input will overwrite the default value. The header value references a single variable ${batchSize} to obtain the number of log entries included in each POST request.
  */
@@ -60,9 +60,9 @@ class CustomEndpoint extends AbstractModel
     public $CompressType;
 
     /**
-     * @var string Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
+     * @var string Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
      */
     public $Protocol;
 
@@ -76,9 +76,9 @@ class CustomEndpoint extends AbstractModel
      * @param string $AccessId Custom SecretId used for generating an encrypted signature. This parameter is required if the origin server needs authentication.
      * @param string $AccessKey Custom SecretKey used for generating an encrypted signature. This parameter is required if the origin server needs authentication.
      * @param string $CompressType Type of data compression. Valid values:<li>gzip: gzip compression.</li>If this parameter is not input, compression is disabled.
-     * @param string $Protocol Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
+     * @param string $Protocol Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
      * @param array $Headers Custom request header carried in log shipping. For a header carried by default in EdgeOne log pushing, such as Content-Type, the header value you input will overwrite the default value. The header value references a single variable ${batchSize} to obtain the number of log entries included in each POST request.
      */
     function __construct()

@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteGlossaryEntries request structure.
  *
- * @method string getGlossaryId() Obtain Termbase ID. Obtain through the API DescribeGlossaries.
- * @method void setGlossaryId(string $GlossaryId) Set Termbase ID. Obtain through the API DescribeGlossaries.
- * @method array getEntries() Obtain Terminology entry list to be deleted. At a time 200.
- * @method void setEntries(array $Entries) Set Terminology entry list to be deleted. At a time 200.
+ * @method string getGlossaryId() Obtain Termbase ID. You can obtain it through the DescribeGlossaries API.
+ * @method void setGlossaryId(string $GlossaryId) Set Termbase ID. You can obtain it through the DescribeGlossaries API.
+ * @method array getEntries() Obtain Terminology entry list to be deleted. Up to 200 at a time.
+ * @method void setEntries(array $Entries) Set Terminology entry list to be deleted. Up to 200 at a time.
  */
 class DeleteGlossaryEntriesRequest extends AbstractModel
 {
     /**
-     * @var string Termbase ID. Obtain through the API DescribeGlossaries.
+     * @var string Termbase ID. You can obtain it through the DescribeGlossaries API.
      */
     public $GlossaryId;
 
     /**
-     * @var array Terminology entry list to be deleted. At a time 200.
+     * @var array Terminology entry list to be deleted. Up to 200 at a time.
      */
     public $Entries;
 
     /**
-     * @param string $GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
-     * @param array $Entries Terminology entry list to be deleted. At a time 200.
+     * @param string $GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
+     * @param array $Entries Terminology entry list to be deleted. Up to 200 at a time.
      */
     function __construct()
     {

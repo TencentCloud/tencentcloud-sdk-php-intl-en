@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeApiKeyList request structure.
  *
- * @method string getPlatform() Obtain Platform type. Currently supported values: maas.
- * @method void setPlatform(string $Platform) Set Platform type. Currently supported values: maas.
- * @method integer getLimit() Obtain Number of returned results, defaults to 20, maximum value 100.
- * @method void setLimit(integer $Limit) Set Number of returned results, defaults to 20, maximum value 100.
+ * @method string getPlatform() Obtain Platform type. Currently supported value: maas.
+ * @method void setPlatform(string $Platform) Set Platform type. Currently supported value: maas.
+ * @method integer getLimit() Obtain Number of returned results. Default value: 20. Maximum value: 100.
+ * @method void setLimit(integer $Limit) Set Number of returned results. Default value: 20. Maximum value: 100.
  * @method integer getOffset() Obtain Offset. Default value: 0.
  * @method void setOffset(integer $Offset) Set Offset. Default value: 0.
- * @method array getFilters() Obtain Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
- * @method void setFilters(array $Filters) Set Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
- * @method array getSorts() Obtain Sorting condition list. Supported sorting field: apiKeyName
- * @method void setSorts(array $Sorts) Set Sorting condition list. Supported sorting field: apiKeyName
+ * @method array getFilters() Obtain Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+ * @method void setFilters(array $Filters) Set Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+ * @method array getSorts() Obtain List of sorting conditions. Supported sorting fields: apiKeyName.
+ * @method void setSorts(array $Sorts) Set List of sorting conditions. Supported sorting fields: apiKeyName.
  */
 class DescribeApiKeyListRequest extends AbstractModel
 {
     /**
-     * @var string Platform type. Currently supported values: maas.
+     * @var string Platform type. Currently supported value: maas.
      */
     public $Platform;
 
     /**
-     * @var integer Number of returned results, defaults to 20, maximum value 100.
+     * @var integer Number of returned results. Default value: 20. Maximum value: 100.
      */
     public $Limit;
 
@@ -49,21 +49,21 @@ class DescribeApiKeyListRequest extends AbstractModel
     public $Offset;
 
     /**
-     * @var array Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+     * @var array Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
      */
     public $Filters;
 
     /**
-     * @var array Sorting condition list. Supported sorting field: apiKeyName
+     * @var array List of sorting conditions. Supported sorting fields: apiKeyName.
      */
     public $Sorts;
 
     /**
-     * @param string $Platform Platform type. Currently supported values: maas.
-     * @param integer $Limit Number of returned results, defaults to 20, maximum value 100.
+     * @param string $Platform Platform type. Currently supported value: maas.
+     * @param integer $Limit Number of returned results. Default value: 20. Maximum value: 100.
      * @param integer $Offset Offset. Default value: 0.
-     * @param array $Filters Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
-     * @param array $Sorts Sorting condition list. Supported sorting field: apiKeyName
+     * @param array $Filters Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+     * @param array $Sorts List of sorting conditions. Supported sorting fields: apiKeyName.
      */
     function __construct()
     {

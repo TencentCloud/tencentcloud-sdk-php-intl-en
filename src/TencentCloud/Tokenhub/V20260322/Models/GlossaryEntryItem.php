@@ -18,16 +18,16 @@ namespace TencentCloud\Tokenhub\V20260322\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Terminology entry detail
+ * Terminology entry details
  *
  * @method string getEntryId() Obtain Terminology entry ID.
  * @method void setEntryId(string $EntryId) Set Terminology entry ID.
- * @method string getSourceTerm() Obtain Source language terminology.
- * @method void setSourceTerm(string $SourceTerm) Set Source language terminology.
- * @method string getTargetTerm() Obtain Target language terminology.
- * @method void setTargetTerm(string $TargetTerm) Set Target language terminology.
- * @method integer getUpdatedAt() Obtain Last update time. Unix timestamp (ms).
- * @method void setUpdatedAt(integer $UpdatedAt) Set Last update time. Unix timestamp (ms).
+ * @method string getSourceTerm() Obtain Terminology in the source language.
+ * @method void setSourceTerm(string $SourceTerm) Set Terminology in the source language.
+ * @method string getTargetTerm() Obtain Terminology in the target language.
+ * @method void setTargetTerm(string $TargetTerm) Set Terminology in the target language.
+ * @method integer getUpdatedAt() Obtain Update time. Unix timestamp (ms).
+ * @method void setUpdatedAt(integer $UpdatedAt) Set Update time. Unix timestamp (ms).
  */
 class GlossaryEntryItem extends AbstractModel
 {
@@ -37,25 +37,25 @@ class GlossaryEntryItem extends AbstractModel
     public $EntryId;
 
     /**
-     * @var string Source language terminology.
+     * @var string Terminology in the source language.
      */
     public $SourceTerm;
 
     /**
-     * @var string Target language terminology.
+     * @var string Terminology in the target language.
      */
     public $TargetTerm;
 
     /**
-     * @var integer Last update time. Unix timestamp (ms).
+     * @var integer Update time. Unix timestamp (ms).
      */
     public $UpdatedAt;
 
     /**
      * @param string $EntryId Terminology entry ID.
-     * @param string $SourceTerm Source language terminology.
-     * @param string $TargetTerm Target language terminology.
-     * @param integer $UpdatedAt Last update time. Unix timestamp (ms).
+     * @param string $SourceTerm Terminology in the source language.
+     * @param string $TargetTerm Terminology in the target language.
+     * @param integer $UpdatedAt Update time. Unix timestamp (ms).
      */
     function __construct()
     {

@@ -18,60 +18,76 @@ namespace TencentCloud\Tokenhub\V20260322\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Statistical aggregate values within a time period (indexed by metric key). Declares that both the tokens and search field families are in this schema, with values obtained based on the actual MetricKeys returned. See the top-level `MetricKeys` field in the response.
+ * Statistics aggregated value within a time period. The actual return value is based on `MetricKeys`. See the top-level `MetricKeys` field in the response.
  *
- * @method integer getTotalToken() Obtain <p>Total tokens accumulated within a time period.</p>
- * @method void setTotalToken(integer $TotalToken) Set <p>Total tokens accumulated within a time period.</p>
- * @method integer getInputTotalToken() Obtain <p>[tokens family] Total input tokens within a time period.</p>
- * @method void setInputTotalToken(integer $InputTotalToken) Set <p>[tokens family] Total input tokens within a time period.</p>
- * @method integer getOutputTotalToken() Obtain <p>[tokens family] Total output tokens within a time period.</p>
- * @method void setOutputTotalToken(integer $OutputTotalToken) Set <p>[tokens family] Total output tokens within a time period.</p>
- * @method integer getCacheTotalToken() Obtain <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
- * @method void setCacheTotalToken(integer $CacheTotalToken) Set <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
- * @method integer getSearchRequestCount() Obtain <p>Total online search requests in the [search group]</p>
- * @method void setSearchRequestCount(integer $SearchRequestCount) Set <p>Total online search requests in the [search group]</p>
- * @method integer getSearchCount() Obtain <p>[search family] Total search engine calls</p>
- * @method void setSearchCount(integer $SearchCount) Set <p>[search family] Total search engine calls</p>
+ * @method integer getTotalToken() Obtain <p>[tokens / apikey_usage family] Total tokens within a time period.</p>
+ * @method void setTotalToken(integer $TotalToken) Set <p>[tokens / apikey_usage family] Total tokens within a time period.</p>
+ * @method integer getInputTotalToken() Obtain <p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
+ * @method void setInputTotalToken(integer $InputTotalToken) Set <p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
+ * @method integer getOutputTotalToken() Obtain <p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
+ * @method void setOutputTotalToken(integer $OutputTotalToken) Set <p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
+ * @method integer getCacheTotalToken() Obtain <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
+ * @method void setCacheTotalToken(integer $CacheTotalToken) Set <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
+ * @method integer getSearchRequestCount() Obtain <p>Cumulative online search requests within a time period [search family]</p>
+ * @method void setSearchRequestCount(integer $SearchRequestCount) Set <p>Cumulative online search requests within a time period [search family]</p>
+ * @method integer getSearchCount() Obtain <p>Cumulative search engine call count within a time period</p>
+ * @method void setSearchCount(integer $SearchCount) Set <p>Cumulative search engine call count within a time period</p>
+ * @method integer getRequestCount() Obtain <p>Cumulative request count within a time period [apikey_usage family]</p>
+ * @method void setRequestCount(integer $RequestCount) Set <p>Cumulative request count within a time period [apikey_usage family]</p>
+ * @method integer getRequestFailCount() Obtain <p>Cumulative failed requests within a time period [apikey_usage family]</p>
+ * @method void setRequestFailCount(integer $RequestFailCount) Set <p>Cumulative failed requests within a time period [apikey_usage family]</p>
  */
 class UsageStats extends AbstractModel
 {
     /**
-     * @var integer <p>Total tokens accumulated within a time period.</p>
+     * @var integer <p>[tokens / apikey_usage family] Total tokens within a time period.</p>
      */
     public $TotalToken;
 
     /**
-     * @var integer <p>[tokens family] Total input tokens within a time period.</p>
+     * @var integer <p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
      */
     public $InputTotalToken;
 
     /**
-     * @var integer <p>[tokens family] Total output tokens within a time period.</p>
+     * @var integer <p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
      */
     public $OutputTotalToken;
 
     /**
-     * @var integer <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
+     * @var integer <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
      */
     public $CacheTotalToken;
 
     /**
-     * @var integer <p>Total online search requests in the [search group]</p>
+     * @var integer <p>Cumulative online search requests within a time period [search family]</p>
      */
     public $SearchRequestCount;
 
     /**
-     * @var integer <p>[search family] Total search engine calls</p>
+     * @var integer <p>Cumulative search engine call count within a time period</p>
      */
     public $SearchCount;
 
     /**
-     * @param integer $TotalToken <p>Total tokens accumulated within a time period.</p>
-     * @param integer $InputTotalToken <p>[tokens family] Total input tokens within a time period.</p>
-     * @param integer $OutputTotalToken <p>[tokens family] Total output tokens within a time period.</p>
-     * @param integer $CacheTotalToken <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
-     * @param integer $SearchRequestCount <p>Total online search requests in the [search group]</p>
-     * @param integer $SearchCount <p>[search family] Total search engine calls</p>
+     * @var integer <p>Cumulative request count within a time period [apikey_usage family]</p>
+     */
+    public $RequestCount;
+
+    /**
+     * @var integer <p>Cumulative failed requests within a time period [apikey_usage family]</p>
+     */
+    public $RequestFailCount;
+
+    /**
+     * @param integer $TotalToken <p>[tokens / apikey_usage family] Total tokens within a time period.</p>
+     * @param integer $InputTotalToken <p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
+     * @param integer $OutputTotalToken <p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
+     * @param integer $CacheTotalToken <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
+     * @param integer $SearchRequestCount <p>Cumulative online search requests within a time period [search family]</p>
+     * @param integer $SearchCount <p>Cumulative search engine call count within a time period</p>
+     * @param integer $RequestCount <p>Cumulative request count within a time period [apikey_usage family]</p>
+     * @param integer $RequestFailCount <p>Cumulative failed requests within a time period [apikey_usage family]</p>
      */
     function __construct()
     {
@@ -108,6 +124,14 @@ class UsageStats extends AbstractModel
 
         if (array_key_exists("SearchCount",$param) and $param["SearchCount"] !== null) {
             $this->SearchCount = $param["SearchCount"];
+        }
+
+        if (array_key_exists("RequestCount",$param) and $param["RequestCount"] !== null) {
+            $this->RequestCount = $param["RequestCount"];
+        }
+
+        if (array_key_exists("RequestFailCount",$param) and $param["RequestFailCount"] !== null) {
+            $this->RequestFailCount = $param["RequestFailCount"];
         }
     }
 }

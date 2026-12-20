@@ -18,76 +18,76 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Output format for real-time log delivery. You can directly use the specified predefined log output format (JSON Lines / csv) through the FormatType parameter, or define a variant output format through additional parameters based on the predefined log output format. For usage details, see [Custom Log Output Format](https://www.tencentcloud.com/document/product/1552/110448?from_cn_redirect=1).
+ * Output format of real-time log shipping. You can use the FormatType parameter to directly specify a preset log output format (JSON Lines / csv), or customize a variant output format based on the preset format by using other parameters. For details, see [Custom Log Output Format](https://www.tencentcloud.com/document/product/1552/110448?from_cn_redirect=1).
  *
- * @method string getFormatType() Obtain <p>Log output format. Valid values:</p><ul><li>`json`: uses the preset JSON Lines format, where the fields in each log entry are presented as key-value pairs;</li><li>`csv`: uses the preset CSV format, where each log entry presents only field values and not field names;</li><li>`template`: uses a user-defined output template, which allows you to customize the layout and concatenation of each log entry. It must be used together with the `RecordTemplate` parameter.</li></ul>
- * @method void setFormatType(string $FormatType) Set <p>Log output format. Valid values:</p><ul><li>`json`: uses the preset JSON Lines format, where the fields in each log entry are presented as key-value pairs;</li><li>`csv`: uses the preset CSV format, where each log entry presents only field values and not field names;</li><li>`template`: uses a user-defined output template, which allows you to customize the layout and concatenation of each log entry. It must be used together with the `RecordTemplate` parameter.</li></ul>
- * @method string getBatchPrefix() Obtain <p>A string added before each log delivery batch. Each log delivery batch may contain multiple log records.</p>
- * @method void setBatchPrefix(string $BatchPrefix) Set <p>A string added before each log delivery batch. Each log delivery batch may contain multiple log records.</p>
- * @method string getBatchSuffix() Obtain <p>A string appended after each log delivery batch.</p>
- * @method void setBatchSuffix(string $BatchSuffix) Set <p>A string appended after each log delivery batch.</p>
- * @method string getRecordPrefix() Obtain <p>Prefix of a single log entry. String added before each log record.</p>
- * @method void setRecordPrefix(string $RecordPrefix) Set <p>Prefix of a single log entry. String added before each log record.</p>
- * @method string getRecordSuffix() Obtain <p>Suffix of a single log entry. String appended after each log record.</p>
- * @method void setRecordSuffix(string $RecordSuffix) Set <p>Suffix of a single log entry. String appended after each log record.</p>
- * @method string getRecordDelimiter() Obtain <p>Log delimiter. String inserted between log records as a separator. Valid values:</p><ul><li>`\n`: line feed;</li><li>`\t`: tab;</li><li>`,`: half-width comma.</li></ul>
- * @method void setRecordDelimiter(string $RecordDelimiter) Set <p>Log delimiter. String inserted between log records as a separator. Valid values:</p><ul><li>`\n`: line feed;</li><li>`\t`: tab;</li><li>`,`: half-width comma.</li></ul>
- * @method string getRecordTemplate() Obtain <p>Log template. Output template of a single log entry, with a length limit of 4 KB. It takes effect only when `FormatType` = `template`. It allows you to customize the layout and concatenation of the configured delivery fields according to the template.</p>
- * @method void setRecordTemplate(string $RecordTemplate) Set <p>Log template. Output template of a single log entry, with a length limit of 4 KB. It takes effect only when `FormatType` = `template`. It allows you to customize the layout and concatenation of the configured delivery fields according to the template.</p>
- * @method string getFieldDelimiter() Obtain <p>Field delimiter. String inserted between fields within a single log record as a separator. It takes effect only when `FormatType` = `csv`. Valid values:</p><ul><li>`\t`: tab;</li><li>`,`: half-width comma;</li><li>`;`: half-width semicolon.</li></ul>
- * @method void setFieldDelimiter(string $FieldDelimiter) Set <p>Field delimiter. String inserted between fields within a single log record as a separator. It takes effect only when `FormatType` = `csv`. Valid values:</p><ul><li>`\t`: tab;</li><li>`,`: half-width comma;</li><li>`;`: half-width semicolon.</li></ul>
+ * @method string getFormatType() Obtain <p>Log output format. Valid values:</p><ul><li>json: Use the preset log output format JSON Lines, where fields in a single log are presented as key-value pairs.</li><li>csv: Use the preset log output format csv, where only field values are presented in a single log, without field names.</li><li>template: Use a custom output template, which supports custom layout and concatenation in a single log according to the custom template. This must be used together with the RecordTemplate field.</li></ul>
+ * @method void setFormatType(string $FormatType) Set <p>Log output format. Valid values:</p><ul><li>json: Use the preset log output format JSON Lines, where fields in a single log are presented as key-value pairs.</li><li>csv: Use the preset log output format csv, where only field values are presented in a single log, without field names.</li><li>template: Use a custom output template, which supports custom layout and concatenation in a single log according to the custom template. This must be used together with the RecordTemplate field.</li></ul>
+ * @method string getBatchPrefix() Obtain <p>String added before each log shipping batch. Each log shipping batch may contain multiple log records.</p>
+ * @method void setBatchPrefix(string $BatchPrefix) Set <p>String added before each log shipping batch. Each log shipping batch may contain multiple log records.</p>
+ * @method string getBatchSuffix() Obtain <p>String appended after each log shipping batch.</p>
+ * @method void setBatchSuffix(string $BatchSuffix) Set <p>String appended after each log shipping batch.</p>
+ * @method string getRecordPrefix() Obtain <p>Log prefix, a string added before each log record.</p>
+ * @method void setRecordPrefix(string $RecordPrefix) Set <p>Log prefix, a string added before each log record.</p>
+ * @method string getRecordSuffix() Obtain <p>Log suffix, a string appended after each log record.</p>
+ * @method void setRecordSuffix(string $RecordSuffix) Set <p>Log suffix, a string appended after each log record.</p>
+ * @method string getRecordDelimiter() Obtain <p>Log delimiter, a string inserted between log records as a separator. Valid values:</p><ul><li>\n: Line break</li><li>\t: Tab</li><li>,: Halfwidth comma</li></ul>
+ * @method void setRecordDelimiter(string $RecordDelimiter) Set <p>Log delimiter, a string inserted between log records as a separator. Valid values:</p><ul><li>\n: Line break</li><li>\t: Tab</li><li>,: Halfwidth comma</li></ul>
+ * @method string getRecordTemplate() Obtain <p>Log template, the output template for a single log, with a length limit of 4 KB. It takes effect only when FormatType = template. It supports custom layout and concatenation of configured push fields according to the template.</p>
+ * @method void setRecordTemplate(string $RecordTemplate) Set <p>Log template, the output template for a single log, with a length limit of 4 KB. It takes effect only when FormatType = template. It supports custom layout and concatenation of configured push fields according to the template.</p>
+ * @method string getFieldDelimiter() Obtain <p>Field delimiter, a string inserted between fields within a single log record as a separator. It takes effect only when FormatType = csv. Valid values:<ul><li>\t: Tab</li><li>,: Halfwidth comma</li><li>;: Halfwidth semicolon</li></ul></p>
+ * @method void setFieldDelimiter(string $FieldDelimiter) Set <p>Field delimiter, a string inserted between fields within a single log record as a separator. It takes effect only when FormatType = csv. Valid values:<ul><li>\t: Tab</li><li>,: Halfwidth comma</li><li>;: Halfwidth semicolon</li></ul></p>
  */
 class LogFormat extends AbstractModel
 {
     /**
-     * @var string <p>Log output format. Valid values:</p><ul><li>`json`: uses the preset JSON Lines format, where the fields in each log entry are presented as key-value pairs;</li><li>`csv`: uses the preset CSV format, where each log entry presents only field values and not field names;</li><li>`template`: uses a user-defined output template, which allows you to customize the layout and concatenation of each log entry. It must be used together with the `RecordTemplate` parameter.</li></ul>
+     * @var string <p>Log output format. Valid values:</p><ul><li>json: Use the preset log output format JSON Lines, where fields in a single log are presented as key-value pairs.</li><li>csv: Use the preset log output format csv, where only field values are presented in a single log, without field names.</li><li>template: Use a custom output template, which supports custom layout and concatenation in a single log according to the custom template. This must be used together with the RecordTemplate field.</li></ul>
      */
     public $FormatType;
 
     /**
-     * @var string <p>A string added before each log delivery batch. Each log delivery batch may contain multiple log records.</p>
+     * @var string <p>String added before each log shipping batch. Each log shipping batch may contain multiple log records.</p>
      */
     public $BatchPrefix;
 
     /**
-     * @var string <p>A string appended after each log delivery batch.</p>
+     * @var string <p>String appended after each log shipping batch.</p>
      */
     public $BatchSuffix;
 
     /**
-     * @var string <p>Prefix of a single log entry. String added before each log record.</p>
+     * @var string <p>Log prefix, a string added before each log record.</p>
      */
     public $RecordPrefix;
 
     /**
-     * @var string <p>Suffix of a single log entry. String appended after each log record.</p>
+     * @var string <p>Log suffix, a string appended after each log record.</p>
      */
     public $RecordSuffix;
 
     /**
-     * @var string <p>Log delimiter. String inserted between log records as a separator. Valid values:</p><ul><li>`\n`: line feed;</li><li>`\t`: tab;</li><li>`,`: half-width comma.</li></ul>
+     * @var string <p>Log delimiter, a string inserted between log records as a separator. Valid values:</p><ul><li>\n: Line break</li><li>\t: Tab</li><li>,: Halfwidth comma</li></ul>
      */
     public $RecordDelimiter;
 
     /**
-     * @var string <p>Log template. Output template of a single log entry, with a length limit of 4 KB. It takes effect only when `FormatType` = `template`. It allows you to customize the layout and concatenation of the configured delivery fields according to the template.</p>
+     * @var string <p>Log template, the output template for a single log, with a length limit of 4 KB. It takes effect only when FormatType = template. It supports custom layout and concatenation of configured push fields according to the template.</p>
      */
     public $RecordTemplate;
 
     /**
-     * @var string <p>Field delimiter. String inserted between fields within a single log record as a separator. It takes effect only when `FormatType` = `csv`. Valid values:</p><ul><li>`\t`: tab;</li><li>`,`: half-width comma;</li><li>`;`: half-width semicolon.</li></ul>
+     * @var string <p>Field delimiter, a string inserted between fields within a single log record as a separator. It takes effect only when FormatType = csv. Valid values:<ul><li>\t: Tab</li><li>,: Halfwidth comma</li><li>;: Halfwidth semicolon</li></ul></p>
      */
     public $FieldDelimiter;
 
     /**
-     * @param string $FormatType <p>Log output format. Valid values:</p><ul><li>`json`: uses the preset JSON Lines format, where the fields in each log entry are presented as key-value pairs;</li><li>`csv`: uses the preset CSV format, where each log entry presents only field values and not field names;</li><li>`template`: uses a user-defined output template, which allows you to customize the layout and concatenation of each log entry. It must be used together with the `RecordTemplate` parameter.</li></ul>
-     * @param string $BatchPrefix <p>A string added before each log delivery batch. Each log delivery batch may contain multiple log records.</p>
-     * @param string $BatchSuffix <p>A string appended after each log delivery batch.</p>
-     * @param string $RecordPrefix <p>Prefix of a single log entry. String added before each log record.</p>
-     * @param string $RecordSuffix <p>Suffix of a single log entry. String appended after each log record.</p>
-     * @param string $RecordDelimiter <p>Log delimiter. String inserted between log records as a separator. Valid values:</p><ul><li>`\n`: line feed;</li><li>`\t`: tab;</li><li>`,`: half-width comma.</li></ul>
-     * @param string $RecordTemplate <p>Log template. Output template of a single log entry, with a length limit of 4 KB. It takes effect only when `FormatType` = `template`. It allows you to customize the layout and concatenation of the configured delivery fields according to the template.</p>
-     * @param string $FieldDelimiter <p>Field delimiter. String inserted between fields within a single log record as a separator. It takes effect only when `FormatType` = `csv`. Valid values:</p><ul><li>`\t`: tab;</li><li>`,`: half-width comma;</li><li>`;`: half-width semicolon.</li></ul>
+     * @param string $FormatType <p>Log output format. Valid values:</p><ul><li>json: Use the preset log output format JSON Lines, where fields in a single log are presented as key-value pairs.</li><li>csv: Use the preset log output format csv, where only field values are presented in a single log, without field names.</li><li>template: Use a custom output template, which supports custom layout and concatenation in a single log according to the custom template. This must be used together with the RecordTemplate field.</li></ul>
+     * @param string $BatchPrefix <p>String added before each log shipping batch. Each log shipping batch may contain multiple log records.</p>
+     * @param string $BatchSuffix <p>String appended after each log shipping batch.</p>
+     * @param string $RecordPrefix <p>Log prefix, a string added before each log record.</p>
+     * @param string $RecordSuffix <p>Log suffix, a string appended after each log record.</p>
+     * @param string $RecordDelimiter <p>Log delimiter, a string inserted between log records as a separator. Valid values:</p><ul><li>\n: Line break</li><li>\t: Tab</li><li>,: Halfwidth comma</li></ul>
+     * @param string $RecordTemplate <p>Log template, the output template for a single log, with a length limit of 4 KB. It takes effect only when FormatType = template. It supports custom layout and concatenation of configured push fields according to the template.</p>
+     * @param string $FieldDelimiter <p>Field delimiter, a string inserted between fields within a single log record as a separator. It takes effect only when FormatType = csv. Valid values:<ul><li>\t: Tab</li><li>,: Halfwidth comma</li><li>;: Halfwidth semicolon</li></ul></p>
      */
     function __construct()
     {

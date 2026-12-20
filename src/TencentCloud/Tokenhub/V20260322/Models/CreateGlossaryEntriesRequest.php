@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateGlossaryEntries request structure.
  *
- * @method string getGlossaryId() Obtain Termbase ID. Obtain through the API DescribeGlossaries.
- * @method void setGlossaryId(string $GlossaryId) Set Termbase ID. Obtain through the API DescribeGlossaries.
- * @method array getEntries() Obtain Terminology entry list. At a time 100.
- * @method void setEntries(array $Entries) Set Terminology entry list. At a time 100.
+ * @method string getGlossaryId() Obtain Termbase ID. You can obtain it through the DescribeGlossaries API.
+ * @method void setGlossaryId(string $GlossaryId) Set Termbase ID. You can obtain it through the DescribeGlossaries API.
+ * @method array getEntries() Obtain Terminology entry list. Up to 100 at a time.
+ * @method void setEntries(array $Entries) Set Terminology entry list. Up to 100 at a time.
  */
 class CreateGlossaryEntriesRequest extends AbstractModel
 {
     /**
-     * @var string Termbase ID. Obtain through the API DescribeGlossaries.
+     * @var string Termbase ID. You can obtain it through the DescribeGlossaries API.
      */
     public $GlossaryId;
 
     /**
-     * @var array Terminology entry list. At a time 100.
+     * @var array Terminology entry list. Up to 100 at a time.
      */
     public $Entries;
 
     /**
-     * @param string $GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
-     * @param array $Entries Terminology entry list. At a time 100.
+     * @param string $GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
+     * @param array $Entries Terminology entry list. Up to 100 at a time.
      */
     function __construct()
     {

@@ -18,36 +18,36 @@ namespace TencentCloud\Tokenhub\V20260322\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Modify terminology entry
+ * Modify a terminology entry
  *
- * @method string getEntryId() Obtain Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
- * @method void setEntryId(string $EntryId) Set Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
- * @method string getSourceTerm() Obtain Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
- * @method void setSourceTerm(string $SourceTerm) Set Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
- * @method string getTargetTerm() Obtain Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
- * @method void setTargetTerm(string $TargetTerm) Set Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
+ * @method string getEntryId() Obtain Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
+ * @method void setEntryId(string $EntryId) Set Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
+ * @method string getSourceTerm() Obtain Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
+ * @method void setSourceTerm(string $SourceTerm) Set Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
+ * @method string getTargetTerm() Obtain Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
+ * @method void setTargetTerm(string $TargetTerm) Set Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
  */
 class ModifyGlossaryEntryInput extends AbstractModel
 {
     /**
-     * @var string Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+     * @var string Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
      */
     public $EntryId;
 
     /**
-     * @var string Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
+     * @var string Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
      */
     public $SourceTerm;
 
     /**
-     * @var string Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
+     * @var string Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
      */
     public $TargetTerm;
 
     /**
-     * @param string $EntryId Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
-     * @param string $SourceTerm Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
-     * @param string $TargetTerm Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
+     * @param string $EntryId Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
+     * @param string $SourceTerm Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
+     * @param string $TargetTerm Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
      */
     function __construct()
     {

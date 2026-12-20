@@ -18,36 +18,36 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Configuration information of real-time log delivery to Tencent Cloud CLS.
+ * Configuration information for real-time log shipping to Tencent Cloud CLS.
  *
- * @method string getLogSetId() Obtain Tencent Cloud CLS log set ID.	
- * @method void setLogSetId(string $LogSetId) Set Tencent Cloud CLS log set ID.	
- * @method string getTopicId() Obtain Tencent Cloud CLS log topic ID.
- * @method void setTopicId(string $TopicId) Set Tencent Cloud CLS log topic ID.
- * @method string getLogSetRegion() Obtain Region of the Tencent Cloud CLS log set.
- * @method void setLogSetRegion(string $LogSetRegion) Set Region of the Tencent Cloud CLS log set.
+ * @method string getLogSetId() Obtain ID of the Tencent Cloud CLS logset.	
+ * @method void setLogSetId(string $LogSetId) Set ID of the Tencent Cloud CLS logset.	
+ * @method string getTopicId() Obtain ID of the Tencent Cloud CLS log topic.
+ * @method void setTopicId(string $TopicId) Set ID of the Tencent Cloud CLS log topic.
+ * @method string getLogSetRegion() Obtain Region where the Tencent Cloud CLS logset resides.
+ * @method void setLogSetRegion(string $LogSetRegion) Set Region where the Tencent Cloud CLS logset resides.
  */
 class CLSTopic extends AbstractModel
 {
     /**
-     * @var string Tencent Cloud CLS log set ID.	
+     * @var string ID of the Tencent Cloud CLS logset.	
      */
     public $LogSetId;
 
     /**
-     * @var string Tencent Cloud CLS log topic ID.
+     * @var string ID of the Tencent Cloud CLS log topic.
      */
     public $TopicId;
 
     /**
-     * @var string Region of the Tencent Cloud CLS log set.
+     * @var string Region where the Tencent Cloud CLS logset resides.
      */
     public $LogSetRegion;
 
     /**
-     * @param string $LogSetId Tencent Cloud CLS log set ID.	
-     * @param string $TopicId Tencent Cloud CLS log topic ID.
-     * @param string $LogSetRegion Region of the Tencent Cloud CLS log set.
+     * @param string $LogSetId ID of the Tencent Cloud CLS logset.	
+     * @param string $TopicId ID of the Tencent Cloud CLS log topic.
+     * @param string $LogSetRegion Region where the Tencent Cloud CLS logset resides.
      */
     function __construct()
     {

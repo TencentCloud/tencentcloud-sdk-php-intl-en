@@ -20,19 +20,19 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeGlossaries request structure.
  *
- * @method integer getLimit() Obtain Number of returned results. Defaults to 20, maximum value is 100.
- * @method void setLimit(integer $Limit) Set Number of returned results. Defaults to 20, maximum value is 100.
+ * @method integer getLimit() Obtain Number of returned results. Default value: 20. Maximum value: 100.
+ * @method void setLimit(integer $Limit) Set Number of returned results. Default value: 20. Maximum value: 100.
  * @method integer getOffset() Obtain Offset. Default value: 0.
  * @method void setOffset(integer $Offset) Set Offset. Default value: 0.
- * @method array getFilters() Obtain Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
- * @method void setFilters(array $Filters) Set Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
- * @method array getSorts() Obtain Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
- * @method void setSorts(array $Sorts) Set Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
+ * @method array getFilters() Obtain Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
+ * @method void setFilters(array $Filters) Set Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
+ * @method array getSorts() Obtain List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
+ * @method void setSorts(array $Sorts) Set List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
  */
 class DescribeGlossariesRequest extends AbstractModel
 {
     /**
-     * @var integer Number of returned results. Defaults to 20, maximum value is 100.
+     * @var integer Number of returned results. Default value: 20. Maximum value: 100.
      */
     public $Limit;
 
@@ -42,20 +42,20 @@ class DescribeGlossariesRequest extends AbstractModel
     public $Offset;
 
     /**
-     * @var array Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
+     * @var array Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
      */
     public $Filters;
 
     /**
-     * @var array Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
+     * @var array List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
      */
     public $Sorts;
 
     /**
-     * @param integer $Limit Number of returned results. Defaults to 20, maximum value is 100.
+     * @param integer $Limit Number of returned results. Default value: 20. Maximum value: 100.
      * @param integer $Offset Offset. Default value: 0.
-     * @param array $Filters Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
-     * @param array $Sorts Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
+     * @param array $Filters Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
+     * @param array $Sorts List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
      */
     function __construct()
     {

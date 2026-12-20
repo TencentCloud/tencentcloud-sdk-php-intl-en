@@ -18,28 +18,28 @@ namespace TencentCloud\Tokenhub\V20260322\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Create terminology entry
+ * Create a terminology entry
  *
- * @method string getSourceTerm() Obtain Source language terminology. Maximum 1000 characters.
- * @method void setSourceTerm(string $SourceTerm) Set Source language terminology. Maximum 1000 characters.
- * @method string getTargetTerm() Obtain Target language terminology. Maximum 1000 characters.
- * @method void setTargetTerm(string $TargetTerm) Set Target language terminology. Maximum 1000 characters.
+ * @method string getSourceTerm() Obtain Terminology of the source language. Maximum length: 1000 characters.
+ * @method void setSourceTerm(string $SourceTerm) Set Terminology of the source language. Maximum length: 1000 characters.
+ * @method string getTargetTerm() Obtain Terminology of the target language. Maximum length: 1000 characters.
+ * @method void setTargetTerm(string $TargetTerm) Set Terminology of the target language. Maximum length: 1000 characters.
  */
 class GlossaryEntryInput extends AbstractModel
 {
     /**
-     * @var string Source language terminology. Maximum 1000 characters.
+     * @var string Terminology of the source language. Maximum length: 1000 characters.
      */
     public $SourceTerm;
 
     /**
-     * @var string Target language terminology. Maximum 1000 characters.
+     * @var string Terminology of the target language. Maximum length: 1000 characters.
      */
     public $TargetTerm;
 
     /**
-     * @param string $SourceTerm Source language terminology. Maximum 1000 characters.
-     * @param string $TargetTerm Target language terminology. Maximum 1000 characters.
+     * @param string $SourceTerm Terminology of the source language. Maximum length: 1000 characters.
+     * @param string $TargetTerm Terminology of the target language. Maximum length: 1000 characters.
      */
     function __construct()
     {

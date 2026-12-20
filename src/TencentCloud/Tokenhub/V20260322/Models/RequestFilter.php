@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setName(string $Name) Set Filter field name.
  * @method string getOp() Obtain Filter operator. Values: EXACT (exact match), FUZZY (fuzzy matching), NOT (exclusion).
  * @method void setOp(string $Op) Set Filter operator. Values: EXACT (exact match), FUZZY (fuzzy matching), NOT (exclusion).
- * @method array getValues() Obtain Filter value list. Supports up to 10.
- * @method void setValues(array $Values) Set Filter value list. Supports up to 10.
+ * @method array getValues() Obtain Filter value list. A maximum of 10 supported.
+ * @method void setValues(array $Values) Set Filter value list. A maximum of 10 supported.
  */
 class RequestFilter extends AbstractModel
 {
@@ -40,14 +40,14 @@ class RequestFilter extends AbstractModel
     public $Op;
 
     /**
-     * @var array Filter value list. Supports up to 10.
+     * @var array Filter value list. A maximum of 10 supported.
      */
     public $Values;
 
     /**
      * @param string $Name Filter field name.
      * @param string $Op Filter operator. Values: EXACT (exact match), FUZZY (fuzzy matching), NOT (exclusion).
-     * @param array $Values Filter value list. Supports up to 10.
+     * @param array $Values Filter value list. A maximum of 10 supported.
      */
     function __construct()
     {

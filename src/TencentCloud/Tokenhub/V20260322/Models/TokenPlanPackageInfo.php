@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Main limit package info
  *
- * @method string getTotalQuota() Obtain Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
- * @method void setTotalQuota(string $TotalQuota) Set Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+ * @method string getTotalQuota() Obtain Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+ * @method void setTotalQuota(string $TotalQuota) Set Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
  * @method string getTotalUsed() Obtain Total used quota. The unit varies by package type: credits (enterprise edition professional package), tokens (enterprise edition auto package)
  * @method void setTotalUsed(string $TotalUsed) Set Total used quota. The unit varies by package type: credits (enterprise edition professional package), tokens (enterprise edition auto package)
  * @method integer getTotalCycles() Obtain Total number of periods.
@@ -40,8 +40,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSharedPool(string $SharedPool) Set Total shared pool quota. The measurement unit varies based on the package type: credits (enterprise edition professional package), tokens (enterprise edition auto package).
  * @method string getSharedUsed() Obtain Shared used credit. The unit varies by package type: credits (enterprise edition professional package), tokens (enterprise edition auto package)
  * @method void setSharedUsed(string $SharedUsed) Set Shared used credit. The unit varies by package type: credits (enterprise edition professional package), tokens (enterprise edition auto package)
- * @method string getCycleQuota() Obtain Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
- * @method void setCycleQuota(string $CycleQuota) Set Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+ * @method string getCycleQuota() Obtain Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+ * @method void setCycleQuota(string $CycleQuota) Set Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
  * @method integer getCurrentCycle() Obtain Current cycle.
  * @method void setCurrentCycle(integer $CurrentCycle) Set Current cycle.
  * @method integer getRemainCycles() Obtain Remaining cycle.
@@ -50,7 +50,7 @@ use TencentCloud\Common\AbstractModel;
 class TokenPlanPackageInfo extends AbstractModel
 {
     /**
-     * @var string Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+     * @var string Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
      */
     public $TotalQuota;
 
@@ -100,7 +100,7 @@ class TokenPlanPackageInfo extends AbstractModel
     public $SharedUsed;
 
     /**
-     * @var string Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+     * @var string Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
      */
     public $CycleQuota;
 
@@ -115,7 +115,7 @@ class TokenPlanPackageInfo extends AbstractModel
     public $RemainCycles;
 
     /**
-     * @param string $TotalQuota Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+     * @param string $TotalQuota Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
      * @param string $TotalUsed Total used quota. The unit varies by package type: credits (enterprise edition professional package), tokens (enterprise edition auto package)
      * @param integer $TotalCycles Total number of periods.
      * @param string $CycleUnit Period unit. Value: month
@@ -125,7 +125,7 @@ class TokenPlanPackageInfo extends AbstractModel
      * @param string $ExclusiveUsed Used credit of the dedicated pool. The unit varies based on the package type: credits for the enterprise professional package, and tokens for the enterprise auto package.
      * @param string $SharedPool Total shared pool quota. The measurement unit varies based on the package type: credits (enterprise edition professional package), tokens (enterprise edition auto package).
      * @param string $SharedUsed Shared used credit. The unit varies by package type: credits (enterprise edition professional package), tokens (enterprise edition auto package)
-     * @param string $CycleQuota Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+     * @param string $CycleQuota Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
      * @param integer $CurrentCycle Current cycle.
      * @param integer $RemainCycles Remaining cycle.
      */

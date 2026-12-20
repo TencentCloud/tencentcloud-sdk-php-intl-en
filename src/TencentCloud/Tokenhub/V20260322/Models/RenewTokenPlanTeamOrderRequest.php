@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RenewTokenPlanTeamOrder request structure.
  *
- * @method string getTeamId() Obtain Package ID, which can be obtained through the DescribeTokenPlanList API.
- * @method void setTeamId(string $TeamId) Set Package ID, which can be obtained through the DescribeTokenPlanList API.
+ * @method string getTeamId() Obtain Package ID. You can obtain it through the DescribeTokenPlanList API.
+ * @method void setTeamId(string $TeamId) Set Package ID. You can obtain it through the DescribeTokenPlanList API.
  * @method integer getTimeSpan() Obtain Renewal duration. Unit: month. Must be greater than 0.
  * @method void setTimeSpan(integer $TimeSpan) Set Renewal duration. Unit: month. Must be greater than 0.
  */
 class RenewTokenPlanTeamOrderRequest extends AbstractModel
 {
     /**
-     * @var string Package ID, which can be obtained through the DescribeTokenPlanList API.
+     * @var string Package ID. You can obtain it through the DescribeTokenPlanList API.
      */
     public $TeamId;
 
@@ -38,7 +38,7 @@ class RenewTokenPlanTeamOrderRequest extends AbstractModel
     public $TimeSpan;
 
     /**
-     * @param string $TeamId Package ID, which can be obtained through the DescribeTokenPlanList API.
+     * @param string $TeamId Package ID. You can obtain it through the DescribeTokenPlanList API.
      * @param integer $TimeSpan Renewal duration. Unit: month. Must be greater than 0.
      */
     function __construct()

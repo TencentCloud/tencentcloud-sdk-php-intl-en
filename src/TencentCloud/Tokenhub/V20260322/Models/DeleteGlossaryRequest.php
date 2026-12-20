@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteGlossary request structure.
  *
- * @method string getGlossaryId() Obtain Termbase ID. Obtain through the API DescribeGlossaries.
- * @method void setGlossaryId(string $GlossaryId) Set Termbase ID. Obtain through the API DescribeGlossaries.
+ * @method string getGlossaryId() Obtain Termbase ID. You can obtain it through the DescribeGlossaries API.
+ * @method void setGlossaryId(string $GlossaryId) Set Termbase ID. You can obtain it through the DescribeGlossaries API.
  */
 class DeleteGlossaryRequest extends AbstractModel
 {
     /**
-     * @var string Termbase ID. Obtain through the API DescribeGlossaries.
+     * @var string Termbase ID. You can obtain it through the DescribeGlossaries API.
      */
     public $GlossaryId;
 
     /**
-     * @param string $GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+     * @param string $GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
      */
     function __construct()
     {

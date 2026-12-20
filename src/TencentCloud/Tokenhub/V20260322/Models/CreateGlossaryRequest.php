@@ -22,12 +22,12 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getName() Obtain Terminology library name. Maximum 50 characters.
  * @method void setName(string $Name) Set Terminology library name. Maximum 50 characters.
- * @method string getSource() Obtain Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
- * @method void setSource(string $Source) Set Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
- * @method string getTarget() Obtain Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
- * @method void setTarget(string $Target) Set Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
- * @method string getDescription() Obtain Termbase description. Maximum 255 characters.
- * @method void setDescription(string $Description) Set Termbase description. Maximum 255 characters.
+ * @method string getSource() Obtain Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
+ * @method void setSource(string $Source) Set Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
+ * @method string getTarget() Obtain Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
+ * @method void setTarget(string $Target) Set Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
+ * @method string getDescription() Obtain Terminology repository description. Maximum length: 255 characters.
+ * @method void setDescription(string $Description) Set Terminology repository description. Maximum length: 255 characters.
  */
 class CreateGlossaryRequest extends AbstractModel
 {
@@ -37,25 +37,25 @@ class CreateGlossaryRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var string Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
+     * @var string Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
      */
     public $Source;
 
     /**
-     * @var string Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
+     * @var string Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
      */
     public $Target;
 
     /**
-     * @var string Termbase description. Maximum 255 characters.
+     * @var string Terminology repository description. Maximum length: 255 characters.
      */
     public $Description;
 
     /**
      * @param string $Name Terminology library name. Maximum 50 characters.
-     * @param string $Source Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
-     * @param string $Target Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
-     * @param string $Description Termbase description. Maximum 255 characters.
+     * @param string $Source Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
+     * @param string $Target Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
+     * @param string $Description Terminology repository description. Maximum length: 255 characters.
      */
     function __construct()
     {

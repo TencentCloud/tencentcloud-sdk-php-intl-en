@@ -24,38 +24,38 @@ use TencentCloud\Common\AbstractModel;
  * @method void setApiKeyId(string $ApiKeyId) Set API Key ID.
  * @method string getName() Obtain Name
  * @method void setName(string $Name) Set Name
- * @method string getApiKey() Obtain API Key value (plaintext).
- * @method void setApiKey(string $ApiKey) Set API Key value (plaintext).
+ * @method string getApiKey() Obtain API key value (plaintext).
+ * @method void setApiKey(string $ApiKey) Set API key value (plaintext).
  * @method string getRemark() Obtain Remarks.
  * @method void setRemark(string $Remark) Set Remarks.
- * @method string getPlatform() Obtain Platform type. Enumerate: maas.
- * @method void setPlatform(string $Platform) Set Platform type. Enumerate: maas.
+ * @method string getPlatform() Obtain Platform type. Enumerated values: maas
+ * @method void setPlatform(string $Platform) Set Platform type. Enumerated values: maas
  * @method string getUin() Obtain Root account.
  * @method void setUin(string $Uin) Set Root account.
  * @method string getSubUin() Obtain Sub-account.
  * @method void setSubUin(string $SubUin) Set Sub-account.
  * @method string getStatus() Obtain Status. Valid values: enable, disable.
  * @method void setStatus(string $Status) Set Status. Valid values: enable, disable.
- * @method string getBindType() Obtain Binding type. Value: all (all models and access points), model_all_endpoint_custom (all models + custom access point), model_custom_endpoint_all (custom model + all access points), model_custom_endpoint_custom (custom model + custom access point).
- * @method void setBindType(string $BindType) Set Binding type. Value: all (all models and access points), model_all_endpoint_custom (all models + custom access point), model_custom_endpoint_all (custom model + all access points), model_custom_endpoint_custom (custom model + custom access point).
+ * @method string getBindType() Obtain Binding type. Valid values: all (all models and access points), model_all_endpoint_custom (all models + custom access points), model_custom_endpoint_all (custom models + all access points), model_custom_endpoint_custom (custom models + custom access points).
+ * @method void setBindType(string $BindType) Set Binding type. Valid values: all (all models and access points), model_all_endpoint_custom (all models + custom access points), model_custom_endpoint_all (custom models + all access points), model_custom_endpoint_custom (custom models + custom access points).
  * @method string getCreateTime() Obtain Creation time. Format: YYYY-MM-DD HH:mm:ss.
  * @method void setCreateTime(string $CreateTime) Set Creation time. Format: YYYY-MM-DD HH:mm:ss.
- * @method string getUpdateTime() Obtain Last update time. Format: YYYY-MM-DD HH:mm:ss.
- * @method void setUpdateTime(string $UpdateTime) Set Last update time. Format: YYYY-MM-DD HH:mm:ss.
- * @method string getAppId() Obtain App ID.
- * @method void setAppId(string $AppId) Set App ID.
+ * @method string getUpdateTime() Obtain Update time. Format: YYYY-MM-DD HH:mm:ss.
+ * @method void setUpdateTime(string $UpdateTime) Set Update time. Format: YYYY-MM-DD HH:mm:ss.
+ * @method string getAppId() Obtain Application ID.
+ * @method void setAppId(string $AppId) Set Application ID.
  * @method boolean getEditable() Obtain Whether it is editable. true means editable, false means non-editable.
  * @method void setEditable(boolean $Editable) Set Whether it is editable. true means editable, false means non-editable.
- * @method array getBindingItems() Obtain List of bound resources, case-sensitive for endpoint and model kind.
- * @method void setBindingItems(array $BindingItems) Set List of bound resources, case-sensitive for endpoint and model kind.
- * @method array getIpWhitelist() Obtain IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
- * @method void setIpWhitelist(array $IpWhitelist) Set IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
+ * @method array getBindingItems() Obtain List of bound resources. Distinguishes between endpoint and model types.
+ * @method void setBindingItems(array $BindingItems) Set List of bound resources. Distinguishes between endpoint and model types.
+ * @method array getIpWhitelist() Obtain IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
+ * @method void setIpWhitelist(array $IpWhitelist) Set IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
  * @method string getCreator() Obtain This field is empty when Platform is maas.
  * @method void setCreator(string $Creator) Set This field is empty when Platform is maas.
- * @method array getQuotaSet() Obtain Multi-dimensional information of Token quota. This field is not returned when unconfigured.
- * @method void setQuotaSet(array $QuotaSet) Set Multi-dimensional information of Token quota. This field is not returned when unconfigured.
- * @method string getQuotaStatus() Obtain Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
- * @method void setQuotaStatus(string $QuotaStatus) Set Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
+ * @method array getQuotaSet() Obtain Token quota multidimensional information. This field is not returned if no quota is configured.
+ * @method void setQuotaSet(array $QuotaSet) Set Token quota multidimensional information. This field is not returned if no quota is configured.
+ * @method string getQuotaStatus() Obtain Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
+ * @method void setQuotaStatus(string $QuotaStatus) Set Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
  * @method string getRequestId() Obtain The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  * @method void setRequestId(string $RequestId) Set The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  */
@@ -72,7 +72,7 @@ class DescribeApiKeyResponse extends AbstractModel
     public $Name;
 
     /**
-     * @var string API Key value (plaintext).
+     * @var string API key value (plaintext).
      */
     public $ApiKey;
 
@@ -82,7 +82,7 @@ class DescribeApiKeyResponse extends AbstractModel
     public $Remark;
 
     /**
-     * @var string Platform type. Enumerate: maas.
+     * @var string Platform type. Enumerated values: maas
      */
     public $Platform;
 
@@ -102,7 +102,7 @@ class DescribeApiKeyResponse extends AbstractModel
     public $Status;
 
     /**
-     * @var string Binding type. Value: all (all models and access points), model_all_endpoint_custom (all models + custom access point), model_custom_endpoint_all (custom model + all access points), model_custom_endpoint_custom (custom model + custom access point).
+     * @var string Binding type. Valid values: all (all models and access points), model_all_endpoint_custom (all models + custom access points), model_custom_endpoint_all (custom models + all access points), model_custom_endpoint_custom (custom models + custom access points).
      */
     public $BindType;
 
@@ -112,12 +112,12 @@ class DescribeApiKeyResponse extends AbstractModel
     public $CreateTime;
 
     /**
-     * @var string Last update time. Format: YYYY-MM-DD HH:mm:ss.
+     * @var string Update time. Format: YYYY-MM-DD HH:mm:ss.
      */
     public $UpdateTime;
 
     /**
-     * @var string App ID.
+     * @var string Application ID.
      */
     public $AppId;
 
@@ -127,12 +127,12 @@ class DescribeApiKeyResponse extends AbstractModel
     public $Editable;
 
     /**
-     * @var array List of bound resources, case-sensitive for endpoint and model kind.
+     * @var array List of bound resources. Distinguishes between endpoint and model types.
      */
     public $BindingItems;
 
     /**
-     * @var array IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
+     * @var array IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
      */
     public $IpWhitelist;
 
@@ -142,12 +142,12 @@ class DescribeApiKeyResponse extends AbstractModel
     public $Creator;
 
     /**
-     * @var array Multi-dimensional information of Token quota. This field is not returned when unconfigured.
+     * @var array Token quota multidimensional information. This field is not returned if no quota is configured.
      */
     public $QuotaSet;
 
     /**
-     * @var string Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
+     * @var string Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
      */
     public $QuotaStatus;
 
@@ -159,22 +159,22 @@ class DescribeApiKeyResponse extends AbstractModel
     /**
      * @param string $ApiKeyId API Key ID.
      * @param string $Name Name
-     * @param string $ApiKey API Key value (plaintext).
+     * @param string $ApiKey API key value (plaintext).
      * @param string $Remark Remarks.
-     * @param string $Platform Platform type. Enumerate: maas.
+     * @param string $Platform Platform type. Enumerated values: maas
      * @param string $Uin Root account.
      * @param string $SubUin Sub-account.
      * @param string $Status Status. Valid values: enable, disable.
-     * @param string $BindType Binding type. Value: all (all models and access points), model_all_endpoint_custom (all models + custom access point), model_custom_endpoint_all (custom model + all access points), model_custom_endpoint_custom (custom model + custom access point).
+     * @param string $BindType Binding type. Valid values: all (all models and access points), model_all_endpoint_custom (all models + custom access points), model_custom_endpoint_all (custom models + all access points), model_custom_endpoint_custom (custom models + custom access points).
      * @param string $CreateTime Creation time. Format: YYYY-MM-DD HH:mm:ss.
-     * @param string $UpdateTime Last update time. Format: YYYY-MM-DD HH:mm:ss.
-     * @param string $AppId App ID.
+     * @param string $UpdateTime Update time. Format: YYYY-MM-DD HH:mm:ss.
+     * @param string $AppId Application ID.
      * @param boolean $Editable Whether it is editable. true means editable, false means non-editable.
-     * @param array $BindingItems List of bound resources, case-sensitive for endpoint and model kind.
-     * @param array $IpWhitelist IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
+     * @param array $BindingItems List of bound resources. Distinguishes between endpoint and model types.
+     * @param array $IpWhitelist IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
      * @param string $Creator This field is empty when Platform is maas.
-     * @param array $QuotaSet Multi-dimensional information of Token quota. This field is not returned when unconfigured.
-     * @param string $QuotaStatus Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
+     * @param array $QuotaSet Token quota multidimensional information. This field is not returned if no quota is configured.
+     * @param string $QuotaStatus Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
      * @param string $RequestId The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
      */
     function __construct()

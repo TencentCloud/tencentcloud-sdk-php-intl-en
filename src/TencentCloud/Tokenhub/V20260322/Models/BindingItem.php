@@ -18,36 +18,36 @@ namespace TencentCloud\Tokenhub\V20260322\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Bind Resource
+ * Bind a resource item
  *
- * @method string getResourceId() Obtain Resource ID (model ID or service ID).
- * @method void setResourceId(string $ResourceId) Set Resource ID (model ID or service ID).
- * @method string getResourceType() Obtain Resource type. Value: endpoint (service), model (model).
- * @method void setResourceType(string $ResourceType) Set Resource type. Value: endpoint (service), model (model).
- * @method string getStatus() Obtain Resource status
- * @method void setStatus(string $Status) Set Resource status
+ * @method string getResourceId() Obtain <p>Resource ID (model ID or service ID).</p>
+ * @method void setResourceId(string $ResourceId) Set <p>Resource ID (model ID or service ID).</p>
+ * @method string getResourceType() Obtain <p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
+ * @method void setResourceType(string $ResourceType) Set <p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
+ * @method string getStatus() Obtain <p>Resource status</p>
+ * @method void setStatus(string $Status) Set <p>Resource status</p>
  */
 class BindingItem extends AbstractModel
 {
     /**
-     * @var string Resource ID (model ID or service ID).
+     * @var string <p>Resource ID (model ID or service ID).</p>
      */
     public $ResourceId;
 
     /**
-     * @var string Resource type. Value: endpoint (service), model (model).
+     * @var string <p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
      */
     public $ResourceType;
 
     /**
-     * @var string Resource status
+     * @var string <p>Resource status</p>
      */
     public $Status;
 
     /**
-     * @param string $ResourceId Resource ID (model ID or service ID).
-     * @param string $ResourceType Resource type. Value: endpoint (service), model (model).
-     * @param string $Status Resource status
+     * @param string $ResourceId <p>Resource ID (model ID or service ID).</p>
+     * @param string $ResourceType <p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
+     * @param string $Status <p>Resource status</p>
      */
     function __construct()
     {

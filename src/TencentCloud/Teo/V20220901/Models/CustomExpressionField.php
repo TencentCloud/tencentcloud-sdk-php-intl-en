@@ -18,36 +18,36 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Custom log field in a real-time log delivery task. You can define a custom field name and configure a value expression for it. For details, see [Custom Log Field Expressions](https://www.tencentcloud.com/document/product/1145/61302).
+ * Custom log fields in a real-time log shipping task. Fields support custom naming and value expression configuration. For details, see [Custom log field expressions]().
  *
- * @method string getName() Obtain <p>Custom log field name. Enter 1-100 characters. Allowed characters are letters, digits, and _. It must start with a letter. This name must be unique.</p>
- * @method void setName(string $Name) Set <p>Custom log field name. Enter 1-100 characters. Allowed characters are letters, digits, and _. It must start with a letter. This name must be unique.</p>
- * @method string getExpression() Obtain <p>The value expression of a custom log field. The maximum length of the expression is 4KB. For syntax details, see <a href="https://www.tencentcloud.com/document/product/1145/61302">Custom Log Field Expression</a>.</p>
- * @method void setExpression(string $Expression) Set <p>The value expression of a custom log field. The maximum length of the expression is 4KB. For syntax details, see <a href="https://www.tencentcloud.com/document/product/1145/61302">Custom Log Field Expression</a>.</p>
- * @method boolean getEnabled() Obtain <p>Whether to deliver this field. If left blank, it means not to deliver this field.</p>
- * @method void setEnabled(boolean $Enabled) Set <p>Whether to deliver this field. If left blank, it means not to deliver this field.</p>
+ * @method string getName() Obtain <p>Custom log field name. It can contain 1 to 100 characters, including letters, digits, and underscores (_), and must start with a letter. The name must be unique.</p>
+ * @method void setName(string $Name) Set <p>Custom log field name. It can contain 1 to 100 characters, including letters, digits, and underscores (_), and must start with a letter. The name must be unique.</p>
+ * @method string getExpression() Obtain <p>Value expression of the custom log field. The expression can contain up to 4 KB of characters. For syntax details, see <a href="">Custom log field expressions</a>.</p>
+ * @method void setExpression(string $Expression) Set <p>Value expression of the custom log field. The expression can contain up to 4 KB of characters. For syntax details, see <a href="">Custom log field expressions</a>.</p>
+ * @method boolean getEnabled() Obtain <p>Whether to ship this field. If this parameter is not specified, the field is not shipped.</p>
+ * @method void setEnabled(boolean $Enabled) Set <p>Whether to ship this field. If this parameter is not specified, the field is not shipped.</p>
  */
 class CustomExpressionField extends AbstractModel
 {
     /**
-     * @var string <p>Custom log field name. Enter 1-100 characters. Allowed characters are letters, digits, and _. It must start with a letter. This name must be unique.</p>
+     * @var string <p>Custom log field name. It can contain 1 to 100 characters, including letters, digits, and underscores (_), and must start with a letter. The name must be unique.</p>
      */
     public $Name;
 
     /**
-     * @var string <p>The value expression of a custom log field. The maximum length of the expression is 4KB. For syntax details, see <a href="https://www.tencentcloud.com/document/product/1145/61302">Custom Log Field Expression</a>.</p>
+     * @var string <p>Value expression of the custom log field. The expression can contain up to 4 KB of characters. For syntax details, see <a href="">Custom log field expressions</a>.</p>
      */
     public $Expression;
 
     /**
-     * @var boolean <p>Whether to deliver this field. If left blank, it means not to deliver this field.</p>
+     * @var boolean <p>Whether to ship this field. If this parameter is not specified, the field is not shipped.</p>
      */
     public $Enabled;
 
     /**
-     * @param string $Name <p>Custom log field name. Enter 1-100 characters. Allowed characters are letters, digits, and _. It must start with a letter. This name must be unique.</p>
-     * @param string $Expression <p>The value expression of a custom log field. The maximum length of the expression is 4KB. For syntax details, see <a href="https://www.tencentcloud.com/document/product/1145/61302">Custom Log Field Expression</a>.</p>
-     * @param boolean $Enabled <p>Whether to deliver this field. If left blank, it means not to deliver this field.</p>
+     * @param string $Name <p>Custom log field name. It can contain 1 to 100 characters, including letters, digits, and underscores (_), and must start with a letter. The name must be unique.</p>
+     * @param string $Expression <p>Value expression of the custom log field. The expression can contain up to 4 KB of characters. For syntax details, see <a href="">Custom log field expressions</a>.</p>
+     * @param boolean $Enabled <p>Whether to ship this field. If this parameter is not specified, the field is not shipped.</p>
      */
     function __construct()
     {

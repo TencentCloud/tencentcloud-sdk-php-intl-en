@@ -18,12 +18,12 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * HTTP header, used as input for the CreatePrefetchTask API
+ * Header information attached to purge and prefetch
  *
  * @method string getName() Obtain HTTP header name.
  * @method void setName(string $Name) Set HTTP header name.
- * @method string getValue() Obtain HTTP header value
- * @method void setValue(string $Value) Set HTTP header value
+ * @method string getValue() Obtain HTTP header value.
+ * @method void setValue(string $Value) Set HTTP header value.
  */
 class Header extends AbstractModel
 {
@@ -33,13 +33,13 @@ class Header extends AbstractModel
     public $Name;
 
     /**
-     * @var string HTTP header value
+     * @var string HTTP header value.
      */
     public $Value;
 
     /**
      * @param string $Name HTTP header name.
-     * @param string $Value HTTP header value
+     * @param string $Value HTTP header value.
      */
     function __construct()
     {

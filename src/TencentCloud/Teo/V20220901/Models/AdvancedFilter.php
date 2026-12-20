@@ -18,16 +18,16 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Description key-value pair filter, which is used for conditional filtering queries and supports fuzzy query. For example, filter by ID, name, and status.
-If there are multiple Filters, the logical relationship between them is AND.
+ * Describes key-value pair filters used for conditional filtering queries and supports fuzzy queries, such as filtering by ID, name, and status.
+If there are multiple Filters, the logical relationship between the Filters is AND.
 If there are multiple Values in the same Filter, the logical relationship between the Values under the same Filter is OR.
  *
  * @method string getName() Obtain Fields to be filtered.
  * @method void setName(string $Name) Set Fields to be filtered.
  * @method array getValues() Obtain Filter value of the field.
  * @method void setValues(array $Values) Set Filter value of the field.
- * @method boolean getFuzzy() Obtain Whether to enable fuzzy query.
- * @method void setFuzzy(boolean $Fuzzy) Set Whether to enable fuzzy query.
+ * @method boolean getFuzzy() Obtain Indicates whether fuzzy query is enabled.
+ * @method void setFuzzy(boolean $Fuzzy) Set Indicates whether fuzzy query is enabled.
  */
 class AdvancedFilter extends AbstractModel
 {
@@ -42,14 +42,14 @@ class AdvancedFilter extends AbstractModel
     public $Values;
 
     /**
-     * @var boolean Whether to enable fuzzy query.
+     * @var boolean Indicates whether fuzzy query is enabled.
      */
     public $Fuzzy;
 
     /**
      * @param string $Name Fields to be filtered.
      * @param array $Values Filter value of the field.
-     * @param boolean $Fuzzy Whether to enable fuzzy query.
+     * @param boolean $Fuzzy Indicates whether fuzzy query is enabled.
      */
     function __construct()
     {

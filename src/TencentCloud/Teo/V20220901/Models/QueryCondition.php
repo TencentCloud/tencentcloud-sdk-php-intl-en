@@ -18,68 +18,36 @@ namespace TencentCloud\Teo\V20220901\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * The query condition
+ * Query conditions
  *
- * @method string getKey() Obtain The key of QueryCondition.
- * @method void setKey(string $Key) Set The key of QueryCondition.
- * @method string getOperator() Obtain The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
- * @method void setOperator(string $Operator) Set The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
- * @method array getValue() Obtain The value of QueryCondition.
- * @method void setValue(array $Value) Set The value of QueryCondition.
+ * @method string getKey() Obtain <p>key of the filter condition.</p>
+ * @method void setKey(string $Key) Set <p>key of the filter condition.</p>
+ * @method string getOperator() Obtain <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
+ * @method void setOperator(string $Operator) Set <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
+ * @method array getValue() Obtain <p>Value of the filter condition.</p>
+ * @method void setValue(array $Value) Set <p>Value of the filter condition.</p>
  */
 class QueryCondition extends AbstractModel
 {
     /**
-     * @var string The key of QueryCondition.
+     * @var string <p>key of the filter condition.</p>
      */
     public $Key;
 
     /**
-     * @var string The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
+     * @var string <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
      */
     public $Operator;
 
     /**
-     * @var array The value of QueryCondition.
+     * @var array <p>Value of the filter condition.</p>
      */
     public $Value;
 
     /**
-     * @param string $Key The key of QueryCondition.
-     * @param string $Operator The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
-     * @param array $Value The value of QueryCondition.
+     * @param string $Key <p>key of the filter condition.</p>
+     * @param string $Operator <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
+     * @param array $Value <p>Value of the filter condition.</p>
      */
     function __construct()
     {

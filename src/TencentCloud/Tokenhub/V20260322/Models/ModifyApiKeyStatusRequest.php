@@ -20,14 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyApiKeyStatus request structure.
  *
-
+ * @method string getApiKeyId() Obtain <p>API Key ID.</p>
+ * @method void setApiKeyId(string $ApiKeyId) Set <p>API Key ID.</p>
+ * @method string getPlatform() Obtain <p>Platform type. Value: maas.</p>
+ * @method void setPlatform(string $Platform) Set <p>Platform type. Value: maas.</p>
+ * @method string getStatus() Obtain <p>Status. Valid values: enable, disable.</p>
+ * @method void setStatus(string $Status) Set <p>Status. Valid values: enable, disable.</p>
  */
 class ModifyApiKeyStatusRequest extends AbstractModel
 {
-
+    /**
+     * @var string <p>API Key ID.</p>
+     */
+    public $ApiKeyId;
 
     /**
+     * @var string <p>Platform type. Value: maas.</p>
+     */
+    public $Platform;
 
+    /**
+     * @var string <p>Status. Valid values: enable, disable.</p>
+     */
+    public $Status;
+
+    /**
+     * @param string $ApiKeyId <p>API Key ID.</p>
+     * @param string $Platform <p>Platform type. Value: maas.</p>
+     * @param string $Status <p>Status. Valid values: enable, disable.</p>
      */
     function __construct()
     {
@@ -42,6 +62,16 @@ class ModifyApiKeyStatusRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("ApiKeyId",$param) and $param["ApiKeyId"] !== null) {
+            $this->ApiKeyId = $param["ApiKeyId"];
+        }
 
+        if (array_key_exists("Platform",$param) and $param["Platform"] !== null) {
+            $this->Platform = $param["Platform"];
+        }
+
+        if (array_key_exists("Status",$param) and $param["Status"] !== null) {
+            $this->Status = $param["Status"];
+        }
     }
 }

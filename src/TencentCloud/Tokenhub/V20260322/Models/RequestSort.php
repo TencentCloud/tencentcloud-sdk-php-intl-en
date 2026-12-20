@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getName() Obtain Sorting field name.
  * @method void setName(string $Name) Set Sorting field name.
- * @method string getOrder() Obtain Sorting order. Value: ASC (ascending), DESC (descending).
- * @method void setOrder(string $Order) Set Sorting order. Value: ASC (ascending), DESC (descending).
+ * @method string getOrder() Obtain Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
+ * @method void setOrder(string $Order) Set Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
  */
 class RequestSort extends AbstractModel
 {
@@ -33,13 +33,13 @@ class RequestSort extends AbstractModel
     public $Name;
 
     /**
-     * @var string Sorting order. Value: ASC (ascending), DESC (descending).
+     * @var string Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
      */
     public $Order;
 
     /**
      * @param string $Name Sorting field name.
-     * @param string $Order Sorting order. Value: ASC (ascending), DESC (descending).
+     * @param string $Order Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
      */
     function __construct()
     {

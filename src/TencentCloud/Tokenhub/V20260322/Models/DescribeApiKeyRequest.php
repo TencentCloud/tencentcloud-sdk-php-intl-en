@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeApiKey request structure.
  *
- * @method string getPlatform() Obtain Platform type. Currently supported values: maas.
- * @method void setPlatform(string $Platform) Set Platform type. Currently supported values: maas.
- * @method string getApiKeyId() Obtain API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
- * @method void setApiKeyId(string $ApiKeyId) Set API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
- * @method string getApiKey() Obtain API key plaintext. At least one of it and ApiKeyId must be imported.
- * @method void setApiKey(string $ApiKey) Set API key plaintext. At least one of it and ApiKeyId must be imported.
+ * @method string getPlatform() Obtain Platform type. Currently supported value: maas
+ * @method void setPlatform(string $Platform) Set Platform type. Currently supported value: maas
+ * @method string getApiKeyId() Obtain API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
+ * @method void setApiKeyId(string $ApiKeyId) Set API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
+ * @method string getApiKey() Obtain API key plaintext. Either this parameter or ApiKeyId must be passed in.
+ * @method void setApiKey(string $ApiKey) Set API key plaintext. Either this parameter or ApiKeyId must be passed in.
  */
 class DescribeApiKeyRequest extends AbstractModel
 {
     /**
-     * @var string Platform type. Currently supported values: maas.
+     * @var string Platform type. Currently supported value: maas
      */
     public $Platform;
 
     /**
-     * @var string API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
+     * @var string API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
      */
     public $ApiKeyId;
 
     /**
-     * @var string API key plaintext. At least one of it and ApiKeyId must be imported.
+     * @var string API key plaintext. Either this parameter or ApiKeyId must be passed in.
      */
     public $ApiKey;
 
     /**
-     * @param string $Platform Platform type. Currently supported values: maas.
-     * @param string $ApiKeyId API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
-     * @param string $ApiKey API key plaintext. At least one of it and ApiKeyId must be imported.
+     * @param string $Platform Platform type. Currently supported value: maas
+     * @param string $ApiKeyId API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
+     * @param string $ApiKey API key plaintext. Either this parameter or ApiKeyId must be passed in.
      */
     function __construct()
     {

@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeGlossaryEntries request structure.
  *
- * @method string getGlossaryId() Obtain Termbase ID. Obtain through the API DescribeGlossaries.
- * @method void setGlossaryId(string $GlossaryId) Set Termbase ID. Obtain through the API DescribeGlossaries.
- * @method integer getPage() Obtain Page number. Default is 1.
- * @method void setPage(integer $Page) Set Page number. Default is 1.
- * @method integer getPageSize() Obtain Size per page. The default value is 20, and the maximum value is 200.
- * @method void setPageSize(integer $PageSize) Set Size per page. The default value is 20, and the maximum value is 200.
+ * @method string getGlossaryId() Obtain Termbase ID. You can obtain it through the DescribeGlossaries API.
+ * @method void setGlossaryId(string $GlossaryId) Set Termbase ID. You can obtain it through the DescribeGlossaries API.
+ * @method integer getPage() Obtain Page number. Default value: 1.
+ * @method void setPage(integer $Page) Set Page number. Default value: 1.
+ * @method integer getPageSize() Obtain Size per page. Default value: 20. Maximum value: 200.
+ * @method void setPageSize(integer $PageSize) Set Size per page. Default value: 20. Maximum value: 200.
  */
 class DescribeGlossaryEntriesRequest extends AbstractModel
 {
     /**
-     * @var string Termbase ID. Obtain through the API DescribeGlossaries.
+     * @var string Termbase ID. You can obtain it through the DescribeGlossaries API.
      */
     public $GlossaryId;
 
     /**
-     * @var integer Page number. Default is 1.
+     * @var integer Page number. Default value: 1.
      */
     public $Page;
 
     /**
-     * @var integer Size per page. The default value is 20, and the maximum value is 200.
+     * @var integer Size per page. Default value: 20. Maximum value: 200.
      */
     public $PageSize;
 
     /**
-     * @param string $GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
-     * @param integer $Page Page number. Default is 1.
-     * @param integer $PageSize Size per page. The default value is 20, and the maximum value is 200.
+     * @param string $GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
+     * @param integer $Page Page number. Default value: 1.
+     * @param integer $PageSize Size per page. Default value: 20. Maximum value: 200.
      */
     function __construct()
     {

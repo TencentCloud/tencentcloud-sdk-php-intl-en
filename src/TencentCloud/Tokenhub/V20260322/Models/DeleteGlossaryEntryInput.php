@@ -18,20 +18,20 @@ namespace TencentCloud\Tokenhub\V20260322\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Delete terminology entry
+ * Delete a terminology entry
  *
- * @method string getEntryId() Obtain Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
- * @method void setEntryId(string $EntryId) Set Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+ * @method string getEntryId() Obtain Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
+ * @method void setEntryId(string $EntryId) Set Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
  */
 class DeleteGlossaryEntryInput extends AbstractModel
 {
     /**
-     * @var string Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+     * @var string Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
      */
     public $EntryId;
 
     /**
-     * @param string $EntryId Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+     * @param string $EntryId Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
      */
     function __construct()
     {

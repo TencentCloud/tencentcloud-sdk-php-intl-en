@@ -20,38 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * List of time series points within the usage time period (indexed by metric key). It is a JSON array in string form. The array length matches the response Timestamps, and null is used where there is no data point. The specific keys included are determined by the response MetricKeys.
  *
- * @method string getTotalToken() Obtain <p>Amount of total tokens used within a time period in JSON string form, for example, <code>&quot;[12,null,15]&quot;</code>.</p>
- * @method void setTotalToken(string $TotalToken) Set <p>Amount of total tokens used within a time period in JSON string form, for example, <code>&quot;[12,null,15]&quot;</code>.</p>
- * @method string getInputTotalToken() Obtain <p>Amount of input tokens used within a time period in JSON string form, for example, <code>&quot;[7,null,9]&quot;</code>.</p>
- * @method void setInputTotalToken(string $InputTotalToken) Set <p>Amount of input tokens used within a time period in JSON string form, for example, <code>&quot;[7,null,9]&quot;</code>.</p>
- * @method string getOutputTotalToken() Obtain <p>Amount of output tokens used within a time period in JSON string form, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
- * @method void setOutputTotalToken(string $OutputTotalToken) Set <p>Amount of output tokens used within a time period in JSON string form, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
- * @method string getCacheTotalToken() Obtain <p>Read cache token count usage of the tokens family in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
- * @method void setCacheTotalToken(string $CacheTotalToken) Set <p>Read cache token count usage of the tokens family in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+ * @method string getTotalToken() Obtain <p>[tokens / apikey_usage family] Total token amount within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+ * @method void setTotalToken(string $TotalToken) Set <p>[tokens / apikey_usage family] Total token amount within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+ * @method string getInputTotalToken() Obtain <p>[tokens / apikey_usage family] Token input amount within a time period in JSON string form, for example <code>&quot;[7,null,9]&quot;</code>.</p>
+ * @method void setInputTotalToken(string $InputTotalToken) Set <p>[tokens / apikey_usage family] Token input amount within a time period in JSON string form, for example <code>&quot;[7,null,9]&quot;</code>.</p>
+ * @method string getOutputTotalToken() Obtain <p>[tokens / apikey_usage family] Output token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
+ * @method void setOutputTotalToken(string $OutputTotalToken) Set <p>[tokens / apikey_usage family] Output token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
+ * @method string getCacheTotalToken() Obtain <p>[tokens / apikey_usage family] Read cache token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
+ * @method void setCacheTotalToken(string $CacheTotalToken) Set <p>[tokens / apikey_usage family] Read cache token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
  * @method string getSearchRequestCount() Obtain <p>Usage of search requests in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
  * @method void setSearchRequestCount(string $SearchRequestCount) Set <p>Usage of search requests in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
  * @method string getSearchCount() Obtain <p>Usage of search engine call count in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
  * @method void setSearchCount(string $SearchCount) Set <p>Usage of search engine call count in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+ * @method string getRequestCount() Obtain <p>[apikey_usage family] Request count within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+ * @method void setRequestCount(string $RequestCount) Set <p>[apikey_usage family] Request count within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+ * @method string getRequestFailCount() Obtain <p>[apikey_usage family] Failed requests within a time period in JSON string form, for example &quot;[12,null,15]&quot;.</p>
+ * @method void setRequestFailCount(string $RequestFailCount) Set <p>[apikey_usage family] Failed requests within a time period in JSON string form, for example &quot;[12,null,15]&quot;.</p>
  */
 class UsageSeries extends AbstractModel
 {
     /**
-     * @var string <p>Amount of total tokens used within a time period in JSON string form, for example, <code>&quot;[12,null,15]&quot;</code>.</p>
+     * @var string <p>[tokens / apikey_usage family] Total token amount within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
      */
     public $TotalToken;
 
     /**
-     * @var string <p>Amount of input tokens used within a time period in JSON string form, for example, <code>&quot;[7,null,9]&quot;</code>.</p>
+     * @var string <p>[tokens / apikey_usage family] Token input amount within a time period in JSON string form, for example <code>&quot;[7,null,9]&quot;</code>.</p>
      */
     public $InputTotalToken;
 
     /**
-     * @var string <p>Amount of output tokens used within a time period in JSON string form, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+     * @var string <p>[tokens / apikey_usage family] Output token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
      */
     public $OutputTotalToken;
 
     /**
-     * @var string <p>Read cache token count usage of the tokens family in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+     * @var string <p>[tokens / apikey_usage family] Read cache token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
      */
     public $CacheTotalToken;
 
@@ -66,12 +70,24 @@ class UsageSeries extends AbstractModel
     public $SearchCount;
 
     /**
-     * @param string $TotalToken <p>Amount of total tokens used within a time period in JSON string form, for example, <code>&quot;[12,null,15]&quot;</code>.</p>
-     * @param string $InputTotalToken <p>Amount of input tokens used within a time period in JSON string form, for example, <code>&quot;[7,null,9]&quot;</code>.</p>
-     * @param string $OutputTotalToken <p>Amount of output tokens used within a time period in JSON string form, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
-     * @param string $CacheTotalToken <p>Read cache token count usage of the tokens family in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+     * @var string <p>[apikey_usage family] Request count within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+     */
+    public $RequestCount;
+
+    /**
+     * @var string <p>[apikey_usage family] Failed requests within a time period in JSON string form, for example &quot;[12,null,15]&quot;.</p>
+     */
+    public $RequestFailCount;
+
+    /**
+     * @param string $TotalToken <p>[tokens / apikey_usage family] Total token amount within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+     * @param string $InputTotalToken <p>[tokens / apikey_usage family] Token input amount within a time period in JSON string form, for example <code>&quot;[7,null,9]&quot;</code>.</p>
+     * @param string $OutputTotalToken <p>[tokens / apikey_usage family] Output token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
+     * @param string $CacheTotalToken <p>[tokens / apikey_usage family] Read cache token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
      * @param string $SearchRequestCount <p>Usage of search requests in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
      * @param string $SearchCount <p>Usage of search engine call count in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+     * @param string $RequestCount <p>[apikey_usage family] Request count within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+     * @param string $RequestFailCount <p>[apikey_usage family] Failed requests within a time period in JSON string form, for example &quot;[12,null,15]&quot;.</p>
      */
     function __construct()
     {
@@ -108,6 +124,14 @@ class UsageSeries extends AbstractModel
 
         if (array_key_exists("SearchCount",$param) and $param["SearchCount"] !== null) {
             $this->SearchCount = $param["SearchCount"];
+        }
+
+        if (array_key_exists("RequestCount",$param) and $param["RequestCount"] !== null) {
+            $this->RequestCount = $param["RequestCount"];
+        }
+
+        if (array_key_exists("RequestFailCount",$param) and $param["RequestFailCount"] !== null) {
+            $this->RequestFailCount = $param["RequestFailCount"];
         }
     }
 }

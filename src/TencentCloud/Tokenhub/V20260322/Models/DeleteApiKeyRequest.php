@@ -20,14 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteApiKey request structure.
  *
-
+ * @method string getApiKeyId() Obtain <p>API Key ID.</p>
+ * @method void setApiKeyId(string $ApiKeyId) Set <p>API Key ID.</p>
+ * @method string getPlatform() Obtain <p>Platform type. Value: maas.</p>
+ * @method void setPlatform(string $Platform) Set <p>Platform type. Value: maas.</p>
  */
 class DeleteApiKeyRequest extends AbstractModel
 {
-
+    /**
+     * @var string <p>API Key ID.</p>
+     */
+    public $ApiKeyId;
 
     /**
+     * @var string <p>Platform type. Value: maas.</p>
+     */
+    public $Platform;
 
+    /**
+     * @param string $ApiKeyId <p>API Key ID.</p>
+     * @param string $Platform <p>Platform type. Value: maas.</p>
      */
     function __construct()
     {
@@ -42,6 +54,12 @@ class DeleteApiKeyRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("ApiKeyId",$param) and $param["ApiKeyId"] !== null) {
+            $this->ApiKeyId = $param["ApiKeyId"];
+        }
 
+        if (array_key_exists("Platform",$param) and $param["Platform"] !== null) {
+            $this->Platform = $param["Platform"];
+        }
     }
 }

@@ -22,14 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getPkgId() Obtain Quota package ID.
  * @method void setPkgId(string $PkgId) Set Quota package ID.
- * @method integer getStatus() Obtain Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
- * @method void setStatus(integer $Status) Set Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
- * @method string getCycleUnit() Obtain Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
- * @method void setCycleUnit(string $CycleUnit) Set Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
- * @method string getCycleCredits() Obtain Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
- * @method void setCycleCredits(string $CycleCredits) Set Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
- * @method string getCycleUsed() Obtain Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
- * @method void setCycleUsed(string $CycleUsed) Set Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
+ * @method integer getStatus() Obtain Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+ * @method void setStatus(integer $Status) Set Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+ * @method string getCycleUnit() Obtain Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
+ * @method void setCycleUnit(string $CycleUnit) Set Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
+ * @method string getCycleCredits() Obtain Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
+ * @method void setCycleCredits(string $CycleCredits) Set Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
+ * @method string getCycleUsed() Obtain Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
+ * @method void setCycleUsed(string $CycleUsed) Set Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
  * @method string getStartTime() Obtain Quota effective start time.
  * @method void setStartTime(string $StartTime) Set Quota effective start time.
  * @method string getExpireTime() Obtain Quota expiration time.
@@ -43,22 +43,22 @@ class QuotaInfo extends AbstractModel
     public $PkgId;
 
     /**
-     * @var integer Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+     * @var integer Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
      */
     public $Status;
 
     /**
-     * @var string Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
+     * @var string Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
      */
     public $CycleUnit;
 
     /**
-     * @var string Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
+     * @var string Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
      */
     public $CycleCredits;
 
     /**
-     * @var string Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
+     * @var string Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
      */
     public $CycleUsed;
 
@@ -74,10 +74,10 @@ class QuotaInfo extends AbstractModel
 
     /**
      * @param string $PkgId Quota package ID.
-     * @param integer $Status Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
-     * @param string $CycleUnit Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
-     * @param string $CycleCredits Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
-     * @param string $CycleUsed Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
+     * @param integer $Status Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+     * @param string $CycleUnit Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
+     * @param string $CycleCredits Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
+     * @param string $CycleUsed Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
      * @param string $StartTime Quota effective start time.
      * @param string $ExpireTime Quota expiration time.
      */
