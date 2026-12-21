@@ -73,6 +73,7 @@ use TencentCloud\Tdmysql\V20211122\Models as Models;
  * @method Models\ModifyInstanceNetworkResponse ModifyInstanceNetwork(Models\ModifyInstanceNetworkRequest $req) This API is used to modify the network to which the instance belongs.
  * @method Models\ModifyInstanceSSLStatusResponse ModifyInstanceSSLStatus(Models\ModifyInstanceSSLStatusRequest $req) This API is used to enable or disable the SSL feature of an instance.
  * @method Models\ModifyMaintenanceWindowResponse ModifyMaintenanceWindow(Models\ModifyMaintenanceWindowRequest $req) Add new or modify instance maintenance time window configurations
+ * @method Models\ModifyPasswordComplexityResponse ModifyPasswordComplexity(Models\ModifyPasswordComplexityRequest $req) This API is used to modify password complexity.
  * @method Models\ModifyUserPrivilegesResponse ModifyUserPrivileges(Models\ModifyUserPrivilegesRequest $req) This API is used to modify user permissions.
  * @method Models\ResetDbaAdminPrivilegesResponse ResetDbaAdminPrivileges(Models\ResetDbaAdminPrivilegesRequest $req) Reset the permissions of the dbaadmin account.
  * @method Models\ResetUsersPasswordResponse ResetUsersPassword(Models\ResetUsersPasswordRequest $req) This API is used to batch reset user password.
