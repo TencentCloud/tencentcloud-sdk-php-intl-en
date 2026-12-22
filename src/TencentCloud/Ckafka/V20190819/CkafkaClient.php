@@ -34,6 +34,7 @@ use TencentCloud\Ckafka\V20190819\Models as Models;
  * @method Models\CreatePartitionResponse CreatePartition(Models\CreatePartitionRequest $req) This API is used to add a partition in a topic.
  * @method Models\CreatePostPaidInstanceResponse CreatePostPaidInstance(Models\CreatePostPaidInstanceRequest $req) This API is used to replace `CreateInstancePost`  to create a pay-as-you-go instance.  You can call this API via SDK or the TencentCloud API console to create a pay-as-you-go CKafka instance,  which is an alternate option for making a purchase in the console.
  * @method Models\CreateRouteResponse CreateRoute(Models\CreateRouteRequest $req) This API is used to add instance routes.
+ * @method Models\CreateSystemMaintenanceTimeResponse CreateSystemMaintenanceTime(Models\CreateSystemMaintenanceTimeRequest $req) This API is used to create or change the system maintenance window.
  * @method Models\CreateTopicResponse CreateTopic(Models\CreateTopicRequest $req) This API is used to create a CKafka topic.
  * @method Models\CreateTopicIpWhiteListResponse CreateTopicIpWhiteList(Models\CreateTopicIpWhiteListRequest $req) This API is used to create a topic IP allowlist.
  * @method Models\CreateUserResponse CreateUser(Models\CreateUserRequest $req) This API is used to add a user.

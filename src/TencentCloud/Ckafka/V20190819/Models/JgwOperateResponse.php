@@ -24,10 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setReturnCode(string $ReturnCode) Set <p>Returned code. 0 as normal, non-0 as error.</p>
  * @method string getReturnMessage() Obtain <p>Success message</p>
  * @method void setReturnMessage(string $ReturnMessage) Set <p>Success message</p>
- * @method OperateResponseData getData() Obtain <p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
- * @method void setData(OperateResponseData $Data) Set <p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
+ * @method OperateResponseData getData() Obtain <p>Data returned by the operation, which may contain flowId and other fields</p>
+ * @method void setData(OperateResponseData $Data) Set <p>Data returned by the operation, which may contain flowId and other fields</p>
  */
 class JgwOperateResponse extends AbstractModel
 {
@@ -42,16 +40,14 @@ class JgwOperateResponse extends AbstractModel
     public $ReturnMessage;
 
     /**
-     * @var OperateResponseData <p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @var OperateResponseData <p>Data returned by the operation, which may contain flowId and other fields</p>
      */
     public $Data;
 
     /**
      * @param string $ReturnCode <p>Returned code. 0 as normal, non-0 as error.</p>
      * @param string $ReturnMessage <p>Success message</p>
-     * @param OperateResponseData $Data <p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
+     * @param OperateResponseData $Data <p>Data returned by the operation, which may contain flowId and other fields</p>
      */
     function __construct()
     {

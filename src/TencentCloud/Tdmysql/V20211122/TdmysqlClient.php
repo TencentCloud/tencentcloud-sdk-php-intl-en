@@ -52,6 +52,7 @@ use TencentCloud\Tdmysql\V20211122\Models as Models;
  * @method Models\DescribeInstanceDataReservedSpaceResponse DescribeInstanceDataReservedSpace(Models\DescribeInstanceDataReservedSpaceRequest $req) This API is used to query the data retention space of an instance.
  * @method Models\DescribeInstanceSSLStatusResponse DescribeInstanceSSLStatus(Models\DescribeInstanceSSLStatusRequest $req) This API is used to query the SSL status of an instance.
  * @method Models\DescribeMaintenanceWindowResponse DescribeMaintenanceWindow(Models\DescribeMaintenanceWindowRequest $req) Query maintenance time window configurations
+ * @method Models\DescribePasswordComplexityResponse DescribePasswordComplexity(Models\DescribePasswordComplexityRequest $req) This API is used to query the password complexity of an instance.
  * @method Models\DescribeSaleInfoResponse DescribeSaleInfo(Models\DescribeSaleInfoRequest $req) This API is used to query available regions.
  * @method Models\DescribeSlowLogsResponse DescribeSlowLogs(Models\DescribeSlowLogsRequest $req) This API is used to query slow logs.
  * @method Models\DescribeSpecsResponse DescribeSpecs(Models\DescribeSpecsRequest $req) This API is used to query sales specifications.
