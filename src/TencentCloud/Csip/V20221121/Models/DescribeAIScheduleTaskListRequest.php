@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAIScheduleTaskList request structure.
  *
- * @method string getScheduleId() Obtain <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
- * @method void setScheduleId(string $ScheduleId) Set <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
- * @method integer getOffset() Obtain <p>Pagination offset. Default: 0.</p>
- * @method void setOffset(integer $Offset) Set <p>Pagination offset. Default: 0.</p>
- * @method integer getLimit() Obtain <p>Page size. Default: 20. Maximum: 100.</p>
- * @method void setLimit(integer $Limit) Set <p>Page size. Default: 20. Maximum: 100.</p>
+ * @method string getScheduleId() Obtain <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+ * @method void setScheduleId(string $ScheduleId) Set <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+ * @method integer getOffset() Obtain <p>Pagination offset. Default value: 0.</p>
+ * @method void setOffset(integer $Offset) Set <p>Pagination offset. Default value: 0.</p>
+ * @method integer getLimit() Obtain <p>Pagination size. Default value: 20. Maximum value: 100.</p>
+ * @method void setLimit(integer $Limit) Set <p>Pagination size. Default value: 20. Maximum value: 100.</p>
  */
 class DescribeAIScheduleTaskListRequest extends AbstractModel
 {
     /**
-     * @var string <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+     * @var string <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
      */
     public $ScheduleId;
 
     /**
-     * @var integer <p>Pagination offset. Default: 0.</p>
+     * @var integer <p>Pagination offset. Default value: 0.</p>
      */
     public $Offset;
 
     /**
-     * @var integer <p>Page size. Default: 20. Maximum: 100.</p>
+     * @var integer <p>Pagination size. Default value: 20. Maximum value: 100.</p>
      */
     public $Limit;
 
     /**
-     * @param string $ScheduleId <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
-     * @param integer $Offset <p>Pagination offset. Default: 0.</p>
-     * @param integer $Limit <p>Page size. Default: 20. Maximum: 100.</p>
+     * @param string $ScheduleId <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+     * @param integer $Offset <p>Pagination offset. Default value: 0.</p>
+     * @param integer $Limit <p>Pagination size. Default value: 20. Maximum value: 100.</p>
      */
     function __construct()
     {

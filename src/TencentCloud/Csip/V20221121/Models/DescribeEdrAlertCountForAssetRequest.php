@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInstanceIds(array $InstanceIds) Set <p>List of host instance_id. If empty, return summarize for the appid corresponding to MemberId within range. If not empty, return statistics by each instance_id granularity.</p>
  * @method array getFilters() Obtain <p>Filter criteria list, consistent with DescribeEdrAlertList. Supported Name Values and corresponding Values enumeration: Status - string - Required: No - Alarm Status. Values: PENDING, WHITELISTED, PROCESSED, IGNORED. Level - string - Required: No - Alarm Level. Values: CRITICAL, HIGH, MEDIUM, LOW, INFO. DetectMode - string - Required: No - Detection mode. Values: PRECISE, BALANCED, DEEP. AlertCategory - string - Required: No - Major category of alarm. Values: VIRUS_TROJAN, ABNORMAL_LOGIN, HOST_BEHAVIOR, NETWORK_BEHAVIOR, AI_LINK_ENGINE. AlertSubType - string - Required: No - Alarm sub-type. Values: MALWARE_FILE, MALWARE_PROCESS, RISK_LOGIN, BRUTE_FORCE, DNS, BASH, PRIV_ESCALATION, REVERSE_SHELL, NET_ATTACK, VUL_DEFENCE, MEMORY_SHELL_INJECT, MEMORY_SHELL_SCAN, MULTI_BEHAVIOR_ATTACK. AttackStage - string - Required: No - ATT&CK ATTACK stage. Values: TA0001-TA0011, TA0040, TA0042, TA0043. Empty string means unclassified. AlertSource - string - Required: No - Alarm source. Values: HOST. StartTime - string - Required: No - Start time in YYYY-MM-DD HH:MM:SS format. Defaults to the last 180 days if not passed. EndTime - string - Required: No - End time in YYYY-MM-DD HH:MM:SS format. Defaults to the current time if not passed.</p>
  * @method void setFilters(array $Filters) Set <p>Filter criteria list, consistent with DescribeEdrAlertList. Supported Name Values and corresponding Values enumeration: Status - string - Required: No - Alarm Status. Values: PENDING, WHITELISTED, PROCESSED, IGNORED. Level - string - Required: No - Alarm Level. Values: CRITICAL, HIGH, MEDIUM, LOW, INFO. DetectMode - string - Required: No - Detection mode. Values: PRECISE, BALANCED, DEEP. AlertCategory - string - Required: No - Major category of alarm. Values: VIRUS_TROJAN, ABNORMAL_LOGIN, HOST_BEHAVIOR, NETWORK_BEHAVIOR, AI_LINK_ENGINE. AlertSubType - string - Required: No - Alarm sub-type. Values: MALWARE_FILE, MALWARE_PROCESS, RISK_LOGIN, BRUTE_FORCE, DNS, BASH, PRIV_ESCALATION, REVERSE_SHELL, NET_ATTACK, VUL_DEFENCE, MEMORY_SHELL_INJECT, MEMORY_SHELL_SCAN, MULTI_BEHAVIOR_ATTACK. AttackStage - string - Required: No - ATT&CK ATTACK stage. Values: TA0001-TA0011, TA0040, TA0042, TA0043. Empty string means unclassified. AlertSource - string - Required: No - Alarm source. Values: HOST. StartTime - string - Required: No - Start time in YYYY-MM-DD HH:MM:SS format. Defaults to the last 180 days if not passed. EndTime - string - Required: No - End time in YYYY-MM-DD HH:MM:SS format. Defaults to the current time if not passed.</p>
+ * @method string getResponseMode() Obtain <p>Content return mode (optional; defaults to FULL if not specified).</p><p>Enumerated values:</p><ul><li>FULL: Returns the total count (TotalCount) and counts for the four major categories; in global mode, it also includes the instance count (InstancesCount).</li><li>TOTAL_ONLY: Only the instance ID (InstanceId) and total count (TotalCount) are returned; all other count fields are always 0.</li></ul>
+ * @method void setResponseMode(string $ResponseMode) Set <p>Content return mode (optional; defaults to FULL if not specified).</p><p>Enumerated values:</p><ul><li>FULL: Returns the total count (TotalCount) and counts for the four major categories; in global mode, it also includes the instance count (InstancesCount).</li><li>TOTAL_ONLY: Only the instance ID (InstanceId) and total count (TotalCount) are returned; all other count fields are always 0.</li></ul>
  */
 class DescribeEdrAlertCountForAssetRequest extends AbstractModel
 {
@@ -45,9 +47,15 @@ class DescribeEdrAlertCountForAssetRequest extends AbstractModel
     public $Filters;
 
     /**
+     * @var string <p>Content return mode (optional; defaults to FULL if not specified).</p><p>Enumerated values:</p><ul><li>FULL: Returns the total count (TotalCount) and counts for the four major categories; in global mode, it also includes the instance count (InstancesCount).</li><li>TOTAL_ONLY: Only the instance ID (InstanceId) and total count (TotalCount) are returned; all other count fields are always 0.</li></ul>
+     */
+    public $ResponseMode;
+
+    /**
      * @param array $MemberId <p>Group account member id</p>
      * @param array $InstanceIds <p>List of host instance_id. If empty, return summarize for the appid corresponding to MemberId within range. If not empty, return statistics by each instance_id granularity.</p>
      * @param array $Filters <p>Filter criteria list, consistent with DescribeEdrAlertList. Supported Name Values and corresponding Values enumeration: Status - string - Required: No - Alarm Status. Values: PENDING, WHITELISTED, PROCESSED, IGNORED. Level - string - Required: No - Alarm Level. Values: CRITICAL, HIGH, MEDIUM, LOW, INFO. DetectMode - string - Required: No - Detection mode. Values: PRECISE, BALANCED, DEEP. AlertCategory - string - Required: No - Major category of alarm. Values: VIRUS_TROJAN, ABNORMAL_LOGIN, HOST_BEHAVIOR, NETWORK_BEHAVIOR, AI_LINK_ENGINE. AlertSubType - string - Required: No - Alarm sub-type. Values: MALWARE_FILE, MALWARE_PROCESS, RISK_LOGIN, BRUTE_FORCE, DNS, BASH, PRIV_ESCALATION, REVERSE_SHELL, NET_ATTACK, VUL_DEFENCE, MEMORY_SHELL_INJECT, MEMORY_SHELL_SCAN, MULTI_BEHAVIOR_ATTACK. AttackStage - string - Required: No - ATT&CK ATTACK stage. Values: TA0001-TA0011, TA0040, TA0042, TA0043. Empty string means unclassified. AlertSource - string - Required: No - Alarm source. Values: HOST. StartTime - string - Required: No - Start time in YYYY-MM-DD HH:MM:SS format. Defaults to the last 180 days if not passed. EndTime - string - Required: No - End time in YYYY-MM-DD HH:MM:SS format. Defaults to the current time if not passed.</p>
+     * @param string $ResponseMode <p>Content return mode (optional; defaults to FULL if not specified).</p><p>Enumerated values:</p><ul><li>FULL: Returns the total count (TotalCount) and counts for the four major categories; in global mode, it also includes the instance count (InstancesCount).</li><li>TOTAL_ONLY: Only the instance ID (InstanceId) and total count (TotalCount) are returned; all other count fields are always 0.</li></ul>
      */
     function __construct()
     {
@@ -77,6 +85,10 @@ class DescribeEdrAlertCountForAssetRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Filters, $obj);
             }
+        }
+
+        if (array_key_exists("ResponseMode",$param) and $param["ResponseMode"] !== null) {
+            $this->ResponseMode = $param["ResponseMode"];
         }
     }
 }

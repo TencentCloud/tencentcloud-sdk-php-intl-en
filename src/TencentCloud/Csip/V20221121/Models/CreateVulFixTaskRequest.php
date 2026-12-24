@@ -20,58 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateVulFixTask request structure.
  *
- * @method array getFixItems() Obtain <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
- * @method void setFixItems(array $FixItems) Set <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
- * @method integer getTimeout() Obtain <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
- * @method void setTimeout(integer $Timeout) Set <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
- * @method boolean getCreateSnapshot() Obtain <p>Create a disk snapshot before repair<br>Default value: false</p>
- * @method void setCreateSnapshot(boolean $CreateSnapshot) Set <p>Create a disk snapshot before repair<br>Default value: false</p>
- * @method string getSnapshotName() Obtain <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
- * @method void setSnapshotName(string $SnapshotName) Set <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
- * @method integer getSaveDays() Obtain <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
- * @method void setSaveDays(integer $SaveDays) Set <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
- * @method array getMemberId() Obtain Group Account Member ID
- * @method void setMemberId(array $MemberId) Set Group Account Member ID
+ * @method array getFixItems() Obtain <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
+ * @method void setFixItems(array $FixItems) Set <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
+ * @method array getMemberId() Obtain <p>Member id of the organization account.</p>
+ * @method void setMemberId(array $MemberId) Set <p>Member id of the organization account.</p>
+ * @method integer getTimeout() Obtain <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
+ * @method void setTimeout(integer $Timeout) Set <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
+ * @method boolean getCreateSnapshot() Obtain <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
+ * @method void setCreateSnapshot(boolean $CreateSnapshot) Set <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
+ * @method string getSnapshotName() Obtain <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
+ * @method void setSnapshotName(string $SnapshotName) Set <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
+ * @method integer getSaveDays() Obtain <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
+ * @method void setSaveDays(integer $SaveDays) Set <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
+ * @method array getSkipSnapshotInstanceIds() Obtain <p>ID of the instance for which no snapshot is created.</p>
+ * @method void setSkipSnapshotInstanceIds(array $SkipSnapshotInstanceIds) Set <p>ID of the instance for which no snapshot is created.</p>
  */
 class CreateVulFixTaskRequest extends AbstractModel
 {
     /**
-     * @var array <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
+     * @var array <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
      */
     public $FixItems;
 
     /**
-     * @var integer <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
-     */
-    public $Timeout;
-
-    /**
-     * @var boolean <p>Create a disk snapshot before repair<br>Default value: false</p>
-     */
-    public $CreateSnapshot;
-
-    /**
-     * @var string <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
-     */
-    public $SnapshotName;
-
-    /**
-     * @var integer <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
-     */
-    public $SaveDays;
-
-    /**
-     * @var array Group Account Member ID
+     * @var array <p>Member id of the organization account.</p>
      */
     public $MemberId;
 
     /**
-     * @param array $FixItems <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
-     * @param integer $Timeout <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
-     * @param boolean $CreateSnapshot <p>Create a disk snapshot before repair<br>Default value: false</p>
-     * @param string $SnapshotName <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
-     * @param integer $SaveDays <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
-     * @param array $MemberId Group Account Member ID
+     * @var integer <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
+     */
+    public $Timeout;
+
+    /**
+     * @var boolean <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
+     */
+    public $CreateSnapshot;
+
+    /**
+     * @var string <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
+     */
+    public $SnapshotName;
+
+    /**
+     * @var integer <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
+     */
+    public $SaveDays;
+
+    /**
+     * @var array <p>ID of the instance for which no snapshot is created.</p>
+     */
+    public $SkipSnapshotInstanceIds;
+
+    /**
+     * @param array $FixItems <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
+     * @param array $MemberId <p>Member id of the organization account.</p>
+     * @param integer $Timeout <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
+     * @param boolean $CreateSnapshot <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
+     * @param string $SnapshotName <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
+     * @param integer $SaveDays <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
+     * @param array $SkipSnapshotInstanceIds <p>ID of the instance for which no snapshot is created.</p>
      */
     function __construct()
     {
@@ -95,6 +103,10 @@ class CreateVulFixTaskRequest extends AbstractModel
             }
         }
 
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
+        }
+
         if (array_key_exists("Timeout",$param) and $param["Timeout"] !== null) {
             $this->Timeout = $param["Timeout"];
         }
@@ -111,8 +123,8 @@ class CreateVulFixTaskRequest extends AbstractModel
             $this->SaveDays = $param["SaveDays"];
         }
 
-        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
-            $this->MemberId = $param["MemberId"];
+        if (array_key_exists("SkipSnapshotInstanceIds",$param) and $param["SkipSnapshotInstanceIds"] !== null) {
+            $this->SkipSnapshotInstanceIds = $param["SkipSnapshotInstanceIds"];
         }
     }
 }

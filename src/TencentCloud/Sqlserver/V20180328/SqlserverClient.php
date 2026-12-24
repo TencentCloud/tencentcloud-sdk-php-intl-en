@@ -153,6 +153,7 @@ Before you modify a parameter, you can use the `DescribeInstanceParams` API to q
  * @method Models\ModifyPublishSubscribeNameResponse ModifyPublishSubscribeName(Models\ModifyPublishSubscribeNameRequest $req) This API is used to modify the publish/subscribe names.
  * @method Models\ModifyReadOnlyGroupDetailsResponse ModifyReadOnlyGroupDetails(Models\ModifyReadOnlyGroupDetailsRequest $req) This API is used to modify read-only group details.
  * @method Models\OpenInterCommunicationResponse OpenInterCommunication(Models\OpenInterCommunicationRequest $req) This API is used to enable instance interconnection, which can interconnect business intelligence services.
+ * @method Models\PauseDBInstanceResponse PauseDBInstance(Models\PauseDBInstanceRequest $req) This API is used to pause instances (single/batch combined, pause billing + disconnect traffic + shut down CVM + HA exclusion).
  * @method Models\QueryMigrationCheckProcessResponse QueryMigrationCheckProcess(Models\QueryMigrationCheckProcessRequest $req) This API is used to query the progress of the migration verification task, inquiry of migration check task progress, applicable to the migration method where the migration source type is TencentDB for SQL Server.
  * @method Models\RecycleDBInstanceResponse RecycleDBInstance(Models\RecycleDBInstanceRequest $req) This API is used to return a deactivated SQL Server instance.
  * @method Models\RecycleReadOnlyGroupResponse RecycleReadOnlyGroup(Models\RecycleReadOnlyGroupRequest $req) This API is used to reclaim resources of read-only groups immediately. The resources, such as VIP, occupied by the read-only group will be released immediately and cannot be recovered.
@@ -165,6 +166,7 @@ Before you modify a parameter, you can use the `DescribeInstanceParams` API to q
  * @method Models\RollbackInstanceResponse RollbackInstance(Models\RollbackInstanceRequest $req) This API is used to roll back the instance by time point.
  * @method Models\RunMigrationResponse RunMigration(Models\RunMigrationRequest $req) This API is used to start running a migration task.
  * @method Models\StartBackupMigrationResponse StartBackupMigration(Models\StartBackupMigrationRequest $req) This API is used to start a backup import task.
+ * @method Models\StartDBInstanceResponse StartDBInstance(Models\StartDBInstanceRequest $req) This API is used to start an instance (single instance, resume billing + resume traffic + power on CVM + resume HA probing).
  * @method Models\StartIncrementalMigrationResponse StartIncrementalMigration(Models\StartIncrementalMigrationRequest $req) This API is used to start an incremental backup import task.
  * @method Models\StartInstanceXEventResponse StartInstanceXEvent(Models\StartInstanceXEventRequest $req) This API is used to start and stop an extended event.
  * @method Models\StartMigrationCheckResponse StartMigrationCheck(Models\StartMigrationCheckRequest $req) This API is used to start a pre-migration verification task, applicable to the migration method where the migration source type is TencentDB for SQL Server.

@@ -20,98 +20,106 @@ use TencentCloud\Common\AbstractModel;
 /**
  * User information.
  *
- * @method integer getAppID() Obtain <p>Login user appid</p>
- * @method void setAppID(integer $AppID) Set <p>Login user appid</p>
- * @method integer getAccountType() Obtain <p>Type of user</p>
- * @method void setAccountType(integer $AccountType) Set <p>Type of user</p>
- * @method integer getPayType() Obtain <p>User payment mode</p>
- * @method void setPayType(integer $PayType) Set <p>User payment mode</p>
- * @method integer getTotalQuota() Obtain <p>Total quota count</p>
- * @method void setTotalQuota(integer $TotalQuota) Set <p>Total quota count</p>
- * @method integer getCostQuota() Obtain <p>Consumed quota count</p>
- * @method void setCostQuota(integer $CostQuota) Set <p>Consumed quota count</p>
- * @method array getProviders() Obtain <p>Cloud vendor information</p>
- * @method void setProviders(array $Providers) Set <p>Cloud vendor information</p>
- * @method string getQuotaFlushType() Obtain <p>refresh: update next time; expire: no longer update next time</p>
- * @method void setQuotaFlushType(string $QuotaFlushType) Set <p>refresh: update next time; expire: no longer update next time</p>
- * @method string getQuotaFlushTime() Obtain <p>Next quota refresh time</p>
- * @method void setQuotaFlushTime(string $QuotaFlushTime) Set <p>Next quota refresh time</p>
- * @method integer getQuotaSource() Obtain <p>Purchase type</p>
- * @method void setQuotaSource(integer $QuotaSource) Set <p>Purchase type</p>
- * @method integer getShareFromAppID() Obtain <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
- * @method void setShareFromAppID(integer $ShareFromAppID) Set <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
- * @method string getShareFromUser() Obtain <p>Quota sharing party account</p>
- * @method void setShareFromUser(string $ShareFromUser) Set <p>Quota sharing party account</p>
+ * @method integer getAppID() Obtain <p>appid of the logged-in user.</p>
+ * @method void setAppID(integer $AppID) Set <p>appid of the logged-in user.</p>
+ * @method integer getAccountType() Obtain <p>User type.</p>
+ * @method void setAccountType(integer $AccountType) Set <p>User type.</p>
+ * @method integer getPayType() Obtain <p>User payment type.</p>
+ * @method void setPayType(integer $PayType) Set <p>User payment type.</p>
+ * @method integer getTotalQuota() Obtain <p>Total quota.</p>
+ * @method void setTotalQuota(integer $TotalQuota) Set <p>Total quota.</p>
+ * @method integer getCostQuota() Obtain <p>Consumed quota.</p>
+ * @method void setCostQuota(integer $CostQuota) Set <p>Consumed quota.</p>
+ * @method array getProviders() Obtain <p>Cloud vendor information.</p>
+ * @method void setProviders(array $Providers) Set <p>Cloud vendor information.</p>
+ * @method string getQuotaFlushType() Obtain <p>refresh: refreshed next time; expire: not refreshed next time.</p>
+ * @method void setQuotaFlushType(string $QuotaFlushType) Set <p>refresh: refreshed next time; expire: not refreshed next time.</p>
+ * @method string getQuotaFlushTime() Obtain <p>Next quota refresh time.</p>
+ * @method void setQuotaFlushTime(string $QuotaFlushTime) Set <p>Next quota refresh time.</p>
+ * @method integer getQuotaSource() Obtain <p>Purchase type.</p>
+ * @method void setQuotaSource(integer $QuotaSource) Set <p>Purchase type.</p>
+ * @method integer getShareFromAppID() Obtain <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
+ * @method void setShareFromAppID(integer $ShareFromAppID) Set <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
+ * @method string getShareFromUser() Obtain <p>Account of the quota sharing party.</p>
+ * @method void setShareFromUser(string $ShareFromUser) Set <p>Account of the quota sharing party.</p>
+ * @method integer getIsTrialOrder() Obtain <p>Whether it is a trial order.</p>
+ * @method void setIsTrialOrder(integer $IsTrialOrder) Set <p>Whether it is a trial order.</p>
  */
 class UserItem extends AbstractModel
 {
     /**
-     * @var integer <p>Login user appid</p>
+     * @var integer <p>appid of the logged-in user.</p>
      */
     public $AppID;
 
     /**
-     * @var integer <p>Type of user</p>
+     * @var integer <p>User type.</p>
      */
     public $AccountType;
 
     /**
-     * @var integer <p>User payment mode</p>
+     * @var integer <p>User payment type.</p>
      */
     public $PayType;
 
     /**
-     * @var integer <p>Total quota count</p>
+     * @var integer <p>Total quota.</p>
      */
     public $TotalQuota;
 
     /**
-     * @var integer <p>Consumed quota count</p>
+     * @var integer <p>Consumed quota.</p>
      */
     public $CostQuota;
 
     /**
-     * @var array <p>Cloud vendor information</p>
+     * @var array <p>Cloud vendor information.</p>
      */
     public $Providers;
 
     /**
-     * @var string <p>refresh: update next time; expire: no longer update next time</p>
+     * @var string <p>refresh: refreshed next time; expire: not refreshed next time.</p>
      */
     public $QuotaFlushType;
 
     /**
-     * @var string <p>Next quota refresh time</p>
+     * @var string <p>Next quota refresh time.</p>
      */
     public $QuotaFlushTime;
 
     /**
-     * @var integer <p>Purchase type</p>
+     * @var integer <p>Purchase type.</p>
      */
     public $QuotaSource;
 
     /**
-     * @var integer <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
+     * @var integer <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
      */
     public $ShareFromAppID;
 
     /**
-     * @var string <p>Quota sharing party account</p>
+     * @var string <p>Account of the quota sharing party.</p>
      */
     public $ShareFromUser;
 
     /**
-     * @param integer $AppID <p>Login user appid</p>
-     * @param integer $AccountType <p>Type of user</p>
-     * @param integer $PayType <p>User payment mode</p>
-     * @param integer $TotalQuota <p>Total quota count</p>
-     * @param integer $CostQuota <p>Consumed quota count</p>
-     * @param array $Providers <p>Cloud vendor information</p>
-     * @param string $QuotaFlushType <p>refresh: update next time; expire: no longer update next time</p>
-     * @param string $QuotaFlushTime <p>Next quota refresh time</p>
-     * @param integer $QuotaSource <p>Purchase type</p>
-     * @param integer $ShareFromAppID <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
-     * @param string $ShareFromUser <p>Quota sharing party account</p>
+     * @var integer <p>Whether it is a trial order.</p>
+     */
+    public $IsTrialOrder;
+
+    /**
+     * @param integer $AppID <p>appid of the logged-in user.</p>
+     * @param integer $AccountType <p>User type.</p>
+     * @param integer $PayType <p>User payment type.</p>
+     * @param integer $TotalQuota <p>Total quota.</p>
+     * @param integer $CostQuota <p>Consumed quota.</p>
+     * @param array $Providers <p>Cloud vendor information.</p>
+     * @param string $QuotaFlushType <p>refresh: refreshed next time; expire: not refreshed next time.</p>
+     * @param string $QuotaFlushTime <p>Next quota refresh time.</p>
+     * @param integer $QuotaSource <p>Purchase type.</p>
+     * @param integer $ShareFromAppID <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
+     * @param string $ShareFromUser <p>Account of the quota sharing party.</p>
+     * @param integer $IsTrialOrder <p>Whether it is a trial order.</p>
      */
     function __construct()
     {
@@ -168,6 +176,10 @@ class UserItem extends AbstractModel
 
         if (array_key_exists("ShareFromUser",$param) and $param["ShareFromUser"] !== null) {
             $this->ShareFromUser = $param["ShareFromUser"];
+        }
+
+        if (array_key_exists("IsTrialOrder",$param) and $param["IsTrialOrder"] !== null) {
+            $this->IsTrialOrder = $param["IsTrialOrder"];
         }
     }
 }

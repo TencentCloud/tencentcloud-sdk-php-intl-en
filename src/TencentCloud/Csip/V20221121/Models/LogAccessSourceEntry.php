@@ -18,7 +18,7 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Log ingestion source information
+ * Log access source information
  *
  * @method string getLogExpireTime() Obtain <p>Log expiration time. If empty, it means not expired</p><p>Parameter format: YYYY-DD-MM hh:mm:ss</p>
  * @method void setLogExpireTime(string $LogExpireTime) Set <p>Log expiration time. If empty, it means not expired</p><p>Parameter format: YYYY-DD-MM hh:mm:ss</p>

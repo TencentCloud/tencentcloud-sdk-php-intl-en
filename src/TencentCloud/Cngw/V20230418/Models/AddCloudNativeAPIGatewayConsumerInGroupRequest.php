@@ -1,0 +1,77 @@
+<?php
+/*
+ * Copyright (c) 2017-2025 Tencent. All Rights Reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+namespace TencentCloud\Cngw\V20230418\Models;
+use TencentCloud\Common\AbstractModel;
+
+/**
+ * AddCloudNativeAPIGatewayConsumerInGroup request structure.
+ *
+ * @method string getGatewayId() Obtain Gateway instance ID
+ * @method void setGatewayId(string $GatewayId) Set Gateway instance ID
+ * @method string getConsumerGroupId() Obtain <p>Consumer group ID (starting with cg-).</p>
+ * @method void setConsumerGroupId(string $ConsumerGroupId) Set <p>Consumer group ID (starting with cg-).</p>
+ * @method array getConsumerIds() Obtain <p>List of consumer IDs, with a length of 1 to 10.</p>
+ * @method void setConsumerIds(array $ConsumerIds) Set <p>List of consumer IDs, with a length of 1 to 10.</p>
+ */
+class AddCloudNativeAPIGatewayConsumerInGroupRequest extends AbstractModel
+{
+    /**
+     * @var string Gateway instance ID
+     */
+    public $GatewayId;
+
+    /**
+     * @var string <p>Consumer group ID (starting with cg-).</p>
+     */
+    public $ConsumerGroupId;
+
+    /**
+     * @var array <p>List of consumer IDs, with a length of 1 to 10.</p>
+     */
+    public $ConsumerIds;
+
+    /**
+     * @param string $GatewayId Gateway instance ID
+     * @param string $ConsumerGroupId <p>Consumer group ID (starting with cg-).</p>
+     * @param array $ConsumerIds <p>List of consumer IDs, with a length of 1 to 10.</p>
+     */
+    function __construct()
+    {
+
+    }
+
+    /**
+     * For internal only. DO NOT USE IT.
+     */
+    public function deserialize($param)
+    {
+        if ($param === null) {
+            return;
+        }
+        if (array_key_exists("GatewayId",$param) and $param["GatewayId"] !== null) {
+            $this->GatewayId = $param["GatewayId"];
+        }
+
+        if (array_key_exists("ConsumerGroupId",$param) and $param["ConsumerGroupId"] !== null) {
+            $this->ConsumerGroupId = $param["ConsumerGroupId"];
+        }
+
+        if (array_key_exists("ConsumerIds",$param) and $param["ConsumerIds"] !== null) {
+            $this->ConsumerIds = $param["ConsumerIds"];
+        }
+    }
+}

@@ -18,36 +18,40 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Vulnerability repair item. Specify a vulnerability/KB patch and its target host for repair.
+ * Vulnerability fix item, specifying a vulnerability or KB patch and its target hosts.
  *
- * @method array getInstanceIds() Obtain <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
- * @method void setInstanceIds(array $InstanceIds) Set <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
- * @method integer getVulId() Obtain <p>Vulnerability ID. Choose either VulId or KBId</p>
- * @method void setVulId(integer $VulId) Set <p>Vulnerability ID. Choose either VulId or KBId</p>
- * @method integer getKBId() Obtain <p>KB patch ID. Either VulId or KBId is required.</p>
- * @method void setKBId(integer $KBId) Set <p>KB patch ID. Either VulId or KBId is required.</p>
+ * @method array getInstanceIds() Obtain List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
+ * @method void setInstanceIds(array $InstanceIds) Set List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
+ * @method integer getVulId() Obtain Vulnerability ID. Either this parameter or KBId must be specified.
+ * @method void setVulId(integer $VulId) Set Vulnerability ID. Either this parameter or KBId must be specified.
+ * @method integer getKBId() Obtain KB patch ID. Either this parameter or VulId must be specified.
+ * @method void setKBId(integer $KBId) Set KB patch ID. Either this parameter or VulId must be specified.
  */
 class VulFixItem extends AbstractModel
 {
     /**
-     * @var array <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
+     * @var array List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
      */
     public $InstanceIds;
 
     /**
-     * @var integer <p>Vulnerability ID. Choose either VulId or KBId</p>
+     * @var integer Vulnerability ID. Either this parameter or KBId must be specified.
      */
     public $VulId;
 
     /**
-     * @var integer <p>KB patch ID. Either VulId or KBId is required.</p>
+     * @var integer KB patch ID. Either this parameter or VulId must be specified.
      */
     public $KBId;
 
     /**
-     * @param array $InstanceIds <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
-     * @param integer $VulId <p>Vulnerability ID. Choose either VulId or KBId</p>
-     * @param integer $KBId <p>KB patch ID. Either VulId or KBId is required.</p>
+     * @param array $InstanceIds List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
+     * @param integer $VulId Vulnerability ID. Either this parameter or KBId must be specified.
+     * @param integer $KBId KB patch ID. Either this parameter or VulId must be specified.
      */
     function __construct()
     {

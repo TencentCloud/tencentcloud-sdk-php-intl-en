@@ -18,17 +18,17 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Description key-value pair filter, which is used for conditional filtering queries. For example, filter by ID, name, and status.
+ * Describes key-value pair filters used for conditional filtering queries, such as filtering by ID, name, status, etc.
 
-If there are multiple Filters, the logical relationship between them is AND.
-If there are multiple Values in the same Filter, the logical relationship between the Values under the same Filter is OR.
+If multiple filters exist, the relationship between them is logical AND.
+If the same Filter has multiple Values, the relationship between the Values under the same Filter is logical OR.
 
-* A maximum of 5 Filters are allowed.
-* If multiple Values exist for the same Filter, the number of Values cannot exceed 5.
+* A maximum of 5 Filters is allowed.
+* If the same Filter has multiple Values, the number of Values cannot exceed 5.
 
  *
- * @method string getName() Obtain <p>Name of filter key.</p>
- * @method void setName(string $Name) Set <p>Name of filter key.</p>
+ * @method string getName() Obtain <p>Name of the filter key.</p>
+ * @method void setName(string $Name) Set <p>Name of the filter key.</p>
  * @method array getValues() Obtain <p>One or more filter values.</p>
  * @method void setValues(array $Values) Set <p>One or more filter values.</p>
  * @method boolean getExactMatch() Obtain <p>Fuzzy search</p>
@@ -37,7 +37,7 @@ If there are multiple Values in the same Filter, the logical relationship betwee
 class EDRFilter extends AbstractModel
 {
     /**
-     * @var string <p>Name of filter key.</p>
+     * @var string <p>Name of the filter key.</p>
      */
     public $Name;
 
@@ -52,7 +52,7 @@ class EDRFilter extends AbstractModel
     public $ExactMatch;
 
     /**
-     * @param string $Name <p>Name of filter key.</p>
+     * @param string $Name <p>Name of the filter key.</p>
      * @param array $Values <p>One or more filter values.</p>
      * @param boolean $ExactMatch <p>Fuzzy search</p>
      */

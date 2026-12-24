@@ -18,31 +18,31 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Quantity trend periodic statistical information of exposure
+ * Exposure trend statistics by period.
  *
- * @method integer getOpenCount() Obtain Number of fully open ports
- * @method void setOpenCount(integer $OpenCount) Set Number of fully open ports
- * @method integer getAclCount() Obtain Number of restricted accesses
- * @method void setAclCount(integer $AclCount) Set Number of restricted accesses
- * @method integer getCloseCount() Obtain Number of inaccessible instances
- * @method void setCloseCount(integer $CloseCount) Set Number of inaccessible instances
+ * @method integer getOpenCount() Obtain Number of fully exposed services.
+ * @method void setOpenCount(integer $OpenCount) Set Number of fully exposed services.
+ * @method integer getAclCount() Obtain Number of services with restricted access.
+ * @method void setAclCount(integer $AclCount) Set Number of services with restricted access.
+ * @method integer getCloseCount() Obtain Number of inaccessible services.
+ * @method void setCloseCount(integer $CloseCount) Set Number of inaccessible services.
  * @method string getDate() Obtain Date
  * @method void setDate(string $Date) Set Date
  */
 class ExposeTrendItem extends AbstractModel
 {
     /**
-     * @var integer Number of fully open ports
+     * @var integer Number of fully exposed services.
      */
     public $OpenCount;
 
     /**
-     * @var integer Number of restricted accesses
+     * @var integer Number of services with restricted access.
      */
     public $AclCount;
 
     /**
-     * @var integer Number of inaccessible instances
+     * @var integer Number of inaccessible services.
      */
     public $CloseCount;
 
@@ -52,9 +52,9 @@ class ExposeTrendItem extends AbstractModel
     public $Date;
 
     /**
-     * @param integer $OpenCount Number of fully open ports
-     * @param integer $AclCount Number of restricted accesses
-     * @param integer $CloseCount Number of inaccessible instances
+     * @param integer $OpenCount Number of fully exposed services.
+     * @param integer $AclCount Number of services with restricted access.
+     * @param integer $CloseCount Number of inaccessible services.
      * @param string $Date Date
      */
     function __construct()

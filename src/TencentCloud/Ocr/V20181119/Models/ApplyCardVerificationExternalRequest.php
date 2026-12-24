@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getNationality() Obtain Country/Region of the document. For the full list of supported countries/regions, refer to the API description.
  * @method void setNationality(string $Nationality) Set Country/Region of the document. For the full list of supported countries/regions, refer to the API description.
- * @method string getCardType() Obtain Document type. Supported values: ID_CARD, PASSPORT, DRIVING_LICENSE, RESIDENCE_PERMIT (only supported in certain countries/regions, including Australia, Canada, Germany, New Zealand, Nigeria, Singapore).
- * @method void setCardType(string $CardType) Set Document type. Supported values: ID_CARD, PASSPORT, DRIVING_LICENSE, RESIDENCE_PERMIT (only supported in certain countries/regions, including Australia, Canada, Germany, New Zealand, Nigeria, Singapore).
+ * @method string getCardType() Obtain Document type. Supported values: ID_CARD, PASSPORT, DRIVING_LICENSE, RESIDENCE_PERMIT
+ * @method void setCardType(string $CardType) Set Document type. Supported values: ID_CARD, PASSPORT, DRIVING_LICENSE, RESIDENCE_PERMIT
  * @method string getImageBase64Front() Obtain Base64-encoded image of the document front.
 Supported image formats: PNG, JPG/JPEG (GIF not supported).
 Supported image size: The downloaded image after Base64 encoding must not exceed 2 MB. Image download time must not exceed 5 seconds.
@@ -83,7 +83,7 @@ class ApplyCardVerificationExternalRequest extends AbstractModel
     public $Nationality;
 
     /**
-     * @var string Document type. Supported values: ID_CARD, PASSPORT, DRIVING_LICENSE, RESIDENCE_PERMIT (only supported in certain countries/regions, including Australia, Canada, Germany, New Zealand, Nigeria, Singapore).
+     * @var string Document type. Supported values: ID_CARD, PASSPORT, DRIVING_LICENSE, RESIDENCE_PERMIT
      */
     public $CardType;
 
@@ -138,7 +138,7 @@ If set to true, the image constraints are:
 
     /**
      * @param string $Nationality Country/Region of the document. For the full list of supported countries/regions, refer to the API description.
-     * @param string $CardType Document type. Supported values: ID_CARD, PASSPORT, DRIVING_LICENSE, RESIDENCE_PERMIT (only supported in certain countries/regions, including Australia, Canada, Germany, New Zealand, Nigeria, Singapore).
+     * @param string $CardType Document type. Supported values: ID_CARD, PASSPORT, DRIVING_LICENSE, RESIDENCE_PERMIT
      * @param string $ImageBase64Front Base64-encoded image of the document front.
 Supported image formats: PNG, JPG/JPEG (GIF not supported).
 Supported image size: The downloaded image after Base64 encoding must not exceed 2 MB. Image download time must not exceed 5 seconds.

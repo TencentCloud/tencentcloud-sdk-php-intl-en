@@ -20,42 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Detection task information
  *
- * @method string getScanTime() Obtain Scan time
- * @method void setScanTime(string $ScanTime) Set Scan time
- * @method string getTaskID() Obtain Task ID.
- * @method void setTaskID(string $TaskID) Set Task ID.
- * @method string getStatus() Obtain Task status.
- * @method void setStatus(string $Status) Set Task status.
- * @method integer getProgress() Obtain Task progress
- * @method void setProgress(integer $Progress) Set Task progress
+ * @method string getScanTime() Obtain <p>Detection time</p>
+ * @method void setScanTime(string $ScanTime) Set <p>Detection time</p>
+ * @method string getTaskID() Obtain <p>Task ID</p>
+ * @method void setTaskID(string $TaskID) Set <p>Task ID</p>
+ * @method string getStatus() Obtain <p>Task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
+ * @method void setStatus(string $Status) Set <p>Task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
+ * @method integer getProgress() Obtain <p>Task progress</p>
+ * @method void setProgress(integer $Progress) Set <p>Task progress</p>
+ * @method integer getSubTaskTotal() Obtain <p>Total number of subtasks</p>
+ * @method void setSubTaskTotal(integer $SubTaskTotal) Set <p>Total number of subtasks</p>
+ * @method integer getSubTaskFinished() Obtain <p>Number of completed subtasks</p>
+ * @method void setSubTaskFinished(integer $SubTaskFinished) Set <p>Number of completed subtasks</p>
  */
 class TaskInfo extends AbstractModel
 {
     /**
-     * @var string Scan time
+     * @var string <p>Detection time</p>
      */
     public $ScanTime;
 
     /**
-     * @var string Task ID.
+     * @var string <p>Task ID</p>
      */
     public $TaskID;
 
     /**
-     * @var string Task status.
+     * @var string <p>Task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
      */
     public $Status;
 
     /**
-     * @var integer Task progress
+     * @var integer <p>Task progress</p>
      */
     public $Progress;
 
     /**
-     * @param string $ScanTime Scan time
-     * @param string $TaskID Task ID.
-     * @param string $Status Task status.
-     * @param integer $Progress Task progress
+     * @var integer <p>Total number of subtasks</p>
+     */
+    public $SubTaskTotal;
+
+    /**
+     * @var integer <p>Number of completed subtasks</p>
+     */
+    public $SubTaskFinished;
+
+    /**
+     * @param string $ScanTime <p>Detection time</p>
+     * @param string $TaskID <p>Task ID</p>
+     * @param string $Status <p>Task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
+     * @param integer $Progress <p>Task progress</p>
+     * @param integer $SubTaskTotal <p>Total number of subtasks</p>
+     * @param integer $SubTaskFinished <p>Number of completed subtasks</p>
      */
     function __construct()
     {
@@ -84,6 +100,14 @@ class TaskInfo extends AbstractModel
 
         if (array_key_exists("Progress",$param) and $param["Progress"] !== null) {
             $this->Progress = $param["Progress"];
+        }
+
+        if (array_key_exists("SubTaskTotal",$param) and $param["SubTaskTotal"] !== null) {
+            $this->SubTaskTotal = $param["SubTaskTotal"];
+        }
+
+        if (array_key_exists("SubTaskFinished",$param) and $param["SubTaskFinished"] !== null) {
+            $this->SubTaskFinished = $param["SubTaskFinished"];
         }
     }
 }

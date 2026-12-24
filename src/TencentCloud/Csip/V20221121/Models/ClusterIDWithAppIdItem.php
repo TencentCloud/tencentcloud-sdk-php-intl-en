@@ -18,28 +18,28 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Cluster location information
+ * Cluster location information.
  *
- * @method string getClusterID() Obtain Cluster ID
- * @method void setClusterID(string $ClusterID) Set Cluster ID
- * @method integer getAppId() Obtain AppId of the cluster
- * @method void setAppId(integer $AppId) Set AppId of the cluster
+ * @method string getClusterID() Obtain Cluster ID.
+ * @method void setClusterID(string $ClusterID) Set Cluster ID.
+ * @method integer getAppId() Obtain AppId of the cluster.
+ * @method void setAppId(integer $AppId) Set AppId of the cluster.
  */
 class ClusterIDWithAppIdItem extends AbstractModel
 {
     /**
-     * @var string Cluster ID
+     * @var string Cluster ID.
      */
     public $ClusterID;
 
     /**
-     * @var integer AppId of the cluster
+     * @var integer AppId of the cluster.
      */
     public $AppId;
 
     /**
-     * @param string $ClusterID Cluster ID
-     * @param integer $AppId AppId of the cluster
+     * @param string $ClusterID Cluster ID.
+     * @param integer $AppId AppId of the cluster.
      */
     function __construct()
     {

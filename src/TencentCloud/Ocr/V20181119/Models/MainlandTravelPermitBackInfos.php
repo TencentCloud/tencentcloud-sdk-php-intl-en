@@ -18,44 +18,44 @@ namespace TencentCloud\Ocr\V20181119\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Back side fields of Mainland Travel Permits for Hong Kong, Macao and Taiwan Residents
  *
- * @method string getType() Obtain 
- * @method void setType(string $Type) Set 
- * @method string getName() Obtain 
- * @method void setName(string $Name) Set 
- * @method string getIDNumber() Obtain 
- * @method void setIDNumber(string $IDNumber) Set 
- * @method string getHistoryNumber() Obtain 
- * @method void setHistoryNumber(string $HistoryNumber) Set 
+ * @method string getType() Obtain String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
+ * @method void setType(string $Type) Set String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
+ * @method string getName() Obtain Chinese Name on the back side of the card
+ * @method void setName(string $Name) Set Chinese Name on the back side of the card
+ * @method string getIDNumber() Obtain ID Number on the back side of the card
+ * @method void setIDNumber(string $IDNumber) Set ID Number on the back side of the card
+ * @method string getHistoryNumber() Obtain Previous Permit Number
+ * @method void setHistoryNumber(string $HistoryNumber) Set Previous Permit Number
  */
 class MainlandTravelPermitBackInfos extends AbstractModel
 {
     /**
-     * @var string 
+     * @var string String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
      */
     public $Type;
 
     /**
-     * @var string 
+     * @var string Chinese Name on the back side of the card
      */
     public $Name;
 
     /**
-     * @var string 
+     * @var string ID Number on the back side of the card
      */
     public $IDNumber;
 
     /**
-     * @var string 
+     * @var string Previous Permit Number
      */
     public $HistoryNumber;
 
     /**
-     * @param string $Type 
-     * @param string $Name 
-     * @param string $IDNumber 
-     * @param string $HistoryNumber 
+     * @param string $Type String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
+     * @param string $Name Chinese Name on the back side of the card
+     * @param string $IDNumber ID Number on the back side of the card
+     * @param string $HistoryNumber Previous Permit Number
      */
     function __construct()
     {

@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeExposureTrend request structure.
  *
- * @method array getMemberId() Obtain <p>Group account member id</p>
- * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
+ * @method array getMemberId() Obtain <p>Member id of the group account.</p>
+ * @method void setMemberId(array $MemberId) Set <p>Member id of the group account.</p>
  */
 class DescribeExposureTrendRequest extends AbstractModel
 {
     /**
-     * @var array <p>Group account member id</p>
+     * @var array <p>Member id of the group account.</p>
      */
     public $MemberId;
 
     /**
-     * @param array $MemberId <p>Group account member id</p>
+     * @param array $MemberId <p>Member id of the group account.</p>
      */
     function __construct()
     {

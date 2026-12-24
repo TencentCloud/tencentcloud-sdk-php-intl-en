@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Number of policies corresponding to the EDR attack phase.
  *
- * @method string getAttackStage() Obtain <p>Attack phase</p>
- * @method void setAttackStage(string $AttackStage) Set <p>Attack phase</p>
- * @method integer getCount() Obtain <p>Policy count</p>
- * @method void setCount(integer $Count) Set <p>Policy count</p>
+ * @method string getAttackStage() Obtain <p>Attack phase.</p>
+ * @method void setAttackStage(string $AttackStage) Set <p>Attack phase.</p>
+ * @method integer getCount() Obtain <p>Number of policies.</p>
+ * @method void setCount(integer $Count) Set <p>Number of policies.</p>
  */
 class AttackStageCount extends AbstractModel
 {
     /**
-     * @var string <p>Attack phase</p>
+     * @var string <p>Attack phase.</p>
      */
     public $AttackStage;
 
     /**
-     * @var integer <p>Policy count</p>
+     * @var integer <p>Number of policies.</p>
      */
     public $Count;
 
     /**
-     * @param string $AttackStage <p>Attack phase</p>
-     * @param integer $Count <p>Policy count</p>
+     * @param string $AttackStage <p>Attack phase.</p>
+     * @param integer $Count <p>Number of policies.</p>
      */
     function __construct()
     {

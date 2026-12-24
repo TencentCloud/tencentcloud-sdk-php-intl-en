@@ -52,6 +52,22 @@ Note: This field may return null, indicating that no valid values can be obtaine
 - OtherWarning: Document's authenticity is not verified for various reasons.
 
 Note: This field may return null, indicating that no valid values can be obtained.
+ * @method array getWarnCardInfos() Obtain Card Warning Information
+
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate 
+ * @method void setWarnCardInfos(array $WarnCardInfos) Set Card Warning Information
+
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate 
  * @method string getNationality() Obtain Country or region of the document.
 Note: This field may return null, indicating that no valid values can be obtained.
  * @method void setNationality(string $Nationality) Set Country or region of the document.
@@ -96,6 +112,18 @@ COMPLETED
 Note: This field may return null, indicating that no valid values can be obtained.
      */
     public $WarnInfo;
+
+    /**
+     * @var array Card Warning Information
+
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate 
+     */
+    public $WarnCardInfos;
 
     /**
      * @var string Country or region of the document.
@@ -148,6 +176,14 @@ COMPLETED
 - OtherWarning: Document's authenticity is not verified for various reasons.
 
 Note: This field may return null, indicating that no valid values can be obtained.
+     * @param array $WarnCardInfos Card Warning Information
+
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate 
      * @param string $Nationality Country or region of the document.
 Note: This field may return null, indicating that no valid values can be obtained.
      * @param GeneralCard $CardInfo Front-side document recognition results. 
@@ -177,6 +213,10 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
         if (array_key_exists("WarnInfo",$param) and $param["WarnInfo"] !== null) {
             $this->WarnInfo = $param["WarnInfo"];
+        }
+
+        if (array_key_exists("WarnCardInfos",$param) and $param["WarnCardInfos"] !== null) {
+            $this->WarnCardInfos = $param["WarnCardInfos"];
         }
 
         if (array_key_exists("Nationality",$param) and $param["Nationality"] !== null) {

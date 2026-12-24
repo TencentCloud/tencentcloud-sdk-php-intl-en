@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeVulScanPeriodic request structure.
  *
- * @method array getMemberId() Obtain <p>Group account member id</p>
- * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
+ * @method array getMemberId() Obtain <p>Member id of the organization account.</p>
+ * @method void setMemberId(array $MemberId) Set <p>Member id of the organization account.</p>
  */
 class DescribeVulScanPeriodicRequest extends AbstractModel
 {
     /**
-     * @var array <p>Group account member id</p>
+     * @var array <p>Member id of the organization account.</p>
      */
     public $MemberId;
 
     /**
-     * @param array $MemberId <p>Group account member id</p>
+     * @param array $MemberId <p>Member id of the organization account.</p>
      */
     function __construct()
     {

@@ -20,38 +20,38 @@ use TencentCloud\Common\AbstractModel;
 /**
  * EDR alarm list information
  *
- * @method integer getId() Obtain <p>Alarm table id</p>
- * @method void setId(integer $Id) Set <p>Alarm table id</p>
+ * @method integer getId() Obtain <p>Alarm table id.</p>
+ * @method void setId(integer $Id) Set <p>Alarm table id.</p>
  * @method integer getAppId() Obtain <p>APPID</p>
  * @method void setAppId(integer $AppId) Set <p>APPID</p>
- * @method string getAlertId() Obtain <p>Alarm ID</p>
- * @method void setAlertId(string $AlertId) Set <p>Alarm ID</p>
- * @method string getAlertCategory() Obtain <p>Major category of alarm</p>
- * @method void setAlertCategory(string $AlertCategory) Set <p>Major category of alarm</p>
- * @method string getAlertSubType() Obtain <p>Alarm subcategory</p>
- * @method void setAlertSubType(string $AlertSubType) Set <p>Alarm subcategory</p>
+ * @method string getAlertId() Obtain <p>Alarm ID.</p>
+ * @method void setAlertId(string $AlertId) Set <p>Alarm ID.</p>
+ * @method string getAlertCategory() Obtain <p>Alarm category.</p>
+ * @method void setAlertCategory(string $AlertCategory) Set <p>Alarm category.</p>
+ * @method string getAlertSubType() Obtain <p>Alarm subcategory.</p>
+ * @method void setAlertSubType(string $AlertSubType) Set <p>Alarm subcategory.</p>
  * @method string getRuleId() Obtain <p>Policy ID.</p>
  * @method void setRuleId(string $RuleId) Set <p>Policy ID.</p>
- * @method integer getRuleType() Obtain <p>Policy type</p>
- * @method void setRuleType(integer $RuleType) Set <p>Policy type</p>
+ * @method integer getRuleType() Obtain <p>Policy type.</p>
+ * @method void setRuleType(integer $RuleType) Set <p>Policy type.</p>
  * @method string getLevel() Obtain <p>Alarm level.</p>
  * @method void setLevel(string $Level) Set <p>Alarm level.</p>
- * @method string getStatus() Obtain <p>Alarm status</p>
- * @method void setStatus(string $Status) Set <p>Alarm status</p>
- * @method string getAttackStage() Obtain <p>Attack phase</p>
- * @method void setAttackStage(string $AttackStage) Set <p>Attack phase</p>
- * @method string getDetectMode() Obtain <p>Detection mode</p>
- * @method void setDetectMode(string $DetectMode) Set <p>Detection mode</p>
+ * @method string getStatus() Obtain <p>Alarm status.</p>
+ * @method void setStatus(string $Status) Set <p>Alarm status.</p>
+ * @method string getAttackStage() Obtain <p>Attack phase.</p>
+ * @method void setAttackStage(string $AttackStage) Set <p>Attack phase.</p>
+ * @method string getDetectMode() Obtain <p>Detection mode.</p>
+ * @method void setDetectMode(string $DetectMode) Set <p>Detection mode.</p>
  * @method string getInstanceId() Obtain <p>Instance ID.</p>
  * @method void setInstanceId(string $InstanceId) Set <p>Instance ID.</p>
  * @method string getQuuid() Obtain <p>QUUID</p>
  * @method void setQuuid(string $Quuid) Set <p>QUUID</p>
- * @method integer getIsProVersion() Obtain <p>Whether to pay</p>
- * @method void setIsProVersion(integer $IsProVersion) Set <p>Whether to pay</p>
- * @method string getAlertSource() Obtain <p>Alarm source</p>
- * @method void setAlertSource(string $AlertSource) Set <p>Alarm source</p>
- * @method string getMachineType() Obtain <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
- * @method void setMachineType(string $MachineType) Set <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
+ * @method integer getIsProVersion() Obtain <p>Whether it is paid.</p>
+ * @method void setIsProVersion(integer $IsProVersion) Set <p>Whether it is paid.</p>
+ * @method string getAlertSource() Obtain <p>Alarm source.</p>
+ * @method void setAlertSource(string $AlertSource) Set <p>Alarm source.</p>
+ * @method string getMachineType() Obtain <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
+ * @method void setMachineType(string $MachineType) Set <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
  * @method string getImageId() Obtain <p>Image ID.</p>
  * @method void setImageId(string $ImageId) Set <p>Image ID.</p>
  * @method string getContainerId() Obtain <p>Container id</p>
@@ -60,33 +60,33 @@ use TencentCloud\Common\AbstractModel;
  * @method void setClusterId(string $ClusterId) Set <p>Cluster ID.</p>
  * @method integer getEventCount() Obtain <p>Number of alarms.</p>
  * @method void setEventCount(integer $EventCount) Set <p>Number of alarms.</p>
- * @method string getFirstDetectTime() Obtain <p>Initial discovery time</p>
- * @method void setFirstDetectTime(string $FirstDetectTime) Set <p>Initial discovery time</p>
- * @method string getLatestDetectTime() Obtain <p>Most recent discovery time</p>
- * @method void setLatestDetectTime(string $LatestDetectTime) Set <p>Most recent discovery time</p>
+ * @method string getFirstDetectTime() Obtain <p>Initial discovery time.</p>
+ * @method void setFirstDetectTime(string $FirstDetectTime) Set <p>Initial discovery time.</p>
+ * @method string getLatestDetectTime() Obtain <p>Latest discovery time.</p>
+ * @method void setLatestDetectTime(string $LatestDetectTime) Set <p>Latest discovery time.</p>
  * @method string getRuleName() Obtain <p>Rule name.</p>
  * @method void setRuleName(string $RuleName) Set <p>Rule name.</p>
- * @method string getContentType() Obtain <p>Policy type</p>
- * @method void setContentType(string $ContentType) Set <p>Policy type</p>
- * @method string getInstanceName() Obtain <p>Instance name</p>
- * @method void setInstanceName(string $InstanceName) Set <p>Instance name</p>
- * @method string getPublicIp() Obtain <p>Public IP</p>
- * @method void setPublicIp(string $PublicIp) Set <p>Public IP</p>
+ * @method string getContentType() Obtain <p>Policy type.</p>
+ * @method void setContentType(string $ContentType) Set <p>Policy type.</p>
+ * @method string getInstanceName() Obtain <p>Instance name.</p>
+ * @method void setInstanceName(string $InstanceName) Set <p>Instance name.</p>
+ * @method string getPublicIp() Obtain <p>Public IP address.</p>
+ * @method void setPublicIp(string $PublicIp) Set <p>Public IP address.</p>
  * @method string getPrivateIp() Obtain <p>Private IP address.</p>
  * @method void setPrivateIp(string $PrivateIp) Set <p>Private IP address.</p>
- * @method boolean getRaspOpen() Obtain <p>Whether application protection is enabled for this machine</p>
- * @method void setRaspOpen(boolean $RaspOpen) Set <p>Whether application protection is enabled for this machine</p>
+ * @method boolean getRaspOpen() Obtain <p>Indicates whether application protection is enabled for this machine.</p>
+ * @method void setRaspOpen(boolean $RaspOpen) Set <p>Indicates whether application protection is enabled for this machine.</p>
  * @method string getContainerName() Obtain <p>Container name</p>
  * @method void setContainerName(string $ContainerName) Set <p>Container name</p>
- * @method string getImageName() Obtain <p>Container image name</p>
- * @method void setImageName(string $ImageName) Set <p>Container image name</p>
+ * @method string getImageName() Obtain <p>Container image name.</p>
+ * @method void setImageName(string $ImageName) Set <p>Container image name.</p>
  * @method string getClusterName() Obtain <p>Cluster name.</p>
  * @method void setClusterName(string $ClusterName) Set <p>Cluster name.</p>
  */
 class EdrAlertItem extends AbstractModel
 {
     /**
-     * @var integer <p>Alarm table id</p>
+     * @var integer <p>Alarm table id.</p>
      */
     public $Id;
 
@@ -96,17 +96,17 @@ class EdrAlertItem extends AbstractModel
     public $AppId;
 
     /**
-     * @var string <p>Alarm ID</p>
+     * @var string <p>Alarm ID.</p>
      */
     public $AlertId;
 
     /**
-     * @var string <p>Major category of alarm</p>
+     * @var string <p>Alarm category.</p>
      */
     public $AlertCategory;
 
     /**
-     * @var string <p>Alarm subcategory</p>
+     * @var string <p>Alarm subcategory.</p>
      */
     public $AlertSubType;
 
@@ -116,7 +116,7 @@ class EdrAlertItem extends AbstractModel
     public $RuleId;
 
     /**
-     * @var integer <p>Policy type</p>
+     * @var integer <p>Policy type.</p>
      */
     public $RuleType;
 
@@ -126,17 +126,17 @@ class EdrAlertItem extends AbstractModel
     public $Level;
 
     /**
-     * @var string <p>Alarm status</p>
+     * @var string <p>Alarm status.</p>
      */
     public $Status;
 
     /**
-     * @var string <p>Attack phase</p>
+     * @var string <p>Attack phase.</p>
      */
     public $AttackStage;
 
     /**
-     * @var string <p>Detection mode</p>
+     * @var string <p>Detection mode.</p>
      */
     public $DetectMode;
 
@@ -151,17 +151,17 @@ class EdrAlertItem extends AbstractModel
     public $Quuid;
 
     /**
-     * @var integer <p>Whether to pay</p>
+     * @var integer <p>Whether it is paid.</p>
      */
     public $IsProVersion;
 
     /**
-     * @var string <p>Alarm source</p>
+     * @var string <p>Alarm source.</p>
      */
     public $AlertSource;
 
     /**
-     * @var string <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
+     * @var string <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
      */
     public $MachineType;
 
@@ -186,12 +186,12 @@ class EdrAlertItem extends AbstractModel
     public $EventCount;
 
     /**
-     * @var string <p>Initial discovery time</p>
+     * @var string <p>Initial discovery time.</p>
      */
     public $FirstDetectTime;
 
     /**
-     * @var string <p>Most recent discovery time</p>
+     * @var string <p>Latest discovery time.</p>
      */
     public $LatestDetectTime;
 
@@ -201,17 +201,17 @@ class EdrAlertItem extends AbstractModel
     public $RuleName;
 
     /**
-     * @var string <p>Policy type</p>
+     * @var string <p>Policy type.</p>
      */
     public $ContentType;
 
     /**
-     * @var string <p>Instance name</p>
+     * @var string <p>Instance name.</p>
      */
     public $InstanceName;
 
     /**
-     * @var string <p>Public IP</p>
+     * @var string <p>Public IP address.</p>
      */
     public $PublicIp;
 
@@ -221,7 +221,7 @@ class EdrAlertItem extends AbstractModel
     public $PrivateIp;
 
     /**
-     * @var boolean <p>Whether application protection is enabled for this machine</p>
+     * @var boolean <p>Indicates whether application protection is enabled for this machine.</p>
      */
     public $RaspOpen;
 
@@ -231,7 +231,7 @@ class EdrAlertItem extends AbstractModel
     public $ContainerName;
 
     /**
-     * @var string <p>Container image name</p>
+     * @var string <p>Container image name.</p>
      */
     public $ImageName;
 
@@ -241,36 +241,36 @@ class EdrAlertItem extends AbstractModel
     public $ClusterName;
 
     /**
-     * @param integer $Id <p>Alarm table id</p>
+     * @param integer $Id <p>Alarm table id.</p>
      * @param integer $AppId <p>APPID</p>
-     * @param string $AlertId <p>Alarm ID</p>
-     * @param string $AlertCategory <p>Major category of alarm</p>
-     * @param string $AlertSubType <p>Alarm subcategory</p>
+     * @param string $AlertId <p>Alarm ID.</p>
+     * @param string $AlertCategory <p>Alarm category.</p>
+     * @param string $AlertSubType <p>Alarm subcategory.</p>
      * @param string $RuleId <p>Policy ID.</p>
-     * @param integer $RuleType <p>Policy type</p>
+     * @param integer $RuleType <p>Policy type.</p>
      * @param string $Level <p>Alarm level.</p>
-     * @param string $Status <p>Alarm status</p>
-     * @param string $AttackStage <p>Attack phase</p>
-     * @param string $DetectMode <p>Detection mode</p>
+     * @param string $Status <p>Alarm status.</p>
+     * @param string $AttackStage <p>Attack phase.</p>
+     * @param string $DetectMode <p>Detection mode.</p>
      * @param string $InstanceId <p>Instance ID.</p>
      * @param string $Quuid <p>QUUID</p>
-     * @param integer $IsProVersion <p>Whether to pay</p>
-     * @param string $AlertSource <p>Alarm source</p>
-     * @param string $MachineType <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
+     * @param integer $IsProVersion <p>Whether it is paid.</p>
+     * @param string $AlertSource <p>Alarm source.</p>
+     * @param string $MachineType <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
      * @param string $ImageId <p>Image ID.</p>
      * @param string $ContainerId <p>Container id</p>
      * @param string $ClusterId <p>Cluster ID.</p>
      * @param integer $EventCount <p>Number of alarms.</p>
-     * @param string $FirstDetectTime <p>Initial discovery time</p>
-     * @param string $LatestDetectTime <p>Most recent discovery time</p>
+     * @param string $FirstDetectTime <p>Initial discovery time.</p>
+     * @param string $LatestDetectTime <p>Latest discovery time.</p>
      * @param string $RuleName <p>Rule name.</p>
-     * @param string $ContentType <p>Policy type</p>
-     * @param string $InstanceName <p>Instance name</p>
-     * @param string $PublicIp <p>Public IP</p>
+     * @param string $ContentType <p>Policy type.</p>
+     * @param string $InstanceName <p>Instance name.</p>
+     * @param string $PublicIp <p>Public IP address.</p>
      * @param string $PrivateIp <p>Private IP address.</p>
-     * @param boolean $RaspOpen <p>Whether application protection is enabled for this machine</p>
+     * @param boolean $RaspOpen <p>Indicates whether application protection is enabled for this machine.</p>
      * @param string $ContainerName <p>Container name</p>
-     * @param string $ImageName <p>Container image name</p>
+     * @param string $ImageName <p>Container image name.</p>
      * @param string $ClusterName <p>Cluster name.</p>
      */
     function __construct()

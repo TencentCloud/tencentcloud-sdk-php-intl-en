@@ -32,6 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOwnerAppId(integer $OwnerAppId) Set <p>appid of the account associated with the mirror</p>
  * @method string getOwnerUin() Obtain <p>Account uin of the mirror</p>
  * @method void setOwnerUin(string $OwnerUin) Set <p>Account uin of the mirror</p>
+ * @method integer getSuperNodeHostCount() Obtain <p>Number of super nodes associated with image</p>
+ * @method void setSuperNodeHostCount(integer $SuperNodeHostCount) Set <p>Number of super nodes associated with image</p>
  */
 class ImageAssociatedAssetCount extends AbstractModel
 {
@@ -66,12 +68,18 @@ class ImageAssociatedAssetCount extends AbstractModel
     public $OwnerUin;
 
     /**
+     * @var integer <p>Number of super nodes associated with image</p>
+     */
+    public $SuperNodeHostCount;
+
+    /**
      * @param integer $Id <p>Image ID.</p>
      * @param integer $HostCount <p>Number of servers associated with the image</p>
      * @param integer $ContainerCount <p>Number of containers associated with the image</p>
      * @param string $OwnerAccountName <p>Mirror associated account name</p>
      * @param integer $OwnerAppId <p>appid of the account associated with the mirror</p>
      * @param string $OwnerUin <p>Account uin of the mirror</p>
+     * @param integer $SuperNodeHostCount <p>Number of super nodes associated with image</p>
      */
     function __construct()
     {
@@ -108,6 +116,10 @@ class ImageAssociatedAssetCount extends AbstractModel
 
         if (array_key_exists("OwnerUin",$param) and $param["OwnerUin"] !== null) {
             $this->OwnerUin = $param["OwnerUin"];
+        }
+
+        if (array_key_exists("SuperNodeHostCount",$param) and $param["SuperNodeHostCount"] !== null) {
+            $this->SuperNodeHostCount = $param["SuperNodeHostCount"];
         }
     }
 }

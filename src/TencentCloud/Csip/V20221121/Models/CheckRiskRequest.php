@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CheckRisk request structure.
  *
- * @method integer getRiskDetailId() Obtain Risk ID
- * @method void setRiskDetailId(integer $RiskDetailId) Set Risk ID
+ * @method integer getRiskDetailId() Obtain <p>Risk ID</p>
+ * @method void setRiskDetailId(integer $RiskDetailId) Set <p>Risk ID</p>
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
  */
 class CheckRiskRequest extends AbstractModel
 {
     /**
-     * @var integer Risk ID
+     * @var integer <p>Risk ID</p>
      */
     public $RiskDetailId;
 
@@ -38,7 +38,7 @@ class CheckRiskRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @param integer $RiskDetailId Risk ID
+     * @param integer $RiskDetailId <p>Risk ID</p>
      * @param array $MemberId <p>Group account member id</p>
      */
     function __construct()

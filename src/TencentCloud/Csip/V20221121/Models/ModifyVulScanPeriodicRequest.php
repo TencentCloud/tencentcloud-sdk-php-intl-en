@@ -20,138 +20,146 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyVulScanPeriodic request structure.
  *
- * @method integer getStatus() Obtain <p>Period scanning switch (0-off, 1-on)</p>
- * @method void setStatus(integer $Status) Set <p>Period scanning switch (0-off, 1-on)</p>
- * @method array getVulCategory() Obtain <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
- * @method void setVulCategory(array $VulCategory) Set <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
- * @method array getLevel() Obtain <p>Vulnerability level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
- * @method void setLevel(array $Level) Set <p>Vulnerability level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
- * @method string getMethod() Obtain <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison+POC detection)</p>
- * @method void setMethod(string $Method) Set <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison+POC detection)</p>
- * @method string getStartTime() Obtain <p>Start time (09:00:00)</p>
- * @method void setStartTime(string $StartTime) Set <p>Start time (09:00:00)</p>
- * @method string getEndTime() Obtain <p>End time (18:00:00)</p>
- * @method void setEndTime(string $EndTime) Set <p>End time (18:00:00)</p>
- * @method integer getAssetRange() Obtain <p>Asset scope (0-All assets, 1-Custom assets, 2-Remove asset, 3-Automatic asset match)</p>
- * @method void setAssetRange(integer $AssetRange) Set <p>Asset scope (0-All assets, 1-Custom assets, 2-Remove asset, 3-Automatic asset match)</p>
- * @method integer getCycleType() Obtain <p>Period scanning type</p><p>Enumeration value:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
- * @method void setCycleType(integer $CycleType) Set <p>Period scanning type</p><p>Enumeration value:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
- * @method integer getTimeout() Obtain <p>Scan timeout duration</p><p>Measurement unit: second</p>
- * @method void setTimeout(integer $Timeout) Set <p>Scan timeout duration</p><p>Measurement unit: second</p>
- * @method array getCycleValue() Obtain <p>Cycle value</p><p>Value ranges from 1 to 31</p><p>Measurement unit: day of the week or per month</p>
- * @method void setCycleValue(array $CycleValue) Set <p>Cycle value</p><p>Value ranges from 1 to 31</p><p>Measurement unit: day of the week or per month</p>
- * @method array getMemberId() Obtain <p>Group account member id</p>
- * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method array getAssetList() Obtain <p>Asset list (instance_id list)</p>
- * @method void setAssetList(array $AssetList) Set <p>Asset list (instance_id list)</p>
- * @method integer getAllowSync() Obtain <p>Whether to run the synchronize configuration 0-not allowed, 1-allowed</p>
- * @method void setAllowSync(integer $AllowSync) Set <p>Whether to run the synchronize configuration 0-not allowed, 1-allowed</p>
- * @method integer getEnableSync() Obtain <p>Whether the admin account has enabled the auto sync configuration switch 0-Off, 1-On</p>
- * @method void setEnableSync(integer $EnableSync) Set <p>Whether the admin account has enabled the auto sync configuration switch 0-Off, 1-On</p>
- * @method array getSyncTo() Obtain <p>Configuration sync to which account appid</p>
- * @method void setSyncTo(array $SyncTo) Set <p>Configuration sync to which account appid</p>
- * @method array getTagIds() Obtain <p>Tag ID</p>
- * @method void setTagIds(array $TagIds) Set <p>Tag ID</p>
+ * @method integer getStatus() Obtain <p>Periodic scan switch. Valid values: 0 (off) and 1 (on).</p>
+ * @method void setStatus(integer $Status) Set <p>Periodic scan switch. Valid values: 0 (off) and 1 (on).</p>
+ * @method array getVulCategory() Obtain <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+ * @method void setVulCategory(array $VulCategory) Set <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+ * @method array getLevel() Obtain <p>Vulnerability severity.</p><p>Valid values:</p><ul><li>LOW: Low</li><li>MEDIUM: Medium</li><li>HIGH: High</li><li>CRITICAL: Critical</li></ul>
+ * @method void setLevel(array $Level) Set <p>Vulnerability severity.</p><p>Valid values:</p><ul><li>LOW: Low</li><li>MEDIUM: Medium</li><li>HIGH: High</li><li>CRITICAL: Critical</li></ul>
+ * @method string getMethod() Obtain <p>Scan mode. Valid values: VersionCompare (version comparison), POC (POC detection), and VersionComparePOC (version comparison + POC detection).</p>
+ * @method void setMethod(string $Method) Set <p>Scan mode. Valid values: VersionCompare (version comparison), POC (POC detection), and VersionComparePOC (version comparison + POC detection).</p>
+ * @method string getStartTime() Obtain <p>Start time (09:00:00).</p>
+ * @method void setStartTime(string $StartTime) Set <p>Start time (09:00:00).</p>
+ * @method string getEndTime() Obtain <p>End time (18:00:00).</p>
+ * @method void setEndTime(string $EndTime) Set <p>End time (18:00:00).</p>
+ * @method integer getAssetRange() Obtain <p>Asset scope. Valid values: 0 (all assets), 1 (selected assets), 2 (excluded assets), and 3 (automatic asset matching).</p>
+ * @method void setAssetRange(integer $AssetRange) Set <p>Asset scope. Valid values: 0 (all assets), 1 (selected assets), 2 (excluded assets), and 3 (automatic asset matching).</p>
+ * @method integer getCycleType() Obtain <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
+ * @method void setCycleType(integer $CycleType) Set <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
+ * @method integer getTimeout() Obtain <p>Scan timeout period.</p><p>Unit: Seconds.</p>
+ * @method void setTimeout(integer $Timeout) Set <p>Scan timeout period.</p><p>Unit: Seconds.</p>
+ * @method array getCycleValue() Obtain <p>Periodic value.</p><p>Valid range: [1, 31].</p><p>Unit: Day of the week or day of the month.</p>
+ * @method void setCycleValue(array $CycleValue) Set <p>Periodic value.</p><p>Valid range: [1, 31].</p><p>Unit: Day of the week or day of the month.</p>
+ * @method array getMemberId() Obtain <p>Member id of the organization account.</p>
+ * @method void setMemberId(array $MemberId) Set <p>Member id of the organization account.</p>
+ * @method array getAssetList() Obtain <p>Asset list (list of instance_id).</p>
+ * @method void setAssetList(array $AssetList) Set <p>Asset list (list of instance_id).</p>
+ * @method integer getAllowSync() Obtain <p>Whether to run the synchronized configuration. Valid values: 0 (not allowed) and 1 (allowed).</p>
+ * @method void setAllowSync(integer $AllowSync) Set <p>Whether to run the synchronized configuration. Valid values: 0 (not allowed) and 1 (allowed).</p>
+ * @method integer getEnableSync() Obtain <p>Whether the administrator account has enabled automatic configuration synchronization. Valid values: 0 (disabled) and 1 (enabled).</p>
+ * @method void setEnableSync(integer $EnableSync) Set <p>Whether the administrator account has enabled automatic configuration synchronization. Valid values: 0 (disabled) and 1 (enabled).</p>
+ * @method array getSyncTo() Obtain <p>AppIDs of the accounts to which the configuration is synchronized.</p>
+ * @method void setSyncTo(array $SyncTo) Set <p>AppIDs of the accounts to which the configuration is synchronized.</p>
+ * @method array getTagIds() Obtain <p>Tag ID.</p>
+ * @method void setTagIds(array $TagIds) Set <p>Tag ID.</p>
+ * @method boolean getPreferCloudSource() Obtain <p>Prioritize the use of Tencent Cloud software sources.</p>
+ * @method void setPreferCloudSource(boolean $PreferCloudSource) Set <p>Prioritize the use of Tencent Cloud software sources.</p>
  */
 class ModifyVulScanPeriodicRequest extends AbstractModel
 {
     /**
-     * @var integer <p>Period scanning switch (0-off, 1-on)</p>
+     * @var integer <p>Periodic scan switch. Valid values: 0 (off) and 1 (on).</p>
      */
     public $Status;
 
     /**
-     * @var array <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+     * @var array <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
      */
     public $VulCategory;
 
     /**
-     * @var array <p>Vulnerability level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
+     * @var array <p>Vulnerability severity.</p><p>Valid values:</p><ul><li>LOW: Low</li><li>MEDIUM: Medium</li><li>HIGH: High</li><li>CRITICAL: Critical</li></ul>
      */
     public $Level;
 
     /**
-     * @var string <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison+POC detection)</p>
+     * @var string <p>Scan mode. Valid values: VersionCompare (version comparison), POC (POC detection), and VersionComparePOC (version comparison + POC detection).</p>
      */
     public $Method;
 
     /**
-     * @var string <p>Start time (09:00:00)</p>
+     * @var string <p>Start time (09:00:00).</p>
      */
     public $StartTime;
 
     /**
-     * @var string <p>End time (18:00:00)</p>
+     * @var string <p>End time (18:00:00).</p>
      */
     public $EndTime;
 
     /**
-     * @var integer <p>Asset scope (0-All assets, 1-Custom assets, 2-Remove asset, 3-Automatic asset match)</p>
+     * @var integer <p>Asset scope. Valid values: 0 (all assets), 1 (selected assets), 2 (excluded assets), and 3 (automatic asset matching).</p>
      */
     public $AssetRange;
 
     /**
-     * @var integer <p>Period scanning type</p><p>Enumeration value:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
+     * @var integer <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
      */
     public $CycleType;
 
     /**
-     * @var integer <p>Scan timeout duration</p><p>Measurement unit: second</p>
+     * @var integer <p>Scan timeout period.</p><p>Unit: Seconds.</p>
      */
     public $Timeout;
 
     /**
-     * @var array <p>Cycle value</p><p>Value ranges from 1 to 31</p><p>Measurement unit: day of the week or per month</p>
+     * @var array <p>Periodic value.</p><p>Valid range: [1, 31].</p><p>Unit: Day of the week or day of the month.</p>
      */
     public $CycleValue;
 
     /**
-     * @var array <p>Group account member id</p>
+     * @var array <p>Member id of the organization account.</p>
      */
     public $MemberId;
 
     /**
-     * @var array <p>Asset list (instance_id list)</p>
+     * @var array <p>Asset list (list of instance_id).</p>
      */
     public $AssetList;
 
     /**
-     * @var integer <p>Whether to run the synchronize configuration 0-not allowed, 1-allowed</p>
+     * @var integer <p>Whether to run the synchronized configuration. Valid values: 0 (not allowed) and 1 (allowed).</p>
      */
     public $AllowSync;
 
     /**
-     * @var integer <p>Whether the admin account has enabled the auto sync configuration switch 0-Off, 1-On</p>
+     * @var integer <p>Whether the administrator account has enabled automatic configuration synchronization. Valid values: 0 (disabled) and 1 (enabled).</p>
      */
     public $EnableSync;
 
     /**
-     * @var array <p>Configuration sync to which account appid</p>
+     * @var array <p>AppIDs of the accounts to which the configuration is synchronized.</p>
      */
     public $SyncTo;
 
     /**
-     * @var array <p>Tag ID</p>
+     * @var array <p>Tag ID.</p>
      */
     public $TagIds;
 
     /**
-     * @param integer $Status <p>Period scanning switch (0-off, 1-on)</p>
-     * @param array $VulCategory <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
-     * @param array $Level <p>Vulnerability level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
-     * @param string $Method <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison+POC detection)</p>
-     * @param string $StartTime <p>Start time (09:00:00)</p>
-     * @param string $EndTime <p>End time (18:00:00)</p>
-     * @param integer $AssetRange <p>Asset scope (0-All assets, 1-Custom assets, 2-Remove asset, 3-Automatic asset match)</p>
-     * @param integer $CycleType <p>Period scanning type</p><p>Enumeration value:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
-     * @param integer $Timeout <p>Scan timeout duration</p><p>Measurement unit: second</p>
-     * @param array $CycleValue <p>Cycle value</p><p>Value ranges from 1 to 31</p><p>Measurement unit: day of the week or per month</p>
-     * @param array $MemberId <p>Group account member id</p>
-     * @param array $AssetList <p>Asset list (instance_id list)</p>
-     * @param integer $AllowSync <p>Whether to run the synchronize configuration 0-not allowed, 1-allowed</p>
-     * @param integer $EnableSync <p>Whether the admin account has enabled the auto sync configuration switch 0-Off, 1-On</p>
-     * @param array $SyncTo <p>Configuration sync to which account appid</p>
-     * @param array $TagIds <p>Tag ID</p>
+     * @var boolean <p>Prioritize the use of Tencent Cloud software sources.</p>
+     */
+    public $PreferCloudSource;
+
+    /**
+     * @param integer $Status <p>Periodic scan switch. Valid values: 0 (off) and 1 (on).</p>
+     * @param array $VulCategory <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+     * @param array $Level <p>Vulnerability severity.</p><p>Valid values:</p><ul><li>LOW: Low</li><li>MEDIUM: Medium</li><li>HIGH: High</li><li>CRITICAL: Critical</li></ul>
+     * @param string $Method <p>Scan mode. Valid values: VersionCompare (version comparison), POC (POC detection), and VersionComparePOC (version comparison + POC detection).</p>
+     * @param string $StartTime <p>Start time (09:00:00).</p>
+     * @param string $EndTime <p>End time (18:00:00).</p>
+     * @param integer $AssetRange <p>Asset scope. Valid values: 0 (all assets), 1 (selected assets), 2 (excluded assets), and 3 (automatic asset matching).</p>
+     * @param integer $CycleType <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
+     * @param integer $Timeout <p>Scan timeout period.</p><p>Unit: Seconds.</p>
+     * @param array $CycleValue <p>Periodic value.</p><p>Valid range: [1, 31].</p><p>Unit: Day of the week or day of the month.</p>
+     * @param array $MemberId <p>Member id of the organization account.</p>
+     * @param array $AssetList <p>Asset list (list of instance_id).</p>
+     * @param integer $AllowSync <p>Whether to run the synchronized configuration. Valid values: 0 (not allowed) and 1 (allowed).</p>
+     * @param integer $EnableSync <p>Whether the administrator account has enabled automatic configuration synchronization. Valid values: 0 (disabled) and 1 (enabled).</p>
+     * @param array $SyncTo <p>AppIDs of the accounts to which the configuration is synchronized.</p>
+     * @param array $TagIds <p>Tag ID.</p>
+     * @param boolean $PreferCloudSource <p>Prioritize the use of Tencent Cloud software sources.</p>
      */
     function __construct()
     {
@@ -228,6 +236,10 @@ class ModifyVulScanPeriodicRequest extends AbstractModel
 
         if (array_key_exists("TagIds",$param) and $param["TagIds"] !== null) {
             $this->TagIds = $param["TagIds"];
+        }
+
+        if (array_key_exists("PreferCloudSource",$param) and $param["PreferCloudSource"] !== null) {
+            $this->PreferCloudSource = $param["PreferCloudSource"];
         }
     }
 }

@@ -18,19 +18,19 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Filter criteria
+ * Filter criteria.
  *
  * @method string getName() Obtain Filtered Items
  * @method void setName(string $Name) Set Filtered Items
  * @method array getValues() Obtain Filtered Value
  * @method void setValues(array $Values) Set Filtered Value
- * @method integer getOperatorType() Obtain Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+ * @method integer getOperatorType() Obtain Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
 
- * @method void setOperatorType(integer $OperatorType) Set Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+ * @method void setOperatorType(integer $OperatorType) Set Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
  */
 class WhereFilter extends AbstractModel
 {
@@ -45,9 +45,9 @@ class WhereFilter extends AbstractModel
     public $Values;
 
     /**
-     * @var integer Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+     * @var integer Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
 
      */
     public $OperatorType;
@@ -55,9 +55,9 @@ Enter 7 for exact match and 9 for fuzzy matching.
     /**
      * @param string $Name Filtered Items
      * @param array $Values Filtered Value
-     * @param integer $OperatorType Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+     * @param integer $OperatorType Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
      */
     function __construct()
     {

@@ -18,17 +18,17 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Number of alarms corresponding to the major category of EDR alarms
+ * Number of alarms corresponding to the EDR alarm category.
  *
- * @method string getAlertCategory() Obtain <p>Major category of alarm</p>
- * @method void setAlertCategory(string $AlertCategory) Set <p>Major category of alarm</p>
+ * @method string getAlertCategory() Obtain <p>Alarm category (English enums: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE).</p>
+ * @method void setAlertCategory(string $AlertCategory) Set <p>Alarm category (English enums: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE).</p>
  * @method integer getCount() Obtain <p>Number of alarms.</p>
  * @method void setCount(integer $Count) Set <p>Number of alarms.</p>
  */
 class EdrAlertCategoryCount extends AbstractModel
 {
     /**
-     * @var string <p>Major category of alarm</p>
+     * @var string <p>Alarm category (English enums: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE).</p>
      */
     public $AlertCategory;
 
@@ -38,7 +38,7 @@ class EdrAlertCategoryCount extends AbstractModel
     public $Count;
 
     /**
-     * @param string $AlertCategory <p>Major category of alarm</p>
+     * @param string $AlertCategory <p>Alarm category (English enums: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE).</p>
      * @param integer $Count <p>Number of alarms.</p>
      */
     function __construct()

@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeLogAnalysisAccessConfig request structure.
  *
- * @method array getMemberId() Obtain <p>Member id of the group account</p>
- * @method void setMemberId(array $MemberId) Set <p>Member id of the group account</p>
+ * @method array getMemberId() Obtain <p>Member id of the group account.</p>
+ * @method void setMemberId(array $MemberId) Set <p>Member id of the group account.</p>
  */
 class DescribeLogAnalysisAccessConfigRequest extends AbstractModel
 {
     /**
-     * @var array <p>Member id of the group account</p>
+     * @var array <p>Member id of the group account.</p>
      */
     public $MemberId;
 
     /**
-     * @param array $MemberId <p>Member id of the group account</p>
+     * @param array $MemberId <p>Member id of the group account.</p>
      */
     function __construct()
     {

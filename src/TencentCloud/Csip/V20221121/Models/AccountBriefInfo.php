@@ -18,36 +18,36 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Brief account information
+ * Account brief information.
  *
- * @method integer getAppID() Obtain <p>Account AppID</p>
- * @method void setAppID(integer $AppID) Set <p>Account AppID</p>
- * @method string getNick() Obtain <p>Account nickname</p>
- * @method void setNick(string $Nick) Set <p>Account nickname</p>
- * @method string getUin() Obtain <p>Account Uin</p>
- * @method void setUin(string $Uin) Set <p>Account Uin</p>
+ * @method integer getAppID() Obtain <p>Account AppID.</p>
+ * @method void setAppID(integer $AppID) Set <p>Account AppID.</p>
+ * @method string getNick() Obtain <p>Account nickname.</p>
+ * @method void setNick(string $Nick) Set <p>Account nickname.</p>
+ * @method string getUin() Obtain <p>Account Uin.</p>
+ * @method void setUin(string $Uin) Set <p>Account Uin.</p>
  */
 class AccountBriefInfo extends AbstractModel
 {
     /**
-     * @var integer <p>Account AppID</p>
+     * @var integer <p>Account AppID.</p>
      */
     public $AppID;
 
     /**
-     * @var string <p>Account nickname</p>
+     * @var string <p>Account nickname.</p>
      */
     public $Nick;
 
     /**
-     * @var string <p>Account Uin</p>
+     * @var string <p>Account Uin.</p>
      */
     public $Uin;
 
     /**
-     * @param integer $AppID <p>Account AppID</p>
-     * @param string $Nick <p>Account nickname</p>
-     * @param string $Uin <p>Account Uin</p>
+     * @param integer $AppID <p>Account AppID.</p>
+     * @param string $Nick <p>Account nickname.</p>
+     * @param string $Uin <p>Account Uin.</p>
      */
     function __construct()
     {

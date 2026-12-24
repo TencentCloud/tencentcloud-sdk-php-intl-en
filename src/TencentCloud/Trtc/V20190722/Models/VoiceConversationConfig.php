@@ -20,10 +20,10 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Task parameters for an AI conversation.
  *
- * @method string getUserId() Obtain [UserId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#userid) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
- * @method void setUserId(string $UserId) Set [UserId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#userid) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
- * @method string getUserSig() Obtain [UserSig](https://www.tencentcloud.com/document/product/647/45910?from_cn_redirect=1#UserSig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
- * @method void setUserSig(string $UserSig) Set [UserSig](https://www.tencentcloud.com/document/product/647/45910?from_cn_redirect=1#UserSig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
+ * @method string getUserId() Obtain [UserId](https://trtc.io/document/69909#342f509c-6ccc-4052-b051-39e96ff26974) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
+ * @method void setUserId(string $UserId) Set [UserId](https://trtc.io/document/69909#342f509c-6ccc-4052-b051-39e96ff26974) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
+ * @method string getUserSig() Obtain [UserSig](https://trtc.io/document/69909#usersig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
+ * @method void setUserSig(string $UserSig) Set [UserSig](https://trtc.io/document/69909#usersig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
  * @method array getTargetUserId() Obtain <p>UserId of the anchor whose audio the conversation service subscribes to. Specify one anchor only.</p>
  * @method void setTargetUserId(array $TargetUserId) Set <p>UserId of the anchor whose audio the conversation service subscribes to. Specify one anchor only.</p>
  * @method TranscriptionUserInfoParams getTTSPushRoomParams() Obtain <p>Parameters of the bot that publishes TTS audio back to the room.</p>
@@ -66,12 +66,12 @@ Valid values:
 class VoiceConversationConfig extends AbstractModel
 {
     /**
-     * @var string [UserId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#userid) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
+     * @var string [UserId](https://trtc.io/document/69909#342f509c-6ccc-4052-b051-39e96ff26974) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
      */
     public $UserId;
 
     /**
-     * @var string [UserSig](https://www.tencentcloud.com/document/product/647/45910?from_cn_redirect=1#UserSig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
+     * @var string [UserSig](https://trtc.io/document/69909#usersig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
      */
     public $UserSig;
 
@@ -119,8 +119,8 @@ Valid values:
     public $TurnDetectionMode;
 
     /**
-     * @param string $UserId [UserId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#userid) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
-     * @param string $UserSig [UserSig](https://www.tencentcloud.com/document/product/647/45910?from_cn_redirect=1#UserSig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
+     * @param string $UserId [UserId](https://trtc.io/document/69909#342f509c-6ccc-4052-b051-39e96ff26974) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
+     * @param string $UserSig [UserSig](https://trtc.io/document/69909#usersig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
      * @param array $TargetUserId <p>UserId of the anchor whose audio the conversation service subscribes to. Specify one anchor only.</p>
      * @param TranscriptionUserInfoParams $TTSPushRoomParams <p>Parameters of the bot that publishes TTS audio back to the room.</p>
      * @param integer $MaxIdleTime <p>If an anchor in the conversation stays out of the TRTC room, or stays in the audience role, for longer than `MaxIdleTime`, the conversation task stops automatically. Valid range: 5 to 86400 (24 hours). Default: 30. Unit: seconds.</p>

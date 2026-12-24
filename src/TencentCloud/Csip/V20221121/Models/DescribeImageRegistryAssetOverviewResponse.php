@@ -20,67 +20,67 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeImageRegistryAssetOverview response structure.
  *
- * @method integer getImageCnt() Obtain <p>Total number of images</p>
- * @method void setImageCnt(integer $ImageCnt) Set <p>Total number of images</p>
- * @method integer getImageScannedCnt() Obtain <p>Scanned image count</p>
- * @method void setImageScannedCnt(integer $ImageScannedCnt) Set <p>Scanned image count</p>
- * @method integer getComponentCnt() Obtain <p>Number of components</p>
- * @method void setComponentCnt(integer $ComponentCnt) Set <p>Number of components</p>
- * @method integer getVulCnt() Obtain <p>Number of vulnerabilities</p>
- * @method void setVulCnt(integer $VulCnt) Set <p>Number of vulnerabilities</p>
- * @method integer getVirusCnt() Obtain <p>Number of trojans</p>
- * @method void setVirusCnt(integer $VirusCnt) Set <p>Number of trojans</p>
+ * @method integer getImageCnt() Obtain <p>Total number of images.</p>
+ * @method void setImageCnt(integer $ImageCnt) Set <p>Total number of images.</p>
+ * @method integer getImageScannedCnt() Obtain <p>Number of scanned images.</p>
+ * @method void setImageScannedCnt(integer $ImageScannedCnt) Set <p>Number of scanned images.</p>
+ * @method integer getComponentCnt() Obtain <p>Number of components.</p>
+ * @method void setComponentCnt(integer $ComponentCnt) Set <p>Number of components.</p>
+ * @method integer getVulCnt() Obtain <p>Number of vulnerabilities.</p>
+ * @method void setVulCnt(integer $VulCnt) Set <p>Number of vulnerabilities.</p>
+ * @method integer getVirusCnt() Obtain <p>Number of trojans.</p>
+ * @method void setVirusCnt(integer $VirusCnt) Set <p>Number of trojans.</p>
  * @method integer getSensitiveCnt() Obtain <p>Number of sensitive information entries.</p>
  * @method void setSensitiveCnt(integer $SensitiveCnt) Set <p>Number of sensitive information entries.</p>
- * @method integer getTimedScanTaskConfigCnt() Obtain <p>Number of scheduled scan configurations</p>
- * @method void setTimedScanTaskConfigCnt(integer $TimedScanTaskConfigCnt) Set <p>Number of scheduled scan configurations</p>
- * @method integer getTotalQuota() Obtain <p>Total quota</p>
- * @method void setTotalQuota(integer $TotalQuota) Set <p>Total quota</p>
- * @method integer getUsedQuota() Obtain <p>Used quota</p>
- * @method void setUsedQuota(integer $UsedQuota) Set <p>Used quota</p>
- * @method integer getRemainingQuota() Obtain <p>Remaining quota</p>
- * @method void setRemainingQuota(integer $RemainingQuota) Set <p>Remaining quota</p>
- * @method integer getTrialQuota() Obtain <p>Trial use quota</p>
- * @method void setTrialQuota(integer $TrialQuota) Set <p>Trial use quota</p>
- * @method integer getRiskImageCnt() Obtain <p>Number of risky images</p>
- * @method void setRiskImageCnt(integer $RiskImageCnt) Set <p>Number of risky images</p>
- * @method integer getCICDImageCnt() Obtain <p>Number of CICD images</p>
- * @method void setCICDImageCnt(integer $CICDImageCnt) Set <p>Number of CICD images</p>
- * @method integer getCICDImageScannedCnt() Obtain <p>Number of scanned CICD images</p>
- * @method void setCICDImageScannedCnt(integer $CICDImageScannedCnt) Set <p>Number of scanned CICD images</p>
- * @method integer getRiskCICDImageCnt() Obtain <p>Number of risky CICD images</p>
- * @method void setRiskCICDImageCnt(integer $RiskCICDImageCnt) Set <p>Number of risky CICD images</p>
- * @method integer getSecretFileCnt() Obtain <p>Number of sensitive files</p>
- * @method void setSecretFileCnt(integer $SecretFileCnt) Set <p>Number of sensitive files</p>
- * @method integer getBuildRiskCnt() Obtain <p>Number of build risks</p>
- * @method void setBuildRiskCnt(integer $BuildRiskCnt) Set <p>Number of build risks</p>
+ * @method integer getTimedScanTaskConfigCnt() Obtain <p>Number of scheduled scan configurations.</p>
+ * @method void setTimedScanTaskConfigCnt(integer $TimedScanTaskConfigCnt) Set <p>Number of scheduled scan configurations.</p>
+ * @method integer getTotalQuota() Obtain <p>Total quota.</p>
+ * @method void setTotalQuota(integer $TotalQuota) Set <p>Total quota.</p>
+ * @method integer getUsedQuota() Obtain <p>Used quota.</p>
+ * @method void setUsedQuota(integer $UsedQuota) Set <p>Used quota.</p>
+ * @method integer getRemainingQuota() Obtain <p>Remaining quota.</p>
+ * @method void setRemainingQuota(integer $RemainingQuota) Set <p>Remaining quota.</p>
+ * @method integer getTrialQuota() Obtain <p>Trial quota.</p>
+ * @method void setTrialQuota(integer $TrialQuota) Set <p>Trial quota.</p>
+ * @method integer getRiskImageCnt() Obtain <p>Number of images at risk.</p>
+ * @method void setRiskImageCnt(integer $RiskImageCnt) Set <p>Number of images at risk.</p>
+ * @method integer getCICDImageCnt() Obtain <p>Number of CICD images.</p>
+ * @method void setCICDImageCnt(integer $CICDImageCnt) Set <p>Number of CICD images.</p>
+ * @method integer getCICDImageScannedCnt() Obtain <p>Number of scanned CICD images.</p>
+ * @method void setCICDImageScannedCnt(integer $CICDImageScannedCnt) Set <p>Number of scanned CICD images.</p>
+ * @method integer getRiskCICDImageCnt() Obtain <p>Number of CICD images at risk.</p>
+ * @method void setRiskCICDImageCnt(integer $RiskCICDImageCnt) Set <p>Number of CICD images at risk.</p>
+ * @method integer getSecretFileCnt() Obtain <p>Number of sensitive files.</p>
+ * @method void setSecretFileCnt(integer $SecretFileCnt) Set <p>Number of sensitive files.</p>
+ * @method integer getBuildRiskCnt() Obtain <p>Number of build risks.</p>
+ * @method void setBuildRiskCnt(integer $BuildRiskCnt) Set <p>Number of build risks.</p>
  * @method string getRequestId() Obtain The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  * @method void setRequestId(string $RequestId) Set The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  */
 class DescribeImageRegistryAssetOverviewResponse extends AbstractModel
 {
     /**
-     * @var integer <p>Total number of images</p>
+     * @var integer <p>Total number of images.</p>
      */
     public $ImageCnt;
 
     /**
-     * @var integer <p>Scanned image count</p>
+     * @var integer <p>Number of scanned images.</p>
      */
     public $ImageScannedCnt;
 
     /**
-     * @var integer <p>Number of components</p>
+     * @var integer <p>Number of components.</p>
      */
     public $ComponentCnt;
 
     /**
-     * @var integer <p>Number of vulnerabilities</p>
+     * @var integer <p>Number of vulnerabilities.</p>
      */
     public $VulCnt;
 
     /**
-     * @var integer <p>Number of trojans</p>
+     * @var integer <p>Number of trojans.</p>
      */
     public $VirusCnt;
 
@@ -90,57 +90,57 @@ class DescribeImageRegistryAssetOverviewResponse extends AbstractModel
     public $SensitiveCnt;
 
     /**
-     * @var integer <p>Number of scheduled scan configurations</p>
+     * @var integer <p>Number of scheduled scan configurations.</p>
      */
     public $TimedScanTaskConfigCnt;
 
     /**
-     * @var integer <p>Total quota</p>
+     * @var integer <p>Total quota.</p>
      */
     public $TotalQuota;
 
     /**
-     * @var integer <p>Used quota</p>
+     * @var integer <p>Used quota.</p>
      */
     public $UsedQuota;
 
     /**
-     * @var integer <p>Remaining quota</p>
+     * @var integer <p>Remaining quota.</p>
      */
     public $RemainingQuota;
 
     /**
-     * @var integer <p>Trial use quota</p>
+     * @var integer <p>Trial quota.</p>
      */
     public $TrialQuota;
 
     /**
-     * @var integer <p>Number of risky images</p>
+     * @var integer <p>Number of images at risk.</p>
      */
     public $RiskImageCnt;
 
     /**
-     * @var integer <p>Number of CICD images</p>
+     * @var integer <p>Number of CICD images.</p>
      */
     public $CICDImageCnt;
 
     /**
-     * @var integer <p>Number of scanned CICD images</p>
+     * @var integer <p>Number of scanned CICD images.</p>
      */
     public $CICDImageScannedCnt;
 
     /**
-     * @var integer <p>Number of risky CICD images</p>
+     * @var integer <p>Number of CICD images at risk.</p>
      */
     public $RiskCICDImageCnt;
 
     /**
-     * @var integer <p>Number of sensitive files</p>
+     * @var integer <p>Number of sensitive files.</p>
      */
     public $SecretFileCnt;
 
     /**
-     * @var integer <p>Number of build risks</p>
+     * @var integer <p>Number of build risks.</p>
      */
     public $BuildRiskCnt;
 
@@ -150,23 +150,23 @@ class DescribeImageRegistryAssetOverviewResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $ImageCnt <p>Total number of images</p>
-     * @param integer $ImageScannedCnt <p>Scanned image count</p>
-     * @param integer $ComponentCnt <p>Number of components</p>
-     * @param integer $VulCnt <p>Number of vulnerabilities</p>
-     * @param integer $VirusCnt <p>Number of trojans</p>
+     * @param integer $ImageCnt <p>Total number of images.</p>
+     * @param integer $ImageScannedCnt <p>Number of scanned images.</p>
+     * @param integer $ComponentCnt <p>Number of components.</p>
+     * @param integer $VulCnt <p>Number of vulnerabilities.</p>
+     * @param integer $VirusCnt <p>Number of trojans.</p>
      * @param integer $SensitiveCnt <p>Number of sensitive information entries.</p>
-     * @param integer $TimedScanTaskConfigCnt <p>Number of scheduled scan configurations</p>
-     * @param integer $TotalQuota <p>Total quota</p>
-     * @param integer $UsedQuota <p>Used quota</p>
-     * @param integer $RemainingQuota <p>Remaining quota</p>
-     * @param integer $TrialQuota <p>Trial use quota</p>
-     * @param integer $RiskImageCnt <p>Number of risky images</p>
-     * @param integer $CICDImageCnt <p>Number of CICD images</p>
-     * @param integer $CICDImageScannedCnt <p>Number of scanned CICD images</p>
-     * @param integer $RiskCICDImageCnt <p>Number of risky CICD images</p>
-     * @param integer $SecretFileCnt <p>Number of sensitive files</p>
-     * @param integer $BuildRiskCnt <p>Number of build risks</p>
+     * @param integer $TimedScanTaskConfigCnt <p>Number of scheduled scan configurations.</p>
+     * @param integer $TotalQuota <p>Total quota.</p>
+     * @param integer $UsedQuota <p>Used quota.</p>
+     * @param integer $RemainingQuota <p>Remaining quota.</p>
+     * @param integer $TrialQuota <p>Trial quota.</p>
+     * @param integer $RiskImageCnt <p>Number of images at risk.</p>
+     * @param integer $CICDImageCnt <p>Number of CICD images.</p>
+     * @param integer $CICDImageScannedCnt <p>Number of scanned CICD images.</p>
+     * @param integer $RiskCICDImageCnt <p>Number of CICD images at risk.</p>
+     * @param integer $SecretFileCnt <p>Number of sensitive files.</p>
+     * @param integer $BuildRiskCnt <p>Number of build risks.</p>
      * @param string $RequestId The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
      */
     function __construct()

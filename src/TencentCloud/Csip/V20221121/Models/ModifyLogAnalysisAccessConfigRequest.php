@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyLogAnalysisAccessConfig request structure.
  *
- * @method array getMemberId() Obtain <p>Member id of the organization account</p>
- * @method void setMemberId(array $MemberId) Set <p>Member id of the organization account</p>
+ * @method array getMemberId() Obtain <p>Member id of the group account</p>
+ * @method void setMemberId(array $MemberId) Set <p>Member id of the group account</p>
  * @method array getLogAccessChangeList() Obtain <p>List of log access configuration information</p>
  * @method void setLogAccessChangeList(array $LogAccessChangeList) Set <p>List of log access configuration information</p>
  */
 class ModifyLogAnalysisAccessConfigRequest extends AbstractModel
 {
     /**
-     * @var array <p>Member id of the organization account</p>
+     * @var array <p>Member id of the group account</p>
      */
     public $MemberId;
 
@@ -38,7 +38,7 @@ class ModifyLogAnalysisAccessConfigRequest extends AbstractModel
     public $LogAccessChangeList;
 
     /**
-     * @param array $MemberId <p>Member id of the organization account</p>
+     * @param array $MemberId <p>Member id of the group account</p>
      * @param array $LogAccessChangeList <p>List of log access configuration information</p>
      */
     function __construct()

@@ -20,53 +20,53 @@ use TencentCloud\Common\AbstractModel;
 /**
  * A single delivery rule group: a batch of log subtypes delivered to one destination. A rule group has no ID, and the array index is its number.
  *
- * @method array getLogSubCategory() Obtain <p>Log subcategories delivered by this group.</p>
- * @method void setLogSubCategory(array $LogSubCategory) Set <p>Log subcategories delivered by this group.</p>
- * @method integer getIsAllSubCategory() Obtain <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
- * @method void setIsAllSubCategory(integer $IsAllSubCategory) Set <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
- * @method string getRegion() Obtain <p>Target region.</p>
- * @method void setRegion(string $Region) Set <p>Target region.</p>
- * @method string getLogsetId() Obtain <p>Logset ID.</p>
- * @method void setLogsetId(string $LogsetId) Set <p>Logset ID.</p>
- * @method string getLogsetName() Obtain <p>Logset name.</p>
- * @method void setLogsetName(string $LogsetName) Set <p>Logset name.</p>
+ * @method array getLogSubCategory() Obtain <p>Log subcategories delivered by this group</p>
+ * @method void setLogSubCategory(array $LogSubCategory) Set <p>Log subcategories delivered by this group</p>
+ * @method integer getIsAllSubCategory() Obtain <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
+ * @method void setIsAllSubCategory(integer $IsAllSubCategory) Set <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
+ * @method string getRegion() Obtain <p>Target region</p>
+ * @method void setRegion(string $Region) Set <p>Target region</p>
+ * @method string getLogsetId() Obtain <p>Logset ID</p>
+ * @method void setLogsetId(string $LogsetId) Set <p>Logset ID</p>
+ * @method string getLogsetName() Obtain <p>Logset name</p>
+ * @method void setLogsetName(string $LogsetName) Set <p>Logset name</p>
  * @method string getTopicId() Obtain <p>Kafka TopicId / CLS TopicId</p>
  * @method void setTopicId(string $TopicId) Set <p>Kafka TopicId / CLS TopicId</p>
  * @method string getTopicName() Obtain <p>Kafka TopicName</p>
  * @method void setTopicName(string $TopicName) Set <p>Kafka TopicName</p>
- * @method string getInstanceId() Obtain <p>CLS delivery task ID. Read-only field, ignored when writing.</p>
- * @method void setInstanceId(string $InstanceId) Set <p>CLS delivery task ID. Read-only field, ignored when writing.</p>
- * @method integer getDeliveryStatus() Obtain <p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
- * @method void setDeliveryStatus(integer $DeliveryStatus) Set <p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
- * @method string getErrorInfo() Obtain <p>Error message of this rule group. Read-only field, ignored when writing.</p>
- * @method void setErrorInfo(string $ErrorInfo) Set <p>Error message of this rule group. Read-only field, ignored when writing.</p>
- * @method string getUpdateTime() Obtain <p>Last updated time. Read-only field, ignored when writing.</p>
- * @method void setUpdateTime(string $UpdateTime) Set <p>Last updated time. Read-only field, ignored when writing.</p>
+ * @method string getInstanceId() Obtain <p>CLS delivery task ID. Read-only field, ignored when writing</p>
+ * @method void setInstanceId(string $InstanceId) Set <p>CLS delivery task ID. Read-only field, ignored when writing</p>
+ * @method integer getDeliveryStatus() Obtain <p>Delivery status of this rule group. Read-only field, ignored when writing</p>
+ * @method void setDeliveryStatus(integer $DeliveryStatus) Set <p>Delivery status of this rule group. Read-only field, ignored when writing</p>
+ * @method string getErrorInfo() Obtain <p>Error message of this rule group. Read-only field, ignored when writing</p>
+ * @method void setErrorInfo(string $ErrorInfo) Set <p>Error message of this rule group. Read-only field, ignored when writing</p>
+ * @method string getUpdateTime() Obtain <p>Last updated time. Read-only field, ignored when writing</p>
+ * @method void setUpdateTime(string $UpdateTime) Set <p>Last updated time. Read-only field, ignored when writing</p>
  */
 class LogAnalysisDeliveryRuleGroup extends AbstractModel
 {
     /**
-     * @var array <p>Log subcategories delivered by this group.</p>
+     * @var array <p>Log subcategories delivered by this group</p>
      */
     public $LogSubCategory;
 
     /**
-     * @var integer <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
+     * @var integer <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
      */
     public $IsAllSubCategory;
 
     /**
-     * @var string <p>Target region.</p>
+     * @var string <p>Target region</p>
      */
     public $Region;
 
     /**
-     * @var string <p>Logset ID.</p>
+     * @var string <p>Logset ID</p>
      */
     public $LogsetId;
 
     /**
-     * @var string <p>Logset name.</p>
+     * @var string <p>Logset name</p>
      */
     public $LogsetName;
 
@@ -81,37 +81,37 @@ class LogAnalysisDeliveryRuleGroup extends AbstractModel
     public $TopicName;
 
     /**
-     * @var string <p>CLS delivery task ID. Read-only field, ignored when writing.</p>
+     * @var string <p>CLS delivery task ID. Read-only field, ignored when writing</p>
      */
     public $InstanceId;
 
     /**
-     * @var integer <p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
+     * @var integer <p>Delivery status of this rule group. Read-only field, ignored when writing</p>
      */
     public $DeliveryStatus;
 
     /**
-     * @var string <p>Error message of this rule group. Read-only field, ignored when writing.</p>
+     * @var string <p>Error message of this rule group. Read-only field, ignored when writing</p>
      */
     public $ErrorInfo;
 
     /**
-     * @var string <p>Last updated time. Read-only field, ignored when writing.</p>
+     * @var string <p>Last updated time. Read-only field, ignored when writing</p>
      */
     public $UpdateTime;
 
     /**
-     * @param array $LogSubCategory <p>Log subcategories delivered by this group.</p>
-     * @param integer $IsAllSubCategory <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
-     * @param string $Region <p>Target region.</p>
-     * @param string $LogsetId <p>Logset ID.</p>
-     * @param string $LogsetName <p>Logset name.</p>
+     * @param array $LogSubCategory <p>Log subcategories delivered by this group</p>
+     * @param integer $IsAllSubCategory <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
+     * @param string $Region <p>Target region</p>
+     * @param string $LogsetId <p>Logset ID</p>
+     * @param string $LogsetName <p>Logset name</p>
      * @param string $TopicId <p>Kafka TopicId / CLS TopicId</p>
      * @param string $TopicName <p>Kafka TopicName</p>
-     * @param string $InstanceId <p>CLS delivery task ID. Read-only field, ignored when writing.</p>
-     * @param integer $DeliveryStatus <p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
-     * @param string $ErrorInfo <p>Error message of this rule group. Read-only field, ignored when writing.</p>
-     * @param string $UpdateTime <p>Last updated time. Read-only field, ignored when writing.</p>
+     * @param string $InstanceId <p>CLS delivery task ID. Read-only field, ignored when writing</p>
+     * @param integer $DeliveryStatus <p>Delivery status of this rule group. Read-only field, ignored when writing</p>
+     * @param string $ErrorInfo <p>Error message of this rule group. Read-only field, ignored when writing</p>
+     * @param string $UpdateTime <p>Last updated time. Read-only field, ignored when writing</p>
      */
     function __construct()
     {

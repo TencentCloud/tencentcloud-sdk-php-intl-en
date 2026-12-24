@@ -60,6 +60,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRegionInfo(RegionInfo $RegionInfo) Set <p>Region information.</p>
  * @method string getUserName() Obtain <p>Mirror warehouse username</p>
  * @method void setUserName(string $UserName) Set <p>Mirror warehouse username</p>
+ * @method string getConnStatus() Obtain <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
+ * @method void setConnStatus(string $ConnStatus) Set <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
  */
 class ImageRegistryInfo extends AbstractModel
 {
@@ -164,6 +166,11 @@ class ImageRegistryInfo extends AbstractModel
     public $UserName;
 
     /**
+     * @var string <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
+     */
+    public $ConnStatus;
+
+    /**
      * @param integer $RegistryId <p>Repository id</p>
      * @param string $Name <p>Repository name.</p>
      * @param string $RegistryType <p>Repository type</p>
@@ -184,6 +191,7 @@ class ImageRegistryInfo extends AbstractModel
      * @param string $SyncFailReason <p>Reason for synchronization failure.</p>
      * @param RegionInfo $RegionInfo <p>Region information.</p>
      * @param string $UserName <p>Mirror warehouse username</p>
+     * @param string $ConnStatus <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
      */
     function __construct()
     {
@@ -282,6 +290,10 @@ class ImageRegistryInfo extends AbstractModel
 
         if (array_key_exists("UserName",$param) and $param["UserName"] !== null) {
             $this->UserName = $param["UserName"];
+        }
+
+        if (array_key_exists("ConnStatus",$param) and $param["ConnStatus"] !== null) {
+            $this->ConnStatus = $param["ConnStatus"];
         }
     }
 }

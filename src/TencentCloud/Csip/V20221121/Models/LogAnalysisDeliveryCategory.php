@@ -18,18 +18,18 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Delivery configuration of a log category
+ * Delivery configuration of a log category.
  *
  * @method string getProduct() Obtain <p>Product name.</p>
  * @method void setProduct(string $Product) Set <p>Product name.</p>
  * @method string getLogCategory() Obtain <p>Log category.</p>
  * @method void setLogCategory(string $LogCategory) Set <p>Log category.</p>
- * @method integer getSwitch() Obtain <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
- * @method void setSwitch(integer $Switch) Set <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
- * @method integer getDeliveryStatus() Obtain <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
- * @method void setDeliveryStatus(integer $DeliveryStatus) Set <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
- * @method array getRuleGroups() Obtain <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
- * @method void setRuleGroups(array $RuleGroups) Set <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+ * @method integer getSwitch() Obtain <p>Category-level delivery switch. 0: off; 1: on.</p>
+ * @method void setSwitch(integer $Switch) Set <p>Category-level delivery switch. 0: off; 1: on.</p>
+ * @method integer getDeliveryStatus() Obtain <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
+ * @method void setDeliveryStatus(integer $DeliveryStatus) Set <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
+ * @method array getRuleGroups() Obtain <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+ * @method void setRuleGroups(array $RuleGroups) Set <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
  */
 class LogAnalysisDeliveryCategory extends AbstractModel
 {
@@ -44,26 +44,26 @@ class LogAnalysisDeliveryCategory extends AbstractModel
     public $LogCategory;
 
     /**
-     * @var integer <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
+     * @var integer <p>Category-level delivery switch. 0: off; 1: on.</p>
      */
     public $Switch;
 
     /**
-     * @var integer <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
+     * @var integer <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
      */
     public $DeliveryStatus;
 
     /**
-     * @var array <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+     * @var array <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
      */
     public $RuleGroups;
 
     /**
      * @param string $Product <p>Product name.</p>
      * @param string $LogCategory <p>Log category.</p>
-     * @param integer $Switch <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
-     * @param integer $DeliveryStatus <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
-     * @param array $RuleGroups <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+     * @param integer $Switch <p>Category-level delivery switch. 0: off; 1: on.</p>
+     * @param integer $DeliveryStatus <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
+     * @param array $RuleGroups <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
      */
     function __construct()
     {
