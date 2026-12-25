@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getDate() Obtain <p>Date<br>Parameter format: YYYY-MM-DD</p>
  * @method void setDate(string $Date) Set <p>Date<br>Parameter format: YYYY-MM-DD</p>
- * @method float getTrend() Obtain <p>Propagation trend numeric value of the date</p>
- * @method void setTrend(float $Trend) Set <p>Propagation trend numeric value of the date</p>
+ * @method float getTrend() Obtain <p>Propagation trend value on this date</p>
+ * @method void setTrend(float $Trend) Set <p>Propagation trend value on this date</p>
  */
 class VulSpreadTrend extends AbstractModel
 {
@@ -33,13 +33,13 @@ class VulSpreadTrend extends AbstractModel
     public $Date;
 
     /**
-     * @var float <p>Propagation trend numeric value of the date</p>
+     * @var float <p>Propagation trend value on this date</p>
      */
     public $Trend;
 
     /**
      * @param string $Date <p>Date<br>Parameter format: YYYY-MM-DD</p>
-     * @param float $Trend <p>Propagation trend numeric value of the date</p>
+     * @param float $Trend <p>Propagation trend value on this date</p>
      */
     function __construct()
     {

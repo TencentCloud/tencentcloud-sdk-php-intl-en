@@ -18,100 +18,100 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * Content of the EDR K8s API exception request rule.
  *
- * @method string getRequestURI() Obtain 
- * @method void setRequestURI(string $RequestURI) Set 
- * @method string getVerb() Obtain 
- * @method void setVerb(string $Verb) Set 
- * @method string getRequestUser() Obtain 
- * @method void setRequestUser(string $RequestUser) Set 
- * @method string getUserAgent() Obtain 
- * @method void setUserAgent(string $UserAgent) Set 
- * @method string getSourceIPS() Obtain 
- * @method void setSourceIPS(string $SourceIPS) Set 
- * @method string getResponseStatusCode() Obtain 
- * @method void setResponseStatusCode(string $ResponseStatusCode) Set 
- * @method string getRequestObject() Obtain 
- * @method void setRequestObject(string $RequestObject) Set 
- * @method string getResponseObject() Obtain 
- * @method void setResponseObject(string $ResponseObject) Set 
- * @method string getMountHostDir() Obtain 
- * @method void setMountHostDir(string $MountHostDir) Set 
- * @method string getPodNameIP() Obtain 
- * @method void setPodNameIP(string $PodNameIP) Set 
- * @method string getAuditID() Obtain 
- * @method void setAuditID(string $AuditID) Set 
+ * @method string getRequestURI() Obtain <p>Requested resource.</p>
+ * @method void setRequestURI(string $RequestURI) Set <p>Requested resource.</p>
+ * @method string getVerb() Obtain <p>Operation type.</p>
+ * @method void setVerb(string $Verb) Set <p>Operation type.</p>
+ * @method string getRequestUser() Obtain <p>User who initiated the request.</p>
+ * @method void setRequestUser(string $RequestUser) Set <p>User who initiated the request.</p>
+ * @method string getUserAgent() Obtain <p>User agent.</p>
+ * @method void setUserAgent(string $UserAgent) Set <p>User agent.</p>
+ * @method string getSourceIPS() Obtain <p>Source IP.</p>
+ * @method void setSourceIPS(string $SourceIPS) Set <p>Source IP.</p>
+ * @method string getResponseStatusCode() Obtain <p>Response status code.</p>
+ * @method void setResponseStatusCode(string $ResponseStatusCode) Set <p>Response status code.</p>
+ * @method string getRequestObject() Obtain <p>Request data.</p>
+ * @method void setRequestObject(string $RequestObject) Set <p>Request data.</p>
+ * @method string getResponseObject() Obtain <p>Response data.</p>
+ * @method void setResponseObject(string $ResponseObject) Set <p>Response data.</p>
+ * @method string getMountHostDir() Obtain <p>Mount a host directory.</p>
+ * @method void setMountHostDir(string $MountHostDir) Set <p>Mount a host directory.</p>
+ * @method string getPodNameIP() Obtain <p>Pod name or IP.</p>
+ * @method void setPodNameIP(string $PodNameIP) Set <p>Pod name or IP.</p>
+ * @method string getAuditID() Obtain <p>Audit log ID.</p>
+ * @method void setAuditID(string $AuditID) Set <p>Audit log ID.</p>
  */
 class RuleContentK8sAPI extends AbstractModel
 {
     /**
-     * @var string 
+     * @var string <p>Requested resource.</p>
      */
     public $RequestURI;
 
     /**
-     * @var string 
+     * @var string <p>Operation type.</p>
      */
     public $Verb;
 
     /**
-     * @var string 
+     * @var string <p>User who initiated the request.</p>
      */
     public $RequestUser;
 
     /**
-     * @var string 
+     * @var string <p>User agent.</p>
      */
     public $UserAgent;
 
     /**
-     * @var string 
+     * @var string <p>Source IP.</p>
      */
     public $SourceIPS;
 
     /**
-     * @var string 
+     * @var string <p>Response status code.</p>
      */
     public $ResponseStatusCode;
 
     /**
-     * @var string 
+     * @var string <p>Request data.</p>
      */
     public $RequestObject;
 
     /**
-     * @var string 
+     * @var string <p>Response data.</p>
      */
     public $ResponseObject;
 
     /**
-     * @var string 
+     * @var string <p>Mount a host directory.</p>
      */
     public $MountHostDir;
 
     /**
-     * @var string 
+     * @var string <p>Pod name or IP.</p>
      */
     public $PodNameIP;
 
     /**
-     * @var string 
+     * @var string <p>Audit log ID.</p>
      */
     public $AuditID;
 
     /**
-     * @param string $RequestURI 
-     * @param string $Verb 
-     * @param string $RequestUser 
-     * @param string $UserAgent 
-     * @param string $SourceIPS 
-     * @param string $ResponseStatusCode 
-     * @param string $RequestObject 
-     * @param string $ResponseObject 
-     * @param string $MountHostDir 
-     * @param string $PodNameIP 
-     * @param string $AuditID 
+     * @param string $RequestURI <p>Requested resource.</p>
+     * @param string $Verb <p>Operation type.</p>
+     * @param string $RequestUser <p>User who initiated the request.</p>
+     * @param string $UserAgent <p>User agent.</p>
+     * @param string $SourceIPS <p>Source IP.</p>
+     * @param string $ResponseStatusCode <p>Response status code.</p>
+     * @param string $RequestObject <p>Request data.</p>
+     * @param string $ResponseObject <p>Response data.</p>
+     * @param string $MountHostDir <p>Mount a host directory.</p>
+     * @param string $PodNameIP <p>Pod name or IP.</p>
+     * @param string $AuditID <p>Audit log ID.</p>
      */
     function __construct()
     {

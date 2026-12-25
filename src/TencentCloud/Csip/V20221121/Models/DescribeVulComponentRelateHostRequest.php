@@ -22,16 +22,16 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method integer getVulID() Obtain <p>Vulnerability ID (vul_vuls.id)</p>
  * @method void setVulID(integer $VulID) Set <p>Vulnerability ID (vul_vuls.id)</p>
- * @method string getName() Obtain <p>Component name.</p>
- * @method void setName(string $Name) Set <p>Component name.</p>
+ * @method string getName() Obtain <p>Component name</p>
+ * @method void setName(string $Name) Set <p>Component name</p>
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method array getFilters() Obtain <p>Filter conditions array, multi-condition with each other are AND relationship<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
- * @method void setFilters(array $Filters) Set <p>Filter conditions array, multi-condition with each other are AND relationship<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
- * @method integer getLimit() Obtain <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
- * @method void setLimit(integer $Limit) Set <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
- * @method integer getOffset() Obtain <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
- * @method void setOffset(integer $Offset) Set <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+ * @method array getFilters() Obtain <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
+ * @method void setFilters(array $Filters) Set <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
+ * @method integer getLimit() Obtain <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+ * @method void setLimit(integer $Limit) Set <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+ * @method integer getOffset() Obtain <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
+ * @method void setOffset(integer $Offset) Set <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
  */
 class DescribeVulComponentRelateHostRequest extends AbstractModel
 {
@@ -41,7 +41,7 @@ class DescribeVulComponentRelateHostRequest extends AbstractModel
     public $VulID;
 
     /**
-     * @var string <p>Component name.</p>
+     * @var string <p>Component name</p>
      */
     public $Name;
 
@@ -51,27 +51,27 @@ class DescribeVulComponentRelateHostRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var array <p>Filter conditions array, multi-condition with each other are AND relationship<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
+     * @var array <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
      */
     public $Filters;
 
     /**
-     * @var integer <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+     * @var integer <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
      */
     public $Limit;
 
     /**
-     * @var integer <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+     * @var integer <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
      */
     public $Offset;
 
     /**
      * @param integer $VulID <p>Vulnerability ID (vul_vuls.id)</p>
-     * @param string $Name <p>Component name.</p>
+     * @param string $Name <p>Component name</p>
      * @param array $MemberId <p>Group account member id</p>
-     * @param array $Filters <p>Filter conditions array, multi-condition with each other are AND relationship<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
-     * @param integer $Limit <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
-     * @param integer $Offset <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+     * @param array $Filters <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
+     * @param integer $Limit <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+     * @param integer $Offset <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
      */
     function __construct()
     {

@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeVulHostRelateComponent request structure.
  *
- * @method integer getVulID() Obtain <p>Vulnerability ID (vul_vuls.id)</p>
- * @method void setVulID(integer $VulID) Set <p>Vulnerability ID (vul_vuls.id)</p>
+ * @method integer getVulID() Obtain <p>vulnerability ID (vul_vuls.id)</p>
+ * @method void setVulID(integer $VulID) Set <p>vulnerability ID (vul_vuls.id)</p>
  * @method string getInstanceID() Obtain <p>Instance ID.</p>
  * @method void setInstanceID(string $InstanceID) Set <p>Instance ID.</p>
  * @method array getMemberId() Obtain <p>Group account member id</p>
@@ -30,7 +30,7 @@ use TencentCloud\Common\AbstractModel;
 class DescribeVulHostRelateComponentRequest extends AbstractModel
 {
     /**
-     * @var integer <p>Vulnerability ID (vul_vuls.id)</p>
+     * @var integer <p>vulnerability ID (vul_vuls.id)</p>
      */
     public $VulID;
 
@@ -45,7 +45,7 @@ class DescribeVulHostRelateComponentRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @param integer $VulID <p>Vulnerability ID (vul_vuls.id)</p>
+     * @param integer $VulID <p>vulnerability ID (vul_vuls.id)</p>
      * @param string $InstanceID <p>Instance ID.</p>
      * @param array $MemberId <p>Group account member id</p>
      */

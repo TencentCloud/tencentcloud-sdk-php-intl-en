@@ -30,6 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOtherAssetCount(integer $OtherAssetCount) Set <p>Total number of assets in other cloud environments</p>
  * @method integer getAzureAssetCount() Obtain <p>Number of Microsoft cloud assets</p>
  * @method void setAzureAssetCount(integer $AzureAssetCount) Set <p>Number of Microsoft cloud assets</p>
+ * @method integer getTceAssetCount() Obtain <p>Number of Tencent TCE proprietary cloud assets</p>
+ * @method void setTceAssetCount(integer $TceAssetCount) Set <p>Number of Tencent TCE proprietary cloud assets</p>
  */
 class AssetProviderDistributeInfo extends AbstractModel
 {
@@ -59,11 +61,17 @@ class AssetProviderDistributeInfo extends AbstractModel
     public $AzureAssetCount;
 
     /**
+     * @var integer <p>Number of Tencent TCE proprietary cloud assets</p>
+     */
+    public $TceAssetCount;
+
+    /**
      * @param integer $TencentAssetCount <p>Total number of Tencent Cloud assets</p>
      * @param integer $AliAssetCount <p>Total number of Alibaba Cloud assets</p>
      * @param integer $AwsAssetCount <p>Total number of Amazon Web Services assets</p>
      * @param integer $OtherAssetCount <p>Total number of assets in other cloud environments</p>
      * @param integer $AzureAssetCount <p>Number of Microsoft cloud assets</p>
+     * @param integer $TceAssetCount <p>Number of Tencent TCE proprietary cloud assets</p>
      */
     function __construct()
     {
@@ -96,6 +104,10 @@ class AssetProviderDistributeInfo extends AbstractModel
 
         if (array_key_exists("AzureAssetCount",$param) and $param["AzureAssetCount"] !== null) {
             $this->AzureAssetCount = $param["AzureAssetCount"];
+        }
+
+        if (array_key_exists("TceAssetCount",$param) and $param["TceAssetCount"] !== null) {
+            $this->TceAssetCount = $param["TceAssetCount"];
         }
     }
 }

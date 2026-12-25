@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * EDR alert location information (ID + AlertID + AppID triplet)
  *
- * @method integer getId() Obtain <p>Alarm primary key ID</p>
- * @method void setId(integer $Id) Set <p>Alarm primary key ID</p>
- * @method integer getAppId() Obtain <p>Alarm account ID (across different accounts, required by frontend)</p>
- * @method void setAppId(integer $AppId) Set <p>Alarm account ID (across different accounts, required by frontend)</p>
- * @method string getAlertId() Obtain <p>Alarm unique ID</p>
- * @method void setAlertId(string $AlertId) Set <p>Alarm unique ID</p>
- * @method string getQuuid() Obtain <p>Host UUID (Optional, returned from the list and passed through)</p>
- * @method void setQuuid(string $Quuid) Set <p>Host UUID (Optional, returned from the list and passed through)</p>
- * @method string getInstanceId() Obtain <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
- * @method void setInstanceId(string $InstanceId) Set <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
- * @method string getAlertSubType() Obtain <p>Alarm sub-type</p>
- * @method void setAlertSubType(string $AlertSubType) Set <p>Alarm sub-type</p>
+ * @method integer getId() Obtain <p>Primary key ID of the alert</p>
+ * @method void setId(integer $Id) Set <p>Primary key ID of the alert</p>
+ * @method integer getAppId() Obtain <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
+ * @method void setAppId(integer $AppId) Set <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
+ * @method string getAlertId() Obtain <p>Unique alert ID</p>
+ * @method void setAlertId(string $AlertId) Set <p>Unique alert ID</p>
+ * @method string getQuuid() Obtain <p>Host UUID (optional, passed through from the list)</p>
+ * @method void setQuuid(string $Quuid) Set <p>Host UUID (optional, passed through from the list)</p>
+ * @method string getInstanceId() Obtain <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
+ * @method void setInstanceId(string $InstanceId) Set <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
+ * @method string getAlertSubType() Obtain <p>Alert subtype</p>
+ * @method void setAlertSubType(string $AlertSubType) Set <p>Alert subtype</p>
  */
 class EdrAlertTarget extends AbstractModel
 {
     /**
-     * @var integer <p>Alarm primary key ID</p>
+     * @var integer <p>Primary key ID of the alert</p>
      */
     public $Id;
 
     /**
-     * @var integer <p>Alarm account ID (across different accounts, required by frontend)</p>
+     * @var integer <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
      */
     public $AppId;
 
     /**
-     * @var string <p>Alarm unique ID</p>
+     * @var string <p>Unique alert ID</p>
      */
     public $AlertId;
 
     /**
-     * @var string <p>Host UUID (Optional, returned from the list and passed through)</p>
+     * @var string <p>Host UUID (optional, passed through from the list)</p>
      */
     public $Quuid;
 
     /**
-     * @var string <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
+     * @var string <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
      */
     public $InstanceId;
 
     /**
-     * @var string <p>Alarm sub-type</p>
+     * @var string <p>Alert subtype</p>
      */
     public $AlertSubType;
 
     /**
-     * @param integer $Id <p>Alarm primary key ID</p>
-     * @param integer $AppId <p>Alarm account ID (across different accounts, required by frontend)</p>
-     * @param string $AlertId <p>Alarm unique ID</p>
-     * @param string $Quuid <p>Host UUID (Optional, returned from the list and passed through)</p>
-     * @param string $InstanceId <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
-     * @param string $AlertSubType <p>Alarm sub-type</p>
+     * @param integer $Id <p>Primary key ID of the alert</p>
+     * @param integer $AppId <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
+     * @param string $AlertId <p>Unique alert ID</p>
+     * @param string $Quuid <p>Host UUID (optional, passed through from the list)</p>
+     * @param string $InstanceId <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
+     * @param string $AlertSubType <p>Alert subtype</p>
      */
     function __construct()
     {

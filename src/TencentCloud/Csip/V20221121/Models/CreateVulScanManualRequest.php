@@ -22,22 +22,22 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method integer getTimeout() Obtain <p>Timeout period (seconds)</p>
  * @method void setTimeout(integer $Timeout) Set <p>Timeout period (seconds)</p>
- * @method integer getAssetRange() Obtain <p>Asset scope (0-all assets, 1-Custom assets, 2-remove asset, 3-automatic asset match)</p>
- * @method void setAssetRange(integer $AssetRange) Set <p>Asset scope (0-all assets, 1-Custom assets, 2-remove asset, 3-automatic asset match)</p>
- * @method array getMethod() Obtain <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
- * @method void setMethod(array $Method) Set <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+ * @method integer getAssetRange() Obtain <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset, 3 - automatic asset match)</p>
+ * @method void setAssetRange(integer $AssetRange) Set <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset, 3 - automatic asset match)</p>
+ * @method array getMethod() Obtain <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+ * @method void setMethod(array $Method) Set <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
  * @method array getVulId() Obtain <p>Vulnerability id</p>
  * @method void setVulId(array $VulId) Set <p>Vulnerability id</p>
  * @method array getKbNo() Obtain <p>kb No.</p>
  * @method void setKbNo(array $KbNo) Set <p>kb No.</p>
- * @method array getVulCategory() Obtain <p>Vulnerability scan type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
- * @method void setVulCategory(array $VulCategory) Set <p>Vulnerability scan type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
- * @method array getLevel() Obtain <p>Vulnerability level (INVALID: Invalid, INFO: Notification, LOW: Low risk, MEDIUM: Medium risk, HIGH: High risk, CRITICAL: Critical)</p>
- * @method void setLevel(array $Level) Set <p>Vulnerability level (INVALID: Invalid, INFO: Notification, LOW: Low risk, MEDIUM: Medium risk, HIGH: High risk, CRITICAL: Critical)</p>
- * @method array getAssetList() Obtain <p>Asset list (UUID list)</p>
- * @method void setAssetList(array $AssetList) Set <p>Asset list (UUID list)</p>
+ * @method array getVulCategory() Obtain <p>Vulnerability scan type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+ * @method void setVulCategory(array $VulCategory) Set <p>Vulnerability scan type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+ * @method array getLevel() Obtain <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
+ * @method void setLevel(array $Level) Set <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
+ * @method array getAssetList() Obtain <p>Asset list (Quuid list)</p>
+ * @method void setAssetList(array $AssetList) Set <p>Asset list (Quuid list)</p>
  * @method array getTagIds() Obtain <p>Tag id</p>
  * @method void setTagIds(array $TagIds) Set <p>Tag id</p>
  */
@@ -49,12 +49,12 @@ class CreateVulScanManualRequest extends AbstractModel
     public $Timeout;
 
     /**
-     * @var integer <p>Asset scope (0-all assets, 1-Custom assets, 2-remove asset, 3-automatic asset match)</p>
+     * @var integer <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset, 3 - automatic asset match)</p>
      */
     public $AssetRange;
 
     /**
-     * @var array <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+     * @var array <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
      */
     public $Method;
 
@@ -74,17 +74,17 @@ class CreateVulScanManualRequest extends AbstractModel
     public $KbNo;
 
     /**
-     * @var array <p>Vulnerability scan type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+     * @var array <p>Vulnerability scan type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
      */
     public $VulCategory;
 
     /**
-     * @var array <p>Vulnerability level (INVALID: Invalid, INFO: Notification, LOW: Low risk, MEDIUM: Medium risk, HIGH: High risk, CRITICAL: Critical)</p>
+     * @var array <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
      */
     public $Level;
 
     /**
-     * @var array <p>Asset list (UUID list)</p>
+     * @var array <p>Asset list (Quuid list)</p>
      */
     public $AssetList;
 
@@ -95,14 +95,14 @@ class CreateVulScanManualRequest extends AbstractModel
 
     /**
      * @param integer $Timeout <p>Timeout period (seconds)</p>
-     * @param integer $AssetRange <p>Asset scope (0-all assets, 1-Custom assets, 2-remove asset, 3-automatic asset match)</p>
-     * @param array $Method <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+     * @param integer $AssetRange <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset, 3 - automatic asset match)</p>
+     * @param array $Method <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
      * @param array $MemberId <p>Group account member id</p>
      * @param array $VulId <p>Vulnerability id</p>
      * @param array $KbNo <p>kb No.</p>
-     * @param array $VulCategory <p>Vulnerability scan type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
-     * @param array $Level <p>Vulnerability level (INVALID: Invalid, INFO: Notification, LOW: Low risk, MEDIUM: Medium risk, HIGH: High risk, CRITICAL: Critical)</p>
-     * @param array $AssetList <p>Asset list (UUID list)</p>
+     * @param array $VulCategory <p>Vulnerability scan type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+     * @param array $Level <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
+     * @param array $AssetList <p>Asset list (Quuid list)</p>
      * @param array $TagIds <p>Tag id</p>
      */
     function __construct()

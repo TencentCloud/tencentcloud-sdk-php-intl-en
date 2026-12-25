@@ -22,16 +22,16 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method array getFilters() Obtain <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
- * @method void setFilters(array $Filters) Set <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
- * @method integer getLimit() Obtain <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
- * @method void setLimit(integer $Limit) Set <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
- * @method integer getOffset() Obtain <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
- * @method void setOffset(integer $Offset) Set <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
- * @method string getOrder() Obtain <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
- * @method void setOrder(string $Order) Set <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
- * @method string getBy() Obtain <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
- * @method void setBy(string $By) Set <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
+ * @method array getFilters() Obtain <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
+ * @method void setFilters(array $Filters) Set <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
+ * @method integer getLimit() Obtain <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+ * @method void setLimit(integer $Limit) Set <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+ * @method integer getOffset() Obtain <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
+ * @method void setOffset(integer $Offset) Set <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
+ * @method string getOrder() Obtain <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
+ * @method void setOrder(string $Order) Set <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
+ * @method string getBy() Obtain <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
+ * @method void setBy(string $By) Set <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
  */
 class DescribeHostVulRiskListRequest extends AbstractModel
 {
@@ -41,37 +41,37 @@ class DescribeHostVulRiskListRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var array <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
+     * @var array <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
      */
     public $Filters;
 
     /**
-     * @var integer <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+     * @var integer <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
      */
     public $Limit;
 
     /**
-     * @var integer <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+     * @var integer <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
      */
     public $Offset;
 
     /**
-     * @var string <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+     * @var string <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
      */
     public $Order;
 
     /**
-     * @var string <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
+     * @var string <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
      */
     public $By;
 
     /**
      * @param array $MemberId <p>Group account member id</p>
-     * @param array $Filters <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
-     * @param integer $Limit <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
-     * @param integer $Offset <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
-     * @param string $Order <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
-     * @param string $By <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
+     * @param array $Filters <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
+     * @param integer $Limit <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+     * @param integer $Offset <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
+     * @param string $Order <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
+     * @param string $By <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
      */
     function __construct()
     {

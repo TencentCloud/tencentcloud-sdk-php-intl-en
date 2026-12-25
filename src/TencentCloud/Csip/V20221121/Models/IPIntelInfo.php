@@ -18,68 +18,68 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * IP threat intelligence information (obtained through the TIX IPAnalysis API)
+ * IP threat intelligence information (obtained through the TIX IPAnalysis API).
  *
- * @method array getTags() Obtain <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
- * @method void setTags(array $Tags) Set <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
- * @method string getBasis() Obtain <p>Analysis basis</p>
- * @method void setBasis(string $Basis) Set <p>Analysis basis</p>
- * @method string getISP() Obtain <p>Associated operator</p>
- * @method void setISP(string $ISP) Set <p>Associated operator</p>
- * @method string getLocation() Obtain <p>Location</p>
- * @method void setLocation(string $Location) Set <p>Location</p>
- * @method string getCharacteristic() Obtain <p>Family gang</p>
- * @method void setCharacteristic(string $Characteristic) Set <p>Family gang</p>
- * @method string getPurpose() Obtain <p>IP profiling</p>
- * @method void setPurpose(string $Purpose) Set <p>IP profiling</p>
- * @method array getReferer() Obtain <p>Reverse-check domain name list</p>
- * @method void setReferer(array $Referer) Set <p>Reverse-check domain name list</p>
+ * @method array getTags() Obtain <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
+ * @method void setTags(array $Tags) Set <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
+ * @method string getBasis() Obtain <p>Analysis basis.</p>
+ * @method void setBasis(string $Basis) Set <p>Analysis basis.</p>
+ * @method string getISP() Obtain <p>ISP.</p>
+ * @method void setISP(string $ISP) Set <p>ISP.</p>
+ * @method string getLocation() Obtain <p>Geolocation.</p>
+ * @method void setLocation(string $Location) Set <p>Geolocation.</p>
+ * @method string getCharacteristic() Obtain <p>Family or gang.</p>
+ * @method void setCharacteristic(string $Characteristic) Set <p>Family or gang.</p>
+ * @method string getPurpose() Obtain <p>IP profile.</p>
+ * @method void setPurpose(string $Purpose) Set <p>IP profile.</p>
+ * @method array getReferer() Obtain <p>List of reverse-resolved domain names.</p>
+ * @method void setReferer(array $Referer) Set <p>List of reverse-resolved domain names.</p>
  */
 class IPIntelInfo extends AbstractModel
 {
     /**
-     * @var array <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
+     * @var array <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
      */
     public $Tags;
 
     /**
-     * @var string <p>Analysis basis</p>
+     * @var string <p>Analysis basis.</p>
      */
     public $Basis;
 
     /**
-     * @var string <p>Associated operator</p>
+     * @var string <p>ISP.</p>
      */
     public $ISP;
 
     /**
-     * @var string <p>Location</p>
+     * @var string <p>Geolocation.</p>
      */
     public $Location;
 
     /**
-     * @var string <p>Family gang</p>
+     * @var string <p>Family or gang.</p>
      */
     public $Characteristic;
 
     /**
-     * @var string <p>IP profiling</p>
+     * @var string <p>IP profile.</p>
      */
     public $Purpose;
 
     /**
-     * @var array <p>Reverse-check domain name list</p>
+     * @var array <p>List of reverse-resolved domain names.</p>
      */
     public $Referer;
 
     /**
-     * @param array $Tags <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
-     * @param string $Basis <p>Analysis basis</p>
-     * @param string $ISP <p>Associated operator</p>
-     * @param string $Location <p>Location</p>
-     * @param string $Characteristic <p>Family gang</p>
-     * @param string $Purpose <p>IP profiling</p>
-     * @param array $Referer <p>Reverse-check domain name list</p>
+     * @param array $Tags <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
+     * @param string $Basis <p>Analysis basis.</p>
+     * @param string $ISP <p>ISP.</p>
+     * @param string $Location <p>Geolocation.</p>
+     * @param string $Characteristic <p>Family or gang.</p>
+     * @param string $Purpose <p>IP profile.</p>
+     * @param array $Referer <p>List of reverse-resolved domain names.</p>
      */
     function __construct()
     {

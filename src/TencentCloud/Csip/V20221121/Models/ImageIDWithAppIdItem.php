@@ -18,28 +18,28 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Image ID and corresponding appid account information
+ * Image ID and corresponding appid account information.
  *
- * @method integer getAppId() Obtain <p>Account ID</p>
- * @method void setAppId(integer $AppId) Set <p>Account ID</p>
- * @method string getImageID() Obtain <p>Container image ID</p>
- * @method void setImageID(string $ImageID) Set <p>Container image ID</p>
+ * @method integer getAppId() Obtain <p>Account ID.</p>
+ * @method void setAppId(integer $AppId) Set <p>Account ID.</p>
+ * @method string getImageID() Obtain <p>Container image ID.</p>
+ * @method void setImageID(string $ImageID) Set <p>Container image ID.</p>
  */
 class ImageIDWithAppIdItem extends AbstractModel
 {
     /**
-     * @var integer <p>Account ID</p>
+     * @var integer <p>Account ID.</p>
      */
     public $AppId;
 
     /**
-     * @var string <p>Container image ID</p>
+     * @var string <p>Container image ID.</p>
      */
     public $ImageID;
 
     /**
-     * @param integer $AppId <p>Account ID</p>
-     * @param string $ImageID <p>Container image ID</p>
+     * @param integer $AppId <p>Account ID.</p>
+     * @param string $ImageID <p>Container image ID.</p>
      */
     function __construct()
     {

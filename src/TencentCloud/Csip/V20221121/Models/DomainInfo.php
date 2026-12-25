@@ -18,24 +18,24 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Reverse-check domain information
+ * Reverse domain lookup information.
  *
- * @method string getDomain() Obtain <p>Domain name</p>
- * @method void setDomain(string $Domain) Set <p>Domain name</p>
- * @method string getAnalysisTime() Obtain <p>Analysis time</p>
- * @method void setAnalysisTime(string $AnalysisTime) Set <p>Analysis time</p>
+ * @method string getDomain() Obtain <p>Domain.</p>
+ * @method void setDomain(string $Domain) Set <p>Domain.</p>
+ * @method string getAnalysisTime() Obtain <p>Analysis time.</p>
+ * @method void setAnalysisTime(string $AnalysisTime) Set <p>Analysis time.</p>
  * @method array getTags() Obtain <p>Tag.</p>
  * @method void setTags(array $Tags) Set <p>Tag.</p>
  */
 class DomainInfo extends AbstractModel
 {
     /**
-     * @var string <p>Domain name</p>
+     * @var string <p>Domain.</p>
      */
     public $Domain;
 
     /**
-     * @var string <p>Analysis time</p>
+     * @var string <p>Analysis time.</p>
      */
     public $AnalysisTime;
 
@@ -45,8 +45,8 @@ class DomainInfo extends AbstractModel
     public $Tags;
 
     /**
-     * @param string $Domain <p>Domain name</p>
-     * @param string $AnalysisTime <p>Analysis time</p>
+     * @param string $Domain <p>Domain.</p>
+     * @param string $AnalysisTime <p>Analysis time.</p>
      * @param array $Tags <p>Tag.</p>
      */
     function __construct()

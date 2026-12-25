@@ -32,18 +32,18 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPublicIp(string $PublicIp) Set <p>Public ip address</p>
  * @method string getPrivateIp() Obtain <p>Private ip</p>
  * @method void setPrivateIp(string $PrivateIp) Set <p>Private ip</p>
- * @method string getOS() Obtain <p>os</p>
- * @method void setOS(string $OS) Set <p>os</p>
- * @method string getStatus() Obtain <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
- * @method void setStatus(string $Status) Set <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
+ * @method string getOS() Obtain <p>Operating system.</p>
+ * @method void setOS(string $OS) Set <p>Operating system.</p>
+ * @method string getStatus() Obtain <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
+ * @method void setStatus(string $Status) Set <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
  * @method string getStartTime() Obtain <p>Scan start time</p>
  * @method void setStartTime(string $StartTime) Set <p>Scan start time</p>
  * @method string getEndTime() Obtain <p>Scan end time</p>
  * @method void setEndTime(string $EndTime) Set <p>Scan end time</p>
- * @method integer getVuls() Obtain <p>Vulnerability count</p>
- * @method void setVuls(integer $Vuls) Set <p>Vulnerability count</p>
- * @method string getDescription() Obtain <p>Failure reason</p>
- * @method void setDescription(string $Description) Set <p>Failure reason</p>
+ * @method integer getVuls() Obtain <p>Number of vulnerabilities</p>
+ * @method void setVuls(integer $Vuls) Set <p>Number of vulnerabilities</p>
+ * @method string getDescription() Obtain <p>Reason for failure</p>
+ * @method void setDescription(string $Description) Set <p>Reason for failure</p>
  */
 class VulScanTaskDetail extends AbstractModel
 {
@@ -78,12 +78,12 @@ class VulScanTaskDetail extends AbstractModel
     public $PrivateIp;
 
     /**
-     * @var string <p>os</p>
+     * @var string <p>Operating system.</p>
      */
     public $OS;
 
     /**
-     * @var string <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
+     * @var string <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
      */
     public $Status;
 
@@ -98,12 +98,12 @@ class VulScanTaskDetail extends AbstractModel
     public $EndTime;
 
     /**
-     * @var integer <p>Vulnerability count</p>
+     * @var integer <p>Number of vulnerabilities</p>
      */
     public $Vuls;
 
     /**
-     * @var string <p>Failure reason</p>
+     * @var string <p>Reason for failure</p>
      */
     public $Description;
 
@@ -114,12 +114,12 @@ class VulScanTaskDetail extends AbstractModel
      * @param string $InstanceName <p>Instance name.</p>
      * @param string $PublicIp <p>Public ip address</p>
      * @param string $PrivateIp <p>Private ip</p>
-     * @param string $OS <p>os</p>
-     * @param string $Status <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
+     * @param string $OS <p>Operating system.</p>
+     * @param string $Status <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
      * @param string $StartTime <p>Scan start time</p>
      * @param string $EndTime <p>Scan end time</p>
-     * @param integer $Vuls <p>Vulnerability count</p>
-     * @param string $Description <p>Failure reason</p>
+     * @param integer $Vuls <p>Number of vulnerabilities</p>
+     * @param string $Description <p>Reason for failure</p>
      */
     function __construct()
     {

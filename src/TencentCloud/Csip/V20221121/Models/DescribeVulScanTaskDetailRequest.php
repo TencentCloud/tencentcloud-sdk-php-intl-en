@@ -24,16 +24,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setId(integer $Id) Set <p>Task ID.</p>
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method array getFilters() Obtain <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
- * @method void setFilters(array $Filters) Set <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
- * @method integer getLimit() Obtain <p>Page size. Default: 10. Maximum: 100</p>
- * @method void setLimit(integer $Limit) Set <p>Page size. Default: 10. Maximum: 100</p>
+ * @method array getFilters() Obtain <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
+ * @method void setFilters(array $Filters) Set <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
+ * @method integer getLimit() Obtain <p>Pagination size. Default value: 10. Maximum value: 100</p>
+ * @method void setLimit(integer $Limit) Set <p>Pagination size. Default value: 10. Maximum value: 100</p>
  * @method integer getOffset() Obtain <p>Pagination offset, starting from 0</p>
  * @method void setOffset(integer $Offset) Set <p>Pagination offset, starting from 0</p>
- * @method string getOrder() Obtain <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
- * @method void setOrder(string $Order) Set <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
- * @method string getBy() Obtain <p>Sorting field, default sorting order is creation time (CreateTime)</p>
- * @method void setBy(string $By) Set <p>Sorting field, default sorting order is creation time (CreateTime)</p>
+ * @method string getOrder() Obtain <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
+ * @method void setOrder(string $Order) Set <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
+ * @method string getBy() Obtain <p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
+ * @method void setBy(string $By) Set <p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
  */
 class DescribeVulScanTaskDetailRequest extends AbstractModel
 {
@@ -48,12 +48,12 @@ class DescribeVulScanTaskDetailRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var array <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
+     * @var array <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
      */
     public $Filters;
 
     /**
-     * @var integer <p>Page size. Default: 10. Maximum: 100</p>
+     * @var integer <p>Pagination size. Default value: 10. Maximum value: 100</p>
      */
     public $Limit;
 
@@ -63,23 +63,23 @@ class DescribeVulScanTaskDetailRequest extends AbstractModel
     public $Offset;
 
     /**
-     * @var string <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
+     * @var string <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
      */
     public $Order;
 
     /**
-     * @var string <p>Sorting field, default sorting order is creation time (CreateTime)</p>
+     * @var string <p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
      */
     public $By;
 
     /**
      * @param integer $Id <p>Task ID.</p>
      * @param array $MemberId <p>Group account member id</p>
-     * @param array $Filters <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
-     * @param integer $Limit <p>Page size. Default: 10. Maximum: 100</p>
+     * @param array $Filters <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
+     * @param integer $Limit <p>Pagination size. Default value: 10. Maximum value: 100</p>
      * @param integer $Offset <p>Pagination offset, starting from 0</p>
-     * @param string $Order <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
-     * @param string $By <p>Sorting field, default sorting order is creation time (CreateTime)</p>
+     * @param string $Order <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
+     * @param string $By <p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
      */
     function __construct()
     {

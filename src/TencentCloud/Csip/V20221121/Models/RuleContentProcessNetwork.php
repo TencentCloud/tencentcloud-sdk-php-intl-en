@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Content structure of process network rules for reverse shell allowlist scenarios. Filtering is supported by process matching combined with IP address or port.
  *
- * @method RuleContentProcessInfo getProcess() Obtain <p>Current process</p>
- * @method void setProcess(RuleContentProcessInfo $Process) Set <p>Current process</p>
- * @method string getDstIP() Obtain <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
- * @method void setDstIP(string $DstIP) Set <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
- * @method RuleContentProcessInfo getParentProcess() Obtain <p>Parent process</p>
- * @method void setParentProcess(RuleContentProcessInfo $ParentProcess) Set <p>Parent process</p>
- * @method array getDstPorts() Obtain <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
- * @method void setDstPorts(array $DstPorts) Set <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
+ * @method RuleContentProcessInfo getProcess() Obtain <p>Current process.</p>
+ * @method void setProcess(RuleContentProcessInfo $Process) Set <p>Current process.</p>
+ * @method string getDstIP() Obtain <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
+ * @method void setDstIP(string $DstIP) Set <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
+ * @method RuleContentProcessInfo getParentProcess() Obtain <p>Parent process.</p>
+ * @method void setParentProcess(RuleContentProcessInfo $ParentProcess) Set <p>Parent process.</p>
+ * @method array getDstPorts() Obtain <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
+ * @method void setDstPorts(array $DstPorts) Set <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
  */
 class RuleContentProcessNetwork extends AbstractModel
 {
     /**
-     * @var RuleContentProcessInfo <p>Current process</p>
+     * @var RuleContentProcessInfo <p>Current process.</p>
      */
     public $Process;
 
     /**
-     * @var string <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
+     * @var string <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
      */
     public $DstIP;
 
     /**
-     * @var RuleContentProcessInfo <p>Parent process</p>
+     * @var RuleContentProcessInfo <p>Parent process.</p>
      */
     public $ParentProcess;
 
     /**
-     * @var array <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
+     * @var array <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
      */
     public $DstPorts;
 
     /**
-     * @param RuleContentProcessInfo $Process <p>Current process</p>
-     * @param string $DstIP <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
-     * @param RuleContentProcessInfo $ParentProcess <p>Parent process</p>
-     * @param array $DstPorts <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
+     * @param RuleContentProcessInfo $Process <p>Current process.</p>
+     * @param string $DstIP <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
+     * @param RuleContentProcessInfo $ParentProcess <p>Parent process.</p>
+     * @param array $DstPorts <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
      */
     function __construct()
     {

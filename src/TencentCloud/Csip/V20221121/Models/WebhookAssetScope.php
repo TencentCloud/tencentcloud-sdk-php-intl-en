@@ -20,70 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Notification asset scope
  *
- * @method integer getAssetRange() Obtain Asset scope type (aligned with NotifyAssetRange)
-Enumeration values:
-1: All hosts (removable)
-2: Specified hosts
-3: Select by tag
- * @method void setAssetRange(integer $AssetRange) Set Asset scope type (aligned with NotifyAssetRange)
-Enumeration values:
-1: All hosts (removable)
-2: Specified hosts
-3: Select by tag
- * @method array getInstanceIds() Obtain quuid list of selected hosts. It takes effect only when AssetRange=2.
- * @method void setInstanceIds(array $InstanceIds) Set quuid list of selected hosts. It takes effect only when AssetRange=2.
- * @method array getExcludedInstanceIds() Obtain Excluded host quuid list. This parameter takes effect only when AssetRange is 1.
- * @method void setExcludedInstanceIds(array $ExcludedInstanceIds) Set Excluded host quuid list. This parameter takes effect only when AssetRange is 1.
- * @method array getTagIds() Obtain Security center tag ID list. It takes effect only when AssetRange is 3.
- * @method void setTagIds(array $TagIds) Set Security center tag ID list. It takes effect only when AssetRange is 3.
- * @method array getCloudTags() Obtain List of Tencent Cloud tags. It takes effect only when AssetRange is set to 3.
-Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be empty at the same time.
- * @method void setCloudTags(array $CloudTags) Set List of Tencent Cloud tags. It takes effect only when AssetRange is set to 3.
-Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be empty at the same time.
+ * @method integer getAssetRange() Obtain <p>Asset scope type (aligned with NotifyAssetRange)<br>Enumeration values:<br>1: All hosts (removable)<br>2: Selected hosts<br>3: Select by tag</p>
+ * @method void setAssetRange(integer $AssetRange) Set <p>Asset scope type (aligned with NotifyAssetRange)<br>Enumeration values:<br>1: All hosts (removable)<br>2: Selected hosts<br>3: Select by tag</p>
+ * @method array getInstanceIds() Obtain <p>List of selected host QUUIDs. It takes effect only when AssetRange=2.</p>
+ * @method void setInstanceIds(array $InstanceIds) Set <p>List of selected host QUUIDs. It takes effect only when AssetRange=2.</p>
+ * @method array getExcludedInstanceIds() Obtain <p>List of excluded host QUUIDs. It takes effect only when AssetRange=1</p>
+ * @method void setExcludedInstanceIds(array $ExcludedInstanceIds) Set <p>List of excluded host QUUIDs. It takes effect only when AssetRange=1</p>
+ * @method array getTagIds() Obtain <p>Security center tag ID list. It takes effect only when AssetRange=3.</p>
+ * @method void setTagIds(array $TagIds) Set <p>Security center tag ID list. It takes effect only when AssetRange=3.</p>
+ * @method array getCloudTags() Obtain <p>Tencent Cloud tag list. It takes effect only when AssetRange=3<br>Input limit: When AssetRange=3, TagIds and CloudTags cannot be empty at the same time</p>
+ * @method void setCloudTags(array $CloudTags) Set <p>Tencent Cloud tag list. It takes effect only when AssetRange=3<br>Input limit: When AssetRange=3, TagIds and CloudTags cannot be empty at the same time</p>
+ * @method array getProjectIds() Obtain <p>Project ID</p>
+ * @method void setProjectIds(array $ProjectIds) Set <p>Project ID</p>
  */
 class WebhookAssetScope extends AbstractModel
 {
     /**
-     * @var integer Asset scope type (aligned with NotifyAssetRange)
-Enumeration values:
-1: All hosts (removable)
-2: Specified hosts
-3: Select by tag
+     * @var integer <p>Asset scope type (aligned with NotifyAssetRange)<br>Enumeration values:<br>1: All hosts (removable)<br>2: Selected hosts<br>3: Select by tag</p>
      */
     public $AssetRange;
 
     /**
-     * @var array quuid list of selected hosts. It takes effect only when AssetRange=2.
+     * @var array <p>List of selected host QUUIDs. It takes effect only when AssetRange=2.</p>
      */
     public $InstanceIds;
 
     /**
-     * @var array Excluded host quuid list. This parameter takes effect only when AssetRange is 1.
+     * @var array <p>List of excluded host QUUIDs. It takes effect only when AssetRange=1</p>
      */
     public $ExcludedInstanceIds;
 
     /**
-     * @var array Security center tag ID list. It takes effect only when AssetRange is 3.
+     * @var array <p>Security center tag ID list. It takes effect only when AssetRange=3.</p>
      */
     public $TagIds;
 
     /**
-     * @var array List of Tencent Cloud tags. It takes effect only when AssetRange is set to 3.
-Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be empty at the same time.
+     * @var array <p>Tencent Cloud tag list. It takes effect only when AssetRange=3<br>Input limit: When AssetRange=3, TagIds and CloudTags cannot be empty at the same time</p>
      */
     public $CloudTags;
 
     /**
-     * @param integer $AssetRange Asset scope type (aligned with NotifyAssetRange)
-Enumeration values:
-1: All hosts (removable)
-2: Specified hosts
-3: Select by tag
-     * @param array $InstanceIds quuid list of selected hosts. It takes effect only when AssetRange=2.
-     * @param array $ExcludedInstanceIds Excluded host quuid list. This parameter takes effect only when AssetRange is 1.
-     * @param array $TagIds Security center tag ID list. It takes effect only when AssetRange is 3.
-     * @param array $CloudTags List of Tencent Cloud tags. It takes effect only when AssetRange is set to 3.
-Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be empty at the same time.
+     * @var array <p>Project ID</p>
+     */
+    public $ProjectIds;
+
+    /**
+     * @param integer $AssetRange <p>Asset scope type (aligned with NotifyAssetRange)<br>Enumeration values:<br>1: All hosts (removable)<br>2: Selected hosts<br>3: Select by tag</p>
+     * @param array $InstanceIds <p>List of selected host QUUIDs. It takes effect only when AssetRange=2.</p>
+     * @param array $ExcludedInstanceIds <p>List of excluded host QUUIDs. It takes effect only when AssetRange=1</p>
+     * @param array $TagIds <p>Security center tag ID list. It takes effect only when AssetRange=3.</p>
+     * @param array $CloudTags <p>Tencent Cloud tag list. It takes effect only when AssetRange=3<br>Input limit: When AssetRange=3, TagIds and CloudTags cannot be empty at the same time</p>
+     * @param array $ProjectIds <p>Project ID</p>
      */
     function __construct()
     {
@@ -116,6 +104,10 @@ Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be em
 
         if (array_key_exists("CloudTags",$param) and $param["CloudTags"] !== null) {
             $this->CloudTags = $param["CloudTags"];
+        }
+
+        if (array_key_exists("ProjectIds",$param) and $param["ProjectIds"] !== null) {
+            $this->ProjectIds = $param["ProjectIds"];
         }
     }
 }

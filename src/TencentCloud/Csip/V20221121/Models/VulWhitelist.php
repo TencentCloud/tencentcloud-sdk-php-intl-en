@@ -26,20 +26,20 @@ use TencentCloud\Common\AbstractModel;
  * @method void setName(string $Name) Set <p>Vulnerability name</p>
  * @method string getRemark() Obtain <p>Remarks.</p>
  * @method void setRemark(string $Remark) Set <p>Remarks.</p>
- * @method integer getAppId() Obtain <p>Account</p>
- * @method void setAppId(integer $AppId) Set <p>Account</p>
+ * @method integer getAppId() Obtain <p>Associated account</p>
+ * @method void setAppId(integer $AppId) Set <p>Associated account</p>
  * @method array getAssetList() Obtain <p>Asset list</p>
  * @method void setAssetList(array $AssetList) Set <p>Asset list</p>
  * @method string getUpdateTime() Obtain <p>Update time.</p>
  * @method void setUpdateTime(string $UpdateTime) Set <p>Update time.</p>
- * @method integer getSwitch() Obtain <p>Policy switch (0-off, 1-on)</p>
- * @method void setSwitch(integer $Switch) Set <p>Policy switch (0-off, 1-on)</p>
- * @method integer getAssetRange() Obtain <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
- * @method void setAssetRange(integer $AssetRange) Set <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
+ * @method integer getSwitch() Obtain <p>Policy switch (0: off, 1: on)</p>
+ * @method void setSwitch(integer $Switch) Set <p>Policy switch (0: off, 1: on)</p>
+ * @method integer getAssetRange() Obtain <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
+ * @method void setAssetRange(integer $AssetRange) Set <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
  * @method integer getKBId() Obtain <p>Patch KB id</p>
  * @method void setKBId(integer $KBId) Set <p>Patch KB id</p>
- * @method integer getVulId() Obtain <p>Vulnerability Id</p>
- * @method void setVulId(integer $VulId) Set <p>Vulnerability Id</p>
+ * @method integer getVulId() Obtain <p>vulnerability Id</p>
+ * @method void setVulId(integer $VulId) Set <p>vulnerability Id</p>
  */
 class VulWhitelist extends AbstractModel
 {
@@ -59,7 +59,7 @@ class VulWhitelist extends AbstractModel
     public $Remark;
 
     /**
-     * @var integer <p>Account</p>
+     * @var integer <p>Associated account</p>
      */
     public $AppId;
 
@@ -74,12 +74,12 @@ class VulWhitelist extends AbstractModel
     public $UpdateTime;
 
     /**
-     * @var integer <p>Policy switch (0-off, 1-on)</p>
+     * @var integer <p>Policy switch (0: off, 1: on)</p>
      */
     public $Switch;
 
     /**
-     * @var integer <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
+     * @var integer <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
      */
     public $AssetRange;
 
@@ -89,7 +89,7 @@ class VulWhitelist extends AbstractModel
     public $KBId;
 
     /**
-     * @var integer <p>Vulnerability Id</p>
+     * @var integer <p>vulnerability Id</p>
      */
     public $VulId;
 
@@ -97,13 +97,13 @@ class VulWhitelist extends AbstractModel
      * @param integer $Id <p>id</p>
      * @param string $Name <p>Vulnerability name</p>
      * @param string $Remark <p>Remarks.</p>
-     * @param integer $AppId <p>Account</p>
+     * @param integer $AppId <p>Associated account</p>
      * @param array $AssetList <p>Asset list</p>
      * @param string $UpdateTime <p>Update time.</p>
-     * @param integer $Switch <p>Policy switch (0-off, 1-on)</p>
-     * @param integer $AssetRange <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
+     * @param integer $Switch <p>Policy switch (0: off, 1: on)</p>
+     * @param integer $AssetRange <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
      * @param integer $KBId <p>Patch KB id</p>
-     * @param integer $VulId <p>Vulnerability Id</p>
+     * @param integer $VulId <p>vulnerability Id</p>
      */
     function __construct()
     {

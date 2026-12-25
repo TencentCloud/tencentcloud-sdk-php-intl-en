@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCloudTags(array $CloudTags) Set <p>Cloud tag</p>
  * @method integer getTotalCount() Obtain <p>Total.</p>
  * @method void setTotalCount(integer $TotalCount) Set <p>Total.</p>
+ * @method array getProjectIds() Obtain <p>Project ID</p>
+ * @method void setProjectIds(array $ProjectIds) Set <p>Project ID</p>
  */
 class NotifyAssetConfigItem extends AbstractModel
 {
@@ -80,6 +82,11 @@ class NotifyAssetConfigItem extends AbstractModel
     public $TotalCount;
 
     /**
+     * @var array <p>Project ID</p>
+     */
+    public $ProjectIds;
+
+    /**
      * @param string $Module <p>Module name</p>
      * @param string $SubModule <p>Submodule</p>
      * @param integer $AssetRange <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: meaningless</li><li>1: all</li><li>2: selected</li><li>3: by tag</li></ul>
@@ -88,6 +95,7 @@ class NotifyAssetConfigItem extends AbstractModel
      * @param array $TagIds <p>Tag ID</p>
      * @param array $CloudTags <p>Cloud tag</p>
      * @param integer $TotalCount <p>Total.</p>
+     * @param array $ProjectIds <p>Project ID</p>
      */
     function __construct()
     {
@@ -132,6 +140,10 @@ class NotifyAssetConfigItem extends AbstractModel
 
         if (array_key_exists("TotalCount",$param) and $param["TotalCount"] !== null) {
             $this->TotalCount = $param["TotalCount"];
+        }
+
+        if (array_key_exists("ProjectIds",$param) and $param["ProjectIds"] !== null) {
+            $this->ProjectIds = $param["ProjectIds"];
         }
     }
 }

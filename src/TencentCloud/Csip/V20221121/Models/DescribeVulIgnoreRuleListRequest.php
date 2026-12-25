@@ -22,16 +22,16 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method array getFilters() Obtain <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
- * @method void setFilters(array $Filters) Set <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
- * @method integer getLimit() Obtain <p>Page size, default 10, maximum 100</p>
- * @method void setLimit(integer $Limit) Set <p>Page size, default 10, maximum 100</p>
- * @method integer getOffset() Obtain <p>Pagination offset, starting from 0.</p>
- * @method void setOffset(integer $Offset) Set <p>Pagination offset, starting from 0.</p>
- * @method string getOrder() Obtain <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
- * @method void setOrder(string $Order) Set <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
- * @method string getBy() Obtain <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
- * @method void setBy(string $By) Set <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
+ * @method array getFilters() Obtain <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
+ * @method void setFilters(array $Filters) Set <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
+ * @method integer getLimit() Obtain <p>Pagination size. Default: 10. Maximum: 100</p>
+ * @method void setLimit(integer $Limit) Set <p>Pagination size. Default: 10. Maximum: 100</p>
+ * @method integer getOffset() Obtain <p>Pagination offset, starts from 0</p>
+ * @method void setOffset(integer $Offset) Set <p>Pagination offset, starts from 0</p>
+ * @method string getOrder() Obtain <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
+ * @method void setOrder(string $Order) Set <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
+ * @method string getBy() Obtain <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
+ * @method void setBy(string $By) Set <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
  */
 class DescribeVulIgnoreRuleListRequest extends AbstractModel
 {
@@ -41,37 +41,37 @@ class DescribeVulIgnoreRuleListRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var array <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
+     * @var array <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
      */
     public $Filters;
 
     /**
-     * @var integer <p>Page size, default 10, maximum 100</p>
+     * @var integer <p>Pagination size. Default: 10. Maximum: 100</p>
      */
     public $Limit;
 
     /**
-     * @var integer <p>Pagination offset, starting from 0.</p>
+     * @var integer <p>Pagination offset, starts from 0</p>
      */
     public $Offset;
 
     /**
-     * @var string <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
+     * @var string <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
      */
     public $Order;
 
     /**
-     * @var string <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
+     * @var string <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
      */
     public $By;
 
     /**
      * @param array $MemberId <p>Group account member id</p>
-     * @param array $Filters <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
-     * @param integer $Limit <p>Page size, default 10, maximum 100</p>
-     * @param integer $Offset <p>Pagination offset, starting from 0.</p>
-     * @param string $Order <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
-     * @param string $By <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
+     * @param array $Filters <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
+     * @param integer $Limit <p>Pagination size. Default: 10. Maximum: 100</p>
+     * @param integer $Offset <p>Pagination offset, starts from 0</p>
+     * @param string $Order <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
+     * @param string $By <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
      */
     function __construct()
     {

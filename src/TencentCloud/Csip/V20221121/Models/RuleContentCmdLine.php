@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * EDR command-line rule.
  *
- * @method RuleContentProcessInfo getProcess() Obtain <p>Process command line information</p>
- * @method void setProcess(RuleContentProcessInfo $Process) Set <p>Process command line information</p>
- * @method RuleContentProcessInfo getParentProcess() Obtain <p>Command line information of the parent process</p>
- * @method void setParentProcess(RuleContentProcessInfo $ParentProcess) Set <p>Command line information of the parent process</p>
- * @method RuleContentProcessInfo getAncestorProcess() Obtain <p>Command line information of the ancestor process</p>
- * @method void setAncestorProcess(RuleContentProcessInfo $AncestorProcess) Set <p>Command line information of the ancestor process</p>
+ * @method RuleContentProcessInfo getProcess() Obtain <p>Process command-line information.</p>
+ * @method void setProcess(RuleContentProcessInfo $Process) Set <p>Process command-line information.</p>
+ * @method RuleContentProcessInfo getParentProcess() Obtain <p>Parent process command-line information.</p>
+ * @method void setParentProcess(RuleContentProcessInfo $ParentProcess) Set <p>Parent process command-line information.</p>
+ * @method RuleContentProcessInfo getAncestorProcess() Obtain <p>Ancestor process command-line information.</p>
+ * @method void setAncestorProcess(RuleContentProcessInfo $AncestorProcess) Set <p>Ancestor process command-line information.</p>
  */
 class RuleContentCmdLine extends AbstractModel
 {
     /**
-     * @var RuleContentProcessInfo <p>Process command line information</p>
+     * @var RuleContentProcessInfo <p>Process command-line information.</p>
      */
     public $Process;
 
     /**
-     * @var RuleContentProcessInfo <p>Command line information of the parent process</p>
+     * @var RuleContentProcessInfo <p>Parent process command-line information.</p>
      */
     public $ParentProcess;
 
     /**
-     * @var RuleContentProcessInfo <p>Command line information of the ancestor process</p>
+     * @var RuleContentProcessInfo <p>Ancestor process command-line information.</p>
      */
     public $AncestorProcess;
 
     /**
-     * @param RuleContentProcessInfo $Process <p>Process command line information</p>
-     * @param RuleContentProcessInfo $ParentProcess <p>Command line information of the parent process</p>
-     * @param RuleContentProcessInfo $AncestorProcess <p>Command line information of the ancestor process</p>
+     * @param RuleContentProcessInfo $Process <p>Process command-line information.</p>
+     * @param RuleContentProcessInfo $ParentProcess <p>Parent process command-line information.</p>
+     * @param RuleContentProcessInfo $AncestorProcess <p>Ancestor process command-line information.</p>
      */
     function __construct()
     {

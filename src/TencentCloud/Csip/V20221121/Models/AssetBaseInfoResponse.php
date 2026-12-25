@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setVpcId(string $VpcId) Set vpc-id
  * @method string getVpcName() Obtain vpc-name
  * @method void setVpcName(string $VpcName) Set vpc-name
- * @method string getAssetName() Obtain Asset name
- * @method void setAssetName(string $AssetName) Set Asset name
+ * @method string getAssetName() Obtain Asset name.
+ * @method void setAssetName(string $AssetName) Set Asset name.
  * @method string getOs() Obtain Operating system.
  * @method void setOs(string $Os) Set Operating system.
  * @method string getPublicIp() Obtain Public IP address
@@ -34,8 +34,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPrivateIp(string $PrivateIp) Set Private IP address
  * @method string getRegion() Obtain Region.
  * @method void setRegion(string $Region) Set Region.
- * @method string getAssetType() Obtain Asset type
- * @method void setAssetType(string $AssetType) Set Asset type
+ * @method string getAssetType() Obtain Asset type.
+ * @method void setAssetType(string $AssetType) Set Asset type.
  * @method string getAssetId() Obtain Asset ID
  * @method void setAssetId(string $AssetId) Set Asset ID
  * @method integer getAccountNum() Obtain Number of accounts
@@ -92,7 +92,7 @@ class AssetBaseInfoResponse extends AbstractModel
     public $VpcName;
 
     /**
-     * @var string Asset name
+     * @var string Asset name.
      */
     public $AssetName;
 
@@ -117,7 +117,7 @@ class AssetBaseInfoResponse extends AbstractModel
     public $Region;
 
     /**
-     * @var string Asset type
+     * @var string Asset type.
      */
     public $AssetType;
 
@@ -229,12 +229,12 @@ class AssetBaseInfoResponse extends AbstractModel
     /**
      * @param string $VpcId vpc-id
      * @param string $VpcName vpc-name
-     * @param string $AssetName Asset name
+     * @param string $AssetName Asset name.
      * @param string $Os Operating system.
      * @param string $PublicIp Public IP address
      * @param string $PrivateIp Private IP address
      * @param string $Region Region.
-     * @param string $AssetType Asset type
+     * @param string $AssetType Asset type.
      * @param string $AssetId Asset ID
      * @param integer $AccountNum Number of accounts
      * @param integer $PortNum Number of Ports

@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getTriggerId() Obtain <p>Trigger ID.</p>
  * @method void setTriggerId(string $TriggerId) Set <p>Trigger ID.</p>
- * @method integer getTriggerType() Obtain <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
- * @method void setTriggerType(integer $TriggerType) Set <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
+ * @method integer getTriggerType() Obtain <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
+ * @method void setTriggerType(integer $TriggerType) Set <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
  */
 class AiScheduleTriggerInfo extends AbstractModel
 {
@@ -33,13 +33,13 @@ class AiScheduleTriggerInfo extends AbstractModel
     public $TriggerId;
 
     /**
-     * @var integer <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
+     * @var integer <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
      */
     public $TriggerType;
 
     /**
      * @param string $TriggerId <p>Trigger ID.</p>
-     * @param integer $TriggerType <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
+     * @param integer $TriggerType <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
      */
     function __construct()
     {

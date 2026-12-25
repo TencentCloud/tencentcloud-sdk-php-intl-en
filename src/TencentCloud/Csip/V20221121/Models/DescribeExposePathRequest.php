@@ -22,14 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method string getAssetId() Obtain Asset ID
- * @method void setAssetId(string $AssetId) Set Asset ID
- * @method string getIp() Obtain Asset IP
- * @method void setIp(string $Ip) Set Asset IP
- * @method string getDomain() Obtain Asset domain
- * @method void setDomain(string $Domain) Set Asset domain
- * @method string getPort() Obtain Port or port range
- * @method void setPort(string $Port) Set Port or port range
+ * @method string getAssetId() Obtain <p>Asset ID.</p>
+ * @method void setAssetId(string $AssetId) Set <p>Asset ID.</p>
+ * @method string getIp() Obtain <p>Asset IP</p>
+ * @method void setIp(string $Ip) Set <p>Asset IP</p>
+ * @method string getDomain() Obtain <p>Asset Domain</p>
+ * @method void setDomain(string $Domain) Set <p>Asset Domain</p>
+ * @method string getPort() Obtain <p>Port or port range</p>
+ * @method void setPort(string $Port) Set <p>Port or port range</p>
  */
 class DescribeExposePathRequest extends AbstractModel
 {
@@ -39,31 +39,31 @@ class DescribeExposePathRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var string Asset ID
+     * @var string <p>Asset ID.</p>
      */
     public $AssetId;
 
     /**
-     * @var string Asset IP
+     * @var string <p>Asset IP</p>
      */
     public $Ip;
 
     /**
-     * @var string Asset domain
+     * @var string <p>Asset Domain</p>
      */
     public $Domain;
 
     /**
-     * @var string Port or port range
+     * @var string <p>Port or port range</p>
      */
     public $Port;
 
     /**
      * @param array $MemberId <p>Group account member id</p>
-     * @param string $AssetId Asset ID
-     * @param string $Ip Asset IP
-     * @param string $Domain Asset domain
-     * @param string $Port Port or port range
+     * @param string $AssetId <p>Asset ID.</p>
+     * @param string $Ip <p>Asset IP</p>
+     * @param string $Domain <p>Asset Domain</p>
+     * @param string $Port <p>Port or port range</p>
      */
     function __construct()
     {

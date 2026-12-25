@@ -18,14 +18,14 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Host brief information
+ * Brief host information
  *
  * @method string getInstanceID() Obtain Cloud host instance ID
 Parameter format: such as ins-instance
  * @method void setInstanceID(string $InstanceID) Set Cloud host instance ID
 Parameter format: such as ins-instance
- * @method string getQUUID() Obtain Host QUUID (CWP internal unique identifier)
- * @method void setQUUID(string $QUUID) Set Host QUUID (CWP internal unique identifier)
+ * @method string getQUUID() Obtain Host QUUID (unique ID of CWP)
+ * @method void setQUUID(string $QUUID) Set Host QUUID (unique ID of CWP)
  * @method string getUUID() Obtain Host UUID
  * @method void setUUID(string $UUID) Set Host UUID
  * @method string getPublicIP() Obtain Public network IP address
@@ -34,32 +34,32 @@ Parameter format: such as ins-instance
  * @method void setPrivateIP(string $PrivateIP) Set Private IP address
  * @method string getAgentStatus() Obtain CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
  * @method void setAgentStatus(string $AgentStatus) Set CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
  * @method string getInstanceStatus() Obtain CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
  * @method void setInstanceStatus(string $InstanceStatus) Set CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
  * @method string getName() Obtain Host name
  * @method void setName(string $Name) Set Host name
- * @method AccountBriefInfo getAccount() Obtain Account information belonging to
- * @method void setAccount(AccountBriefInfo $Account) Set Account information belonging to
- * @method array getTagItem() Obtain Asset tag list (CSIP internal assets)
- * @method void setTagItem(array $TagItem) Set Asset tag list (CSIP internal assets)
- * @method array getCloudTag() Obtain Tag list on cloud (Tag on cloud asset)
- * @method void setCloudTag(array $CloudTag) Set Tag list on cloud (Tag on cloud asset)
+ * @method AccountBriefInfo getAccount() Obtain Account information
+ * @method void setAccount(AccountBriefInfo $Account) Set Account information
+ * @method array getTagItem() Obtain List of asset tags (internal CSIP asset tags)
+ * @method void setTagItem(array $TagItem) Set List of asset tags (internal CSIP asset tags)
+ * @method array getCloudTag() Obtain Tag list on the cloud (cloud asset tag)
+ * @method void setCloudTag(array $CloudTag) Set Tag list on the cloud (cloud asset tag)
  */
 class HostBriefInfo extends AbstractModel
 {
@@ -70,7 +70,7 @@ Parameter format: such as ins-instance
     public $InstanceID;
 
     /**
-     * @var string Host QUUID (CWP internal unique identifier)
+     * @var string Host QUUID (unique ID of CWP)
      */
     public $QUUID;
 
@@ -92,9 +92,9 @@ Parameter format: such as ins-instance
     /**
      * @var string CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
      */
     public $AgentStatus;
 
@@ -102,7 +102,7 @@ UNINSTALLED: Not installed
      * @var string CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
      */
     public $InstanceStatus;
@@ -113,41 +113,41 @@ UNKNOWN: unknown
     public $Name;
 
     /**
-     * @var AccountBriefInfo Account information belonging to
+     * @var AccountBriefInfo Account information
      */
     public $Account;
 
     /**
-     * @var array Asset tag list (CSIP internal assets)
+     * @var array List of asset tags (internal CSIP asset tags)
      */
     public $TagItem;
 
     /**
-     * @var array Tag list on cloud (Tag on cloud asset)
+     * @var array Tag list on the cloud (cloud asset tag)
      */
     public $CloudTag;
 
     /**
      * @param string $InstanceID Cloud host instance ID
 Parameter format: such as ins-instance
-     * @param string $QUUID Host QUUID (CWP internal unique identifier)
+     * @param string $QUUID Host QUUID (unique ID of CWP)
      * @param string $UUID Host UUID
      * @param string $PublicIP Public network IP address
      * @param string $PrivateIP Private IP address
      * @param string $AgentStatus CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
      * @param string $InstanceStatus CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
      * @param string $Name Host name
-     * @param AccountBriefInfo $Account Account information belonging to
-     * @param array $TagItem Asset tag list (CSIP internal assets)
-     * @param array $CloudTag Tag list on cloud (Tag on cloud asset)
+     * @param AccountBriefInfo $Account Account information
+     * @param array $TagItem List of asset tags (internal CSIP asset tags)
+     * @param array $CloudTag Tag list on the cloud (cloud asset tag)
      */
     function __construct()
     {

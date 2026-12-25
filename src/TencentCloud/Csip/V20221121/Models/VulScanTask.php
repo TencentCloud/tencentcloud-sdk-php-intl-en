@@ -24,34 +24,34 @@ use TencentCloud\Common\AbstractModel;
  * @method void setId(integer $Id) Set <p>Task ID.</p>
  * @method string getJobId() Obtain <p>Task ID.</p>
  * @method void setJobId(string $JobId) Set <p>Task ID.</p>
- * @method integer getAppId() Obtain <p>Associated user appid of the task</p>
- * @method void setAppId(integer $AppId) Set <p>Associated user appid of the task</p>
- * @method integer getTaskType() Obtain <p>Task type</p><p>Enumeration value:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
- * @method void setTaskType(integer $TaskType) Set <p>Task type</p><p>Enumeration value:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
- * @method array getVulCategory() Obtain <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
- * @method void setVulCategory(array $VulCategory) Set <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+ * @method integer getAppId() Obtain <p>appid of the task's associated user</p>
+ * @method void setAppId(integer $AppId) Set <p>appid of the task's associated user</p>
+ * @method integer getTaskType() Obtain <p>Task type</p><p>Enumeration values:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
+ * @method void setTaskType(integer $TaskType) Set <p>Task type</p><p>Enumeration values:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
+ * @method array getVulCategory() Obtain <p>Vulnerability classification</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+ * @method void setVulCategory(array $VulCategory) Set <p>Vulnerability classification</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
  * @method array getVulName() Obtain <p>Vulnerability name</p>
  * @method void setVulName(array $VulName) Set <p>Vulnerability name</p>
- * @method array getKbName() Obtain <p>kb name.</p>
- * @method void setKbName(array $KbName) Set <p>kb name.</p>
- * @method integer getEmergency() Obtain <p>Whether an emergency vulnerability</p><p>Enumeration value:</p><ul><li>0: No</li><li>1: Yes</li></ul>
- * @method void setEmergency(integer $Emergency) Set <p>Whether an emergency vulnerability</p><p>Enumeration value:</p><ul><li>0: No</li><li>1: Yes</li></ul>
+ * @method array getKbName() Obtain <p>kb name</p>
+ * @method void setKbName(array $KbName) Set <p>kb name</p>
+ * @method integer getEmergency() Obtain <p>Whether it is an urgent vulnerability</p><p>Enumeration values:</p><ul><li>0: no</li><li>1: yes</li></ul>
+ * @method void setEmergency(integer $Emergency) Set <p>Whether it is an urgent vulnerability</p><p>Enumeration values:</p><ul><li>0: no</li><li>1: yes</li></ul>
  * @method integer getAccount() Obtain <p>Number of accounts to scan (0: all accounts, others: number of accounts)</p>
  * @method void setAccount(integer $Account) Set <p>Number of accounts to scan (0: all accounts, others: number of accounts)</p>
  * @method string getStartTime() Obtain <p>Scan start time</p>
  * @method void setStartTime(string $StartTime) Set <p>Scan start time</p>
  * @method string getEndTime() Obtain <p>Scan end time</p>
  * @method void setEndTime(string $EndTime) Set <p>Scan end time</p>
- * @method string getStatus() Obtain <p>Scan status (INITIALIZING: Initialization, SCANNING: Scanning, SUCCESS: Scan successful, TOTAL_FAIL: Total scan failure)</p><p>Enumeration value:</p><ul><li>STOPPED: Stopped</li></ul>
- * @method void setStatus(string $Status) Set <p>Scan status (INITIALIZING: Initialization, SCANNING: Scanning, SUCCESS: Scan successful, TOTAL_FAIL: Total scan failure)</p><p>Enumeration value:</p><ul><li>STOPPED: Stopped</li></ul>
- * @method array getLevel() Obtain <p>Vulnerability threat level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
- * @method void setLevel(array $Level) Set <p>Vulnerability threat level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
- * @method array getMethod() Obtain <p>Scanning method</p><p>Enumeration value:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison+POC detection</li></ul>
- * @method void setMethod(array $Method) Set <p>Scanning method</p><p>Enumeration value:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison+POC detection</li></ul>
+ * @method string getStatus() Obtain <p>Scan status (INITIALIZING: initialization, SCANNING: scanning, SUCCESS: scan successful, TOTAL_FAIL: total scan failure)</p><p>Enumeration values:</p><ul><li>STOPPED: stopped</li></ul>
+ * @method void setStatus(string $Status) Set <p>Scan status (INITIALIZING: initialization, SCANNING: scanning, SUCCESS: scan successful, TOTAL_FAIL: total scan failure)</p><p>Enumeration values:</p><ul><li>STOPPED: stopped</li></ul>
+ * @method array getLevel() Obtain <p>Vulnerability threat level</p><p>Enumeration values:</p><ul><li>LOW: low risk</li><li>MEDIUM: medium risk</li><li>HIGH: high risk</li><li>CRITICAL: critical</li></ul>
+ * @method void setLevel(array $Level) Set <p>Vulnerability threat level</p><p>Enumeration values:</p><ul><li>LOW: low risk</li><li>MEDIUM: medium risk</li><li>HIGH: high risk</li><li>CRITICAL: critical</li></ul>
+ * @method array getMethod() Obtain <p>Scan mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison + POC detection</li></ul>
+ * @method void setMethod(array $Method) Set <p>Scan mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison + POC detection</li></ul>
  * @method array getAssetList() Obtain <p>Asset list</p>
  * @method void setAssetList(array $AssetList) Set <p>Asset list</p>
- * @method integer getAssetRange() Obtain <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Selected excluded assets</li></ul>
- * @method void setAssetRange(integer $AssetRange) Set <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Selected excluded assets</li></ul>
+ * @method integer getAssetRange() Obtain <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: ALL</li><li>1: Custom assets</li><li>2: Custom Excluded</li></ul>
+ * @method void setAssetRange(integer $AssetRange) Set <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: ALL</li><li>1: Custom assets</li><li>2: Custom Excluded</li></ul>
  */
 class VulScanTask extends AbstractModel
 {
@@ -66,17 +66,17 @@ class VulScanTask extends AbstractModel
     public $JobId;
 
     /**
-     * @var integer <p>Associated user appid of the task</p>
+     * @var integer <p>appid of the task's associated user</p>
      */
     public $AppId;
 
     /**
-     * @var integer <p>Task type</p><p>Enumeration value:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
+     * @var integer <p>Task type</p><p>Enumeration values:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
      */
     public $TaskType;
 
     /**
-     * @var array <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+     * @var array <p>Vulnerability classification</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
      */
     public $VulCategory;
 
@@ -86,12 +86,12 @@ class VulScanTask extends AbstractModel
     public $VulName;
 
     /**
-     * @var array <p>kb name.</p>
+     * @var array <p>kb name</p>
      */
     public $KbName;
 
     /**
-     * @var integer <p>Whether an emergency vulnerability</p><p>Enumeration value:</p><ul><li>0: No</li><li>1: Yes</li></ul>
+     * @var integer <p>Whether it is an urgent vulnerability</p><p>Enumeration values:</p><ul><li>0: no</li><li>1: yes</li></ul>
      */
     public $Emergency;
 
@@ -111,17 +111,17 @@ class VulScanTask extends AbstractModel
     public $EndTime;
 
     /**
-     * @var string <p>Scan status (INITIALIZING: Initialization, SCANNING: Scanning, SUCCESS: Scan successful, TOTAL_FAIL: Total scan failure)</p><p>Enumeration value:</p><ul><li>STOPPED: Stopped</li></ul>
+     * @var string <p>Scan status (INITIALIZING: initialization, SCANNING: scanning, SUCCESS: scan successful, TOTAL_FAIL: total scan failure)</p><p>Enumeration values:</p><ul><li>STOPPED: stopped</li></ul>
      */
     public $Status;
 
     /**
-     * @var array <p>Vulnerability threat level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
+     * @var array <p>Vulnerability threat level</p><p>Enumeration values:</p><ul><li>LOW: low risk</li><li>MEDIUM: medium risk</li><li>HIGH: high risk</li><li>CRITICAL: critical</li></ul>
      */
     public $Level;
 
     /**
-     * @var array <p>Scanning method</p><p>Enumeration value:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison+POC detection</li></ul>
+     * @var array <p>Scan mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison + POC detection</li></ul>
      */
     public $Method;
 
@@ -131,27 +131,27 @@ class VulScanTask extends AbstractModel
     public $AssetList;
 
     /**
-     * @var integer <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Selected excluded assets</li></ul>
+     * @var integer <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: ALL</li><li>1: Custom assets</li><li>2: Custom Excluded</li></ul>
      */
     public $AssetRange;
 
     /**
      * @param integer $Id <p>Task ID.</p>
      * @param string $JobId <p>Task ID.</p>
-     * @param integer $AppId <p>Associated user appid of the task</p>
-     * @param integer $TaskType <p>Task type</p><p>Enumeration value:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
-     * @param array $VulCategory <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+     * @param integer $AppId <p>appid of the task's associated user</p>
+     * @param integer $TaskType <p>Task type</p><p>Enumeration values:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
+     * @param array $VulCategory <p>Vulnerability classification</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
      * @param array $VulName <p>Vulnerability name</p>
-     * @param array $KbName <p>kb name.</p>
-     * @param integer $Emergency <p>Whether an emergency vulnerability</p><p>Enumeration value:</p><ul><li>0: No</li><li>1: Yes</li></ul>
+     * @param array $KbName <p>kb name</p>
+     * @param integer $Emergency <p>Whether it is an urgent vulnerability</p><p>Enumeration values:</p><ul><li>0: no</li><li>1: yes</li></ul>
      * @param integer $Account <p>Number of accounts to scan (0: all accounts, others: number of accounts)</p>
      * @param string $StartTime <p>Scan start time</p>
      * @param string $EndTime <p>Scan end time</p>
-     * @param string $Status <p>Scan status (INITIALIZING: Initialization, SCANNING: Scanning, SUCCESS: Scan successful, TOTAL_FAIL: Total scan failure)</p><p>Enumeration value:</p><ul><li>STOPPED: Stopped</li></ul>
-     * @param array $Level <p>Vulnerability threat level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
-     * @param array $Method <p>Scanning method</p><p>Enumeration value:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison+POC detection</li></ul>
+     * @param string $Status <p>Scan status (INITIALIZING: initialization, SCANNING: scanning, SUCCESS: scan successful, TOTAL_FAIL: total scan failure)</p><p>Enumeration values:</p><ul><li>STOPPED: stopped</li></ul>
+     * @param array $Level <p>Vulnerability threat level</p><p>Enumeration values:</p><ul><li>LOW: low risk</li><li>MEDIUM: medium risk</li><li>HIGH: high risk</li><li>CRITICAL: critical</li></ul>
+     * @param array $Method <p>Scan mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison + POC detection</li></ul>
      * @param array $AssetList <p>Asset list</p>
-     * @param integer $AssetRange <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Selected excluded assets</li></ul>
+     * @param integer $AssetRange <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: ALL</li><li>1: Custom assets</li><li>2: Custom Excluded</li></ul>
      */
     function __construct()
     {

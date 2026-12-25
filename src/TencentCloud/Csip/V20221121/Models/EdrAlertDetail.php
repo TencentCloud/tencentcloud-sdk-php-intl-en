@@ -18,124 +18,128 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * EDR alert details (including content JSON and asset/intelligence enrichment fields)
+ * EDR alert details (including content JSON + asset/intelligence enrichment fields)
  *
  * @method integer getId() Obtain <p>Primary key ID</p>
  * @method void setId(integer $Id) Set <p>Primary key ID</p>
  * @method integer getAppId() Obtain <p>Tenant ID</p>
  * @method void setAppId(integer $AppId) Set <p>Tenant ID</p>
- * @method string getAlertId() Obtain <p>Alarm unique ID</p>
- * @method void setAlertId(string $AlertId) Set <p>Alarm unique ID</p>
- * @method string getAlertCategory() Obtain <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
- * @method void setAlertCategory(string $AlertCategory) Set <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
- * @method string getAlertSubType() Obtain <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
- * @method void setAlertSubType(string $AlertSubType) Set <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
+ * @method string getAlertId() Obtain <p>Unique alert ID</p>
+ * @method void setAlertId(string $AlertId) Set <p>Unique alert ID</p>
+ * @method string getAlertCategory() Obtain <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+ * @method void setAlertCategory(string $AlertCategory) Set <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+ * @method string getAlertSubType() Obtain <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
+ * @method void setAlertSubType(string $AlertSubType) Set <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
  * @method string getRuleId() Obtain <p>Associated rule ID</p>
  * @method void setRuleId(string $RuleId) Set <p>Associated rule ID</p>
- * @method integer getRuleType() Obtain <p>Rule type: 0 - system rule; 1 - user-customized</p>
- * @method void setRuleType(integer $RuleType) Set <p>Rule type: 0 - system rule; 1 - user-customized</p>
- * @method string getLevel() Obtain <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
- * @method void setLevel(string $Level) Set <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
- * @method string getStatus() Obtain <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
- * @method void setStatus(string $Status) Set <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
- * @method string getAttackStage() Obtain <p>ATT&amp;CK attack stages</p>
- * @method void setAttackStage(string $AttackStage) Set <p>ATT&amp;CK attack stages</p>
- * @method string getDetectMode() Obtain <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
- * @method void setDetectMode(string $DetectMode) Set <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
+ * @method integer getRuleType() Obtain <p>Rule type: 0 - system rule, 1 - user-defined</p>
+ * @method void setRuleType(integer $RuleType) Set <p>Rule type: 0 - system rule, 1 - user-defined</p>
+ * @method string getLevel() Obtain <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+ * @method void setLevel(string $Level) Set <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+ * @method string getStatus() Obtain <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+ * @method void setStatus(string $Status) Set <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+ * @method string getAttackStage() Obtain <p>ATT&amp;CK attack phase</p>
+ * @method void setAttackStage(string $AttackStage) Set <p>ATT&amp;CK attack phase</p>
+ * @method string getDetectMode() Obtain <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
+ * @method void setDetectMode(string $DetectMode) Set <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
  * @method string getInstanceId() Obtain <p>Instance ID.</p>
  * @method void setInstanceId(string $InstanceId) Set <p>Instance ID.</p>
  * @method string getQuuid() Obtain <p>Host UUID</p>
  * @method void setQuuid(string $Quuid) Set <p>Host UUID</p>
- * @method integer getEventCount() Obtain <p>Number of aggregations</p>
- * @method void setEventCount(integer $EventCount) Set <p>Number of aggregations</p>
- * @method integer getIsProVersion() Obtain <p>Whether it is a paid edition</p>
- * @method void setIsProVersion(integer $IsProVersion) Set <p>Whether it is a paid edition</p>
- * @method string getAlertSource() Obtain <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
- * @method void setAlertSource(string $AlertSource) Set <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
- * @method string getImageId() Obtain <p>Container image ID (reserved field, always an empty string).</p>
- * @method void setImageId(string $ImageId) Set <p>Container image ID (reserved field, always an empty string).</p>
+ * @method integer getEventCount() Obtain <p>Number of aggregated events</p>
+ * @method void setEventCount(integer $EventCount) Set <p>Number of aggregated events</p>
+ * @method integer getIsProVersion() Obtain <p>Whether it is the paid edition</p>
+ * @method void setIsProVersion(integer $IsProVersion) Set <p>Whether it is the paid edition</p>
+ * @method string getAlertSource() Obtain <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
+ * @method void setAlertSource(string $AlertSource) Set <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
+ * @method string getImageId() Obtain <p>Container image ID (reserved field, always an empty string)</p>
+ * @method void setImageId(string $ImageId) Set <p>Container image ID (reserved field, always an empty string)</p>
  * @method string getContainerId() Obtain <p>Container ID (reserved field, always an empty string)</p>
  * @method void setContainerId(string $ContainerId) Set <p>Container ID (reserved field, always an empty string)</p>
  * @method string getClusterId() Obtain <p>Cluster ID (reserved field, always an empty string)</p>
  * @method void setClusterId(string $ClusterId) Set <p>Cluster ID (reserved field, always an empty string)</p>
  * @method string getFirstDetectTime() Obtain <p>First discovery time</p>
  * @method void setFirstDetectTime(string $FirstDetectTime) Set <p>First discovery time</p>
- * @method string getLatestDetectTime() Obtain <p>Most recent discovery time</p>
- * @method void setLatestDetectTime(string $LatestDetectTime) Set <p>Most recent discovery time</p>
+ * @method string getLatestDetectTime() Obtain <p>Latest discovery time</p>
+ * @method void setLatestDetectTime(string $LatestDetectTime) Set <p>Latest discovery time</p>
  * @method string getRuleName() Obtain <p>Rule name (rule enrichment)</p>
  * @method void setRuleName(string $RuleName) Set <p>Rule name (rule enrichment)</p>
  * @method string getContentType() Obtain <p>Content type: md5/cmdline/dns/ip_inbound/ip_outbound/custom_file/process_network</p>
  * @method void setContentType(string $ContentType) Set <p>Content type: md5/cmdline/dns/ip_inbound/ip_outbound/custom_file/process_network</p>
  * @method string getInstanceName() Obtain <p>Instance name (asset enrichment)</p>
  * @method void setInstanceName(string $InstanceName) Set <p>Instance name (asset enrichment)</p>
- * @method string getPublicIp() Obtain <p>Public IP address (asset enrichment)</p>
- * @method void setPublicIp(string $PublicIp) Set <p>Public IP address (asset enrichment)</p>
- * @method string getPrivateIp() Obtain <p>Private IP address (asset enrichment)</p>
- * @method void setPrivateIp(string $PrivateIp) Set <p>Private IP address (asset enrichment)</p>
- * @method string getContent() Obtain <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
- * @method void setContent(string $Content) Set <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
- * @method string getAlertName() Obtain <p>Alarm name (Chinese and English name of the sub-type)</p>
- * @method void setAlertName(string $AlertName) Set <p>Alarm name (Chinese and English name of the sub-type)</p>
- * @method array getCSIPTags() Obtain <p>Security center tag</p>
- * @method void setCSIPTags(array $CSIPTags) Set <p>Security center tag</p>
- * @method string getHarmDesc() Obtain <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
- * @method void setHarmDesc(string $HarmDesc) Set <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
- * @method string getSuggestScheme() Obtain <p>Repair advice (unified field)</p>
- * @method void setSuggestScheme(string $SuggestScheme) Set <p>Repair advice (unified field)</p>
+ * @method string getPublicIp() Obtain <p>Public IP (asset enrichment)</p>
+ * @method void setPublicIp(string $PublicIp) Set <p>Public IP (asset enrichment)</p>
+ * @method string getPrivateIp() Obtain <p>Private IP (asset enrichment)</p>
+ * @method void setPrivateIp(string $PrivateIp) Set <p>Private IP (asset enrichment)</p>
+ * @method string getContent() Obtain <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
+ * @method void setContent(string $Content) Set <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
+ * @method string getAlertName() Obtain <p>Alert name (Chinese and English names of the subtype)</p>
+ * @method void setAlertName(string $AlertName) Set <p>Alert name (Chinese and English names of the subtype)</p>
+ * @method array getCSIPTags() Obtain <p>Security Center tag</p>
+ * @method void setCSIPTags(array $CSIPTags) Set <p>Security Center tag</p>
+ * @method string getHarmDesc() Obtain <p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
+ * @method void setHarmDesc(string $HarmDesc) Set <p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
+ * @method string getSuggestScheme() Obtain <p>Repair suggestion (unified field)</p>
+ * @method void setSuggestScheme(string $SuggestScheme) Set <p>Repair suggestion (unified field)</p>
  * @method string getHarmDescSource() Obtain <p>Data source: vuldb/vdc/intel/default</p>
  * @method void setHarmDescSource(string $HarmDescSource) Set <p>Data source: vuldb/vdc/intel/default</p>
- * @method array getThreatTags() Obtain <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
- * @method void setThreatTags(array $ThreatTags) Set <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
- * @method string getBashCmdDecoded() Obtain <p>Base64-decoded command (unique to high-risk command sub-type)</p>
- * @method void setBashCmdDecoded(string $BashCmdDecoded) Set <p>Base64-decoded command (unique to high-risk command sub-type)</p>
- * @method string getNetVulName() Obtain <p>Vulnerability name (unique to network attack sub-type)</p>
- * @method void setNetVulName(string $NetVulName) Set <p>Vulnerability name (unique to network attack sub-type)</p>
- * @method string getNetCVEId() Obtain <p>CVE ID (unique to network attack sub-type)</p>
- * @method void setNetCVEId(string $NetCVEId) Set <p>CVE ID (unique to network attack sub-type)</p>
- * @method string getNetAbnormalAction() Obtain <p>Exception behavior (unique to network attack sub-type)</p>
- * @method void setNetAbnormalAction(string $NetAbnormalAction) Set <p>Exception behavior (unique to network attack sub-type)</p>
- * @method IPIntelInfo getIPIntel() Obtain <p>IP intelligence information (do not return if empty)</p>
- * @method void setIPIntel(IPIntelInfo $IPIntel) Set <p>IP intelligence information (do not return if empty)</p>
- * @method string getMultiBehaviorDetectionMode() Obtain <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
- * @method void setMultiBehaviorDetectionMode(string $MultiBehaviorDetectionMode) Set <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
- * @method string getSourceDesc() Obtain <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
- * @method void setSourceDesc(string $SourceDesc) Set <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
- * @method string getModifyTime() Obtain <p>Time parameter format to process: 2026-05-26 19:45:48</p>
- * @method void setModifyTime(string $ModifyTime) Set <p>Time parameter format to process: 2026-05-26 19:45:48</p>
- * @method string getIntelSource() Obtain <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
- * @method void setIntelSource(string $IntelSource) Set <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
- * @method string getVerdict() Obtain <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
- * @method void setVerdict(string $Verdict) Set <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
+ * @method array getThreatTags() Obtain <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
+ * @method void setThreatTags(array $ThreatTags) Set <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
+ * @method string getBashCmdDecoded() Obtain <p>Base64-decoded command (unique to the high-risk command subtype)</p>
+ * @method void setBashCmdDecoded(string $BashCmdDecoded) Set <p>Base64-decoded command (unique to the high-risk command subtype)</p>
+ * @method string getNetVulName() Obtain <p>Vulnerability name (unique to the network attack subtype)</p>
+ * @method void setNetVulName(string $NetVulName) Set <p>Vulnerability name (unique to the network attack subtype)</p>
+ * @method string getNetCVEId() Obtain <p>CVE number (unique to the network attack subtype)</p>
+ * @method void setNetCVEId(string $NetCVEId) Set <p>CVE number (unique to the network attack subtype)</p>
+ * @method string getNetAbnormalAction() Obtain <p>Abnormal behavior (unique to the network attack subtype)</p>
+ * @method void setNetAbnormalAction(string $NetAbnormalAction) Set <p>Abnormal behavior (unique to the network attack subtype)</p>
+ * @method IPIntelInfo getIPIntel() Obtain <p>IP intelligence information (not returned if empty)</p>
+ * @method void setIPIntel(IPIntelInfo $IPIntel) Set <p>IP intelligence information (not returned if empty)</p>
+ * @method string getMultiBehaviorDetectionMode() Obtain <p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
+ * @method void setMultiBehaviorDetectionMode(string $MultiBehaviorDetectionMode) Set <p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
+ * @method string getSourceDesc() Obtain <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
+ * @method void setSourceDesc(string $SourceDesc) Set <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
+ * @method string getModifyTime() Obtain <p>Processing time parameter format: 2026-05-26 19:45:48</p>
+ * @method void setModifyTime(string $ModifyTime) Set <p>Processing time parameter format: 2026-05-26 19:45:48</p>
+ * @method string getIntelSource() Obtain <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
+ * @method void setIntelSource(string $IntelSource) Set <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
+ * @method string getVerdict() Obtain <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
+ * @method void setVerdict(string $Verdict) Set <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
  * @method string getVerdictBasis() Obtain <p>Analysis basis</p>
  * @method void setVerdictBasis(string $VerdictBasis) Set <p>Analysis basis</p>
  * @method string getVirusName() Obtain <p>Virus name</p>
  * @method void setVirusName(string $VirusName) Set <p>Virus name</p>
  * @method string getVirusFamily() Obtain <p>Virus family</p>
  * @method void setVirusFamily(string $VirusFamily) Set <p>Virus family</p>
- * @method string getNetResponsePayload() Obtain <p>NetResponsePayload response packet (base64 encoded string)</p>
- * @method void setNetResponsePayload(string $NetResponsePayload) Set <p>NetResponsePayload response packet (base64 encoded string)</p>
- * @method string getNetSvcPs() Obtain <p>Service process information (JSON string after base64 encoding)</p>
- * @method void setNetSvcPs(string $NetSvcPs) Set <p>Service process information (JSON string after base64 encoding)</p>
+ * @method string getNetResponsePayload() Obtain <p>NetResponsePayload response packet (Base64-encoded string)</p>
+ * @method void setNetResponsePayload(string $NetResponsePayload) Set <p>NetResponsePayload response packet (Base64-encoded string)</p>
+ * @method string getNetSvcPs() Obtain <p>Service process information (Base64-encoded JSON string)</p>
+ * @method void setNetSvcPs(string $NetSvcPs) Set <p>Service process information (Base64-encoded JSON string)</p>
  * @method string getContainerName() Obtain <p>Container name</p>
  * @method void setContainerName(string $ContainerName) Set <p>Container name</p>
  * @method string getImageName() Obtain <p>Container image name</p>
  * @method void setImageName(string $ImageName) Set <p>Container image name</p>
  * @method string getClusterName() Obtain <p>Cluster name.</p>
  * @method void setClusterName(string $ClusterName) Set <p>Cluster name.</p>
- * @method string getRunStatus() Obtain <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
- * @method void setRunStatus(string $RunStatus) Set <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
- * @method string getPodName() Obtain <p>POD Name</p>
- * @method void setPodName(string $PodName) Set <p>POD Name</p>
+ * @method string getRunStatus() Obtain <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
+ * @method void setRunStatus(string $RunStatus) Set <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
+ * @method string getPodName() Obtain <p>POD name</p>
+ * @method void setPodName(string $PodName) Set <p>POD name</p>
  * @method string getPodIp() Obtain <p>POD IP</p>
  * @method void setPodIp(string $PodIp) Set <p>POD IP</p>
  * @method string getNamespace() Obtain <p>Namespace.</p>
  * @method void setNamespace(string $Namespace) Set <p>Namespace.</p>
  * @method string getPodWorkloadType() Obtain <p>POD workload type</p>
  * @method void setPodWorkloadType(string $PodWorkloadType) Set <p>POD workload type</p>
- * @method string getClusterCaMD5() Obtain <p>Cluster ca cert md5</p>
- * @method void setClusterCaMD5(string $ClusterCaMD5) Set <p>Cluster ca cert md5</p>
- * @method string getPodUniqueId() Obtain <p>POD Unique id</p>
- * @method void setPodUniqueId(string $PodUniqueId) Set <p>POD Unique id</p>
+ * @method string getClusterCaMD5() Obtain <p>md5 of the cluster ca certificate</p>
+ * @method void setClusterCaMD5(string $ClusterCaMD5) Set <p>md5 of the cluster ca certificate</p>
+ * @method string getPodUniqueId() Obtain <p>Unique POD id</p>
+ * @method void setPodUniqueId(string $PodUniqueId) Set <p>Unique POD id</p>
+ * @method string getRaspAttackType() Obtain <p>Name of the application vulnerability/attack type</p>
+ * @method void setRaspAttackType(string $RaspAttackType) Set <p>Name of the application vulnerability/attack type</p>
+ * @method string getMemshellTypeName() Obtain <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
+ * @method void setMemshellTypeName(string $MemshellTypeName) Set <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
  */
 class EdrAlertDetail extends AbstractModel
 {
@@ -150,17 +154,17 @@ class EdrAlertDetail extends AbstractModel
     public $AppId;
 
     /**
-     * @var string <p>Alarm unique ID</p>
+     * @var string <p>Unique alert ID</p>
      */
     public $AlertId;
 
     /**
-     * @var string <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+     * @var string <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
      */
     public $AlertCategory;
 
     /**
-     * @var string <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
+     * @var string <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
      */
     public $AlertSubType;
 
@@ -170,27 +174,27 @@ class EdrAlertDetail extends AbstractModel
     public $RuleId;
 
     /**
-     * @var integer <p>Rule type: 0 - system rule; 1 - user-customized</p>
+     * @var integer <p>Rule type: 0 - system rule, 1 - user-defined</p>
      */
     public $RuleType;
 
     /**
-     * @var string <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+     * @var string <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
      */
     public $Level;
 
     /**
-     * @var string <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+     * @var string <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
      */
     public $Status;
 
     /**
-     * @var string <p>ATT&amp;CK attack stages</p>
+     * @var string <p>ATT&amp;CK attack phase</p>
      */
     public $AttackStage;
 
     /**
-     * @var string <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
+     * @var string <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
      */
     public $DetectMode;
 
@@ -205,22 +209,22 @@ class EdrAlertDetail extends AbstractModel
     public $Quuid;
 
     /**
-     * @var integer <p>Number of aggregations</p>
+     * @var integer <p>Number of aggregated events</p>
      */
     public $EventCount;
 
     /**
-     * @var integer <p>Whether it is a paid edition</p>
+     * @var integer <p>Whether it is the paid edition</p>
      */
     public $IsProVersion;
 
     /**
-     * @var string <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
+     * @var string <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
      */
     public $AlertSource;
 
     /**
-     * @var string <p>Container image ID (reserved field, always an empty string).</p>
+     * @var string <p>Container image ID (reserved field, always an empty string)</p>
      */
     public $ImageId;
 
@@ -240,7 +244,7 @@ class EdrAlertDetail extends AbstractModel
     public $FirstDetectTime;
 
     /**
-     * @var string <p>Most recent discovery time</p>
+     * @var string <p>Latest discovery time</p>
      */
     public $LatestDetectTime;
 
@@ -260,37 +264,37 @@ class EdrAlertDetail extends AbstractModel
     public $InstanceName;
 
     /**
-     * @var string <p>Public IP address (asset enrichment)</p>
+     * @var string <p>Public IP (asset enrichment)</p>
      */
     public $PublicIp;
 
     /**
-     * @var string <p>Private IP address (asset enrichment)</p>
+     * @var string <p>Private IP (asset enrichment)</p>
      */
     public $PrivateIp;
 
     /**
-     * @var string <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
+     * @var string <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
      */
     public $Content;
 
     /**
-     * @var string <p>Alarm name (Chinese and English name of the sub-type)</p>
+     * @var string <p>Alert name (Chinese and English names of the subtype)</p>
      */
     public $AlertName;
 
     /**
-     * @var array <p>Security center tag</p>
+     * @var array <p>Security Center tag</p>
      */
     public $CSIPTags;
 
     /**
-     * @var string <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
+     * @var string <p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
      */
     public $HarmDesc;
 
     /**
-     * @var string <p>Repair advice (unified field)</p>
+     * @var string <p>Repair suggestion (unified field)</p>
      */
     public $SuggestScheme;
 
@@ -300,57 +304,57 @@ class EdrAlertDetail extends AbstractModel
     public $HarmDescSource;
 
     /**
-     * @var array <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
+     * @var array <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
      */
     public $ThreatTags;
 
     /**
-     * @var string <p>Base64-decoded command (unique to high-risk command sub-type)</p>
+     * @var string <p>Base64-decoded command (unique to the high-risk command subtype)</p>
      */
     public $BashCmdDecoded;
 
     /**
-     * @var string <p>Vulnerability name (unique to network attack sub-type)</p>
+     * @var string <p>Vulnerability name (unique to the network attack subtype)</p>
      */
     public $NetVulName;
 
     /**
-     * @var string <p>CVE ID (unique to network attack sub-type)</p>
+     * @var string <p>CVE number (unique to the network attack subtype)</p>
      */
     public $NetCVEId;
 
     /**
-     * @var string <p>Exception behavior (unique to network attack sub-type)</p>
+     * @var string <p>Abnormal behavior (unique to the network attack subtype)</p>
      */
     public $NetAbnormalAction;
 
     /**
-     * @var IPIntelInfo <p>IP intelligence information (do not return if empty)</p>
+     * @var IPIntelInfo <p>IP intelligence information (not returned if empty)</p>
      */
     public $IPIntel;
 
     /**
-     * @var string <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
+     * @var string <p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
      */
     public $MultiBehaviorDetectionMode;
 
     /**
-     * @var string <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
+     * @var string <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
      */
     public $SourceDesc;
 
     /**
-     * @var string <p>Time parameter format to process: 2026-05-26 19:45:48</p>
+     * @var string <p>Processing time parameter format: 2026-05-26 19:45:48</p>
      */
     public $ModifyTime;
 
     /**
-     * @var string <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
+     * @var string <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
      */
     public $IntelSource;
 
     /**
-     * @var string <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
+     * @var string <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
      */
     public $Verdict;
 
@@ -370,12 +374,12 @@ class EdrAlertDetail extends AbstractModel
     public $VirusFamily;
 
     /**
-     * @var string <p>NetResponsePayload response packet (base64 encoded string)</p>
+     * @var string <p>NetResponsePayload response packet (Base64-encoded string)</p>
      */
     public $NetResponsePayload;
 
     /**
-     * @var string <p>Service process information (JSON string after base64 encoding)</p>
+     * @var string <p>Service process information (Base64-encoded JSON string)</p>
      */
     public $NetSvcPs;
 
@@ -395,12 +399,12 @@ class EdrAlertDetail extends AbstractModel
     public $ClusterName;
 
     /**
-     * @var string <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
+     * @var string <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
      */
     public $RunStatus;
 
     /**
-     * @var string <p>POD Name</p>
+     * @var string <p>POD name</p>
      */
     public $PodName;
 
@@ -420,74 +424,86 @@ class EdrAlertDetail extends AbstractModel
     public $PodWorkloadType;
 
     /**
-     * @var string <p>Cluster ca cert md5</p>
+     * @var string <p>md5 of the cluster ca certificate</p>
      */
     public $ClusterCaMD5;
 
     /**
-     * @var string <p>POD Unique id</p>
+     * @var string <p>Unique POD id</p>
      */
     public $PodUniqueId;
 
     /**
+     * @var string <p>Name of the application vulnerability/attack type</p>
+     */
+    public $RaspAttackType;
+
+    /**
+     * @var string <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
+     */
+    public $MemshellTypeName;
+
+    /**
      * @param integer $Id <p>Primary key ID</p>
      * @param integer $AppId <p>Tenant ID</p>
-     * @param string $AlertId <p>Alarm unique ID</p>
-     * @param string $AlertCategory <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
-     * @param string $AlertSubType <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
+     * @param string $AlertId <p>Unique alert ID</p>
+     * @param string $AlertCategory <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+     * @param string $AlertSubType <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
      * @param string $RuleId <p>Associated rule ID</p>
-     * @param integer $RuleType <p>Rule type: 0 - system rule; 1 - user-customized</p>
-     * @param string $Level <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
-     * @param string $Status <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
-     * @param string $AttackStage <p>ATT&amp;CK attack stages</p>
-     * @param string $DetectMode <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
+     * @param integer $RuleType <p>Rule type: 0 - system rule, 1 - user-defined</p>
+     * @param string $Level <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+     * @param string $Status <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+     * @param string $AttackStage <p>ATT&amp;CK attack phase</p>
+     * @param string $DetectMode <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
      * @param string $InstanceId <p>Instance ID.</p>
      * @param string $Quuid <p>Host UUID</p>
-     * @param integer $EventCount <p>Number of aggregations</p>
-     * @param integer $IsProVersion <p>Whether it is a paid edition</p>
-     * @param string $AlertSource <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
-     * @param string $ImageId <p>Container image ID (reserved field, always an empty string).</p>
+     * @param integer $EventCount <p>Number of aggregated events</p>
+     * @param integer $IsProVersion <p>Whether it is the paid edition</p>
+     * @param string $AlertSource <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
+     * @param string $ImageId <p>Container image ID (reserved field, always an empty string)</p>
      * @param string $ContainerId <p>Container ID (reserved field, always an empty string)</p>
      * @param string $ClusterId <p>Cluster ID (reserved field, always an empty string)</p>
      * @param string $FirstDetectTime <p>First discovery time</p>
-     * @param string $LatestDetectTime <p>Most recent discovery time</p>
+     * @param string $LatestDetectTime <p>Latest discovery time</p>
      * @param string $RuleName <p>Rule name (rule enrichment)</p>
      * @param string $ContentType <p>Content type: md5/cmdline/dns/ip_inbound/ip_outbound/custom_file/process_network</p>
      * @param string $InstanceName <p>Instance name (asset enrichment)</p>
-     * @param string $PublicIp <p>Public IP address (asset enrichment)</p>
-     * @param string $PrivateIp <p>Private IP address (asset enrichment)</p>
-     * @param string $Content <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
-     * @param string $AlertName <p>Alarm name (Chinese and English name of the sub-type)</p>
-     * @param array $CSIPTags <p>Security center tag</p>
-     * @param string $HarmDesc <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
-     * @param string $SuggestScheme <p>Repair advice (unified field)</p>
+     * @param string $PublicIp <p>Public IP (asset enrichment)</p>
+     * @param string $PrivateIp <p>Private IP (asset enrichment)</p>
+     * @param string $Content <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
+     * @param string $AlertName <p>Alert name (Chinese and English names of the subtype)</p>
+     * @param array $CSIPTags <p>Security Center tag</p>
+     * @param string $HarmDesc <p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
+     * @param string $SuggestScheme <p>Repair suggestion (unified field)</p>
      * @param string $HarmDescSource <p>Data source: vuldb/vdc/intel/default</p>
-     * @param array $ThreatTags <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
-     * @param string $BashCmdDecoded <p>Base64-decoded command (unique to high-risk command sub-type)</p>
-     * @param string $NetVulName <p>Vulnerability name (unique to network attack sub-type)</p>
-     * @param string $NetCVEId <p>CVE ID (unique to network attack sub-type)</p>
-     * @param string $NetAbnormalAction <p>Exception behavior (unique to network attack sub-type)</p>
-     * @param IPIntelInfo $IPIntel <p>IP intelligence information (do not return if empty)</p>
-     * @param string $MultiBehaviorDetectionMode <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
-     * @param string $SourceDesc <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
-     * @param string $ModifyTime <p>Time parameter format to process: 2026-05-26 19:45:48</p>
-     * @param string $IntelSource <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
-     * @param string $Verdict <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
+     * @param array $ThreatTags <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
+     * @param string $BashCmdDecoded <p>Base64-decoded command (unique to the high-risk command subtype)</p>
+     * @param string $NetVulName <p>Vulnerability name (unique to the network attack subtype)</p>
+     * @param string $NetCVEId <p>CVE number (unique to the network attack subtype)</p>
+     * @param string $NetAbnormalAction <p>Abnormal behavior (unique to the network attack subtype)</p>
+     * @param IPIntelInfo $IPIntel <p>IP intelligence information (not returned if empty)</p>
+     * @param string $MultiBehaviorDetectionMode <p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
+     * @param string $SourceDesc <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
+     * @param string $ModifyTime <p>Processing time parameter format: 2026-05-26 19:45:48</p>
+     * @param string $IntelSource <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
+     * @param string $Verdict <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
      * @param string $VerdictBasis <p>Analysis basis</p>
      * @param string $VirusName <p>Virus name</p>
      * @param string $VirusFamily <p>Virus family</p>
-     * @param string $NetResponsePayload <p>NetResponsePayload response packet (base64 encoded string)</p>
-     * @param string $NetSvcPs <p>Service process information (JSON string after base64 encoding)</p>
+     * @param string $NetResponsePayload <p>NetResponsePayload response packet (Base64-encoded string)</p>
+     * @param string $NetSvcPs <p>Service process information (Base64-encoded JSON string)</p>
      * @param string $ContainerName <p>Container name</p>
      * @param string $ImageName <p>Container image name</p>
      * @param string $ClusterName <p>Cluster name.</p>
-     * @param string $RunStatus <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
-     * @param string $PodName <p>POD Name</p>
+     * @param string $RunStatus <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
+     * @param string $PodName <p>POD name</p>
      * @param string $PodIp <p>POD IP</p>
      * @param string $Namespace <p>Namespace.</p>
      * @param string $PodWorkloadType <p>POD workload type</p>
-     * @param string $ClusterCaMD5 <p>Cluster ca cert md5</p>
-     * @param string $PodUniqueId <p>POD Unique id</p>
+     * @param string $ClusterCaMD5 <p>md5 of the cluster ca certificate</p>
+     * @param string $PodUniqueId <p>Unique POD id</p>
+     * @param string $RaspAttackType <p>Name of the application vulnerability/attack type</p>
+     * @param string $MemshellTypeName <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
      */
     function __construct()
     {
@@ -738,6 +754,14 @@ class EdrAlertDetail extends AbstractModel
 
         if (array_key_exists("PodUniqueId",$param) and $param["PodUniqueId"] !== null) {
             $this->PodUniqueId = $param["PodUniqueId"];
+        }
+
+        if (array_key_exists("RaspAttackType",$param) and $param["RaspAttackType"] !== null) {
+            $this->RaspAttackType = $param["RaspAttackType"];
+        }
+
+        if (array_key_exists("MemshellTypeName",$param) and $param["MemshellTypeName"] !== null) {
+            $this->MemshellTypeName = $param["MemshellTypeName"];
         }
     }
 }

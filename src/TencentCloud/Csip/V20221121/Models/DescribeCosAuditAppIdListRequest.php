@@ -20,14 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCosAuditAppIdList request structure.
  *
-
+ * @method array getMemberId() Obtain 
+ * @method void setMemberId(array $MemberId) Set 
  */
 class DescribeCosAuditAppIdListRequest extends AbstractModel
 {
-
+    /**
+     * @var array 
+     */
+    public $MemberId;
 
     /**
-
+     * @param array $MemberId 
      */
     function __construct()
     {
@@ -42,6 +46,8 @@ class DescribeCosAuditAppIdListRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
+        }
     }
 }

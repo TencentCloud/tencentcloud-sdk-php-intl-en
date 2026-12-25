@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeEdrAlertInfo request structure.
  *
- * @method EdrAlertTarget getTarget() Obtain <p>Alarm location information (including cross-account AppID)</p>
- * @method void setTarget(EdrAlertTarget $Target) Set <p>Alarm location information (including cross-account AppID)</p>
- * @method array getMemberId() Obtain <p>Group account member id</p>
- * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
+ * @method EdrAlertTarget getTarget() Obtain <p>Alert locating information (including cross-account AppID).</p>
+ * @method void setTarget(EdrAlertTarget $Target) Set <p>Alert locating information (including cross-account AppID).</p>
+ * @method array getMemberId() Obtain <p>Member id of the organization account.</p>
+ * @method void setMemberId(array $MemberId) Set <p>Member id of the organization account.</p>
  */
 class DescribeEdrAlertInfoRequest extends AbstractModel
 {
     /**
-     * @var EdrAlertTarget <p>Alarm location information (including cross-account AppID)</p>
+     * @var EdrAlertTarget <p>Alert locating information (including cross-account AppID).</p>
      */
     public $Target;
 
     /**
-     * @var array <p>Group account member id</p>
+     * @var array <p>Member id of the organization account.</p>
      */
     public $MemberId;
 
     /**
-     * @param EdrAlertTarget $Target <p>Alarm location information (including cross-account AppID)</p>
-     * @param array $MemberId <p>Group account member id</p>
+     * @param EdrAlertTarget $Target <p>Alert locating information (including cross-account AppID).</p>
+     * @param array $MemberId <p>Member id of the organization account.</p>
      */
     function __construct()
     {

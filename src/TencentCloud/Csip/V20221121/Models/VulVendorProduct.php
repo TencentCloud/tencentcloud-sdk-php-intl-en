@@ -18,19 +18,19 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Vulnerability Impact Manufacturer and Product
+ * Vulnerability Impact manufacturer and product
  *
- * @method string getVendor() Obtain <p>supplier</p>
- * @method void setVendor(string $Vendor) Set <p>supplier</p>
+ * @method string getVendor() Obtain <p>Supplier</p>
+ * @method void setVendor(string $Vendor) Set <p>Supplier</p>
  * @method string getProduct() Obtain <p>Product name.</p>
  * @method void setProduct(string $Product) Set <p>Product name.</p>
- * @method array getVersionRange() Obtain <p>Affected version</p>
- * @method void setVersionRange(array $VersionRange) Set <p>Affected version</p>
+ * @method array getVersionRange() Obtain <p>Affected versions</p>
+ * @method void setVersionRange(array $VersionRange) Set <p>Affected versions</p>
  */
 class VulVendorProduct extends AbstractModel
 {
     /**
-     * @var string <p>supplier</p>
+     * @var string <p>Supplier</p>
      */
     public $Vendor;
 
@@ -40,14 +40,14 @@ class VulVendorProduct extends AbstractModel
     public $Product;
 
     /**
-     * @var array <p>Affected version</p>
+     * @var array <p>Affected versions</p>
      */
     public $VersionRange;
 
     /**
-     * @param string $Vendor <p>supplier</p>
+     * @param string $Vendor <p>Supplier</p>
      * @param string $Product <p>Product name.</p>
-     * @param array $VersionRange <p>Affected version</p>
+     * @param array $VersionRange <p>Affected versions</p>
      */
     function __construct()
     {

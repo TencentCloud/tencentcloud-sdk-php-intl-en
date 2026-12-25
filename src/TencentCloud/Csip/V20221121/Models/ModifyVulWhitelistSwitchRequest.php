@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setId(array $Id) Set <p>id list</p>
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method integer getSwitch() Obtain <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
- * @method void setSwitch(integer $Switch) Set <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
+ * @method integer getSwitch() Obtain <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
+ * @method void setSwitch(integer $Switch) Set <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
  */
 class ModifyVulWhitelistSwitchRequest extends AbstractModel
 {
@@ -40,14 +40,14 @@ class ModifyVulWhitelistSwitchRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var integer <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
+     * @var integer <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
      */
     public $Switch;
 
     /**
      * @param array $Id <p>id list</p>
      * @param array $MemberId <p>Group account member id</p>
-     * @param integer $Switch <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
+     * @param integer $Switch <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
      */
     function __construct()
     {

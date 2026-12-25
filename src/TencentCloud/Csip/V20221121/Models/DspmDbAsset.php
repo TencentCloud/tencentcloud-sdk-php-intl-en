@@ -76,6 +76,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTotalAuditLogs(integer $TotalAuditLogs) Set <p>Total number of logs for the current instance.</p>
  * @method string getLogDeliveryDisableReason() Obtain <p>Reasons why log audit is forbidden. Available values: VersionNotSupportLogSubscription, InstanceIsUpgrading, CdbRuleAuditEnabled, AssetNotExists</p>
  * @method void setLogDeliveryDisableReason(string $LogDeliveryDisableReason) Set <p>Reasons why log audit is forbidden. Available values: VersionNotSupportLogSubscription, InstanceIsUpgrading, CdbRuleAuditEnabled, AssetNotExists</p>
+ * @method string getLogDeliveryDisableMessage() Obtain <p>Detailed explanation of why log audit cannot be enabled</p>
+ * @method void setLogDeliveryDisableMessage(string $LogDeliveryDisableMessage) Set <p>Detailed explanation of why log audit cannot be enabled</p>
  * @method integer getOldestOnlineLogTimestamp() Obtain <p>Start timestamp of online log, accurate to second</p>
  * @method void setOldestOnlineLogTimestamp(integer $OldestOnlineLogTimestamp) Set <p>Start timestamp of online log, accurate to second</p>
  * @method integer getNewestOnlineLogTimestamp() Obtain <p>Latest timestamp of the online log, accurate to the second</p>
@@ -94,6 +96,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setClusterId(string $ClusterId) Set <p>Cluster ID.</p>
  * @method string getClusterName() Obtain <p>Cluster name.</p>
  * @method void setClusterName(string $ClusterName) Set <p>Cluster name.</p>
+ * @method string getDbVersion() Obtain <p>Database version.</p>
+ * @method void setDbVersion(string $DbVersion) Set <p>Database version.</p>
  */
 class DspmDbAsset extends AbstractModel
 {
@@ -238,6 +242,11 @@ class DspmDbAsset extends AbstractModel
     public $LogDeliveryDisableReason;
 
     /**
+     * @var string <p>Detailed explanation of why log audit cannot be enabled</p>
+     */
+    public $LogDeliveryDisableMessage;
+
+    /**
      * @var integer <p>Start timestamp of online log, accurate to second</p>
      */
     public $OldestOnlineLogTimestamp;
@@ -283,6 +292,11 @@ class DspmDbAsset extends AbstractModel
     public $ClusterName;
 
     /**
+     * @var string <p>Database version.</p>
+     */
+    public $DbVersion;
+
+    /**
      * @param string $AssetId <p>Asset instance Id</p>
      * @param string $AssetType <p>Asset type</p>
      * @param string $Name <p>Asset name</p>
@@ -311,6 +325,7 @@ class DspmDbAsset extends AbstractModel
      * @param integer $SecurityAnalyseStatus <p>Security analysis status (0-off, 1-on, 2-activating, 3-disabling)</p>
      * @param integer $TotalAuditLogs <p>Total number of logs for the current instance.</p>
      * @param string $LogDeliveryDisableReason <p>Reasons why log audit is forbidden. Available values: VersionNotSupportLogSubscription, InstanceIsUpgrading, CdbRuleAuditEnabled, AssetNotExists</p>
+     * @param string $LogDeliveryDisableMessage <p>Detailed explanation of why log audit cannot be enabled</p>
      * @param integer $OldestOnlineLogTimestamp <p>Start timestamp of online log, accurate to second</p>
      * @param integer $NewestOnlineLogTimestamp <p>Latest timestamp of the online log, accurate to the second</p>
      * @param string $OperationErrorMsg <p>Operation error information</p>
@@ -320,6 +335,7 @@ class DspmDbAsset extends AbstractModel
      * @param integer $IdentifyScanSupported <p>Whether sensitive data identification is supported. 0: not supported; 1: supported</p>
      * @param string $ClusterId <p>Cluster ID.</p>
      * @param string $ClusterName <p>Cluster name.</p>
+     * @param string $DbVersion <p>Database version.</p>
      */
     function __construct()
     {
@@ -453,6 +469,10 @@ class DspmDbAsset extends AbstractModel
             $this->LogDeliveryDisableReason = $param["LogDeliveryDisableReason"];
         }
 
+        if (array_key_exists("LogDeliveryDisableMessage",$param) and $param["LogDeliveryDisableMessage"] !== null) {
+            $this->LogDeliveryDisableMessage = $param["LogDeliveryDisableMessage"];
+        }
+
         if (array_key_exists("OldestOnlineLogTimestamp",$param) and $param["OldestOnlineLogTimestamp"] !== null) {
             $this->OldestOnlineLogTimestamp = $param["OldestOnlineLogTimestamp"];
         }
@@ -487,6 +507,10 @@ class DspmDbAsset extends AbstractModel
 
         if (array_key_exists("ClusterName",$param) and $param["ClusterName"] !== null) {
             $this->ClusterName = $param["ClusterName"];
+        }
+
+        if (array_key_exists("DbVersion",$param) and $param["DbVersion"] !== null) {
+            $this->DbVersion = $param["DbVersion"];
         }
     }
 }

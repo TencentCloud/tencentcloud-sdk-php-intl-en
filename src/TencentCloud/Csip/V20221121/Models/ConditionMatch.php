@@ -18,44 +18,60 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Advanced mirror conditional matching (one and only one of the three match strings is non-empty)
+ * Advanced image condition match (only one of the five match strings can be non-empty).
  *
- * @method string getImageIDMatchString() Obtain <p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
- * @method void setImageIDMatchString(string $ImageIDMatchString) Set <p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
- * @method string getImageNameMatchString() Obtain <p>Image name match string (choose one of three, one and only one is non-empty)</p>
- * @method void setImageNameMatchString(string $ImageNameMatchString) Set <p>Image name match string (choose one of three, one and only one is non-empty)</p>
- * @method string getImageAddressMatchString() Obtain <p>Image address match string (Select one of the three. One and only one is non-empty)</p>
- * @method void setImageAddressMatchString(string $ImageAddressMatchString) Set <p>Image address match string (Select one of the three. One and only one is non-empty)</p>
- * @method string getMatchType() Obtain <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
- * @method void setMatchType(string $MatchType) Set <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
+ * @method string getImageIDMatchString() Obtain <p>Image ID match string (choose one of three, and only one can be non-empty).</p>
+ * @method void setImageIDMatchString(string $ImageIDMatchString) Set <p>Image ID match string (choose one of three, and only one can be non-empty).</p>
+ * @method string getImageNameMatchString() Obtain <p>Image name match string (choose one of three, and only one can be non-empty).</p>
+ * @method void setImageNameMatchString(string $ImageNameMatchString) Set <p>Image name match string (choose one of three, and only one can be non-empty).</p>
+ * @method string getImageAddressMatchString() Obtain <p>Image address match string (choose one of three, and only one can be non-empty).</p>
+ * @method void setImageAddressMatchString(string $ImageAddressMatchString) Set <p>Image address match string (choose one of three, and only one can be non-empty).</p>
+ * @method string getMatchType() Obtain <p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
+ * @method void setMatchType(string $MatchType) Set <p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
+ * @method string getNodeIDMatchString() Obtain <p>Node ID match string.</p>
+ * @method void setNodeIDMatchString(string $NodeIDMatchString) Set <p>Node ID match string.</p>
+ * @method string getNodeNameMatchString() Obtain <p>Node name match string.</p>
+ * @method void setNodeNameMatchString(string $NodeNameMatchString) Set <p>Node name match string.</p>
  */
 class ConditionMatch extends AbstractModel
 {
     /**
-     * @var string <p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
+     * @var string <p>Image ID match string (choose one of three, and only one can be non-empty).</p>
      */
     public $ImageIDMatchString;
 
     /**
-     * @var string <p>Image name match string (choose one of three, one and only one is non-empty)</p>
+     * @var string <p>Image name match string (choose one of three, and only one can be non-empty).</p>
      */
     public $ImageNameMatchString;
 
     /**
-     * @var string <p>Image address match string (Select one of the three. One and only one is non-empty)</p>
+     * @var string <p>Image address match string (choose one of three, and only one can be non-empty).</p>
      */
     public $ImageAddressMatchString;
 
     /**
-     * @var string <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
+     * @var string <p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
      */
     public $MatchType;
 
     /**
-     * @param string $ImageIDMatchString <p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
-     * @param string $ImageNameMatchString <p>Image name match string (choose one of three, one and only one is non-empty)</p>
-     * @param string $ImageAddressMatchString <p>Image address match string (Select one of the three. One and only one is non-empty)</p>
-     * @param string $MatchType <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
+     * @var string <p>Node ID match string.</p>
+     */
+    public $NodeIDMatchString;
+
+    /**
+     * @var string <p>Node name match string.</p>
+     */
+    public $NodeNameMatchString;
+
+    /**
+     * @param string $ImageIDMatchString <p>Image ID match string (choose one of three, and only one can be non-empty).</p>
+     * @param string $ImageNameMatchString <p>Image name match string (choose one of three, and only one can be non-empty).</p>
+     * @param string $ImageAddressMatchString <p>Image address match string (choose one of three, and only one can be non-empty).</p>
+     * @param string $MatchType <p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
+     * @param string $NodeIDMatchString <p>Node ID match string.</p>
+     * @param string $NodeNameMatchString <p>Node name match string.</p>
      */
     function __construct()
     {
@@ -84,6 +100,14 @@ class ConditionMatch extends AbstractModel
 
         if (array_key_exists("MatchType",$param) and $param["MatchType"] !== null) {
             $this->MatchType = $param["MatchType"];
+        }
+
+        if (array_key_exists("NodeIDMatchString",$param) and $param["NodeIDMatchString"] !== null) {
+            $this->NodeIDMatchString = $param["NodeIDMatchString"];
+        }
+
+        if (array_key_exists("NodeNameMatchString",$param) and $param["NodeNameMatchString"] !== null) {
+            $this->NodeNameMatchString = $param["NodeNameMatchString"];
         }
     }
 }

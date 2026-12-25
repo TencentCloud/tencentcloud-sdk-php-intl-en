@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAIScheduleList request structure.
  *
- * @method integer getOffset() Obtain <p>Pagination offset. Default: 0.</p>
- * @method void setOffset(integer $Offset) Set <p>Pagination offset. Default: 0.</p>
- * @method integer getLimit() Obtain <p>Pagination size. Default: 20. Maximum: 100.</p>
- * @method void setLimit(integer $Limit) Set <p>Pagination size. Default: 20. Maximum: 100.</p>
- * @method integer getStatus() Obtain <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
- * @method void setStatus(integer $Status) Set <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
- * @method string getScheduleId() Obtain <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
- * @method void setScheduleId(string $ScheduleId) Set <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
+ * @method integer getOffset() Obtain <p>Pagination offset. Default value: 0.</p>
+ * @method void setOffset(integer $Offset) Set <p>Pagination offset. Default value: 0.</p>
+ * @method integer getLimit() Obtain <p>Pagination size. Default value: 20. Maximum value: 100.</p>
+ * @method void setLimit(integer $Limit) Set <p>Pagination size. Default value: 20. Maximum value: 100.</p>
+ * @method integer getStatus() Obtain <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
+ * @method void setStatus(integer $Status) Set <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
+ * @method string getScheduleId() Obtain <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
+ * @method void setScheduleId(string $ScheduleId) Set <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
  */
 class DescribeAIScheduleListRequest extends AbstractModel
 {
     /**
-     * @var integer <p>Pagination offset. Default: 0.</p>
+     * @var integer <p>Pagination offset. Default value: 0.</p>
      */
     public $Offset;
 
     /**
-     * @var integer <p>Pagination size. Default: 20. Maximum: 100.</p>
+     * @var integer <p>Pagination size. Default value: 20. Maximum value: 100.</p>
      */
     public $Limit;
 
     /**
-     * @var integer <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
+     * @var integer <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
      */
     public $Status;
 
     /**
-     * @var string <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
+     * @var string <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
      */
     public $ScheduleId;
 
     /**
-     * @param integer $Offset <p>Pagination offset. Default: 0.</p>
-     * @param integer $Limit <p>Pagination size. Default: 20. Maximum: 100.</p>
-     * @param integer $Status <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
-     * @param string $ScheduleId <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
+     * @param integer $Offset <p>Pagination offset. Default value: 0.</p>
+     * @param integer $Limit <p>Pagination size. Default value: 20. Maximum value: 100.</p>
+     * @param integer $Status <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
+     * @param string $ScheduleId <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
      */
     function __construct()
     {

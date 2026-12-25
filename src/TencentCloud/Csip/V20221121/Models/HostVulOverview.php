@@ -18,18 +18,18 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Host Vulnerability Overview
+ * Host vulnerability overview
  *
- * @method integer getUrgentRepairCount() Obtain <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
- * @method void setUrgentRepairCount(integer $UrgentRepairCount) Set <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
+ * @method integer getUrgentRepairCount() Obtain <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
+ * @method void setUrgentRepairCount(integer $UrgentRepairCount) Set <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
  * @method integer getDefendHostCount() Obtain <p>Hosts with vulnerability protection enabled</p>
  * @method void setDefendHostCount(integer $DefendHostCount) Set <p>Hosts with vulnerability protection enabled</p>
- * @method integer getTotalHostCount() Obtain <p>Total hosts</p>
- * @method void setTotalHostCount(integer $TotalHostCount) Set <p>Total hosts</p>
- * @method integer getFixedVulCount() Obtain <p>Total number of times vulnerabilities have been fixed</p>
- * @method void setFixedVulCount(integer $FixedVulCount) Set <p>Total number of times vulnerabilities have been fixed</p>
- * @method integer getLinuxVulCount() Obtain <p>Linux software vulnerability count</p>
- * @method void setLinuxVulCount(integer $LinuxVulCount) Set <p>Linux software vulnerability count</p>
+ * @method integer getTotalHostCount() Obtain <p>Total number of hosts</p>
+ * @method void setTotalHostCount(integer $TotalHostCount) Set <p>Total number of hosts</p>
+ * @method integer getFixedVulCount() Obtain <p>Total number of fixed vulnerabilities</p>
+ * @method void setFixedVulCount(integer $FixedVulCount) Set <p>Total number of fixed vulnerabilities</p>
+ * @method integer getLinuxVulCount() Obtain <p>Number of Linux software vulnerabilities</p>
+ * @method void setLinuxVulCount(integer $LinuxVulCount) Set <p>Number of Linux software vulnerabilities</p>
  * @method integer getWindowVulCount() Obtain <p>Number of Windows system patches</p>
  * @method void setWindowVulCount(integer $WindowVulCount) Set <p>Number of Windows system patches</p>
  * @method integer getWebCMSVulCount() Obtain <p>Number of Web-CMS vulnerabilities</p>
@@ -38,27 +38,27 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAppVulCount(integer $AppVulCount) Set <p>Number of application vulnerabilities</p>
  * @method integer getEmergencyCount() Obtain <p>Number of emergency vulnerabilities</p>
  * @method void setEmergencyCount(integer $EmergencyCount) Set <p>Number of emergency vulnerabilities</p>
- * @method integer getVulItemCount() Obtain <p>Total number of vulnerability knowledge base</p>
- * @method void setVulItemCount(integer $VulItemCount) Set <p>Total number of vulnerability knowledge base</p>
- * @method string getLatestScanTime() Obtain <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
- * @method void setLatestScanTime(string $LatestScanTime) Set <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
- * @method integer getEnableTimingScan() Obtain <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
- * @method void setEnableTimingScan(integer $EnableTimingScan) Set <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+ * @method integer getVulItemCount() Obtain <p>Total vulnerabilities in the vulnerability knowledge base</p>
+ * @method void setVulItemCount(integer $VulItemCount) Set <p>Total vulnerabilities in the vulnerability knowledge base</p>
+ * @method string getLatestScanTime() Obtain <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+ * @method void setLatestScanTime(string $LatestScanTime) Set <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+ * @method integer getEnableTimingScan() Obtain <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+ * @method void setEnableTimingScan(integer $EnableTimingScan) Set <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
  * @method integer getCriticalRepairCount() Obtain <p>Number of critical fixes</p>
  * @method void setCriticalRepairCount(integer $CriticalRepairCount) Set <p>Number of critical fixes</p>
- * @method integer getCriticalRepairLinuxVulCount() Obtain <p>Critical Linux vulnerability fix count</p>
- * @method void setCriticalRepairLinuxVulCount(integer $CriticalRepairLinuxVulCount) Set <p>Critical Linux vulnerability fix count</p>
- * @method integer getCriticalRepairAppVulCount() Obtain <p>Severe application vulnerability fix count</p>
- * @method void setCriticalRepairAppVulCount(integer $CriticalRepairAppVulCount) Set <p>Severe application vulnerability fix count</p>
- * @method integer getCriticalRepairWebCMSVulCount() Obtain <p>Critical fix for Web-CMS vulnerabilities</p>
- * @method void setCriticalRepairWebCMSVulCount(integer $CriticalRepairWebCMSVulCount) Set <p>Critical fix for Web-CMS vulnerabilities</p>
- * @method integer getCriticalRepairEmergencyCount() Obtain <p>Critical fix emergency vulnerability count</p>
- * @method void setCriticalRepairEmergencyCount(integer $CriticalRepairEmergencyCount) Set <p>Critical fix emergency vulnerability count</p>
+ * @method integer getCriticalRepairLinuxVulCount() Obtain <p>Number of critically fixed Linux vulnerabilities</p>
+ * @method void setCriticalRepairLinuxVulCount(integer $CriticalRepairLinuxVulCount) Set <p>Number of critically fixed Linux vulnerabilities</p>
+ * @method integer getCriticalRepairAppVulCount() Obtain <p>Number of severely fixed application vulnerabilities</p>
+ * @method void setCriticalRepairAppVulCount(integer $CriticalRepairAppVulCount) Set <p>Number of severely fixed application vulnerabilities</p>
+ * @method integer getCriticalRepairWebCMSVulCount() Obtain <p>Number of critical Web-CMS vulnerabilities fixed</p>
+ * @method void setCriticalRepairWebCMSVulCount(integer $CriticalRepairWebCMSVulCount) Set <p>Number of critical Web-CMS vulnerabilities fixed</p>
+ * @method integer getCriticalRepairEmergencyCount() Obtain <p>Number of critical fixes for emergency vulnerabilities</p>
+ * @method void setCriticalRepairEmergencyCount(integer $CriticalRepairEmergencyCount) Set <p>Number of critical fixes for emergency vulnerabilities</p>
  */
 class HostVulOverview extends AbstractModel
 {
     /**
-     * @var integer <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
+     * @var integer <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
      */
     public $UrgentRepairCount;
 
@@ -68,17 +68,17 @@ class HostVulOverview extends AbstractModel
     public $DefendHostCount;
 
     /**
-     * @var integer <p>Total hosts</p>
+     * @var integer <p>Total number of hosts</p>
      */
     public $TotalHostCount;
 
     /**
-     * @var integer <p>Total number of times vulnerabilities have been fixed</p>
+     * @var integer <p>Total number of fixed vulnerabilities</p>
      */
     public $FixedVulCount;
 
     /**
-     * @var integer <p>Linux software vulnerability count</p>
+     * @var integer <p>Number of Linux software vulnerabilities</p>
      */
     public $LinuxVulCount;
 
@@ -103,17 +103,17 @@ class HostVulOverview extends AbstractModel
     public $EmergencyCount;
 
     /**
-     * @var integer <p>Total number of vulnerability knowledge base</p>
+     * @var integer <p>Total vulnerabilities in the vulnerability knowledge base</p>
      */
     public $VulItemCount;
 
     /**
-     * @var string <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+     * @var string <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
      */
     public $LatestScanTime;
 
     /**
-     * @var integer <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+     * @var integer <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
      */
     public $EnableTimingScan;
 
@@ -123,43 +123,43 @@ class HostVulOverview extends AbstractModel
     public $CriticalRepairCount;
 
     /**
-     * @var integer <p>Critical Linux vulnerability fix count</p>
+     * @var integer <p>Number of critically fixed Linux vulnerabilities</p>
      */
     public $CriticalRepairLinuxVulCount;
 
     /**
-     * @var integer <p>Severe application vulnerability fix count</p>
+     * @var integer <p>Number of severely fixed application vulnerabilities</p>
      */
     public $CriticalRepairAppVulCount;
 
     /**
-     * @var integer <p>Critical fix for Web-CMS vulnerabilities</p>
+     * @var integer <p>Number of critical Web-CMS vulnerabilities fixed</p>
      */
     public $CriticalRepairWebCMSVulCount;
 
     /**
-     * @var integer <p>Critical fix emergency vulnerability count</p>
+     * @var integer <p>Number of critical fixes for emergency vulnerabilities</p>
      */
     public $CriticalRepairEmergencyCount;
 
     /**
-     * @param integer $UrgentRepairCount <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
+     * @param integer $UrgentRepairCount <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
      * @param integer $DefendHostCount <p>Hosts with vulnerability protection enabled</p>
-     * @param integer $TotalHostCount <p>Total hosts</p>
-     * @param integer $FixedVulCount <p>Total number of times vulnerabilities have been fixed</p>
-     * @param integer $LinuxVulCount <p>Linux software vulnerability count</p>
+     * @param integer $TotalHostCount <p>Total number of hosts</p>
+     * @param integer $FixedVulCount <p>Total number of fixed vulnerabilities</p>
+     * @param integer $LinuxVulCount <p>Number of Linux software vulnerabilities</p>
      * @param integer $WindowVulCount <p>Number of Windows system patches</p>
      * @param integer $WebCMSVulCount <p>Number of Web-CMS vulnerabilities</p>
      * @param integer $AppVulCount <p>Number of application vulnerabilities</p>
      * @param integer $EmergencyCount <p>Number of emergency vulnerabilities</p>
-     * @param integer $VulItemCount <p>Total number of vulnerability knowledge base</p>
-     * @param string $LatestScanTime <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
-     * @param integer $EnableTimingScan <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+     * @param integer $VulItemCount <p>Total vulnerabilities in the vulnerability knowledge base</p>
+     * @param string $LatestScanTime <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+     * @param integer $EnableTimingScan <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
      * @param integer $CriticalRepairCount <p>Number of critical fixes</p>
-     * @param integer $CriticalRepairLinuxVulCount <p>Critical Linux vulnerability fix count</p>
-     * @param integer $CriticalRepairAppVulCount <p>Severe application vulnerability fix count</p>
-     * @param integer $CriticalRepairWebCMSVulCount <p>Critical fix for Web-CMS vulnerabilities</p>
-     * @param integer $CriticalRepairEmergencyCount <p>Critical fix emergency vulnerability count</p>
+     * @param integer $CriticalRepairLinuxVulCount <p>Number of critically fixed Linux vulnerabilities</p>
+     * @param integer $CriticalRepairAppVulCount <p>Number of severely fixed application vulnerabilities</p>
+     * @param integer $CriticalRepairWebCMSVulCount <p>Number of critical Web-CMS vulnerabilities fixed</p>
+     * @param integer $CriticalRepairEmergencyCount <p>Number of critical fixes for emergency vulnerabilities</p>
      */
     function __construct()
     {

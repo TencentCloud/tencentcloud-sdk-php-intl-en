@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * All vulnerability information
  *
- * @method integer getID() Obtain <p>Vulnerability ID</p>
- * @method void setID(integer $ID) Set <p>Vulnerability ID</p>
+ * @method integer getID() Obtain <p>vulnerability ID</p>
+ * @method void setID(integer $ID) Set <p>vulnerability ID</p>
  * @method string getName() Obtain <p>Vulnerability name</p>
  * @method void setName(string $Name) Set <p>Vulnerability name</p>
  * @method string getCVEID() Obtain <p>CveID</p>
@@ -29,105 +29,105 @@ use TencentCloud\Common\AbstractModel;
  * @method string getCategory() Obtain Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
  * @method void setCategory(string $Category) Set Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
  * @method string getPublishTime() Obtain Vulnerability disclosure time
 Parameter format: YYYY-MM-DD HH:mm:ss
  * @method void setPublishTime(string $PublishTime) Set Vulnerability disclosure time
 Parameter format: YYYY-MM-DD HH:mm:ss
- * @method string getCheckMethod() Obtain <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
- * @method void setCheckMethod(string $CheckMethod) Set <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
+ * @method string getCheckMethod() Obtain <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
+ * @method void setCheckMethod(string $CheckMethod) Set <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
  * @method string getDefendStatus() Obtain Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
  * @method void setDefendStatus(string $DefendStatus) Set Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
  * @method boolean getSupportFix() Obtain Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
  * @method void setSupportFix(boolean $SupportFix) Set Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
- * @method VPRRatingInfo getVRPRatingInfo() Obtain VPR rating information (including rating result, description, and phased score)
- * @method void setVRPRatingInfo(VPRRatingInfo $VRPRatingInfo) Set VPR rating information (including rating result, description, and phased score)
+ * @method VPRRatingInfo getVRPRatingInfo() Obtain VPR rating information (including rating result, description, and staged score)
+ * @method void setVRPRatingInfo(VPRRatingInfo $VRPRatingInfo) Set VPR rating information (including rating result, description, and staged score)
  * @method float getCvssScore() Obtain CVSS score
 Valid values: [0.0, 10.0]
  * @method void setCvssScore(float $CvssScore) Set CVSS score
 Valid values: [0.0, 10.0]
- * @method array getLabel() Obtain VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
- * @method void setLabel(array $Label) Set VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+ * @method array getLabel() Obtain VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+ * @method void setLabel(array $Label) Set VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
  * @method string getRemark() Obtain Vulnerability remark
  * @method void setRemark(string $Remark) Set Vulnerability remark
  * @method string getSummary() Obtain Vulnerability overview
  * @method void setSummary(string $Summary) Set Vulnerability overview
  * @method integer getDefendHostCount() Obtain Number of hosts with vulnerability protection enabled
  * @method void setDefendHostCount(integer $DefendHostCount) Set Number of hosts with vulnerability protection enabled
- * @method integer getNotDefendHostCount() Obtain Number of hosts with vulnerability defense disabled
- * @method void setNotDefendHostCount(integer $NotDefendHostCount) Set Number of hosts with vulnerability defense disabled
+ * @method integer getNotDefendHostCount() Obtain Number of hosts for which vulnerability defense is not enabled
+ * @method void setNotDefendHostCount(integer $NotDefendHostCount) Set Number of hosts for which vulnerability defense is not enabled
  * @method string getLatestScanTime() Obtain Last scan time
 Parameter format: YYYY-MM-DD HH:mm:ss
  * @method void setLatestScanTime(string $LatestScanTime) Set Last scan time
 Parameter format: YYYY-MM-DD HH:mm:ss
  * @method string getCVSSLevel() Obtain CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
  * @method void setCVSSLevel(string $CVSSLevel) Set CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
  * @method array getVulAffect() Obtain Description list of affected software (each item such as openssl < 1.1.1k)
  * @method void setVulAffect(array $VulAffect) Set Description list of affected software (each item such as openssl < 1.1.1k)
- * @method boolean getKVERecord() Obtain Whether included in the KVE (Known Vulnerability Exploitation) library
+ * @method boolean getKVERecord() Obtain Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
- * @method void setKVERecord(boolean $KVERecord) Set Whether included in the KVE (Known Vulnerability Exploitation) library
+true: Included
+false: Not included
+ * @method void setKVERecord(boolean $KVERecord) Set Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
- * @method string getKVERecordTime() Obtain KVE collection time
+true: Included
+false: Not included
+ * @method string getKVERecordTime() Obtain KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
- * @method void setKVERecordTime(string $KVERecordTime) Set KVE collection time
+ * @method void setKVERecordTime(string $KVERecordTime) Set KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
- * @method float getEPSSScore() Obtain EPSS score (vulnerability type probability prediction)
+ * @method float getEPSSScore() Obtain EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
- * @method void setEPSSScore(float $EPSSScore) Set EPSS score (vulnerability type probability prediction)
+ * @method void setEPSSScore(float $EPSSScore) Set EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
  * @method array getAffectVendor() Obtain Affected vendor list
  * @method void setAffectVendor(array $AffectVendor) Set Affected vendor list
  * @method array getAffectProduct() Obtain List of affected products
  * @method void setAffectProduct(array $AffectProduct) Set List of affected products
- * @method string getMechanism() Obtain Vulnerability type mechanism description
- * @method void setMechanism(string $Mechanism) Set Vulnerability type mechanism description
- * @method string getPrecondition() Obtain Pre-deployment instructions for vulnerability type
- * @method void setPrecondition(string $Precondition) Set Pre-deployment instructions for vulnerability type
- * @method array getLatestTrend() Obtain Latest vulnerability spread trend data list (by date)
- * @method void setLatestTrend(array $LatestTrend) Set Latest vulnerability spread trend data list (by date)
+ * @method string getMechanism() Obtain Explanation of vulnerability exploitation mechanisms
+ * @method void setMechanism(string $Mechanism) Set Explanation of vulnerability exploitation mechanisms
+ * @method string getPrecondition() Obtain Pre-deployment Instructions for vulnerability type
+ * @method void setPrecondition(string $Precondition) Set Pre-deployment Instructions for vulnerability type
+ * @method array getLatestTrend() Obtain Data list of the latest vulnerability propagation trend by date.
+ * @method void setLatestTrend(array $LatestTrend) Set Data list of the latest vulnerability propagation trend by date.
  * @method string getFixSolution() Obtain <p>Solution</p>
  * @method void setFixSolution(string $FixSolution) Set <p>Solution</p>
  * @method string getRefLink() Obtain <p>Reference link</p>
@@ -140,7 +140,7 @@ Valid values: [0.0, 1.0]
 class VulDetailInfo extends AbstractModel
 {
     /**
-     * @var integer <p>Vulnerability ID</p>
+     * @var integer <p>vulnerability ID</p>
      */
     public $ID;
 
@@ -158,8 +158,8 @@ class VulDetailInfo extends AbstractModel
      * @var string Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
      */
@@ -172,15 +172,15 @@ Parameter format: YYYY-MM-DD HH:mm:ss
     public $PublishTime;
 
     /**
-     * @var string <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
+     * @var string <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
      */
     public $CheckMethod;
 
     /**
      * @var string Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
      */
     public $DefendStatus;
@@ -188,13 +188,13 @@ NOT_ENABLED: not enabled
     /**
      * @var boolean Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
      */
     public $SupportFix;
 
     /**
-     * @var VPRRatingInfo VPR rating information (including rating result, description, and phased score)
+     * @var VPRRatingInfo VPR rating information (including rating result, description, and staged score)
      */
     public $VRPRatingInfo;
 
@@ -205,7 +205,7 @@ Valid values: [0.0, 10.0]
     public $CvssScore;
 
     /**
-     * @var array VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+     * @var array VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
      */
     public $Label;
 
@@ -225,7 +225,7 @@ Valid values: [0.0, 10.0]
     public $DefendHostCount;
 
     /**
-     * @var integer Number of hosts with vulnerability defense disabled
+     * @var integer Number of hosts for which vulnerability defense is not enabled
      */
     public $NotDefendHostCount;
 
@@ -238,12 +238,12 @@ Parameter format: YYYY-MM-DD HH:mm:ss
     /**
      * @var string CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
      */
     public $CVSSLevel;
 
@@ -253,21 +253,21 @@ CRITICAL
     public $VulAffect;
 
     /**
-     * @var boolean Whether included in the KVE (Known Vulnerability Exploitation) library
+     * @var boolean Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
+true: Included
+false: Not included
      */
     public $KVERecord;
 
     /**
-     * @var string KVE collection time
+     * @var string KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
      */
     public $KVERecordTime;
 
     /**
-     * @var float EPSS score (vulnerability type probability prediction)
+     * @var float EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
      */
     public $EPSSScore;
@@ -283,17 +283,17 @@ Valid values: [0.0, 1.0]
     public $AffectProduct;
 
     /**
-     * @var string Vulnerability type mechanism description
+     * @var string Explanation of vulnerability exploitation mechanisms
      */
     public $Mechanism;
 
     /**
-     * @var string Pre-deployment instructions for vulnerability type
+     * @var string Pre-deployment Instructions for vulnerability type
      */
     public $Precondition;
 
     /**
-     * @var array Latest vulnerability spread trend data list (by date)
+     * @var array Data list of the latest vulnerability propagation trend by date.
      */
     public $LatestTrend;
 
@@ -318,60 +318,60 @@ Valid values: [0.0, 1.0]
     public $AffectVendorProduct;
 
     /**
-     * @param integer $ID <p>Vulnerability ID</p>
+     * @param integer $ID <p>vulnerability ID</p>
      * @param string $Name <p>Vulnerability name</p>
      * @param string $CVEID <p>CveID</p>
      * @param string $Category Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
      * @param string $PublishTime Vulnerability disclosure time
 Parameter format: YYYY-MM-DD HH:mm:ss
-     * @param string $CheckMethod <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
+     * @param string $CheckMethod <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
      * @param string $DefendStatus Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
      * @param boolean $SupportFix Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
-     * @param VPRRatingInfo $VRPRatingInfo VPR rating information (including rating result, description, and phased score)
+     * @param VPRRatingInfo $VRPRatingInfo VPR rating information (including rating result, description, and staged score)
      * @param float $CvssScore CVSS score
 Valid values: [0.0, 10.0]
-     * @param array $Label VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+     * @param array $Label VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
      * @param string $Remark Vulnerability remark
      * @param string $Summary Vulnerability overview
      * @param integer $DefendHostCount Number of hosts with vulnerability protection enabled
-     * @param integer $NotDefendHostCount Number of hosts with vulnerability defense disabled
+     * @param integer $NotDefendHostCount Number of hosts for which vulnerability defense is not enabled
      * @param string $LatestScanTime Last scan time
 Parameter format: YYYY-MM-DD HH:mm:ss
      * @param string $CVSSLevel CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
      * @param array $VulAffect Description list of affected software (each item such as openssl < 1.1.1k)
-     * @param boolean $KVERecord Whether included in the KVE (Known Vulnerability Exploitation) library
+     * @param boolean $KVERecord Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
-     * @param string $KVERecordTime KVE collection time
+true: Included
+false: Not included
+     * @param string $KVERecordTime KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
-     * @param float $EPSSScore EPSS score (vulnerability type probability prediction)
+     * @param float $EPSSScore EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
      * @param array $AffectVendor Affected vendor list
      * @param array $AffectProduct List of affected products
-     * @param string $Mechanism Vulnerability type mechanism description
-     * @param string $Precondition Pre-deployment instructions for vulnerability type
-     * @param array $LatestTrend Latest vulnerability spread trend data list (by date)
+     * @param string $Mechanism Explanation of vulnerability exploitation mechanisms
+     * @param string $Precondition Pre-deployment Instructions for vulnerability type
+     * @param array $LatestTrend Data list of the latest vulnerability propagation trend by date.
      * @param string $FixSolution <p>Solution</p>
      * @param string $RefLink <p>Reference link</p>
      * @param string $HarmDescription <p>Vulnerability severity description</p>

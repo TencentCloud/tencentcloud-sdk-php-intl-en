@@ -20,114 +20,138 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Log backup
  *
- * @method integer getId() Obtain Index.
- * @method void setId(integer $Id) Set Index.
- * @method integer getIndexStartTime() Obtain Index start time.
- * @method void setIndexStartTime(integer $IndexStartTime) Set Index start time.
- * @method integer getIndexEndTime() Obtain Index end time.
- * @method void setIndexEndTime(integer $IndexEndTime) Set Index end time.
- * @method integer getBackupSize() Obtain Compressed size after backup, in MB.
- * @method void setBackupSize(integer $BackupSize) Set Compressed size after backup, in MB.
- * @method integer getStatus() Obtain Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
- * @method void setStatus(integer $Status) Set Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
- * @method integer getRestoreProcessRemindTime() Obtain Remaining restore time in minutes. Minutes must be converted by the frontend.
- * @method void setRestoreProcessRemindTime(integer $RestoreProcessRemindTime) Set Remaining restore time in minutes. Minutes must be converted by the frontend.
- * @method integer getRestoreRemindTime() Obtain Time until which restored logs are retained.
- * @method void setRestoreRemindTime(integer $RestoreRemindTime) Set Time until which restored logs are retained.
- * @method integer getRestoreIndexSize() Obtain Restoration index size.
- * @method void setRestoreIndexSize(integer $RestoreIndexSize) Set Restoration index size.
- * @method integer getRestoreEndTime() Obtain End time of the recovery log execution.
- * @method void setRestoreEndTime(integer $RestoreEndTime) Set End time of the recovery log execution.
- * @method integer getAppId() Obtain appId to which the backup belongs
- * @method void setAppId(integer $AppId) Set appId to which the backup belongs
- * @method integer getAssetId() Obtain Asset ID to which the backup belongs
- * @method void setAssetId(integer $AssetId) Set Asset ID to which the backup belongs
- * @method string getNickName() Obtain Account nickname
- * @method void setNickName(string $NickName) Set Account nickname
- * @method string getUin() Obtain uin of the account to which the asset belongs
- * @method void setUin(string $Uin) Set uin of the account to which the asset belongs
+ * @method integer getId() Obtain <p>Index</p>
+ * @method void setId(integer $Id) Set <p>Index</p>
+ * @method integer getIndexStartTime() Obtain <p>Index start time</p>
+ * @method void setIndexStartTime(integer $IndexStartTime) Set <p>Index start time</p>
+ * @method integer getIndexEndTime() Obtain <p>Index end time</p>
+ * @method void setIndexEndTime(integer $IndexEndTime) Set <p>Index end time</p>
+ * @method integer getBackupSize() Obtain <p>Compressed size after backup. Unit: M</p>
+ * @method void setBackupSize(integer $BackupSize) Set <p>Compressed size after backup. Unit: M</p>
+ * @method integer getStatus() Obtain <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
+ * @method void setStatus(integer $Status) Set <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
+ * @method integer getRestoreProcessRemindTime() Obtain <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
+ * @method void setRestoreProcessRemindTime(integer $RestoreProcessRemindTime) Set <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
+ * @method integer getRestoreRemindTime() Obtain <p>Time retained for restore logs</p>
+ * @method void setRestoreRemindTime(integer $RestoreRemindTime) Set <p>Time retained for restore logs</p>
+ * @method integer getRestoreIndexSize() Obtain <p>Index size for recovery</p>
+ * @method void setRestoreIndexSize(integer $RestoreIndexSize) Set <p>Index size for recovery</p>
+ * @method integer getRestoreEndTime() Obtain <p>Restore log execution end time</p>
+ * @method void setRestoreEndTime(integer $RestoreEndTime) Set <p>Restore log execution end time</p>
+ * @method integer getAppId() Obtain <p>appId of the backup</p>
+ * @method void setAppId(integer $AppId) Set <p>appId of the backup</p>
+ * @method integer getAssetId() Obtain <p>Asset ID to which the backup belongs</p>
+ * @method void setAssetId(integer $AssetId) Set <p>Asset ID to which the backup belongs</p>
+ * @method string getNickName() Obtain <p>Account nickname.</p>
+ * @method void setNickName(string $NickName) Set <p>Account nickname.</p>
+ * @method string getUin() Obtain <p>uin of the account associated with the asset</p>
+ * @method void setUin(string $Uin) Set <p>uin of the account associated with the asset</p>
+ * @method string getInstanceId() Obtain <p>Instance ID.</p>
+ * @method void setInstanceId(string $InstanceId) Set <p>Instance ID.</p>
+ * @method string getInstanceName() Obtain <p>Instance name.</p>
+ * @method void setInstanceName(string $InstanceName) Set <p>Instance name.</p>
+ * @method string getAssetType() Obtain <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
+ * @method void setAssetType(string $AssetType) Set <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
  */
 class BackupLog extends AbstractModel
 {
     /**
-     * @var integer Index.
+     * @var integer <p>Index</p>
      */
     public $Id;
 
     /**
-     * @var integer Index start time.
+     * @var integer <p>Index start time</p>
      */
     public $IndexStartTime;
 
     /**
-     * @var integer Index end time.
+     * @var integer <p>Index end time</p>
      */
     public $IndexEndTime;
 
     /**
-     * @var integer Compressed size after backup, in MB.
+     * @var integer <p>Compressed size after backup. Unit: M</p>
      */
     public $BackupSize;
 
     /**
-     * @var integer Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
+     * @var integer <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
      */
     public $Status;
 
     /**
-     * @var integer Remaining restore time in minutes. Minutes must be converted by the frontend.
+     * @var integer <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
      */
     public $RestoreProcessRemindTime;
 
     /**
-     * @var integer Time until which restored logs are retained.
+     * @var integer <p>Time retained for restore logs</p>
      */
     public $RestoreRemindTime;
 
     /**
-     * @var integer Restoration index size.
+     * @var integer <p>Index size for recovery</p>
      */
     public $RestoreIndexSize;
 
     /**
-     * @var integer End time of the recovery log execution.
+     * @var integer <p>Restore log execution end time</p>
      */
     public $RestoreEndTime;
 
     /**
-     * @var integer appId to which the backup belongs
+     * @var integer <p>appId of the backup</p>
      */
     public $AppId;
 
     /**
-     * @var integer Asset ID to which the backup belongs
+     * @var integer <p>Asset ID to which the backup belongs</p>
      */
     public $AssetId;
 
     /**
-     * @var string Account nickname
+     * @var string <p>Account nickname.</p>
      */
     public $NickName;
 
     /**
-     * @var string uin of the account to which the asset belongs
+     * @var string <p>uin of the account associated with the asset</p>
      */
     public $Uin;
 
     /**
-     * @param integer $Id Index.
-     * @param integer $IndexStartTime Index start time.
-     * @param integer $IndexEndTime Index end time.
-     * @param integer $BackupSize Compressed size after backup, in MB.
-     * @param integer $Status Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
-     * @param integer $RestoreProcessRemindTime Remaining restore time in minutes. Minutes must be converted by the frontend.
-     * @param integer $RestoreRemindTime Time until which restored logs are retained.
-     * @param integer $RestoreIndexSize Restoration index size.
-     * @param integer $RestoreEndTime End time of the recovery log execution.
-     * @param integer $AppId appId to which the backup belongs
-     * @param integer $AssetId Asset ID to which the backup belongs
-     * @param string $NickName Account nickname
-     * @param string $Uin uin of the account to which the asset belongs
+     * @var string <p>Instance ID.</p>
+     */
+    public $InstanceId;
+
+    /**
+     * @var string <p>Instance name.</p>
+     */
+    public $InstanceName;
+
+    /**
+     * @var string <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
+     */
+    public $AssetType;
+
+    /**
+     * @param integer $Id <p>Index</p>
+     * @param integer $IndexStartTime <p>Index start time</p>
+     * @param integer $IndexEndTime <p>Index end time</p>
+     * @param integer $BackupSize <p>Compressed size after backup. Unit: M</p>
+     * @param integer $Status <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
+     * @param integer $RestoreProcessRemindTime <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
+     * @param integer $RestoreRemindTime <p>Time retained for restore logs</p>
+     * @param integer $RestoreIndexSize <p>Index size for recovery</p>
+     * @param integer $RestoreEndTime <p>Restore log execution end time</p>
+     * @param integer $AppId <p>appId of the backup</p>
+     * @param integer $AssetId <p>Asset ID to which the backup belongs</p>
+     * @param string $NickName <p>Account nickname.</p>
+     * @param string $Uin <p>uin of the account associated with the asset</p>
+     * @param string $InstanceId <p>Instance ID.</p>
+     * @param string $InstanceName <p>Instance name.</p>
+     * @param string $AssetType <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
      */
     function __construct()
     {
@@ -192,6 +216,18 @@ class BackupLog extends AbstractModel
 
         if (array_key_exists("Uin",$param) and $param["Uin"] !== null) {
             $this->Uin = $param["Uin"];
+        }
+
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
+        }
+
+        if (array_key_exists("InstanceName",$param) and $param["InstanceName"] !== null) {
+            $this->InstanceName = $param["InstanceName"];
+        }
+
+        if (array_key_exists("AssetType",$param) and $param["AssetType"] !== null) {
+            $this->AssetType = $param["AssetType"];
         }
     }
 }

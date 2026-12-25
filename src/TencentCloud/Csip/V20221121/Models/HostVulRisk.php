@@ -26,12 +26,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEffectHostCount(integer $EffectHostCount) Set <p>Number of affected hosts</p>
  * @method string getLatestScanTime() Obtain <p>Latest scan time<br>Parameter format: YYYY-MM-DD HH:mm:ss</p>
  * @method void setLatestScanTime(string $LatestScanTime) Set <p>Latest scan time<br>Parameter format: YYYY-MM-DD HH:mm:ss</p>
- * @method array getAccount() Obtain <p>Account list it belongs to</p>
- * @method void setAccount(array $Account) Set <p>Account list it belongs to</p>
- * @method string getDefendStatus() Obtain <p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
- * @method void setDefendStatus(string $DefendStatus) Set <p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
- * @method string getRiskStatus() Obtain <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
- * @method void setRiskStatus(string $RiskStatus) Set <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+ * @method array getAccount() Obtain <p>Account list belonging to</p>
+ * @method void setAccount(array $Account) Set <p>Account list belonging to</p>
+ * @method string getDefendStatus() Obtain <p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
+ * @method void setDefendStatus(string $DefendStatus) Set <p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
+ * @method string getRiskStatus() Obtain <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+ * @method void setRiskStatus(string $RiskStatus) Set <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
  * @method VulDetailInfo getVulDetail() Obtain <p>Vulnerability details</p>
  * @method void setVulDetail(VulDetailInfo $VulDetail) Set <p>Vulnerability details</p>
  */
@@ -53,17 +53,17 @@ class HostVulRisk extends AbstractModel
     public $LatestScanTime;
 
     /**
-     * @var array <p>Account list it belongs to</p>
+     * @var array <p>Account list belonging to</p>
      */
     public $Account;
 
     /**
-     * @var string <p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
+     * @var string <p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
      */
     public $DefendStatus;
 
     /**
-     * @var string <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+     * @var string <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
      */
     public $RiskStatus;
 
@@ -76,9 +76,9 @@ class HostVulRisk extends AbstractModel
      * @param integer $RiskID <p>Risk record ID (host_vul_risk.id)</p>
      * @param integer $EffectHostCount <p>Number of affected hosts</p>
      * @param string $LatestScanTime <p>Latest scan time<br>Parameter format: YYYY-MM-DD HH:mm:ss</p>
-     * @param array $Account <p>Account list it belongs to</p>
-     * @param string $DefendStatus <p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
-     * @param string $RiskStatus <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+     * @param array $Account <p>Account list belonging to</p>
+     * @param string $DefendStatus <p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
+     * @param string $RiskStatus <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
      * @param VulDetailInfo $VulDetail <p>Vulnerability details</p>
      */
     function __construct()

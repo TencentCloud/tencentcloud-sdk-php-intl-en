@@ -24,20 +24,20 @@ use TencentCloud\Common\AbstractModel;
  * @method void setList(array $List) Set <p>Task Detail List</p>
  * @method integer getTotal() Obtain <p>Total.</p>
  * @method void setTotal(integer $Total) Set <p>Total.</p>
- * @method integer getVuls() Obtain <p>Vulnerability count</p>
- * @method void setVuls(integer $Vuls) Set <p>Vulnerability count</p>
+ * @method integer getVuls() Obtain <p>Number of vulnerabilities</p>
+ * @method void setVuls(integer $Vuls) Set <p>Number of vulnerabilities</p>
  * @method integer getScanned() Obtain <p>Number of scans</p>
  * @method void setScanned(integer $Scanned) Set <p>Number of scans</p>
- * @method integer getRisk() Obtain <p>Risk quantity.</p>
- * @method void setRisk(integer $Risk) Set <p>Risk quantity.</p>
- * @method integer getFailed() Obtain <p>Number of failures.</p>
- * @method void setFailed(integer $Failed) Set <p>Number of failures.</p>
+ * @method integer getRisk() Obtain <p>Number of risks</p>
+ * @method void setRisk(integer $Risk) Set <p>Number of risks</p>
+ * @method integer getFailed() Obtain <p>Number of failures</p>
+ * @method void setFailed(integer $Failed) Set <p>Number of failures</p>
  * @method integer getProgress() Obtain <p>Scan progress (0-100)</p>
  * @method void setProgress(integer $Progress) Set <p>Scan progress (0-100)</p>
  * @method string getTaskPdf() Obtain <p>Task pdf report address</p>
  * @method void setTaskPdf(string $TaskPdf) Set <p>Task pdf report address</p>
- * @method string getTaskExcel() Obtain <p>Task excel report address</p>
- * @method void setTaskExcel(string $TaskExcel) Set <p>Task excel report address</p>
+ * @method string getTaskExcel() Obtain <p>excel report address of the task</p>
+ * @method void setTaskExcel(string $TaskExcel) Set <p>excel report address of the task</p>
  * @method string getStartTime() Obtain <p>Task start time, format: 2006-01-02T15:04:05+08:00</p>
  * @method void setStartTime(string $StartTime) Set <p>Task start time, format: 2006-01-02T15:04:05+08:00</p>
  * @method string getEndTime() Obtain <p>Task end time, format: 2006-01-02T15:04:05+08:00</p>
@@ -62,7 +62,7 @@ class DescribeVulScanTaskDetailResponse extends AbstractModel
     public $Total;
 
     /**
-     * @var integer <p>Vulnerability count</p>
+     * @var integer <p>Number of vulnerabilities</p>
      */
     public $Vuls;
 
@@ -72,12 +72,12 @@ class DescribeVulScanTaskDetailResponse extends AbstractModel
     public $Scanned;
 
     /**
-     * @var integer <p>Risk quantity.</p>
+     * @var integer <p>Number of risks</p>
      */
     public $Risk;
 
     /**
-     * @var integer <p>Number of failures.</p>
+     * @var integer <p>Number of failures</p>
      */
     public $Failed;
 
@@ -92,7 +92,7 @@ class DescribeVulScanTaskDetailResponse extends AbstractModel
     public $TaskPdf;
 
     /**
-     * @var string <p>Task excel report address</p>
+     * @var string <p>excel report address of the task</p>
      */
     public $TaskExcel;
 
@@ -124,13 +124,13 @@ class DescribeVulScanTaskDetailResponse extends AbstractModel
     /**
      * @param array $List <p>Task Detail List</p>
      * @param integer $Total <p>Total.</p>
-     * @param integer $Vuls <p>Vulnerability count</p>
+     * @param integer $Vuls <p>Number of vulnerabilities</p>
      * @param integer $Scanned <p>Number of scans</p>
-     * @param integer $Risk <p>Risk quantity.</p>
-     * @param integer $Failed <p>Number of failures.</p>
+     * @param integer $Risk <p>Number of risks</p>
+     * @param integer $Failed <p>Number of failures</p>
      * @param integer $Progress <p>Scan progress (0-100)</p>
      * @param string $TaskPdf <p>Task pdf report address</p>
-     * @param string $TaskExcel <p>Task excel report address</p>
+     * @param string $TaskExcel <p>excel report address of the task</p>
      * @param string $StartTime <p>Task start time, format: 2006-01-02T15:04:05+08:00</p>
      * @param string $EndTime <p>Task end time, format: 2006-01-02T15:04:05+08:00</p>
      * @param array $VulId <p>Vulnerability ID</p>

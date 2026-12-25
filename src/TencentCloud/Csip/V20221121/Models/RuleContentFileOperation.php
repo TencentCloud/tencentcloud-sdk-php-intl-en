@@ -18,44 +18,44 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 
+ * EDR file operation rules (ContentType=file_operation, added for high-risk command aggregation and noise reduction).
  *
- * @method RuleContentProcessInfo getProcess() Obtain 
- * @method void setProcess(RuleContentProcessInfo $Process) Set 
- * @method RuleContentProcessInfo getParentProcess() Obtain 
- * @method void setParentProcess(RuleContentProcessInfo $ParentProcess) Set 
- * @method string getFilePath() Obtain 
- * @method void setFilePath(string $FilePath) Set 
- * @method array getFileActions() Obtain 
- * @method void setFileActions(array $FileActions) Set 
+ * @method RuleContentProcessInfo getProcess() Obtain <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
+ * @method void setProcess(RuleContentProcessInfo $Process) Set <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
+ * @method RuleContentProcessInfo getParentProcess() Obtain <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
+ * @method void setParentProcess(RuleContentProcessInfo $ParentProcess) Set <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
+ * @method string getFilePath() Obtain <p>Target file path (regular expression).</p>
+ * @method void setFilePath(string $FilePath) Set <p>Target file path (regular expression).</p>
+ * @method array getFileActions() Obtain <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
+ * @method void setFileActions(array $FileActions) Set <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
  */
 class RuleContentFileOperation extends AbstractModel
 {
     /**
-     * @var RuleContentProcessInfo 
+     * @var RuleContentProcessInfo <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
      */
     public $Process;
 
     /**
-     * @var RuleContentProcessInfo 
+     * @var RuleContentProcessInfo <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
      */
     public $ParentProcess;
 
     /**
-     * @var string 
+     * @var string <p>Target file path (regular expression).</p>
      */
     public $FilePath;
 
     /**
-     * @var array 
+     * @var array <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
      */
     public $FileActions;
 
     /**
-     * @param RuleContentProcessInfo $Process 
-     * @param RuleContentProcessInfo $ParentProcess 
-     * @param string $FilePath 
-     * @param array $FileActions 
+     * @param RuleContentProcessInfo $Process <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
+     * @param RuleContentProcessInfo $ParentProcess <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
+     * @param string $FilePath <p>Target file path (regular expression).</p>
+     * @param array $FileActions <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
      */
     function __construct()
     {

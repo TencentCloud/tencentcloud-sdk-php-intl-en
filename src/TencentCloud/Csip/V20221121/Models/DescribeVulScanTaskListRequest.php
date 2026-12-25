@@ -22,14 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method array getFilters() Obtain <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
- * @method void setFilters(array $Filters) Set <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
- * @method integer getLimit() Obtain <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
- * @method void setLimit(integer $Limit) Set <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
- * @method integer getOffset() Obtain <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
- * @method void setOffset(integer $Offset) Set <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
- * @method string getOrder() Obtain <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
- * @method void setOrder(string $Order) Set <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
+ * @method array getFilters() Obtain <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
+ * @method void setFilters(array $Filters) Set <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
+ * @method integer getLimit() Obtain <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
+ * @method void setLimit(integer $Limit) Set <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
+ * @method integer getOffset() Obtain <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
+ * @method void setOffset(integer $Offset) Set <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
+ * @method string getOrder() Obtain <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
+ * @method void setOrder(string $Order) Set <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
  * @method string getBy() Obtain <p>Sorting field</p><p>Default value: ScanTime</p>
  * @method void setBy(string $By) Set <p>Sorting field</p><p>Default value: ScanTime</p>
  */
@@ -41,22 +41,22 @@ class DescribeVulScanTaskListRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var array <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
+     * @var array <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
      */
     public $Filters;
 
     /**
-     * @var integer <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
+     * @var integer <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
      */
     public $Limit;
 
     /**
-     * @var integer <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
+     * @var integer <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
      */
     public $Offset;
 
     /**
-     * @var string <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
+     * @var string <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
      */
     public $Order;
 
@@ -67,10 +67,10 @@ class DescribeVulScanTaskListRequest extends AbstractModel
 
     /**
      * @param array $MemberId <p>Group account member id</p>
-     * @param array $Filters <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
-     * @param integer $Limit <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
-     * @param integer $Offset <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
-     * @param string $Order <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
+     * @param array $Filters <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
+     * @param integer $Limit <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
+     * @param integer $Offset <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
+     * @param string $Order <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
      * @param string $By <p>Sorting field</p><p>Default value: ScanTime</p>
      */
     function __construct()

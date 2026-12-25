@@ -18,25 +18,25 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Host vulnerability component
+ * Vulnerable components on a host
  *
- * @method HostBriefInfo getHostInfo() Obtain <p>Host brief information</p>
- * @method void setHostInfo(HostBriefInfo $HostInfo) Set <p>Host brief information</p>
+ * @method HostBriefInfo getHostInfo() Obtain <p>Brief host information</p>
+ * @method void setHostInfo(HostBriefInfo $HostInfo) Set <p>Brief host information</p>
  * @method string getEffectVersion() Obtain <p>Affected component version</p>
  * @method void setEffectVersion(string $EffectVersion) Set <p>Affected component version</p>
  * @method string getPath() Obtain <p>Installation path of the component on the host</p>
  * @method void setPath(string $Path) Set <p>Installation path of the component on the host</p>
  * @method string getProcessID() Obtain <p>Associated process ID.</p>
  * @method void setProcessID(string $ProcessID) Set <p>Associated process ID.</p>
- * @method string getFixCommand() Obtain <p>Fix Command (only display)</p>
- * @method void setFixCommand(string $FixCommand) Set <p>Fix Command (only display)</p>
- * @method string getName() Obtain <p>Component name.</p>
- * @method void setName(string $Name) Set <p>Component name.</p>
+ * @method string getFixCommand() Obtain <p>Fix command (only display)</p>
+ * @method void setFixCommand(string $FixCommand) Set <p>Fix command (only display)</p>
+ * @method string getName() Obtain <p>Component name</p>
+ * @method void setName(string $Name) Set <p>Component name</p>
  */
 class HostVulComponent extends AbstractModel
 {
     /**
-     * @var HostBriefInfo <p>Host brief information</p>
+     * @var HostBriefInfo <p>Brief host information</p>
      */
     public $HostInfo;
 
@@ -56,22 +56,22 @@ class HostVulComponent extends AbstractModel
     public $ProcessID;
 
     /**
-     * @var string <p>Fix Command (only display)</p>
+     * @var string <p>Fix command (only display)</p>
      */
     public $FixCommand;
 
     /**
-     * @var string <p>Component name.</p>
+     * @var string <p>Component name</p>
      */
     public $Name;
 
     /**
-     * @param HostBriefInfo $HostInfo <p>Host brief information</p>
+     * @param HostBriefInfo $HostInfo <p>Brief host information</p>
      * @param string $EffectVersion <p>Affected component version</p>
      * @param string $Path <p>Installation path of the component on the host</p>
      * @param string $ProcessID <p>Associated process ID.</p>
-     * @param string $FixCommand <p>Fix Command (only display)</p>
-     * @param string $Name <p>Component name.</p>
+     * @param string $FixCommand <p>Fix command (only display)</p>
+     * @param string $Name <p>Component name</p>
      */
     function __construct()
     {

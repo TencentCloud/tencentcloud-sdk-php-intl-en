@@ -20,26 +20,33 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDspmAssetTableList request structure.
  *
- * @method string getAssetId() Obtain Asset instance ID
- * @method void setAssetId(string $AssetId) Set Asset instance ID
- * @method string getDbName() Obtain Database name.
- * @method void setDbName(string $DbName) Set Database name.
+ * @method string getAssetId() Obtain <p>Asset instance id</p>
+ * @method void setAssetId(string $AssetId) Set <p>Asset instance id</p>
+ * @method string getDbName() Obtain <p>Database name.</p>
+ * @method void setDbName(string $DbName) Set <p>Database name.</p>
+ * @method string getSchemaName() Obtain <p>Schema name</p>
+ * @method void setSchemaName(string $SchemaName) Set <p>Schema name</p>
  * @method array getMemberId() Obtain <p>Group account member id</p>
  * @method void setMemberId(array $MemberId) Set <p>Group account member id</p>
- * @method Filter getFilter() Obtain Filter items.
- * @method void setFilter(Filter $Filter) Set Filter items.
+ * @method Filter getFilter() Obtain <p>Filter item</p>
+ * @method void setFilter(Filter $Filter) Set <p>Filter item</p>
  */
 class DescribeDspmAssetTableListRequest extends AbstractModel
 {
     /**
-     * @var string Asset instance ID
+     * @var string <p>Asset instance id</p>
      */
     public $AssetId;
 
     /**
-     * @var string Database name.
+     * @var string <p>Database name.</p>
      */
     public $DbName;
+
+    /**
+     * @var string <p>Schema name</p>
+     */
+    public $SchemaName;
 
     /**
      * @var array <p>Group account member id</p>
@@ -47,15 +54,16 @@ class DescribeDspmAssetTableListRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var Filter Filter items.
+     * @var Filter <p>Filter item</p>
      */
     public $Filter;
 
     /**
-     * @param string $AssetId Asset instance ID
-     * @param string $DbName Database name.
+     * @param string $AssetId <p>Asset instance id</p>
+     * @param string $DbName <p>Database name.</p>
+     * @param string $SchemaName <p>Schema name</p>
      * @param array $MemberId <p>Group account member id</p>
-     * @param Filter $Filter Filter items.
+     * @param Filter $Filter <p>Filter item</p>
      */
     function __construct()
     {
@@ -76,6 +84,10 @@ class DescribeDspmAssetTableListRequest extends AbstractModel
 
         if (array_key_exists("DbName",$param) and $param["DbName"] !== null) {
             $this->DbName = $param["DbName"];
+        }
+
+        if (array_key_exists("SchemaName",$param) and $param["SchemaName"] !== null) {
+            $this->SchemaName = $param["SchemaName"];
         }
 
         if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
