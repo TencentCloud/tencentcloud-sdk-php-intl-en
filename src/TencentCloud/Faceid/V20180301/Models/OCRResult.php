@@ -37,7 +37,339 @@ use TencentCloud\Common\AbstractModel;
  * @method array getWarnCardInfos() Obtain <p>Alarm code</p><p>Enumeration value:</p><ul><li>-9101: alarm for incomplete document border</li><li>-9102: alarm for document photocopy</li><li>-9103: alarm for document rephotographing</li><li>-9104: document PS alarm</li><li>-9107: document reflective alarm</li><li>-9108: alarm for blurry document</li><li>-9109: alarm capability not enabled</li></ul>
  * @method void setWarnCardInfos(array $WarnCardInfos) Set <p>Alarm code</p><p>Enumeration value:</p><ul><li>-9101: alarm for incomplete document border</li><li>-9102: alarm for document photocopy</li><li>-9103: alarm for document rephotographing</li><li>-9104: document PS alarm</li><li>-9107: document reflective alarm</li><li>-9108: alarm for blurry document</li><li>-9109: alarm capability not enabled</li></ul>
  * @method string getOriginalCardInfo() Obtain <p>Original document recognition information (when CheckMode value is 4, the current field will be returned)</p>
+1.HKIDCard: Hong Kong (China) ID Card
+- CnName: Chinese name
+- EnName: English name
+- Sex: Gender
+- Birthday: Date of birth
+- IdNum: ID card number
+- TelexCode: Telegraph code corresponding to the Chinese name
+- Permanent: Type of permanent resident ID card. 0: non-permanent; 1: permanent; -1: unknown.
+- Symbol: Document symbol printed below the date of birth, e.g. "***AZ"
+- FirstIssueDate: Date of first issue
+- CurrentIssueDate: Date of most recent issue
+- WindowEmbeddedText: Text embedded in the transparent window of the card
+- HKIDVersion: Hong Kong ID card version
+- HeadImage: Large portrait image on the left side of the card
+- SmallHeadImage: Small portrait image on the right side of the card
+- WarnCardInfos: Warning codes
+
+2.MLIDCard: Malaysian ID Card
+- Name: Name
+- ID: ID number
+- Sex: Gender
+- Address: Address
+- Type: Document type
+- Birthday: Date of birth
+- Image: Card image
+- MyKadNumber: Number on the back of the Malaysian ID card (MyKad)
+- WarnCardInfos: Warning codes
+
+3.IndonesiaIDCard: Indonesian ID Card
+- NIK: ID number
+- Nama: Name
+- TempatTglLahir: Place / date of birth
+- JenisKelamin: Gender
+- GolDarah: Blood type
+- Alamat: Address
+- RTRW: Street
+- KelDesa: Village
+- Kecamatan: District
+- Agama: Religion
+- StatusPerkawinan: Marital status
+- Perkerjaan: Occupation
+- KewargaNegaraan: Nationality
+- BerlakuHingga: ID validity period (valid until)
+- IssuedDate: Date of issue
+- Provinsi: Province
+- Kota: City
+- Photo: Cropped portrait image
+- WarnCardInfos: Warning codes
+
+4.PhilippinesVoteID: Philippines Voter's ID
+- VIN: Voter's Identification Number
+- LastName: Last name
+- FirstName: First name
+- MiddleName: Middle name
+- Birthday: Date of birth
+- CivilStatus: marital status
+- Citizenship: Citizenship
+- Address: Address
+- PrecinctNo: Precinct number
+- HeadPortrait: Portrait photo 
+
+5.PhilippinesDrivingLicense: Philippines Driving License
+- HeadPortrait: Portrait photo
+- Name: Name
+- Nationality: Nationality
+- Sex: Gender
+- Address: Address
+- LicenseNo: License number
+- ExpiresDate: Expiry date
+- AgencyCode: Agency code
+- Birthday: Date of birth
+- BloodType: Blood type
+- Height: Height
+- Weight: Body weight
+- EyeColor: Eye color
+- DLCodes: Driving license category codes
+- Restrictions: Numeric restriction codes
+- Conditions: Additional driving conditions
+
+6.PhilippinesTinID: Philippines TIN ID
+- LicenseNumber: Document number
+- FullName: Full name
+- GivenName: Given name
+- MiddleName: Middle name
+- LastName: Last name
+- Birthday: Date of birth
+- IssueDate: Date of issue
+- RDO: Revenue District Office code
+- Address: Address
+- HeadPortrait: Portrait photo
+
+7.PhilippinesSSSID: Philippines SSS ID
+- LicenseNumber: Document number
+- FullName: Full name
+- GivenName: Given name
+- MiddleName: Middle name
+- LastName: Last name
+- Birthday: Date of birth
+- HeadPortrait: Portrait photo
+
+8.PhilippinesUMID: Philippines UMID
+- CRN: Common Reference Number
+- Surname: Surname
+- GivenName: Given name
+- MiddleName: Middle name
+- Sex: Gender
+- Birthday: Date of birth
+- Address: Address
+- HeadPortrait: Portrait photo
+
+9.InternationalIDPassport: Passports of the Hong Kong, Macao and Taiwan regions and foreign passports
+-  ID: ID number
+-   Surname: Surname
+-   GivEnName: Given name
+-   Name: Full name
+-   Type: Type
+-   DateOfBirth: Date of birth
+-   Sex: Gender
+-   IssuingCountry: Issuing country
+-   Nationality: Nationality
+-   DateOfExpiration: Expiry date
+-   CodeSet: First MRZ code line at the bottom
+-   CodeCrc: Second MRZ code line at the bottom
+-   Image: Portrait image in the document
+-   WarnCardInfos: Warning codes
+
+10.ThailandIDCard: Thai ID Card
+- ID: ID number
+- ThaiName: Name in Thai
+- EnFirstName: English first name
+- EnLastName: English last name
+- Birthday: Date of birth in Thai
+- EnBirthday: Date of birth in English
+- IssueDate: Date of issue in Thai
+- EnIssueDate: Date of issue in English
+- ExpirationDate: Date of expiry in Thai
+- EnExpirationDate: Date of expiry in English
+- Address: Address
+- Religion: Religion
+- SerialNumber: Serial number
+- PortraitImage: Portrait photo on the card
+- LaserID: laser ID
+- WarnCardInfos: Warning codes
+
+11.SingaporeIDCard: Singapore ID Card
+- ChName: Chinese name
+- EnName: English name
+- Sex: Gender
+- CountryOfBirth: Country of birth
+- Birthday: Date of birth
+- ID: ID number
+- Race: Race
+- Photo: Photo
+- WarnCardInfos: Warning codes
+
+12.MainlandIDCard: Mainland China ID Card
+- Name: Name
+- Sex: Gender
+- Nation: Ethnicity
+- Birth: Date of birth
+- Address: Address
+- IdNum: ID card number
+- PortraitImage: Portrait on the ID card
+- Authority: Issuing authority
+- ValidDate: Validity period of the document
+- WarnCardInfos: Warning codes
  * @method void setOriginalCardInfo(string $OriginalCardInfo) Set <p>Original document recognition information (when CheckMode value is 4, the current field will be returned)</p>
+1.HKIDCard: Hong Kong (China) ID Card
+- CnName: Chinese name
+- EnName: English name
+- Sex: Gender
+- Birthday: Date of birth
+- IdNum: ID card number
+- TelexCode: Telegraph code corresponding to the Chinese name
+- Permanent: Type of permanent resident ID card. 0: non-permanent; 1: permanent; -1: unknown.
+- Symbol: Document symbol printed below the date of birth, e.g. "***AZ"
+- FirstIssueDate: Date of first issue
+- CurrentIssueDate: Date of most recent issue
+- WindowEmbeddedText: Text embedded in the transparent window of the card
+- HKIDVersion: Hong Kong ID card version
+- HeadImage: Large portrait image on the left side of the card
+- SmallHeadImage: Small portrait image on the right side of the card
+- WarnCardInfos: Warning codes
+
+2.MLIDCard: Malaysian ID Card
+- Name: Name
+- ID: ID number
+- Sex: Gender
+- Address: Address
+- Type: Document type
+- Birthday: Date of birth
+- Image: Card image
+- MyKadNumber: Number on the back of the Malaysian ID card (MyKad)
+- WarnCardInfos: Warning codes
+
+3.IndonesiaIDCard: Indonesian ID Card
+- NIK: ID number
+- Nama: Name
+- TempatTglLahir: Place / date of birth
+- JenisKelamin: Gender
+- GolDarah: Blood type
+- Alamat: Address
+- RTRW: Street
+- KelDesa: Village
+- Kecamatan: District
+- Agama: Religion
+- StatusPerkawinan: Marital status
+- Perkerjaan: Occupation
+- KewargaNegaraan: Nationality
+- BerlakuHingga: ID validity period (valid until)
+- IssuedDate: Date of issue
+- Provinsi: Province
+- Kota: City
+- Photo: Cropped portrait image
+- WarnCardInfos: Warning codes
+
+4.PhilippinesVoteID: Philippines Voter's ID
+- VIN: Voter's Identification Number
+- LastName: Last name
+- FirstName: First name
+- MiddleName: Middle name
+- Birthday: Date of birth
+- CivilStatus: marital status
+- Citizenship: Citizenship
+- Address: Address
+- PrecinctNo: Precinct number
+- HeadPortrait: Portrait photo 
+
+5.PhilippinesDrivingLicense: Philippines Driving License
+- HeadPortrait: Portrait photo
+- Name: Name
+- Nationality: Nationality
+- Sex: Gender
+- Address: Address
+- LicenseNo: License number
+- ExpiresDate: Expiry date
+- AgencyCode: Agency code
+- Birthday: Date of birth
+- BloodType: Blood type
+- Height: Height
+- Weight: Body weight
+- EyeColor: Eye color
+- DLCodes: Driving license category codes
+- Restrictions: Numeric restriction codes
+- Conditions: Additional driving conditions
+
+6.PhilippinesTinID: Philippines TIN ID
+- LicenseNumber: Document number
+- FullName: Full name
+- GivenName: Given name
+- MiddleName: Middle name
+- LastName: Last name
+- Birthday: Date of birth
+- IssueDate: Date of issue
+- RDO: Revenue District Office code
+- Address: Address
+- HeadPortrait: Portrait photo
+
+7.PhilippinesSSSID: Philippines SSS ID
+- LicenseNumber: Document number
+- FullName: Full name
+- GivenName: Given name
+- MiddleName: Middle name
+- LastName: Last name
+- Birthday: Date of birth
+- HeadPortrait: Portrait photo
+
+8.PhilippinesUMID: Philippines UMID
+- CRN: Common Reference Number
+- Surname: Surname
+- GivenName: Given name
+- MiddleName: Middle name
+- Sex: Gender
+- Birthday: Date of birth
+- Address: Address
+- HeadPortrait: Portrait photo
+
+9.InternationalIDPassport: Passports of the Hong Kong, Macao and Taiwan regions and foreign passports
+-  ID: ID number
+-   Surname: Surname
+-   GivEnName: Given name
+-   Name: Full name
+-   Type: Type
+-   DateOfBirth: Date of birth
+-   Sex: Gender
+-   IssuingCountry: Issuing country
+-   Nationality: Nationality
+-   DateOfExpiration: Expiry date
+-   CodeSet: First MRZ code line at the bottom
+-   CodeCrc: Second MRZ code line at the bottom
+-   Image: Portrait image in the document
+-   WarnCardInfos: Warning codes
+
+10.ThailandIDCard: Thai ID Card
+- ID: ID number
+- ThaiName: Name in Thai
+- EnFirstName: English first name
+- EnLastName: English last name
+- Birthday: Date of birth in Thai
+- EnBirthday: Date of birth in English
+- IssueDate: Date of issue in Thai
+- EnIssueDate: Date of issue in English
+- ExpirationDate: Date of expiry in Thai
+- EnExpirationDate: Date of expiry in English
+- Address: Address
+- Religion: Religion
+- SerialNumber: Serial number
+- PortraitImage: Portrait photo on the card
+- LaserID: laser ID
+- WarnCardInfos: Warning codes
+
+11.SingaporeIDCard: Singapore ID Card
+- ChName: Chinese name
+- EnName: English name
+- Sex: Gender
+- CountryOfBirth: Country of birth
+- Birthday: Date of birth
+- ID: ID number
+- Race: Race
+- Photo: Photo
+- WarnCardInfos: Warning codes
+
+12.MainlandIDCard: Mainland China ID Card
+- Name: Name
+- Sex: Gender
+- Nation: Ethnicity
+- Birth: Date of birth
+- Address: Address
+- IdNum: ID card number
+- PortraitImage: Portrait on the ID card
+- Authority: Issuing authority
+- ValidDate: Validity period of the document
+- WarnCardInfos: Warning codes
  * @method string getHeadImageBase64() Obtain <p>Portrait matting in the document</p>
  * @method void setHeadImageBase64(string $HeadImageBase64) Set <p>Portrait matting in the document</p>
  * @method string getCardBackImageBase64() Obtain <p>Base64 of the back image of the identity document</p>
@@ -96,6 +428,172 @@ class OCRResult extends AbstractModel
 
     /**
      * @var string <p>Original document recognition information (when CheckMode value is 4, the current field will be returned)</p>
+1.HKIDCard: Hong Kong (China) ID Card
+- CnName: Chinese name
+- EnName: English name
+- Sex: Gender
+- Birthday: Date of birth
+- IdNum: ID card number
+- TelexCode: Telegraph code corresponding to the Chinese name
+- Permanent: Type of permanent resident ID card. 0: non-permanent; 1: permanent; -1: unknown.
+- Symbol: Document symbol printed below the date of birth, e.g. "***AZ"
+- FirstIssueDate: Date of first issue
+- CurrentIssueDate: Date of most recent issue
+- WindowEmbeddedText: Text embedded in the transparent window of the card
+- HKIDVersion: Hong Kong ID card version
+- HeadImage: Large portrait image on the left side of the card
+- SmallHeadImage: Small portrait image on the right side of the card
+- WarnCardInfos: Warning codes
+
+2.MLIDCard: Malaysian ID Card
+- Name: Name
+- ID: ID number
+- Sex: Gender
+- Address: Address
+- Type: Document type
+- Birthday: Date of birth
+- Image: Card image
+- MyKadNumber: Number on the back of the Malaysian ID card (MyKad)
+- WarnCardInfos: Warning codes
+
+3.IndonesiaIDCard: Indonesian ID Card
+- NIK: ID number
+- Nama: Name
+- TempatTglLahir: Place / date of birth
+- JenisKelamin: Gender
+- GolDarah: Blood type
+- Alamat: Address
+- RTRW: Street
+- KelDesa: Village
+- Kecamatan: District
+- Agama: Religion
+- StatusPerkawinan: Marital status
+- Perkerjaan: Occupation
+- KewargaNegaraan: Nationality
+- BerlakuHingga: ID validity period (valid until)
+- IssuedDate: Date of issue
+- Provinsi: Province
+- Kota: City
+- Photo: Cropped portrait image
+- WarnCardInfos: Warning codes
+
+4.PhilippinesVoteID: Philippines Voter's ID
+- VIN: Voter's Identification Number
+- LastName: Last name
+- FirstName: First name
+- MiddleName: Middle name
+- Birthday: Date of birth
+- CivilStatus: marital status
+- Citizenship: Citizenship
+- Address: Address
+- PrecinctNo: Precinct number
+- HeadPortrait: Portrait photo 
+
+5.PhilippinesDrivingLicense: Philippines Driving License
+- HeadPortrait: Portrait photo
+- Name: Name
+- Nationality: Nationality
+- Sex: Gender
+- Address: Address
+- LicenseNo: License number
+- ExpiresDate: Expiry date
+- AgencyCode: Agency code
+- Birthday: Date of birth
+- BloodType: Blood type
+- Height: Height
+- Weight: Body weight
+- EyeColor: Eye color
+- DLCodes: Driving license category codes
+- Restrictions: Numeric restriction codes
+- Conditions: Additional driving conditions
+
+6.PhilippinesTinID: Philippines TIN ID
+- LicenseNumber: Document number
+- FullName: Full name
+- GivenName: Given name
+- MiddleName: Middle name
+- LastName: Last name
+- Birthday: Date of birth
+- IssueDate: Date of issue
+- RDO: Revenue District Office code
+- Address: Address
+- HeadPortrait: Portrait photo
+
+7.PhilippinesSSSID: Philippines SSS ID
+- LicenseNumber: Document number
+- FullName: Full name
+- GivenName: Given name
+- MiddleName: Middle name
+- LastName: Last name
+- Birthday: Date of birth
+- HeadPortrait: Portrait photo
+
+8.PhilippinesUMID: Philippines UMID
+- CRN: Common Reference Number
+- Surname: Surname
+- GivenName: Given name
+- MiddleName: Middle name
+- Sex: Gender
+- Birthday: Date of birth
+- Address: Address
+- HeadPortrait: Portrait photo
+
+9.InternationalIDPassport: Passports of the Hong Kong, Macao and Taiwan regions and foreign passports
+-  ID: ID number
+-   Surname: Surname
+-   GivEnName: Given name
+-   Name: Full name
+-   Type: Type
+-   DateOfBirth: Date of birth
+-   Sex: Gender
+-   IssuingCountry: Issuing country
+-   Nationality: Nationality
+-   DateOfExpiration: Expiry date
+-   CodeSet: First MRZ code line at the bottom
+-   CodeCrc: Second MRZ code line at the bottom
+-   Image: Portrait image in the document
+-   WarnCardInfos: Warning codes
+
+10.ThailandIDCard: Thai ID Card
+- ID: ID number
+- ThaiName: Name in Thai
+- EnFirstName: English first name
+- EnLastName: English last name
+- Birthday: Date of birth in Thai
+- EnBirthday: Date of birth in English
+- IssueDate: Date of issue in Thai
+- EnIssueDate: Date of issue in English
+- ExpirationDate: Date of expiry in Thai
+- EnExpirationDate: Date of expiry in English
+- Address: Address
+- Religion: Religion
+- SerialNumber: Serial number
+- PortraitImage: Portrait photo on the card
+- LaserID: laser ID
+- WarnCardInfos: Warning codes
+
+11.SingaporeIDCard: Singapore ID Card
+- ChName: Chinese name
+- EnName: English name
+- Sex: Gender
+- CountryOfBirth: Country of birth
+- Birthday: Date of birth
+- ID: ID number
+- Race: Race
+- Photo: Photo
+- WarnCardInfos: Warning codes
+
+12.MainlandIDCard: Mainland China ID Card
+- Name: Name
+- Sex: Gender
+- Nation: Ethnicity
+- Birth: Date of birth
+- Address: Address
+- IdNum: ID card number
+- PortraitImage: Portrait on the ID card
+- Authority: Issuing authority
+- ValidDate: Validity period of the document
+- WarnCardInfos: Warning codes
      */
     public $OriginalCardInfo;
 
@@ -127,6 +625,172 @@ ABNORMAL: Verification completed with alerts raised.
      * @param string $CardBackCutImageBase64 <p>Base64 of the edge-cropped image of the back of an identity document</p>
      * @param array $WarnCardInfos <p>Alarm code</p><p>Enumeration value:</p><ul><li>-9101: alarm for incomplete document border</li><li>-9102: alarm for document photocopy</li><li>-9103: alarm for document rephotographing</li><li>-9104: document PS alarm</li><li>-9107: document reflective alarm</li><li>-9108: alarm for blurry document</li><li>-9109: alarm capability not enabled</li></ul>
      * @param string $OriginalCardInfo <p>Original document recognition information (when CheckMode value is 4, the current field will be returned)</p>
+1.HKIDCard: Hong Kong (China) ID Card
+- CnName: Chinese name
+- EnName: English name
+- Sex: Gender
+- Birthday: Date of birth
+- IdNum: ID card number
+- TelexCode: Telegraph code corresponding to the Chinese name
+- Permanent: Type of permanent resident ID card. 0: non-permanent; 1: permanent; -1: unknown.
+- Symbol: Document symbol printed below the date of birth, e.g. "***AZ"
+- FirstIssueDate: Date of first issue
+- CurrentIssueDate: Date of most recent issue
+- WindowEmbeddedText: Text embedded in the transparent window of the card
+- HKIDVersion: Hong Kong ID card version
+- HeadImage: Large portrait image on the left side of the card
+- SmallHeadImage: Small portrait image on the right side of the card
+- WarnCardInfos: Warning codes
+
+2.MLIDCard: Malaysian ID Card
+- Name: Name
+- ID: ID number
+- Sex: Gender
+- Address: Address
+- Type: Document type
+- Birthday: Date of birth
+- Image: Card image
+- MyKadNumber: Number on the back of the Malaysian ID card (MyKad)
+- WarnCardInfos: Warning codes
+
+3.IndonesiaIDCard: Indonesian ID Card
+- NIK: ID number
+- Nama: Name
+- TempatTglLahir: Place / date of birth
+- JenisKelamin: Gender
+- GolDarah: Blood type
+- Alamat: Address
+- RTRW: Street
+- KelDesa: Village
+- Kecamatan: District
+- Agama: Religion
+- StatusPerkawinan: Marital status
+- Perkerjaan: Occupation
+- KewargaNegaraan: Nationality
+- BerlakuHingga: ID validity period (valid until)
+- IssuedDate: Date of issue
+- Provinsi: Province
+- Kota: City
+- Photo: Cropped portrait image
+- WarnCardInfos: Warning codes
+
+4.PhilippinesVoteID: Philippines Voter's ID
+- VIN: Voter's Identification Number
+- LastName: Last name
+- FirstName: First name
+- MiddleName: Middle name
+- Birthday: Date of birth
+- CivilStatus: marital status
+- Citizenship: Citizenship
+- Address: Address
+- PrecinctNo: Precinct number
+- HeadPortrait: Portrait photo 
+
+5.PhilippinesDrivingLicense: Philippines Driving License
+- HeadPortrait: Portrait photo
+- Name: Name
+- Nationality: Nationality
+- Sex: Gender
+- Address: Address
+- LicenseNo: License number
+- ExpiresDate: Expiry date
+- AgencyCode: Agency code
+- Birthday: Date of birth
+- BloodType: Blood type
+- Height: Height
+- Weight: Body weight
+- EyeColor: Eye color
+- DLCodes: Driving license category codes
+- Restrictions: Numeric restriction codes
+- Conditions: Additional driving conditions
+
+6.PhilippinesTinID: Philippines TIN ID
+- LicenseNumber: Document number
+- FullName: Full name
+- GivenName: Given name
+- MiddleName: Middle name
+- LastName: Last name
+- Birthday: Date of birth
+- IssueDate: Date of issue
+- RDO: Revenue District Office code
+- Address: Address
+- HeadPortrait: Portrait photo
+
+7.PhilippinesSSSID: Philippines SSS ID
+- LicenseNumber: Document number
+- FullName: Full name
+- GivenName: Given name
+- MiddleName: Middle name
+- LastName: Last name
+- Birthday: Date of birth
+- HeadPortrait: Portrait photo
+
+8.PhilippinesUMID: Philippines UMID
+- CRN: Common Reference Number
+- Surname: Surname
+- GivenName: Given name
+- MiddleName: Middle name
+- Sex: Gender
+- Birthday: Date of birth
+- Address: Address
+- HeadPortrait: Portrait photo
+
+9.InternationalIDPassport: Passports of the Hong Kong, Macao and Taiwan regions and foreign passports
+-  ID: ID number
+-   Surname: Surname
+-   GivEnName: Given name
+-   Name: Full name
+-   Type: Type
+-   DateOfBirth: Date of birth
+-   Sex: Gender
+-   IssuingCountry: Issuing country
+-   Nationality: Nationality
+-   DateOfExpiration: Expiry date
+-   CodeSet: First MRZ code line at the bottom
+-   CodeCrc: Second MRZ code line at the bottom
+-   Image: Portrait image in the document
+-   WarnCardInfos: Warning codes
+
+10.ThailandIDCard: Thai ID Card
+- ID: ID number
+- ThaiName: Name in Thai
+- EnFirstName: English first name
+- EnLastName: English last name
+- Birthday: Date of birth in Thai
+- EnBirthday: Date of birth in English
+- IssueDate: Date of issue in Thai
+- EnIssueDate: Date of issue in English
+- ExpirationDate: Date of expiry in Thai
+- EnExpirationDate: Date of expiry in English
+- Address: Address
+- Religion: Religion
+- SerialNumber: Serial number
+- PortraitImage: Portrait photo on the card
+- LaserID: laser ID
+- WarnCardInfos: Warning codes
+
+11.SingaporeIDCard: Singapore ID Card
+- ChName: Chinese name
+- EnName: English name
+- Sex: Gender
+- CountryOfBirth: Country of birth
+- Birthday: Date of birth
+- ID: ID number
+- Race: Race
+- Photo: Photo
+- WarnCardInfos: Warning codes
+
+12.MainlandIDCard: Mainland China ID Card
+- Name: Name
+- Sex: Gender
+- Nation: Ethnicity
+- Birth: Date of birth
+- Address: Address
+- IdNum: ID card number
+- PortraitImage: Portrait on the ID card
+- Authority: Issuing authority
+- ValidDate: Validity period of the document
+- WarnCardInfos: Warning codes
      * @param string $HeadImageBase64 <p>Portrait matting in the document</p>
      * @param string $CardBackImageBase64 <p>Base64 of the back image of the identity document</p>
      * @param string $CardResultStatus Card verification status:

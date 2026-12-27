@@ -20,60 +20,51 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CompareFaceLiveness response structure.
  *
- * @method string getResult() Obtain Business Error Codes.
--When the return value is "Success", it indicates that liveness detection and face comparison passed. Determined to be the same person.
--When the return value is "FailedOperation.CompareLowSimilarity", it indicates that liveness detection passed, but face comparison similarity is below 70. Determined not to be the same person.
--For other error cases, please refer to [Selfie Verification (Pure API) Error Codes](https://www.tencentcloud.com/document/product/1061/55390?lang=en&pg=#97df7537-87fe-4266-87e9-02c816d41ee2)
- * @method void setResult(string $Result) Set Business Error Codes.
--When the return value is "Success", it indicates that liveness detection and face comparison passed. Determined to be the same person.
--When the return value is "FailedOperation.CompareLowSimilarity", it indicates that liveness detection passed, but face comparison similarity is below 70. Determined not to be the same person.
--For other error cases, please refer to [Selfie Verification (Pure API) Error Codes](https://www.tencentcloud.com/document/product/1061/55390?lang=en&pg=#97df7537-87fe-4266-87e9-02c816d41ee2)
- * @method string getDescription() Obtain The service result description
- * @method void setDescription(string $Description) Set The service result description
- * @method float getSim() Obtain This value indicates the similarity of face comparison. Value range: 0.00-100.00.
-- The false acceptance rate for a threshold of 70 is 0.1%, and for a threshold of 80, it is 0.01%.
-- This value is valid when the Result parameter is "Success" or "FailedOperation.CompareLowSimilarity".
- * @method void setSim(float $Sim) Set This value indicates the similarity of face comparison. Value range: 0.00-100.00.
-- The false acceptance rate for a threshold of 70 is 0.1%, and for a threshold of 80, it is 0.01%.
-- This value is valid when the Result parameter is "Success" or "FailedOperation.CompareLowSimilarity".
- * @method string getBestFrameBase64() Obtain The best screenshot photo from the video after verification, encoded in BASE64, in jpg format.
-The optimal screenshot of the video after verification is the value encoded by BASE64, jpg format. 
-Note: This field may return "null", indicating that no valid value can be obtained. 
-Example values: "/9j/4AAQSk... (total length:142036)s97n//2Q=="
- * @method void setBestFrameBase64(string $BestFrameBase64) Set The best screenshot photo from the video after verification, encoded in BASE64, in jpg format.
-The optimal screenshot of the video after verification is the value encoded by BASE64, jpg format. 
-Note: This field may return "null", indicating that no valid value can be obtained. 
-Example values: "/9j/4AAQSk... (total length:142036)s97n//2Q=="
+ * @method string getResult() Obtain Business error code.
+- If the returned value is "Success", liveness detection and face comparison are passed, and the person is determined to be the same.
+- If the returned value is "FailedOperation.CompareLowSimilarity", liveness detection is passed, but the face comparison similarity is lower than 70, and the person is determined not to be the same.
+- For other errors, see [Liveness face comparison (pure API) error codes](https://www.tencentcloud.com/zh/document/product/1061/55390?lang=zh&pg=#97df7537-87fe-4266-87e9-02c816d41ee2)
+ * @method void setResult(string $Result) Set Business error code.
+- If the returned value is "Success", liveness detection and face comparison are passed, and the person is determined to be the same.
+- If the returned value is "FailedOperation.CompareLowSimilarity", liveness detection is passed, but the face comparison similarity is lower than 70, and the person is determined not to be the same.
+- For other errors, see [Liveness face comparison (pure API) error codes](https://www.tencentcloud.com/zh/document/product/1061/55390?lang=zh&pg=#97df7537-87fe-4266-87e9-02c816d41ee2)
+ * @method string getDescription() Obtain Business result description.
+ * @method void setDescription(string $Description) Set Business result description.
+ * @method float getSim() Obtain This value indicates the face comparison similarity, with a value range of [0.00, 100.00].
+- The false pass rate is one in a thousand at a threshold of 70 and one in ten thousand at a threshold of 80.
+- This value is valid only when the value of `Result` is "Success" or "FailedOperation.CompareLowSimilarity".
+ * @method void setSim(float $Sim) Set This value indicates the face comparison similarity, with a value range of [0.00, 100.00].
+- The false pass rate is one in a thousand at a threshold of 70 and one in ten thousand at a threshold of 80.
+- This value is valid only when the value of `Result` is "Success" or "FailedOperation.CompareLowSimilarity".
+ * @method string getBestFrameBase64() Obtain Best screenshot of the video after verification passes. The image is a BASE64-encoded value in jpg format.
+ * @method void setBestFrameBase64(string $BestFrameBase64) Set Best screenshot of the video after verification passes. The image is a BASE64-encoded value in jpg format.
  * @method string getRequestId() Obtain The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  * @method void setRequestId(string $RequestId) Set The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  */
 class CompareFaceLivenessResponse extends AbstractModel
 {
     /**
-     * @var string Business Error Codes.
--When the return value is "Success", it indicates that liveness detection and face comparison passed. Determined to be the same person.
--When the return value is "FailedOperation.CompareLowSimilarity", it indicates that liveness detection passed, but face comparison similarity is below 70. Determined not to be the same person.
--For other error cases, please refer to [Selfie Verification (Pure API) Error Codes](https://www.tencentcloud.com/document/product/1061/55390?lang=en&pg=#97df7537-87fe-4266-87e9-02c816d41ee2)
+     * @var string Business error code.
+- If the returned value is "Success", liveness detection and face comparison are passed, and the person is determined to be the same.
+- If the returned value is "FailedOperation.CompareLowSimilarity", liveness detection is passed, but the face comparison similarity is lower than 70, and the person is determined not to be the same.
+- For other errors, see [Liveness face comparison (pure API) error codes](https://www.tencentcloud.com/zh/document/product/1061/55390?lang=zh&pg=#97df7537-87fe-4266-87e9-02c816d41ee2)
      */
     public $Result;
 
     /**
-     * @var string The service result description
+     * @var string Business result description.
      */
     public $Description;
 
     /**
-     * @var float This value indicates the similarity of face comparison. Value range: 0.00-100.00.
-- The false acceptance rate for a threshold of 70 is 0.1%, and for a threshold of 80, it is 0.01%.
-- This value is valid when the Result parameter is "Success" or "FailedOperation.CompareLowSimilarity".
+     * @var float This value indicates the face comparison similarity, with a value range of [0.00, 100.00].
+- The false pass rate is one in a thousand at a threshold of 70 and one in ten thousand at a threshold of 80.
+- This value is valid only when the value of `Result` is "Success" or "FailedOperation.CompareLowSimilarity".
      */
     public $Sim;
 
     /**
-     * @var string The best screenshot photo from the video after verification, encoded in BASE64, in jpg format.
-The optimal screenshot of the video after verification is the value encoded by BASE64, jpg format. 
-Note: This field may return "null", indicating that no valid value can be obtained. 
-Example values: "/9j/4AAQSk... (total length:142036)s97n//2Q=="
+     * @var string Best screenshot of the video after verification passes. The image is a BASE64-encoded value in jpg format.
      */
     public $BestFrameBase64;
 
@@ -83,18 +74,15 @@ Example values: "/9j/4AAQSk... (total length:142036)s97n//2Q=="
     public $RequestId;
 
     /**
-     * @param string $Result Business Error Codes.
--When the return value is "Success", it indicates that liveness detection and face comparison passed. Determined to be the same person.
--When the return value is "FailedOperation.CompareLowSimilarity", it indicates that liveness detection passed, but face comparison similarity is below 70. Determined not to be the same person.
--For other error cases, please refer to [Selfie Verification (Pure API) Error Codes](https://www.tencentcloud.com/document/product/1061/55390?lang=en&pg=#97df7537-87fe-4266-87e9-02c816d41ee2)
-     * @param string $Description The service result description
-     * @param float $Sim This value indicates the similarity of face comparison. Value range: 0.00-100.00.
-- The false acceptance rate for a threshold of 70 is 0.1%, and for a threshold of 80, it is 0.01%.
-- This value is valid when the Result parameter is "Success" or "FailedOperation.CompareLowSimilarity".
-     * @param string $BestFrameBase64 The best screenshot photo from the video after verification, encoded in BASE64, in jpg format.
-The optimal screenshot of the video after verification is the value encoded by BASE64, jpg format. 
-Note: This field may return "null", indicating that no valid value can be obtained. 
-Example values: "/9j/4AAQSk... (total length:142036)s97n//2Q=="
+     * @param string $Result Business error code.
+- If the returned value is "Success", liveness detection and face comparison are passed, and the person is determined to be the same.
+- If the returned value is "FailedOperation.CompareLowSimilarity", liveness detection is passed, but the face comparison similarity is lower than 70, and the person is determined not to be the same.
+- For other errors, see [Liveness face comparison (pure API) error codes](https://www.tencentcloud.com/zh/document/product/1061/55390?lang=zh&pg=#97df7537-87fe-4266-87e9-02c816d41ee2)
+     * @param string $Description Business result description.
+     * @param float $Sim This value indicates the face comparison similarity, with a value range of [0.00, 100.00].
+- The false pass rate is one in a thousand at a threshold of 70 and one in ten thousand at a threshold of 80.
+- This value is valid only when the value of `Result` is "Success" or "FailedOperation.CompareLowSimilarity".
+     * @param string $BestFrameBase64 Best screenshot of the video after verification passes. The image is a BASE64-encoded value in jpg format.
      * @param string $RequestId The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
      */
     function __construct()
