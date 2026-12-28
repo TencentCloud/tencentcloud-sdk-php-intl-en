@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
  * @method void setZoneId(string $ZoneId) Set <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
- * @method string getNamespaceId() Obtain <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
- * @method void setNamespaceId(string $NamespaceId) Set <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
+ * @method string getNamespaceId() Obtain <p>ID of the KV namespace under this site. It must contain at least one non-whitespace character.</p>
+ * @method void setNamespaceId(string $NamespaceId) Set <p>ID of the KV namespace under this site. It must contain at least one non-whitespace character.</p>
  * @method string getProjectId() Obtain <p>ID of the project under the same site. It must contain at least one non-whitespace character.</p>
  * @method void setProjectId(string $ProjectId) Set <p>ID of the project under the same site. It must contain at least one non-whitespace character.</p>
  */
@@ -35,7 +35,7 @@ class UnbindKVNamespaceFromProjectRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var string <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
+     * @var string <p>ID of the KV namespace under this site. It must contain at least one non-whitespace character.</p>
      */
     public $NamespaceId;
 
@@ -46,7 +46,7 @@ class UnbindKVNamespaceFromProjectRequest extends AbstractModel
 
     /**
      * @param string $ZoneId <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
-     * @param string $NamespaceId <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
+     * @param string $NamespaceId <p>ID of the KV namespace under this site. It must contain at least one non-whitespace character.</p>
      * @param string $ProjectId <p>ID of the project under the same site. It must contain at least one non-whitespace character.</p>
      */
     function __construct()

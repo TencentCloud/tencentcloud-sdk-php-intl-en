@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteProject request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getProjectId() Obtain <p>Project ID</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
+ * @method string getZoneId() Obtain <p>Makers site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID.</p>
+ * @method string getProjectId() Obtain <p>Project ID.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
  */
 class DeleteProjectRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID</p>
+     * @var string <p>Makers site ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Project ID</p>
+     * @var string <p>Project ID.</p>
      */
     public $ProjectId;
 
     /**
-     * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $ProjectId <p>Project ID</p>
+     * @param string $ZoneId <p>Makers site ID.</p>
+     * @param string $ProjectId <p>Project ID.</p>
      */
     function __construct()
     {

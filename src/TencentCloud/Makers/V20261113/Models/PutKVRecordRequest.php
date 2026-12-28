@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) Set <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
  * @method string getNamespaceId() Obtain <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
  * @method void setNamespaceId(string $NamespaceId) Set <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
- * @method string getKey() Obtain <p>UTF-8 text, 1–512 bytes. Spaces are preserved. C0/C1 control characters (including DEL) or unpaired UTF-16 surrogates are not allowed.</p>
- * @method void setKey(string $Key) Set <p>UTF-8 text, 1–512 bytes. Spaces are preserved. C0/C1 control characters (including DEL) or unpaired UTF-16 surrogates are not allowed.</p>
+ * @method string getKey() Obtain <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
+ * @method void setKey(string $Key) Set <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
  * @method string getValue() Obtain <p>Non-empty UTF-8 text, 1–1048576 bytes (1 MiB). Unpaired UTF-16 surrogates are not allowed. Submit the text directly without Base64 encoding.</p>
  * @method void setValue(string $Value) Set <p>Non-empty UTF-8 text, 1–1048576 bytes (1 MiB). Unpaired UTF-16 surrogates are not allowed. Submit the text directly without Base64 encoding.</p>
  */
@@ -42,7 +42,7 @@ class PutKVRecordRequest extends AbstractModel
     public $NamespaceId;
 
     /**
-     * @var string <p>UTF-8 text, 1–512 bytes. Spaces are preserved. C0/C1 control characters (including DEL) or unpaired UTF-16 surrogates are not allowed.</p>
+     * @var string <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
      */
     public $Key;
 
@@ -54,7 +54,7 @@ class PutKVRecordRequest extends AbstractModel
     /**
      * @param string $ZoneId <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
      * @param string $NamespaceId <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
-     * @param string $Key <p>UTF-8 text, 1–512 bytes. Spaces are preserved. C0/C1 control characters (including DEL) or unpaired UTF-16 surrogates are not allowed.</p>
+     * @param string $Key <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
      * @param string $Value <p>Non-empty UTF-8 text, 1–1048576 bytes (1 MiB). Unpaired UTF-16 surrogates are not allowed. Submit the text directly without Base64 encoding.</p>
      */
     function __construct()

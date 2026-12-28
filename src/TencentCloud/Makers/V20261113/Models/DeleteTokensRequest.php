@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID.</p>
  * @method array getTokenIds() Obtain <p>List of Token IDs to delete.</p>
  * @method void setTokenIds(array $TokenIds) Set <p>List of Token IDs to delete.</p>
- * @method string getTenantId() Obtain <p>Tenant ID. If this parameter is passed, all sub-tokens under this tenant will be invalidated.</p>
- * @method void setTenantId(string $TenantId) Set <p>Tenant ID. If this parameter is passed, all sub-tokens under this tenant will be invalidated.</p>
+ * @method string getTenantId() Obtain <p>Tenant ID. If specified, all sub-tokens under this tenant will be invalidated.</p>
+ * @method void setTenantId(string $TenantId) Set <p>Tenant ID. If specified, all sub-tokens under this tenant will be invalidated.</p>
  */
 class DeleteTokensRequest extends AbstractModel
 {
@@ -40,14 +40,14 @@ class DeleteTokensRequest extends AbstractModel
     public $TokenIds;
 
     /**
-     * @var string <p>Tenant ID. If this parameter is passed, all sub-tokens under this tenant will be invalidated.</p>
+     * @var string <p>Tenant ID. If specified, all sub-tokens under this tenant will be invalidated.</p>
      */
     public $TenantId;
 
     /**
      * @param string $ZoneId <p>Makers site ID.</p>
      * @param array $TokenIds <p>List of Token IDs to delete.</p>
-     * @param string $TenantId <p>Tenant ID. If this parameter is passed, all sub-tokens under this tenant will be invalidated.</p>
+     * @param string $TenantId <p>Tenant ID. If specified, all sub-tokens under this tenant will be invalidated.</p>
      */
     function __construct()
     {

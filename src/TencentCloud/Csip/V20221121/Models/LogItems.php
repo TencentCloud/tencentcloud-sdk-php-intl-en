@@ -18,7 +18,7 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Log entry list
+ * List of log entries.
  *
  * @method array getData() Obtain <p>Value.</p>
  * @method void setData(array $Data) Set <p>Value.</p>

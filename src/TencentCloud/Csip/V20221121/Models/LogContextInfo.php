@@ -18,12 +18,12 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Context information of log retrieval
+ * Log search context information
  *
  * @method string getTopicId() Obtain <p>Topic id</p>
  * @method void setTopicId(string $TopicId) Set <p>Topic id</p>
- * @method string getContext() Obtain <p>context</p>
- * @method void setContext(string $Context) Set <p>context</p>
+ * @method string getContext() Obtain <p>Context</p>
+ * @method void setContext(string $Context) Set <p>Context</p>
  */
 class LogContextInfo extends AbstractModel
 {
@@ -33,13 +33,13 @@ class LogContextInfo extends AbstractModel
     public $TopicId;
 
     /**
-     * @var string <p>context</p>
+     * @var string <p>Context</p>
      */
     public $Context;
 
     /**
      * @param string $TopicId <p>Topic id</p>
-     * @param string $Context <p>context</p>
+     * @param string $Context <p>Context</p>
      */
     function __construct()
     {

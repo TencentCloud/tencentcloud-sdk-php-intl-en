@@ -18,7 +18,7 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Time series collection of cloud function and Agent metrics (returned as needed based on the Metrics parameter)
+ * Time series collection of metrics for cloud functions and agents (returned as needed based on the Metrics parameter)
  *
  * @method array getRequestCount() Obtain <p>Invocation count time series</p>
  * @method void setRequestCount(array $RequestCount) Set <p>Invocation count time series</p>
@@ -30,8 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setMemDuration(array $MemDuration) Set <p>Resource usage time series</p>
  * @method array getStatusCode() Obtain <p>Status code distribution time series</p>
  * @method void setStatusCode(array $StatusCode) Set <p>Status code distribution time series</p>
- * @method array getPathTop() Obtain <p>Top list of request paths</p>
- * @method void setPathTop(array $PathTop) Set <p>Top list of request paths</p>
+ * @method array getPathTop() Obtain <p>Top request paths</p>
+ * @method void setPathTop(array $PathTop) Set <p>Top request paths</p>
  * @method array getErrorRate() Obtain <p>Error rate time series</p>
  * @method void setErrorRate(array $ErrorRate) Set <p>Error rate time series</p>
  */
@@ -63,7 +63,7 @@ class CloudFunctionMetricsSeries extends AbstractModel
     public $StatusCode;
 
     /**
-     * @var array <p>Top list of request paths</p>
+     * @var array <p>Top request paths</p>
      */
     public $PathTop;
 
@@ -78,7 +78,7 @@ class CloudFunctionMetricsSeries extends AbstractModel
      * @param array $MemUsage <p>Memory usage time series</p>
      * @param array $MemDuration <p>Resource usage time series</p>
      * @param array $StatusCode <p>Status code distribution time series</p>
-     * @param array $PathTop <p>Top list of request paths</p>
+     * @param array $PathTop <p>Top request paths</p>
      * @param array $ErrorRate <p>Error rate time series</p>
      */
     function __construct()

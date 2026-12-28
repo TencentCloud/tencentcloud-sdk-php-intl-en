@@ -22,14 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getDatabaseId() Obtain <p>ID of the platform-managed PostgreSQL database. The database must be in the READY state.</p>
  * @method void setDatabaseId(string $DatabaseId) Set <p>ID of the platform-managed PostgreSQL database. The database must be in the READY state.</p>
- * @method string getScope() Obtain <p>Only ADMIN is supported. The lowercase admin is compatible for backward compatibility.</p>
- * @method void setScope(string $Scope) Set <p>Only ADMIN is supported. The lowercase admin is compatible for backward compatibility.</p>
+ * @method string getScope() Obtain <p>Only ADMIN is supported. The historical lowercase admin is also compatible.</p>
+ * @method void setScope(string $Scope) Set <p>Only ADMIN is supported. The historical lowercase admin is also compatible.</p>
  * @method string getSQL() Obtain <p>SQL statement to execute, up to 10,000 characters. When executed through the console, each statement has a timeout of 15 seconds and returns up to 200 rows.</p>
  * @method void setSQL(string $SQL) Set <p>SQL statement to execute, up to 10,000 characters. When executed through the console, each statement has a timeout of 15 seconds and returns up to 200 rows.</p>
  * @method string getParameters() Obtain <p>Binding parameters, as a JSON array string. Only one SQL statement is allowed when this parameter is used.</p>
  * @method void setParameters(string $Parameters) Set <p>Binding parameters, as a JSON array string. Only one SQL statement is allowed when this parameter is used.</p>
- * @method string getZoneId() Obtain <p>Workspace ID. It must belong to the current account.</p>
- * @method void setZoneId(string $ZoneId) Set <p>Workspace ID. It must belong to the current account.</p>
+ * @method string getZoneId() Obtain <p>Workspace ID, which must belong to the current account.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Workspace ID, which must belong to the current account.</p>
  */
 class ExecuteDatabaseStatementRequest extends AbstractModel
 {
@@ -39,7 +39,7 @@ class ExecuteDatabaseStatementRequest extends AbstractModel
     public $DatabaseId;
 
     /**
-     * @var string <p>Only ADMIN is supported. The lowercase admin is compatible for backward compatibility.</p>
+     * @var string <p>Only ADMIN is supported. The historical lowercase admin is also compatible.</p>
      */
     public $Scope;
 
@@ -54,16 +54,16 @@ class ExecuteDatabaseStatementRequest extends AbstractModel
     public $Parameters;
 
     /**
-     * @var string <p>Workspace ID. It must belong to the current account.</p>
+     * @var string <p>Workspace ID, which must belong to the current account.</p>
      */
     public $ZoneId;
 
     /**
      * @param string $DatabaseId <p>ID of the platform-managed PostgreSQL database. The database must be in the READY state.</p>
-     * @param string $Scope <p>Only ADMIN is supported. The lowercase admin is compatible for backward compatibility.</p>
+     * @param string $Scope <p>Only ADMIN is supported. The historical lowercase admin is also compatible.</p>
      * @param string $SQL <p>SQL statement to execute, up to 10,000 characters. When executed through the console, each statement has a timeout of 15 seconds and returns up to 200 rows.</p>
      * @param string $Parameters <p>Binding parameters, as a JSON array string. Only one SQL statement is allowed when this parameter is used.</p>
-     * @param string $ZoneId <p>Workspace ID. It must belong to the current account.</p>
+     * @param string $ZoneId <p>Workspace ID, which must belong to the current account.</p>
      */
     function __construct()
     {

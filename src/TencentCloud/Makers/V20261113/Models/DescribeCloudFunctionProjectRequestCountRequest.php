@@ -22,12 +22,12 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Makers site ID</p>
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getStartTime() Obtain <p>Start time in strict ISO 8601 with an explicit time zone; Maximum span: 32 days</p>
- * @method void setStartTime(string $StartTime) Set <p>Start time in strict ISO 8601 with an explicit time zone; Maximum span: 32 days</p>
- * @method string getEndTime() Obtain <p>End time in the same format as StartTime</p>
- * @method void setEndTime(string $EndTime) Set <p>End time in the same format as StartTime</p>
- * @method string getProjectType() Obtain <p>Project type: cloud_function, agent</p>
- * @method void setProjectType(string $ProjectType) Set <p>Project type: cloud_function, agent</p>
+ * @method string getStartTime() Obtain <p>Start time in strict ISO 8601 format with an explicit time zone. The maximum span is 32 days.</p>
+ * @method void setStartTime(string $StartTime) Set <p>Start time in strict ISO 8601 format with an explicit time zone. The maximum span is 32 days.</p>
+ * @method string getEndTime() Obtain <p>End time in the same format as StartTime.</p>
+ * @method void setEndTime(string $EndTime) Set <p>End time in the same format as StartTime.</p>
+ * @method string getProjectType() Obtain <p>Project type: cloud_function or agent.</p>
+ * @method void setProjectType(string $ProjectType) Set <p>Project type: cloud_function or agent.</p>
  */
 class DescribeCloudFunctionProjectRequestCountRequest extends AbstractModel
 {
@@ -37,25 +37,25 @@ class DescribeCloudFunctionProjectRequestCountRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var string <p>Start time in strict ISO 8601 with an explicit time zone; Maximum span: 32 days</p>
+     * @var string <p>Start time in strict ISO 8601 format with an explicit time zone. The maximum span is 32 days.</p>
      */
     public $StartTime;
 
     /**
-     * @var string <p>End time in the same format as StartTime</p>
+     * @var string <p>End time in the same format as StartTime.</p>
      */
     public $EndTime;
 
     /**
-     * @var string <p>Project type: cloud_function, agent</p>
+     * @var string <p>Project type: cloud_function or agent.</p>
      */
     public $ProjectType;
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $StartTime <p>Start time in strict ISO 8601 with an explicit time zone; Maximum span: 32 days</p>
-     * @param string $EndTime <p>End time in the same format as StartTime</p>
-     * @param string $ProjectType <p>Project type: cloud_function, agent</p>
+     * @param string $StartTime <p>Start time in strict ISO 8601 format with an explicit time zone. The maximum span is 32 days.</p>
+     * @param string $EndTime <p>End time in the same format as StartTime.</p>
+     * @param string $ProjectType <p>Project type: cloud_function or agent.</p>
      */
     function __construct()
     {

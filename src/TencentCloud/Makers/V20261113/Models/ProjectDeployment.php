@@ -18,51 +18,51 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Last deployment of the project
+ * Latest deployment of the project.
  *
- * @method string getDeploymentId() Obtain <p>Deployment ID</p>
- * @method void setDeploymentId(string $DeploymentId) Set <p>Deployment ID</p>
- * @method string getProjectId() Obtain <p>Project ID</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method string getStatus() Obtain <p>Deployment state</p>
- * @method void setStatus(string $Status) Set <p>Deployment state</p>
+ * @method string getDeploymentId() Obtain <p>Deployment ID.</p>
+ * @method void setDeploymentId(string $DeploymentId) Set <p>Deployment ID.</p>
+ * @method string getProjectId() Obtain <p>Project ID.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
+ * @method string getStatus() Obtain <p>Deployment status.</p>
+ * @method void setStatus(string $Status) Set <p>Deployment status.</p>
  * @method string getBuildCost() Obtain <p>Build duration, in milliseconds.</p>
  * @method void setBuildCost(string $BuildCost) Set <p>Build duration, in milliseconds.</p>
  * @method string getViaMeta() Obtain <p>Trigger source.</p>
  * @method void setViaMeta(string $ViaMeta) Set <p>Trigger source.</p>
- * @method string getEnv() Obtain <p>Environment slug</p>
- * @method void setEnv(string $Env) Set <p>Environment slug</p>
- * @method string getRepoBranch() Obtain <p>Branch</p>
- * @method void setRepoBranch(string $RepoBranch) Set <p>Branch</p>
- * @method string getRepoCommitHash() Obtain <p>Submit hash</p>
- * @method void setRepoCommitHash(string $RepoCommitHash) Set <p>Submit hash</p>
- * @method string getRepoCommitMsg() Obtain <p>Commit description</p>
- * @method void setRepoCommitMsg(string $RepoCommitMsg) Set <p>Commit description</p>
- * @method string getPreviewUrl() Obtain <p>Preview address</p>
- * @method void setPreviewUrl(string $PreviewUrl) Set <p>Preview address</p>
- * @method string getCoverUrl() Obtain <p>Address of a cover</p>
- * @method void setCoverUrl(string $CoverUrl) Set <p>Address of a cover</p>
+ * @method string getEnv() Obtain <p>Environment slug.</p>
+ * @method void setEnv(string $Env) Set <p>Environment slug.</p>
+ * @method string getRepoBranch() Obtain <p>Branch.</p>
+ * @method void setRepoBranch(string $RepoBranch) Set <p>Branch.</p>
+ * @method string getRepoCommitHash() Obtain <p>Commit hash.</p>
+ * @method void setRepoCommitHash(string $RepoCommitHash) Set <p>Commit hash.</p>
+ * @method string getRepoCommitMsg() Obtain <p>Commit message.</p>
+ * @method void setRepoCommitMsg(string $RepoCommitMsg) Set <p>Commit message.</p>
+ * @method string getPreviewUrl() Obtain <p>Preview URL.</p>
+ * @method void setPreviewUrl(string $PreviewUrl) Set <p>Preview URL.</p>
+ * @method string getCoverUrl() Obtain <p>Cover URL.</p>
+ * @method void setCoverUrl(string $CoverUrl) Set <p>Cover URL.</p>
  * @method string getCreatedOn() Obtain <p>Creation time.</p>
  * @method void setCreatedOn(string $CreatedOn) Set <p>Creation time.</p>
  * @method string getModifiedOn() Obtain <p>Update time.</p>
  * @method void setModifiedOn(string $ModifiedOn) Set <p>Update time.</p>
- * @method string getDplRepoUrl() Obtain <p>Repository address used for this deployment</p>
- * @method void setDplRepoUrl(string $DplRepoUrl) Set <p>Repository address used for this deployment</p>
+ * @method string getDplRepoUrl() Obtain <p>Repository URL used for this deployment.</p>
+ * @method void setDplRepoUrl(string $DplRepoUrl) Set <p>Repository URL used for this deployment.</p>
  */
 class ProjectDeployment extends AbstractModel
 {
     /**
-     * @var string <p>Deployment ID</p>
+     * @var string <p>Deployment ID.</p>
      */
     public $DeploymentId;
 
     /**
-     * @var string <p>Project ID</p>
+     * @var string <p>Project ID.</p>
      */
     public $ProjectId;
 
     /**
-     * @var string <p>Deployment state</p>
+     * @var string <p>Deployment status.</p>
      */
     public $Status;
 
@@ -77,32 +77,32 @@ class ProjectDeployment extends AbstractModel
     public $ViaMeta;
 
     /**
-     * @var string <p>Environment slug</p>
+     * @var string <p>Environment slug.</p>
      */
     public $Env;
 
     /**
-     * @var string <p>Branch</p>
+     * @var string <p>Branch.</p>
      */
     public $RepoBranch;
 
     /**
-     * @var string <p>Submit hash</p>
+     * @var string <p>Commit hash.</p>
      */
     public $RepoCommitHash;
 
     /**
-     * @var string <p>Commit description</p>
+     * @var string <p>Commit message.</p>
      */
     public $RepoCommitMsg;
 
     /**
-     * @var string <p>Preview address</p>
+     * @var string <p>Preview URL.</p>
      */
     public $PreviewUrl;
 
     /**
-     * @var string <p>Address of a cover</p>
+     * @var string <p>Cover URL.</p>
      */
     public $CoverUrl;
 
@@ -117,25 +117,25 @@ class ProjectDeployment extends AbstractModel
     public $ModifiedOn;
 
     /**
-     * @var string <p>Repository address used for this deployment</p>
+     * @var string <p>Repository URL used for this deployment.</p>
      */
     public $DplRepoUrl;
 
     /**
-     * @param string $DeploymentId <p>Deployment ID</p>
-     * @param string $ProjectId <p>Project ID</p>
-     * @param string $Status <p>Deployment state</p>
+     * @param string $DeploymentId <p>Deployment ID.</p>
+     * @param string $ProjectId <p>Project ID.</p>
+     * @param string $Status <p>Deployment status.</p>
      * @param string $BuildCost <p>Build duration, in milliseconds.</p>
      * @param string $ViaMeta <p>Trigger source.</p>
-     * @param string $Env <p>Environment slug</p>
-     * @param string $RepoBranch <p>Branch</p>
-     * @param string $RepoCommitHash <p>Submit hash</p>
-     * @param string $RepoCommitMsg <p>Commit description</p>
-     * @param string $PreviewUrl <p>Preview address</p>
-     * @param string $CoverUrl <p>Address of a cover</p>
+     * @param string $Env <p>Environment slug.</p>
+     * @param string $RepoBranch <p>Branch.</p>
+     * @param string $RepoCommitHash <p>Commit hash.</p>
+     * @param string $RepoCommitMsg <p>Commit message.</p>
+     * @param string $PreviewUrl <p>Preview URL.</p>
+     * @param string $CoverUrl <p>Cover URL.</p>
      * @param string $CreatedOn <p>Creation time.</p>
      * @param string $ModifiedOn <p>Update time.</p>
-     * @param string $DplRepoUrl <p>Repository address used for this deployment</p>
+     * @param string $DplRepoUrl <p>Repository URL used for this deployment.</p>
      */
     function __construct()
     {

@@ -22,14 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Makers site ID</p>
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getStartTime() Obtain <p>Start time in ISO 8601 format with timezone</p>
- * @method void setStartTime(string $StartTime) Set <p>Start time in ISO 8601 format with timezone</p>
- * @method string getEndTime() Obtain <p>End time in ISO 8601 format with timezone</p>
- * @method void setEndTime(string $EndTime) Set <p>End time in ISO 8601 format with timezone</p>
- * @method string getInterval() Obtain <p>Time granularity: min, 5min, hour, day</p>
- * @method void setInterval(string $Interval) Set <p>Time granularity: min, 5min, hour, day</p>
- * @method string getArea() Obtain <p>Statistical region: global, mainland, overseas</p>
- * @method void setArea(string $Area) Set <p>Statistical region: global, mainland, overseas</p>
+ * @method string getStartTime() Obtain <p>Start time in ISO 8601 format with time zone.</p>
+ * @method void setStartTime(string $StartTime) Set <p>Start time in ISO 8601 format with time zone.</p>
+ * @method string getEndTime() Obtain <p>End time in ISO 8601 format with time zone.</p>
+ * @method void setEndTime(string $EndTime) Set <p>End time in ISO 8601 format with time zone.</p>
+ * @method string getInterval() Obtain <p>Time granularity: min, 5min, hour, and day.</p>
+ * @method void setInterval(string $Interval) Set <p>Time granularity: min, 5min, hour, and day.</p>
+ * @method string getArea() Obtain <p>Statistical region: global, mainland, and overseas.</p>
+ * @method void setArea(string $Area) Set <p>Statistical region: global, mainland, and overseas.</p>
  * @method string getProjectId() Obtain <p>Project ID</p>
  * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
  * @method string getEnv() Obtain <p>Deployment environment slug</p>
@@ -45,22 +45,22 @@ class DescribeTimingFunctionRequestCountDataRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var string <p>Start time in ISO 8601 format with timezone</p>
+     * @var string <p>Start time in ISO 8601 format with time zone.</p>
      */
     public $StartTime;
 
     /**
-     * @var string <p>End time in ISO 8601 format with timezone</p>
+     * @var string <p>End time in ISO 8601 format with time zone.</p>
      */
     public $EndTime;
 
     /**
-     * @var string <p>Time granularity: min, 5min, hour, day</p>
+     * @var string <p>Time granularity: min, 5min, hour, and day.</p>
      */
     public $Interval;
 
     /**
-     * @var string <p>Statistical region: global, mainland, overseas</p>
+     * @var string <p>Statistical region: global, mainland, and overseas.</p>
      */
     public $Area;
 
@@ -81,10 +81,10 @@ class DescribeTimingFunctionRequestCountDataRequest extends AbstractModel
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $StartTime <p>Start time in ISO 8601 format with timezone</p>
-     * @param string $EndTime <p>End time in ISO 8601 format with timezone</p>
-     * @param string $Interval <p>Time granularity: min, 5min, hour, day</p>
-     * @param string $Area <p>Statistical region: global, mainland, overseas</p>
+     * @param string $StartTime <p>Start time in ISO 8601 format with time zone.</p>
+     * @param string $EndTime <p>End time in ISO 8601 format with time zone.</p>
+     * @param string $Interval <p>Time granularity: min, 5min, hour, and day.</p>
+     * @param string $Area <p>Statistical region: global, mainland, and overseas.</p>
      * @param string $ProjectId <p>Project ID</p>
      * @param string $Env <p>Deployment environment slug</p>
      * @param array $Hosts <p>Specified domain list</p>

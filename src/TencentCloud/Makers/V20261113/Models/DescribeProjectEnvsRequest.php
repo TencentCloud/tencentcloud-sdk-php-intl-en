@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
  * @method string getProjectId() Obtain <p>Project ID</p>
  * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method string getEnv() Obtain <p>Only return the variables of the environment slug</p>
- * @method void setEnv(string $Env) Set <p>Only return the variables of the environment slug</p>
+ * @method string getEnv() Obtain <p>Only return variables for this environment slug.</p>
+ * @method void setEnv(string $Env) Set <p>Only return variables for this environment slug.</p>
  */
 class DescribeProjectEnvsRequest extends AbstractModel
 {
@@ -40,14 +40,14 @@ class DescribeProjectEnvsRequest extends AbstractModel
     public $ProjectId;
 
     /**
-     * @var string <p>Only return the variables of the environment slug</p>
+     * @var string <p>Only return variables for this environment slug.</p>
      */
     public $Env;
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
      * @param string $ProjectId <p>Project ID</p>
-     * @param string $Env <p>Only return the variables of the environment slug</p>
+     * @param string $Env <p>Only return variables for this environment slug.</p>
      */
     function __construct()
     {

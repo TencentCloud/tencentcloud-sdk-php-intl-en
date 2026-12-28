@@ -18,28 +18,28 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Top items of cloud function and Agent request paths
+ * Top request paths of cloud functions and agents.
  *
- * @method string getPath() Obtain <p>Request path</p>
- * @method void setPath(string $Path) Set <p>Request path</p>
- * @method integer getCalls() Obtain <p>Number of invocations</p>
- * @method void setCalls(integer $Calls) Set <p>Number of invocations</p>
+ * @method string getPath() Obtain <p>Request path.</p>
+ * @method void setPath(string $Path) Set <p>Request path.</p>
+ * @method integer getCalls() Obtain <p>Number of calls.</p>
+ * @method void setCalls(integer $Calls) Set <p>Number of calls.</p>
  */
 class CloudFunctionPathTopItem extends AbstractModel
 {
     /**
-     * @var string <p>Request path</p>
+     * @var string <p>Request path.</p>
      */
     public $Path;
 
     /**
-     * @var integer <p>Number of invocations</p>
+     * @var integer <p>Number of calls.</p>
      */
     public $Calls;
 
     /**
-     * @param string $Path <p>Request path</p>
-     * @param integer $Calls <p>Number of invocations</p>
+     * @param string $Path <p>Request path.</p>
+     * @param integer $Calls <p>Number of calls.</p>
      */
     function __construct()
     {

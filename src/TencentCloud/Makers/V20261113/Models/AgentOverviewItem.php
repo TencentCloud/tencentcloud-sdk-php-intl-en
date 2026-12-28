@@ -18,60 +18,60 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Agent overview metric card
+ * Agent overview metric card.
  *
- * @method string getKey() Obtain <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model</p>
- * @method void setKey(string $Key) Set <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model</p>
- * @method string getLabel() Obtain <p>Metric display name</p>
- * @method void setLabel(string $Label) Set <p>Metric display name</p>
- * @method float getValue() Obtain <p>Metric value</p>
- * @method void setValue(float $Value) Set <p>Metric value</p>
- * @method string getUnit() Obtain <p>Unit, such as % and s</p>
- * @method void setUnit(string $Unit) Set <p>Unit, such as % and s</p>
- * @method float getYoy() Obtain <p>Percentage change compared to the previous period or the same period last year</p>
- * @method void setYoy(float $Yoy) Set <p>Percentage change compared to the previous period or the same period last year</p>
- * @method string getDeltaSemantic() Obtain <p>Change semantics: higherIsBetter or lowerIsBetter</p>
- * @method void setDeltaSemantic(string $DeltaSemantic) Set <p>Change semantics: higherIsBetter or lowerIsBetter</p>
+ * @method string getKey() Obtain <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model.</p>
+ * @method void setKey(string $Key) Set <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model.</p>
+ * @method string getLabel() Obtain <p>Metric display name.</p>
+ * @method void setLabel(string $Label) Set <p>Metric display name.</p>
+ * @method float getValue() Obtain <p>Metric value.</p>
+ * @method void setValue(float $Value) Set <p>Metric value.</p>
+ * @method string getUnit() Obtain <p>Unit, such as % and s.</p>
+ * @method void setUnit(string $Unit) Set <p>Unit, such as % and s.</p>
+ * @method float getYoy() Obtain <p>Percentage change compared to the previous period or the same period last year.</p>
+ * @method void setYoy(float $Yoy) Set <p>Percentage change compared to the previous period or the same period last year.</p>
+ * @method string getDeltaSemantic() Obtain <p>Change semantics: higherIsBetter or lowerIsBetter.</p>
+ * @method void setDeltaSemantic(string $DeltaSemantic) Set <p>Change semantics: higherIsBetter or lowerIsBetter.</p>
  */
 class AgentOverviewItem extends AbstractModel
 {
     /**
-     * @var string <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model</p>
+     * @var string <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model.</p>
      */
     public $Key;
 
     /**
-     * @var string <p>Metric display name</p>
+     * @var string <p>Metric display name.</p>
      */
     public $Label;
 
     /**
-     * @var float <p>Metric value</p>
+     * @var float <p>Metric value.</p>
      */
     public $Value;
 
     /**
-     * @var string <p>Unit, such as % and s</p>
+     * @var string <p>Unit, such as % and s.</p>
      */
     public $Unit;
 
     /**
-     * @var float <p>Percentage change compared to the previous period or the same period last year</p>
+     * @var float <p>Percentage change compared to the previous period or the same period last year.</p>
      */
     public $Yoy;
 
     /**
-     * @var string <p>Change semantics: higherIsBetter or lowerIsBetter</p>
+     * @var string <p>Change semantics: higherIsBetter or lowerIsBetter.</p>
      */
     public $DeltaSemantic;
 
     /**
-     * @param string $Key <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model</p>
-     * @param string $Label <p>Metric display name</p>
-     * @param float $Value <p>Metric value</p>
-     * @param string $Unit <p>Unit, such as % and s</p>
-     * @param float $Yoy <p>Percentage change compared to the previous period or the same period last year</p>
-     * @param string $DeltaSemantic <p>Change semantics: higherIsBetter or lowerIsBetter</p>
+     * @param string $Key <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model.</p>
+     * @param string $Label <p>Metric display name.</p>
+     * @param float $Value <p>Metric value.</p>
+     * @param string $Unit <p>Unit, such as % and s.</p>
+     * @param float $Yoy <p>Percentage change compared to the previous period or the same period last year.</p>
+     * @param string $DeltaSemantic <p>Change semantics: higherIsBetter or lowerIsBetter.</p>
      */
     function __construct()
     {

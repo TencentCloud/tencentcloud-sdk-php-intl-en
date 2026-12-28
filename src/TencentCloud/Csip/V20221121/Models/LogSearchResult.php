@@ -18,42 +18,42 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Log retrieval results
+ * Log search result
  *
- * @method integer getTime() Obtain <p>Time</p>
- * @method void setTime(integer $Time) Set <p>Time</p>
- * @method string getTopicId() Obtain <p>Topic</p>
- * @method void setTopicId(string $TopicId) Set <p>Topic</p>
+ * @method integer getTime() Obtain <p>Time.</p>
+ * @method void setTime(integer $Time) Set <p>Time.</p>
+ * @method string getTopicId() Obtain <p>Topic.</p>
+ * @method void setTopicId(string $TopicId) Set <p>Topic.</p>
  * @method string getTopicName() Obtain <p>Topic name.</p>
  * @method void setTopicName(string $TopicName) Set <p>Topic name.</p>
  * @method string getSource() Obtain <p>Source.</p>
  * @method void setSource(string $Source) Set <p>Source.</p>
- * @method string getFileName() Obtain <p>File name</p>
- * @method void setFileName(string $FileName) Set <p>File name</p>
+ * @method string getFileName() Obtain <p>File name.</p>
+ * @method void setFileName(string $FileName) Set <p>File name.</p>
  * @method string getPkgId() Obtain <p>pkgid</p>
  * @method void setPkgId(string $PkgId) Set <p>pkgid</p>
  * @method string getPkgLogId() Obtain <p>pkglogid</p>
  * @method void setPkgLogId(string $PkgLogId) Set <p>pkglogid</p>
- * @method string getLogJson() Obtain <p>json data</p>
- * @method void setLogJson(string $LogJson) Set <p>json data</p>
+ * @method string getLogJson() Obtain <p>json data.</p>
+ * @method void setLogJson(string $LogJson) Set <p>json data.</p>
  * @method string getHostName() Obtain <p>host name</p>
  * @method void setHostName(string $HostName) Set <p>host name</p>
- * @method string getRawLog() Obtain <p>log message</p>
- * @method void setRawLog(string $RawLog) Set <p>log message</p>
+ * @method string getRawLog() Obtain <p>log information.</p>
+ * @method void setRawLog(string $RawLog) Set <p>log information.</p>
  * @method string getIndexStatus() Obtain <p>Index status.</p>
  * @method void setIndexStatus(string $IndexStatus) Set <p>Index status.</p>
- * @method array getHighLights() Obtain <p>Highlighted Information</p>
- * @method void setHighLights(array $HighLights) Set <p>Highlighted Information</p>
+ * @method array getHighLights() Obtain <p>Highlighted information.</p>
+ * @method void setHighLights(array $HighLights) Set <p>Highlighted information.</p>
  */
 class LogSearchResult extends AbstractModel
 {
     /**
-     * @var integer <p>Time</p>
+     * @var integer <p>Time.</p>
      */
     public $Time;
 
     /**
-     * @var string <p>Topic</p>
+     * @var string <p>Topic.</p>
      */
     public $TopicId;
 
@@ -68,7 +68,7 @@ class LogSearchResult extends AbstractModel
     public $Source;
 
     /**
-     * @var string <p>File name</p>
+     * @var string <p>File name.</p>
      */
     public $FileName;
 
@@ -83,7 +83,7 @@ class LogSearchResult extends AbstractModel
     public $PkgLogId;
 
     /**
-     * @var string <p>json data</p>
+     * @var string <p>json data.</p>
      */
     public $LogJson;
 
@@ -93,7 +93,7 @@ class LogSearchResult extends AbstractModel
     public $HostName;
 
     /**
-     * @var string <p>log message</p>
+     * @var string <p>log information.</p>
      */
     public $RawLog;
 
@@ -103,23 +103,23 @@ class LogSearchResult extends AbstractModel
     public $IndexStatus;
 
     /**
-     * @var array <p>Highlighted Information</p>
+     * @var array <p>Highlighted information.</p>
      */
     public $HighLights;
 
     /**
-     * @param integer $Time <p>Time</p>
-     * @param string $TopicId <p>Topic</p>
+     * @param integer $Time <p>Time.</p>
+     * @param string $TopicId <p>Topic.</p>
      * @param string $TopicName <p>Topic name.</p>
      * @param string $Source <p>Source.</p>
-     * @param string $FileName <p>File name</p>
+     * @param string $FileName <p>File name.</p>
      * @param string $PkgId <p>pkgid</p>
      * @param string $PkgLogId <p>pkglogid</p>
-     * @param string $LogJson <p>json data</p>
+     * @param string $LogJson <p>json data.</p>
      * @param string $HostName <p>host name</p>
-     * @param string $RawLog <p>log message</p>
+     * @param string $RawLog <p>log information.</p>
      * @param string $IndexStatus <p>Index status.</p>
-     * @param array $HighLights <p>Highlighted Information</p>
+     * @param array $HighLights <p>Highlighted information.</p>
      */
     function __construct()
     {

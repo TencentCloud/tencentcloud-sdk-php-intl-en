@@ -24,10 +24,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
  * @method string getName() Obtain <p>Token name, 1 to 128 characters.</p>
  * @method void setName(string $Name) Set <p>Token name, 1 to 128 characters.</p>
- * @method string getTenantId() Obtain <p>Tenant ID, up to 64 characters. Sub-tokens can only access projects created with the same TenantId.</p>
- * @method void setTenantId(string $TenantId) Set <p>Tenant ID, up to 64 characters. Sub-tokens can only access projects created with the same TenantId.</p>
- * @method integer getExpired() Obtain <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000].</p><p>Unit: second</p>
- * @method void setExpired(integer $Expired) Set <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000].</p><p>Unit: second</p>
+ * @method string getTenantId() Obtain <p>Tenant ID, up to 64 characters. A sub-token can only access projects created with the same TenantId.</p>
+ * @method void setTenantId(string $TenantId) Set <p>Tenant ID, up to 64 characters. A sub-token can only access projects created with the same TenantId.</p>
+ * @method integer getExpired() Obtain <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000]</p><p>Unit: second</p>
+ * @method void setExpired(integer $Expired) Set <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000]</p><p>Unit: second</p>
  */
 class CreateTenantTokenRequest extends AbstractModel
 {
@@ -42,20 +42,20 @@ class CreateTenantTokenRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var string <p>Tenant ID, up to 64 characters. Sub-tokens can only access projects created with the same TenantId.</p>
+     * @var string <p>Tenant ID, up to 64 characters. A sub-token can only access projects created with the same TenantId.</p>
      */
     public $TenantId;
 
     /**
-     * @var integer <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000].</p><p>Unit: second</p>
+     * @var integer <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000]</p><p>Unit: second</p>
      */
     public $Expired;
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
      * @param string $Name <p>Token name, 1 to 128 characters.</p>
-     * @param string $TenantId <p>Tenant ID, up to 64 characters. Sub-tokens can only access projects created with the same TenantId.</p>
-     * @param integer $Expired <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000].</p><p>Unit: second</p>
+     * @param string $TenantId <p>Tenant ID, up to 64 characters. A sub-token can only access projects created with the same TenantId.</p>
+     * @param integer $Expired <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000]</p><p>Unit: second</p>
      */
     function __construct()
     {

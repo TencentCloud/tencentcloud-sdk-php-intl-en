@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyProjectEnvs request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getProjectId() Obtain <p>Project ID</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method array getEnvVars() Obtain <p>Environment variable to write to</p>
- * @method void setEnvVars(array $EnvVars) Set <p>Environment variable to write to</p>
+ * @method string getZoneId() Obtain <p>Makers site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID.</p>
+ * @method string getProjectId() Obtain <p>Project ID.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
+ * @method array getEnvVars() Obtain <p>Environment variables to write.</p>
+ * @method void setEnvVars(array $EnvVars) Set <p>Environment variables to write.</p>
  */
 class ModifyProjectEnvsRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID</p>
+     * @var string <p>Makers site ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Project ID</p>
+     * @var string <p>Project ID.</p>
      */
     public $ProjectId;
 
     /**
-     * @var array <p>Environment variable to write to</p>
+     * @var array <p>Environment variables to write.</p>
      */
     public $EnvVars;
 
     /**
-     * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $ProjectId <p>Project ID</p>
-     * @param array $EnvVars <p>Environment variable to write to</p>
+     * @param string $ZoneId <p>Makers site ID.</p>
+     * @param string $ProjectId <p>Project ID.</p>
+     * @param array $EnvVars <p>Environment variables to write.</p>
      */
     function __construct()
     {

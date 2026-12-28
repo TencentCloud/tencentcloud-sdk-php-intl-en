@@ -26,10 +26,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRegion(string $Region) Set <p>Tencent Cloud COS region.</p>
  * @method string getSourceKey() Obtain <p>Actual upload path, which is passed in when calling ModifyPlatformMiddleware.</p>
  * @method void setSourceKey(string $SourceKey) Set <p>Actual upload path, which is passed in when calling ModifyPlatformMiddleware.</p>
- * @method string getTmpSecretId() Obtain <p>Tencent Cloud COS bucket temporary secret ID.</p>
- * @method void setTmpSecretId(string $TmpSecretId) Set <p>Tencent Cloud COS bucket temporary secret ID.</p>
- * @method string getTmpSecretKey() Obtain <p>Tencent Cloud COS bucket temporary secret Key.</p>
- * @method void setTmpSecretKey(string $TmpSecretKey) Set <p>Tencent Cloud COS bucket temporary secret Key.</p>
+ * @method string getTmpSecretId() Obtain <p>Temporary secret ID of the Tencent Cloud COS bucket.</p>
+ * @method void setTmpSecretId(string $TmpSecretId) Set <p>Temporary secret ID of the Tencent Cloud COS bucket.</p>
+ * @method string getTmpSecretKey() Obtain <p>Temporary secret Key of the Tencent Cloud COS bucket.</p>
+ * @method void setTmpSecretKey(string $TmpSecretKey) Set <p>Temporary secret Key of the Tencent Cloud COS bucket.</p>
  * @method string getSessionToken() Obtain <p>Tencent Cloud COS Token.</p>
  * @method void setSessionToken(string $SessionToken) Set <p>Tencent Cloud COS Token.</p>
  * @method integer getExpiredTime() Obtain <p>Expiration timestamp of the temporary secret key.</p><p>Unit: second</p>
@@ -57,12 +57,12 @@ class DescribePlatformMiddlewareTokenResponse extends AbstractModel
     public $SourceKey;
 
     /**
-     * @var string <p>Tencent Cloud COS bucket temporary secret ID.</p>
+     * @var string <p>Temporary secret ID of the Tencent Cloud COS bucket.</p>
      */
     public $TmpSecretId;
 
     /**
-     * @var string <p>Tencent Cloud COS bucket temporary secret Key.</p>
+     * @var string <p>Temporary secret Key of the Tencent Cloud COS bucket.</p>
      */
     public $TmpSecretKey;
 
@@ -90,8 +90,8 @@ class DescribePlatformMiddlewareTokenResponse extends AbstractModel
      * @param string $Bucket <p>Tencent Cloud COS bucket.</p>
      * @param string $Region <p>Tencent Cloud COS region.</p>
      * @param string $SourceKey <p>Actual upload path, which is passed in when calling ModifyPlatformMiddleware.</p>
-     * @param string $TmpSecretId <p>Tencent Cloud COS bucket temporary secret ID.</p>
-     * @param string $TmpSecretKey <p>Tencent Cloud COS bucket temporary secret Key.</p>
+     * @param string $TmpSecretId <p>Temporary secret ID of the Tencent Cloud COS bucket.</p>
+     * @param string $TmpSecretKey <p>Temporary secret Key of the Tencent Cloud COS bucket.</p>
      * @param string $SessionToken <p>Tencent Cloud COS Token.</p>
      * @param integer $ExpiredTime <p>Expiration timestamp of the temporary secret key.</p><p>Unit: second</p>
      * @param integer $MaxFileSizeBytes <p>Maximum upload file size.</p><p>Unit: byte</p>

@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Makers site ID</p>
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method array getSubscriptionIds() Obtain <p>List of subscription IDs to delete. Each ID is a numeric string. You can specify up to 100 IDs</p>
- * @method void setSubscriptionIds(array $SubscriptionIds) Set <p>List of subscription IDs to delete. Each ID is a numeric string. You can specify up to 100 IDs</p>
+ * @method array getSubscriptionIds() Obtain <p>List of subscription IDs to delete. Each item is a numeric string. A maximum of 100 items is allowed.</p>
+ * @method void setSubscriptionIds(array $SubscriptionIds) Set <p>List of subscription IDs to delete. Each item is a numeric string. A maximum of 100 items is allowed.</p>
  */
 class DeleteEventSubscriptionsRequest extends AbstractModel
 {
@@ -33,13 +33,13 @@ class DeleteEventSubscriptionsRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var array <p>List of subscription IDs to delete. Each ID is a numeric string. You can specify up to 100 IDs</p>
+     * @var array <p>List of subscription IDs to delete. Each item is a numeric string. A maximum of 100 items is allowed.</p>
      */
     public $SubscriptionIds;
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
-     * @param array $SubscriptionIds <p>List of subscription IDs to delete. Each ID is a numeric string. You can specify up to 100 IDs</p>
+     * @param array $SubscriptionIds <p>List of subscription IDs to delete. Each item is a numeric string. A maximum of 100 items is allowed.</p>
      */
     function __construct()
     {

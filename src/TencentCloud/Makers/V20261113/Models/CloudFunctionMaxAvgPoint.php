@@ -18,36 +18,36 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Time series point of maximum and average values for cloud functions and Agent
+ * Time series points of maximum and average values for cloud functions and agents.
  *
- * @method integer getTs() Obtain <p>Bucket start UTC timestamp in milliseconds</p>
- * @method void setTs(integer $Ts) Set <p>Bucket start UTC timestamp in milliseconds</p>
- * @method float getMax() Obtain <p>Peak value in the interval</p>
- * @method void setMax(float $Max) Set <p>Peak value in the interval</p>
- * @method float getAvg() Obtain <p>Average value in the interval. If there is no invocation, the value is null.</p>
- * @method void setAvg(float $Avg) Set <p>Average value in the interval. If there is no invocation, the value is null.</p>
+ * @method integer getTs() Obtain <p>Bucket start time in UTC milliseconds.</p>
+ * @method void setTs(integer $Ts) Set <p>Bucket start time in UTC milliseconds.</p>
+ * @method float getMax() Obtain <p>Peak value in the interval.</p>
+ * @method void setMax(float $Max) Set <p>Peak value in the interval.</p>
+ * @method float getAvg() Obtain <p>Average value in the interval. If there are no invocations, the value is null.</p>
+ * @method void setAvg(float $Avg) Set <p>Average value in the interval. If there are no invocations, the value is null.</p>
  */
 class CloudFunctionMaxAvgPoint extends AbstractModel
 {
     /**
-     * @var integer <p>Bucket start UTC timestamp in milliseconds</p>
+     * @var integer <p>Bucket start time in UTC milliseconds.</p>
      */
     public $Ts;
 
     /**
-     * @var float <p>Peak value in the interval</p>
+     * @var float <p>Peak value in the interval.</p>
      */
     public $Max;
 
     /**
-     * @var float <p>Average value in the interval. If there is no invocation, the value is null.</p>
+     * @var float <p>Average value in the interval. If there are no invocations, the value is null.</p>
      */
     public $Avg;
 
     /**
-     * @param integer $Ts <p>Bucket start UTC timestamp in milliseconds</p>
-     * @param float $Max <p>Peak value in the interval</p>
-     * @param float $Avg <p>Average value in the interval. If there is no invocation, the value is null.</p>
+     * @param integer $Ts <p>Bucket start time in UTC milliseconds.</p>
+     * @param float $Max <p>Peak value in the interval.</p>
+     * @param float $Avg <p>Average value in the interval. If there are no invocations, the value is null.</p>
      */
     function __construct()
     {

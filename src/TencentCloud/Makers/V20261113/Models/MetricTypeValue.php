@@ -22,14 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getMetricName() Obtain <p>Metric name.</p>
  * @method void setMetricName(string $MetricName) Set <p>Metric name.</p>
- * @method float getSum() Obtain <p>Cumulative value over the interval</p>
- * @method void setSum(float $Sum) Set <p>Cumulative value over the interval</p>
- * @method float getMax() Obtain <p>Maximum value over the interval</p>
- * @method void setMax(float $Max) Set <p>Maximum value over the interval</p>
- * @method float getAvg() Obtain <p>Average value over the interval</p>
- * @method void setAvg(float $Avg) Set <p>Average value over the interval</p>
- * @method array getDetail() Obtain <p>Time series detail points</p>
- * @method void setDetail(array $Detail) Set <p>Time series detail points</p>
+ * @method float getSum() Obtain <p>Cumulative value over the interval.</p>
+ * @method void setSum(float $Sum) Set <p>Cumulative value over the interval.</p>
+ * @method float getMax() Obtain <p>Maximum value over the interval.</p>
+ * @method void setMax(float $Max) Set <p>Maximum value over the interval.</p>
+ * @method float getAvg() Obtain <p>Average value over the interval.</p>
+ * @method void setAvg(float $Avg) Set <p>Average value over the interval.</p>
+ * @method array getDetail() Obtain <p>Time series data points.</p>
+ * @method void setDetail(array $Detail) Set <p>Time series data points.</p>
  */
 class MetricTypeValue extends AbstractModel
 {
@@ -39,31 +39,31 @@ class MetricTypeValue extends AbstractModel
     public $MetricName;
 
     /**
-     * @var float <p>Cumulative value over the interval</p>
+     * @var float <p>Cumulative value over the interval.</p>
      */
     public $Sum;
 
     /**
-     * @var float <p>Maximum value over the interval</p>
+     * @var float <p>Maximum value over the interval.</p>
      */
     public $Max;
 
     /**
-     * @var float <p>Average value over the interval</p>
+     * @var float <p>Average value over the interval.</p>
      */
     public $Avg;
 
     /**
-     * @var array <p>Time series detail points</p>
+     * @var array <p>Time series data points.</p>
      */
     public $Detail;
 
     /**
      * @param string $MetricName <p>Metric name.</p>
-     * @param float $Sum <p>Cumulative value over the interval</p>
-     * @param float $Max <p>Maximum value over the interval</p>
-     * @param float $Avg <p>Average value over the interval</p>
-     * @param array $Detail <p>Time series detail points</p>
+     * @param float $Sum <p>Cumulative value over the interval.</p>
+     * @param float $Max <p>Maximum value over the interval.</p>
+     * @param float $Avg <p>Average value over the interval.</p>
+     * @param array $Detail <p>Time series data points.</p>
      */
     function __construct()
     {

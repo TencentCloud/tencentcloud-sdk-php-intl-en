@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Environment-specific environment variables
  *
- * @method integer getId() Obtain <p>Environment variable ID. Only used by ModifyEnvironment: Passing the ID of an existing variable modifies the variable by ID (the Key can be changed). CreateEnvironment ignores this field</p>
- * @method void setId(integer $Id) Set <p>Environment variable ID. Only used by ModifyEnvironment: Passing the ID of an existing variable modifies the variable by ID (the Key can be changed). CreateEnvironment ignores this field</p>
- * @method string getKey() Obtain <p>Variable name, up to 255 characters, and must be unique within the same request</p>
- * @method void setKey(string $Key) Set <p>Variable name, up to 255 characters, and must be unique within the same request</p>
- * @method string getValue() Obtain <p>Variable value, up to 1,000 characters</p>
- * @method void setValue(string $Value) Set <p>Variable value, up to 1,000 characters</p>
- * @method string getComment() Obtain <p>Remarks, up to 255 characters</p>
- * @method void setComment(string $Comment) Set <p>Remarks, up to 255 characters</p>
+ * @method integer getId() Obtain <p>Environment variable ID. Only used by ModifyEnvironment: Pass in the ID of an existing variable to modify it by ID (Key can be changed); CreateEnvironment ignores this field.</p>
+ * @method void setId(integer $Id) Set <p>Environment variable ID. Only used by ModifyEnvironment: Pass in the ID of an existing variable to modify it by ID (Key can be changed); CreateEnvironment ignores this field.</p>
+ * @method string getKey() Obtain <p>Variable name, up to 255 characters, must be unique within the same request.</p>
+ * @method void setKey(string $Key) Set <p>Variable name, up to 255 characters, must be unique within the same request.</p>
+ * @method string getValue() Obtain <p>Variable value, up to 1000 characters.</p>
+ * @method void setValue(string $Value) Set <p>Variable value, up to 1000 characters.</p>
+ * @method string getComment() Obtain <p>Remarks, up to 255 characters.</p>
+ * @method void setComment(string $Comment) Set <p>Remarks, up to 255 characters.</p>
  */
 class EnvironmentVariableInput extends AbstractModel
 {
     /**
-     * @var integer <p>Environment variable ID. Only used by ModifyEnvironment: Passing the ID of an existing variable modifies the variable by ID (the Key can be changed). CreateEnvironment ignores this field</p>
+     * @var integer <p>Environment variable ID. Only used by ModifyEnvironment: Pass in the ID of an existing variable to modify it by ID (Key can be changed); CreateEnvironment ignores this field.</p>
      */
     public $Id;
 
     /**
-     * @var string <p>Variable name, up to 255 characters, and must be unique within the same request</p>
+     * @var string <p>Variable name, up to 255 characters, must be unique within the same request.</p>
      */
     public $Key;
 
     /**
-     * @var string <p>Variable value, up to 1,000 characters</p>
+     * @var string <p>Variable value, up to 1000 characters.</p>
      */
     public $Value;
 
     /**
-     * @var string <p>Remarks, up to 255 characters</p>
+     * @var string <p>Remarks, up to 255 characters.</p>
      */
     public $Comment;
 
     /**
-     * @param integer $Id <p>Environment variable ID. Only used by ModifyEnvironment: Passing the ID of an existing variable modifies the variable by ID (the Key can be changed). CreateEnvironment ignores this field</p>
-     * @param string $Key <p>Variable name, up to 255 characters, and must be unique within the same request</p>
-     * @param string $Value <p>Variable value, up to 1,000 characters</p>
-     * @param string $Comment <p>Remarks, up to 255 characters</p>
+     * @param integer $Id <p>Environment variable ID. Only used by ModifyEnvironment: Pass in the ID of an existing variable to modify it by ID (Key can be changed); CreateEnvironment ignores this field.</p>
+     * @param string $Key <p>Variable name, up to 255 characters, must be unique within the same request.</p>
+     * @param string $Value <p>Variable value, up to 1000 characters.</p>
+     * @param string $Comment <p>Remarks, up to 255 characters.</p>
      */
     function __construct()
     {

@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RevertDeployment request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID.</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID.</p>
- * @method string getProjectId() Obtain <p>Project ID.</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
- * @method string getDeploymentId() Obtain <p>Target deployment ID. It must be a deployment whose Env is Production and Status is Success.</p>
- * @method void setDeploymentId(string $DeploymentId) Set <p>Target deployment ID. It must be a deployment whose Env is Production and Status is Success.</p>
+ * @method string getZoneId() Obtain <p>Makers site ID</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
+ * @method string getProjectId() Obtain <p>Project ID</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
+ * @method string getDeploymentId() Obtain <p>Target deployment ID. The deployment must have the Env set to Production and the Status set to Success.</p>
+ * @method void setDeploymentId(string $DeploymentId) Set <p>Target deployment ID. The deployment must have the Env set to Production and the Status set to Success.</p>
  */
 class RevertDeploymentRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID.</p>
+     * @var string <p>Makers site ID</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Project ID.</p>
+     * @var string <p>Project ID</p>
      */
     public $ProjectId;
 
     /**
-     * @var string <p>Target deployment ID. It must be a deployment whose Env is Production and Status is Success.</p>
+     * @var string <p>Target deployment ID. The deployment must have the Env set to Production and the Status set to Success.</p>
      */
     public $DeploymentId;
 
     /**
-     * @param string $ZoneId <p>Makers site ID.</p>
-     * @param string $ProjectId <p>Project ID.</p>
-     * @param string $DeploymentId <p>Target deployment ID. It must be a deployment whose Env is Production and Status is Success.</p>
+     * @param string $ZoneId <p>Makers site ID</p>
+     * @param string $ProjectId <p>Project ID</p>
+     * @param string $DeploymentId <p>Target deployment ID. The deployment must have the Env set to Production and the Status set to Success.</p>
      */
     function __construct()
     {

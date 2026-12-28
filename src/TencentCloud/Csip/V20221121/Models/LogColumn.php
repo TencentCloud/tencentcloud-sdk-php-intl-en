@@ -18,7 +18,7 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Log column information
+ * Log column information.
  *
  * @method string getName() Obtain <p>Name.</p>
  * @method void setName(string $Name) Set <p>Name.</p>

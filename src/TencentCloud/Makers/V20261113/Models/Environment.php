@@ -26,12 +26,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setName(string $Name) Set <p>Environment name.</p>
  * @method string getType() Obtain <p>Production,Preview,Custom</p>
  * @method void setType(string $Type) Set <p>Production,Preview,Custom</p>
- * @method array getBranches() Obtain <p>Associate a branch. Wildcards are supported.</p>
- * @method void setBranches(array $Branches) Set <p>Associate a branch. Wildcards are supported.</p>
- * @method boolean getAutoDeploy() Obtain <p>Whether to deploy automatically. Production is always true</p>
- * @method void setAutoDeploy(boolean $AutoDeploy) Set <p>Whether to deploy automatically. Production is always true</p>
- * @method array getCustomDomains() Obtain <p>Bound custom domain name</p>
- * @method void setCustomDomains(array $CustomDomains) Set <p>Bound custom domain name</p>
+ * @method array getBranches() Obtain <p>Associated branch. Wildcards are supported.</p>
+ * @method void setBranches(array $Branches) Set <p>Associated branch. Wildcards are supported.</p>
+ * @method boolean getAutoDeploy() Obtain <p>Indicates whether to deploy automatically. The value is always true for Production.</p>
+ * @method void setAutoDeploy(boolean $AutoDeploy) Set <p>Indicates whether to deploy automatically. The value is always true for Production.</p>
+ * @method array getCustomDomains() Obtain <p>Bound custom domain name.</p>
+ * @method void setCustomDomains(array $CustomDomains) Set <p>Bound custom domain name.</p>
  * @method array getEnvVars() Obtain <p>Environment variable.</p>
  * @method void setEnvVars(array $EnvVars) Set <p>Environment variable.</p>
  * @method string getCreatedOn() Obtain <p>Creation time.</p>
@@ -57,17 +57,17 @@ class Environment extends AbstractModel
     public $Type;
 
     /**
-     * @var array <p>Associate a branch. Wildcards are supported.</p>
+     * @var array <p>Associated branch. Wildcards are supported.</p>
      */
     public $Branches;
 
     /**
-     * @var boolean <p>Whether to deploy automatically. Production is always true</p>
+     * @var boolean <p>Indicates whether to deploy automatically. The value is always true for Production.</p>
      */
     public $AutoDeploy;
 
     /**
-     * @var array <p>Bound custom domain name</p>
+     * @var array <p>Bound custom domain name.</p>
      */
     public $CustomDomains;
 
@@ -90,9 +90,9 @@ class Environment extends AbstractModel
      * @param string $Slug <p>Environment identifier. It cannot be changed after creation.</p>
      * @param string $Name <p>Environment name.</p>
      * @param string $Type <p>Production,Preview,Custom</p>
-     * @param array $Branches <p>Associate a branch. Wildcards are supported.</p>
-     * @param boolean $AutoDeploy <p>Whether to deploy automatically. Production is always true</p>
-     * @param array $CustomDomains <p>Bound custom domain name</p>
+     * @param array $Branches <p>Associated branch. Wildcards are supported.</p>
+     * @param boolean $AutoDeploy <p>Indicates whether to deploy automatically. The value is always true for Production.</p>
+     * @param array $CustomDomains <p>Bound custom domain name.</p>
      * @param array $EnvVars <p>Environment variable.</p>
      * @param string $CreatedOn <p>Creation time.</p>
      * @param string $ModifiedOn <p>Update time.</p>

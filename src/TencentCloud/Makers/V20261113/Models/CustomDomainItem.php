@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Custom domain name
  *
- * @method string getDomain() Obtain <p>Domain name.</p>
- * @method void setDomain(string $Domain) Set <p>Domain name.</p>
+ * @method string getDomain() Obtain <p>Domain name</p>
+ * @method void setDomain(string $Domain) Set <p>Domain name</p>
  */
 class CustomDomainItem extends AbstractModel
 {
     /**
-     * @var string <p>Domain name.</p>
+     * @var string <p>Domain name</p>
      */
     public $Domain;
 
     /**
-     * @param string $Domain <p>Domain name.</p>
+     * @param string $Domain <p>Domain name</p>
      */
     function __construct()
     {

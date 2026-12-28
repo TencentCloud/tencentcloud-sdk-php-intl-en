@@ -20,114 +20,114 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateDeployment request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getProjectId() Obtain <p>Project ID</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method string getViaMeta() Obtain <p>Trigger source. Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, Gitlab</p>
- * @method void setViaMeta(string $ViaMeta) Set <p>Trigger source. Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, Gitlab</p>
- * @method string getEnv() Obtain <p>Environment slug. Production, Preview, or custom environment</p>
- * @method void setEnv(string $Env) Set <p>Environment slug. Production, Preview, or custom environment</p>
- * @method string getProvider() Obtain <p>Code source. For upload artifact, pass Upload.</p>
- * @method void setProvider(string $Provider) Set <p>Code source. For upload artifact, pass Upload.</p>
- * @method string getDistType() Obtain <p>Artifact type. Zip or Folder</p>
- * @method void setDistType(string $DistType) Set <p>Artifact type. Zip or Folder</p>
- * @method string getTempBucketPath() Obtain <p>Object path of the uploaded artifact in the temporary bucket</p>
- * @method void setTempBucketPath(string $TempBucketPath) Set <p>Object path of the uploaded artifact in the temporary bucket</p>
- * @method string getRepoBranch() Obtain <p>Build branch</p>
- * @method void setRepoBranch(string $RepoBranch) Set <p>Build branch</p>
- * @method string getRepoCommitHash() Obtain <p>Submit hash</p>
- * @method void setRepoCommitHash(string $RepoCommitHash) Set <p>Submit hash</p>
- * @method string getRepoCommitMsg() Obtain <p>Commit description</p>
- * @method void setRepoCommitMsg(string $RepoCommitMsg) Set <p>Commit description</p>
- * @method string getBuildFrom() Obtain <p>Build source</p>
- * @method void setBuildFrom(string $BuildFrom) Set <p>Build source</p>
- * @method string getTemplateId() Obtain <p>Template ID</p>
- * @method void setTemplateId(string $TemplateId) Set <p>Template ID</p>
- * @method string getCiSpec() Obtain <p>Build specification. The current server still reads from edgeone.json. This field is reserved for now.</p>
- * @method void setCiSpec(string $CiSpec) Set <p>Build specification. The current server still reads from edgeone.json. This field is reserved for now.</p>
+ * @method string getZoneId() Obtain <p>Makers site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID.</p>
+ * @method string getProjectId() Obtain <p>Project ID.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
+ * @method string getViaMeta() Obtain <p>Trigger source. Valid values: Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, and Gitlab.</p>
+ * @method void setViaMeta(string $ViaMeta) Set <p>Trigger source. Valid values: Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, and Gitlab.</p>
+ * @method string getEnv() Obtain <p>Environment slug. Valid values: Production, Preview, or a custom environment.</p>
+ * @method void setEnv(string $Env) Set <p>Environment slug. Valid values: Production, Preview, or a custom environment.</p>
+ * @method string getProvider() Obtain <p>Code source. Pass in Upload for uploaded artifacts.</p>
+ * @method void setProvider(string $Provider) Set <p>Code source. Pass in Upload for uploaded artifacts.</p>
+ * @method string getDistType() Obtain <p>Artifact type. Valid values: Zip and Folder.</p>
+ * @method void setDistType(string $DistType) Set <p>Artifact type. Valid values: Zip and Folder.</p>
+ * @method string getTempBucketPath() Obtain <p>Object path of the uploaded artifact in the temporary bucket.</p>
+ * @method void setTempBucketPath(string $TempBucketPath) Set <p>Object path of the uploaded artifact in the temporary bucket.</p>
+ * @method string getRepoBranch() Obtain <p>Build branch.</p>
+ * @method void setRepoBranch(string $RepoBranch) Set <p>Build branch.</p>
+ * @method string getRepoCommitHash() Obtain <p>Commit hash.</p>
+ * @method void setRepoCommitHash(string $RepoCommitHash) Set <p>Commit hash.</p>
+ * @method string getRepoCommitMsg() Obtain <p>Commit message.</p>
+ * @method void setRepoCommitMsg(string $RepoCommitMsg) Set <p>Commit message.</p>
+ * @method string getBuildFrom() Obtain <p>Build source.</p>
+ * @method void setBuildFrom(string $BuildFrom) Set <p>Build source.</p>
+ * @method string getTemplateId() Obtain <p>Template ID.</p>
+ * @method void setTemplateId(string $TemplateId) Set <p>Template ID.</p>
+ * @method string getCiSpec() Obtain <p>Build specifications. Currently, the server still reads from edgeone.json. This field is reserved for now.</p>
+ * @method void setCiSpec(string $CiSpec) Set <p>Build specifications. Currently, the server still reads from edgeone.json. This field is reserved for now.</p>
  */
 class CreateDeploymentRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID</p>
+     * @var string <p>Makers site ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Project ID</p>
+     * @var string <p>Project ID.</p>
      */
     public $ProjectId;
 
     /**
-     * @var string <p>Trigger source. Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, Gitlab</p>
+     * @var string <p>Trigger source. Valid values: Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, and Gitlab.</p>
      */
     public $ViaMeta;
 
     /**
-     * @var string <p>Environment slug. Production, Preview, or custom environment</p>
+     * @var string <p>Environment slug. Valid values: Production, Preview, or a custom environment.</p>
      */
     public $Env;
 
     /**
-     * @var string <p>Code source. For upload artifact, pass Upload.</p>
+     * @var string <p>Code source. Pass in Upload for uploaded artifacts.</p>
      */
     public $Provider;
 
     /**
-     * @var string <p>Artifact type. Zip or Folder</p>
+     * @var string <p>Artifact type. Valid values: Zip and Folder.</p>
      */
     public $DistType;
 
     /**
-     * @var string <p>Object path of the uploaded artifact in the temporary bucket</p>
+     * @var string <p>Object path of the uploaded artifact in the temporary bucket.</p>
      */
     public $TempBucketPath;
 
     /**
-     * @var string <p>Build branch</p>
+     * @var string <p>Build branch.</p>
      */
     public $RepoBranch;
 
     /**
-     * @var string <p>Submit hash</p>
+     * @var string <p>Commit hash.</p>
      */
     public $RepoCommitHash;
 
     /**
-     * @var string <p>Commit description</p>
+     * @var string <p>Commit message.</p>
      */
     public $RepoCommitMsg;
 
     /**
-     * @var string <p>Build source</p>
+     * @var string <p>Build source.</p>
      */
     public $BuildFrom;
 
     /**
-     * @var string <p>Template ID</p>
+     * @var string <p>Template ID.</p>
      */
     public $TemplateId;
 
     /**
-     * @var string <p>Build specification. The current server still reads from edgeone.json. This field is reserved for now.</p>
+     * @var string <p>Build specifications. Currently, the server still reads from edgeone.json. This field is reserved for now.</p>
      */
     public $CiSpec;
 
     /**
-     * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $ProjectId <p>Project ID</p>
-     * @param string $ViaMeta <p>Trigger source. Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, Gitlab</p>
-     * @param string $Env <p>Environment slug. Production, Preview, or custom environment</p>
-     * @param string $Provider <p>Code source. For upload artifact, pass Upload.</p>
-     * @param string $DistType <p>Artifact type. Zip or Folder</p>
-     * @param string $TempBucketPath <p>Object path of the uploaded artifact in the temporary bucket</p>
-     * @param string $RepoBranch <p>Build branch</p>
-     * @param string $RepoCommitHash <p>Submit hash</p>
-     * @param string $RepoCommitMsg <p>Commit description</p>
-     * @param string $BuildFrom <p>Build source</p>
-     * @param string $TemplateId <p>Template ID</p>
-     * @param string $CiSpec <p>Build specification. The current server still reads from edgeone.json. This field is reserved for now.</p>
+     * @param string $ZoneId <p>Makers site ID.</p>
+     * @param string $ProjectId <p>Project ID.</p>
+     * @param string $ViaMeta <p>Trigger source. Valid values: Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, and Gitlab.</p>
+     * @param string $Env <p>Environment slug. Valid values: Production, Preview, or a custom environment.</p>
+     * @param string $Provider <p>Code source. Pass in Upload for uploaded artifacts.</p>
+     * @param string $DistType <p>Artifact type. Valid values: Zip and Folder.</p>
+     * @param string $TempBucketPath <p>Object path of the uploaded artifact in the temporary bucket.</p>
+     * @param string $RepoBranch <p>Build branch.</p>
+     * @param string $RepoCommitHash <p>Commit hash.</p>
+     * @param string $RepoCommitMsg <p>Commit message.</p>
+     * @param string $BuildFrom <p>Build source.</p>
+     * @param string $TemplateId <p>Template ID.</p>
+     * @param string $CiSpec <p>Build specifications. Currently, the server still reads from edgeone.json. This field is reserved for now.</p>
      */
     function __construct()
     {

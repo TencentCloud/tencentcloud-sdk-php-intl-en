@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteEnvironment request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getProjectId() Obtain <p>Project ID</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method string getSlug() Obtain <p>Identifier of the environment to delete (case-insensitive)</p>
- * @method void setSlug(string $Slug) Set <p>Identifier of the environment to delete (case-insensitive)</p>
+ * @method string getZoneId() Obtain <p>Makers site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID.</p>
+ * @method string getProjectId() Obtain <p>Project ID.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
+ * @method string getSlug() Obtain <p>Identifier of the environment to delete (case-insensitive).</p>
+ * @method void setSlug(string $Slug) Set <p>Identifier of the environment to delete (case-insensitive).</p>
  */
 class DeleteEnvironmentRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID</p>
+     * @var string <p>Makers site ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Project ID</p>
+     * @var string <p>Project ID.</p>
      */
     public $ProjectId;
 
     /**
-     * @var string <p>Identifier of the environment to delete (case-insensitive)</p>
+     * @var string <p>Identifier of the environment to delete (case-insensitive).</p>
      */
     public $Slug;
 
     /**
-     * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $ProjectId <p>Project ID</p>
-     * @param string $Slug <p>Identifier of the environment to delete (case-insensitive)</p>
+     * @param string $ZoneId <p>Makers site ID.</p>
+     * @param string $ProjectId <p>Project ID.</p>
+     * @param string $Slug <p>Identifier of the environment to delete (case-insensitive).</p>
      */
     function __construct()
     {

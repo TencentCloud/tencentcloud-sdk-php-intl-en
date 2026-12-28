@@ -18,7 +18,7 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Sub-API Token
+ * Sub API Token.
  *
  * @method string getTokenId() Obtain <p>Token ID</p>
  * @method void setTokenId(string $TokenId) Set <p>Token ID</p>
@@ -28,8 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setName(string $Name) Set <p>Token name.</p>
  * @method string getType() Obtain <p>Token type. It is always tenant.</p>
  * @method void setType(string $Type) Set <p>Token type. It is always tenant.</p>
- * @method integer getActive() Obtain <p>Last active time, in Unix seconds. It is empty if never used.</p>
- * @method void setActive(integer $Active) Set <p>Last active time, in Unix seconds. It is empty if never used.</p>
+ * @method integer getActive() Obtain <p>Last active time, in Unix seconds. Empty if never used.</p>
+ * @method void setActive(integer $Active) Set <p>Last active time, in Unix seconds. Empty if never used.</p>
  * @method integer getExpired() Obtain <p>Expiration time, in Unix seconds.</p>
  * @method void setExpired(integer $Expired) Set <p>Expiration time, in Unix seconds.</p>
  * @method string getCreatedOn() Obtain <p>Creation time.</p>
@@ -58,7 +58,7 @@ class TenantTokenData extends AbstractModel
     public $Type;
 
     /**
-     * @var integer <p>Last active time, in Unix seconds. It is empty if never used.</p>
+     * @var integer <p>Last active time, in Unix seconds. Empty if never used.</p>
      */
     public $Active;
 
@@ -77,7 +77,7 @@ class TenantTokenData extends AbstractModel
      * @param string $Token <p>Token in plaintext. The CLI in the sandbox uses it to call the Token gateway.</p>
      * @param string $Name <p>Token name.</p>
      * @param string $Type <p>Token type. It is always tenant.</p>
-     * @param integer $Active <p>Last active time, in Unix seconds. It is empty if never used.</p>
+     * @param integer $Active <p>Last active time, in Unix seconds. Empty if never used.</p>
      * @param integer $Expired <p>Expiration time, in Unix seconds.</p>
      * @param string $CreatedOn <p>Creation time.</p>
      */

@@ -22,20 +22,20 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Makers site ID</p>
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method integer getOffset() Obtain <p>Page number offset, starting from 0. The backend skips Offset * Limit entries</p>
- * @method void setOffset(integer $Offset) Set <p>Page number offset, starting from 0. The backend skips Offset * Limit entries</p>
- * @method integer getLimit() Obtain <p>Number of items per page. Maximum value: 100.</p>
- * @method void setLimit(integer $Limit) Set <p>Number of items per page. Maximum value: 100.</p>
- * @method array getFilters() Obtain <p>Filter criteria. Name parameter values: ProjectId, Name, Status, Provider</p>
- * @method void setFilters(array $Filters) Set <p>Filter criteria. Name parameter values: ProjectId, Name, Status, Provider</p>
+ * @method integer getOffset() Obtain <p>Page offset, starting from 0. The backend skips Offset * Limit records.</p>
+ * @method void setOffset(integer $Offset) Set <p>Page offset, starting from 0. The backend skips Offset * Limit records.</p>
+ * @method integer getLimit() Obtain <p>Number of entries per page. Maximum value: 100.</p>
+ * @method void setLimit(integer $Limit) Set <p>Number of entries per page. Maximum value: 100.</p>
+ * @method array getFilters() Obtain <p>Filter conditions. Valid values of Name: ProjectId, Name, Status, and Provider.</p>
+ * @method void setFilters(array $Filters) Set <p>Filter conditions. Valid values of Name: ProjectId, Name, Status, and Provider.</p>
  * @method array getProjectIds() Obtain <p>Query by project ID</p>
  * @method void setProjectIds(array $ProjectIds) Set <p>Query by project ID</p>
- * @method string getOrderBy() Obtain <p>Sorting field. CreatedOn, ModifiedOn. Default: CreatedOn</p>
- * @method void setOrderBy(string $OrderBy) Set <p>Sorting field. CreatedOn, ModifiedOn. Default: CreatedOn</p>
- * @method string getOrderType() Obtain <p>Sorting order. Asc, Desc, ASC, DESC. Default: DESC</p>
- * @method void setOrderType(string $OrderType) Set <p>Sorting order. Asc, Desc, ASC, DESC. Default: DESC</p>
- * @method string getSource() Obtain <p>Source. Only return the Upload project on drop</p>
- * @method void setSource(string $Source) Set <p>Source. Only return the Upload project on drop</p>
+ * @method string getOrderBy() Obtain <p>Sorting field. Valid values: CreatedOn and ModifiedOn. Default value: CreatedOn.</p>
+ * @method void setOrderBy(string $OrderBy) Set <p>Sorting field. Valid values: CreatedOn and ModifiedOn. Default value: CreatedOn.</p>
+ * @method string getOrderType() Obtain <p>Sorting order. Valid values: Asc, Desc, ASC, and DESC. Default value: DESC.</p>
+ * @method void setOrderType(string $OrderType) Set <p>Sorting order. Valid values: Asc, Desc, ASC, and DESC. Default value: DESC.</p>
+ * @method string getSource() Obtain <p>Source. Only Upload projects are returned when the value is drop.</p>
+ * @method void setSource(string $Source) Set <p>Source. Only Upload projects are returned when the value is drop.</p>
  * @method string getQuery() Obtain <p>Fuzzy search by project name</p>
  * @method void setQuery(string $Query) Set <p>Fuzzy search by project name</p>
  */
@@ -47,17 +47,17 @@ class DescribeProjectsRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var integer <p>Page number offset, starting from 0. The backend skips Offset * Limit entries</p>
+     * @var integer <p>Page offset, starting from 0. The backend skips Offset * Limit records.</p>
      */
     public $Offset;
 
     /**
-     * @var integer <p>Number of items per page. Maximum value: 100.</p>
+     * @var integer <p>Number of entries per page. Maximum value: 100.</p>
      */
     public $Limit;
 
     /**
-     * @var array <p>Filter criteria. Name parameter values: ProjectId, Name, Status, Provider</p>
+     * @var array <p>Filter conditions. Valid values of Name: ProjectId, Name, Status, and Provider.</p>
      */
     public $Filters;
 
@@ -67,17 +67,17 @@ class DescribeProjectsRequest extends AbstractModel
     public $ProjectIds;
 
     /**
-     * @var string <p>Sorting field. CreatedOn, ModifiedOn. Default: CreatedOn</p>
+     * @var string <p>Sorting field. Valid values: CreatedOn and ModifiedOn. Default value: CreatedOn.</p>
      */
     public $OrderBy;
 
     /**
-     * @var string <p>Sorting order. Asc, Desc, ASC, DESC. Default: DESC</p>
+     * @var string <p>Sorting order. Valid values: Asc, Desc, ASC, and DESC. Default value: DESC.</p>
      */
     public $OrderType;
 
     /**
-     * @var string <p>Source. Only return the Upload project on drop</p>
+     * @var string <p>Source. Only Upload projects are returned when the value is drop.</p>
      */
     public $Source;
 
@@ -88,13 +88,13 @@ class DescribeProjectsRequest extends AbstractModel
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
-     * @param integer $Offset <p>Page number offset, starting from 0. The backend skips Offset * Limit entries</p>
-     * @param integer $Limit <p>Number of items per page. Maximum value: 100.</p>
-     * @param array $Filters <p>Filter criteria. Name parameter values: ProjectId, Name, Status, Provider</p>
+     * @param integer $Offset <p>Page offset, starting from 0. The backend skips Offset * Limit records.</p>
+     * @param integer $Limit <p>Number of entries per page. Maximum value: 100.</p>
+     * @param array $Filters <p>Filter conditions. Valid values of Name: ProjectId, Name, Status, and Provider.</p>
      * @param array $ProjectIds <p>Query by project ID</p>
-     * @param string $OrderBy <p>Sorting field. CreatedOn, ModifiedOn. Default: CreatedOn</p>
-     * @param string $OrderType <p>Sorting order. Asc, Desc, ASC, DESC. Default: DESC</p>
-     * @param string $Source <p>Source. Only return the Upload project on drop</p>
+     * @param string $OrderBy <p>Sorting field. Valid values: CreatedOn and ModifiedOn. Default value: CreatedOn.</p>
+     * @param string $OrderType <p>Sorting order. Valid values: Asc, Desc, ASC, and DESC. Default value: DESC.</p>
+     * @param string $Source <p>Source. Only Upload projects are returned when the value is drop.</p>
      * @param string $Query <p>Fuzzy search by project name</p>
      */
     function __construct()

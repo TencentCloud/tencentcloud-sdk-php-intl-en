@@ -18,28 +18,28 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Time series data point
+ * Time series data point.
  *
- * @method integer getTimestamp() Obtain <p>Unix timestamp in seconds</p>
- * @method void setTimestamp(integer $Timestamp) Set <p>Unix timestamp in seconds</p>
- * @method float getValue() Obtain <p>Metric value at this time point</p>
- * @method void setValue(float $Value) Set <p>Metric value at this time point</p>
+ * @method integer getTimestamp() Obtain <p>Unix timestamp in seconds.</p>
+ * @method void setTimestamp(integer $Timestamp) Set <p>Unix timestamp in seconds.</p>
+ * @method float getValue() Obtain <p>Metric value at the time point.</p>
+ * @method void setValue(float $Value) Set <p>Metric value at the time point.</p>
  */
 class TimingDetail extends AbstractModel
 {
     /**
-     * @var integer <p>Unix timestamp in seconds</p>
+     * @var integer <p>Unix timestamp in seconds.</p>
      */
     public $Timestamp;
 
     /**
-     * @var float <p>Metric value at this time point</p>
+     * @var float <p>Metric value at the time point.</p>
      */
     public $Value;
 
     /**
-     * @param integer $Timestamp <p>Unix timestamp in seconds</p>
-     * @param float $Value <p>Metric value at this time point</p>
+     * @param integer $Timestamp <p>Unix timestamp in seconds.</p>
+     * @param float $Value <p>Metric value at the time point.</p>
      */
     function __construct()
     {

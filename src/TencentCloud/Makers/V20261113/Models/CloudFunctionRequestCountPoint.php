@@ -18,17 +18,17 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Time series point of cloud function and Agent request count
+ * Time series point of cloud function and Agent requests
  *
- * @method integer getTs() Obtain <p>Bucket start UTC millisecond timestamp</p>
- * @method void setTs(integer $Ts) Set <p>Bucket start UTC millisecond timestamp</p>
+ * @method integer getTs() Obtain <p>Bucket start UTC timestamp in milliseconds</p>
+ * @method void setTs(integer $Ts) Set <p>Bucket start UTC timestamp in milliseconds</p>
  * @method integer getValue() Obtain <p>Number of calls</p>
  * @method void setValue(integer $Value) Set <p>Number of calls</p>
  */
 class CloudFunctionRequestCountPoint extends AbstractModel
 {
     /**
-     * @var integer <p>Bucket start UTC millisecond timestamp</p>
+     * @var integer <p>Bucket start UTC timestamp in milliseconds</p>
      */
     public $Ts;
 
@@ -38,7 +38,7 @@ class CloudFunctionRequestCountPoint extends AbstractModel
     public $Value;
 
     /**
-     * @param integer $Ts <p>Bucket start UTC millisecond timestamp</p>
+     * @param integer $Ts <p>Bucket start UTC timestamp in milliseconds</p>
      * @param integer $Value <p>Number of calls</p>
      */
     function __construct()

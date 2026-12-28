@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
  * @method void setZoneId(string $ZoneId) Set <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
- * @method string getDatabaseId() Obtain <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID, consisting of "makers-" plus 8 lowercase letters or digits.</p>
- * @method void setDatabaseId(string $DatabaseId) Set <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID, consisting of "makers-" plus 8 lowercase letters or digits.</p>
+ * @method string getDatabaseId() Obtain <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID, which consists of "makers-" plus 8 lowercase letters or digits.</p>
+ * @method void setDatabaseId(string $DatabaseId) Set <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID, which consists of "makers-" plus 8 lowercase letters or digits.</p>
  */
 class DescribeDatabaseDetailRequest extends AbstractModel
 {
@@ -33,13 +33,13 @@ class DescribeDatabaseDetailRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var string <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID, consisting of "makers-" plus 8 lowercase letters or digits.</p>
+     * @var string <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID, which consists of "makers-" plus 8 lowercase letters or digits.</p>
      */
     public $DatabaseId;
 
     /**
      * @param string $ZoneId <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
-     * @param string $DatabaseId <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID, consisting of "makers-" plus 8 lowercase letters or digits.</p>
+     * @param string $DatabaseId <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID, which consists of "makers-" plus 8 lowercase letters or digits.</p>
      */
     function __construct()
     {

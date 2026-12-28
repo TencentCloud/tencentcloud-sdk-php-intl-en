@@ -54,14 +54,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRepoName(string $RepoName) Set <p>Repository name.</p>
  * @method string getRepoBranch() Obtain <p>Production branch.</p>
  * @method void setRepoBranch(string $RepoBranch) Set <p>Production branch.</p>
- * @method array getEnvVars() Obtain <p>Initial environment variable.</p>
- * @method void setEnvVars(array $EnvVars) Set <p>Initial environment variable.</p>
+ * @method array getEnvVars() Obtain <p>Initial environment variables.</p>
+ * @method void setEnvVars(array $EnvVars) Set <p>Initial environment variables.</p>
  * @method string getNamespace() Obtain <p>Coding namespace. Used when Provider is Coding.</p>
  * @method void setNamespace(string $Namespace) Set <p>Coding namespace. Used when Provider is Coding.</p>
  * @method integer getCodingProjectId() Obtain <p>Coding project ID. Used when Provider is Coding.</p>
  * @method void setCodingProjectId(integer $CodingProjectId) Set <p>Coding project ID. Used when Provider is Coding.</p>
- * @method string getBuildMachine() Obtain <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
- * @method void setBuildMachine(string $BuildMachine) Set <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+ * @method string getBuildMachine() Obtain <p>Build specifications.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro plan and above. If declared in a lower-tier plan, it will be processed as standard and a prompt to upgrade will be issued.</li></ul>
+ * @method void setBuildMachine(string $BuildMachine) Set <p>Build specifications.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro plan and above. If declared in a lower-tier plan, it will be processed as standard and a prompt to upgrade will be issued.</li></ul>
  */
 class CreateProjectRequest extends AbstractModel
 {
@@ -151,7 +151,7 @@ class CreateProjectRequest extends AbstractModel
     public $RepoBranch;
 
     /**
-     * @var array <p>Initial environment variable.</p>
+     * @var array <p>Initial environment variables.</p>
      */
     public $EnvVars;
 
@@ -166,7 +166,7 @@ class CreateProjectRequest extends AbstractModel
     public $CodingProjectId;
 
     /**
-     * @var string <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+     * @var string <p>Build specifications.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro plan and above. If declared in a lower-tier plan, it will be processed as standard and a prompt to upgrade will be issued.</li></ul>
      */
     public $BuildMachine;
 
@@ -188,10 +188,10 @@ class CreateProjectRequest extends AbstractModel
      * @param string $RepoOwner <p>Repository owner.</p>
      * @param string $RepoName <p>Repository name.</p>
      * @param string $RepoBranch <p>Production branch.</p>
-     * @param array $EnvVars <p>Initial environment variable.</p>
+     * @param array $EnvVars <p>Initial environment variables.</p>
      * @param string $Namespace <p>Coding namespace. Used when Provider is Coding.</p>
      * @param integer $CodingProjectId <p>Coding project ID. Used when Provider is Coding.</p>
-     * @param string $BuildMachine <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+     * @param string $BuildMachine <p>Build specifications.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro plan and above. If declared in a lower-tier plan, it will be processed as standard and a prompt to upgrade will be issued.</li></ul>
      */
     function __construct()
     {

@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeEventSubscriptions request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method integer getPageNumber() Obtain <p>Page number, starting from 1</p>
- * @method void setPageNumber(integer $PageNumber) Set <p>Page number, starting from 1</p>
- * @method integer getPageSize() Obtain <p>Number of entries per page. Valid values: 1 to 100</p>
- * @method void setPageSize(integer $PageSize) Set <p>Number of entries per page. Valid values: 1 to 100</p>
- * @method string getProjectId() Obtain <p>Filter by project ID. Returns records that subscribe to the specified project or to all projects</p>
- * @method void setProjectId(string $ProjectId) Set <p>Filter by project ID. Returns records that subscribe to the specified project or to all projects</p>
- * @method string getEventType() Obtain <p>Filter by event type. Returns subscriptions that include the specified event type. Valid values are the same as EventTypes in CreateEventSubscriptions</p>
- * @method void setEventType(string $EventType) Set <p>Filter by event type. Returns subscriptions that include the specified event type. Valid values are the same as EventTypes in CreateEventSubscriptions</p>
- * @method string getNotificationType() Obtain <p>Filter by notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
- * @method void setNotificationType(string $NotificationType) Set <p>Filter by notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
- * @method boolean getIsActive() Obtain <p>Filter by enabled status</p>
- * @method void setIsActive(boolean $IsActive) Set <p>Filter by enabled status</p>
+ * @method string getZoneId() Obtain <p>Makers site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID.</p>
+ * @method integer getPageNumber() Obtain <p>Page number, starting from 1.</p>
+ * @method void setPageNumber(integer $PageNumber) Set <p>Page number, starting from 1.</p>
+ * @method integer getPageSize() Obtain <p>Number of entries per page. Valid range: 1–100.</p>
+ * @method void setPageSize(integer $PageSize) Set <p>Number of entries per page. Valid range: 1–100.</p>
+ * @method string getProjectId() Obtain <p>Filters by project ID and returns records that subscribe to this project or to all projects.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Filters by project ID and returns records that subscribe to this project or to all projects.</p>
+ * @method string getEventType() Obtain <p>Filters by event type and returns subscriptions that include this event type. Valid values are the same as EventTypes in CreateEventSubscriptions.</p>
+ * @method void setEventType(string $EventType) Set <p>Filters by event type and returns subscriptions that include this event type. Valid values are the same as EventTypes in CreateEventSubscriptions.</p>
+ * @method string getNotificationType() Obtain <p>Filters by notification method. Valid values: webhook (Webhook push) and internal (in-site message).</p>
+ * @method void setNotificationType(string $NotificationType) Set <p>Filters by notification method. Valid values: webhook (Webhook push) and internal (in-site message).</p>
+ * @method boolean getIsActive() Obtain <p>Filters by enablement status.</p>
+ * @method void setIsActive(boolean $IsActive) Set <p>Filters by enablement status.</p>
  */
 class DescribeEventSubscriptionsRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID</p>
+     * @var string <p>Makers site ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var integer <p>Page number, starting from 1</p>
+     * @var integer <p>Page number, starting from 1.</p>
      */
     public $PageNumber;
 
     /**
-     * @var integer <p>Number of entries per page. Valid values: 1 to 100</p>
+     * @var integer <p>Number of entries per page. Valid range: 1–100.</p>
      */
     public $PageSize;
 
     /**
-     * @var string <p>Filter by project ID. Returns records that subscribe to the specified project or to all projects</p>
+     * @var string <p>Filters by project ID and returns records that subscribe to this project or to all projects.</p>
      */
     public $ProjectId;
 
     /**
-     * @var string <p>Filter by event type. Returns subscriptions that include the specified event type. Valid values are the same as EventTypes in CreateEventSubscriptions</p>
+     * @var string <p>Filters by event type and returns subscriptions that include this event type. Valid values are the same as EventTypes in CreateEventSubscriptions.</p>
      */
     public $EventType;
 
     /**
-     * @var string <p>Filter by notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
+     * @var string <p>Filters by notification method. Valid values: webhook (Webhook push) and internal (in-site message).</p>
      */
     public $NotificationType;
 
     /**
-     * @var boolean <p>Filter by enabled status</p>
+     * @var boolean <p>Filters by enablement status.</p>
      */
     public $IsActive;
 
     /**
-     * @param string $ZoneId <p>Makers site ID</p>
-     * @param integer $PageNumber <p>Page number, starting from 1</p>
-     * @param integer $PageSize <p>Number of entries per page. Valid values: 1 to 100</p>
-     * @param string $ProjectId <p>Filter by project ID. Returns records that subscribe to the specified project or to all projects</p>
-     * @param string $EventType <p>Filter by event type. Returns subscriptions that include the specified event type. Valid values are the same as EventTypes in CreateEventSubscriptions</p>
-     * @param string $NotificationType <p>Filter by notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
-     * @param boolean $IsActive <p>Filter by enabled status</p>
+     * @param string $ZoneId <p>Makers site ID.</p>
+     * @param integer $PageNumber <p>Page number, starting from 1.</p>
+     * @param integer $PageSize <p>Number of entries per page. Valid range: 1–100.</p>
+     * @param string $ProjectId <p>Filters by project ID and returns records that subscribe to this project or to all projects.</p>
+     * @param string $EventType <p>Filters by event type and returns subscriptions that include this event type. Valid values are the same as EventTypes in CreateEventSubscriptions.</p>
+     * @param string $NotificationType <p>Filters by notification method. Valid values: webhook (Webhook push) and internal (in-site message).</p>
+     * @param boolean $IsActive <p>Filters by enablement status.</p>
      */
     function __construct()
     {

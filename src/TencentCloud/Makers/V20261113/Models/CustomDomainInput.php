@@ -18,21 +18,21 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Domain item for binding a custom domain
+ * Domain item for binding a custom domain name
  *
- * @method string getDomain() Obtain <p>Domain name.</p>
- * @method void setDomain(string $Domain) Set <p>Domain name.</p>
+ * @method string getDomain() Obtain <p>Domain name</p>
+ * @method void setDomain(string $Domain) Set <p>Domain name</p>
  * @method string getCertificateId() Obtain <p>Certificate ID</p>
  * @method void setCertificateId(string $CertificateId) Set <p>Certificate ID</p>
- * @method string getStatus() Obtain <p>Verification status. Verify, Pass, Fail</p>
- * @method void setStatus(string $Status) Set <p>Verification status. Verify, Pass, Fail</p>
- * @method boolean getNoCertificate() Obtain <p>Whether not to apply for a certificate.</p>
- * @method void setNoCertificate(boolean $NoCertificate) Set <p>Whether not to apply for a certificate.</p>
+ * @method string getStatus() Obtain <p>Verification status. Valid values: Verify, Pass, and Fail.</p>
+ * @method void setStatus(string $Status) Set <p>Verification status. Valid values: Verify, Pass, and Fail.</p>
+ * @method boolean getNoCertificate() Obtain <p>Whether to not apply for a certificate</p>
+ * @method void setNoCertificate(boolean $NoCertificate) Set <p>Whether to not apply for a certificate</p>
  */
 class CustomDomainInput extends AbstractModel
 {
     /**
-     * @var string <p>Domain name.</p>
+     * @var string <p>Domain name</p>
      */
     public $Domain;
 
@@ -42,20 +42,20 @@ class CustomDomainInput extends AbstractModel
     public $CertificateId;
 
     /**
-     * @var string <p>Verification status. Verify, Pass, Fail</p>
+     * @var string <p>Verification status. Valid values: Verify, Pass, and Fail.</p>
      */
     public $Status;
 
     /**
-     * @var boolean <p>Whether not to apply for a certificate.</p>
+     * @var boolean <p>Whether to not apply for a certificate</p>
      */
     public $NoCertificate;
 
     /**
-     * @param string $Domain <p>Domain name.</p>
+     * @param string $Domain <p>Domain name</p>
      * @param string $CertificateId <p>Certificate ID</p>
-     * @param string $Status <p>Verification status. Verify, Pass, Fail</p>
-     * @param boolean $NoCertificate <p>Whether not to apply for a certificate.</p>
+     * @param string $Status <p>Verification status. Valid values: Verify, Pass, and Fail.</p>
+     * @param boolean $NoCertificate <p>Whether to not apply for a certificate</p>
      */
     function __construct()
     {

@@ -18,7 +18,7 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Query scope for the number of cloud function and Agent requests aggregated by project
+ * Scope for querying the number of cloud function and Agent requests aggregated by project
  *
  * @method string getAppId() Obtain <p>Account AppId</p>
  * @method void setAppId(string $AppId) Set <p>Account AppId</p>

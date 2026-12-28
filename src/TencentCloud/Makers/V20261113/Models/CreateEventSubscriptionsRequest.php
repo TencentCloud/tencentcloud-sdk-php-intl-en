@@ -22,18 +22,18 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Makers site ID</p>
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method array getEventTypes() Obtain <p>List of subscribed event types. At least 1 event type is required. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain SSL certificate issued)</p>
- * @method void setEventTypes(array $EventTypes) Set <p>List of subscribed event types. At least 1 event type is required. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain SSL certificate issued)</p>
- * @method string getNotificationType() Obtain <p>Notification method. Valid values: webhook (Webhook push) and internal (in-app message)</p>
- * @method void setNotificationType(string $NotificationType) Set <p>Notification method. Valid values: webhook (Webhook push) and internal (in-app message)</p>
- * @method array getProjectIds() Obtain <p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If not specified, all projects under the site are subscribed (including projects created later)</p>
- * @method void setProjectIds(array $ProjectIds) Set <p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If not specified, all projects under the site are subscribed (including projects created later)</p>
- * @method string getTargetUrl() Obtain <p>Webhook push URL. It must start with http:// or https:// and can contain up to 500 characters. This parameter is required when NotificationType is webhook</p>
- * @method void setTargetUrl(string $TargetUrl) Set <p>Webhook push URL. It must start with http:// or https:// and can contain up to 500 characters. This parameter is required when NotificationType is webhook</p>
- * @method string getWebhookToken() Obtain <p>Webhook authentication Token, 8 to 128 characters in length. It is carried during push for the receiver to verify the source. If not specified, it is automatically generated and returned in the output parameters</p>
- * @method void setWebhookToken(string $WebhookToken) Set <p>Webhook authentication Token, 8 to 128 characters in length. It is carried during push for the receiver to verify the source. If not specified, it is automatically generated and returned in the output parameters</p>
- * @method boolean getIsActive() Obtain <p>Whether to enable the subscription. Default value: true</p>
- * @method void setIsActive(boolean $IsActive) Set <p>Whether to enable the subscription. Default value: true</p>
+ * @method array getEventTypes() Obtain <p>List of subscribed event types, at least 1. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain SSL certificate issued)</p>
+ * @method void setEventTypes(array $EventTypes) Set <p>List of subscribed event types, at least 1. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain SSL certificate issued)</p>
+ * @method string getNotificationType() Obtain <p>Notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
+ * @method void setNotificationType(string $NotificationType) Set <p>Notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
+ * @method array getProjectIds() Obtain <p>List of subscribed project IDs, with a length of 6 to 64 for each ID. If not passed, all projects under the site are subscribed (including projects created later)</p>
+ * @method void setProjectIds(array $ProjectIds) Set <p>List of subscribed project IDs, with a length of 6 to 64 for each ID. If not passed, all projects under the site are subscribed (including projects created later)</p>
+ * @method string getTargetUrl() Obtain <p>Webhook push URL. It must start with http:// or https:// and can contain up to 500 characters. Required when NotificationType is webhook.</p>
+ * @method void setTargetUrl(string $TargetUrl) Set <p>Webhook push URL. It must start with http:// or https:// and can contain up to 500 characters. Required when NotificationType is webhook.</p>
+ * @method string getWebhookToken() Obtain <p>Webhook authentication Token, with a length of 8 to 128. It is carried during push for the receiver to verify the source. If not passed, it is automatically generated and returned in the output parameters.</p>
+ * @method void setWebhookToken(string $WebhookToken) Set <p>Webhook authentication Token, with a length of 8 to 128. It is carried during push for the receiver to verify the source. If not passed, it is automatically generated and returned in the output parameters.</p>
+ * @method boolean getIsActive() Obtain <p>Whether to enable the subscription. Default value: true.</p>
+ * @method void setIsActive(boolean $IsActive) Set <p>Whether to enable the subscription. Default value: true.</p>
  */
 class CreateEventSubscriptionsRequest extends AbstractModel
 {
@@ -43,43 +43,43 @@ class CreateEventSubscriptionsRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var array <p>List of subscribed event types. At least 1 event type is required. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain SSL certificate issued)</p>
+     * @var array <p>List of subscribed event types, at least 1. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain SSL certificate issued)</p>
      */
     public $EventTypes;
 
     /**
-     * @var string <p>Notification method. Valid values: webhook (Webhook push) and internal (in-app message)</p>
+     * @var string <p>Notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
      */
     public $NotificationType;
 
     /**
-     * @var array <p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If not specified, all projects under the site are subscribed (including projects created later)</p>
+     * @var array <p>List of subscribed project IDs, with a length of 6 to 64 for each ID. If not passed, all projects under the site are subscribed (including projects created later)</p>
      */
     public $ProjectIds;
 
     /**
-     * @var string <p>Webhook push URL. It must start with http:// or https:// and can contain up to 500 characters. This parameter is required when NotificationType is webhook</p>
+     * @var string <p>Webhook push URL. It must start with http:// or https:// and can contain up to 500 characters. Required when NotificationType is webhook.</p>
      */
     public $TargetUrl;
 
     /**
-     * @var string <p>Webhook authentication Token, 8 to 128 characters in length. It is carried during push for the receiver to verify the source. If not specified, it is automatically generated and returned in the output parameters</p>
+     * @var string <p>Webhook authentication Token, with a length of 8 to 128. It is carried during push for the receiver to verify the source. If not passed, it is automatically generated and returned in the output parameters.</p>
      */
     public $WebhookToken;
 
     /**
-     * @var boolean <p>Whether to enable the subscription. Default value: true</p>
+     * @var boolean <p>Whether to enable the subscription. Default value: true.</p>
      */
     public $IsActive;
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
-     * @param array $EventTypes <p>List of subscribed event types. At least 1 event type is required. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain SSL certificate issued)</p>
-     * @param string $NotificationType <p>Notification method. Valid values: webhook (Webhook push) and internal (in-app message)</p>
-     * @param array $ProjectIds <p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If not specified, all projects under the site are subscribed (including projects created later)</p>
-     * @param string $TargetUrl <p>Webhook push URL. It must start with http:// or https:// and can contain up to 500 characters. This parameter is required when NotificationType is webhook</p>
-     * @param string $WebhookToken <p>Webhook authentication Token, 8 to 128 characters in length. It is carried during push for the receiver to verify the source. If not specified, it is automatically generated and returned in the output parameters</p>
-     * @param boolean $IsActive <p>Whether to enable the subscription. Default value: true</p>
+     * @param array $EventTypes <p>List of subscribed event types, at least 1. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain SSL certificate issued)</p>
+     * @param string $NotificationType <p>Notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
+     * @param array $ProjectIds <p>List of subscribed project IDs, with a length of 6 to 64 for each ID. If not passed, all projects under the site are subscribed (including projects created later)</p>
+     * @param string $TargetUrl <p>Webhook push URL. It must start with http:// or https:// and can contain up to 500 characters. Required when NotificationType is webhook.</p>
+     * @param string $WebhookToken <p>Webhook authentication Token, with a length of 8 to 128. It is carried during push for the receiver to verify the source. If not passed, it is automatically generated and returned in the output parameters.</p>
+     * @param boolean $IsActive <p>Whether to enable the subscription. Default value: true.</p>
      */
     function __construct()
     {

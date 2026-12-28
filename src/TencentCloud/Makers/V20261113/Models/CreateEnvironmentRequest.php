@@ -24,16 +24,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
  * @method string getProjectId() Obtain <p>Project ID</p>
  * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method string getName() Obtain <p>Environment name, 2 to 32 characters</p>
- * @method void setName(string $Name) Set <p>Environment name, 2 to 32 characters</p>
- * @method string getSlug() Obtain <p>Environment identifier, 2 to 32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It must be unique within the project (case-insensitive). If not passed, it is automatically generated from Name</p>
- * @method void setSlug(string $Slug) Set <p>Environment identifier, 2 to 32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It must be unique within the project (case-insensitive). If not passed, it is automatically generated from Name</p>
- * @method array getBranches() Obtain <p>List of associated Git branch rules. glob wildcards are supported, and each rule can be up to 255 characters. The rules cannot overlap with branch rules of other environments in the project. If not passed, the default is empty</p>
- * @method void setBranches(array $Branches) Set <p>List of associated Git branch rules. glob wildcards are supported, and each rule can be up to 255 characters. The rules cannot overlap with branch rules of other environments in the project. If not passed, the default is empty</p>
- * @method boolean getAutoDeploy() Obtain <p>Whether to automatically deploy when associated branches are pushed. Default value: false</p>
- * @method void setAutoDeploy(boolean $AutoDeploy) Set <p>Whether to automatically deploy when associated branches are pushed. Default value: false</p>
- * @method array getEnvVars() Obtain <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment</p>
- * @method void setEnvVars(array $EnvVars) Set <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment</p>
+ * @method string getName() Obtain <p>Environment name, 2–32 characters</p>
+ * @method void setName(string $Name) Set <p>Environment name, 2–32 characters</p>
+ * @method string getSlug() Obtain <p>Environment identifier, 2–32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It is unique within a project (case-insensitive). If not passed, it is automatically generated from Name.</p>
+ * @method void setSlug(string $Slug) Set <p>Environment identifier, 2–32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It is unique within a project (case-insensitive). If not passed, it is automatically generated from Name.</p>
+ * @method array getBranches() Obtain <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Branch rules cannot overlap with those of other environments in the project. If not passed, it is empty by default.</p>
+ * @method void setBranches(array $Branches) Set <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Branch rules cannot overlap with those of other environments in the project. If not passed, it is empty by default.</p>
+ * @method boolean getAutoDeploy() Obtain <p>Whether to automatically deploy when a push is made to the associated branch. Default value: false.</p>
+ * @method void setAutoDeploy(boolean $AutoDeploy) Set <p>Whether to automatically deploy when a push is made to the associated branch. Default value: false.</p>
+ * @method array getEnvVars() Obtain <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment.</p>
+ * @method void setEnvVars(array $EnvVars) Set <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment.</p>
  */
 class CreateEnvironmentRequest extends AbstractModel
 {
@@ -48,38 +48,38 @@ class CreateEnvironmentRequest extends AbstractModel
     public $ProjectId;
 
     /**
-     * @var string <p>Environment name, 2 to 32 characters</p>
+     * @var string <p>Environment name, 2–32 characters</p>
      */
     public $Name;
 
     /**
-     * @var string <p>Environment identifier, 2 to 32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It must be unique within the project (case-insensitive). If not passed, it is automatically generated from Name</p>
+     * @var string <p>Environment identifier, 2–32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It is unique within a project (case-insensitive). If not passed, it is automatically generated from Name.</p>
      */
     public $Slug;
 
     /**
-     * @var array <p>List of associated Git branch rules. glob wildcards are supported, and each rule can be up to 255 characters. The rules cannot overlap with branch rules of other environments in the project. If not passed, the default is empty</p>
+     * @var array <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Branch rules cannot overlap with those of other environments in the project. If not passed, it is empty by default.</p>
      */
     public $Branches;
 
     /**
-     * @var boolean <p>Whether to automatically deploy when associated branches are pushed. Default value: false</p>
+     * @var boolean <p>Whether to automatically deploy when a push is made to the associated branch. Default value: false.</p>
      */
     public $AutoDeploy;
 
     /**
-     * @var array <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment</p>
+     * @var array <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment.</p>
      */
     public $EnvVars;
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
      * @param string $ProjectId <p>Project ID</p>
-     * @param string $Name <p>Environment name, 2 to 32 characters</p>
-     * @param string $Slug <p>Environment identifier, 2 to 32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It must be unique within the project (case-insensitive). If not passed, it is automatically generated from Name</p>
-     * @param array $Branches <p>List of associated Git branch rules. glob wildcards are supported, and each rule can be up to 255 characters. The rules cannot overlap with branch rules of other environments in the project. If not passed, the default is empty</p>
-     * @param boolean $AutoDeploy <p>Whether to automatically deploy when associated branches are pushed. Default value: false</p>
-     * @param array $EnvVars <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment</p>
+     * @param string $Name <p>Environment name, 2–32 characters</p>
+     * @param string $Slug <p>Environment identifier, 2–32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It is unique within a project (case-insensitive). If not passed, it is automatically generated from Name.</p>
+     * @param array $Branches <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Branch rules cannot overlap with those of other environments in the project. If not passed, it is empty by default.</p>
+     * @param boolean $AutoDeploy <p>Whether to automatically deploy when a push is made to the associated branch. Default value: false.</p>
+     * @param array $EnvVars <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment.</p>
      */
     function __construct()
     {

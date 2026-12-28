@@ -18,12 +18,12 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Custom domain name under the site
+ * Custom domain names under the site
  *
  * @method string getType() Obtain <p>Custom or Preset</p>
  * @method void setType(string $Type) Set <p>Custom or Preset</p>
- * @method string getDomain() Obtain <p>Domain name.</p>
- * @method void setDomain(string $Domain) Set <p>Domain name.</p>
+ * @method string getDomain() Obtain <p>Domain name</p>
+ * @method void setDomain(string $Domain) Set <p>Domain name</p>
  * @method string getStatus() Obtain <p>Domain name status</p>
  * @method void setStatus(string $Status) Set <p>Domain name status</p>
  * @method string getEnv() Obtain <p>Bound environment slug. Default value: Production</p>
@@ -34,8 +34,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setArea(string $Area) Set <p>Acceleration region</p>
  * @method string getCname() Obtain <p>CNAME</p>
  * @method void setCname(string $Cname) Set <p>CNAME</p>
- * @method string getMainDomain() Obtain <p>Primary domain name.</p>
- * @method void setMainDomain(string $MainDomain) Set <p>Primary domain name.</p>
+ * @method string getMainDomain() Obtain <p>Main domain name</p>
+ * @method void setMainDomain(string $MainDomain) Set <p>Main domain name</p>
  * @method SwitchConfig getIpv6() Obtain <p>IPv6</p>
  * @method void setIpv6(SwitchConfig $Ipv6) Set <p>IPv6</p>
  * @method SwitchConfig getHttp2() Obtain <p>HTTP/2</p>
@@ -57,7 +57,7 @@ class ZoneDomain extends AbstractModel
     public $Type;
 
     /**
-     * @var string <p>Domain name.</p>
+     * @var string <p>Domain name</p>
      */
     public $Domain;
 
@@ -87,7 +87,7 @@ class ZoneDomain extends AbstractModel
     public $Cname;
 
     /**
-     * @var string <p>Primary domain name.</p>
+     * @var string <p>Main domain name</p>
      */
     public $MainDomain;
 
@@ -123,13 +123,13 @@ class ZoneDomain extends AbstractModel
 
     /**
      * @param string $Type <p>Custom or Preset</p>
-     * @param string $Domain <p>Domain name.</p>
+     * @param string $Domain <p>Domain name</p>
      * @param string $Status <p>Domain name status</p>
      * @param string $Env <p>Bound environment slug. Default value: Production</p>
      * @param string $ZoneId <p>Site ID</p>
      * @param string $Area <p>Acceleration region</p>
      * @param string $Cname <p>CNAME</p>
-     * @param string $MainDomain <p>Primary domain name.</p>
+     * @param string $MainDomain <p>Main domain name</p>
      * @param SwitchConfig $Ipv6 <p>IPv6</p>
      * @param SwitchConfig $Http2 <p>HTTP/2</p>
      * @param SwitchConfig $OcspStapling <p>OCSP</p>

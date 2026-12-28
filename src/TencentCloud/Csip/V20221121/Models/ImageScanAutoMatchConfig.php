@@ -18,17 +18,17 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Image scanning auto-match configuration
+ * Image scan auto-match configuration
  *
- * @method array getModes() Obtain <p>Match mode</p><p>Enumeration values:</p><ul><li>BY_CLUSTER: select by cluster</li><li>RUNNING_CONTAINER: images running on the container cluster</li><li>LATEST_VERSION: latest version image</li><li>LOCAL_HOST: images running on the host node</li></ul>
- * @method void setModes(array $Modes) Set <p>Match mode</p><p>Enumeration values:</p><ul><li>BY_CLUSTER: select by cluster</li><li>RUNNING_CONTAINER: images running on the container cluster</li><li>LATEST_VERSION: latest version image</li><li>LOCAL_HOST: images running on the host node</li></ul>
+ * @method array getModes() Obtain <p>Match mode.</p><p>Valid values:</p><ul><li>BY_CLUSTER: Select by cluster.</li><li>RUNNING_CONTAINER: Images running on the container cluster.</li><li>LATEST_VERSION: Latest image version.</li><li>LOCAL_HOST: Images running on the host node.</li></ul>
+ * @method void setModes(array $Modes) Set <p>Match mode.</p><p>Valid values:</p><ul><li>BY_CLUSTER: Select by cluster.</li><li>RUNNING_CONTAINER: Images running on the container cluster.</li><li>LATEST_VERSION: Latest image version.</li><li>LOCAL_HOST: Images running on the host node.</li></ul>
  * @method array getClusters() Obtain <p>Cluster ID.</p>
  * @method void setClusters(array $Clusters) Set <p>Cluster ID.</p>
  */
 class ImageScanAutoMatchConfig extends AbstractModel
 {
     /**
-     * @var array <p>Match mode</p><p>Enumeration values:</p><ul><li>BY_CLUSTER: select by cluster</li><li>RUNNING_CONTAINER: images running on the container cluster</li><li>LATEST_VERSION: latest version image</li><li>LOCAL_HOST: images running on the host node</li></ul>
+     * @var array <p>Match mode.</p><p>Valid values:</p><ul><li>BY_CLUSTER: Select by cluster.</li><li>RUNNING_CONTAINER: Images running on the container cluster.</li><li>LATEST_VERSION: Latest image version.</li><li>LOCAL_HOST: Images running on the host node.</li></ul>
      */
     public $Modes;
 
@@ -38,7 +38,7 @@ class ImageScanAutoMatchConfig extends AbstractModel
     public $Clusters;
 
     /**
-     * @param array $Modes <p>Match mode</p><p>Enumeration values:</p><ul><li>BY_CLUSTER: select by cluster</li><li>RUNNING_CONTAINER: images running on the container cluster</li><li>LATEST_VERSION: latest version image</li><li>LOCAL_HOST: images running on the host node</li></ul>
+     * @param array $Modes <p>Match mode.</p><p>Valid values:</p><ul><li>BY_CLUSTER: Select by cluster.</li><li>RUNNING_CONTAINER: Images running on the container cluster.</li><li>LATEST_VERSION: Latest image version.</li><li>LOCAL_HOST: Images running on the host node.</li></ul>
      * @param array $Clusters <p>Cluster ID.</p>
      */
     function __construct()

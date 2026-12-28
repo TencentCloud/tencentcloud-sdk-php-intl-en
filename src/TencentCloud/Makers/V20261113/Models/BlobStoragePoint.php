@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Blob storage capacity snapshot point
  *
- * @method string getSnapshotTime() Obtain <p>Snapshot time</p>
- * @method void setSnapshotTime(string $SnapshotTime) Set <p>Snapshot time</p>
- * @method integer getTotalSizeBytes() Obtain <p>Total storage size (in bytes)</p>
- * @method void setTotalSizeBytes(integer $TotalSizeBytes) Set <p>Total storage size (in bytes)</p>
- * @method integer getObjectCount() Obtain <p>Total number of objects</p>
- * @method void setObjectCount(integer $ObjectCount) Set <p>Total number of objects</p>
+ * @method string getSnapshotTime() Obtain <p>Snapshot time.</p>
+ * @method void setSnapshotTime(string $SnapshotTime) Set <p>Snapshot time.</p>
+ * @method integer getTotalSizeBytes() Obtain <p>Total storage size, in bytes.</p>
+ * @method void setTotalSizeBytes(integer $TotalSizeBytes) Set <p>Total storage size, in bytes.</p>
+ * @method integer getObjectCount() Obtain <p>Total number of objects.</p>
+ * @method void setObjectCount(integer $ObjectCount) Set <p>Total number of objects.</p>
  */
 class BlobStoragePoint extends AbstractModel
 {
     /**
-     * @var string <p>Snapshot time</p>
+     * @var string <p>Snapshot time.</p>
      */
     public $SnapshotTime;
 
     /**
-     * @var integer <p>Total storage size (in bytes)</p>
+     * @var integer <p>Total storage size, in bytes.</p>
      */
     public $TotalSizeBytes;
 
     /**
-     * @var integer <p>Total number of objects</p>
+     * @var integer <p>Total number of objects.</p>
      */
     public $ObjectCount;
 
     /**
-     * @param string $SnapshotTime <p>Snapshot time</p>
-     * @param integer $TotalSizeBytes <p>Total storage size (in bytes)</p>
-     * @param integer $ObjectCount <p>Total number of objects</p>
+     * @param string $SnapshotTime <p>Snapshot time.</p>
+     * @param integer $TotalSizeBytes <p>Total storage size, in bytes.</p>
+     * @param integer $ObjectCount <p>Total number of objects.</p>
      */
     function __construct()
     {

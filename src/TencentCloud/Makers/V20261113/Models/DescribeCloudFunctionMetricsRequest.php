@@ -20,74 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCloudFunctionMetrics request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getStartTime() Obtain <p>Start time in strict ISO 8601 format with explicit timezone (Z or ±HH:mm)</p>
- * @method void setStartTime(string $StartTime) Set <p>Start time in strict ISO 8601 format with explicit timezone (Z or ±HH:mm)</p>
- * @method string getEndTime() Obtain <p>End time in the same format as StartTime</p>
- * @method void setEndTime(string $EndTime) Set <p>End time in the same format as StartTime</p>
- * @method string getInterval() Obtain <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days)</p>
- * @method void setInterval(string $Interval) Set <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days)</p>
- * @method array getMetrics() Obtain <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate</p>
- * @method void setMetrics(array $Metrics) Set <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate</p>
- * @method string getProjectId() Obtain <p>Project ID, filter by single project</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID, filter by single project</p>
- * @method string getProjectType() Obtain <p>Project type: cloud_function, agent</p>
- * @method void setProjectType(string $ProjectType) Set <p>Project type: cloud_function, agent</p>
- * @method string getEnv() Obtain <p>Deployment environment slug (case-sensitive): Production, Preview</p>
- * @method void setEnv(string $Env) Set <p>Deployment environment slug (case-sensitive): Production, Preview</p>
+ * @method string getZoneId() Obtain <p>Makers site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID.</p>
+ * @method string getStartTime() Obtain <p>Start time in strict ISO 8601 format with an explicit time zone (Z or ±HH:mm).</p>
+ * @method void setStartTime(string $StartTime) Set <p>Start time in strict ISO 8601 format with an explicit time zone (Z or ±HH:mm).</p>
+ * @method string getEndTime() Obtain <p>End time in the same format as StartTime.</p>
+ * @method void setEndTime(string $EndTime) Set <p>End time in the same format as StartTime.</p>
+ * @method string getInterval() Obtain <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days).</p>
+ * @method void setInterval(string $Interval) Set <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days).</p>
+ * @method array getMetrics() Obtain <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate.</p>
+ * @method void setMetrics(array $Metrics) Set <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate.</p>
+ * @method string getProjectId() Obtain <p>Project ID. Filters by a single project.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID. Filters by a single project.</p>
+ * @method string getProjectType() Obtain <p>Project type: cloud_function, agent.</p>
+ * @method void setProjectType(string $ProjectType) Set <p>Project type: cloud_function, agent.</p>
+ * @method string getEnv() Obtain <p>Deployment environment slug (case-sensitive): Production, Preview.</p>
+ * @method void setEnv(string $Env) Set <p>Deployment environment slug (case-sensitive): Production, Preview.</p>
  */
 class DescribeCloudFunctionMetricsRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID</p>
+     * @var string <p>Makers site ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Start time in strict ISO 8601 format with explicit timezone (Z or ±HH:mm)</p>
+     * @var string <p>Start time in strict ISO 8601 format with an explicit time zone (Z or ±HH:mm).</p>
      */
     public $StartTime;
 
     /**
-     * @var string <p>End time in the same format as StartTime</p>
+     * @var string <p>End time in the same format as StartTime.</p>
      */
     public $EndTime;
 
     /**
-     * @var string <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days)</p>
+     * @var string <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days).</p>
      */
     public $Interval;
 
     /**
-     * @var array <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate</p>
+     * @var array <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate.</p>
      */
     public $Metrics;
 
     /**
-     * @var string <p>Project ID, filter by single project</p>
+     * @var string <p>Project ID. Filters by a single project.</p>
      */
     public $ProjectId;
 
     /**
-     * @var string <p>Project type: cloud_function, agent</p>
+     * @var string <p>Project type: cloud_function, agent.</p>
      */
     public $ProjectType;
 
     /**
-     * @var string <p>Deployment environment slug (case-sensitive): Production, Preview</p>
+     * @var string <p>Deployment environment slug (case-sensitive): Production, Preview.</p>
      */
     public $Env;
 
     /**
-     * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $StartTime <p>Start time in strict ISO 8601 format with explicit timezone (Z or ±HH:mm)</p>
-     * @param string $EndTime <p>End time in the same format as StartTime</p>
-     * @param string $Interval <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days)</p>
-     * @param array $Metrics <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate</p>
-     * @param string $ProjectId <p>Project ID, filter by single project</p>
-     * @param string $ProjectType <p>Project type: cloud_function, agent</p>
-     * @param string $Env <p>Deployment environment slug (case-sensitive): Production, Preview</p>
+     * @param string $ZoneId <p>Makers site ID.</p>
+     * @param string $StartTime <p>Start time in strict ISO 8601 format with an explicit time zone (Z or ±HH:mm).</p>
+     * @param string $EndTime <p>End time in the same format as StartTime.</p>
+     * @param string $Interval <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days).</p>
+     * @param array $Metrics <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate.</p>
+     * @param string $ProjectId <p>Project ID. Filters by a single project.</p>
+     * @param string $ProjectType <p>Project type: cloud_function, agent.</p>
+     * @param string $Env <p>Deployment environment slug (case-sensitive): Production, Preview.</p>
      */
     function __construct()
     {

@@ -18,36 +18,36 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Scope of time series metric query for cloud functions and agents
+ * Scope of time series metric query for cloud functions and agents.
  *
- * @method string getAppId() Obtain <p>Account AppId</p>
- * @method void setAppId(string $AppId) Set <p>Account AppId</p>
- * @method string getZoneId() Obtain <p>Site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Site ID</p>
- * @method string getProjectId() Obtain <p>Project ID</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
+ * @method string getAppId() Obtain <p>Account AppId.</p>
+ * @method void setAppId(string $AppId) Set <p>Account AppId.</p>
+ * @method string getZoneId() Obtain <p>Site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Site ID.</p>
+ * @method string getProjectId() Obtain <p>Project ID.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
  */
 class CloudFunctionMetricsScope extends AbstractModel
 {
     /**
-     * @var string <p>Account AppId</p>
+     * @var string <p>Account AppId.</p>
      */
     public $AppId;
 
     /**
-     * @var string <p>Site ID</p>
+     * @var string <p>Site ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Project ID</p>
+     * @var string <p>Project ID.</p>
      */
     public $ProjectId;
 
     /**
-     * @param string $AppId <p>Account AppId</p>
-     * @param string $ZoneId <p>Site ID</p>
-     * @param string $ProjectId <p>Project ID</p>
+     * @param string $AppId <p>Account AppId.</p>
+     * @param string $ZoneId <p>Site ID.</p>
+     * @param string $ProjectId <p>Project ID.</p>
      */
     function __construct()
     {

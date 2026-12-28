@@ -18,36 +18,36 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Analysis query filter conditions
+ * Analysis query filter conditions.
  *
- * @method string getKey() Obtain <p>Filter field name, such as domain, host, and functionName</p>
- * @method void setKey(string $Key) Set <p>Filter field name, such as domain, host, and functionName</p>
- * @method string getOperator() Obtain <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith</p>
- * @method void setOperator(string $Operator) Set <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith</p>
- * @method array getValue() Obtain <p>List of filter values</p>
- * @method void setValue(array $Value) Set <p>List of filter values</p>
+ * @method string getKey() Obtain <p>Filter field name, such as domain, host, and functionName.</p>
+ * @method void setKey(string $Key) Set <p>Filter field name, such as domain, host, and functionName.</p>
+ * @method string getOperator() Obtain <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith.</p>
+ * @method void setOperator(string $Operator) Set <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith.</p>
+ * @method array getValue() Obtain <p>List of filter values.</p>
+ * @method void setValue(array $Value) Set <p>List of filter values.</p>
  */
 class AnalysisFilter extends AbstractModel
 {
     /**
-     * @var string <p>Filter field name, such as domain, host, and functionName</p>
+     * @var string <p>Filter field name, such as domain, host, and functionName.</p>
      */
     public $Key;
 
     /**
-     * @var string <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith</p>
+     * @var string <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith.</p>
      */
     public $Operator;
 
     /**
-     * @var array <p>List of filter values</p>
+     * @var array <p>List of filter values.</p>
      */
     public $Value;
 
     /**
-     * @param string $Key <p>Filter field name, such as domain, host, and functionName</p>
-     * @param string $Operator <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith</p>
-     * @param array $Value <p>List of filter values</p>
+     * @param string $Key <p>Filter field name, such as domain, host, and functionName.</p>
+     * @param string $Operator <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith.</p>
+     * @param array $Value <p>List of filter values.</p>
      */
     function __construct()
     {

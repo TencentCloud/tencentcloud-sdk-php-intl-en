@@ -22,22 +22,22 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Makers site ID</p>
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getStartTime() Obtain <p>Start time in ISO 8601 format with a time zone</p>
- * @method void setStartTime(string $StartTime) Set <p>Start time in ISO 8601 format with a time zone</p>
- * @method string getEndTime() Obtain <p>End time in ISO 8601 format with a time zone</p>
- * @method void setEndTime(string $EndTime) Set <p>End time in ISO 8601 format with a time zone</p>
- * @method string getInterval() Obtain <p>Time granularity: min, 5min, hour, and day</p>
- * @method void setInterval(string $Interval) Set <p>Time granularity: min, 5min, hour, and day</p>
+ * @method string getStartTime() Obtain <p>Start time, in ISO 8601 format with time zone</p>
+ * @method void setStartTime(string $StartTime) Set <p>Start time, in ISO 8601 format with time zone</p>
+ * @method string getEndTime() Obtain <p>End time, in ISO 8601 format with time zone</p>
+ * @method void setEndTime(string $EndTime) Set <p>End time, in ISO 8601 format with time zone</p>
+ * @method string getInterval() Obtain <p>Time granularity: min, 5min, hour, day</p>
+ * @method void setInterval(string $Interval) Set <p>Time granularity: min, 5min, hour, day</p>
  * @method array getFilters() Obtain <p>List of filter conditions</p>
  * @method void setFilters(array $Filters) Set <p>List of filter conditions</p>
- * @method string getArea() Obtain <p>Statistical region: global, mainland, and overseas</p>
- * @method void setArea(string $Area) Set <p>Statistical region: global, mainland, and overseas</p>
- * @method string getProjectId() Obtain <p>Project ID, used to filter by a single project</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID, used to filter by a single project</p>
+ * @method string getArea() Obtain <p>Statistical region: global, mainland, overseas</p>
+ * @method void setArea(string $Area) Set <p>Statistical region: global, mainland, overseas</p>
+ * @method string getProjectId() Obtain <p>Project ID, filter by a single project</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID, filter by a single project</p>
  * @method string getEnv() Obtain <p>Deployment environment slug</p>
  * @method void setEnv(string $Env) Set <p>Deployment environment slug</p>
- * @method array getHosts() Obtain <p>List of specified domain names (takes precedence over automatic domain lookup by ProjectId)</p>
- * @method void setHosts(array $Hosts) Set <p>List of specified domain names (takes precedence over automatic domain lookup by ProjectId)</p>
+ * @method array getHosts() Obtain <p>Specified list of domain names (takes precedence over automatic domain lookup by ProjectId)</p>
+ * @method void setHosts(array $Hosts) Set <p>Specified list of domain names (takes precedence over automatic domain lookup by ProjectId)</p>
  */
 class DescribeTimingL7StatusCategoryDataRequest extends AbstractModel
 {
@@ -47,17 +47,17 @@ class DescribeTimingL7StatusCategoryDataRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var string <p>Start time in ISO 8601 format with a time zone</p>
+     * @var string <p>Start time, in ISO 8601 format with time zone</p>
      */
     public $StartTime;
 
     /**
-     * @var string <p>End time in ISO 8601 format with a time zone</p>
+     * @var string <p>End time, in ISO 8601 format with time zone</p>
      */
     public $EndTime;
 
     /**
-     * @var string <p>Time granularity: min, 5min, hour, and day</p>
+     * @var string <p>Time granularity: min, 5min, hour, day</p>
      */
     public $Interval;
 
@@ -67,12 +67,12 @@ class DescribeTimingL7StatusCategoryDataRequest extends AbstractModel
     public $Filters;
 
     /**
-     * @var string <p>Statistical region: global, mainland, and overseas</p>
+     * @var string <p>Statistical region: global, mainland, overseas</p>
      */
     public $Area;
 
     /**
-     * @var string <p>Project ID, used to filter by a single project</p>
+     * @var string <p>Project ID, filter by a single project</p>
      */
     public $ProjectId;
 
@@ -82,20 +82,20 @@ class DescribeTimingL7StatusCategoryDataRequest extends AbstractModel
     public $Env;
 
     /**
-     * @var array <p>List of specified domain names (takes precedence over automatic domain lookup by ProjectId)</p>
+     * @var array <p>Specified list of domain names (takes precedence over automatic domain lookup by ProjectId)</p>
      */
     public $Hosts;
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $StartTime <p>Start time in ISO 8601 format with a time zone</p>
-     * @param string $EndTime <p>End time in ISO 8601 format with a time zone</p>
-     * @param string $Interval <p>Time granularity: min, 5min, hour, and day</p>
+     * @param string $StartTime <p>Start time, in ISO 8601 format with time zone</p>
+     * @param string $EndTime <p>End time, in ISO 8601 format with time zone</p>
+     * @param string $Interval <p>Time granularity: min, 5min, hour, day</p>
      * @param array $Filters <p>List of filter conditions</p>
-     * @param string $Area <p>Statistical region: global, mainland, and overseas</p>
-     * @param string $ProjectId <p>Project ID, used to filter by a single project</p>
+     * @param string $Area <p>Statistical region: global, mainland, overseas</p>
+     * @param string $ProjectId <p>Project ID, filter by a single project</p>
      * @param string $Env <p>Deployment environment slug</p>
-     * @param array $Hosts <p>List of specified domain names (takes precedence over automatic domain lookup by ProjectId)</p>
+     * @param array $Hosts <p>Specified list of domain names (takes precedence over automatic domain lookup by ProjectId)</p>
      */
     function __construct()
     {

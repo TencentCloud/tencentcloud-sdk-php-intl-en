@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateZoneCustomDomain request structure.
  *
- * @method string getZoneId() Obtain <p>Site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Site ID</p>
- * @method string getProjectId() Obtain <p>Project ID</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method string getDomain() Obtain <p>Custom domain name</p>
- * @method void setDomain(string $Domain) Set <p>Custom domain name</p>
- * @method string getEnv() Obtain <p>Environment slug. If not passed, it is determined by the backend.</p>
- * @method void setEnv(string $Env) Set <p>Environment slug. If not passed, it is determined by the backend.</p>
+ * @method string getZoneId() Obtain <p>Zone ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Zone ID.</p>
+ * @method string getProjectId() Obtain <p>Project ID.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
+ * @method string getDomain() Obtain <p>Custom domain name.</p>
+ * @method void setDomain(string $Domain) Set <p>Custom domain name.</p>
+ * @method string getEnv() Obtain <p>Environment slug. If not specified, it is determined by the backend.</p>
+ * @method void setEnv(string $Env) Set <p>Environment slug. If not specified, it is determined by the backend.</p>
  */
 class CreateZoneCustomDomainRequest extends AbstractModel
 {
     /**
-     * @var string <p>Site ID</p>
+     * @var string <p>Zone ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Project ID</p>
+     * @var string <p>Project ID.</p>
      */
     public $ProjectId;
 
     /**
-     * @var string <p>Custom domain name</p>
+     * @var string <p>Custom domain name.</p>
      */
     public $Domain;
 
     /**
-     * @var string <p>Environment slug. If not passed, it is determined by the backend.</p>
+     * @var string <p>Environment slug. If not specified, it is determined by the backend.</p>
      */
     public $Env;
 
     /**
-     * @param string $ZoneId <p>Site ID</p>
-     * @param string $ProjectId <p>Project ID</p>
-     * @param string $Domain <p>Custom domain name</p>
-     * @param string $Env <p>Environment slug. If not passed, it is determined by the backend.</p>
+     * @param string $ZoneId <p>Zone ID.</p>
+     * @param string $ProjectId <p>Project ID.</p>
+     * @param string $Domain <p>Custom domain name.</p>
+     * @param string $Env <p>Environment slug. If not specified, it is determined by the backend.</p>
      */
     function __construct()
     {

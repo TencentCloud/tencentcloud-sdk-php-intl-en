@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyEnvironment request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getProjectId() Obtain <p>Project ID</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method string getSlug() Obtain <p>Identifier of the environment to modify (case-insensitive). Built-in environments: Production and Preview</p>
- * @method void setSlug(string $Slug) Set <p>Identifier of the environment to modify (case-insensitive). Built-in environments: Production and Preview</p>
- * @method string getName() Obtain <p>Environment name, 2 to 32 characters. Built-in environments cannot be modified</p>
- * @method void setName(string $Name) Set <p>Environment name, 2 to 32 characters. Built-in environments cannot be modified</p>
- * @method array getBranches() Obtain <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project</p>
- * @method void setBranches(array $Branches) Set <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project</p>
- * @method boolean getAutoDeploy() Obtain <p>Indicates whether to deploy automatically when associated branches are pushed. This parameter does not take effect for the Production environment</p>
- * @method void setAutoDeploy(boolean $AutoDeploy) Set <p>Indicates whether to deploy automatically when associated branches are pushed. This parameter does not take effect for the Production environment</p>
- * @method array getEnvVars() Obtain <p>Environment-specific environment variables. If this parameter is not passed, the variables remain unchanged. If it is passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added</p>
- * @method void setEnvVars(array $EnvVars) Set <p>Environment-specific environment variables. If this parameter is not passed, the variables remain unchanged. If it is passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added</p>
+ * @method string getZoneId() Obtain <p>Makers site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID.</p>
+ * @method string getProjectId() Obtain <p>Project ID.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
+ * @method string getSlug() Obtain <p>ID of the environment to modify (case-insensitive). Valid values for built-in environments: Production and Preview.</p>
+ * @method void setSlug(string $Slug) Set <p>ID of the environment to modify (case-insensitive). Valid values for built-in environments: Production and Preview.</p>
+ * @method string getName() Obtain <p>Environment name, 2–32 characters. Built-in environments cannot be modified.</p>
+ * @method void setName(string $Name) Set <p>Environment name, 2–32 characters. Built-in environments cannot be modified.</p>
+ * @method array getBranches() Obtain <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project.</p>
+ * @method void setBranches(array $Branches) Set <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project.</p>
+ * @method boolean getAutoDeploy() Obtain <p>Indicates whether to automatically deploy when associated branches are pushed. This parameter does not take effect for the Production environment.</p>
+ * @method void setAutoDeploy(boolean $AutoDeploy) Set <p>Indicates whether to automatically deploy when associated branches are pushed. This parameter does not take effect for the Production environment.</p>
+ * @method array getEnvVars() Obtain <p>Environment-specific environment variables. If not passed, the existing variables remain unchanged. If passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added.</p>
+ * @method void setEnvVars(array $EnvVars) Set <p>Environment-specific environment variables. If not passed, the existing variables remain unchanged. If passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added.</p>
  */
 class ModifyEnvironmentRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID</p>
+     * @var string <p>Makers site ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Project ID</p>
+     * @var string <p>Project ID.</p>
      */
     public $ProjectId;
 
     /**
-     * @var string <p>Identifier of the environment to modify (case-insensitive). Built-in environments: Production and Preview</p>
+     * @var string <p>ID of the environment to modify (case-insensitive). Valid values for built-in environments: Production and Preview.</p>
      */
     public $Slug;
 
     /**
-     * @var string <p>Environment name, 2 to 32 characters. Built-in environments cannot be modified</p>
+     * @var string <p>Environment name, 2–32 characters. Built-in environments cannot be modified.</p>
      */
     public $Name;
 
     /**
-     * @var array <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project</p>
+     * @var array <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project.</p>
      */
     public $Branches;
 
     /**
-     * @var boolean <p>Indicates whether to deploy automatically when associated branches are pushed. This parameter does not take effect for the Production environment</p>
+     * @var boolean <p>Indicates whether to automatically deploy when associated branches are pushed. This parameter does not take effect for the Production environment.</p>
      */
     public $AutoDeploy;
 
     /**
-     * @var array <p>Environment-specific environment variables. If this parameter is not passed, the variables remain unchanged. If it is passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added</p>
+     * @var array <p>Environment-specific environment variables. If not passed, the existing variables remain unchanged. If passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added.</p>
      */
     public $EnvVars;
 
     /**
-     * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $ProjectId <p>Project ID</p>
-     * @param string $Slug <p>Identifier of the environment to modify (case-insensitive). Built-in environments: Production and Preview</p>
-     * @param string $Name <p>Environment name, 2 to 32 characters. Built-in environments cannot be modified</p>
-     * @param array $Branches <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project</p>
-     * @param boolean $AutoDeploy <p>Indicates whether to deploy automatically when associated branches are pushed. This parameter does not take effect for the Production environment</p>
-     * @param array $EnvVars <p>Environment-specific environment variables. If this parameter is not passed, the variables remain unchanged. If it is passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added</p>
+     * @param string $ZoneId <p>Makers site ID.</p>
+     * @param string $ProjectId <p>Project ID.</p>
+     * @param string $Slug <p>ID of the environment to modify (case-insensitive). Valid values for built-in environments: Production and Preview.</p>
+     * @param string $Name <p>Environment name, 2–32 characters. Built-in environments cannot be modified.</p>
+     * @param array $Branches <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project.</p>
+     * @param boolean $AutoDeploy <p>Indicates whether to automatically deploy when associated branches are pushed. This parameter does not take effect for the Production environment.</p>
+     * @param array $EnvVars <p>Environment-specific environment variables. If not passed, the existing variables remain unchanged. If passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added.</p>
      */
     function __construct()
     {

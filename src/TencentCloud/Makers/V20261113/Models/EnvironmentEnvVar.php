@@ -18,33 +18,33 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Variable in the environment.
+ * Variables on the environment.
  *
- * @method integer getId() Obtain <p>Variable ID</p>
- * @method void setId(integer $Id) Set <p>Variable ID</p>
- * @method string getKey() Obtain <p>Variable name</p>
- * @method void setKey(string $Key) Set <p>Variable name</p>
- * @method string getValue() Obtain <p>Variable value</p>
- * @method void setValue(string $Value) Set <p>Variable value</p>
+ * @method integer getId() Obtain <p>Variable ID.</p>
+ * @method void setId(integer $Id) Set <p>Variable ID.</p>
+ * @method string getKey() Obtain <p>Variable name.</p>
+ * @method void setKey(string $Key) Set <p>Variable name.</p>
+ * @method string getValue() Obtain <p>Variable value.</p>
+ * @method void setValue(string $Value) Set <p>Variable value.</p>
  * @method string getComment() Obtain <p>Remarks.</p>
  * @method void setComment(string $Comment) Set <p>Remarks.</p>
- * @method array getEnv() Obtain <p>Effective environment slug</p>
- * @method void setEnv(array $Env) Set <p>Effective environment slug</p>
+ * @method array getEnv() Obtain <p>slug of the environment where the variable takes effect.</p>
+ * @method void setEnv(array $Env) Set <p>slug of the environment where the variable takes effect.</p>
  */
 class EnvironmentEnvVar extends AbstractModel
 {
     /**
-     * @var integer <p>Variable ID</p>
+     * @var integer <p>Variable ID.</p>
      */
     public $Id;
 
     /**
-     * @var string <p>Variable name</p>
+     * @var string <p>Variable name.</p>
      */
     public $Key;
 
     /**
-     * @var string <p>Variable value</p>
+     * @var string <p>Variable value.</p>
      */
     public $Value;
 
@@ -54,16 +54,16 @@ class EnvironmentEnvVar extends AbstractModel
     public $Comment;
 
     /**
-     * @var array <p>Effective environment slug</p>
+     * @var array <p>slug of the environment where the variable takes effect.</p>
      */
     public $Env;
 
     /**
-     * @param integer $Id <p>Variable ID</p>
-     * @param string $Key <p>Variable name</p>
-     * @param string $Value <p>Variable value</p>
+     * @param integer $Id <p>Variable ID.</p>
+     * @param string $Key <p>Variable name.</p>
+     * @param string $Value <p>Variable value.</p>
      * @param string $Comment <p>Remarks.</p>
-     * @param array $Env <p>Effective environment slug</p>
+     * @param array $Env <p>slug of the environment where the variable takes effect.</p>
      */
     function __construct()
     {

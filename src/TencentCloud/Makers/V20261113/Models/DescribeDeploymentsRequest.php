@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
  * @method string getProjectId() Obtain <p>Project ID</p>
  * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method array getDeploymentIds() Obtain <p>Query by deployment ID</p>
- * @method void setDeploymentIds(array $DeploymentIds) Set <p>Query by deployment ID</p>
+ * @method array getDeploymentIds() Obtain <p>Query by deployment ID.</p>
+ * @method void setDeploymentIds(array $DeploymentIds) Set <p>Query by deployment ID.</p>
  * @method array getFilters() Obtain <p>Filter conditions.</p>
  * @method void setFilters(array $Filters) Set <p>Filter conditions.</p>
  * @method integer getOffset() Obtain <p>Offset</p>
@@ -54,7 +54,7 @@ class DescribeDeploymentsRequest extends AbstractModel
     public $ProjectId;
 
     /**
-     * @var array <p>Query by deployment ID</p>
+     * @var array <p>Query by deployment ID.</p>
      */
     public $DeploymentIds;
 
@@ -96,7 +96,7 @@ class DescribeDeploymentsRequest extends AbstractModel
     /**
      * @param string $ZoneId <p>Makers site ID</p>
      * @param string $ProjectId <p>Project ID</p>
-     * @param array $DeploymentIds <p>Query by deployment ID</p>
+     * @param array $DeploymentIds <p>Query by deployment ID.</p>
      * @param array $Filters <p>Filter conditions.</p>
      * @param integer $Offset <p>Offset</p>
      * @param integer $Limit <p>Number of items per page. Maximum value: 100.</p>

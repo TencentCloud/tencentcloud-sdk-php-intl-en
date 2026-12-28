@@ -18,36 +18,36 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Log retrieval information
+ * Log search information.
  *
- * @method string getTopicId() Obtain <p>Topic</p>
- * @method void setTopicId(string $TopicId) Set <p>Topic</p>
- * @method integer getPeriod() Obtain <p>Time interval</p>
- * @method void setPeriod(integer $Period) Set <p>Time interval</p>
- * @method string getContext() Obtain <p>context</p>
- * @method void setContext(string $Context) Set <p>context</p>
+ * @method string getTopicId() Obtain <p>Topic.</p>
+ * @method void setTopicId(string $TopicId) Set <p>Topic.</p>
+ * @method integer getPeriod() Obtain <p>Time interval.</p>
+ * @method void setPeriod(integer $Period) Set <p>Time interval.</p>
+ * @method string getContext() Obtain <p>Context.</p>
+ * @method void setContext(string $Context) Set <p>Context.</p>
  */
 class LogSearchInfos extends AbstractModel
 {
     /**
-     * @var string <p>Topic</p>
+     * @var string <p>Topic.</p>
      */
     public $TopicId;
 
     /**
-     * @var integer <p>Time interval</p>
+     * @var integer <p>Time interval.</p>
      */
     public $Period;
 
     /**
-     * @var string <p>context</p>
+     * @var string <p>Context.</p>
      */
     public $Context;
 
     /**
-     * @param string $TopicId <p>Topic</p>
-     * @param integer $Period <p>Time interval</p>
-     * @param string $Context <p>context</p>
+     * @param string $TopicId <p>Topic.</p>
+     * @param integer $Period <p>Time interval.</p>
+     * @param string $Context <p>Context.</p>
      */
     function __construct()
     {

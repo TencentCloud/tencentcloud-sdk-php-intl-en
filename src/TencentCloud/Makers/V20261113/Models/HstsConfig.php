@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * HSTS configuration
  *
- * @method string getSwitch() Obtain <p>on or off</p>
- * @method void setSwitch(string $Switch) Set <p>on or off</p>
- * @method integer getMaxAge() Obtain <p>Valid period in seconds.</p>
- * @method void setMaxAge(integer $MaxAge) Set <p>Valid period in seconds.</p>
- * @method string getIncludeSubDomains() Obtain <p>on or off</p>
- * @method void setIncludeSubDomains(string $IncludeSubDomains) Set <p>on or off</p>
- * @method string getPreload() Obtain <p>on or off</p>
- * @method void setPreload(string $Preload) Set <p>on or off</p>
+ * @method string getSwitch() Obtain on or off
+ * @method void setSwitch(string $Switch) Set on or off
+ * @method integer getMaxAge() Obtain Validity period, in seconds
+ * @method void setMaxAge(integer $MaxAge) Set Validity period, in seconds
+ * @method string getIncludeSubDomains() Obtain on or off
+ * @method void setIncludeSubDomains(string $IncludeSubDomains) Set on or off
+ * @method string getPreload() Obtain on or off
+ * @method void setPreload(string $Preload) Set on or off
  */
 class HstsConfig extends AbstractModel
 {
     /**
-     * @var string <p>on or off</p>
+     * @var string on or off
      */
     public $Switch;
 
     /**
-     * @var integer <p>Valid period in seconds.</p>
+     * @var integer Validity period, in seconds
      */
     public $MaxAge;
 
     /**
-     * @var string <p>on or off</p>
+     * @var string on or off
      */
     public $IncludeSubDomains;
 
     /**
-     * @var string <p>on or off</p>
+     * @var string on or off
      */
     public $Preload;
 
     /**
-     * @param string $Switch <p>on or off</p>
-     * @param integer $MaxAge <p>Valid period in seconds.</p>
-     * @param string $IncludeSubDomains <p>on or off</p>
-     * @param string $Preload <p>on or off</p>
+     * @param string $Switch on or off
+     * @param integer $MaxAge Validity period, in seconds
+     * @param string $IncludeSubDomains on or off
+     * @param string $Preload on or off
      */
     function __construct()
     {

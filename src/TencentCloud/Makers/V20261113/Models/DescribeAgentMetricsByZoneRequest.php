@@ -22,18 +22,18 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Makers site ID</p>
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method integer getStartTime() Obtain <p>Start time in Unix seconds (used together with EndTime; if not specified, TimeRange takes effect)</p>
- * @method void setStartTime(integer $StartTime) Set <p>Start time in Unix seconds (used together with EndTime; if not specified, TimeRange takes effect)</p>
+ * @method integer getStartTime() Obtain <p>Start time in Unix seconds. It is used together with EndTime. If not specified, TimeRange takes effect.</p>
+ * @method void setStartTime(integer $StartTime) Set <p>Start time in Unix seconds. It is used together with EndTime. If not specified, TimeRange takes effect.</p>
  * @method integer getEndTime() Obtain <p>End time in Unix seconds</p>
  * @method void setEndTime(integer $EndTime) Set <p>End time in Unix seconds</p>
- * @method string getTimeRange() Obtain <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default: 24hour</p>
- * @method void setTimeRange(string $TimeRange) Set <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default: 24hour</p>
- * @method string getEnvironment() Obtain <p>Environment filter: all, production, preview. Default: all</p>
- * @method void setEnvironment(string $Environment) Set <p>Environment filter: all, production, preview. Default: all</p>
- * @method integer getOffset() Obtain <p>Page number (starting from 0; Skipped records = Offset × Limit). Applies only to Projects details</p>
- * @method void setOffset(integer $Offset) Set <p>Page number (starting from 0; Skipped records = Offset × Limit). Applies only to Projects details</p>
- * @method integer getLimit() Obtain <p>Maximum number of projects per page (1–100, default: 10). Applies only to Projects details</p>
- * @method void setLimit(integer $Limit) Set <p>Maximum number of projects per page (1–100, default: 10). Applies only to Projects details</p>
+ * @method string getTimeRange() Obtain <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default value: 24hour.</p>
+ * @method void setTimeRange(string $TimeRange) Set <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default value: 24hour.</p>
+ * @method string getEnvironment() Obtain <p>Environment filter: all, production, preview. Default value: all.</p>
+ * @method void setEnvironment(string $Environment) Set <p>Environment filter: all, production, preview. Default value: all.</p>
+ * @method integer getOffset() Obtain <p>Page number, starting from 0. Skipped entries = Offset × Limit. This parameter applies only to Projects details.</p>
+ * @method void setOffset(integer $Offset) Set <p>Page number, starting from 0. Skipped entries = Offset × Limit. This parameter applies only to Projects details.</p>
+ * @method integer getLimit() Obtain <p>Maximum number of items per page (1–100, default: 10). This parameter applies only to Projects details.</p>
+ * @method void setLimit(integer $Limit) Set <p>Maximum number of items per page (1–100, default: 10). This parameter applies only to Projects details.</p>
  */
 class DescribeAgentMetricsByZoneRequest extends AbstractModel
 {
@@ -43,7 +43,7 @@ class DescribeAgentMetricsByZoneRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var integer <p>Start time in Unix seconds (used together with EndTime; if not specified, TimeRange takes effect)</p>
+     * @var integer <p>Start time in Unix seconds. It is used together with EndTime. If not specified, TimeRange takes effect.</p>
      */
     public $StartTime;
 
@@ -53,33 +53,33 @@ class DescribeAgentMetricsByZoneRequest extends AbstractModel
     public $EndTime;
 
     /**
-     * @var string <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default: 24hour</p>
+     * @var string <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default value: 24hour.</p>
      */
     public $TimeRange;
 
     /**
-     * @var string <p>Environment filter: all, production, preview. Default: all</p>
+     * @var string <p>Environment filter: all, production, preview. Default value: all.</p>
      */
     public $Environment;
 
     /**
-     * @var integer <p>Page number (starting from 0; Skipped records = Offset × Limit). Applies only to Projects details</p>
+     * @var integer <p>Page number, starting from 0. Skipped entries = Offset × Limit. This parameter applies only to Projects details.</p>
      */
     public $Offset;
 
     /**
-     * @var integer <p>Maximum number of projects per page (1–100, default: 10). Applies only to Projects details</p>
+     * @var integer <p>Maximum number of items per page (1–100, default: 10). This parameter applies only to Projects details.</p>
      */
     public $Limit;
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
-     * @param integer $StartTime <p>Start time in Unix seconds (used together with EndTime; if not specified, TimeRange takes effect)</p>
+     * @param integer $StartTime <p>Start time in Unix seconds. It is used together with EndTime. If not specified, TimeRange takes effect.</p>
      * @param integer $EndTime <p>End time in Unix seconds</p>
-     * @param string $TimeRange <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default: 24hour</p>
-     * @param string $Environment <p>Environment filter: all, production, preview. Default: all</p>
-     * @param integer $Offset <p>Page number (starting from 0; Skipped records = Offset × Limit). Applies only to Projects details</p>
-     * @param integer $Limit <p>Maximum number of projects per page (1–100, default: 10). Applies only to Projects details</p>
+     * @param string $TimeRange <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default value: 24hour.</p>
+     * @param string $Environment <p>Environment filter: all, production, preview. Default value: all.</p>
+     * @param integer $Offset <p>Page number, starting from 0. Skipped entries = Offset × Limit. This parameter applies only to Projects details.</p>
+     * @param integer $Limit <p>Maximum number of items per page (1–100, default: 10). This parameter applies only to Projects details.</p>
      */
     function __construct()
     {

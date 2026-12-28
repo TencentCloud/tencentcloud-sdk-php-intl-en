@@ -18,28 +18,28 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Summary of cloud function and Agent request counts for a single project
+ * Aggregated number of cloud function and Agent requests for a single project.
  *
- * @method string getProjectId() Obtain <p>Project ID</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method integer getRequestCount() Obtain <p>Total number of requests within the time range</p>
- * @method void setRequestCount(integer $RequestCount) Set <p>Total number of requests within the time range</p>
+ * @method string getProjectId() Obtain <p>Project ID.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
+ * @method integer getRequestCount() Obtain <p>Total number of requests within the time range.</p>
+ * @method void setRequestCount(integer $RequestCount) Set <p>Total number of requests within the time range.</p>
  */
 class CloudFunctionProjectRequestCountItem extends AbstractModel
 {
     /**
-     * @var string <p>Project ID</p>
+     * @var string <p>Project ID.</p>
      */
     public $ProjectId;
 
     /**
-     * @var integer <p>Total number of requests within the time range</p>
+     * @var integer <p>Total number of requests within the time range.</p>
      */
     public $RequestCount;
 
     /**
-     * @param string $ProjectId <p>Project ID</p>
-     * @param integer $RequestCount <p>Total number of requests within the time range</p>
+     * @param string $ProjectId <p>Project ID.</p>
+     * @param integer $RequestCount <p>Total number of requests within the time range.</p>
      */
     function __construct()
     {

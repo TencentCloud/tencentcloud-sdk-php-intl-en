@@ -26,28 +26,28 @@ use TencentCloud\Common\AbstractModel;
  * @method void setName(string $Name) Set <p>Database name.</p><p>Database name</p>
  * @method string getDisplayName() Obtain <p>Display name of the database.</p><p>Display name</p>
  * @method void setDisplayName(string $DisplayName) Set <p>Display name of the database.</p><p>Display name</p>
- * @method string getPlan() Obtain <p>Active plan. Quotas are calculated based on this plan.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
- * @method void setPlan(string $Plan) Set <p>Active plan. Quotas are calculated based on this plan.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
- * @method string getRegion() Obtain <p>Region where the database resides, not the region for common request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
- * @method void setRegion(string $Region) Set <p>Region where the database resides, not the region for common request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
+ * @method string getPlan() Obtain <p>Active plan based on which the quota is calculated.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+ * @method void setPlan(string $Plan) Set <p>Active plan based on which the quota is calculated.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+ * @method string getRegion() Obtain <p>Region where the database resides, not the region for public request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the public parameter Region.</p>
+ * @method void setRegion(string $Region) Set <p>Region where the database resides, not the region for public request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the public parameter Region.</p>
  * @method string getZoneId() Obtain <p>Workspace to which the database belongs.</p><p>Site to which the database belongs</p>
  * @method void setZoneId(string $ZoneId) Set <p>Workspace to which the database belongs.</p><p>Site to which the database belongs</p>
  * @method string getStatus() Obtain <p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p><p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED</p>
  * @method void setStatus(string $Status) Set <p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p><p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED</p>
- * @method string getFailureCode() Obtain <p>Error code for database creation failure, for example, ProvisionFailed. It is null on success.</p><p>Error code. It is null on success</p>
- * @method void setFailureCode(string $FailureCode) Set <p>Error code for database creation failure, for example, ProvisionFailed. It is null on success.</p><p>Error code. It is null on success</p>
- * @method boolean getStorageOverLimit() Obtain <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage quota is reached and the database is set to read-only. It is false when the query fails.</p>
- * @method void setStorageOverLimit(boolean $StorageOverLimit) Set <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage quota is reached and the database is set to read-only. It is false when the query fails.</p>
+ * @method string getFailureCode() Obtain <p>Error code for database creation failure, for example, ProvisionFailed. It is null when the operation succeeds.</p><p>Error code. It is empty when the operation succeeds</p>
+ * @method void setFailureCode(string $FailureCode) Set <p>Error code for database creation failure, for example, ProvisionFailed. It is null when the operation succeeds.</p><p>Error code. It is empty when the operation succeeds</p>
+ * @method boolean getStorageOverLimit() Obtain <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage reaches the quota and the database has been set to read-only. It is false when the query fails.</p>
+ * @method void setStorageOverLimit(boolean $StorageOverLimit) Set <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage reaches the quota and the database has been set to read-only. It is false when the query fails.</p>
  * @method string getDataApiHost() Obtain <p>Data API hostname. It is not returned when unavailable.</p><p>Data API hostname. It is not returned when the region is unknown.</p>
  * @method void setDataApiHost(string $DataApiHost) Set <p>Data API hostname. It is not returned when unavailable.</p><p>Data API hostname. It is not returned when the region is unknown.</p>
  * @method string getDataApiUrl() Obtain <p>Data API URL. It is not returned when unavailable.</p><p>Data API URL, https://{DataApiHost}/rest/v1. It is not returned when the region is unknown.</p>
  * @method void setDataApiUrl(string $DataApiUrl) Set <p>Data API URL. It is not returned when unavailable.</p><p>Data API URL, https://{DataApiHost}/rest/v1. It is not returned when the region is unknown.</p>
  * @method string getPublishableKey() Obtain <p>Public Data API key, starting with pk_. It is not returned when unavailable.</p><p>Public Data API key, starting with pk_. It is not returned when it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
  * @method void setPublishableKey(string $PublishableKey) Set <p>Public Data API key, starting with pk_. It is not returned when unavailable.</p><p>Public Data API key, starting with pk_. It is not returned when it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
- * @method string getCreatedOn() Obtain <p>Creation time.</p><p>Creation time in ISO 8601 format</p>
- * @method void setCreatedOn(string $CreatedOn) Set <p>Creation time.</p><p>Creation time in ISO 8601 format</p>
- * @method string getModifiedOn() Obtain <p>Last modification time.</p><p>Last modification time in ISO 8601 format</p>
- * @method void setModifiedOn(string $ModifiedOn) Set <p>Last modification time.</p><p>Last modification time in ISO 8601 format</p>
+ * @method string getCreatedOn() Obtain <p>Creation time.</p><p>Creation time, in ISO 8601 format.</p>
+ * @method void setCreatedOn(string $CreatedOn) Set <p>Creation time.</p><p>Creation time, in ISO 8601 format.</p>
+ * @method string getModifiedOn() Obtain <p>Last modification time.</p><p>Last modification time, in ISO 8601 format.</p>
+ * @method void setModifiedOn(string $ModifiedOn) Set <p>Last modification time.</p><p>Last modification time, in ISO 8601 format.</p>
  * @method string getRequestId() Obtain The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  * @method void setRequestId(string $RequestId) Set The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
  */
@@ -69,12 +69,12 @@ class CreateDatabaseResponse extends AbstractModel
     public $DisplayName;
 
     /**
-     * @var string <p>Active plan. Quotas are calculated based on this plan.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+     * @var string <p>Active plan based on which the quota is calculated.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
      */
     public $Plan;
 
     /**
-     * @var string <p>Region where the database resides, not the region for common request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
+     * @var string <p>Region where the database resides, not the region for public request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the public parameter Region.</p>
      */
     public $Region;
 
@@ -89,12 +89,12 @@ class CreateDatabaseResponse extends AbstractModel
     public $Status;
 
     /**
-     * @var string <p>Error code for database creation failure, for example, ProvisionFailed. It is null on success.</p><p>Error code. It is null on success</p>
+     * @var string <p>Error code for database creation failure, for example, ProvisionFailed. It is null when the operation succeeds.</p><p>Error code. It is empty when the operation succeeds</p>
      */
     public $FailureCode;
 
     /**
-     * @var boolean <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage quota is reached and the database is set to read-only. It is false when the query fails.</p>
+     * @var boolean <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage reaches the quota and the database has been set to read-only. It is false when the query fails.</p>
      */
     public $StorageOverLimit;
 
@@ -114,12 +114,12 @@ class CreateDatabaseResponse extends AbstractModel
     public $PublishableKey;
 
     /**
-     * @var string <p>Creation time.</p><p>Creation time in ISO 8601 format</p>
+     * @var string <p>Creation time.</p><p>Creation time, in ISO 8601 format.</p>
      */
     public $CreatedOn;
 
     /**
-     * @var string <p>Last modification time.</p><p>Last modification time in ISO 8601 format</p>
+     * @var string <p>Last modification time.</p><p>Last modification time, in ISO 8601 format.</p>
      */
     public $ModifiedOn;
 
@@ -132,17 +132,17 @@ class CreateDatabaseResponse extends AbstractModel
      * @param string $DatabaseId <p>ID of the platform-hosted PostgreSQL database.</p><p>ID of the platform-hosted PostgreSQL database, consisting of "makers-" plus 8 lowercase letters or digits.</p>
      * @param string $Name <p>Database name.</p><p>Database name</p>
      * @param string $DisplayName <p>Display name of the database.</p><p>Display name</p>
-     * @param string $Plan <p>Active plan. Quotas are calculated based on this plan.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
-     * @param string $Region <p>Region where the database resides, not the region for common request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
+     * @param string $Plan <p>Active plan based on which the quota is calculated.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+     * @param string $Region <p>Region where the database resides, not the region for public request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the public parameter Region.</p>
      * @param string $ZoneId <p>Workspace to which the database belongs.</p><p>Site to which the database belongs</p>
      * @param string $Status <p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p><p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED</p>
-     * @param string $FailureCode <p>Error code for database creation failure, for example, ProvisionFailed. It is null on success.</p><p>Error code. It is null on success</p>
-     * @param boolean $StorageOverLimit <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage quota is reached and the database is set to read-only. It is false when the query fails.</p>
+     * @param string $FailureCode <p>Error code for database creation failure, for example, ProvisionFailed. It is null when the operation succeeds.</p><p>Error code. It is empty when the operation succeeds</p>
+     * @param boolean $StorageOverLimit <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage reaches the quota and the database has been set to read-only. It is false when the query fails.</p>
      * @param string $DataApiHost <p>Data API hostname. It is not returned when unavailable.</p><p>Data API hostname. It is not returned when the region is unknown.</p>
      * @param string $DataApiUrl <p>Data API URL. It is not returned when unavailable.</p><p>Data API URL, https://{DataApiHost}/rest/v1. It is not returned when the region is unknown.</p>
      * @param string $PublishableKey <p>Public Data API key, starting with pk_. It is not returned when unavailable.</p><p>Public Data API key, starting with pk_. It is not returned when it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
-     * @param string $CreatedOn <p>Creation time.</p><p>Creation time in ISO 8601 format</p>
-     * @param string $ModifiedOn <p>Last modification time.</p><p>Last modification time in ISO 8601 format</p>
+     * @param string $CreatedOn <p>Creation time.</p><p>Creation time, in ISO 8601 format.</p>
+     * @param string $ModifiedOn <p>Last modification time.</p><p>Last modification time, in ISO 8601 format.</p>
      * @param string $RequestId The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
      */
     function __construct()

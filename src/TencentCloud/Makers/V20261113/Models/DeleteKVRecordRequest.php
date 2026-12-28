@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
  * @method void setZoneId(string $ZoneId) Set <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
- * @method string getNamespaceId() Obtain <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
- * @method void setNamespaceId(string $NamespaceId) Set <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
- * @method string getKey() Obtain <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
- * @method void setKey(string $Key) Set <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
+ * @method string getNamespaceId() Obtain <p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
+ * @method void setNamespaceId(string $NamespaceId) Set <p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
+ * @method string getKey() Obtain <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) or unpaired UTF-16 surrogates are not allowed.</p>
+ * @method void setKey(string $Key) Set <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) or unpaired UTF-16 surrogates are not allowed.</p>
  */
 class DeleteKVRecordRequest extends AbstractModel
 {
@@ -35,19 +35,19 @@ class DeleteKVRecordRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var string <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
+     * @var string <p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
      */
     public $NamespaceId;
 
     /**
-     * @var string <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
+     * @var string <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) or unpaired UTF-16 surrogates are not allowed.</p>
      */
     public $Key;
 
     /**
      * @param string $ZoneId <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
-     * @param string $NamespaceId <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
-     * @param string $Key <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
+     * @param string $NamespaceId <p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
+     * @param string $Key <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) or unpaired UTF-16 surrogates are not allowed.</p>
      */
     function __construct()
     {

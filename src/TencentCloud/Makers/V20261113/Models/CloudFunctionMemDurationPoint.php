@@ -18,36 +18,36 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Time series data point of cloud function and Agent resource usage
+ * Time series data points of resource usage for cloud functions and agents.
  *
- * @method integer getTs() Obtain <p>Bucket start UTC millisecond timestamp</p>
- * @method void setTs(integer $Ts) Set <p>Bucket start UTC millisecond timestamp</p>
- * @method float getSum() Obtain <p>Resource usage (MB·ms)</p>
- * @method void setSum(float $Sum) Set <p>Resource usage (MB·ms)</p>
- * @method float getGbSeconds() Obtain <p>Billing metric GB·s</p>
- * @method void setGbSeconds(float $GbSeconds) Set <p>Billing metric GB·s</p>
+ * @method integer getTs() Obtain <p>Bucket start time in UTC milliseconds timestamp.</p>
+ * @method void setTs(integer $Ts) Set <p>Bucket start time in UTC milliseconds timestamp.</p>
+ * @method float getSum() Obtain <p>Resource usage (MB·ms).</p>
+ * @method void setSum(float $Sum) Set <p>Resource usage (MB·ms).</p>
+ * @method float getGbSeconds() Obtain <p>Billing unit: GB·s.</p>
+ * @method void setGbSeconds(float $GbSeconds) Set <p>Billing unit: GB·s.</p>
  */
 class CloudFunctionMemDurationPoint extends AbstractModel
 {
     /**
-     * @var integer <p>Bucket start UTC millisecond timestamp</p>
+     * @var integer <p>Bucket start time in UTC milliseconds timestamp.</p>
      */
     public $Ts;
 
     /**
-     * @var float <p>Resource usage (MB·ms)</p>
+     * @var float <p>Resource usage (MB·ms).</p>
      */
     public $Sum;
 
     /**
-     * @var float <p>Billing metric GB·s</p>
+     * @var float <p>Billing unit: GB·s.</p>
      */
     public $GbSeconds;
 
     /**
-     * @param integer $Ts <p>Bucket start UTC millisecond timestamp</p>
-     * @param float $Sum <p>Resource usage (MB·ms)</p>
-     * @param float $GbSeconds <p>Billing metric GB·s</p>
+     * @param integer $Ts <p>Bucket start time in UTC milliseconds timestamp.</p>
+     * @param float $Sum <p>Resource usage (MB·ms).</p>
+     * @param float $GbSeconds <p>Billing unit: GB·s.</p>
      */
     function __construct()
     {

@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Log entry
  *
- * @method string getKey() Obtain <p>Key</p>
- * @method void setKey(string $Key) Set <p>Key</p>
+ * @method string getKey() Obtain <p>Key.</p>
+ * @method void setKey(string $Key) Set <p>Key.</p>
  * @method string getValue() Obtain <p>Value.</p>
  * @method void setValue(string $Value) Set <p>Value.</p>
  */
 class LogItem extends AbstractModel
 {
     /**
-     * @var string <p>Key</p>
+     * @var string <p>Key.</p>
      */
     public $Key;
 
@@ -38,7 +38,7 @@ class LogItem extends AbstractModel
     public $Value;
 
     /**
-     * @param string $Key <p>Key</p>
+     * @param string $Key <p>Key.</p>
      * @param string $Value <p>Value.</p>
      */
     function __construct()

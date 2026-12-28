@@ -18,12 +18,12 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Time series data point of cloud function and Agent error rate
+ * Time series points of cloud function and Agent error rates
  *
- * @method integer getTs() Obtain <p>Bucket start UTC millisecond timestamp</p>
- * @method void setTs(integer $Ts) Set <p>Bucket start UTC millisecond timestamp</p>
- * @method integer getErrorCount() Obtain <p>Number of error requests</p>
- * @method void setErrorCount(integer $ErrorCount) Set <p>Number of error requests</p>
+ * @method integer getTs() Obtain <p>Bucket start time, UTC timestamp in milliseconds</p>
+ * @method void setTs(integer $Ts) Set <p>Bucket start time, UTC timestamp in milliseconds</p>
+ * @method integer getErrorCount() Obtain <p>Number of failed requests</p>
+ * @method void setErrorCount(integer $ErrorCount) Set <p>Number of failed requests</p>
  * @method integer getTotalCount() Obtain <p>Total number of requests</p>
  * @method void setTotalCount(integer $TotalCount) Set <p>Total number of requests</p>
  * @method float getErrorRate() Obtain <p>Error rate (0–1)</p>
@@ -32,12 +32,12 @@ use TencentCloud\Common\AbstractModel;
 class CloudFunctionErrorRatePoint extends AbstractModel
 {
     /**
-     * @var integer <p>Bucket start UTC millisecond timestamp</p>
+     * @var integer <p>Bucket start time, UTC timestamp in milliseconds</p>
      */
     public $Ts;
 
     /**
-     * @var integer <p>Number of error requests</p>
+     * @var integer <p>Number of failed requests</p>
      */
     public $ErrorCount;
 
@@ -52,8 +52,8 @@ class CloudFunctionErrorRatePoint extends AbstractModel
     public $ErrorRate;
 
     /**
-     * @param integer $Ts <p>Bucket start UTC millisecond timestamp</p>
-     * @param integer $ErrorCount <p>Number of error requests</p>
+     * @param integer $Ts <p>Bucket start time, UTC timestamp in milliseconds</p>
+     * @param integer $ErrorCount <p>Number of failed requests</p>
      * @param integer $TotalCount <p>Total number of requests</p>
      * @param float $ErrorRate <p>Error rate (0–1)</p>
      */

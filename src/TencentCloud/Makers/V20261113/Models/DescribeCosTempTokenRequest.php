@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCosTempToken request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getProjectName() Obtain <p>Project name. The temporary path is concatenated based on it.</p>
- * @method void setProjectName(string $ProjectName) Set <p>Project name. The temporary path is concatenated based on it.</p>
- * @method string getProjectId() Obtain <p>Project ID. Used to reverse-check the project name when ProjectName is not passed in.</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID. Used to reverse-check the project name when ProjectName is not passed in.</p>
+ * @method string getZoneId() Obtain <p>Makers site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID.</p>
+ * @method string getProjectName() Obtain <p>Project name. Temporary paths are concatenated based on it.</p>
+ * @method void setProjectName(string $ProjectName) Set <p>Project name. Temporary paths are concatenated based on it.</p>
+ * @method string getProjectId() Obtain <p>Project ID. If ProjectName is not passed, it is used to look up the project name.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID. If ProjectName is not passed, it is used to look up the project name.</p>
  */
 class DescribeCosTempTokenRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID</p>
+     * @var string <p>Makers site ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Project name. The temporary path is concatenated based on it.</p>
+     * @var string <p>Project name. Temporary paths are concatenated based on it.</p>
      */
     public $ProjectName;
 
     /**
-     * @var string <p>Project ID. Used to reverse-check the project name when ProjectName is not passed in.</p>
+     * @var string <p>Project ID. If ProjectName is not passed, it is used to look up the project name.</p>
      */
     public $ProjectId;
 
     /**
-     * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $ProjectName <p>Project name. The temporary path is concatenated based on it.</p>
-     * @param string $ProjectId <p>Project ID. Used to reverse-check the project name when ProjectName is not passed in.</p>
+     * @param string $ZoneId <p>Makers site ID.</p>
+     * @param string $ProjectName <p>Project name. Temporary paths are concatenated based on it.</p>
+     * @param string $ProjectId <p>Project ID. If ProjectName is not passed, it is used to look up the project name.</p>
      */
     function __construct()
     {

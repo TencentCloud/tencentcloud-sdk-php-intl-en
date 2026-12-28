@@ -18,36 +18,36 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Grouped time series curve (such as status code category or execution status)
+ * Grouped time series curves (such as status code categories or execution statuses)
  *
- * @method string getType() Obtain <p>Group identifier, such as 1XX–5XX or total/ok/exception</p>
- * @method void setType(string $Type) Set <p>Group identifier, such as 1XX–5XX or total/ok/exception</p>
- * @method string getLegend() Obtain <p>Curve legend name</p>
- * @method void setLegend(string $Legend) Set <p>Curve legend name</p>
- * @method array getTypeValue() Obtain <p>List of metric time series in this group</p>
- * @method void setTypeValue(array $TypeValue) Set <p>List of metric time series in this group</p>
+ * @method string getType() Obtain <p>Group identifier, such as 1XX–5XX or total/ok/exception.</p>
+ * @method void setType(string $Type) Set <p>Group identifier, such as 1XX–5XX or total/ok/exception.</p>
+ * @method string getLegend() Obtain <p>Legend name of the curve.</p>
+ * @method void setLegend(string $Legend) Set <p>Legend name of the curve.</p>
+ * @method array getTypeValue() Obtain <p>List of metric time series in this group.</p>
+ * @method void setTypeValue(array $TypeValue) Set <p>List of metric time series in this group.</p>
  */
 class GroupedTypeValueItem extends AbstractModel
 {
     /**
-     * @var string <p>Group identifier, such as 1XX–5XX or total/ok/exception</p>
+     * @var string <p>Group identifier, such as 1XX–5XX or total/ok/exception.</p>
      */
     public $Type;
 
     /**
-     * @var string <p>Curve legend name</p>
+     * @var string <p>Legend name of the curve.</p>
      */
     public $Legend;
 
     /**
-     * @var array <p>List of metric time series in this group</p>
+     * @var array <p>List of metric time series in this group.</p>
      */
     public $TypeValue;
 
     /**
-     * @param string $Type <p>Group identifier, such as 1XX–5XX or total/ok/exception</p>
-     * @param string $Legend <p>Curve legend name</p>
-     * @param array $TypeValue <p>List of metric time series in this group</p>
+     * @param string $Type <p>Group identifier, such as 1XX–5XX or total/ok/exception.</p>
+     * @param string $Legend <p>Legend name of the curve.</p>
+     * @param array $TypeValue <p>List of metric time series in this group.</p>
      */
     function __construct()
     {

@@ -18,7 +18,7 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Tables or views under public.
+ * Table or view under public.
  *
  * @method string getName() Obtain <p>Table name.</p>
  * @method void setName(string $Name) Set <p>Table name.</p>

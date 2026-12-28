@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNamespaceId(string $NamespaceId) Set <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
  * @method string getProjectId() Obtain <p>ID of the project under the same site. It must contain at least one non-whitespace character.</p>
  * @method void setProjectId(string $ProjectId) Set <p>ID of the project under the same site. It must contain at least one non-whitespace character.</p>
- * @method string getVarName() Obtain <p>Binding variable name, 1–63 letters, digits, or underscores. It cannot start with a digit. The exact name MAKERS_KV_CACHE is reserved for cache (case-sensitive).</p>
- * @method void setVarName(string $VarName) Set <p>Binding variable name, 1–63 letters, digits, or underscores. It cannot start with a digit. The exact name MAKERS_KV_CACHE is reserved for cache (case-sensitive).</p>
+ * @method string getVarName() Obtain <p>Binding variable name. It contains 1 to 63 letters, digits, or underscores, and cannot start with a digit. The exact name MAKERS_KV_CACHE is reserved for cache (case-sensitive).</p>
+ * @method void setVarName(string $VarName) Set <p>Binding variable name. It contains 1 to 63 letters, digits, or underscores, and cannot start with a digit. The exact name MAKERS_KV_CACHE is reserved for cache (case-sensitive).</p>
  */
 class BindKVNamespaceToProjectRequest extends AbstractModel
 {
@@ -47,7 +47,7 @@ class BindKVNamespaceToProjectRequest extends AbstractModel
     public $ProjectId;
 
     /**
-     * @var string <p>Binding variable name, 1–63 letters, digits, or underscores. It cannot start with a digit. The exact name MAKERS_KV_CACHE is reserved for cache (case-sensitive).</p>
+     * @var string <p>Binding variable name. It contains 1 to 63 letters, digits, or underscores, and cannot start with a digit. The exact name MAKERS_KV_CACHE is reserved for cache (case-sensitive).</p>
      */
     public $VarName;
 
@@ -55,7 +55,7 @@ class BindKVNamespaceToProjectRequest extends AbstractModel
      * @param string $ZoneId <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
      * @param string $NamespaceId <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
      * @param string $ProjectId <p>ID of the project under the same site. It must contain at least one non-whitespace character.</p>
-     * @param string $VarName <p>Binding variable name, 1–63 letters, digits, or underscores. It cannot start with a digit. The exact name MAKERS_KV_CACHE is reserved for cache (case-sensitive).</p>
+     * @param string $VarName <p>Binding variable name. It contains 1 to 63 letters, digits, or underscores, and cannot start with a digit. The exact name MAKERS_KV_CACHE is reserved for cache (case-sensitive).</p>
      */
     function __construct()
     {

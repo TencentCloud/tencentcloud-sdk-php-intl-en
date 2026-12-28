@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeKVNamespaces request structure.
  *
- * @method string getZoneId() Obtain <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character</p>
- * @method void setZoneId(string $ZoneId) Set <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character</p>
- * @method string getNamespaceId() Obtain <p>Exact filter for namespace ID. It must contain at least one non-whitespace character</p>
- * @method void setNamespaceId(string $NamespaceId) Set <p>Exact filter for namespace ID. It must contain at least one non-whitespace character</p>
- * @method string getName() Obtain <p>Exact match filter by name. LIKE fuzzy match is not supported. It must contain 1–63 ASCII letters, digits, underscores, or hyphens</p>
- * @method void setName(string $Name) Set <p>Exact match filter by name. LIKE fuzzy match is not supported. It must contain 1–63 ASCII letters, digits, underscores, or hyphens</p>
- * @method integer getOffset() Obtain <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default: 0</p>
- * @method void setOffset(integer $Offset) Set <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default: 0</p>
- * @method integer getLimit() Obtain <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default: 20</p>
- * @method void setLimit(integer $Limit) Set <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default: 20</p>
+ * @method string getZoneId() Obtain <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
+ * @method string getNamespaceId() Obtain <p>Exact match filter for namespace ID. It must contain at least one non-whitespace character.</p>
+ * @method void setNamespaceId(string $NamespaceId) Set <p>Exact match filter for namespace ID. It must contain at least one non-whitespace character.</p>
+ * @method string getName() Obtain <p>Exact match filter by name. Fuzzy match with LIKE is not supported. The value must be 1–63 ASCII letters, digits, underscores, or hyphens.</p>
+ * @method void setName(string $Name) Set <p>Exact match filter by name. Fuzzy match with LIKE is not supported. The value must be 1–63 ASCII letters, digits, underscores, or hyphens.</p>
+ * @method integer getOffset() Obtain <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
+ * @method void setOffset(integer $Offset) Set <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
+ * @method integer getLimit() Obtain <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default value: 20.</p>
+ * @method void setLimit(integer $Limit) Set <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default value: 20.</p>
  */
 class DescribeKVNamespacesRequest extends AbstractModel
 {
     /**
-     * @var string <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character</p>
+     * @var string <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Exact filter for namespace ID. It must contain at least one non-whitespace character</p>
+     * @var string <p>Exact match filter for namespace ID. It must contain at least one non-whitespace character.</p>
      */
     public $NamespaceId;
 
     /**
-     * @var string <p>Exact match filter by name. LIKE fuzzy match is not supported. It must contain 1–63 ASCII letters, digits, underscores, or hyphens</p>
+     * @var string <p>Exact match filter by name. Fuzzy match with LIKE is not supported. The value must be 1–63 ASCII letters, digits, underscores, or hyphens.</p>
      */
     public $Name;
 
     /**
-     * @var integer <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default: 0</p>
+     * @var integer <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
      */
     public $Offset;
 
     /**
-     * @var integer <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default: 20</p>
+     * @var integer <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default value: 20.</p>
      */
     public $Limit;
 
     /**
-     * @param string $ZoneId <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character</p>
-     * @param string $NamespaceId <p>Exact filter for namespace ID. It must contain at least one non-whitespace character</p>
-     * @param string $Name <p>Exact match filter by name. LIKE fuzzy match is not supported. It must contain 1–63 ASCII letters, digits, underscores, or hyphens</p>
-     * @param integer $Offset <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default: 0</p>
-     * @param integer $Limit <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default: 20</p>
+     * @param string $ZoneId <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
+     * @param string $NamespaceId <p>Exact match filter for namespace ID. It must contain at least one non-whitespace character.</p>
+     * @param string $Name <p>Exact match filter by name. Fuzzy match with LIKE is not supported. The value must be 1–63 ASCII letters, digits, underscores, or hyphens.</p>
+     * @param integer $Offset <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
+     * @param integer $Limit <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default value: 20.</p>
      */
     function __construct()
     {

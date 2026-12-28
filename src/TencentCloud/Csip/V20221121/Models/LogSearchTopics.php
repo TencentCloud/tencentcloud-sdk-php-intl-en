@@ -18,12 +18,12 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Topic information of log retrieval
+ * Log retrieval topic information.
  *
  * @method array getErrors() Obtain <p>Error information.</p>
  * @method void setErrors(array $Errors) Set <p>Error information.</p>
- * @method array getInfos() Obtain <p>Normal information</p>
- * @method void setInfos(array $Infos) Set <p>Normal information</p>
+ * @method array getInfos() Obtain <p>Normal information.</p>
+ * @method void setInfos(array $Infos) Set <p>Normal information.</p>
  */
 class LogSearchTopics extends AbstractModel
 {
@@ -33,13 +33,13 @@ class LogSearchTopics extends AbstractModel
     public $Errors;
 
     /**
-     * @var array <p>Normal information</p>
+     * @var array <p>Normal information.</p>
      */
     public $Infos;
 
     /**
      * @param array $Errors <p>Error information.</p>
-     * @param array $Infos <p>Normal information</p>
+     * @param array $Infos <p>Normal information.</p>
      */
     function __construct()
     {

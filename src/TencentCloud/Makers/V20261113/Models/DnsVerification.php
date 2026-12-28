@@ -18,36 +18,36 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * DNS ownership verification record
+ * DNS ownership verification record.
  *
- * @method string getRecordType() Obtain <p>Record type, TXT</p>
- * @method void setRecordType(string $RecordType) Set <p>Record type, TXT</p>
- * @method string getSubdomain() Obtain <p>Host record</p>
- * @method void setSubdomain(string $Subdomain) Set <p>Host record</p>
- * @method string getRecordValue() Obtain <p>Record value</p>
- * @method void setRecordValue(string $RecordValue) Set <p>Record value</p>
+ * @method string getRecordType() Obtain <p>Record type. Valid value: TXT.</p>
+ * @method void setRecordType(string $RecordType) Set <p>Record type. Valid value: TXT.</p>
+ * @method string getSubdomain() Obtain <p>Host record.</p>
+ * @method void setSubdomain(string $Subdomain) Set <p>Host record.</p>
+ * @method string getRecordValue() Obtain <p>Record value.</p>
+ * @method void setRecordValue(string $RecordValue) Set <p>Record value.</p>
  */
 class DnsVerification extends AbstractModel
 {
     /**
-     * @var string <p>Record type, TXT</p>
+     * @var string <p>Record type. Valid value: TXT.</p>
      */
     public $RecordType;
 
     /**
-     * @var string <p>Host record</p>
+     * @var string <p>Host record.</p>
      */
     public $Subdomain;
 
     /**
-     * @var string <p>Record value</p>
+     * @var string <p>Record value.</p>
      */
     public $RecordValue;
 
     /**
-     * @param string $RecordType <p>Record type, TXT</p>
-     * @param string $Subdomain <p>Host record</p>
-     * @param string $RecordValue <p>Record value</p>
+     * @param string $RecordType <p>Record type. Valid value: TXT.</p>
+     * @param string $Subdomain <p>Host record.</p>
+     * @param string $RecordValue <p>Record value.</p>
      */
     function __construct()
     {

@@ -26,34 +26,34 @@ use TencentCloud\Common\AbstractModel;
  * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
  * @method string getStatus() Obtain <p>Success,Failed,Process,Invalid,Pending,Timeout,Cancelled</p>
  * @method void setStatus(string $Status) Set <p>Success,Failed,Process,Invalid,Pending,Timeout,Cancelled</p>
- * @method string getOriginalStatus() Obtain <p>Original status before deployment removal</p>
- * @method void setOriginalStatus(string $OriginalStatus) Set <p>Original status before deployment removal</p>
- * @method integer getCode() Obtain <p>Build exit code. 0 indicates success</p>
- * @method void setCode(integer $Code) Set <p>Build exit code. 0 indicates success</p>
- * @method string getBuildCost() Obtain <p>Build duration, in milliseconds.</p>
- * @method void setBuildCost(string $BuildCost) Set <p>Build duration, in milliseconds.</p>
+ * @method string getOriginalStatus() Obtain <p>Original status of the deployment before removal</p>
+ * @method void setOriginalStatus(string $OriginalStatus) Set <p>Original status of the deployment before removal</p>
+ * @method integer getCode() Obtain <p>Build exit code. 0 indicates success.</p>
+ * @method void setCode(integer $Code) Set <p>Build exit code. 0 indicates success.</p>
+ * @method string getBuildCost() Obtain <p>Build duration in milliseconds.</p>
+ * @method void setBuildCost(string $BuildCost) Set <p>Build duration in milliseconds.</p>
  * @method string getViaMeta() Obtain <p>Trigger source. Github, ReDeploy, Api, Coding, Gitee, Upload, Gitlab</p>
  * @method void setViaMeta(string $ViaMeta) Set <p>Trigger source. Github, ReDeploy, Api, Coding, Gitee, Upload, Gitlab</p>
- * @method string getEnv() Obtain <p>Environment slug</p>
- * @method void setEnv(string $Env) Set <p>Environment slug</p>
- * @method string getRepoBranch() Obtain <p>Branch</p>
- * @method void setRepoBranch(string $RepoBranch) Set <p>Branch</p>
- * @method string getRepoCommitHash() Obtain <p>Submit hash</p>
- * @method void setRepoCommitHash(string $RepoCommitHash) Set <p>Submit hash</p>
- * @method string getRepoCommitMsg() Obtain <p>Commit description</p>
- * @method void setRepoCommitMsg(string $RepoCommitMsg) Set <p>Commit description</p>
- * @method string getPreviewUrl() Obtain <p>Access address of this deployment</p>
- * @method void setPreviewUrl(string $PreviewUrl) Set <p>Access address of this deployment</p>
- * @method string getProjectUrl() Obtain <p>Default domain address of the project</p>
- * @method void setProjectUrl(string $ProjectUrl) Set <p>Default domain address of the project</p>
- * @method boolean getUsedInProd() Obtain <p>Whether it is the current production version</p>
- * @method void setUsedInProd(boolean $UsedInProd) Set <p>Whether it is the current production version</p>
- * @method string getCoverUrl() Obtain <p>Address of a cover</p>
- * @method void setCoverUrl(string $CoverUrl) Set <p>Address of a cover</p>
- * @method string getMetaData() Obtain <p>Routing configuration, JSON string</p>
- * @method void setMetaData(string $MetaData) Set <p>Routing configuration, JSON string</p>
- * @method string getDplRepoUrl() Obtain <p>Repository address used for this deployment</p>
- * @method void setDplRepoUrl(string $DplRepoUrl) Set <p>Repository address used for this deployment</p>
+ * @method string getEnv() Obtain <p>Environment slug.</p>
+ * @method void setEnv(string $Env) Set <p>Environment slug.</p>
+ * @method string getRepoBranch() Obtain <p>Branch.</p>
+ * @method void setRepoBranch(string $RepoBranch) Set <p>Branch.</p>
+ * @method string getRepoCommitHash() Obtain <p>Commit hash.</p>
+ * @method void setRepoCommitHash(string $RepoCommitHash) Set <p>Commit hash.</p>
+ * @method string getRepoCommitMsg() Obtain <p>Commit message.</p>
+ * @method void setRepoCommitMsg(string $RepoCommitMsg) Set <p>Commit message.</p>
+ * @method string getPreviewUrl() Obtain <p>Access URL of this deployment.</p>
+ * @method void setPreviewUrl(string $PreviewUrl) Set <p>Access URL of this deployment.</p>
+ * @method string getProjectUrl() Obtain <p>Default domain URL of the project.</p>
+ * @method void setProjectUrl(string $ProjectUrl) Set <p>Default domain URL of the project.</p>
+ * @method boolean getUsedInProd() Obtain <p>Indicates whether it is the current production version.</p>
+ * @method void setUsedInProd(boolean $UsedInProd) Set <p>Indicates whether it is the current production version.</p>
+ * @method string getCoverUrl() Obtain <p>Cover URL.</p>
+ * @method void setCoverUrl(string $CoverUrl) Set <p>Cover URL.</p>
+ * @method string getMetaData() Obtain <p>Route configuration, a JSON string.</p>
+ * @method void setMetaData(string $MetaData) Set <p>Route configuration, a JSON string.</p>
+ * @method string getDplRepoUrl() Obtain <p>Repository URL used for this deployment.</p>
+ * @method void setDplRepoUrl(string $DplRepoUrl) Set <p>Repository URL used for this deployment.</p>
  * @method string getCreatedOn() Obtain <p>Creation time.</p>
  * @method void setCreatedOn(string $CreatedOn) Set <p>Creation time.</p>
  * @method string getModifiedOn() Obtain <p>Update time.</p>
@@ -77,17 +77,17 @@ class Deployment extends AbstractModel
     public $Status;
 
     /**
-     * @var string <p>Original status before deployment removal</p>
+     * @var string <p>Original status of the deployment before removal</p>
      */
     public $OriginalStatus;
 
     /**
-     * @var integer <p>Build exit code. 0 indicates success</p>
+     * @var integer <p>Build exit code. 0 indicates success.</p>
      */
     public $Code;
 
     /**
-     * @var string <p>Build duration, in milliseconds.</p>
+     * @var string <p>Build duration in milliseconds.</p>
      */
     public $BuildCost;
 
@@ -97,52 +97,52 @@ class Deployment extends AbstractModel
     public $ViaMeta;
 
     /**
-     * @var string <p>Environment slug</p>
+     * @var string <p>Environment slug.</p>
      */
     public $Env;
 
     /**
-     * @var string <p>Branch</p>
+     * @var string <p>Branch.</p>
      */
     public $RepoBranch;
 
     /**
-     * @var string <p>Submit hash</p>
+     * @var string <p>Commit hash.</p>
      */
     public $RepoCommitHash;
 
     /**
-     * @var string <p>Commit description</p>
+     * @var string <p>Commit message.</p>
      */
     public $RepoCommitMsg;
 
     /**
-     * @var string <p>Access address of this deployment</p>
+     * @var string <p>Access URL of this deployment.</p>
      */
     public $PreviewUrl;
 
     /**
-     * @var string <p>Default domain address of the project</p>
+     * @var string <p>Default domain URL of the project.</p>
      */
     public $ProjectUrl;
 
     /**
-     * @var boolean <p>Whether it is the current production version</p>
+     * @var boolean <p>Indicates whether it is the current production version.</p>
      */
     public $UsedInProd;
 
     /**
-     * @var string <p>Address of a cover</p>
+     * @var string <p>Cover URL.</p>
      */
     public $CoverUrl;
 
     /**
-     * @var string <p>Routing configuration, JSON string</p>
+     * @var string <p>Route configuration, a JSON string.</p>
      */
     public $MetaData;
 
     /**
-     * @var string <p>Repository address used for this deployment</p>
+     * @var string <p>Repository URL used for this deployment.</p>
      */
     public $DplRepoUrl;
 
@@ -160,20 +160,20 @@ class Deployment extends AbstractModel
      * @param string $DeploymentId <p>Deployment ID</p>
      * @param string $ProjectId <p>Project ID</p>
      * @param string $Status <p>Success,Failed,Process,Invalid,Pending,Timeout,Cancelled</p>
-     * @param string $OriginalStatus <p>Original status before deployment removal</p>
-     * @param integer $Code <p>Build exit code. 0 indicates success</p>
-     * @param string $BuildCost <p>Build duration, in milliseconds.</p>
+     * @param string $OriginalStatus <p>Original status of the deployment before removal</p>
+     * @param integer $Code <p>Build exit code. 0 indicates success.</p>
+     * @param string $BuildCost <p>Build duration in milliseconds.</p>
      * @param string $ViaMeta <p>Trigger source. Github, ReDeploy, Api, Coding, Gitee, Upload, Gitlab</p>
-     * @param string $Env <p>Environment slug</p>
-     * @param string $RepoBranch <p>Branch</p>
-     * @param string $RepoCommitHash <p>Submit hash</p>
-     * @param string $RepoCommitMsg <p>Commit description</p>
-     * @param string $PreviewUrl <p>Access address of this deployment</p>
-     * @param string $ProjectUrl <p>Default domain address of the project</p>
-     * @param boolean $UsedInProd <p>Whether it is the current production version</p>
-     * @param string $CoverUrl <p>Address of a cover</p>
-     * @param string $MetaData <p>Routing configuration, JSON string</p>
-     * @param string $DplRepoUrl <p>Repository address used for this deployment</p>
+     * @param string $Env <p>Environment slug.</p>
+     * @param string $RepoBranch <p>Branch.</p>
+     * @param string $RepoCommitHash <p>Commit hash.</p>
+     * @param string $RepoCommitMsg <p>Commit message.</p>
+     * @param string $PreviewUrl <p>Access URL of this deployment.</p>
+     * @param string $ProjectUrl <p>Default domain URL of the project.</p>
+     * @param boolean $UsedInProd <p>Indicates whether it is the current production version.</p>
+     * @param string $CoverUrl <p>Cover URL.</p>
+     * @param string $MetaData <p>Route configuration, a JSON string.</p>
+     * @param string $DplRepoUrl <p>Repository URL used for this deployment.</p>
      * @param string $CreatedOn <p>Creation time.</p>
      * @param string $ModifiedOn <p>Update time.</p>
      */

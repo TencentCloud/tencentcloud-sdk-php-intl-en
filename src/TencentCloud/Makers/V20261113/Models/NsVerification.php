@@ -18,20 +18,20 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * NS ownership verification info. Makers is currently always null.
+ * NS ownership verification information. Makers is currently always null.
  *
- * @method array getNameServers() Obtain <p>NS server</p>
- * @method void setNameServers(array $NameServers) Set <p>NS server</p>
+ * @method array getNameServers() Obtain <p>NS server.</p>
+ * @method void setNameServers(array $NameServers) Set <p>NS server.</p>
  */
 class NsVerification extends AbstractModel
 {
     /**
-     * @var array <p>NS server</p>
+     * @var array <p>NS server.</p>
      */
     public $NameServers;
 
     /**
-     * @param array $NameServers <p>NS server</p>
+     * @param array $NameServers <p>NS server.</p>
      */
     function __construct()
     {

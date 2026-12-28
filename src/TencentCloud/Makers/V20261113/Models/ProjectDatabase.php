@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Databases bound to the project
  *
- * @method string getBindingId() Obtain <p>Binding record ID, starting with pgbind-.</p>
- * @method void setBindingId(string $BindingId) Set <p>Binding record ID, starting with pgbind-.</p>
+ * @method string getBindingId() Obtain <p>Binding record ID, starting with pgbind-</p>
+ * @method void setBindingId(string $BindingId) Set <p>Binding record ID, starting with pgbind-</p>
  * @method string getDatabaseId() Obtain <p>Database ID</p>
  * @method void setDatabaseId(string $DatabaseId) Set <p>Database ID</p>
  * @method string getName() Obtain <p>Database name</p>
@@ -30,17 +30,17 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDisplayName(string $DisplayName) Set <p>Display name</p>
  * @method string getStatus() Obtain <p>Database status</p>
  * @method void setStatus(string $Status) Set <p>Database status</p>
- * @method boolean getStorageOverLimit() Obtain <p>Indicates whether the database is set to read-only because the storage limit is exceeded.</p>
- * @method void setStorageOverLimit(boolean $StorageOverLimit) Set <p>Indicates whether the database is set to read-only because the storage limit is exceeded.</p>
+ * @method boolean getStorageOverLimit() Obtain <p>Whether the storage is set to read-only due to exceeding the limit</p>
+ * @method void setStorageOverLimit(boolean $StorageOverLimit) Set <p>Whether the storage is set to read-only due to exceeding the limit</p>
  * @method string getAlias() Obtain <p>Environment variable prefix</p>
  * @method void setAlias(string $Alias) Set <p>Environment variable prefix</p>
- * @method string getDataApiUrl() Obtain <p>Data API address. This parameter is not returned if it does not exist.</p>
- * @method void setDataApiUrl(string $DataApiUrl) Set <p>Data API address. This parameter is not returned if it does not exist.</p>
+ * @method string getDataApiUrl() Obtain <p>Data API address. It is not returned if it does not exist.</p>
+ * @method void setDataApiUrl(string $DataApiUrl) Set <p>Data API address. It is not returned if it does not exist.</p>
  */
 class ProjectDatabase extends AbstractModel
 {
     /**
-     * @var string <p>Binding record ID, starting with pgbind-.</p>
+     * @var string <p>Binding record ID, starting with pgbind-</p>
      */
     public $BindingId;
 
@@ -65,7 +65,7 @@ class ProjectDatabase extends AbstractModel
     public $Status;
 
     /**
-     * @var boolean <p>Indicates whether the database is set to read-only because the storage limit is exceeded.</p>
+     * @var boolean <p>Whether the storage is set to read-only due to exceeding the limit</p>
      */
     public $StorageOverLimit;
 
@@ -75,19 +75,19 @@ class ProjectDatabase extends AbstractModel
     public $Alias;
 
     /**
-     * @var string <p>Data API address. This parameter is not returned if it does not exist.</p>
+     * @var string <p>Data API address. It is not returned if it does not exist.</p>
      */
     public $DataApiUrl;
 
     /**
-     * @param string $BindingId <p>Binding record ID, starting with pgbind-.</p>
+     * @param string $BindingId <p>Binding record ID, starting with pgbind-</p>
      * @param string $DatabaseId <p>Database ID</p>
      * @param string $Name <p>Database name</p>
      * @param string $DisplayName <p>Display name</p>
      * @param string $Status <p>Database status</p>
-     * @param boolean $StorageOverLimit <p>Indicates whether the database is set to read-only because the storage limit is exceeded.</p>
+     * @param boolean $StorageOverLimit <p>Whether the storage is set to read-only due to exceeding the limit</p>
      * @param string $Alias <p>Environment variable prefix</p>
-     * @param string $DataApiUrl <p>Data API address. This parameter is not returned if it does not exist.</p>
+     * @param string $DataApiUrl <p>Data API address. It is not returned if it does not exist.</p>
      */
     function __construct()
     {

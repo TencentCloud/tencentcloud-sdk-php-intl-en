@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Project deployment region
  *
- * @method array getMainland() Obtain <p>Chinese mainland</p>
- * @method void setMainland(array $Mainland) Set <p>Chinese mainland</p>
+ * @method array getMainland() Obtain <p>Chinese mainland region</p>
+ * @method void setMainland(array $Mainland) Set <p>Chinese mainland region</p>
  * @method array getOverseas() Obtain <p>Overseas region</p>
  * @method void setOverseas(array $Overseas) Set <p>Overseas region</p>
  */
 class Regions extends AbstractModel
 {
     /**
-     * @var array <p>Chinese mainland</p>
+     * @var array <p>Chinese mainland region</p>
      */
     public $Mainland;
 
@@ -38,7 +38,7 @@ class Regions extends AbstractModel
     public $Overseas;
 
     /**
-     * @param array $Mainland <p>Chinese mainland</p>
+     * @param array $Mainland <p>Chinese mainland region</p>
      * @param array $Overseas <p>Overseas region</p>
      */
     function __construct()

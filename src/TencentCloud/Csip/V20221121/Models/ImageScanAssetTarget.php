@@ -18,44 +18,44 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Image scanning mirror matching configuration
+ * Image scan image match configuration
  *
- * @method string getMode() Obtain <p>Target image match mode</p><p>Enumeration values:</p><ul><li>ALL: all images</li><li>MANUAL: select</li><li>AUTO_MATCH: auto-match</li></ul>
- * @method void setMode(string $Mode) Set <p>Target image match mode</p><p>Enumeration values:</p><ul><li>ALL: all images</li><li>MANUAL: select</li><li>AUTO_MATCH: auto-match</li></ul>
- * @method array getExcludeImages() Obtain <p>Image id excluded from scan in mirror mode for all</p>
- * @method void setExcludeImages(array $ExcludeImages) Set <p>Image id excluded from scan in mirror mode for all</p>
- * @method array getImages() Obtain <p>id of the mirror that needs to be scanned in manual selection mode</p>
- * @method void setImages(array $Images) Set <p>id of the mirror that needs to be scanned in manual selection mode</p>
- * @method ImageScanAutoMatchConfig getAutoMatch() Obtain <p>Matching configuration in auto-match mode</p>
- * @method void setAutoMatch(ImageScanAutoMatchConfig $AutoMatch) Set <p>Matching configuration in auto-match mode</p>
+ * @method string getMode() Obtain <p>Target image match mode</p><p>Valid values:</p><ul><li>ALL: All images</li><li>MANUAL: Manual selection</li><li>AUTO_MATCH: Auto match</li></ul>
+ * @method void setMode(string $Mode) Set <p>Target image match mode</p><p>Valid values:</p><ul><li>ALL: All images</li><li>MANUAL: Manual selection</li><li>AUTO_MATCH: Auto match</li></ul>
+ * @method array getExcludeImages() Obtain <p>IDs of images excluded from scanning in all-image mode</p>
+ * @method void setExcludeImages(array $ExcludeImages) Set <p>IDs of images excluded from scanning in all-image mode</p>
+ * @method array getImages() Obtain <p>IDs of images to scan in manual selection mode</p>
+ * @method void setImages(array $Images) Set <p>IDs of images to scan in manual selection mode</p>
+ * @method ImageScanAutoMatchConfig getAutoMatch() Obtain <p>Match configuration in auto match mode</p>
+ * @method void setAutoMatch(ImageScanAutoMatchConfig $AutoMatch) Set <p>Match configuration in auto match mode</p>
  */
 class ImageScanAssetTarget extends AbstractModel
 {
     /**
-     * @var string <p>Target image match mode</p><p>Enumeration values:</p><ul><li>ALL: all images</li><li>MANUAL: select</li><li>AUTO_MATCH: auto-match</li></ul>
+     * @var string <p>Target image match mode</p><p>Valid values:</p><ul><li>ALL: All images</li><li>MANUAL: Manual selection</li><li>AUTO_MATCH: Auto match</li></ul>
      */
     public $Mode;
 
     /**
-     * @var array <p>Image id excluded from scan in mirror mode for all</p>
+     * @var array <p>IDs of images excluded from scanning in all-image mode</p>
      */
     public $ExcludeImages;
 
     /**
-     * @var array <p>id of the mirror that needs to be scanned in manual selection mode</p>
+     * @var array <p>IDs of images to scan in manual selection mode</p>
      */
     public $Images;
 
     /**
-     * @var ImageScanAutoMatchConfig <p>Matching configuration in auto-match mode</p>
+     * @var ImageScanAutoMatchConfig <p>Match configuration in auto match mode</p>
      */
     public $AutoMatch;
 
     /**
-     * @param string $Mode <p>Target image match mode</p><p>Enumeration values:</p><ul><li>ALL: all images</li><li>MANUAL: select</li><li>AUTO_MATCH: auto-match</li></ul>
-     * @param array $ExcludeImages <p>Image id excluded from scan in mirror mode for all</p>
-     * @param array $Images <p>id of the mirror that needs to be scanned in manual selection mode</p>
-     * @param ImageScanAutoMatchConfig $AutoMatch <p>Matching configuration in auto-match mode</p>
+     * @param string $Mode <p>Target image match mode</p><p>Valid values:</p><ul><li>ALL: All images</li><li>MANUAL: Manual selection</li><li>AUTO_MATCH: Auto match</li></ul>
+     * @param array $ExcludeImages <p>IDs of images excluded from scanning in all-image mode</p>
+     * @param array $Images <p>IDs of images to scan in manual selection mode</p>
+     * @param ImageScanAutoMatchConfig $AutoMatch <p>Match configuration in auto match mode</p>
      */
     function __construct()
     {

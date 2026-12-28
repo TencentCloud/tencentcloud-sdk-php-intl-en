@@ -22,14 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
  * @method void setZoneId(string $ZoneId) Set <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
- * @method string getNamespaceId() Obtain <p>Filters by exact namespace ID. It must contain at least one non-whitespace character.</p>
- * @method void setNamespaceId(string $NamespaceId) Set <p>Filters by exact namespace ID. It must contain at least one non-whitespace character.</p>
- * @method string getProjectId() Obtain <p>Filters by exact project ID of the current site. It must contain at least one non-whitespace character.</p>
- * @method void setProjectId(string $ProjectId) Set <p>Filters by exact project ID of the current site. It must contain at least one non-whitespace character.</p>
+ * @method string getNamespaceId() Obtain <p>Filters by the exact namespace ID. It must contain at least one non-whitespace character.</p>
+ * @method void setNamespaceId(string $NamespaceId) Set <p>Filters by the exact namespace ID. It must contain at least one non-whitespace character.</p>
+ * @method string getProjectId() Obtain <p>Filters by the exact project ID of the current site. It must contain at least one non-whitespace character.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Filters by the exact project ID of the current site. It must contain at least one non-whitespace character.</p>
  * @method integer getOffset() Obtain <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
  * @method void setOffset(integer $Offset) Set <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
- * @method integer getLimit() Obtain <p>Maximum number of rows to return per page. The value is an integer ranging from 1 to 100. Default value: 20.</p>
- * @method void setLimit(integer $Limit) Set <p>Maximum number of rows to return per page. The value is an integer ranging from 1 to 100. Default value: 20.</p>
+ * @method integer getLimit() Obtain <p>Maximum number of rows to return per page. The value is an integer from 1 to 100. Default value: 20.</p>
+ * @method void setLimit(integer $Limit) Set <p>Maximum number of rows to return per page. The value is an integer from 1 to 100. Default value: 20.</p>
  */
 class DescribeKVBindingsRequest extends AbstractModel
 {
@@ -39,12 +39,12 @@ class DescribeKVBindingsRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var string <p>Filters by exact namespace ID. It must contain at least one non-whitespace character.</p>
+     * @var string <p>Filters by the exact namespace ID. It must contain at least one non-whitespace character.</p>
      */
     public $NamespaceId;
 
     /**
-     * @var string <p>Filters by exact project ID of the current site. It must contain at least one non-whitespace character.</p>
+     * @var string <p>Filters by the exact project ID of the current site. It must contain at least one non-whitespace character.</p>
      */
     public $ProjectId;
 
@@ -54,16 +54,16 @@ class DescribeKVBindingsRequest extends AbstractModel
     public $Offset;
 
     /**
-     * @var integer <p>Maximum number of rows to return per page. The value is an integer ranging from 1 to 100. Default value: 20.</p>
+     * @var integer <p>Maximum number of rows to return per page. The value is an integer from 1 to 100. Default value: 20.</p>
      */
     public $Limit;
 
     /**
      * @param string $ZoneId <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
-     * @param string $NamespaceId <p>Filters by exact namespace ID. It must contain at least one non-whitespace character.</p>
-     * @param string $ProjectId <p>Filters by exact project ID of the current site. It must contain at least one non-whitespace character.</p>
+     * @param string $NamespaceId <p>Filters by the exact namespace ID. It must contain at least one non-whitespace character.</p>
+     * @param string $ProjectId <p>Filters by the exact project ID of the current site. It must contain at least one non-whitespace character.</p>
      * @param integer $Offset <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
-     * @param integer $Limit <p>Maximum number of rows to return per page. The value is an integer ranging from 1 to 100. Default value: 20.</p>
+     * @param integer $Limit <p>Maximum number of rows to return per page. The value is an integer from 1 to 100. Default value: 20.</p>
      */
     function __construct()
     {

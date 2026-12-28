@@ -18,14 +18,14 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Binding relationship between a KV namespace and a project
+ * Binding relationship between a KV namespace and a project.
  *
  * @method string getNamespaceId() Obtain <p>Namespace ID</p>
  * @method void setNamespaceId(string $NamespaceId) Set <p>Namespace ID</p>
  * @method string getProjectId() Obtain <p>Project ID</p>
  * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method string getVarName() Obtain <p>Name of the variable bound to this namespace in the project</p>
- * @method void setVarName(string $VarName) Set <p>Name of the variable bound to this namespace in the project</p>
+ * @method string getVarName() Obtain <p>Name of the variable bound to this namespace in the project.</p>
+ * @method void setVarName(string $VarName) Set <p>Name of the variable bound to this namespace in the project.</p>
  */
 class KVBindingItem extends AbstractModel
 {
@@ -40,14 +40,14 @@ class KVBindingItem extends AbstractModel
     public $ProjectId;
 
     /**
-     * @var string <p>Name of the variable bound to this namespace in the project</p>
+     * @var string <p>Name of the variable bound to this namespace in the project.</p>
      */
     public $VarName;
 
     /**
      * @param string $NamespaceId <p>Namespace ID</p>
      * @param string $ProjectId <p>Project ID</p>
-     * @param string $VarName <p>Name of the variable bound to this namespace in the project</p>
+     * @param string $VarName <p>Name of the variable bound to this namespace in the project.</p>
      */
     function __construct()
     {

@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
- * @method string getDatabaseId() Obtain <p>Database ID. The database must be READY.</p>
- * @method void setDatabaseId(string $DatabaseId) Set <p>Database ID. The database must be READY.</p>
+ * @method string getDatabaseId() Obtain <p>Database ID. The database must be in the READY state.</p>
+ * @method void setDatabaseId(string $DatabaseId) Set <p>Database ID. The database must be in the READY state.</p>
  */
 class DescribeDatabaseObjectsRequest extends AbstractModel
 {
@@ -33,13 +33,13 @@ class DescribeDatabaseObjectsRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var string <p>Database ID. The database must be READY.</p>
+     * @var string <p>Database ID. The database must be in the READY state.</p>
      */
     public $DatabaseId;
 
     /**
      * @param string $ZoneId <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
-     * @param string $DatabaseId <p>Database ID. The database must be READY.</p>
+     * @param string $DatabaseId <p>Database ID. The database must be in the READY state.</p>
      */
     function __construct()
     {

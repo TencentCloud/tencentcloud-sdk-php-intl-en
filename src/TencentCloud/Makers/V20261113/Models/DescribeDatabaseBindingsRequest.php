@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDatabaseBindings request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
- * @method string getDatabaseId() Obtain <p>Database ID.</p>
- * @method void setDatabaseId(string $DatabaseId) Set <p>Database ID.</p>
+ * @method string getZoneId() Obtain <p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
+ * @method string getDatabaseId() Obtain <p>Database ID</p>
+ * @method void setDatabaseId(string $DatabaseId) Set <p>Database ID</p>
  */
 class DescribeDatabaseBindingsRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+     * @var string <p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Database ID.</p>
+     * @var string <p>Database ID</p>
      */
     public $DatabaseId;
 
     /**
-     * @param string $ZoneId <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
-     * @param string $DatabaseId <p>Database ID.</p>
+     * @param string $ZoneId <p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
+     * @param string $DatabaseId <p>Database ID</p>
      */
     function __construct()
     {

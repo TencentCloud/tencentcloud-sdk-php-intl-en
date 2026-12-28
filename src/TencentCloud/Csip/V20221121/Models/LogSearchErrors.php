@@ -18,10 +18,10 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Log retrieval error message
+ * Log retrieval error information.
  *
- * @method string getTopicId() Obtain <p>Topic</p>
- * @method void setTopicId(string $TopicId) Set <p>Topic</p>
+ * @method string getTopicId() Obtain <p>Topic.</p>
+ * @method void setTopicId(string $TopicId) Set <p>Topic.</p>
  * @method string getErrorMsg() Obtain <p>Error information.</p>
  * @method void setErrorMsg(string $ErrorMsg) Set <p>Error information.</p>
  * @method string getErrorCodeStr() Obtain <p>Error information.</p>
@@ -30,7 +30,7 @@ use TencentCloud\Common\AbstractModel;
 class LogSearchErrors extends AbstractModel
 {
     /**
-     * @var string <p>Topic</p>
+     * @var string <p>Topic.</p>
      */
     public $TopicId;
 
@@ -45,7 +45,7 @@ class LogSearchErrors extends AbstractModel
     public $ErrorCodeStr;
 
     /**
-     * @param string $TopicId <p>Topic</p>
+     * @param string $TopicId <p>Topic.</p>
      * @param string $ErrorMsg <p>Error information.</p>
      * @param string $ErrorCodeStr <p>Error information.</p>
      */

@@ -24,11 +24,11 @@ use TencentCloud\Common\AbstractModel;
  * @method void setName(string $Name) Set Filtered Items
  * @method array getValues() Obtain Filtered Value
  * @method void setValues(array $Values) Set Filtered Value
- * @method integer getOperatorType() Obtain Defined in the middle platform:
+ * @method integer getOperatorType() Obtain Definition in the middle platform:
 1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
 Enter 7 for exact match and 9 for fuzzy match. 
 
- * @method void setOperatorType(integer $OperatorType) Set Defined in the middle platform:
+ * @method void setOperatorType(integer $OperatorType) Set Definition in the middle platform:
 1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
 Enter 7 for exact match and 9 for fuzzy match. 
  */
@@ -45,7 +45,7 @@ class WhereFilter extends AbstractModel
     public $Values;
 
     /**
-     * @var integer Defined in the middle platform:
+     * @var integer Definition in the middle platform:
 1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
 Enter 7 for exact match and 9 for fuzzy match. 
 
@@ -55,7 +55,7 @@ Enter 7 for exact match and 9 for fuzzy match.
     /**
      * @param string $Name Filtered Items
      * @param array $Values Filtered Value
-     * @param integer $OperatorType Defined in the middle platform:
+     * @param integer $OperatorType Definition in the middle platform:
 1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
 Enter 7 for exact match and 9 for fuzzy match. 
      */

@@ -18,28 +18,28 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * File ownership verification info
+ * File ownership verification information.
  *
- * @method string getPath() Obtain <p>Verification file path</p>
- * @method void setPath(string $Path) Set <p>Verification file path</p>
- * @method string getContent() Obtain <p>Verify file content</p>
- * @method void setContent(string $Content) Set <p>Verify file content</p>
+ * @method string getPath() Obtain <p>Verification file path.</p>
+ * @method void setPath(string $Path) Set <p>Verification file path.</p>
+ * @method string getContent() Obtain <p>Verification file content.</p>
+ * @method void setContent(string $Content) Set <p>Verification file content.</p>
  */
 class FileVerification extends AbstractModel
 {
     /**
-     * @var string <p>Verification file path</p>
+     * @var string <p>Verification file path.</p>
      */
     public $Path;
 
     /**
-     * @var string <p>Verify file content</p>
+     * @var string <p>Verification file content.</p>
      */
     public $Content;
 
     /**
-     * @param string $Path <p>Verification file path</p>
-     * @param string $Content <p>Verify file content</p>
+     * @param string $Path <p>Verification file path.</p>
+     * @param string $Content <p>Verification file content.</p>
      */
     function __construct()
     {

@@ -18,28 +18,28 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Forced HTTPS redirection
+ * Forced HTTPS redirect
  *
- * @method string getSwitch() Obtain <p>on or off</p>
- * @method void setSwitch(string $Switch) Set <p>on or off</p>
- * @method integer getRedirectStatusCode() Obtain <p>301,302,307,308</p>
- * @method void setRedirectStatusCode(integer $RedirectStatusCode) Set <p>301,302,307,308</p>
+ * @method string getSwitch() Obtain on or off
+ * @method void setSwitch(string $Switch) Set on or off
+ * @method integer getRedirectStatusCode() Obtain 301,302,307,308
+ * @method void setRedirectStatusCode(integer $RedirectStatusCode) Set 301,302,307,308
  */
 class ForceRedirectConfig extends AbstractModel
 {
     /**
-     * @var string <p>on or off</p>
+     * @var string on or off
      */
     public $Switch;
 
     /**
-     * @var integer <p>301,302,307,308</p>
+     * @var integer 301,302,307,308
      */
     public $RedirectStatusCode;
 
     /**
-     * @param string $Switch <p>on or off</p>
-     * @param integer $RedirectStatusCode <p>301,302,307,308</p>
+     * @param string $Switch on or off
+     * @param integer $RedirectStatusCode 301,302,307,308
      */
     function __construct()
     {

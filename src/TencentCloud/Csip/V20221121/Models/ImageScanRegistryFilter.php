@@ -18,28 +18,28 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Image repository scanning filter
+ * Image repository scan filter.
  *
- * @method array getRegistryType() Obtain <p>Repository type</p>
- * @method void setRegistryType(array $RegistryType) Set <p>Repository type</p>
- * @method array getNamespace() Obtain <p>Repository namespace</p>
- * @method void setNamespace(array $Namespace) Set <p>Repository namespace</p>
+ * @method array getRegistryType() Obtain <p>Repository type.</p>
+ * @method void setRegistryType(array $RegistryType) Set <p>Repository type.</p>
+ * @method array getNamespace() Obtain <p>Repository namespace.</p>
+ * @method void setNamespace(array $Namespace) Set <p>Repository namespace.</p>
  */
 class ImageScanRegistryFilter extends AbstractModel
 {
     /**
-     * @var array <p>Repository type</p>
+     * @var array <p>Repository type.</p>
      */
     public $RegistryType;
 
     /**
-     * @var array <p>Repository namespace</p>
+     * @var array <p>Repository namespace.</p>
      */
     public $Namespace;
 
     /**
-     * @param array $RegistryType <p>Repository type</p>
-     * @param array $Namespace <p>Repository namespace</p>
+     * @param array $RegistryType <p>Repository type.</p>
+     * @param array $Namespace <p>Repository namespace.</p>
      */
     function __construct()
     {

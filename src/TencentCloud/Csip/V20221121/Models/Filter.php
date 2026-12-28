@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * The list query API adopts the new filter API, which is directly passed to the backend for query filtering.
  *
- * @method integer getLimit() Obtain <p>Maximum number of results to return.</p>
- * @method void setLimit(integer $Limit) Set <p>Maximum number of results to return.</p>
- * @method integer getOffset() Obtain <p>Query offset.</p>
- * @method void setOffset(integer $Offset) Set <p>Query offset.</p>
- * @method string getOrder() Obtain <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
- * @method void setOrder(string $Order) Set <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
- * @method string getBy() Obtain <p>Field to sort by.</p>
- * @method void setBy(string $By) Set <p>Field to sort by.</p>
- * @method array getFilters() Obtain <p>Columns and content to filter.</p>
- * @method void setFilters(array $Filters) Set <p>Columns and content to filter.</p>
- * @method string getStartTime() Obtain <p>Can be left empty. The log query time is used.</p>
- * @method void setStartTime(string $StartTime) Set <p>Can be left empty. The log query time is used.</p>
- * @method string getEndTime() Obtain <p>Can be left empty. The log query time is used.</p>
- * @method void setEndTime(string $EndTime) Set <p>Can be left empty. The log query time is used.</p>
+ * @method integer getLimit() Obtain <p>Query quantity limit</p>
+ * @method void setLimit(integer $Limit) Set <p>Query quantity limit</p>
+ * @method integer getOffset() Obtain <p>Query offset</p>
+ * @method void setOffset(integer $Offset) Set <p>Query offset</p>
+ * @method string getOrder() Obtain <p>Sort order: asc for ascending or desc for descending.</p>
+ * @method void setOrder(string $Order) Set <p>Sort order: asc for ascending or desc for descending.</p>
+ * @method string getBy() Obtain <p>Field to sort by</p>
+ * @method void setBy(string $By) Set <p>Field to sort by</p>
+ * @method array getFilters() Obtain <p>Columns and content to filter</p>
+ * @method void setFilters(array $Filters) Set <p>Columns and content to filter</p>
+ * @method string getStartTime() Obtain <p>Can be left empty. The log uses the query time.</p>
+ * @method void setStartTime(string $StartTime) Set <p>Can be left empty. The log uses the query time.</p>
+ * @method string getEndTime() Obtain <p>Can be left empty. The log uses the query time.</p>
+ * @method void setEndTime(string $EndTime) Set <p>Can be left empty. The log uses the query time.</p>
  */
 class Filter extends AbstractModel
 {
     /**
-     * @var integer <p>Maximum number of results to return.</p>
+     * @var integer <p>Query quantity limit</p>
      */
     public $Limit;
 
     /**
-     * @var integer <p>Query offset.</p>
+     * @var integer <p>Query offset</p>
      */
     public $Offset;
 
     /**
-     * @var string <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
+     * @var string <p>Sort order: asc for ascending or desc for descending.</p>
      */
     public $Order;
 
     /**
-     * @var string <p>Field to sort by.</p>
+     * @var string <p>Field to sort by</p>
      */
     public $By;
 
     /**
-     * @var array <p>Columns and content to filter.</p>
+     * @var array <p>Columns and content to filter</p>
      */
     public $Filters;
 
     /**
-     * @var string <p>Can be left empty. The log query time is used.</p>
+     * @var string <p>Can be left empty. The log uses the query time.</p>
      */
     public $StartTime;
 
     /**
-     * @var string <p>Can be left empty. The log query time is used.</p>
+     * @var string <p>Can be left empty. The log uses the query time.</p>
      */
     public $EndTime;
 
     /**
-     * @param integer $Limit <p>Maximum number of results to return.</p>
-     * @param integer $Offset <p>Query offset.</p>
-     * @param string $Order <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
-     * @param string $By <p>Field to sort by.</p>
-     * @param array $Filters <p>Columns and content to filter.</p>
-     * @param string $StartTime <p>Can be left empty. The log query time is used.</p>
-     * @param string $EndTime <p>Can be left empty. The log query time is used.</p>
+     * @param integer $Limit <p>Query quantity limit</p>
+     * @param integer $Offset <p>Query offset</p>
+     * @param string $Order <p>Sort order: asc for ascending or desc for descending.</p>
+     * @param string $By <p>Field to sort by</p>
+     * @param array $Filters <p>Columns and content to filter</p>
+     * @param string $StartTime <p>Can be left empty. The log uses the query time.</p>
+     * @param string $EndTime <p>Can be left empty. The log uses the query time.</p>
      */
     function __construct()
     {

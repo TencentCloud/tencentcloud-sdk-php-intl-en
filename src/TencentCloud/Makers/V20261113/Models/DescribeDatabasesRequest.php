@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDatabases request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+ * @method string getZoneId() Obtain <p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
  * @method integer getPageNumber() Obtain <p>Page number, starting from 1. Ignored if PageSize is not specified.</p>
  * @method void setPageNumber(integer $PageNumber) Set <p>Page number, starting from 1. Ignored if PageSize is not specified.</p>
  * @method integer getPageSize() Obtain <p>Number of items per page, from 1 to 100. If not specified, all items are returned.</p>
@@ -32,7 +32,7 @@ use TencentCloud\Common\AbstractModel;
 class DescribeDatabasesRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+     * @var string <p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
      */
     public $ZoneId;
 
@@ -52,7 +52,7 @@ class DescribeDatabasesRequest extends AbstractModel
     public $Filters;
 
     /**
-     * @param string $ZoneId <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+     * @param string $ZoneId <p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
      * @param integer $PageNumber <p>Page number, starting from 1. Ignored if PageSize is not specified.</p>
      * @param integer $PageSize <p>Number of items per page, from 1 to 100. If not specified, all items are returned.</p>
      * @param DatabaseFilter $Filters <p>Filter condition. An object.</p>

@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) Set <p>Workspace ID.</p>
  * @method string getFileName() Obtain <p>Name of the uploaded middleware file.</p>
  * @method void setFileName(string $FileName) Set <p>Name of the uploaded middleware file.</p>
- * @method string getSourceKey() Obtain <p>SourceKey returned by DescribePlatformMiddlewareToken.<br>Before calling this API, make sure to use the above API to query the COS temporary secret key and then upload the middleware content to the platform COS bucket.</p>
- * @method void setSourceKey(string $SourceKey) Set <p>SourceKey returned by DescribePlatformMiddlewareToken.<br>Before calling this API, make sure to use the above API to query the COS temporary secret key and then upload the middleware content to the platform COS bucket.</p>
+ * @method string getSourceKey() Obtain <p>SourceKey returned by DescribePlatformMiddlewareToken.<br>Before calling this API, make sure to query the COS temporary key using the above API and then upload the middleware content to the platform COS bucket.</p>
+ * @method void setSourceKey(string $SourceKey) Set <p>SourceKey returned by DescribePlatformMiddlewareToken.<br>Before calling this API, make sure to query the COS temporary key using the above API and then upload the middleware content to the platform COS bucket.</p>
  */
 class ModifyPlatformMiddlewareRequest extends AbstractModel
 {
@@ -40,14 +40,14 @@ class ModifyPlatformMiddlewareRequest extends AbstractModel
     public $FileName;
 
     /**
-     * @var string <p>SourceKey returned by DescribePlatformMiddlewareToken.<br>Before calling this API, make sure to use the above API to query the COS temporary secret key and then upload the middleware content to the platform COS bucket.</p>
+     * @var string <p>SourceKey returned by DescribePlatformMiddlewareToken.<br>Before calling this API, make sure to query the COS temporary key using the above API and then upload the middleware content to the platform COS bucket.</p>
      */
     public $SourceKey;
 
     /**
      * @param string $ZoneId <p>Workspace ID.</p>
      * @param string $FileName <p>Name of the uploaded middleware file.</p>
-     * @param string $SourceKey <p>SourceKey returned by DescribePlatformMiddlewareToken.<br>Before calling this API, make sure to use the above API to query the COS temporary secret key and then upload the middleware content to the platform COS bucket.</p>
+     * @param string $SourceKey <p>SourceKey returned by DescribePlatformMiddlewareToken.<br>Before calling this API, make sure to query the COS temporary key using the above API and then upload the middleware content to the platform COS bucket.</p>
      */
     function __construct()
     {

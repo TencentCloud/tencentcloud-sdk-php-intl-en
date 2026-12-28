@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) Set <p>Site ID</p>
  * @method string getProjectId() Obtain <p>Project ID</p>
  * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method string getDomain() Obtain <p>Domain name.</p>
- * @method void setDomain(string $Domain) Set <p>Domain name.</p>
+ * @method string getDomain() Obtain <p>Domain name</p>
+ * @method void setDomain(string $Domain) Set <p>Domain name</p>
  * @method string getEnv() Obtain <p>Target environment slug</p>
  * @method void setEnv(string $Env) Set <p>Target environment slug</p>
  */
@@ -42,7 +42,7 @@ class ModifyZoneCustomDomainEnvRequest extends AbstractModel
     public $ProjectId;
 
     /**
-     * @var string <p>Domain name.</p>
+     * @var string <p>Domain name</p>
      */
     public $Domain;
 
@@ -54,7 +54,7 @@ class ModifyZoneCustomDomainEnvRequest extends AbstractModel
     /**
      * @param string $ZoneId <p>Site ID</p>
      * @param string $ProjectId <p>Project ID</p>
-     * @param string $Domain <p>Domain name.</p>
+     * @param string $Domain <p>Domain name</p>
      * @param string $Env <p>Target environment slug</p>
      */
     function __construct()

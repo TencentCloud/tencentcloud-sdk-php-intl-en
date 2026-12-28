@@ -22,12 +22,12 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Makers site ID</p>
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getStartTime() Obtain <p>Start time in ISO 8601 format with a time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
- * @method void setStartTime(string $StartTime) Set <p>Start time in ISO 8601 format with a time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
- * @method string getEndTime() Obtain <p>End time in ISO 8601 format with a time zone</p>
- * @method void setEndTime(string $EndTime) Set <p>End time in ISO 8601 format with a time zone</p>
- * @method string getInterval() Obtain <p>Time granularity: min, 5min, hour, and day</p>
- * @method void setInterval(string $Interval) Set <p>Time granularity: min, 5min, hour, and day</p>
+ * @method string getStartTime() Obtain <p>Start time in ISO 8601 format with time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
+ * @method void setStartTime(string $StartTime) Set <p>Start time in ISO 8601 format with time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
+ * @method string getEndTime() Obtain <p>End time in ISO 8601 format with time zone</p>
+ * @method void setEndTime(string $EndTime) Set <p>End time in ISO 8601 format with time zone</p>
+ * @method string getInterval() Obtain <p>Time granularity: min, 5min, hour, day</p>
+ * @method void setInterval(string $Interval) Set <p>Time granularity: min, 5min, hour, day</p>
  * @method array getMetricNames() Obtain <p>List of metric names, such as l7Flow_flux, l7Flow_request, and l7Flow_bandwidth</p>
  * @method void setMetricNames(array $MetricNames) Set <p>List of metric names, such as l7Flow_flux, l7Flow_request, and l7Flow_bandwidth</p>
  */
@@ -39,17 +39,17 @@ class DescribeZoneL7AnalysisDataRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var string <p>Start time in ISO 8601 format with a time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
+     * @var string <p>Start time in ISO 8601 format with time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
      */
     public $StartTime;
 
     /**
-     * @var string <p>End time in ISO 8601 format with a time zone</p>
+     * @var string <p>End time in ISO 8601 format with time zone</p>
      */
     public $EndTime;
 
     /**
-     * @var string <p>Time granularity: min, 5min, hour, and day</p>
+     * @var string <p>Time granularity: min, 5min, hour, day</p>
      */
     public $Interval;
 
@@ -60,9 +60,9 @@ class DescribeZoneL7AnalysisDataRequest extends AbstractModel
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $StartTime <p>Start time in ISO 8601 format with a time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
-     * @param string $EndTime <p>End time in ISO 8601 format with a time zone</p>
-     * @param string $Interval <p>Time granularity: min, 5min, hour, and day</p>
+     * @param string $StartTime <p>Start time in ISO 8601 format with time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
+     * @param string $EndTime <p>End time in ISO 8601 format with time zone</p>
+     * @param string $Interval <p>Time granularity: min, 5min, hour, day</p>
      * @param array $MetricNames <p>List of metric names, such as l7Flow_flux, l7Flow_request, and l7Flow_bandwidth</p>
      */
     function __construct()

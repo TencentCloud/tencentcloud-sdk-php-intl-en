@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getZoneId() Obtain <p>Makers site ID</p>
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getGranularity() Obtain <p>Aggregation granularity: 5min, 1hour, or 1day</p>
- * @method void setGranularity(string $Granularity) Set <p>Aggregation granularity: 5min, 1hour, or 1day</p>
+ * @method string getGranularity() Obtain <p>Aggregation granularity. Valid values: 5min, 1hour, and 1day.</p>
+ * @method void setGranularity(string $Granularity) Set <p>Aggregation granularity. Valid values: 5min, 1hour, and 1day.</p>
  * @method string getStartTime() Obtain <p>UTC start time in the format of YYYY-MM-DD HH:mm:ss</p>
  * @method void setStartTime(string $StartTime) Set <p>UTC start time in the format of YYYY-MM-DD HH:mm:ss</p>
  * @method string getEndTime() Obtain <p>UTC end time in the format of YYYY-MM-DD HH:mm:ss</p>
@@ -41,7 +41,7 @@ class DescribeBlobStatsRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var string <p>Aggregation granularity: 5min, 1hour, or 1day</p>
+     * @var string <p>Aggregation granularity. Valid values: 5min, 1hour, and 1day.</p>
      */
     public $Granularity;
 
@@ -67,7 +67,7 @@ class DescribeBlobStatsRequest extends AbstractModel
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $Granularity <p>Aggregation granularity: 5min, 1hour, or 1day</p>
+     * @param string $Granularity <p>Aggregation granularity. Valid values: 5min, 1hour, and 1day.</p>
      * @param string $StartTime <p>UTC start time in the format of YYYY-MM-DD HH:mm:ss</p>
      * @param string $EndTime <p>UTC end time in the format of YYYY-MM-DD HH:mm:ss</p>
      * @param string $ProjectId <p>Project ID. If not specified, data is aggregated by site.</p>

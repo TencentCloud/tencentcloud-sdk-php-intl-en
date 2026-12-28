@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Switch configuration
  *
- * @method string getSwitch() Obtain <p>on or off</p>
- * @method void setSwitch(string $Switch) Set <p>on or off</p>
+ * @method string getSwitch() Obtain on or off
+ * @method void setSwitch(string $Switch) Set on or off
  */
 class SwitchConfig extends AbstractModel
 {
     /**
-     * @var string <p>on or off</p>
+     * @var string on or off
      */
     public $Switch;
 
     /**
-     * @param string $Switch <p>on or off</p>
+     * @param string $Switch on or off
      */
     function __construct()
     {

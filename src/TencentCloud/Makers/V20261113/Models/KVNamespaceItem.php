@@ -18,28 +18,28 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * KV namespace metadata
+ * KV namespace metadata.
  *
- * @method string getNamespaceId() Obtain <p>Namespace ID</p>
- * @method void setNamespaceId(string $NamespaceId) Set <p>Namespace ID</p>
- * @method string getName() Obtain <p>Namespace name</p>
- * @method void setName(string $Name) Set <p>Namespace name</p>
+ * @method string getNamespaceId() Obtain <p>Namespace ID.</p>
+ * @method void setNamespaceId(string $NamespaceId) Set <p>Namespace ID.</p>
+ * @method string getName() Obtain <p>Namespace name.</p>
+ * @method void setName(string $Name) Set <p>Namespace name.</p>
  */
 class KVNamespaceItem extends AbstractModel
 {
     /**
-     * @var string <p>Namespace ID</p>
+     * @var string <p>Namespace ID.</p>
      */
     public $NamespaceId;
 
     /**
-     * @var string <p>Namespace name</p>
+     * @var string <p>Namespace name.</p>
      */
     public $Name;
 
     /**
-     * @param string $NamespaceId <p>Namespace ID</p>
-     * @param string $Name <p>Namespace name</p>
+     * @param string $NamespaceId <p>Namespace ID.</p>
+     * @param string $Name <p>Namespace name.</p>
      */
     function __construct()
     {

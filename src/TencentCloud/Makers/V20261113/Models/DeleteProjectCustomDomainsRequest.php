@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteProjectCustomDomains request structure.
  *
- * @method string getZoneId() Obtain <p>Makers site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
- * @method string getProjectId() Obtain <p>Project ID</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method array getCustomDomains() Obtain <p>Domain to unbind</p>
- * @method void setCustomDomains(array $CustomDomains) Set <p>Domain to unbind</p>
+ * @method string getZoneId() Obtain <p>Makers site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Makers site ID.</p>
+ * @method string getProjectId() Obtain <p>Project ID.</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
+ * @method array getCustomDomains() Obtain <p>Domain name to unbind.</p>
+ * @method void setCustomDomains(array $CustomDomains) Set <p>Domain name to unbind.</p>
  */
 class DeleteProjectCustomDomainsRequest extends AbstractModel
 {
     /**
-     * @var string <p>Makers site ID</p>
+     * @var string <p>Makers site ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Project ID</p>
+     * @var string <p>Project ID.</p>
      */
     public $ProjectId;
 
     /**
-     * @var array <p>Domain to unbind</p>
+     * @var array <p>Domain name to unbind.</p>
      */
     public $CustomDomains;
 
     /**
-     * @param string $ZoneId <p>Makers site ID</p>
-     * @param string $ProjectId <p>Project ID</p>
-     * @param array $CustomDomains <p>Domain to unbind</p>
+     * @param string $ZoneId <p>Makers site ID.</p>
+     * @param string $ProjectId <p>Project ID.</p>
+     * @param array $CustomDomains <p>Domain name to unbind.</p>
      */
     function __construct()
     {

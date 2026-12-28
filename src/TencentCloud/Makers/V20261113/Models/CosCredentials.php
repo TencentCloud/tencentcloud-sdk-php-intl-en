@@ -18,7 +18,7 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * COS Temporary Key
+ * COS temporary key
  *
  * @method string getTmpSecretId() Obtain <p>Temporary SecretId</p>
  * @method void setTmpSecretId(string $TmpSecretId) Set <p>Temporary SecretId</p>

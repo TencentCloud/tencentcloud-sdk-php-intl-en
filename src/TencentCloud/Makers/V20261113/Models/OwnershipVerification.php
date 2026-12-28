@@ -18,7 +18,7 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Domain name ownership verification info
+ * Domain ownership verification information
  *
  * @method DnsVerification getDnsVerification() Obtain <p>DNS verification</p>
  * @method void setDnsVerification(DnsVerification $DnsVerification) Set <p>DNS verification</p>

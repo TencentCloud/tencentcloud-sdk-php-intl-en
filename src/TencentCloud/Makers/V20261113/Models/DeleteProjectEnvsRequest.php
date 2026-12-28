@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
  * @method string getProjectId() Obtain <p>Project ID</p>
  * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method array getEnvVars() Obtain <p>Environment variables to delete. Pass Key (or Id). Value is required but not used for matching.</p>
- * @method void setEnvVars(array $EnvVars) Set <p>Environment variables to delete. Pass Key (or Id). Value is required but not used for matching.</p>
+ * @method array getEnvVars() Obtain <p>Environment variables to delete. Pass the Key (or Id). Value is required but is not used for matching.</p>
+ * @method void setEnvVars(array $EnvVars) Set <p>Environment variables to delete. Pass the Key (or Id). Value is required but is not used for matching.</p>
  */
 class DeleteProjectEnvsRequest extends AbstractModel
 {
@@ -40,14 +40,14 @@ class DeleteProjectEnvsRequest extends AbstractModel
     public $ProjectId;
 
     /**
-     * @var array <p>Environment variables to delete. Pass Key (or Id). Value is required but not used for matching.</p>
+     * @var array <p>Environment variables to delete. Pass the Key (or Id). Value is required but is not used for matching.</p>
      */
     public $EnvVars;
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
      * @param string $ProjectId <p>Project ID</p>
-     * @param array $EnvVars <p>Environment variables to delete. Pass Key (or Id). Value is required but not used for matching.</p>
+     * @param array $EnvVars <p>Environment variables to delete. Pass the Key (or Id). Value is required but is not used for matching.</p>
      */
     function __construct()
     {

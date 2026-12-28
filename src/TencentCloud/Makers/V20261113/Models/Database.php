@@ -22,28 +22,28 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getDatabaseId() Obtain <p>ID of the platform-managed PostgreSQL database, in the format of "makers-" plus 8 lowercase letters or digits.</p>
  * @method void setDatabaseId(string $DatabaseId) Set <p>ID of the platform-managed PostgreSQL database, in the format of "makers-" plus 8 lowercase letters or digits.</p>
- * @method string getName() Obtain <p>Database name</p>
- * @method void setName(string $Name) Set <p>Database name</p>
- * @method string getDisplayName() Obtain <p>Display name</p>
- * @method void setDisplayName(string $DisplayName) Set <p>Display name</p>
- * @method string getPlan() Obtain <p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
- * @method void setPlan(string $Plan) Set <p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+ * @method string getName() Obtain <p>Database name.</p>
+ * @method void setName(string $Name) Set <p>Database name.</p>
+ * @method string getDisplayName() Obtain <p>Display name.</p>
+ * @method void setDisplayName(string $DisplayName) Set <p>Display name.</p>
+ * @method string getPlan() Obtain <p>Plan derived by site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+ * @method void setPlan(string $Plan) Set <p>Plan derived by site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
  * @method string getRegion() Obtain <p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
  * @method void setRegion(string $Region) Set <p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
- * @method string getZoneId() Obtain <p>Site to which the database belongs</p>
- * @method void setZoneId(string $ZoneId) Set <p>Site to which the database belongs</p>
+ * @method string getZoneId() Obtain <p>Site to which the database belongs.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Site to which the database belongs.</p>
  * @method string getStatus() Obtain <p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p>
  * @method void setStatus(string $Status) Set <p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p>
- * @method string getFailureCode() Obtain <p>Failure code. Empty when the operation succeeds.</p>
- * @method void setFailureCode(string $FailureCode) Set <p>Failure code. Empty when the operation succeeds.</p>
+ * @method string getFailureCode() Obtain <p>Failure code. Empty if the operation succeeds.</p>
+ * @method void setFailureCode(string $FailureCode) Set <p>Failure code. Empty if the operation succeeds.</p>
  * @method boolean getStorageOverLimit() Obtain <p>Whether the database is set to read-only when the storage quota is reached. If the query fails, this parameter is set to false.</p>
  * @method void setStorageOverLimit(boolean $StorageOverLimit) Set <p>Whether the database is set to read-only when the storage quota is reached. If the query fails, this parameter is set to false.</p>
- * @method string getDataApiHost() Obtain <p>Data API hostname. This parameter is not returned if the region is unknown.</p>
- * @method void setDataApiHost(string $DataApiHost) Set <p>Data API hostname. This parameter is not returned if the region is unknown.</p>
- * @method string getDataApiUrl() Obtain <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. This parameter is not returned if the region is unknown.</p>
- * @method void setDataApiUrl(string $DataApiUrl) Set <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. This parameter is not returned if the region is unknown.</p>
- * @method string getPublishableKey() Obtain <p>Public Data API key, starting with pk_. This parameter is not returned if it is not available in the ledger. The sk_ key is issued only in RevealDatabaseCredential.</p>
- * @method void setPublishableKey(string $PublishableKey) Set <p>Public Data API key, starting with pk_. This parameter is not returned if it is not available in the ledger. The sk_ key is issued only in RevealDatabaseCredential.</p>
+ * @method string getDataApiHost() Obtain <p>Data API hostname. Not returned if the region is unknown.</p>
+ * @method void setDataApiHost(string $DataApiHost) Set <p>Data API hostname. Not returned if the region is unknown.</p>
+ * @method string getDataApiUrl() Obtain <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. Not returned if the region is unknown.</p>
+ * @method void setDataApiUrl(string $DataApiUrl) Set <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. Not returned if the region is unknown.</p>
+ * @method string getPublishableKey() Obtain <p>Public Data API key, starting with pk_. Not returned if it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
+ * @method void setPublishableKey(string $PublishableKey) Set <p>Public Data API key, starting with pk_. Not returned if it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
  * @method string getCreatedOn() Obtain <p>Creation time in ISO 8601 format.</p>
  * @method void setCreatedOn(string $CreatedOn) Set <p>Creation time in ISO 8601 format.</p>
  * @method string getModifiedOn() Obtain <p>Last modified time in ISO 8601 format.</p>
@@ -57,17 +57,17 @@ class Database extends AbstractModel
     public $DatabaseId;
 
     /**
-     * @var string <p>Database name</p>
+     * @var string <p>Database name.</p>
      */
     public $Name;
 
     /**
-     * @var string <p>Display name</p>
+     * @var string <p>Display name.</p>
      */
     public $DisplayName;
 
     /**
-     * @var string <p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+     * @var string <p>Plan derived by site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
      */
     public $Plan;
 
@@ -77,7 +77,7 @@ class Database extends AbstractModel
     public $Region;
 
     /**
-     * @var string <p>Site to which the database belongs</p>
+     * @var string <p>Site to which the database belongs.</p>
      */
     public $ZoneId;
 
@@ -87,7 +87,7 @@ class Database extends AbstractModel
     public $Status;
 
     /**
-     * @var string <p>Failure code. Empty when the operation succeeds.</p>
+     * @var string <p>Failure code. Empty if the operation succeeds.</p>
      */
     public $FailureCode;
 
@@ -97,17 +97,17 @@ class Database extends AbstractModel
     public $StorageOverLimit;
 
     /**
-     * @var string <p>Data API hostname. This parameter is not returned if the region is unknown.</p>
+     * @var string <p>Data API hostname. Not returned if the region is unknown.</p>
      */
     public $DataApiHost;
 
     /**
-     * @var string <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. This parameter is not returned if the region is unknown.</p>
+     * @var string <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. Not returned if the region is unknown.</p>
      */
     public $DataApiUrl;
 
     /**
-     * @var string <p>Public Data API key, starting with pk_. This parameter is not returned if it is not available in the ledger. The sk_ key is issued only in RevealDatabaseCredential.</p>
+     * @var string <p>Public Data API key, starting with pk_. Not returned if it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
      */
     public $PublishableKey;
 
@@ -123,17 +123,17 @@ class Database extends AbstractModel
 
     /**
      * @param string $DatabaseId <p>ID of the platform-managed PostgreSQL database, in the format of "makers-" plus 8 lowercase letters or digits.</p>
-     * @param string $Name <p>Database name</p>
-     * @param string $DisplayName <p>Display name</p>
-     * @param string $Plan <p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+     * @param string $Name <p>Database name.</p>
+     * @param string $DisplayName <p>Display name.</p>
+     * @param string $Plan <p>Plan derived by site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
      * @param string $Region <p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
-     * @param string $ZoneId <p>Site to which the database belongs</p>
+     * @param string $ZoneId <p>Site to which the database belongs.</p>
      * @param string $Status <p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p>
-     * @param string $FailureCode <p>Failure code. Empty when the operation succeeds.</p>
+     * @param string $FailureCode <p>Failure code. Empty if the operation succeeds.</p>
      * @param boolean $StorageOverLimit <p>Whether the database is set to read-only when the storage quota is reached. If the query fails, this parameter is set to false.</p>
-     * @param string $DataApiHost <p>Data API hostname. This parameter is not returned if the region is unknown.</p>
-     * @param string $DataApiUrl <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. This parameter is not returned if the region is unknown.</p>
-     * @param string $PublishableKey <p>Public Data API key, starting with pk_. This parameter is not returned if it is not available in the ledger. The sk_ key is issued only in RevealDatabaseCredential.</p>
+     * @param string $DataApiHost <p>Data API hostname. Not returned if the region is unknown.</p>
+     * @param string $DataApiUrl <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. Not returned if the region is unknown.</p>
+     * @param string $PublishableKey <p>Public Data API key, starting with pk_. Not returned if it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
      * @param string $CreatedOn <p>Creation time in ISO 8601 format.</p>
      * @param string $ModifiedOn <p>Last modified time in ISO 8601 format.</p>
      */

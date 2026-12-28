@@ -18,16 +18,16 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Call details of a single Agent project under the site
+ * Call details of a single Agent project under the site.
  *
  * @method string getProjectId() Obtain <p>Project ID.</p>
  * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p>
  * @method string getProjectName() Obtain <p>Project name.</p>
  * @method void setProjectName(string $ProjectName) Set <p>Project name.</p>
- * @method integer getAgentCall() Obtain <p>Number of Agent invocations</p>
- * @method void setAgentCall(integer $AgentCall) Set <p>Number of Agent invocations</p>
- * @method integer getModelCall() Obtain <p>Number of model invocations</p>
- * @method void setModelCall(integer $ModelCall) Set <p>Number of model invocations</p>
+ * @method integer getAgentCall() Obtain <p>Number of Agent calls.</p>
+ * @method void setAgentCall(integer $AgentCall) Set <p>Number of Agent calls.</p>
+ * @method integer getModelCall() Obtain <p>Number of model calls.</p>
+ * @method void setModelCall(integer $ModelCall) Set <p>Number of model calls.</p>
  */
 class AgentZoneProjectMetric extends AbstractModel
 {
@@ -42,20 +42,20 @@ class AgentZoneProjectMetric extends AbstractModel
     public $ProjectName;
 
     /**
-     * @var integer <p>Number of Agent invocations</p>
+     * @var integer <p>Number of Agent calls.</p>
      */
     public $AgentCall;
 
     /**
-     * @var integer <p>Number of model invocations</p>
+     * @var integer <p>Number of model calls.</p>
      */
     public $ModelCall;
 
     /**
      * @param string $ProjectId <p>Project ID.</p>
      * @param string $ProjectName <p>Project name.</p>
-     * @param integer $AgentCall <p>Number of Agent invocations</p>
-     * @param integer $ModelCall <p>Number of model invocations</p>
+     * @param integer $AgentCall <p>Number of Agent calls.</p>
+     * @param integer $ModelCall <p>Number of model calls.</p>
      */
     function __construct()
     {

@@ -18,17 +18,17 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Log highlight information
+ * Log highlighting information.
  *
- * @method string getKey() Obtain <p>Key</p>
- * @method void setKey(string $Key) Set <p>Key</p>
+ * @method string getKey() Obtain <p>Key.</p>
+ * @method void setKey(string $Key) Set <p>Key.</p>
  * @method array getValues() Obtain <p>Value.</p>
  * @method void setValues(array $Values) Set <p>Value.</p>
  */
 class LogHighLightItem extends AbstractModel
 {
     /**
-     * @var string <p>Key</p>
+     * @var string <p>Key.</p>
      */
     public $Key;
 
@@ -38,7 +38,7 @@ class LogHighLightItem extends AbstractModel
     public $Values;
 
     /**
-     * @param string $Key <p>Key</p>
+     * @param string $Key <p>Key.</p>
      * @param array $Values <p>Value.</p>
      */
     function __construct()

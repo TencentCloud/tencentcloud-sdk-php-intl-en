@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UnbindDatabase request structure.
  *
- * @method string getZoneId() Obtain <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
- * @method void setZoneId(string $ZoneId) Set <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
- * @method string getDatabaseId() Obtain <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID</p>
- * @method void setDatabaseId(string $DatabaseId) Set <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID</p>
+ * @method string getZoneId() Obtain <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+ * @method string getDatabaseId() Obtain <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
+ * @method void setDatabaseId(string $DatabaseId) Set <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
  * @method string getProjectId() Obtain <p>Project ID.</p><p>Project ID</p>
  * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p><p>Project ID</p>
  */
 class UnbindDatabaseRequest extends AbstractModel
 {
     /**
-     * @var string <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
+     * @var string <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID</p>
+     * @var string <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
      */
     public $DatabaseId;
 
@@ -45,8 +45,8 @@ class UnbindDatabaseRequest extends AbstractModel
     public $ProjectId;
 
     /**
-     * @param string $ZoneId <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
-     * @param string $DatabaseId <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID</p>
+     * @param string $ZoneId <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+     * @param string $DatabaseId <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
      * @param string $ProjectId <p>Project ID.</p><p>Project ID</p>
      */
     function __construct()

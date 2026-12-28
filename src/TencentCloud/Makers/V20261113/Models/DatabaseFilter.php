@@ -18,10 +18,10 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Filtering conditions for the database list.
+ * Database list filter criteria
  *
- * @method string getName() Obtain <p>Database name prefix match, with LIKE wildcards escaped. Maximum length: 64.</p>
- * @method void setName(string $Name) Set <p>Database name prefix match, with LIKE wildcards escaped. Maximum length: 64.</p>
+ * @method string getName() Obtain <p>Database name prefix match. LIKE wildcards are escaped. Maximum length: 64.</p>
+ * @method void setName(string $Name) Set <p>Database name prefix match. LIKE wildcards are escaped. Maximum length: 64.</p>
  * @method string getStatus() Obtain <p>Exact match. Valid values: CREATING, READY, MIGRATING, DELETING, and FAILED. DELETED is not accepted.</p>
  * @method void setStatus(string $Status) Set <p>Exact match. Valid values: CREATING, READY, MIGRATING, DELETING, and FAILED. DELETED is not accepted.</p>
  * @method string getRegion() Obtain <p>Exact match by database region. Valid values: ap-guangzhou and ap-singapore.</p>
@@ -32,7 +32,7 @@ use TencentCloud\Common\AbstractModel;
 class DatabaseFilter extends AbstractModel
 {
     /**
-     * @var string <p>Database name prefix match, with LIKE wildcards escaped. Maximum length: 64.</p>
+     * @var string <p>Database name prefix match. LIKE wildcards are escaped. Maximum length: 64.</p>
      */
     public $Name;
 
@@ -52,7 +52,7 @@ class DatabaseFilter extends AbstractModel
     public $ZoneId;
 
     /**
-     * @param string $Name <p>Database name prefix match, with LIKE wildcards escaped. Maximum length: 64.</p>
+     * @param string $Name <p>Database name prefix match. LIKE wildcards are escaped. Maximum length: 64.</p>
      * @param string $Status <p>Exact match. Valid values: CREATING, READY, MIGRATING, DELETING, and FAILED. DELETED is not accepted.</p>
      * @param string $Region <p>Exact match by database region. Valid values: ap-guangzhou and ap-singapore.</p>
      * @param string $ZoneId <p>Exact match by site. Maximum length: 64.</p>

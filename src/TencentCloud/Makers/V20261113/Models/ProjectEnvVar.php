@@ -18,7 +18,7 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Environment variables returned in the project list, only keys and values
+ * Environment variables returned in the project list, containing only keys and values.
  *
  * @method string getKey() Obtain <p>Variable name</p>
  * @method void setKey(string $Key) Set <p>Variable name</p>

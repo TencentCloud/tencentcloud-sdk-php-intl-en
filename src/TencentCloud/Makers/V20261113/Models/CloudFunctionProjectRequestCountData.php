@@ -18,52 +18,52 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Response body of cloud function and Agent request count aggregated by project
+ * Response body of cloud function and Agent request counts aggregated by project
  *
- * @method string getSite() Obtain <p>Site region: mainland or intl</p>
- * @method void setSite(string $Site) Set <p>Site region: mainland or intl</p>
- * @method CloudFunctionProjectRequestCountScope getScope() Obtain <p>Query scope</p>
- * @method void setScope(CloudFunctionProjectRequestCountScope $Scope) Set <p>Query scope</p>
- * @method integer getStartTime() Obtain <p>Aligned query start UTC millisecond timestamp</p>
- * @method void setStartTime(integer $StartTime) Set <p>Aligned query start UTC millisecond timestamp</p>
- * @method integer getEndTime() Obtain <p>Aligned query end UTC millisecond timestamp</p>
- * @method void setEndTime(integer $EndTime) Set <p>Aligned query end UTC millisecond timestamp</p>
- * @method array getItems() Obtain <p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
- * @method void setItems(array $Items) Set <p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
+ * @method string getSite() Obtain <p>Site region. Valid values: mainland and intl.</p>
+ * @method void setSite(string $Site) Set <p>Site region. Valid values: mainland and intl.</p>
+ * @method CloudFunctionProjectRequestCountScope getScope() Obtain <p>Query scope.</p>
+ * @method void setScope(CloudFunctionProjectRequestCountScope $Scope) Set <p>Query scope.</p>
+ * @method integer getStartTime() Obtain <p>Aligned query start UTC timestamp in milliseconds.</p>
+ * @method void setStartTime(integer $StartTime) Set <p>Aligned query start UTC timestamp in milliseconds.</p>
+ * @method integer getEndTime() Obtain <p>Aligned query end UTC timestamp in milliseconds.</p>
+ * @method void setEndTime(integer $EndTime) Set <p>Aligned query end UTC timestamp in milliseconds.</p>
+ * @method array getItems() Obtain <p>List of projects sorted by request count in descending order, with a maximum of 1,000 entries.</p>
+ * @method void setItems(array $Items) Set <p>List of projects sorted by request count in descending order, with a maximum of 1,000 entries.</p>
  */
 class CloudFunctionProjectRequestCountData extends AbstractModel
 {
     /**
-     * @var string <p>Site region: mainland or intl</p>
+     * @var string <p>Site region. Valid values: mainland and intl.</p>
      */
     public $Site;
 
     /**
-     * @var CloudFunctionProjectRequestCountScope <p>Query scope</p>
+     * @var CloudFunctionProjectRequestCountScope <p>Query scope.</p>
      */
     public $Scope;
 
     /**
-     * @var integer <p>Aligned query start UTC millisecond timestamp</p>
+     * @var integer <p>Aligned query start UTC timestamp in milliseconds.</p>
      */
     public $StartTime;
 
     /**
-     * @var integer <p>Aligned query end UTC millisecond timestamp</p>
+     * @var integer <p>Aligned query end UTC timestamp in milliseconds.</p>
      */
     public $EndTime;
 
     /**
-     * @var array <p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
+     * @var array <p>List of projects sorted by request count in descending order, with a maximum of 1,000 entries.</p>
      */
     public $Items;
 
     /**
-     * @param string $Site <p>Site region: mainland or intl</p>
-     * @param CloudFunctionProjectRequestCountScope $Scope <p>Query scope</p>
-     * @param integer $StartTime <p>Aligned query start UTC millisecond timestamp</p>
-     * @param integer $EndTime <p>Aligned query end UTC millisecond timestamp</p>
-     * @param array $Items <p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
+     * @param string $Site <p>Site region. Valid values: mainland and intl.</p>
+     * @param CloudFunctionProjectRequestCountScope $Scope <p>Query scope.</p>
+     * @param integer $StartTime <p>Aligned query start UTC timestamp in milliseconds.</p>
+     * @param integer $EndTime <p>Aligned query end UTC timestamp in milliseconds.</p>
+     * @param array $Items <p>List of projects sorted by request count in descending order, with a maximum of 1,000 entries.</p>
      */
     function __construct()
     {

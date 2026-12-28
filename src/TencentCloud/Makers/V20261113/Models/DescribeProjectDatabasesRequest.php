@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeProjectDatabases request structure.
  *
- * @method string getZoneId() Obtain <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
- * @method void setZoneId(string $ZoneId) Set <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
- * @method string getProjectId() Obtain <p>Project ID.</p><p>Project ID.</p>
- * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p><p>Project ID.</p>
+ * @method string getZoneId() Obtain <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
+ * @method string getProjectId() Obtain <p>Project ID.</p><p>Project ID</p>
+ * @method void setProjectId(string $ProjectId) Set <p>Project ID.</p><p>Project ID</p>
  */
 class DescribeProjectDatabasesRequest extends AbstractModel
 {
     /**
-     * @var string <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+     * @var string <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
      */
     public $ZoneId;
 
     /**
-     * @var string <p>Project ID.</p><p>Project ID.</p>
+     * @var string <p>Project ID.</p><p>Project ID</p>
      */
     public $ProjectId;
 
     /**
-     * @param string $ZoneId <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
-     * @param string $ProjectId <p>Project ID.</p><p>Project ID.</p>
+     * @param string $ZoneId <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
+     * @param string $ProjectId <p>Project ID.</p><p>Project ID</p>
      */
     function __construct()
     {

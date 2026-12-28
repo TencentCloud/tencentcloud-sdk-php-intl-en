@@ -20,35 +20,35 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Response body of cloud function and Agent time series metrics
  *
- * @method string getInterval() Obtain <p>Aggregation granularity: 5min, hour, and day</p>
- * @method void setInterval(string $Interval) Set <p>Aggregation granularity: 5min, hour, and day</p>
- * @method string getSite() Obtain <p>Site region: mainland or intl</p>
- * @method void setSite(string $Site) Set <p>Site region: mainland or intl</p>
- * @method string getProjectType() Obtain <p>Project type echo: cloud_function or agent. If not passed, the value is null</p>
- * @method void setProjectType(string $ProjectType) Set <p>Project type echo: cloud_function or agent. If not passed, the value is null</p>
+ * @method string getInterval() Obtain <p>Aggregation granularity: 5min, hour, and day.</p>
+ * @method void setInterval(string $Interval) Set <p>Aggregation granularity: 5min, hour, and day.</p>
+ * @method string getSite() Obtain <p>Site region: mainland or intl.</p>
+ * @method void setSite(string $Site) Set <p>Site region: mainland or intl.</p>
+ * @method string getProjectType() Obtain <p>Project type echo: cloud_function or agent. If not passed, the value is null.</p>
+ * @method void setProjectType(string $ProjectType) Set <p>Project type echo: cloud_function or agent. If not passed, the value is null.</p>
  * @method CloudFunctionMetricsScope getScope() Obtain <p>Query scope</p>
  * @method void setScope(CloudFunctionMetricsScope $Scope) Set <p>Query scope</p>
- * @method integer getStartTime() Obtain <p>Aligned query start UTC millisecond timestamp</p>
- * @method void setStartTime(integer $StartTime) Set <p>Aligned query start UTC millisecond timestamp</p>
- * @method integer getEndTime() Obtain <p>Aligned query end UTC millisecond timestamp</p>
- * @method void setEndTime(integer $EndTime) Set <p>Aligned query end UTC millisecond timestamp</p>
+ * @method integer getStartTime() Obtain <p>Aligned query start UTC timestamp in milliseconds</p>
+ * @method void setStartTime(integer $StartTime) Set <p>Aligned query start UTC timestamp in milliseconds</p>
+ * @method integer getEndTime() Obtain <p>Aligned query end UTC timestamp in milliseconds</p>
+ * @method void setEndTime(integer $EndTime) Set <p>Aligned query end UTC timestamp in milliseconds</p>
  * @method CloudFunctionMetricsSeries getSeries() Obtain <p>Time series data of each metric</p>
  * @method void setSeries(CloudFunctionMetricsSeries $Series) Set <p>Time series data of each metric</p>
  */
 class CloudFunctionMetricsData extends AbstractModel
 {
     /**
-     * @var string <p>Aggregation granularity: 5min, hour, and day</p>
+     * @var string <p>Aggregation granularity: 5min, hour, and day.</p>
      */
     public $Interval;
 
     /**
-     * @var string <p>Site region: mainland or intl</p>
+     * @var string <p>Site region: mainland or intl.</p>
      */
     public $Site;
 
     /**
-     * @var string <p>Project type echo: cloud_function or agent. If not passed, the value is null</p>
+     * @var string <p>Project type echo: cloud_function or agent. If not passed, the value is null.</p>
      */
     public $ProjectType;
 
@@ -58,12 +58,12 @@ class CloudFunctionMetricsData extends AbstractModel
     public $Scope;
 
     /**
-     * @var integer <p>Aligned query start UTC millisecond timestamp</p>
+     * @var integer <p>Aligned query start UTC timestamp in milliseconds</p>
      */
     public $StartTime;
 
     /**
-     * @var integer <p>Aligned query end UTC millisecond timestamp</p>
+     * @var integer <p>Aligned query end UTC timestamp in milliseconds</p>
      */
     public $EndTime;
 
@@ -73,12 +73,12 @@ class CloudFunctionMetricsData extends AbstractModel
     public $Series;
 
     /**
-     * @param string $Interval <p>Aggregation granularity: 5min, hour, and day</p>
-     * @param string $Site <p>Site region: mainland or intl</p>
-     * @param string $ProjectType <p>Project type echo: cloud_function or agent. If not passed, the value is null</p>
+     * @param string $Interval <p>Aggregation granularity: 5min, hour, and day.</p>
+     * @param string $Site <p>Site region: mainland or intl.</p>
+     * @param string $ProjectType <p>Project type echo: cloud_function or agent. If not passed, the value is null.</p>
      * @param CloudFunctionMetricsScope $Scope <p>Query scope</p>
-     * @param integer $StartTime <p>Aligned query start UTC millisecond timestamp</p>
-     * @param integer $EndTime <p>Aligned query end UTC millisecond timestamp</p>
+     * @param integer $StartTime <p>Aligned query start UTC timestamp in milliseconds</p>
+     * @param integer $EndTime <p>Aligned query end UTC timestamp in milliseconds</p>
      * @param CloudFunctionMetricsSeries $Series <p>Time series data of each metric</p>
      */
     function __construct()

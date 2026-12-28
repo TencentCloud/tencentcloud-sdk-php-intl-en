@@ -18,44 +18,44 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Image scanning cycle configuration
+ * Image scan cycle configuration
  *
- * @method string getCycleType() Obtain <p>Cycle type</p><p>Enumeration values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
- * @method void setCycleType(string $CycleType) Set <p>Cycle type</p><p>Enumeration values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
- * @method array getCycleDays() Obtain <p>Specific date. For weekly type: 1-7 (Monday to Sunday); for monthly type: 1-31; disabled for daily type.</p>
- * @method void setCycleDays(array $CycleDays) Set <p>Specific date. For weekly type: 1-7 (Monday to Sunday); for monthly type: 1-31; disabled for daily type.</p>
- * @method string getStartTime() Obtain <p>Scan start time</p><p>Parameter format: hh:mm</p>
- * @method void setStartTime(string $StartTime) Set <p>Scan start time</p><p>Parameter format: hh:mm</p>
- * @method string getTimezone() Obtain <p>Time zone</p>
- * @method void setTimezone(string $Timezone) Set <p>Time zone</p>
+ * @method string getCycleType() Obtain <p>Cycle type.</p><p>Valid values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
+ * @method void setCycleType(string $CycleType) Set <p>Cycle type.</p><p>Valid values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
+ * @method array getCycleDays() Obtain <p>Specific date. For the weekly type: 1-7 (Monday to Sunday); For the monthly type: 1-31; Not applicable for the daily type.</p>
+ * @method void setCycleDays(array $CycleDays) Set <p>Specific date. For the weekly type: 1-7 (Monday to Sunday); For the monthly type: 1-31; Not applicable for the daily type.</p>
+ * @method string getStartTime() Obtain <p>Scan start time.</p><p>Parameter format: hh:mm</p>
+ * @method void setStartTime(string $StartTime) Set <p>Scan start time.</p><p>Parameter format: hh:mm</p>
+ * @method string getTimezone() Obtain <p>Time zone.</p>
+ * @method void setTimezone(string $Timezone) Set <p>Time zone.</p>
  */
 class ImageScanScheduleConfig extends AbstractModel
 {
     /**
-     * @var string <p>Cycle type</p><p>Enumeration values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
+     * @var string <p>Cycle type.</p><p>Valid values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
      */
     public $CycleType;
 
     /**
-     * @var array <p>Specific date. For weekly type: 1-7 (Monday to Sunday); for monthly type: 1-31; disabled for daily type.</p>
+     * @var array <p>Specific date. For the weekly type: 1-7 (Monday to Sunday); For the monthly type: 1-31; Not applicable for the daily type.</p>
      */
     public $CycleDays;
 
     /**
-     * @var string <p>Scan start time</p><p>Parameter format: hh:mm</p>
+     * @var string <p>Scan start time.</p><p>Parameter format: hh:mm</p>
      */
     public $StartTime;
 
     /**
-     * @var string <p>Time zone</p>
+     * @var string <p>Time zone.</p>
      */
     public $Timezone;
 
     /**
-     * @param string $CycleType <p>Cycle type</p><p>Enumeration values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
-     * @param array $CycleDays <p>Specific date. For weekly type: 1-7 (Monday to Sunday); for monthly type: 1-31; disabled for daily type.</p>
-     * @param string $StartTime <p>Scan start time</p><p>Parameter format: hh:mm</p>
-     * @param string $Timezone <p>Time zone</p>
+     * @param string $CycleType <p>Cycle type.</p><p>Valid values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
+     * @param array $CycleDays <p>Specific date. For the weekly type: 1-7 (Monday to Sunday); For the monthly type: 1-31; Not applicable for the daily type.</p>
+     * @param string $StartTime <p>Scan start time.</p><p>Parameter format: hh:mm</p>
+     * @param string $Timezone <p>Time zone.</p>
      */
     function __construct()
     {

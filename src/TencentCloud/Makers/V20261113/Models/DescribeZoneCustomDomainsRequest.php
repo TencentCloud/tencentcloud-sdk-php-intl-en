@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) Set <p>Makers site ID</p>
  * @method string getProjectId() Obtain <p>Project ID</p>
  * @method void setProjectId(string $ProjectId) Set <p>Project ID</p>
- * @method array getCustomDomains() Obtain <p>Only query these domain names. If not passed, return the domain name under the project.</p>
- * @method void setCustomDomains(array $CustomDomains) Set <p>Only query these domain names. If not passed, return the domain name under the project.</p>
+ * @method array getCustomDomains() Obtain <p>Only query these domains. If not specified, all domains under the project are returned.</p>
+ * @method void setCustomDomains(array $CustomDomains) Set <p>Only query these domains. If not specified, all domains under the project are returned.</p>
  */
 class DescribeZoneCustomDomainsRequest extends AbstractModel
 {
@@ -40,14 +40,14 @@ class DescribeZoneCustomDomainsRequest extends AbstractModel
     public $ProjectId;
 
     /**
-     * @var array <p>Only query these domain names. If not passed, return the domain name under the project.</p>
+     * @var array <p>Only query these domains. If not specified, all domains under the project are returned.</p>
      */
     public $CustomDomains;
 
     /**
      * @param string $ZoneId <p>Makers site ID</p>
      * @param string $ProjectId <p>Project ID</p>
-     * @param array $CustomDomains <p>Only query these domain names. If not passed, return the domain name under the project.</p>
+     * @param array $CustomDomains <p>Only query these domains. If not specified, all domains under the project are returned.</p>
      */
     function __construct()
     {

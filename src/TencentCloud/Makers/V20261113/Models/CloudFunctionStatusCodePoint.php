@@ -18,7 +18,7 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Time series point of cloud function and Agent application-layer status code distribution
+ * Time series points of status code distribution at the cloud function and Agent application layer
  *
  * @method integer getTs() Obtain <p>Bucket start UTC timestamp in milliseconds</p>
  * @method void setTs(integer $Ts) Set <p>Bucket start UTC timestamp in milliseconds</p>

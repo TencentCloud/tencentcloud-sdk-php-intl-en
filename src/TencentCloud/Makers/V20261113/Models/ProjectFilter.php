@@ -18,17 +18,17 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * List filter criteria of a project. The Values of the same condition are connected with each other by OR.
+ * Filter conditions for the project list. Values within the same condition are ORed.
  *
- * @method string getName() Obtain <p>Filter field. ProjectId, Name, Status, Provider</p>
- * @method void setName(string $Name) Set <p>Filter field. ProjectId, Name, Status, Provider</p>
+ * @method string getName() Obtain <p>Filter field. Valid values: ProjectId, Name, Status, and Provider.</p>
+ * @method void setName(string $Name) Set <p>Filter field. Valid values: ProjectId, Name, Status, and Provider.</p>
  * @method array getValues() Obtain <p>Filter value</p>
  * @method void setValues(array $Values) Set <p>Filter value</p>
  */
 class ProjectFilter extends AbstractModel
 {
     /**
-     * @var string <p>Filter field. ProjectId, Name, Status, Provider</p>
+     * @var string <p>Filter field. Valid values: ProjectId, Name, Status, and Provider.</p>
      */
     public $Name;
 
@@ -38,7 +38,7 @@ class ProjectFilter extends AbstractModel
     public $Values;
 
     /**
-     * @param string $Name <p>Filter field. ProjectId, Name, Status, Provider</p>
+     * @param string $Name <p>Filter field. Valid values: ProjectId, Name, Status, and Provider.</p>
      * @param array $Values <p>Filter value</p>
      */
     function __construct()

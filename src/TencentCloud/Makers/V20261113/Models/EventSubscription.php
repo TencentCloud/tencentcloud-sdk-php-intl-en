@@ -18,56 +18,56 @@ namespace TencentCloud\Makers\V20261113\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Event subscription details
+ * Event subscription details.
  *
- * @method string getSubscriptionId() Obtain <p>Subscription ID</p>
- * @method void setSubscriptionId(string $SubscriptionId) Set <p>Subscription ID</p>
- * @method string getZoneId() Obtain <p>Site ID</p>
- * @method void setZoneId(string $ZoneId) Set <p>Site ID</p>
- * @method array getProjectIds() Obtain <p>List of subscribed project IDs. null indicates all projects under the site are subscribed</p>
- * @method void setProjectIds(array $ProjectIds) Set <p>List of subscribed project IDs. null indicates all projects under the site are subscribed</p>
- * @method array getEventTypes() Obtain <p>List of subscribed event types</p>
- * @method void setEventTypes(array $EventTypes) Set <p>List of subscribed event types</p>
- * @method string getNotificationType() Obtain <p>Notification method: webhook (Webhook push) or internal (inbox message)</p>
- * @method void setNotificationType(string $NotificationType) Set <p>Notification method: webhook (Webhook push) or internal (inbox message)</p>
- * @method string getTargetUrl() Obtain <p>Webhook push URL. null for non-webhook methods</p>
- * @method void setTargetUrl(string $TargetUrl) Set <p>Webhook push URL. null for non-webhook methods</p>
+ * @method string getSubscriptionId() Obtain <p>Subscription ID.</p>
+ * @method void setSubscriptionId(string $SubscriptionId) Set <p>Subscription ID.</p>
+ * @method string getZoneId() Obtain <p>Site ID.</p>
+ * @method void setZoneId(string $ZoneId) Set <p>Site ID.</p>
+ * @method array getProjectIds() Obtain <p>List of project IDs subscribed. A null value indicates all projects under the site are subscribed.</p>
+ * @method void setProjectIds(array $ProjectIds) Set <p>List of project IDs subscribed. A null value indicates all projects under the site are subscribed.</p>
+ * @method array getEventTypes() Obtain <p>List of subscribed event types.</p>
+ * @method void setEventTypes(array $EventTypes) Set <p>List of subscribed event types.</p>
+ * @method string getNotificationType() Obtain <p>Notification method: webhook (Webhook push) or internal (in-site message).</p>
+ * @method void setNotificationType(string $NotificationType) Set <p>Notification method: webhook (Webhook push) or internal (in-site message).</p>
+ * @method string getTargetUrl() Obtain <p>Webhook push URL. It is null for non-webhook methods.</p>
+ * @method void setTargetUrl(string $TargetUrl) Set <p>Webhook push URL. It is null for non-webhook methods.</p>
  * @method boolean getIsActive() Obtain <p>Whether to enable.</p>
  * @method void setIsActive(boolean $IsActive) Set <p>Whether to enable.</p>
- * @method string getCreatedAt() Obtain <p>Creation time in ISO 8601 format (UTC)</p>
- * @method void setCreatedAt(string $CreatedAt) Set <p>Creation time in ISO 8601 format (UTC)</p>
- * @method string getUpdatedAt() Obtain <p>Update time in ISO 8601 format (UTC)</p>
- * @method void setUpdatedAt(string $UpdatedAt) Set <p>Update time in ISO 8601 format (UTC)</p>
+ * @method string getCreatedAt() Obtain <p>Creation time in ISO 8601 format (UTC).</p>
+ * @method void setCreatedAt(string $CreatedAt) Set <p>Creation time in ISO 8601 format (UTC).</p>
+ * @method string getUpdatedAt() Obtain <p>Update time in ISO 8601 format (UTC).</p>
+ * @method void setUpdatedAt(string $UpdatedAt) Set <p>Update time in ISO 8601 format (UTC).</p>
  */
 class EventSubscription extends AbstractModel
 {
     /**
-     * @var string <p>Subscription ID</p>
+     * @var string <p>Subscription ID.</p>
      */
     public $SubscriptionId;
 
     /**
-     * @var string <p>Site ID</p>
+     * @var string <p>Site ID.</p>
      */
     public $ZoneId;
 
     /**
-     * @var array <p>List of subscribed project IDs. null indicates all projects under the site are subscribed</p>
+     * @var array <p>List of project IDs subscribed. A null value indicates all projects under the site are subscribed.</p>
      */
     public $ProjectIds;
 
     /**
-     * @var array <p>List of subscribed event types</p>
+     * @var array <p>List of subscribed event types.</p>
      */
     public $EventTypes;
 
     /**
-     * @var string <p>Notification method: webhook (Webhook push) or internal (inbox message)</p>
+     * @var string <p>Notification method: webhook (Webhook push) or internal (in-site message).</p>
      */
     public $NotificationType;
 
     /**
-     * @var string <p>Webhook push URL. null for non-webhook methods</p>
+     * @var string <p>Webhook push URL. It is null for non-webhook methods.</p>
      */
     public $TargetUrl;
 
@@ -77,25 +77,25 @@ class EventSubscription extends AbstractModel
     public $IsActive;
 
     /**
-     * @var string <p>Creation time in ISO 8601 format (UTC)</p>
+     * @var string <p>Creation time in ISO 8601 format (UTC).</p>
      */
     public $CreatedAt;
 
     /**
-     * @var string <p>Update time in ISO 8601 format (UTC)</p>
+     * @var string <p>Update time in ISO 8601 format (UTC).</p>
      */
     public $UpdatedAt;
 
     /**
-     * @param string $SubscriptionId <p>Subscription ID</p>
-     * @param string $ZoneId <p>Site ID</p>
-     * @param array $ProjectIds <p>List of subscribed project IDs. null indicates all projects under the site are subscribed</p>
-     * @param array $EventTypes <p>List of subscribed event types</p>
-     * @param string $NotificationType <p>Notification method: webhook (Webhook push) or internal (inbox message)</p>
-     * @param string $TargetUrl <p>Webhook push URL. null for non-webhook methods</p>
+     * @param string $SubscriptionId <p>Subscription ID.</p>
+     * @param string $ZoneId <p>Site ID.</p>
+     * @param array $ProjectIds <p>List of project IDs subscribed. A null value indicates all projects under the site are subscribed.</p>
+     * @param array $EventTypes <p>List of subscribed event types.</p>
+     * @param string $NotificationType <p>Notification method: webhook (Webhook push) or internal (in-site message).</p>
+     * @param string $TargetUrl <p>Webhook push URL. It is null for non-webhook methods.</p>
      * @param boolean $IsActive <p>Whether to enable.</p>
-     * @param string $CreatedAt <p>Creation time in ISO 8601 format (UTC)</p>
-     * @param string $UpdatedAt <p>Update time in ISO 8601 format (UTC)</p>
+     * @param string $CreatedAt <p>Creation time in ISO 8601 format (UTC).</p>
+     * @param string $UpdatedAt <p>Update time in ISO 8601 format (UTC).</p>
      */
     function __construct()
     {
