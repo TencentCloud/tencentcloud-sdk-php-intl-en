@@ -18,60 +18,60 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Vulnerability allowlist for container images
+ * Container image vulnerability allowlist
  *
- * @method integer getRuleId() Obtain <p>Vulnerability allowlist id</p>
- * @method void setRuleId(integer $RuleId) Set <p>Vulnerability allowlist id</p>
- * @method string getOwnerAccountName() Obtain <p>Account name of the allowlist</p>
- * @method void setOwnerAccountName(string $OwnerAccountName) Set <p>Account name of the allowlist</p>
- * @method string getOwnerUin() Obtain <p>uin of the account to which the allowlist belongs</p>
- * @method void setOwnerUin(string $OwnerUin) Set <p>uin of the account to which the allowlist belongs</p>
- * @method integer getOwnerAppId() Obtain <p>appid of the associated account with the allowlist</p>
- * @method void setOwnerAppId(integer $OwnerAppId) Set <p>appid of the associated account with the allowlist</p>
- * @method integer getScope() Obtain <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
- * @method void setScope(integer $Scope) Set <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
- * @method array getImageIds() Obtain <p>Allowlist effective mirror id</p>
- * @method void setImageIds(array $ImageIds) Set <p>Allowlist effective mirror id</p>
+ * @method integer getRuleId() Obtain <p>Vulnerability allowlist id.</p>
+ * @method void setRuleId(integer $RuleId) Set <p>Vulnerability allowlist id.</p>
+ * @method string getOwnerAccountName() Obtain <p>Account name to which the allowlist belongs.</p>
+ * @method void setOwnerAccountName(string $OwnerAccountName) Set <p>Account name to which the allowlist belongs.</p>
+ * @method string getOwnerUin() Obtain <p>uin of the account to which the allowlist belongs.</p>
+ * @method void setOwnerUin(string $OwnerUin) Set <p>uin of the account to which the allowlist belongs.</p>
+ * @method integer getOwnerAppId() Obtain <p>appid of the account to which the allowlist belongs.</p>
+ * @method void setOwnerAppId(integer $OwnerAppId) Set <p>appid of the account to which the allowlist belongs.</p>
+ * @method integer getScope() Obtain <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+ * @method void setScope(integer $Scope) Set <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+ * @method array getImageIds() Obtain <p>id of the image for which the allowlist takes effect.</p>
+ * @method void setImageIds(array $ImageIds) Set <p>id of the image for which the allowlist takes effect.</p>
  * @method string getRemark() Obtain <p>Remarks.</p>
  * @method void setRemark(string $Remark) Set <p>Remarks.</p>
- * @method string getPocId() Obtain <p>Vulnerability id</p>
- * @method void setPocId(string $PocId) Set <p>Vulnerability id</p>
- * @method string getVulName() Obtain <p>Vulnerability allowlist name</p>
- * @method void setVulName(string $VulName) Set <p>Vulnerability allowlist name</p>
- * @method integer getStatus() Obtain <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Inactive</li><li>1: Active</li></ul>
- * @method void setStatus(integer $Status) Set <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Inactive</li><li>1: Active</li></ul>
- * @method string getUpdateTime() Obtain <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
- * @method void setUpdateTime(string $UpdateTime) Set <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+ * @method string getPocId() Obtain <p>Vulnerability id.</p>
+ * @method void setPocId(string $PocId) Set <p>Vulnerability id.</p>
+ * @method string getVulName() Obtain <p>Vulnerability allowlist name.</p>
+ * @method void setVulName(string $VulName) Set <p>Vulnerability allowlist name.</p>
+ * @method integer getStatus() Obtain <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
+ * @method void setStatus(integer $Status) Set <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
+ * @method string getUpdateTime() Obtain <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+ * @method void setUpdateTime(string $UpdateTime) Set <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
  */
 class ImageVulWhitelist extends AbstractModel
 {
     /**
-     * @var integer <p>Vulnerability allowlist id</p>
+     * @var integer <p>Vulnerability allowlist id.</p>
      */
     public $RuleId;
 
     /**
-     * @var string <p>Account name of the allowlist</p>
+     * @var string <p>Account name to which the allowlist belongs.</p>
      */
     public $OwnerAccountName;
 
     /**
-     * @var string <p>uin of the account to which the allowlist belongs</p>
+     * @var string <p>uin of the account to which the allowlist belongs.</p>
      */
     public $OwnerUin;
 
     /**
-     * @var integer <p>appid of the associated account with the allowlist</p>
+     * @var integer <p>appid of the account to which the allowlist belongs.</p>
      */
     public $OwnerAppId;
 
     /**
-     * @var integer <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+     * @var integer <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
      */
     public $Scope;
 
     /**
-     * @var array <p>Allowlist effective mirror id</p>
+     * @var array <p>id of the image for which the allowlist takes effect.</p>
      */
     public $ImageIds;
 
@@ -81,37 +81,37 @@ class ImageVulWhitelist extends AbstractModel
     public $Remark;
 
     /**
-     * @var string <p>Vulnerability id</p>
+     * @var string <p>Vulnerability id.</p>
      */
     public $PocId;
 
     /**
-     * @var string <p>Vulnerability allowlist name</p>
+     * @var string <p>Vulnerability allowlist name.</p>
      */
     public $VulName;
 
     /**
-     * @var integer <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Inactive</li><li>1: Active</li></ul>
+     * @var integer <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
      */
     public $Status;
 
     /**
-     * @var string <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+     * @var string <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
      */
     public $UpdateTime;
 
     /**
-     * @param integer $RuleId <p>Vulnerability allowlist id</p>
-     * @param string $OwnerAccountName <p>Account name of the allowlist</p>
-     * @param string $OwnerUin <p>uin of the account to which the allowlist belongs</p>
-     * @param integer $OwnerAppId <p>appid of the associated account with the allowlist</p>
-     * @param integer $Scope <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
-     * @param array $ImageIds <p>Allowlist effective mirror id</p>
+     * @param integer $RuleId <p>Vulnerability allowlist id.</p>
+     * @param string $OwnerAccountName <p>Account name to which the allowlist belongs.</p>
+     * @param string $OwnerUin <p>uin of the account to which the allowlist belongs.</p>
+     * @param integer $OwnerAppId <p>appid of the account to which the allowlist belongs.</p>
+     * @param integer $Scope <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+     * @param array $ImageIds <p>id of the image for which the allowlist takes effect.</p>
      * @param string $Remark <p>Remarks.</p>
-     * @param string $PocId <p>Vulnerability id</p>
-     * @param string $VulName <p>Vulnerability allowlist name</p>
-     * @param integer $Status <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Inactive</li><li>1: Active</li></ul>
-     * @param string $UpdateTime <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+     * @param string $PocId <p>Vulnerability id.</p>
+     * @param string $VulName <p>Vulnerability allowlist name.</p>
+     * @param integer $Status <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
+     * @param string $UpdateTime <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
      */
     function __construct()
     {

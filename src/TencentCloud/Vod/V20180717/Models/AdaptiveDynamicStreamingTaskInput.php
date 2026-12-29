@@ -18,28 +18,26 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Input parameter type for video to adaptive bitrate stream
+ * Input parameter type for adaptive bitrate streaming of a video.
  *
  * @method integer getDefinition() Obtain <p>Adaptive bitrate streaming template ID.</p>
  * @method void setDefinition(integer $Definition) Set <p>Adaptive bitrate streaming template ID.</p>
  * @method array getWatermarkSet() Obtain <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
  * @method void setWatermarkSet(array $WatermarkSet) Set <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
- * @method TraceWatermarkInput getTraceWatermark() Obtain <p>Traceable watermark.</p>
- * @method void setTraceWatermark(TraceWatermarkInput $TraceWatermark) Set <p>Traceable watermark.</p>
+ * @method TraceWatermarkInput getTraceWatermark() Obtain <p>Traceability watermark.</p>
+ * @method void setTraceWatermark(TraceWatermarkInput $TraceWatermark) Set <p>Traceability watermark.</p>
  * @method CopyRightWatermarkInput getCopyRightWatermark() Obtain <p>Copyright watermark.</p>
  * @method void setCopyRightWatermark(CopyRightWatermarkInput $CopyRightWatermark) Set <p>Copyright watermark.</p>
  * @method BlindWatermarkInput getBlindWatermark() Obtain <p>Digital watermark.</p>
  * @method void setBlindWatermark(BlindWatermarkInput $BlindWatermark) Set <p>Digital watermark.</p>
- * @method array getSubtitleSet() Obtain <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
- * @method void setSubtitleSet(array $SubtitleSet) Set <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
- * @method array getSubtitleInfoSet() Obtain <p>Subtitle suppression information list. Up to 2 supported.</p>
- * @method void setSubtitleInfoSet(array $SubtitleInfoSet) Set <p>Subtitle suppression information list. Up to 2 supported.</p>
- * @method ThirdPartyDrmInfo getDrmInfo() Obtain <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
- * @method void setDrmInfo(ThirdPartyDrmInfo $DrmInfo) Set <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
- * @method string getOutputObjectPath() Obtain <p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
- * @method void setOutputObjectPath(string $OutputObjectPath) Set <p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+ * @method array getSubtitleSet() Obtain <p>External subtitle list, whose elements are subtitle IDs. Up to 16 subtitles are supported.</p>
+ * @method void setSubtitleSet(array $SubtitleSet) Set <p>External subtitle list, whose elements are subtitle IDs. Up to 16 subtitles are supported.</p>
+ * @method array getSubtitleInfoSet() Obtain <p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
+ * @method void setSubtitleInfoSet(array $SubtitleInfoSet) Set <p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
+ * @method ThirdPartyDrmInfo getDrmInfo() Obtain <p>Third-party DRM encryption information. Currently, initiating tasks with third-party DRM information through task flows is not supported.</p>
+ * @method void setDrmInfo(ThirdPartyDrmInfo $DrmInfo) Set <p>Third-party DRM encryption information. Currently, initiating tasks with third-party DRM information through task flows is not supported.</p>
+ * @method string getOutputObjectPath() Obtain <p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
+ * @method void setOutputObjectPath(string $OutputObjectPath) Set <p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
  */
 class AdaptiveDynamicStreamingTaskInput extends AbstractModel
 {
@@ -54,7 +52,7 @@ class AdaptiveDynamicStreamingTaskInput extends AbstractModel
     public $WatermarkSet;
 
     /**
-     * @var TraceWatermarkInput <p>Traceable watermark.</p>
+     * @var TraceWatermarkInput <p>Traceability watermark.</p>
      */
     public $TraceWatermark;
 
@@ -69,37 +67,35 @@ class AdaptiveDynamicStreamingTaskInput extends AbstractModel
     public $BlindWatermark;
 
     /**
-     * @var array <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
+     * @var array <p>External subtitle list, whose elements are subtitle IDs. Up to 16 subtitles are supported.</p>
      */
     public $SubtitleSet;
 
     /**
-     * @var array <p>Subtitle suppression information list. Up to 2 supported.</p>
+     * @var array <p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
      */
     public $SubtitleInfoSet;
 
     /**
-     * @var ThirdPartyDrmInfo <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
+     * @var ThirdPartyDrmInfo <p>Third-party DRM encryption information. Currently, initiating tasks with third-party DRM information through task flows is not supported.</p>
      */
     public $DrmInfo;
 
     /**
-     * @var string <p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+     * @var string <p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
      */
     public $OutputObjectPath;
 
     /**
      * @param integer $Definition <p>Adaptive bitrate streaming template ID.</p>
      * @param array $WatermarkSet <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
-     * @param TraceWatermarkInput $TraceWatermark <p>Traceable watermark.</p>
+     * @param TraceWatermarkInput $TraceWatermark <p>Traceability watermark.</p>
      * @param CopyRightWatermarkInput $CopyRightWatermark <p>Copyright watermark.</p>
      * @param BlindWatermarkInput $BlindWatermark <p>Digital watermark.</p>
-     * @param array $SubtitleSet <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
-     * @param array $SubtitleInfoSet <p>Subtitle suppression information list. Up to 2 supported.</p>
-     * @param ThirdPartyDrmInfo $DrmInfo <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
-     * @param string $OutputObjectPath <p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+     * @param array $SubtitleSet <p>External subtitle list, whose elements are subtitle IDs. Up to 16 subtitles are supported.</p>
+     * @param array $SubtitleInfoSet <p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
+     * @param ThirdPartyDrmInfo $DrmInfo <p>Third-party DRM encryption information. Currently, initiating tasks with third-party DRM information through task flows is not supported.</p>
+     * @param string $OutputObjectPath <p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
      */
     function __construct()
     {

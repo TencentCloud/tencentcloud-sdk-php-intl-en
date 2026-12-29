@@ -18,30 +18,30 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Asset of the host associated with the mirror
+ * Image-associated host assets
  *
  * @method string getUuid() Obtain <p>Host UUID.</p>
  * @method void setUuid(string $Uuid) Set <p>Host UUID.</p>
- * @method string getQUuid() Obtain <p>Host quuid</p>
- * @method void setQUuid(string $QUuid) Set <p>Host quuid</p>
+ * @method string getQUuid() Obtain <p>Host quuid.</p>
+ * @method void setQUuid(string $QUuid) Set <p>Host quuid.</p>
  * @method string getHostName() Obtain <p>host name</p>
  * @method void setHostName(string $HostName) Set <p>host name</p>
- * @method string getOwnerAccountName() Obtain <p>Account name associated with the host</p>
- * @method void setOwnerAccountName(string $OwnerAccountName) Set <p>Account name associated with the host</p>
- * @method integer getOwnerAppId() Obtain <p>appid of the account associated with the host</p>
- * @method void setOwnerAppId(integer $OwnerAppId) Set <p>appid of the account associated with the host</p>
- * @method string getOwnerUin() Obtain <p>uin of the account associated with the host</p>
- * @method void setOwnerUin(string $OwnerUin) Set <p>uin of the account associated with the host</p>
- * @method string getInnerIp() Obtain <p>Host private network address</p>
- * @method void setInnerIp(string $InnerIp) Set <p>Host private network address</p>
- * @method string getPublicIp() Obtain <p>Host public network address</p>
- * @method void setPublicIp(string $PublicIp) Set <p>Host public network address</p>
- * @method string getAgentStatus() Obtain <p>agent status on the host</p><p>Enumeration value:</p><ul><li>ONLINE: ONLINE</li><li>OFFLINE: OFFLINE</li><li>UNINSTALL: uninstalled</li></ul>
- * @method void setAgentStatus(string $AgentStatus) Set <p>agent status on the host</p><p>Enumeration value:</p><ul><li>ONLINE: ONLINE</li><li>OFFLINE: OFFLINE</li><li>UNINSTALL: uninstalled</li></ul>
+ * @method string getOwnerAccountName() Obtain <p>Account name to which the host belongs.</p>
+ * @method void setOwnerAccountName(string $OwnerAccountName) Set <p>Account name to which the host belongs.</p>
+ * @method integer getOwnerAppId() Obtain <p>appid of the account to which the host belongs.</p>
+ * @method void setOwnerAppId(integer $OwnerAppId) Set <p>appid of the account to which the host belongs.</p>
+ * @method string getOwnerUin() Obtain <p>uin of the account to which the host belongs.</p>
+ * @method void setOwnerUin(string $OwnerUin) Set <p>uin of the account to which the host belongs.</p>
+ * @method string getInnerIp() Obtain <p>Private IP address of the host.</p>
+ * @method void setInnerIp(string $InnerIp) Set <p>Private IP address of the host.</p>
+ * @method string getPublicIp() Obtain <p>Public IP address of the host.</p>
+ * @method void setPublicIp(string $PublicIp) Set <p>Public IP address of the host.</p>
+ * @method string getAgentStatus() Obtain <p>agent status on the host.</p><p>Valid values:</p><ul><li>ONLINE: online</li><li>OFFLINE: offline</li><li>UNINSTALL: uninstalled</li></ul>
+ * @method void setAgentStatus(string $AgentStatus) Set <p>agent status on the host.</p><p>Valid values:</p><ul><li>ONLINE: online</li><li>OFFLINE: offline</li><li>UNINSTALL: uninstalled</li></ul>
  * @method string getInstanceID() Obtain <p>Host instance ID.</p>
  * @method void setInstanceID(string $InstanceID) Set <p>Host instance ID.</p>
- * @method string getInstanceState() Obtain <p>Host status</p>
- * @method void setInstanceState(string $InstanceState) Set <p>Host status</p>
+ * @method string getInstanceState() Obtain <p>Host status.</p>
+ * @method void setInstanceState(string $InstanceState) Set <p>Host status.</p>
  */
 class ImageAssociatedHostAsset extends AbstractModel
 {
@@ -51,7 +51,7 @@ class ImageAssociatedHostAsset extends AbstractModel
     public $Uuid;
 
     /**
-     * @var string <p>Host quuid</p>
+     * @var string <p>Host quuid.</p>
      */
     public $QUuid;
 
@@ -61,32 +61,32 @@ class ImageAssociatedHostAsset extends AbstractModel
     public $HostName;
 
     /**
-     * @var string <p>Account name associated with the host</p>
+     * @var string <p>Account name to which the host belongs.</p>
      */
     public $OwnerAccountName;
 
     /**
-     * @var integer <p>appid of the account associated with the host</p>
+     * @var integer <p>appid of the account to which the host belongs.</p>
      */
     public $OwnerAppId;
 
     /**
-     * @var string <p>uin of the account associated with the host</p>
+     * @var string <p>uin of the account to which the host belongs.</p>
      */
     public $OwnerUin;
 
     /**
-     * @var string <p>Host private network address</p>
+     * @var string <p>Private IP address of the host.</p>
      */
     public $InnerIp;
 
     /**
-     * @var string <p>Host public network address</p>
+     * @var string <p>Public IP address of the host.</p>
      */
     public $PublicIp;
 
     /**
-     * @var string <p>agent status on the host</p><p>Enumeration value:</p><ul><li>ONLINE: ONLINE</li><li>OFFLINE: OFFLINE</li><li>UNINSTALL: uninstalled</li></ul>
+     * @var string <p>agent status on the host.</p><p>Valid values:</p><ul><li>ONLINE: online</li><li>OFFLINE: offline</li><li>UNINSTALL: uninstalled</li></ul>
      */
     public $AgentStatus;
 
@@ -96,22 +96,22 @@ class ImageAssociatedHostAsset extends AbstractModel
     public $InstanceID;
 
     /**
-     * @var string <p>Host status</p>
+     * @var string <p>Host status.</p>
      */
     public $InstanceState;
 
     /**
      * @param string $Uuid <p>Host UUID.</p>
-     * @param string $QUuid <p>Host quuid</p>
+     * @param string $QUuid <p>Host quuid.</p>
      * @param string $HostName <p>host name</p>
-     * @param string $OwnerAccountName <p>Account name associated with the host</p>
-     * @param integer $OwnerAppId <p>appid of the account associated with the host</p>
-     * @param string $OwnerUin <p>uin of the account associated with the host</p>
-     * @param string $InnerIp <p>Host private network address</p>
-     * @param string $PublicIp <p>Host public network address</p>
-     * @param string $AgentStatus <p>agent status on the host</p><p>Enumeration value:</p><ul><li>ONLINE: ONLINE</li><li>OFFLINE: OFFLINE</li><li>UNINSTALL: uninstalled</li></ul>
+     * @param string $OwnerAccountName <p>Account name to which the host belongs.</p>
+     * @param integer $OwnerAppId <p>appid of the account to which the host belongs.</p>
+     * @param string $OwnerUin <p>uin of the account to which the host belongs.</p>
+     * @param string $InnerIp <p>Private IP address of the host.</p>
+     * @param string $PublicIp <p>Public IP address of the host.</p>
+     * @param string $AgentStatus <p>agent status on the host.</p><p>Valid values:</p><ul><li>ONLINE: online</li><li>OFFLINE: offline</li><li>UNINSTALL: uninstalled</li></ul>
      * @param string $InstanceID <p>Host instance ID.</p>
-     * @param string $InstanceState <p>Host status</p>
+     * @param string $InstanceState <p>Host status.</p>
      */
     function __construct()
     {

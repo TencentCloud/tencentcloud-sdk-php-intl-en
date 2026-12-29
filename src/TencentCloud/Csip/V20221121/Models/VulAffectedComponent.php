@@ -18,52 +18,52 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Detailed list of components affected by vulnerabilities in the repository image
+ * List of component details affected by vulnerabilities in repository images.
  *
- * @method integer getComponentId() Obtain <p>Component id</p>
- * @method void setComponentId(integer $ComponentId) Set <p>Component id</p>
- * @method string getLayerId() Obtain <p>Image layer id</p>
- * @method void setLayerId(string $LayerId) Set <p>Image layer id</p>
- * @method string getName() Obtain <p>Component name</p>
- * @method void setName(string $Name) Set <p>Component name</p>
- * @method string getVersion() Obtain <p>Component version number</p>
- * @method void setVersion(string $Version) Set <p>Component version number</p>
- * @method string getFixedVersion() Obtain <p>Version number of the vulnerability fix</p>
- * @method void setFixedVersion(string $FixedVersion) Set <p>Version number of the vulnerability fix</p>
+ * @method integer getComponentId() Obtain <p>Component id.</p>
+ * @method void setComponentId(integer $ComponentId) Set <p>Component id.</p>
+ * @method string getLayerId() Obtain <p>Image layer id.</p>
+ * @method void setLayerId(string $LayerId) Set <p>Image layer id.</p>
+ * @method string getName() Obtain <p>Component name.</p>
+ * @method void setName(string $Name) Set <p>Component name.</p>
+ * @method string getVersion() Obtain <p>Component version.</p>
+ * @method void setVersion(string $Version) Set <p>Component version.</p>
+ * @method string getFixedVersion() Obtain <p>Version that fixes the vulnerability.</p>
+ * @method void setFixedVersion(string $FixedVersion) Set <p>Version that fixes the vulnerability.</p>
  */
 class VulAffectedComponent extends AbstractModel
 {
     /**
-     * @var integer <p>Component id</p>
+     * @var integer <p>Component id.</p>
      */
     public $ComponentId;
 
     /**
-     * @var string <p>Image layer id</p>
+     * @var string <p>Image layer id.</p>
      */
     public $LayerId;
 
     /**
-     * @var string <p>Component name</p>
+     * @var string <p>Component name.</p>
      */
     public $Name;
 
     /**
-     * @var string <p>Component version number</p>
+     * @var string <p>Component version.</p>
      */
     public $Version;
 
     /**
-     * @var string <p>Version number of the vulnerability fix</p>
+     * @var string <p>Version that fixes the vulnerability.</p>
      */
     public $FixedVersion;
 
     /**
-     * @param integer $ComponentId <p>Component id</p>
-     * @param string $LayerId <p>Image layer id</p>
-     * @param string $Name <p>Component name</p>
-     * @param string $Version <p>Component version number</p>
-     * @param string $FixedVersion <p>Version number of the vulnerability fix</p>
+     * @param integer $ComponentId <p>Component id.</p>
+     * @param string $LayerId <p>Image layer id.</p>
+     * @param string $Name <p>Component name.</p>
+     * @param string $Version <p>Component version.</p>
+     * @param string $FixedVersion <p>Version that fixes the vulnerability.</p>
      */
     function __construct()
     {

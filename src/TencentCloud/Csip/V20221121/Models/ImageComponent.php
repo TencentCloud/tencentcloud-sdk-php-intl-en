@@ -18,24 +18,24 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Image component information
+ * Image component information.
  *
  * @method string getName() Obtain <p>Component name.</p>
  * @method void setName(string $Name) Set <p>Component name.</p>
- * @method string getVersion() Obtain <p>Component version</p>
- * @method void setVersion(string $Version) Set <p>Component version</p>
- * @method string getPath() Obtain <p>Component path</p>
- * @method void setPath(string $Path) Set <p>Component path</p>
- * @method string getType() Obtain <p>Component type</p><p>Enumeration value:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
- * @method void setType(string $Type) Set <p>Component type</p><p>Enumeration value:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
+ * @method string getVersion() Obtain <p>Component version.</p>
+ * @method void setVersion(string $Version) Set <p>Component version.</p>
+ * @method string getPath() Obtain <p>Path of the component.</p>
+ * @method void setPath(string $Path) Set <p>Path of the component.</p>
+ * @method string getType() Obtain <p>Component type.</p><p>Valid values:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
+ * @method void setType(string $Type) Set <p>Component type.</p><p>Valid values:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
  * @method string getImageID() Obtain <p>Image ID.</p>
  * @method void setImageID(string $ImageID) Set <p>Image ID.</p>
- * @method integer getVulCount() Obtain <p>Number of vulnerabilities</p>
- * @method void setVulCount(integer $VulCount) Set <p>Number of vulnerabilities</p>
- * @method string getId() Obtain <p>Image component Id</p>
- * @method void setId(string $Id) Set <p>Image component Id</p>
- * @method integer getComponentId() Obtain <p>Component Id</p>
- * @method void setComponentId(integer $ComponentId) Set <p>Component Id</p>
+ * @method integer getVulCount() Obtain <p>Number of vulnerabilities.</p>
+ * @method void setVulCount(integer $VulCount) Set <p>Number of vulnerabilities.</p>
+ * @method string getId() Obtain <p>Image component Id.</p>
+ * @method void setId(string $Id) Set <p>Image component Id.</p>
+ * @method integer getComponentId() Obtain <p>Component Id.</p>
+ * @method void setComponentId(integer $ComponentId) Set <p>Component Id.</p>
  */
 class ImageComponent extends AbstractModel
 {
@@ -45,17 +45,17 @@ class ImageComponent extends AbstractModel
     public $Name;
 
     /**
-     * @var string <p>Component version</p>
+     * @var string <p>Component version.</p>
      */
     public $Version;
 
     /**
-     * @var string <p>Component path</p>
+     * @var string <p>Path of the component.</p>
      */
     public $Path;
 
     /**
-     * @var string <p>Component type</p><p>Enumeration value:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
+     * @var string <p>Component type.</p><p>Valid values:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
      */
     public $Type;
 
@@ -65,29 +65,29 @@ class ImageComponent extends AbstractModel
     public $ImageID;
 
     /**
-     * @var integer <p>Number of vulnerabilities</p>
+     * @var integer <p>Number of vulnerabilities.</p>
      */
     public $VulCount;
 
     /**
-     * @var string <p>Image component Id</p>
+     * @var string <p>Image component Id.</p>
      */
     public $Id;
 
     /**
-     * @var integer <p>Component Id</p>
+     * @var integer <p>Component Id.</p>
      */
     public $ComponentId;
 
     /**
      * @param string $Name <p>Component name.</p>
-     * @param string $Version <p>Component version</p>
-     * @param string $Path <p>Component path</p>
-     * @param string $Type <p>Component type</p><p>Enumeration value:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
+     * @param string $Version <p>Component version.</p>
+     * @param string $Path <p>Path of the component.</p>
+     * @param string $Type <p>Component type.</p><p>Valid values:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
      * @param string $ImageID <p>Image ID.</p>
-     * @param integer $VulCount <p>Number of vulnerabilities</p>
-     * @param string $Id <p>Image component Id</p>
-     * @param integer $ComponentId <p>Component Id</p>
+     * @param integer $VulCount <p>Number of vulnerabilities.</p>
+     * @param string $Id <p>Image component Id.</p>
+     * @param integer $ComponentId <p>Component Id.</p>
      */
     function __construct()
     {

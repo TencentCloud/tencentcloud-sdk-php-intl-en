@@ -18,28 +18,30 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Trojan whitelist for container images
+ * Container image trojan allowlist
  *
  * @method integer getRuleId() Obtain <p>Allowlist ID.</p>
  * @method void setRuleId(integer $RuleId) Set <p>Allowlist ID.</p>
- * @method string getOwnerAccountName() Obtain <p>Allowlist associated account name</p>
- * @method void setOwnerAccountName(string $OwnerAccountName) Set <p>Allowlist associated account name</p>
- * @method string getOwnerUin() Obtain <p>Account uin of the allowlist</p>
- * @method void setOwnerUin(string $OwnerUin) Set <p>Account uin of the allowlist</p>
- * @method integer getOwnerAppId() Obtain <p>appid of the account associated with the allowlist</p>
- * @method void setOwnerAppId(integer $OwnerAppId) Set <p>appid of the account associated with the allowlist</p>
- * @method integer getScope() Obtain <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected image</li><li>1: All images</li></ul>
- * @method void setScope(integer $Scope) Set <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected image</li><li>1: All images</li></ul>
- * @method integer getImageIds() Obtain <p>Allowlist effective mirror id</p>
- * @method void setImageIds(integer $ImageIds) Set <p>Allowlist effective mirror id</p>
+ * @method string getOwnerAccountName() Obtain <p>Account name to which the allowlist belongs.</p>
+ * @method void setOwnerAccountName(string $OwnerAccountName) Set <p>Account name to which the allowlist belongs.</p>
+ * @method string getOwnerUin() Obtain <p>uin of the account to which the allowlist belongs.</p>
+ * @method void setOwnerUin(string $OwnerUin) Set <p>uin of the account to which the allowlist belongs.</p>
+ * @method integer getOwnerAppId() Obtain <p>appid of the account to which the allowlist belongs.</p>
+ * @method void setOwnerAppId(integer $OwnerAppId) Set <p>appid of the account to which the allowlist belongs.</p>
+ * @method integer getScope() Obtain <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+ * @method void setScope(integer $Scope) Set <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+ * @method integer getImageIds() Obtain <p>id of the image on which the allowlist takes effect.</p>
+ * @method void setImageIds(integer $ImageIds) Set <p>id of the image on which the allowlist takes effect.</p>
  * @method string getRemark() Obtain <p>Remarks.</p>
  * @method void setRemark(string $Remark) Set <p>Remarks.</p>
- * @method integer getStatus() Obtain <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
- * @method void setStatus(integer $Status) Set <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
- * @method string getUpdateTime() Obtain <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
- * @method void setUpdateTime(string $UpdateTime) Set <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
- * @method string getName() Obtain <p>Trojan whitelist name</p>
- * @method void setName(string $Name) Set <p>Trojan whitelist name</p>
+ * @method integer getStatus() Obtain <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
+ * @method void setStatus(integer $Status) Set <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
+ * @method string getUpdateTime() Obtain <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+ * @method void setUpdateTime(string $UpdateTime) Set <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+ * @method string getName() Obtain <p>Trojan allowlist name.</p>
+ * @method void setName(string $Name) Set <p>Trojan allowlist name.</p>
+ * @method string getMd5() Obtain <p>Allowlist Md5.</p>
+ * @method void setMd5(string $Md5) Set <p>Allowlist Md5.</p>
  */
 class ImageVirusWhitelist extends AbstractModel
 {
@@ -49,27 +51,27 @@ class ImageVirusWhitelist extends AbstractModel
     public $RuleId;
 
     /**
-     * @var string <p>Allowlist associated account name</p>
+     * @var string <p>Account name to which the allowlist belongs.</p>
      */
     public $OwnerAccountName;
 
     /**
-     * @var string <p>Account uin of the allowlist</p>
+     * @var string <p>uin of the account to which the allowlist belongs.</p>
      */
     public $OwnerUin;
 
     /**
-     * @var integer <p>appid of the account associated with the allowlist</p>
+     * @var integer <p>appid of the account to which the allowlist belongs.</p>
      */
     public $OwnerAppId;
 
     /**
-     * @var integer <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected image</li><li>1: All images</li></ul>
+     * @var integer <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
      */
     public $Scope;
 
     /**
-     * @var integer <p>Allowlist effective mirror id</p>
+     * @var integer <p>id of the image on which the allowlist takes effect.</p>
      */
     public $ImageIds;
 
@@ -79,31 +81,37 @@ class ImageVirusWhitelist extends AbstractModel
     public $Remark;
 
     /**
-     * @var integer <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
+     * @var integer <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
      */
     public $Status;
 
     /**
-     * @var string <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+     * @var string <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
      */
     public $UpdateTime;
 
     /**
-     * @var string <p>Trojan whitelist name</p>
+     * @var string <p>Trojan allowlist name.</p>
      */
     public $Name;
 
     /**
+     * @var string <p>Allowlist Md5.</p>
+     */
+    public $Md5;
+
+    /**
      * @param integer $RuleId <p>Allowlist ID.</p>
-     * @param string $OwnerAccountName <p>Allowlist associated account name</p>
-     * @param string $OwnerUin <p>Account uin of the allowlist</p>
-     * @param integer $OwnerAppId <p>appid of the account associated with the allowlist</p>
-     * @param integer $Scope <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected image</li><li>1: All images</li></ul>
-     * @param integer $ImageIds <p>Allowlist effective mirror id</p>
+     * @param string $OwnerAccountName <p>Account name to which the allowlist belongs.</p>
+     * @param string $OwnerUin <p>uin of the account to which the allowlist belongs.</p>
+     * @param integer $OwnerAppId <p>appid of the account to which the allowlist belongs.</p>
+     * @param integer $Scope <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+     * @param integer $ImageIds <p>id of the image on which the allowlist takes effect.</p>
      * @param string $Remark <p>Remarks.</p>
-     * @param integer $Status <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
-     * @param string $UpdateTime <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
-     * @param string $Name <p>Trojan whitelist name</p>
+     * @param integer $Status <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
+     * @param string $UpdateTime <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+     * @param string $Name <p>Trojan allowlist name.</p>
+     * @param string $Md5 <p>Allowlist Md5.</p>
      */
     function __construct()
     {
@@ -156,6 +164,10 @@ class ImageVirusWhitelist extends AbstractModel
 
         if (array_key_exists("Name",$param) and $param["Name"] !== null) {
             $this->Name = $param["Name"];
+        }
+
+        if (array_key_exists("Md5",$param) and $param["Md5"] !== null) {
+            $this->Md5 = $param["Md5"];
         }
     }
 }
